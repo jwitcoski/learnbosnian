@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Pedagogy polish after Fact Checker. Preserved Bosnian-editor instrumental/vocative forms (kahvom/Emirom/Anom/Emire/Ano/Amiro/autom and related lines). Fixed whyHere double-with, pests/trick slogan dumps, knownLine question mark. Vocab heads confirmed dictionary/list forms. Status draft; reviewedAt null. Soft-gap 0-8 pass 2026-09-09T14:59:41Z: t10 → Amiro vocative (look undrilled). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. English hangs with in front and uses a bare name to shout. Bosnian dresses both, then gives you one chart that points each English habit at a job you already learned."
@@ -144,6 +144,54 @@
       "pronunciation": "ah-MEE-rah",
       "partOfSpeech": "noun",
       "example": "Amiro, molim kahvu."
+    },
+    {
+      "bosnian": "sati",
+      "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form",
+      "partOfSpeech": "phrase",
+      "example": "Emire, koliko je sati?"
+    },
+    {
+      "bosnian": "kahvom",
+      "english": "I am coming with coffee",
+      "partOfSpeech": "phrase",
+      "example": "Dolazim s kahvom."
+    },
+    {
+      "bosnian": "Anom",
+      "english": "I am going with Ana",
+      "partOfSpeech": "phrase",
+      "example": "Idem s Anom."
+    },
+    {
+      "bosnian": "Emirom",
+      "english": "I am going with Emir",
+      "partOfSpeech": "phrase",
+      "example": "Idem s Emirom."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "Amira, coffee please",
+      "partOfSpeech": "phrase",
+      "example": "Amiro, molim kahvu."
+    },
+    {
+      "bosnian": "autom",
+      "english": "I go by car",
+      "partOfSpeech": "phrase",
+      "example": "Idem autom."
+    },
+    {
+      "bosnian": "pivom",
+      "english": "I am sitting with beer",
+      "partOfSpeech": "phrase",
+      "example": "Sjedim s pivom."
+    },
+    {
+      "bosnian": "mostu",
+      "english": "I talk with Emir about the bridge",
+      "partOfSpeech": "phrase",
+      "example": "Pričam s Emirom o mostu."
     }
   ],
   "speakTargets": [
@@ -345,7 +393,8 @@
           "Calling"
         ],
         "correctIndex": 2,
-        "explanation": "Kahvom is the with form. S is the picker."
+        "explanation": "Kahvom is the with form. S is the picker.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -357,7 +406,8 @@
           "It is of Emir"
         ],
         "correctIndex": 1,
-        "explanation": "That shout is the calling job, and Book 1 already used it."
+        "explanation": "That shout is the calling job, and Book 1 already used it.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -369,7 +419,8 @@
           "Both mean from Emir"
         ],
         "correctIndex": 1,
-        "explanation": "With and calling are different outfits."
+        "explanation": "With and calling are different outfits.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -381,7 +432,8 @@
           "Deletes Chapter 2"
         ],
         "correctIndex": 1,
-        "explanation": "The map is an index, not a second grammar."
+        "explanation": "The map is an index, not a second grammar.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -393,7 +445,8 @@
           "It should be s auto"
         ],
         "correctIndex": 1,
-        "explanation": "Autom is with and by means. Pest auto still follows he habits."
+        "explanation": "Autom is with and by means. Pest auto still follows he habits.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -405,7 +458,34 @@
           "Ano"
         ],
         "correctIndex": 3,
-        "explanation": "Ano is the everyday calling form for Ana, same shelf as Emire and Amiro."
+        "explanation": "Ano is the everyday calling form for Ana, same shelf as Emire and Amiro.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "On the map, nema points to which job?",
+        "options": [
+          "With",
+          "Of / from / none",
+          "Calling",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nema kahve. The map only points.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "On the map, u plus motion into points to which job?",
+        "options": [
+          "At form from Chapter 4",
+          "Want-it form from Chapter 2",
+          "With form from today",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Idem u kuću. Into reuses want-it.",
+        "skill": "grammar"
       }
     ]
   },
@@ -456,5 +536,286 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "A person mid-call with a raised hand would sharpen Emire beside the toast photo. The Book 1 toast still teaches company with the with job."
+  ],
+  "storyBeat": "Ana works through with, calling, the map with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "S kahvom and Emire finish with and calling, then one map points the little words at jobs you already own.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. She-pile words swap that final a for om in the with job. Kahva becomes kahvom, and kuća becomes kućom. He-pile words usually take om too, so most becomes mostom and Emir becomes Emirom.",
+      "examples": [
+        {
+          "bosnian": "Emire, koliko je sati?",
+          "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form."
+        },
+        {
+          "bosnian": "Dolazim s kahvom.",
+          "english": "I am coming with coffee."
+        },
+        {
+          "bosnian": "Idem s Anom.",
+          "english": "I am going with Ana."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because with coffee and hey Emir keep coffee and Emir almost still. You add with, or you just raise your voice. Bosnian moves the ending again.",
+      "examples": [
+        {
+          "bosnian": "Idem s Emirom.",
+          "english": "I am going with Emir."
+        },
+        {
+          "bosnian": "Ano, gdje je kahva?",
+          "english": "Ana, where is the coffee? Ano is a common calling form for Ana."
+        },
+        {
+          "bosnian": "Amiro, molim kahvu.",
+          "english": "Amira, coffee please."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to invent a fresh ending every time you see a preposition. Prepositions are pickers, and they do not invent a parallel language. S picks with, iz picks from, and u picks into or in, while the next ending tells you which.",
+      "examples": [
+        {
+          "bosnian": "Idem autom.",
+          "english": "I go by car."
+        },
+        {
+          "bosnian": "Sjedim s pivom.",
+          "english": "I am sitting with beer."
+        },
+        {
+          "bosnian": "Pričam s Emirom o mostu.",
+          "english": "I talk with Emir about the bridge."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "With, calling, the map",
+    "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. Book 1 already called Emir by name with Emire, koliko je sati, which means Emir, what time is it? That e on Emire is today’s calling mark on a he-pile person. The new twin is with. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "kahva"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Emire, koliko je sati?",
+        "english": "Emir, what time is it?"
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. With, calling, the map",
+      "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. She-pile words swap that final a for om in the with job. Kahva becomes kahvom, and kuća becomes kućom. He-pile words usually take om too, so most becomes mostom and Emir becomes Emirom. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already called Emir by name with Emire, koliko je sati, which means Emir, what time is it? That e on Emire is today’s calling mark on a he-pile person. The new twin is with. The trap is to invent a fresh ending every time you see a preposition. Prepositions are pickers, and they do not invent a parallel language. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "With, calling, the map at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "toast",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Emire, koliko je sati?",
+        "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Dolazim s kahvom.",
+        "english": "I am coming with coffee. Kahvom is the with form on the she-word."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idem s Anom.",
+        "english": "I am going with Ana. Anom is with Ana."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Idem s Emirom.",
+        "english": "I am going with Emir. Emirom is with Emir, not the calling form."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ano, gdje je kahva?",
+        "english": "Ana, where is the coffee? Ano is a common calling form for Ana."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Amiro, molim kahvu.",
+        "english": "Amira, coffee please. Amiro is calling Amira."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Idem autom.",
+        "english": "I go by car. Pest auto takes autom in the with and by-means job."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sjedim s pivom.",
+        "english": "I am sitting with beer. Pivom is the with form on leftover pivo."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "she (ona)",
+          "right": "kahvom, kućom"
+        },
+        {
+          "left": "he (on)",
+          "right": "mostom, Emirom"
+        },
+        {
+          "left": "leftover (ono)",
+          "right": "pivom, morem"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Emire, koliko je sati?",
+          "right": "Emir, what time is it? Calling uses Emire, the Book 1 shout form"
+        },
+        {
+          "left": "Dolazim s kahvom.",
+          "right": "I am coming with coffee"
+        },
+        {
+          "left": "Idem s Anom.",
+          "right": "I am going with Ana"
+        },
+        {
+          "left": "Idem s Emirom.",
+          "right": "I am going with Emir"
+        },
+        {
+          "left": "Ano, gdje je kahva?",
+          "right": "Ana, where is the coffee? Ano is a common calling form for Ana"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "Ana is coming with coffee. Which form after s?",
+      "hint": "With needs kahvom.",
+      "answer": "kahvom"
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "You need to call Emir across the room. Which form?",
+      "hint": "Emire is calling. Emira was seeing him. Emiru was giving to him.",
+      "answer": "Emire"
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Emir is going with Ana. Which form?",
+      "hint": "With Ana is Anom. Ani was to Ana. Ano is calling.",
+      "answer": "Anom"
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Ana goes by car. Which form?",
+      "hint": "Autom is the with and by-means form on pest auto.",
+      "answer": "autom"
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "Someone says S kahvu. What went wrong?",
+      "hint": "With is kahvom, not kahvu.",
+      "answer": "They used want-it after with."
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "You hand coffee to Emir while calling him Emire. What went wrong?",
+      "hint": "Emire is the shout. Emiru is to Emir.",
+      "answer": "Calling Emire is not the to form Emiru."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "On the map, nema points to which job?",
+      "hint": "Nema kahve. The map only points.",
+      "answer": "Of / from / none"
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "On the map, u plus motion into points to which job?",
+      "hint": "Idem u kuću. Into reuses want-it.",
+      "answer": "Want-it form from Chapter 2"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester had a with outfit on thing-words and a special calling form on names. Later English mostly dropped both on nouns. You kept with as a free word, and you call people with bare names plus tone of voice. You speak that later version.",
+      "imageId": "mapa"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because with coffee and hey Emir keep coffee and Emir almost still. You add with, or you just raise your voice. Bosnian moves the ending again. Kahva becomes kahvom after s, and Emir becomes Emire when you call him."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

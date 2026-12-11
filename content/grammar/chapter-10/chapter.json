@@ -3,458 +3,970 @@
   "kind": "grammar",
   "title": "Prošlost",
   "titleEn": "Past",
-  "theme": "Past tense uses sam plus -o, -la, or -lo, so gender shows up on the doing-word.",
+  "theme": "Past tense hangs sam with -o, -la, or -lo so Emir and Ana split on the doing-word.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T14:57:28Z",
-  "reviewerNotes": "Mold polish re-applied after concurrent Bosnian-editor overwrite. Past-only spouse voice; no machine metaphor; no Mostar/burek/hljeb word-set leaks; no Chapter 9 aspect reteach; -lo taught on pivo; light Chapter 12 helper tease stays in next/nerd. Bosnian retained/checked: sam/si/je/smo, bio/bila/bilo, radio/radila, pio/pila, išao/išla; Emir je bio / Ana je bila clitic order. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Soft-gap pass 2026-09-09T14:57:28Z: replaced meta q1 with Ja sam bio second-place check (named in pattern, now drilled).",
-  "estimatedMinutes": 45,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn how Bosnian builds the past with a little helper plus a gendered piece of the doing-word. English says I worked and she worked with the same worked. Bosnian says Radio sam if Emir worked and Radila sam if Ana worked. The helper is sam, si, or je for one person, and the other piece takes -o, -la, or -lo to match who did it. This chapter is only that past."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because the past ending on the doing-word usually ignores whether the speaker is a man or a woman. I cooked and she cooked share cooked. Bosnian hangs gender on the past form itself. Bio is he was. Bila is she was. Bilo is leftover was. Schools call the helper forms of biti, and they call the whole tense prošlost, which means the past. You can keep saying sam plus the gendered piece and still be right."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already taught you Ana, Emir, and the short word sam in lines like Ovdje sam. Today that helper joins the past. Emir can say Bio sam u Sarajevu, which means I was in Sarajevo. Ana can say Bila sam na moru, which means I was at the sea. Same helper family. Different gendered piece because Emir is he and Ana is she. The coffee and the house stay in their Chapter 1 piles. The new work is on the doing-word.",
-    "speaker": "Emir",
-    "bosnian": "Bio sam u Sarajevu.",
-    "english": "I was in Sarajevo."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "Build the everyday past in two parts. First pick the helper that matches who. Ja takes sam, ti takes si, and on or ona takes je. Then pick the gendered piece of the verb. He-pile who gets -o, as in bio, radio, and pio. She-pile who gets -la, as in bila, radila, and pila. Leftover who gets -lo, as in bilo when pivo or Sarajevo is the subject. The helper can sit in second place, so Bio sam and Ja sam bio both appear. Learn Emir versus Ana first. Then notice leftover ono uses -lo.",
-    "table": {
-      "headers": [
-        "Who",
-        "Helper",
-        "He piece",
-        "She piece"
-      ],
-      "rows": [
-        [
-          "ja",
-          "sam",
-          "bio / radio",
-          "bila / radila"
-        ],
-        [
-          "ti",
-          "si",
-          "bio / radio",
-          "bila / radila"
-        ],
-        [
-          "on / ona",
-          "je",
-          "bio / radio",
-          "bila / radila"
-        ],
-        [
-          "mi",
-          "smo",
-          "bili / radili",
-          "bile / radile"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two pests will trip you today. The first pest is matching the past ending to the thing you drank instead of the person who drank. Ana says Pila sam kahvu with -la because Ana is she, not because coffee somehow became she in the past. The second pest is forgetting the helper. Radio without sam is not a finished everyday past for I worked. Keep sam, si, or je in the sentence. Those two habits will save you more grief than any new chart."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to hear -la and decide the whole sentence flipped into the she pile for every noun. The -la marks who did the action, usually the person. Kahvu can still sit in its want-it form beside that past. The other trap is to copy English and put a he ending on a she speaker. If Ana did it, use radila. If Emir did it, use radio. Leftover subjects take -lo, and that form shows up less in café talk, so master he and she first.",
-    "table": {
-      "headers": [
-        "Speaker",
-        "Past line",
-        "Why"
-      ],
-      "rows": [
-        [
-          "Emir",
-          "Radio sam.",
-          "he piece -o + sam"
-        ],
-        [
-          "Ana",
-          "Radila sam.",
-          "she piece -la + sam"
-        ],
-        [
-          "Emir",
-          "Pio sam kahvu.",
-          "he drank"
-        ],
-        [
-          "Ana",
-          "Pila sam kahvu.",
-          "she drank"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. It had richer past forms than yours, but it did not keep a clean he-worked versus she-worked split on the verb the way Bosnian does. Later English locked past on time words and endings like -ed. You speak that later version.\n\nBosnian past is an old combo. A short piece of to be plus an old verbal adjective that still agrees in gender. That is why Ana and Emir diverge on radila versus radio even when English keeps worked still. Schools may say L-participle once. You only need sam plus the gendered piece. Tomorrow adds the future helper and the everyday can-must-want row."
+  "reviewedAt": null,
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED draft follows the bilingual paragraph standard throughout.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana Emir and Amira retell yesterday at a café table and learn to hear who acted from radio and radila.",
+  "learningGoals": {
+    "vocabulary": [
+      "Use jučer sinoć and jutros to place a finished action at the right time of day",
+      "Recognise raditi piti govoriti ići and doći in their past forms with Ana and Emir",
+      "Say prošlost and the time words aloud without letting English yesterday do the work"
+    ],
+    "grammar": [
+      "Build past sentences from a helper plus a shaped doing word in thin correct order",
+      "Choose radio for Emir and radila for Ana after the same helper je",
+      "Handle ono je radilo and plural radili or radile for groups in the room"
+    ],
+    "culture": [
+      "Hear how a café question about yesterday opens a short neighbourly story with names",
+      "Follow a table retelling where coffee work and travel arrive in past sentences",
+      "Notice how Mrvica sleeps through accuracy while the speakers keep endings straight"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "biti",
-      "english": "to be",
-      "pronunciation": "BEE-tee",
-      "partOfSpeech": "verb",
-      "example": "Bio sam u Sarajevu."
+      "bosnian": "jučer",
+      "english": "yesterday",
+      "pronunciation": "YOO-cher",
+      "partOfSpeech": "adverb",
+      "example": "Ana je radila u kafiću cijelo jučerašnje poslijepodne."
+    },
+    {
+      "bosnian": "danas",
+      "english": "today",
+      "pronunciation": "DAH-nas",
+      "partOfSpeech": "adverb",
+      "example": "Emir danas priča Ani o jučerašnjem poslu u kafiću."
+    },
+    {
+      "bosnian": "sinoć",
+      "english": "last night",
+      "pronunciation": "SEE-noch",
+      "partOfSpeech": "adverb",
+      "example": "Ana je pila toplu kahvu sinoć poslije večere."
+    },
+    {
+      "bosnian": "jutros",
+      "english": "this morning",
+      "pronunciation": "YOO-tros",
+      "partOfSpeech": "adverb",
+      "example": "Emir je radio jutros prije nego je došao u kafić."
+    },
+    {
+      "bosnian": "prošlost",
+      "english": "the past",
+      "pronunciation": "PROH-shlost",
+      "partOfSpeech": "noun",
+      "example": "Prošlost je tema ovog poglavlja o jučerašnjim pričama."
     },
     {
       "bosnian": "raditi",
-      "english": "to work / to do",
+      "english": "to work",
       "pronunciation": "RAH-dee-tee",
       "partOfSpeech": "verb",
-      "example": "Radila sam."
+      "example": "Emir je radio u maloj prodavnici jučer poslijepodne."
+    },
+    {
+      "bosnian": "radio",
+      "english": "worked (male)",
+      "pronunciation": "RAH-dee-oh",
+      "partOfSpeech": "verb form",
+      "example": "Emir je radio cijelo jutro u tihoj prodavnici danas."
+    },
+    {
+      "bosnian": "radila",
+      "english": "worked (female)",
+      "pronunciation": "rah-DEE-lah",
+      "partOfSpeech": "verb form",
+      "example": "Ana je radila cijelo jutro u tihoj prodavnici danas."
     },
     {
       "bosnian": "piti",
       "english": "to drink",
       "pronunciation": "PEE-tee",
       "partOfSpeech": "verb",
-      "example": "Pio sam kahvu."
+      "example": "Ana je pila vodu poslije ručka u malom kafiću."
+    },
+    {
+      "bosnian": "pio",
+      "english": "drank (male)",
+      "pronunciation": "PEE-oh",
+      "partOfSpeech": "verb form",
+      "example": "Emir je pio toplu kahvu poslije ručka danas ovdje."
+    },
+    {
+      "bosnian": "pila",
+      "english": "drank (female)",
+      "pronunciation": "PEE-lah",
+      "partOfSpeech": "verb form",
+      "example": "Ana je pila toplu kahvu poslije ručka danas ovdje."
+    },
+    {
+      "bosnian": "govoriti",
+      "english": "to speak",
+      "pronunciation": "goh-VOH-ree-tee",
+      "partOfSpeech": "verb",
+      "example": "Amira je govorila polako Ani u kafiću poslije posla."
     },
     {
       "bosnian": "ići",
       "english": "to go",
       "pronunciation": "EE-chee",
       "partOfSpeech": "verb",
-      "example": "Išao sam kući."
+      "example": "Emir je išao kući pješke poslije posla jučer."
     },
     {
-      "bosnian": "sam",
-      "english": "I-helper in the past (with bio / bila)",
-      "pronunciation": "sahm",
+      "bosnian": "doći",
+      "english": "to come",
+      "pronunciation": "DOH-chee",
       "partOfSpeech": "verb",
-      "example": "Bila sam ovdje."
+      "example": "Ana je došla u kafić rano jutros poslije kupovine."
     },
     {
-      "bosnian": "pivo",
-      "english": "beer",
-      "pronunciation": "PEE-vo",
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "pronunciation": "KOO-hah-tee",
+      "partOfSpeech": "verb",
+      "example": "Amira je kuhala ručak u svojoj kuhinji poslijepodne."
+    },
+    {
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-va",
       "partOfSpeech": "noun",
-      "example": "Pivo je bilo ovdje."
+      "example": "Amira kuha kahvu Ani u maloj džezvi svako jutro."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "Two pieces carry the past tense",
+      "explanation": "Bosnian past time stands on two pieces in one short sentence here. The first piece is a little helper that names who did the action. The second piece is the doing word with an ending for the subject. English often hides both jobs inside one word like worked every day. Bosnian keeps the helper and the shaped ending visible together always.\n\nThe helper family starts with sam for I and si for you today. Je serves he and she and the leftover word it in stories. Smo and ste and su carry we and you plural and they here. The doing word ends in o for a male subject in examples. It ends in la for a female subject and lo for leftover things.\n\nAna sits in a she pile and Emir sits in a he pile. That is why the same job changes its last sound so neatly. Say Emir je radio jučer when you tell his part of yesterday. Say Ana je radila jučer when you tell her part instead. Choose the helper by the person and the ending by the pile.",
+      "explanationBs": "Bosansko prošlo vrijeme stoji na dvama dijelovima u jednoj kratkoj rečenici ovdje. Prvi dio je maleni pomoćnik koji kaže ko je sudjelovao u radnji. Drugi dio je glagol s nastavkom za osobu ili stvar u rečenici. Engleski često skriva oba posla u jednoj riječi poput worked svaki dan. Bosanski uvijek drži pomoćnika i oblikovani nastavak vidljive zajedno.\n\nPorodica pomoćnika počinje sa sam za ja i si za ti danas. Je služi za on i ona i za ostatak ono u pričama. Smo i ste i su nose mi i vi i oni ovdje zajedno. Glagol se završava na o za muški subjekat u primjerima ovdje. Završava se na la za ženski subjekat i lo za ostatak.\n\nAna sjedi u hrpi ona i Emir sjedi u hrpi on u priči. Zato isti posao mijenja svoj zadnji zvuk tako uredno svaki put. Recite Emir je radio jučer kada pričate njegov dio jučerašnjeg dana. Recite Ana je radila jučer kada pričate njen dio umjesto toga. Odaberite pomoćnika po osobi i nastavak po hrpi kojoj pripada.",
+      "examples": [
+        {
+          "bosnian": "Emir je radio jučer u kafiću.",
+          "english": "Emir worked yesterday in the café."
+        },
+        {
+          "bosnian": "Ana je radila jučer u kafiću.",
+          "english": "Ana worked yesterday in the café."
+        },
+        {
+          "bosnian": "Ono je radilo cijelo poslijepodne.",
+          "english": "It worked all afternoon."
+        },
+        {
+          "bosnian": "Ja sam radio jučer ujutro.",
+          "english": "I worked yesterday morning."
+        },
+        {
+          "bosnian": "Ti si radila jučer ujutro.",
+          "english": "You worked yesterday morning."
+        },
+        {
+          "bosnian": "Mi smo radili jučer zajedno.",
+          "english": "We worked yesterday together."
+        }
+      ]
+    },
+    {
+      "title": "Emir and Ana split on the last sound",
+      "explanation": "Start with raditi because its past forms stay clear in a male voice. Emir je radio gives the male ending after the helper je here. Ana je radila gives the female ending after the same helper je. Ja sam radio and ja sam radila split the same way today. Ti si radio and ti si radila follow that neat spoken pattern too.\n\nTry piti next because Book 1 already gave you the present form pije. Emir drank hot coffee yesterday afternoon after work in the small café. Ana drank hot coffee yesterday afternoon after work in the same café. Govoriti behaves in the same clear way in everyday café talk here. Emir spoke slowly and Ana spoke slowly with him at the table.\n\nGroups need one ending for the whole group in the room today. Emir i Ana su radili together because the mixed group takes radili. Ana i Amira su radile together because the female group takes radile. Say the names first and let your mouth choose the plural ending. That small habit prevents the most common English shaped mistake here.",
+      "explanationBs": "Počnite s raditi jer njegovi prošli oblici ostaju jasni u muškom glasu ovdje. Emir je radio daje muški nastavak iza pomoćnika je u ovoj rečenici. Ana je radila daje ženski nastavak iza istog pomoćnika je danas. Ja sam radio i ja sam radila dijele se na isti način. Ti si radio i ti si radila slijede taj uredan govorni obrazac također.\n\nProbajte piti sljedeće jer vam je prva knjiga već dala sadašnji oblik pije. Emir je pio toplu kahvu jučer poslijepodne u malom kafiću poslije posla. Ana je pila toplu kahvu jučer poslijepodne u istom malom kafiću. Govoriti se ponaša na isti jasan način u svakodnevnom razgovoru u kafiću. Emir je govorio polako i Ana je govorila polako s njim ovdje.\n\nGrupama treba jedan nastavak za cijelu grupu u prostoriji danas ovdje. Emir i Ana su radili zajedno jer mješovita grupa uzima radili oblik. Ana i Amira su radile zajedno jer ženska grupa uzima radile oblik. Recite prvo imena i pustite usta da odaberu nastavak za množinu. Ta mala navika sprječava najčešću grešku oblikovanu engleskim govornikom ovdje.",
+      "examples": [
+        {
+          "bosnian": "Emir je pio toplu kahvu poslije posla.",
+          "english": "Emir drank hot coffee after work."
+        },
+        {
+          "bosnian": "Ana je pila toplu kahvu poslije posla.",
+          "english": "Ana drank hot coffee after work."
+        },
+        {
+          "bosnian": "Emir je govorio polako s Amirom u kafiću.",
+          "english": "Emir spoke slowly with Amira in the café."
+        },
+        {
+          "bosnian": "Ana je govorila polako s Amirom u kafiću.",
+          "english": "Ana spoke slowly with Amira in the café."
+        },
+        {
+          "bosnian": "Emir i Ana su radili jučer zajedno.",
+          "english": "Emir and Ana worked together yesterday."
+        },
+        {
+          "bosnian": "Ana i Amira su radile jučer zajedno.",
+          "english": "Ana and Amira worked together yesterday."
+        }
+      ]
+    },
+    {
+      "title": "Yesterday words and the small word nije",
+      "explanation": "Time words give the past its address without changing the helper choice. Jučer means yesterday and it often opens a Bosnian story sentence. Sinoć means last night and it belongs to the evening part yesterday. Jutros means this morning and it can still carry a finished action. Those words sit beside the pair and they never rebuild the pair.\n\nNegation joins the same pair through a different little helper shape. Nisam radio and nisam radila both say that I did not work. Ana nije radila jučer says that she did not work yesterday. Emir nije pio kahvu says that he did not drink coffee. Keep the participle ending and let nije carry the not part alone.\n\nClose every drill by naming the time word out loud first thing. Jutros je Ana radila and jučer je Emir radio both sound complete. Sinoć smo radili zajedno works for a mixed group after supper. Tomorrow this chapter will meet sutra and the future helper family. Today yesterday already has a clear voice in your mouth now. Read one finished sentence and name its time word before you stop.",
+      "explanationBs": "Vremenske riječi daju prošlosti njenu adresu bez promjene izbora pomoćnika ovdje. Riječ jučer označava dan neposredno prije današnjeg dana u govoru ljudi. Riječ sinoć označava noć koja je završila prije današnjeg jutra ovdje. Riječ jutros označava rane sate današnjeg dana kada je radnja već završena. Te riječi stoje pored para i nikad ga ponovo ne grade ovdje.\n\nNegacija se pridružuje istom paru kroz drugačiji mali oblik pomoćnika danas. Nisam radio pripada muškom govorniku dok nisam radila pripada ženskom govorniku. Ana nije radila jučer kaže da ona nije radila jučer ovdje. Emir nije pio kahvu kaže da on nije pio kahvu danas. Zadržite nastavak participa i pustite nije da samo nosi dio negacije.\n\nZavršite svaku vježbu tako što ćete prvo naglas imenovati vremensku riječ. Jutros je Ana radila i jučer je Emir radio zvuče potpuno ovdje. Sinoć smo radili zajedno odgovara mješovitoj grupi poslije večere ovdje. Sutra će ovo poglavlje upoznati sutra i porodicu pomoćnika za budućnost. Danas jučer već ima jasan glas u vašim ustima sada ovdje. Pročitajte jednu završenu rečenicu i imenujte njenu vremensku riječ prije pauze.",
+      "examples": [
+        {
+          "bosnian": "Jučer je Ana radila u malom kafiću.",
+          "english": "Yesterday Ana worked in the small café."
+        },
+        {
+          "bosnian": "Sinoć je Emir pio toplu kahvu.",
+          "english": "Last night Emir drank hot coffee."
+        },
+        {
+          "bosnian": "Ana nije radila jučer poslijepodne.",
+          "english": "Ana did not work yesterday afternoon."
+        },
+        {
+          "bosnian": "Emir nije pio kahvu jučer ujutro.",
+          "english": "Emir did not drink coffee yesterday morning."
+        },
+        {
+          "bosnian": "Sinoć smo radili zajedno poslije večere.",
+          "english": "Last night we worked together after dinner."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "Yesterday arrives at the café table",
+    "body": "Everyday Bosnian conversation often begins by placing the people in the room inside yesterday afternoon. A simple question about yesterday invites a short story with names and small details following it. The answer usually brings the helper and the shaped doing word together in that order. Listeners hear quickly whether the speaker was Emir or Ana from the ending alone. That small sound carries real information in a café full of familiar voices daily. A neighbour can follow a whole shift at a shop from two short past sentences alone. The storyteller barely needs gestures because the endings themselves point at each speaker clearly. Such exchanges happen before menus arrive and continue while cups are being washed nearby.\n\nSarajevo café tables reward people who can retell a morning in a few clear sentences. Amira might ask what Ana did yesterday and then listen for radila in her answer. Emir might answer about his own work with radio before the story moves toward lunch. The exchange feels ordinary because neighbours use it before orders and after greetings every day. Past tense therefore belongs to friendship and work talk rather than only to school exercises here. Learners who practise at a real table remember the pair through voices rather than through print. A short retelling before lunch can teach more than a long silent list after lunch alone.\n\nAna learns in this chapter to hear her own name through the ending la. She also learns to hear Emir through the shorter male ending o. When the pair join a sentence about coffee or work the story becomes easy to follow. A learner who can say both forms aloud can retell a whole morning without panic. That is the practical gift of Prošlost in this handbook chapter today.",
+    "bodyBs": "Svakodnevni bosanski razgovor često počinje smještanjem ljudi u prostoriji u jučerašnje poslijepodne. Jednostavno pitanje o jučerašnjem danu poziva kratku priču s imenima i malim detaljima iza nje. Odgovor obično dovodi pomoćnika i oblikovani glagol zajedno upravo tim redoslijedom ovdje. Slušatelji brzo čuju je li govornik bio Emir ili Ana samo iz nastavka riječi. Taj mali zvuk nosi pravu informaciju u kafiću punom poznatih glasova svaki dan. Komšija može pratiti cijelu smjenu iz dvije kratke prošle rečenice same. Pričaoc jedva treba gestikulaciju jer nastavci upućuju na svakog govornika jasno. Takve razmjene dešavaju se prije jelovnika i nastavljaju dok se šolje peru.\n\nStolovi u sarajevskim kafićima nagrađuju ljude koji mogu prepričati jutro u nekoliko jasnih rečenica. Amira može pitati šta je Ana radila jučer i zatim slušati radila u njenom odgovoru. Emir može odgovoriti o svom poslu s radio prije nego priča krene prema ručku. Razmjena djeluje obično jer je komšije koriste prije narudžbi i poslije pozdrava svaki dan. Prošlo vrijeme zato pripada prijateljstvu i radnom razgovoru a ne samo školskim vježbama ovdje. Učenici koji vježbaju za stolom pamte par kroz glasove a ne kroz štampu. Kratko prepričavanje prije ručka nauči više od duge tihe liste poslije ručka.\n\nAna u ovom poglavlju uči čuti svoje ime kroz nastavak la. Također uči čuti Emira kroz kraći muški nastavak o u govoru. Kada se par pridruži rečenici o kahvi ili poslu priča postaje laka za praćenje. Učenik koji naglas može reći oba oblika može prepričati cijelo jutro bez panike. To je praktični dar poglavlja Prošlost u ovom priručniku danas ovdje.",
+    "imageId": "hero-mostar-old-town-panorama-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Build yesterday from two pieces",
+      "body": "Build every past sentence in this chapter from the helper first and the doing word second. Sam si and je handle the three singular people you already know by name. Smo ste and su handle groups without changing the basic two piece shape. The doing word then takes o or la or lo according to the subject pile. A leftover thing takes lo and that is why ono je radilo shows lo clearly.\n\nRead the helper row aloud with Ana and Emir names placed before it. Ja sam radio and ti si radila show one speaker and one listener clearly. On je radio and ona je radila show he and she before the ending changes. Mi smo radili and vi ste radili carry a group through the same ending. Oni su radili closes the row for a plural group in the story.\n\nWrite yesterday sentences slowly until the two pieces feel like one spoken move. Jučer je Emir radio and sinoć je Ana pila kahvu both follow the pattern. The helper stays close to the front and the ending stays on the verb. English speakers should resist inserting a separate word for did or was here. Bosnian already says who acted and how the subject sounded in that pair. Say one pair for Emir and one pair for Ana before you close your notebook. Then say one pair for yourself with sam and the ending that fits your voice today. Finish with a plural pair for a group that worked beside you yesterday afternoon. The drill stays calm when each name gets its own clear spoken turn here.",
+      "bodyBs": "U ovom poglavlju svaku rečenicu o prošlosti gradite prvo od pomoćnika pa od glagola. Sam si i je pokrivaju tri jedninske osobe koje već poznajete po imenu ovdje. Smo ste i su pokrivaju grupe bez promjene osnovnog oblika od dvaju dijelova. Glagol zatim uzima o ili la ili lo prema hrpi subjekta u rečenici. Ostatak uzima lo i zato ono je radilo jasno pokazuje taj nastavak ovdje.\n\nPročitajte red pomoćnika naglas s imenima Ane i Emira postavljenim prije njega. Ja sam radio i ti si radila jasno pokazuju jednog govornika i jednog slušatelja. On je radio i ona je radila pokazuju on i ona prije promjene nastavka. Mi smo radili i vi ste radili nose grupu kroz isti nastavak ovdje. Oni su radili zatvara red za grupu u množini u priči danas.\n\nPišite rečenice o jučer polako dok dva dijela ne postanu jedan govorni pokret. Jučer je Emir radio i sinoć je Ana pila kahvu slijede ovaj obrazac ovdje. Pomoćnik ostaje blizu početka a nastavak ostaje na glagolu u rečenici. Govornici engleskog trebaju odoljeti umetanju zasebne riječi za did ili was ovdje. Bosanski već kaže ko je radio i kako je subjekat zvučao u tom paru. Recite jedan par za Emira i jedan par za Anu prije zatvaranja sveske danas. Zatim recite jedan par za sebe sa sam i nastavkom koji odgovara vašem glasu. Završite parom u množini za grupu koja je jučer radila pored vas poslijepodne. Vježba ostaje mirna kada svako ime dobije svoj jasni govorni red ovdje.",
+      "tips": [
+        "Helper first and shaped doing word second makes every past sentence in this chapter.",
+        "Male endings take o while female endings take la in the radio and radila pair.",
+        "Leftover things take lo so ono je radilo stays clear in your mouth."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Retell the café morning together",
+      "body": "Use the café table as your first yesterday stage with Ana Emir and Amira speaking. Amira opens by asking what each friend did yesterday after work in town. Ana answers with radila and Emir answers with radio in the same friendly exchange. The listener can follow both stories because the endings announce the speakers clearly. Coffee arrives during the exchange and nobody needs English to repair the meaning.\n\nPractise piti until pio and pila feel as natural as radio and radila now. Emir je pio kahvu poslije posla and Ana je pila čaj poslije posla both work. Amira kuha kahvu in the present because she is cooking for them right now. That present sentence protects kuha from the false form kuva in learner speech. The past pair pila and pio then sits neatly beside the present kuha today.\n\nEnd the scene by retelling the whole morning for a group at the table. Saying radili for Emir and Ana together shows the mixed group ending clearly. Saying radile for Ana and Amira together shows the female group ending clearly. Mrvica sleeps through the grammar drill and wakes only for the coffee smell. The scene succeeds when every person in it can hear who acted yesterday. Invite Amira to ask one more yesterday question before cups are cleared away. Answer first for yourself and then answer again for Ana beside you at the table. Finish by thanking the speaker whose ending helped you follow the story today. One last sentence for Amira closes the scene with kuhala in the warm kitchen voice.",
+      "bodyBs": "Koristite kafićki sto kao prvu pozornicu jučer s Anom Emirom i Amirom u govoru. Amira otvara pitanjem šta je svaki prijatelj radio jučer poslije posla u gradu. Ana odgovara s radila i Emir odgovara s radio u istoj prijateljskoj razmjeni ovdje. Slušatelj može pratiti obje priče jer nastavci jasno najavljuju govornike u razgovoru. Kahva stiže tokom razmjene i nikome ne treba engleski da popravi značenje danas.\n\nVježbajte piti dok pio i pila ne postanu prirodni kao radio i radila sada. Emir je pio kahvu poslije posla i Ana je pila čaj poslije posla oba rade. Amira kuha kahvu u sadašnjem vremenu jer im upravo sada kuha u kafiću ovdje. Ta rečenica u sadašnjem vremenu štiti kuha od lažnog oblika kuva u govoru učenika. Prošli par pila i pio zatim uredno stoji pored sadašnjeg kuha danas ovdje.\n\nZavršite scenu prepričavanjem cijelog jutra za grupu za stolom u kafiću danas. Govorenje radili za Emira i Anu zajedno jasno pokazuje nastavak mješovite grupe ovdje. Govorenje radile za Anu i Amiru zajedno jasno pokazuje nastavak ženske grupe. Mrvica spava kroz gramatičku vježbu i budi se samo za miris kahve ovdje. Scena uspijeva kada svaka osoba u njoj može čuti ko je radio jučer. Pozovite Amiru da postavi još jedno pitanje o jučer prije sklanjanja šolja sa stola. Odgovorite prvo za sebe a zatim odgovorite opet za Anu pored vas za stolom. Završite zahvaljivanjem govorniku čiji je nastavak pomogao pratiti priču danas ovdje. Posljednja rečenica za Amiru zatvara scenu s kuhala u kuhinjskom glasu.",
+      "tips": [
+        "Answer with radila for Ana and radio for Emir in the same café exchange.",
+        "Keep kuha for Amira cooking now and pila for Ana drinking yesterday.",
+        "Say radili for a mixed pair and radile for Ana with Amira together."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Walk home telling yesterday out loud",
+      "body": "Walk home from the café with Ana and let her retell the day in past sentences. She went to the shop in the morning and she worked there until lunch. He went to the market after lunch and he spoke with Amira about coffee. Those two journeys sound different because išao and išla carry the walkers clearly. The street becomes a moving notebook for the whole past tense chapter here.\n\nSwap the walkers and notice how arrival forms change with the person walking. Ana je došla kući pješke and Emir je došao kući pješke both sound natural. A female speaker uses došla while a male speaker uses došao in the same street. Amira je kuhala večeru at home closes the day with a warm kitchen sentence. The cat waits by the door and ignores every correct ending with pride.\n\nFinish the walk by telling yesterday for the group in plural forms. Sinoć smo radili zajedno and jutros smo pili kahvu together sound complete. Emir i Ana su radili yesterday and Ana i Amira su radile yesterday also work. Choose the ending for the group in front of you before you speak. That choice turns a grammar drill into a story neighbours can follow easily. Tell the walk home once more from the shop door to the kitchen door slowly. Ana narrates her part and Emir narrates his part in the same street rhythm. Amira joins at the door with a kitchen sentence about dinner for the group. The walk ends when the last ending lands exactly on the right person.",
+      "bodyBs": "Vratite se kući iz kafića s Anom i pustite je da prepriča dan u prošlim rečenicama. Išla je u prodavnicu ujutro i radila je ondje do ručka u gradu. Išao je na pijacu poslije ručka i govorio je s Amirom o kahvi ovdje. Ta dva putovanja zvuče drugačije jer išao i išla jasno nose hodače u priči. Ulica postaje pokretna sveska za cijelo poglavlje o prošlom vremenu ovdje.\n\nZamijenite hodače i primijetite kako se oblici dolaska mijenjaju s osobom koja hoda. Ana je došla kući pješke i Emir je došao kući pješke oba zvuče prirodno. Govornica koristi došla dok govornik koristi došao u istoj ulici danas ovdje. Amira je kuhala večeru kod kuće zatvara dan toplom rečenicom iz kuhinje ovdje. Mačka čeka kraj vrata i s ponosom ignoriše svaki tačan nastavak u govoru.\n\nZavršite šetnju pričanjem jučer za grupu u oblicima množine za sve ovdje. Sinoć smo radili zajedno i jutros smo pili kahvu zajedno zvuče potpuno ovdje. Emir i Ana su radili jučer i Ana i Amira su radile jučer također rade. Odaberite nastavak za grupu ispred vas prije nego progovorite u razgovoru. Taj izbor pretvara gramatičku vježbu u priču koju komšije lako mogu pratiti. Ispričajte povratak kući još jednom od vrata prodavnice do kuhinjskih vrata polako. Ana priča svoj dio i Emir priča svoj dio u istom ritmu ulice danas ovdje. Amira se pridružuje kod vrata rečenicom iz kuhinje o večeri za grupu u kući. Šetnja završava kada zadnji nastavak tačno padne na pravu osobu u priči.",
+      "tips": [
+        "Išao carries Emir walking while išla carries Ana walking home today.",
+        "Došao and došla split the same street by the person arriving home.",
+        "Plural endings follow the group in front of you every time you speak."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "What did everyone do yesterday",
+    "setting": "A small Sarajevo café table in the late morning after the market rush has finished. Ana Emir and Amira sit with coffee cups and a notebook while Mrvica sleeps beside a warm window. The friends retell yesterday work and travel in complete past sentences for the learner to hear clearly. Cups steam gently and the notebook stays open between them during the whole friendly exchange.",
+    "imageId": "conversation-sarajevo-49104815656-jpg",
+    "lines": [
       {
-        "speaker": "Emir",
-        "bosnian": "Bio sam u Sarajevu.",
-        "english": "I was in Sarajevo. He piece bio plus sam."
+        "speaker": "Amira",
+        "bosnian": "Dobar dan svima i dobrodošli u moj mali kafić danas.",
+        "english": "Good day everyone and welcome to my small café today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Bila sam na moru.",
-        "english": "I was at the sea. She piece bila plus sam."
+        "bosnian": "Jučer sam radila u prodavnici cijelo poslijepodne ovdje.",
+        "english": "Yesterday I worked in the shop all afternoon here."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Radio sam danas.",
-        "english": "I worked today. Radio matches Emir."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Radila sam danas.",
-        "english": "I worked today. Radila matches Ana."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Pio sam kahvu.",
-        "english": "I drank coffee. He piece on piti."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Pila sam kahvu.",
-        "english": "I drank coffee. She piece on piti."
+        "bosnian": "Jučer sam radio na pijaci cijelo jutro prije ručka.",
+        "english": "Yesterday I worked at the market all morning before lunch."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Pila sam pivo.",
-        "english": "I drank beer. Amira takes -la."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Pivo je bilo ovdje.",
-        "english": "The beer was here. Leftover subject takes -lo."
+        "bosnian": "Ana je radila dugo i Emir je radio dugo jučer.",
+        "english": "Ana worked a long time and Emir worked a long time yesterday."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Išla sam kući.",
-        "english": "I went home. Ići past for she is išla."
+        "bosnian": "Poslije posla sam pila toplu kahvu s Amirom ovdje.",
+        "english": "After work I drank hot coffee with Amira here today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Išao sam na most.",
-        "english": "I went to the bridge. He form išao."
+        "bosnian": "Poslije posla sam pio hladnu vodu s Anom jučer.",
+        "english": "After work I drank cold water with Ana yesterday evening."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Emir je bio ovdje.",
-        "english": "Emir was here. Helper je with bio."
+        "bosnian": "Ja sam kuhala ručak za vas u svojoj kuhinji danas.",
+        "english": "I cooked lunch for you in my kitchen earlier today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti si govorila polako i svi smo razumjeli svaku riječ.",
+        "english": "You spoke slowly and we all understood every word clearly."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ana je bila ovdje.",
-        "english": "Ana was here. Helper je with bila."
+        "bosnian": "Ana i ja smo radili zajedno u prodavnici jučer.",
+        "english": "Ana and I worked together in the shop yesterday."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Amira i ja smo radile zajedno poslije ručka danas.",
+        "english": "Amira and I worked together after lunch today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Sinoć smo pili kahvu i pričali o sutrašnjem danu ovdje.",
+        "english": "Last night we drank coffee and talked about tomorrow here."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mrvica je spavala cijeli dan.",
+        "english": "Mrvica slept all day."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala ti Ana što si pričala polako s nama danas ovdje.",
+        "english": "Thank you Ana for speaking slowly with us here today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Danas smo naučili pričati o jučer bez engleskih riječi.",
+        "english": "Today we learned to talk about yesterday without English words."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know well.",
+    "lines": [
       {
-        "id": "t1",
-        "prompt": "Emir. I was in Sarajevo.",
-        "options": [
-          "Bio sam u Sarajevu.",
-          "Bila sam u Sarajevu.",
-          "Bilo sam u Sarajevu."
-        ],
-        "correctIndex": 0,
-        "explanation": "He piece bio plus sam."
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "id": "t2",
-        "prompt": "Ana. I was at the sea.",
-        "options": [
-          "Bio sam na moru.",
-          "Bila sam na moru.",
-          "Su bila na moru."
-        ],
-        "correctIndex": 1,
-        "explanation": "She piece bila plus sam."
+        "bosnian": "Ana želi kahvu ujutro.",
+        "english": "Ana wants coffee in the morning."
       },
       {
-        "id": "t3",
-        "prompt": "Ana. I worked today.",
-        "options": [
-          "Radio sam danas.",
-          "Radila sam danas.",
-          "Radilo sam danas."
-        ],
-        "correctIndex": 1,
-        "explanation": "Match Ana with -la."
+        "bosnian": "Amira kuha kahvu svaki dan.",
+        "english": "Amira cooks coffee every day."
       },
       {
-        "id": "t4",
-        "prompt": "Emir. I drank coffee.",
-        "options": [
-          "Pio sam kahvu.",
-          "Pila sam kahvu.",
-          "Piti sam kahvu."
-        ],
-        "correctIndex": 0,
-        "explanation": "He piece pio."
-      },
-      {
-        "id": "t5",
-        "prompt": "Amira. I drank beer.",
-        "options": [
-          "Pio sam pivo.",
-          "Pila sam pivo.",
-          "Pilo sam pivo."
-        ],
-        "correctIndex": 1,
-        "explanation": "She piece pila."
-      },
-      {
-        "id": "t6",
-        "prompt": "Ana was here. Which line?",
-        "options": [
-          "Ana je bio ovdje.",
-          "Ana je bila ovdje.",
-          "Ana sam bila ovdje."
-        ],
-        "correctIndex": 1,
-        "explanation": "Helper je with bila for ona."
-      },
-      {
-        "id": "t7",
-        "prompt": "Why does Ana say Pila sam kahvu with -la?",
-        "options": [
-          "Because coffee is she",
-          "Because Ana is she",
-          "Because past always needs -la"
-        ],
-        "correctIndex": 1,
-        "explanation": "The gendered piece matches who did it."
-      },
-      {
-        "id": "t8",
-        "prompt": "What is missing in Radio without a helper for I worked?",
-        "options": [
-          "Nothing",
-          "The helper sam",
-          "A leftover noun ending"
-        ],
-        "correctIndex": 1,
-        "explanation": "Everyday past wants sam, si, or je."
-      },
-      {
-        "id": "t9",
-        "prompt": "Emir went to the bridge. Which form?",
-        "options": [
-          "Išla sam na most.",
-          "Išao sam na most.",
-          "Idem sam na most."
-        ],
-        "correctIndex": 1,
-        "explanation": "Išao is the he past of ići."
-      },
-      {
-        "id": "t10",
-        "prompt": "Pivo je bilo ovdje. Why -lo?",
-        "options": [
-          "Because Emir drank it",
-          "Because leftover subjects take -lo",
-          "Because past never uses -o"
-        ],
-        "correctIndex": 1,
-        "explanation": "Pivo is leftover. The past piece follows the subject pile."
+        "bosnian": "Emir pije vodu poslije posla.",
+        "english": "Emir drinks water after work."
       }
     ]
   },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the helper to the person",
+      "prompt": "Match each little helper to the person it carries in a past sentence today.",
+      "items": [
+        {
+          "left": "Ja sam radio",
+          "right": "I worked (male speaker)"
+        },
+        {
+          "left": "Ja sam radila",
+          "right": "I worked (female speaker)"
+        },
+        {
+          "left": "Ti si radio",
+          "right": "you worked (male listener)"
+        },
+        {
+          "left": "Ti si radila",
+          "right": "you worked (female listener)"
+        },
+        {
+          "left": "On je radio",
+          "right": "he worked yesterday"
+        },
+        {
+          "left": "Ona je radila",
+          "right": "she worked yesterday"
+        },
+        {
+          "left": "Mi smo radili",
+          "right": "we worked together"
+        },
+        {
+          "left": "Oni su radili",
+          "right": "they worked together"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the subject to the ending",
+      "prompt": "Match each subject group to the past ending that belongs with it in speech.",
+      "items": [
+        {
+          "left": "Emir",
+          "right": "je radio jučer u prodavnici"
+        },
+        {
+          "left": "Ana",
+          "right": "je radila jučer u prodavnici"
+        },
+        {
+          "left": "Ono",
+          "right": "je radilo cijelo poslijepodne"
+        },
+        {
+          "left": "Ana i Amira",
+          "right": "su radile jučer zajedno"
+        },
+        {
+          "left": "Emir i Ana",
+          "right": "su radili jučer zajedno"
+        },
+        {
+          "left": "Ja kao žena",
+          "right": "sam radila jučer ujutro"
+        },
+        {
+          "left": "Ja kao muškarac",
+          "right": "sam radio jučer ujutro"
+        },
+        {
+          "left": "Vi kao žene",
+          "right": "ste radile jučer ujutro"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write Emir worked yesterday in the shop in Bosnian.",
+      "hint": "Male ending radio",
+      "answer": "Emir je radio jučer u prodavnici"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write Ana worked yesterday in the shop in Bosnian.",
+      "hint": "Female ending radila",
+      "answer": "Ana je radila jučer u prodavnici"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write I worked yesterday morning as a man.",
+      "hint": "Ja sam plus radio",
+      "answer": "Ja sam radio jučer ujutro"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write I worked yesterday morning as a woman.",
+      "hint": "Ja sam plus radila",
+      "answer": "Ja sam radila jučer ujutro"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write Ana drank coffee after work yesterday.",
+      "hint": "Pila carries Ana",
+      "answer": "Ana je pila kahvu poslije posla jučer"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write Emir drank coffee after work yesterday.",
+      "hint": "Pio carries Emir",
+      "answer": "Emir je pio kahvu poslije posla jučer"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write it worked all afternoon in Bosnian.",
+      "hint": "Leftover ending lo",
+      "answer": "Ono je radilo cijelo poslijepodne"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write Ana and Amira worked together yesterday.",
+      "hint": "Female group radile",
+      "answer": "Ana i Amira su radile jučer zajedno"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write Emir and Ana worked together yesterday.",
+      "hint": "Mixed group radili",
+      "answer": "Emir i Ana su radili jučer zajedno"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write Ana did not work yesterday afternoon.",
+      "hint": "Nije carries the not",
+      "answer": "Ana nije radila jučer poslijepodne"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write Emir did not drink coffee yesterday morning.",
+      "hint": "Nije plus pio",
+      "answer": "Emir nije pio kahvu jučer ujutro"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write Ana came to the café early this morning.",
+      "hint": "Došla carries Ana",
+      "answer": "Ana je došla u kafić rano jutros"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write Emir came home on foot yesterday.",
+      "hint": "Došao carries Emir",
+      "answer": "Emir je došao kući pješke jučer"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write Amira cooked lunch in her kitchen.",
+      "hint": "Kuhala carries Amira",
+      "answer": "Amira je kuhala ručak u svojoj kuhinji"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write we worked together last night after dinner.",
+      "hint": "Smo plus radili",
+      "answer": "Sinoć smo radili zajedno poslije večere"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write he went home on foot after work.",
+      "hint": "Išao carries the walk",
+      "answer": "Emir je išao kući pješke poslije posla"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write she went home on foot after work.",
+      "hint": "Išla carries Ana",
+      "answer": "Ana je išla kući pješke poslije posla"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write Amira cooks coffee every morning in the present.",
+      "hint": "Kuha never kuva here",
+      "answer": "Amira kuha kahvu svako jutro u kafiću"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "The helpers are forms of biti",
+      "imageId": "funfact-kravice-waterfalls-jpg",
+      "body": "The helpers sam si je smo ste and su are forms of the verb biti in Bosnian. That verb means to be and it helps many sentences stand upright every day. In past time it partners with the shaped doing word instead of standing alone here. Learners who hear biti inside the past pair remember the helper row much more easily now. The partnership explains why English was appears nowhere in these short pair sentences today.\n\nAna can therefore hear sam when she speaks about herself in yesterday stories. Emir hears sam too because the helper follows the person rather than the ending shape. Their doing words then split into radio for him and radila for her in speech. That division of labour makes the whole system feel smaller than it first looks here. Two small jobs are easier to carry than one long list of endings alone.",
+      "bodyBs": "Pomoćnici sam si je smo ste i su jesu oblici glagola biti u bosanskom. Taj glagol znači biti i pomaže mnogim rečenicama stajati uspravno svaki dan ovdje. U prošlom vremenu udružuje se s oblikovanim glagolom umjesto da stoji sam ovdje. Učenici koji čuju biti u prošlom paru lakše pamte red pomoćnika sada ovdje. Partnerstvo objašnjava zašto se englesko was nigdje ne pojavljuje u ovim kratkim rečenicama danas.\n\nAna zato čuje sam kada govori o sebi u jučerašnjim pričama danas ovdje. Emir također čuje sam jer pomoćnik slijedi osobu a ne oblik nastavka riječi. Njihovi glagoli zatim se dijele na radio za njega i radila za nju u govoru. Ta podjela posla čini cijeli sistem manjim nego što se prvi put čini ovdje. Dva mala posla lakše je nositi od jedne duge liste nastavaka samih."
+    },
+    {
+      "title": "La tells the listener Ana is near",
+      "imageId": "detail-set-za-kafu-01-jpg",
+      "body": "The ending la often tells a Bosnian listener that a female subject did the action yesterday. A listener hears radila and immediately pictures a woman or girl as the worker there. That picture arrives before any name because the ending itself carries the information needed. Ana therefore sounds present in a sentence even before her name is spoken aloud here. The sound supports memory because people can picture a person while they listen carefully.\n\nEmir answers with the shorter ending o in radio and pio during the same conversation. His sentences feel lighter because the male ending needs only one clear vowel sound there. Together the pair radio and radila give learners a reliable listening test every day. Hearing the difference trains the ear before the mouth has to produce it correctly. Practice therefore starts with listening in this chapter before speaking gets its turn.",
+      "bodyBs": "Nastavak la često govori bosanskom slušatelju da je ženski subjekat radio radnju jučer ovdje. Slušatelj čuje radila i odmah zamišlja ženu ili djevojku kao radnicu u priči tu. Ta slika stiže prije svakog imena jer sam nastavak nosi potrebnu informaciju ovdje danas. Ana zato zvuči nazočna u rečenici čak i prije nego se njeno ime izgovori ovdje. Zvuk podupire pamćenje jer ljudi mogu zamisliti osobu dok pažljivo slušaju govor ovdje.\n\nEmir odgovara kraćim nastavkom o u radio i pio tokom istog razgovora ovdje danas. Njegove rečenice djeluju lakše jer muški nastavak treba samo jedan jasan samoglasnik tu. Zajedno par radio i radila daje učenicima pouzdan test slušanja svaki dan ovdje. Čuti razliku trenira uho prije nego usta moraju tačno proizvesti taj zvuk govora. Vježba zato u ovom poglavlju počinje slušanjem prije nego govor dobije svoj red."
+    },
+    {
+      "title": "Yesterday words hold the story still",
+      "imageId": "hero-mostar-old-town-panorama-jpg",
+      "body": "Words for yesterday last night and this morning hold a story still for the listener. Jučer places the action one day before today without any extra helper changing shape. Sinoć places it in the dark part of that same day for the people listening. Jutros places it in the early hours that are still fresh in memory today here. Listeners can picture the time before they hear who performed the action there.\n\nThose time words also protect learners from adding English yesterday as a separate clause. Bosnian puts jučer beside the pair and keeps the sentence short and natural in speech. Ana je radila jučer sounds complete to a neighbour in a café or a shop. The same ending pattern returns with sinoć and jutros in the following practice set. Time changes the address while the pair keeps doing its steady work below it.",
+      "bodyBs": "Riječi za jučer sinoć i jutros drže priču mirnom za slušatelja u razgovoru ovdje danas. Jučer smješta radnju jedan dan prije današnjeg dana bez promjene oblika pomoćnika ovdje. Sinoć je smješta u tamni dio istog dana za ljude koji slušaju priču tu danas. Jutros je smješta u rane sate koji su još svježi u pamćenju danas ovdje u govoru. Slušatelji mogu zamisliti vrijeme prije nego čuju ko je izvršio radnju ondje u priči.\n\nTe vremenske riječi također štite učenike od dodavanja engleskog yesterday kao zasebne klauza. Bosanski stavlja jučer pored para i drži rečenicu kratkom i prirodnom u govoru ovdje. Ana je radila jučer zvuči potpuno komšiji u kafiću ili u prodavnici u gradu. Isti obrazac nastavka vraća se sa sinoć i jutros u sljedećem skupu vježbi ovdje. Vrijeme mijenja adresu dok par nastavlja svoj miran posao ispod nje stalno."
+    },
+    {
+      "title": "A table retelling feels like news",
+      "imageId": "conversation-sarajevo-49104815656-jpg",
+      "body": "A café table retelling often sounds like small news shared between neighbours after work today. One person asks about yesterday and the others answer with work food and travel details. Past forms let the teller move quickly from place to place without repeating the subject. Ana je radila and Emir je radio can alternate like two short headlines in speech. Listeners enjoy the rhythm because each ending signals a change of person at once.\n\nAmira can join the retelling with kuhala when lunch enters the story at the table. Her kitchen sentence brings a warm domestic detail into the public café conversation today. Mrvica then hears her name in a sleepy sentence and pretends not to care at all. The humour works because the people around her keep their grammar straight while laughing. Storytelling therefore rewards accuracy with warmth rather than with silence or correction alone.",
+      "bodyBs": "Prepričavanje za kafićkim stolom često zvuči kao male vijesti dijeljene među komšijama poslije posla danas. Jedna osoba pita o jučer a drugi odgovaraju detaljima o poslu hrani i putovanju ovdje. Prošli oblici govorniku dopuštaju brzo kretanje od mjesta do mjesta bez ponavljanja subjekta. Ana je radila i Emir je radio mogu se izmjenjivati kao dva kratka naslova u govoru. Slušatelji uživaju u ritmu jer svaki nastavak odmah signalizira promjenu osobe u priči.\n\nAmira se može pridružiti prepričavanju s kuhala kada ručak uđe u priču za stolom. Njena kuhinjska rečenica unosi topao domaći detalj u javni razgovor u kafiću. Mrvica zatim čuje svoje ime i pretvara se da joj nije stalo uopšte. Humor djeluje jer ljudi oko nje drže gramatiku ravnom dok se smiju zajedno. Pričanje nagrađuje tačnost toplinom a ne samo šutnjom ili ispravkom u govoru."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 10 quiz. Past time",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "Emir. Which past line also parks sam correctly after Ja?",
+        "question": "Which pair makes past time in Bosnian sentences",
         "options": [
-          "Ja sam bio u Sarajevu.",
-          "Sam bio u Sarajevu.",
-          "Bio Ja sam u Sarajevu.",
-          "Ja bio sam u Sarajevu."
+          "One word like worked alone",
+          "Helper plus shaped doing word",
+          "Was plus yesterday alone",
+          "Did plus a name"
         ],
-        "correctIndex": 0,
-        "explanation": "Bio sam and Ja sam bio both work. Sam stays in second place. Sam bio cannot open the line."
+        "correctIndex": 1,
+        "explanation": "Bosnian past time uses a helper with the shaped doing word together in the sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "Ana worked. Which piece?",
+        "question": "What does sam signal in Ja sam radio jučer",
         "options": [
-          "radio",
-          "radila",
-          "radilo",
-          "raditi with no helper"
+          "She worked yesterday",
+          "They worked yesterday",
+          "I worked yesterday",
+          "We worked yesterday"
         ],
-        "correctIndex": 1,
-        "explanation": "She speaker takes -la."
+        "correctIndex": 2,
+        "explanation": "Sam is the helper for I and the ending radio belongs to a male speaker here.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "Emir drank coffee. Which line?",
+        "question": "Choose the correct sentence for Ana worked yesterday",
         "options": [
-          "Pila sam kahvu.",
-          "Piti sam kahvu.",
-          "Pio sam kahvu.",
-          "Pio kahvu without sam."
+          "Ana je radio jučer u prodavnici",
+          "Ana je radila jučer u prodavnici",
+          "Ana sam radila jučer u prodavnici",
+          "Ana je radi jučer u prodavnici"
         ],
-        "correctIndex": 2,
-        "explanation": "He piece pio plus sam."
+        "correctIndex": 1,
+        "explanation": "Ana is female so the past ending is radila after the helper je in this sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "Why is Ana je bila ovdje right?",
+        "question": "Choose the correct sentence for Emir worked yesterday",
         "options": [
-          "Because bila marks coffee",
-          "Because past ignores gender",
-          "Because Sarajevo is leftover",
-          "Because je matches ona and bila matches Ana"
+          "Emir je radila jučer u prodavnici",
+          "Emir je radio jučer u prodavnici",
+          "Emir sam radio jučer u prodavnici",
+          "Emir su radio jučer u prodavnici"
         ],
-        "correctIndex": 3,
-        "explanation": "Helper je plus she piece bila."
+        "correctIndex": 1,
+        "explanation": "Emir is male so the past ending is radio after the helper je in this sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "The -la in Pila sam kahvu matches which who?",
+        "question": "What ending belongs with ono in past sentences",
         "options": [
-          "the woman who drank",
-          "kahvu",
-          "Sarajevo",
-          "the bridge"
+          "La as in radila",
+          "O as in radio",
+          "Lo as in radilo",
+          "Li as in radili"
         ],
-        "correctIndex": 0,
-        "explanation": "Gender on the past piece follows who did the action."
+        "correctIndex": 2,
+        "explanation": "Leftover ono takes the lo ending so ono je radilo is the clear model sentence here.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "What comes next?",
+        "question": "Which verb pitch does pije pair with in the past",
         "options": [
-          "Only genitive again",
-          "Clitic second place as the only topic",
-          "Future helper, commands, and can-must-want",
-          "Seven jobs on one chart"
+          "Piti gives pio and pila in past sentences",
+          "Piti gives pi and pila only",
+          "Pije itself stays past tense",
+          "Piti gives pije and radila"
+        ],
+        "correctIndex": 0,
+        "explanation": "The present pije belongs to piti and its past pair is pio for Emir and pila for Ana.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Choose Emir drank coffee after work yesterday",
+        "options": [
+          "Emir je pila kahvu poslije posla jučer",
+          "Emir je pio kahvu poslije posla jučer",
+          "Emir pije kahvu poslije posla jučer",
+          "Emir je pije kahvu poslije posla jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir is male so pio follows je and the sentence places yesterday after the coffee words.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Choose Ana drank coffee after work yesterday",
+        "options": [
+          "Ana je pio kahvu poslije posla jučer",
+          "Ana je pila kahvu poslije posla jučer",
+          "Ana pije kahvu poslije posla jučer",
+          "Ana je pitu kahvu poslije posla jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana is female so pila follows je and the sentence stays in finished past time here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does jučer mean when it opens a story sentence",
+        "options": [
+          "Tomorrow morning quite early",
+          "Last night after dark",
+          "Yesterday before today",
+          "This evening later"
         ],
         "correctIndex": 2,
-        "explanation": "Chapter 11 bundles the future helper, commands, and everyday modals."
+        "explanation": "Jučer places the action one day before today and it keeps the helper row unchanged.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "What does sinoć mean in a café story at noon",
+        "options": [
+          "This morning at dawn",
+          "Last night after dark",
+          "Tomorrow before dawn",
+          "Yesteryear long ago"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sinoć points to last night and it works with the same helper plus ending pair.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Which word means the past as a noun topic here",
+        "options": [
+          "Budućnost tomorrow talk",
+          "Prošlost yesterday talk",
+          "Danas today talk",
+          "Sutra tomorrow talk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prošlost names the past itself and this chapter uses it for yesterday sentences.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Amira cooks coffee now. Which present sentence is correct",
+        "options": [
+          "Amira kuva kahvu svako jutro",
+          "Amira kuha kahvu svako jutro",
+          "Amira kuhala kahvu svako jutro",
+          "Amira je kuha kahvu svako jutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu is present tense and kuha is the correct Bosnian verb form here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Choose Ana and Amira worked together yesterday",
+        "options": [
+          "Ana i Amira su radili jučer zajedno",
+          "Ana i Amira su radile jučer zajedno",
+          "Ana i Amira je radile jučer zajedno",
+          "Ana i Amira su radio jučer zajedno"
+        ],
+        "correctIndex": 1,
+        "explanation": "Two women take radile with su because the whole female group shares that ending.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Choose Emir and Ana worked together yesterday",
+        "options": [
+          "Emir i Ana su radile jučer zajedno",
+          "Emir i Ana su radili jučer zajedno",
+          "Emir i Ana je radili jučer zajedno",
+          "Emir i Ana smo radili jučer zajedno"
+        ],
+        "correctIndex": 1,
+        "explanation": "A mixed group takes radili with su and that ending covers Emir and Ana together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "What does Ana nije radila jučer mean in English",
+        "options": [
+          "Ana worked yesterday afternoon",
+          "Ana is working yesterday afternoon",
+          "Ana did not work yesterday afternoon",
+          "Ana will work yesterday afternoon"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nije carries the not part while radila keeps the female past ending for Ana here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Choose I did not work yesterday said by a woman",
+        "options": [
+          "Ja sam nisam radila jučer",
+          "Ja nisam radila jučer uopće",
+          "Ja nije radila jučer uopće",
+          "Ja nisam radio jučer uopće"
+        ],
+        "correctIndex": 1,
+        "explanation": "A female speaker says ja nisam radila with the female ending la in her past form.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Which helper belongs with mi in a past sentence",
+        "options": [
+          "Mi je radili jučer zajedno",
+          "Mi si radili jučer zajedno",
+          "Mi smo radili jučer zajedno",
+          "Mi sam radili jučer zajedno"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mi takes smo as its helper and radili carries the group ending after that helper.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Which helper belongs with vi addressing women yesterday",
+        "options": [
+          "Vi ste radile jučer ujutro",
+          "Vi smo radile jučer ujutro",
+          "Vi je radile jučer ujutro",
+          "Vi su radile jučer ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi takes ste and a female group addressed that way ends the verb in le here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Choose Ana came to the café early this morning",
+        "options": [
+          "Ana je došao u kafić rano jutros",
+          "Ana je došla u kafić rano jutros",
+          "Ana je doći u kafić rano jutros",
+          "Ana došla je u kafić rano jutros"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana is female so došla follows je and jutros places the arrival this morning here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "Choose Emir went home on foot after work",
+        "options": [
+          "Emir je išla kući pješke poslije posla",
+          "Emir je išao kući pješke poslije posla",
+          "Emir je ići kući pješke poslije posla",
+          "Emir išao je kući pješke poslije posla"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir is male so išao follows je and the sentence tells his finished walk home.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "What does Amira je kuhala ručak mean in English",
+        "options": [
+          "Amira cooks lunch every day",
+          "Amira cooked lunch in her kitchen",
+          "Amira is cooking lunch now",
+          "Amira will cook lunch tomorrow"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kuhala is the female past form of kuhati and je kuhala places lunch yesterday here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "In the dialogue who worked at the market yesterday morning",
+        "options": [
+          "Ana worked at the market yesterday",
+          "Emir worked at the market yesterday",
+          "Mrvica worked at the market yesterday",
+          "Amira worked at the market yesterday"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir says he worked at the market all morning yesterday before lunch with Ana.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "In the dialogue who drank coffee with Amira after work",
+        "options": [
+          "Emir drank coffee with Amira yesterday",
+          "Ana drank coffee with Amira yesterday",
+          "Mrvica drank coffee with Amira yesterday",
+          "Nobody drank coffee after work"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana says she drank hot coffee with Amira after work in their café exchange today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Why does a café listener follow yesterday stories easily",
+        "options": [
+          "Names always come first in Bosnian",
+          "Endings signal who acted very quickly",
+          "English words help every sentence",
+          "Coffee smell replaces grammar rules"
+        ],
+        "correctIndex": 1,
+        "explanation": "Listeners hear radio or radila and know at once whether Emir or Ana acted yesterday.",
+        "skill": "culture"
       }
     ]
   },
-  "next": {
-    "body": "You now can build Bio sam and Bila sam, and you know the -la follows Ana, not the coffee. Chapter 11 adds the future with ću, blunt versus polite commands, and the everyday row for can, must, and want. You still only own the past from today.",
-    "chapter": 11
-  },
+  "speakTargets": [
+    1,
+    2,
+    5
+  ],
   "imageSlots": {
-    "hero": "mostar",
-    "afterPattern": "kahva",
-    "afterNerd": "kuca"
+    "hero": "hero-mostar-old-town-panorama-jpg",
+    "afterPattern": "detail-set-za-kafu-01-jpg",
+    "afterNerd": "funfact-kravice-waterfalls-jpg"
   },
   "images": [
     {
-      "id": "mostar",
-      "alt": "Polygon painting of people walking through Mostar old town streets",
-      "localPath": "/images/book1/day-05-mostar-stroll.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Old_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOld_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "author": "Richard Mortel from Riyadh, Saudi Arabia",
-      "license": "CC BY 2.0",
-      "credit": "Mostar old town",
-      "grammarCaption": "A stroll through town is still Bio sam for Emir and Bila sam for Ana, because the past piece follows who walked."
-    },
-    {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Pio sam kahvu and Pila sam kahvu split on who drank, not on coffee switching piles."
-    },
-    {
-      "id": "kuca",
-      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "author": "Pudelek (Marcin Szala)",
+      "id": "hero-mostar-old-town-panorama-jpg",
+      "alt": "The Stari Most bridge in Mostar stands over the Neretva river beside a past tense sentence with radio and radila.",
+      "localPath": "/images/grammar/ch-10-hero-mostar-old-town-panorama-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mostar_Old_Town_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMostar_Old_Town_Panorama.jpg",
+      "author": "Ramirez HUN",
       "license": "CC BY-SA 3.0",
-      "credit": "Počitelj panorama",
-      "grammarCaption": "Išla sam kući keeps -la on Ana, while the house stays the same she-word from earlier chapters."
+      "credit": "Mostar Old Town Panorama.jpg",
+      "grammarCaption": "The Stari Most bridge in Mostar stands over the Neretva river beside a past tense sentence with radio and radila."
+    },
+    {
+      "id": "conversation-sarajevo-49104815656-jpg",
+      "alt": "Yellow cafe chairs stand on a Sarajevo terrace beside a conversation where Emir je radio and Ana je radila tell yesterday apart.",
+      "localPath": "/images/grammar/ch-10-conversation-sarajevo-49104815656-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sarajevo_%2849104815656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_%2849104815656%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Sarajevo (49104815656).jpg",
+      "grammarCaption": "Yellow cafe chairs stand on a Sarajevo terrace beside a conversation where Emir je radio and Ana je radila tell yesterday apart."
+    },
+    {
+      "id": "detail-set-za-kafu-01-jpg",
+      "alt": "A Bosnian coffee set with a dzezva and cup sits beside the pair Emir je pio and Ana je pila.",
+      "localPath": "/images/grammar/ch-10-detail-set-za-kafu-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Set_za_kafu_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASet_za_kafu_01.jpg",
+      "author": "Aleksandra Đuričić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Set za kafu 01.jpg",
+      "grammarCaption": "A Bosnian coffee set with a dzezva and cup sits beside the pair Emir je pio and Ana je pila."
+    },
+    {
+      "id": "funfact-kravice-waterfalls-jpg",
+      "alt": "The Kravice waterfalls widen the map beyond the cafe table where yesterday stories with la endings are retold.",
+      "localPath": "/images/grammar/ch-10-funfact-kravice-waterfalls-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kravice_Waterfalls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKravice_Waterfalls.jpg",
+      "author": "Jocelyn Erskine-Kellie",
+      "license": "CC BY-SA 4.0",
+      "credit": "Kravice Waterfalls.jpg",
+      "grammarCaption": "The Kravice waterfalls widen the map beyond the cafe table where yesterday stories with la endings are retold."
     }
   ],
   "imagesNeeded": false,
-  "imageBriefs": [
-    "G.10a-c refs are not in attributions yet. Reused Mostar stroll, coffee set, and Počitelj with original credits. A clear Emir-versus-Ana portrait pair would sharpen bio versus bila later."
-  ]
+  "imageBriefs": [],
+  "next": {
+    "body": "Tomorrow arrives in the next chapter with the future helper family and clear commands for kind requests. Chapter 11 will place ću before the infinitive and will separate want must need and can in daily speech. Keep radio and radila warm in your mouth because yesterday will visit tomorrow sentences soon.",
+    "chapter": 11
+  }
 }

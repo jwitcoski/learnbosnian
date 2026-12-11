@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Mold polish re-applied after concurrent Bosnian-editor overwrite. Full-sentence theme; no verb-machine voice; ću second-place only (no Ću-first); blunt/polite Radi/Radite and Pij/Pijte; café modals; aspect bleed trimmed from pattern; table One form / Sister form; Chapter 12 clitic tease kept light. Bosnian retained/checked: ću/ćeš/će/ćemo/ćete/će, Radi/Radite, Pij/Pijte, Idi/Idite, mogu/moram/trebam/hoću and polite sisters. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn three café tools that travel together. Future uses short ću, ćeš, će, ćemo, ćete, će plus an infinitive, as in Ti ćeš piti kahvu for you will drink coffee. Commands have a blunt form and a polite form, as in Radi versus Radite. Want, must, need, and can sit on htjeti, morati, trebati, and moći. English spreads these across will, please, and helper verbs. Bosnian keeps them short. This chapter is that bundle, and clitic second place waits for Chapter 12."
@@ -154,6 +154,54 @@
       "pronunciation": "RAH-dee-tee",
       "partOfSpeech": "verb",
       "example": "Radite, molim."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I will drink coffee",
+      "partOfSpeech": "phrase",
+      "example": "Ja ću piti kahvu."
+    },
+    {
+      "bosnian": "ćeš",
+      "english": "Will you come? Ćeš stays second",
+      "partOfSpeech": "phrase",
+      "example": "Doći ćeš?"
+    },
+    {
+      "bosnian": "sutra",
+      "english": "We will work tomorrow",
+      "partOfSpeech": "phrase",
+      "example": "Mi ćemo raditi sutra."
+    },
+    {
+      "bosnian": "Radi",
+      "english": "Work! Blunt command to one friend",
+      "partOfSpeech": "phrase",
+      "example": "Radi!"
+    },
+    {
+      "bosnian": "molim",
+      "english": "Work, please",
+      "partOfSpeech": "phrase",
+      "example": "Radite, molim."
+    },
+    {
+      "bosnian": "kući",
+      "english": "I must go home",
+      "partOfSpeech": "phrase",
+      "example": "Moram ići kući."
+    },
+    {
+      "bosnian": "pivo",
+      "english": "I need a beer",
+      "partOfSpeech": "phrase",
+      "example": "Trebam pivo."
+    },
+    {
+      "bosnian": "doći",
+      "english": "I can come",
+      "partOfSpeech": "phrase",
+      "example": "Mogu doći."
     }
   ],
   "speakTargets": [
@@ -355,7 +403,8 @@
           "Ću piti kahvu."
         ],
         "correctIndex": 0,
-        "explanation": "Add -te for polite or plural. Pij is blunt for one friend."
+        "explanation": "Add -te for polite or plural. Pij is blunt for one friend.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -367,7 +416,8 @@
           "Ću piti kahvu with ću first"
         ],
         "correctIndex": 1,
-        "explanation": "Helper ću sits in second place plus infinitive piti."
+        "explanation": "Helper ću sits in second place plus infinitive piti.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -379,7 +429,8 @@
           "Past versus present"
         ],
         "correctIndex": 2,
-        "explanation": "Commands add -te for polite or plural."
+        "explanation": "Commands add -te for polite or plural.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -391,7 +442,8 @@
           "I must"
         ],
         "correctIndex": 3,
-        "explanation": "Morati is duty. Trebati is need. Hoću is want."
+        "explanation": "Morati is duty. Trebati is need. Hoću is want.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -403,7 +455,8 @@
           "Come! blunt"
         ],
         "correctIndex": 0,
-        "explanation": "Moći is ability."
+        "explanation": "Moći is ability.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -415,7 +468,34 @@
           "Adjective matching only"
         ],
         "correctIndex": 2,
-        "explanation": "Chapter 12 is enklitike. Ja se zovem works. Se zovem does not."
+        "explanation": "Chapter 12 is enklitike. Ja se zovem works. Se zovem does not.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "I can come.",
+        "options": [
+          "Mogu doći.",
+          "Moram doći as can.",
+          "Ću mogu doći.",
+          "None of these"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moći for ability.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "Someone says will pijem kahvu. What is the fix?",
+        "options": [
+          "Keep the English will.",
+          "Use Ja ću piti kahvu.",
+          "Switch to past sam only.",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Future wants ću in second place plus infinitive.",
+        "skill": "grammar"
       }
     ]
   },
@@ -466,5 +546,294 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "G.11a-c refs are not in attributions yet. Reused Ferhadija walk, café coffee, and friends toast with original credits. A blunt-versus-polite gesture panel would sharpen Radi versus Radite later."
+  ],
+  "storyBeat": "Ana works through future, want, must, do it with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "Tomorrow uses ću, commands split blunt and polite, and moći, morati, trebati, and htjeti cover can, must, need, and want.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. Future is a short helper plus an infinitive. Ja ću piti, ti ćeš piti, on će piti, mi ćemo piti, vi ćete piti, oni će piti. The helper likes second place, so Ja ću piti kahvu and Piti ću kahvu both appear, and a naked Ću at the start of a sentence is wrong.",
+      "examples": [
+        {
+          "bosnian": "Ja ću piti kahvu.",
+          "english": "I will drink coffee."
+        },
+        {
+          "bosnian": "Doći ćeš?",
+          "english": "Will you come? Ćeš stays second."
+        },
+        {
+          "bosnian": "Mi ćemo raditi sutra.",
+          "english": "We will work tomorrow."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because will, please, can, must, and need feel like separate drawers. You will drink, drink please, you must drink, and you can drink each grab different helpers and tones. Bosnian reuses a tiny future helper, a command ending, and four everyday modal verbs.",
+      "examples": [
+        {
+          "bosnian": "Radi!",
+          "english": "Work! Blunt command to one friend."
+        },
+        {
+          "bosnian": "Radite, molim.",
+          "english": "Work, please."
+        },
+        {
+          "bosnian": "Pij kahvu.",
+          "english": "Drink coffee."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to treat ću as optional flavor on a present sentence, or to put ću first. Ja ću piti is future. Pijem is present.",
+      "examples": [
+        {
+          "bosnian": "Pijte kahvu.",
+          "english": "Drink coffee."
+        },
+        {
+          "bosnian": "Hoću kahvu.",
+          "english": "I want coffee."
+        },
+        {
+          "bosnian": "Moram ići kući.",
+          "english": "I must go home."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Future, want, must, do it",
+    "body": "Today you learn three café tools that travel together. Future uses short ću, ćeš, će, ćemo, ćete, će plus an infinitive, as in Ti ćeš piti kahvu for you will drink coffee. Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Wanting also rides on htjeti, so Hoću kahvu is a blunt cousin you will hear. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "setnja"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Ja ću piti kahvu.",
+        "english": "I will drink coffee."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Future, want, must, do it",
+      "body": "Today you learn three café tools that travel together. Future uses short ću, ćeš, će, ćemo, ćete, će plus an infinitive, as in Ti ćeš piti kahvu for you will drink coffee. Future is a short helper plus an infinitive. Ja ću piti, ti ćeš piti, on će piti, mi ćemo piti, vi ćete piti, oni će piti. The helper likes second place, so Ja ću piti kahvu and Piti ću kahvu both appear, and a naked Ću at the start of a sentence is wrong. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Wanting also rides on htjeti, so Hoću kahvu is a blunt cousin you will hear. The trap is to treat ću as optional flavor on a present sentence, or to put ću first. Ja ću piti is future. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Future, want, must, do it at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kafana",
+    "lines": [
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja ću piti kahvu.",
+        "english": "I will drink coffee. Future helper ću sits in second place plus the infinitive."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Doći ćeš?",
+        "english": "Will you come? Ćeš stays second. A naked ćeš at the front is wrong."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Mi ćemo raditi sutra.",
+        "english": "We will work tomorrow. Ćemo plus raditi, still not first."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Radi!",
+        "english": "Work! Blunt command to one friend."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Radite, molim.",
+        "english": "Work, please. Polite -te plus molim as a separate softener."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Pij kahvu.",
+        "english": "Drink coffee. Blunt command to one friend."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pijte kahvu.",
+        "english": "Drink coffee. Polite or plural command with -te."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hoću kahvu.",
+        "english": "I want coffee. Htjeti in the present, a blunt cousin of želim."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "Future I / you",
+          "right": "Ti ćeš piti."
+        },
+        {
+          "left": "Future, verb first",
+          "right": "Piti ćeš."
+        },
+        {
+          "left": "Command work",
+          "right": "Radite!"
+        },
+        {
+          "left": "Command drink",
+          "right": "Pijte!"
+        },
+        {
+          "left": "Can / must",
+          "right": "Možete. Morate."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Ja ću piti kahvu.",
+          "right": "I will drink coffee"
+        },
+        {
+          "left": "Doći ćeš?",
+          "right": "Will you come? Ćeš stays second"
+        },
+        {
+          "left": "Mi ćemo raditi sutra.",
+          "right": "We will work tomorrow"
+        },
+        {
+          "left": "Radi!",
+          "right": "Work! Blunt command to one friend"
+        },
+        {
+          "left": "Radite, molim.",
+          "right": "Work, please"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "I will drink coffee.",
+      "hint": "Future is ću in second place plus infinitive.",
+      "answer": "Ja ću piti kahvu."
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "Will you come?",
+      "hint": "Ćeš cannot open the sentence. Doći ćeš keeps it second.",
+      "answer": "Doći ćeš?"
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Blunt command. Work!",
+      "hint": "Short blunt form for one friend.",
+      "answer": "Radi!"
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Polite command. Work.",
+      "hint": "Add -te for polite or plural.",
+      "answer": "Radite!"
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "I must go home.",
+      "hint": "Morati carries duty. Trebati is need.",
+      "answer": "Moram ići kući."
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "I need coffee.",
+      "hint": "Trebati is need.",
+      "answer": "Trebam kahvu."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "I can come.",
+      "hint": "Moći for ability.",
+      "answer": "Mogu doći."
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "Someone says will pijem kahvu. What is the fix?",
+      "hint": "Future wants ću in second place plus infinitive.",
+      "answer": "Use Ja ću piti kahvu."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. It had its own future hacks and command forms, and later English rebuilt future with will and going to. You speak that rebuilt kit. Please stayed a separate soft word, the way molim still sits beside a command in Bosnian. Bosnian future helpers are worn-down bits of htjeti, the want verb, which is why ću smells like wanting while it marks time.",
+      "imageId": "toast"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because will, please, can, must, and need feel like separate drawers. You will drink, drink please, you must drink, and you can drink each grab different helpers and tones. Bosnian reuses a tiny future helper, a command ending, and four everyday modal verbs. Hoću overlaps with wanting."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

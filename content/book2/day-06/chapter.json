@@ -1,0 +1,1081 @@
+{
+  "day": 6,
+  "book": 2,
+  "title": "Greške i isprike",
+  "titleEn": "Mistakes and apologies",
+  "theme": "Saying sorry well after a travel mishap",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana apologizes for a broken cup and learns to fix the moment",
+  "section": 1,
+  "learningGoals": {
+    "vocabulary": [
+      "Name greška and šoljica when Ana breaks a cup and repairs the moment in a café",
+      "Use oprostite mi and žao mi je to apologise politely with a reason clause after što sam",
+      "Say nema problema and u redu je when kind friends accept a sincere café apology today"
+    ],
+    "grammar": [
+      "Ask šta se dogodilo and rebuild a mishap with pala, prolila, razbila, and kasnila in order",
+      "Match feminine mishap verbs razbila and zaboravila beside masculine zaboravio for Emir today",
+      "Close a repair with počistila, pomogao Ani počistiti, and ste oprostili for a mixed forgiving pair"
+    ],
+    "culture": [
+      "Hear oprostite open awkward doorways politely in Bosnian shops, cafés, and market aisles daily",
+      "Understand why žao mi je što sam persuades listeners more than a bare sorry ever could alone",
+      "See forgiveness spoken aloud as a café skill that protects a beginner dignity after mishaps"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "greška",
+      "english": "mistake",
+      "pronunciation": "GRESH-kah",
+      "partOfSpeech": "noun",
+      "example": "Ana je napravila grešku u kafiću danas ujutro."
+    },
+    {
+      "bosnian": "isprika",
+      "english": "apology",
+      "pronunciation": "EE-spree-kah",
+      "partOfSpeech": "noun",
+      "example": "Ana se ispričala Amiri danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "oprostite",
+      "english": "excuse me, forgive me, polite",
+      "pronunciation": "o-PROS-tee-teh",
+      "partOfSpeech": "verb",
+      "example": "Ana je rekla Oprostite mi prodavaču danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "žao mi je",
+      "english": "I am sorry, I regret it",
+      "pronunciation": "ZHAH-oh mee yeh",
+      "partOfSpeech": "phrase",
+      "example": "Žao mi je što sam razbila šoljicu danas ujutro."
+    },
+    {
+      "bosnian": "razbiti",
+      "english": "to break something",
+      "pronunciation": "RAZ-bee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je razbila šoljicu na stolu u kafiću danas."
+    },
+    {
+      "bosnian": "šoljica",
+      "english": "small cup",
+      "pronunciation": "SHOL-yee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Šoljica je pala sa stola u kafiću danas ujutro."
+    },
+    {
+      "bosnian": "proliti",
+      "english": "to spill a liquid",
+      "pronunciation": "PROH-lee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je prolila kahvu po stolu u kafiću danas."
+    },
+    {
+      "bosnian": "zaboraviti",
+      "english": "to forget something",
+      "pronunciation": "zah-boh-RAH-vee-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir je zaboravio kartu danas ujutro kod kuće."
+    },
+    {
+      "bosnian": "kasniti",
+      "english": "to be late",
+      "pronunciation": "KAS-nee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je kasnila na dogovor danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "počistiti",
+      "english": "to clean up a place",
+      "pronunciation": "poh-CHEE-stee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je počistila sto poslije razbijene šoljice danas."
+    },
+    {
+      "bosnian": "pomoći",
+      "english": "to help, perfective",
+      "pronunciation": "POH-moh-chee",
+      "partOfSpeech": "verb",
+      "example": "Emir je pomogao Ani počistiti sto poslije ručka danas."
+    },
+    {
+      "bosnian": "izgubiti",
+      "english": "to lose something",
+      "pronunciation": "EEZ-goo-bee-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir je izgubio kartu za autobus jučer ujutro rano."
+    },
+    {
+      "bosnian": "izvinite",
+      "english": "excuse me, sorry, polite",
+      "pronunciation": "eeZ-vee-nee-teh",
+      "partOfSpeech": "verb",
+      "example": "Emir je rekao izvinite prodavaču danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "nema problema",
+      "english": "no problem",
+      "pronunciation": "NEH-mah proh-BLEH-mah",
+      "partOfSpeech": "phrase",
+      "example": "Amira je rekla nema problema Ani danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "popraviti",
+      "english": "to fix, to repair",
+      "pronunciation": "poh-PRAH-vee-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir je popravio vrata kafića poslije ručka danas pažljivo."
+    },
+    {
+      "bosnian": "oprostiti",
+      "english": "to forgive someone",
+      "pronunciation": "o-PROS-tee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je molila prodavača da joj oprosti danas ujutro."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Oprostite mi and žao mi je",
+      "explanation": "Oprostite mi asks politely for forgiveness or attention, and žao mi je says that a mistake truly pains the speaker. Ana uses oprostite mi before prodavač, before Amira, and before any stranger she has troubled in public. Žao mi je što sam razbila šoljicu adds a reason clause with što sam and a past tense verb after it. The apology therefore names the mistake instead of hiding behind a single vague sorry at the table.\n\nOprostite stands in the polite plural form even when Ana speaks to one person in a small café doorway. Molim vas can follow oprostite mi when she wants the request to sound extra careful and warm. Izvinite travels beside oprostite in everyday Bosnian speech and carries the same polite doorway softness. A learner who owns those three phrases can enter any awkward moment without panic in Sarajevo.\n\nAna se ispričala Amiri shows the reflexive apology verb with se after the subject in second place. Amira answers nema problema Ani when she wants the mistake to disappear without any lingering blame afterwards. That three phrase exchange oprostite mi, žao mi je, and nema problema repairs most café mishaps. Say the apology first, name the finished mistake second, and accept the kind answer without arguing afterwards.",
+      "explanationBs": "Izraz oprostite mi pristojno traži oproštenje ili pažnju, a izraz žao mi je kaže da greška stvarno boli govornika. Ana koristi oprostite mi pred prodavačem, pred Amirom i pred bilo kojim strancem kojeg je uznemirila. Oblik žao mi je što sam razbila šoljicu dodaje razlog s veznikom što sam i glagolom u prošlom vremenu iza njega. Isprika zato imenuje grešku umjesto da se iza jednog nejasnog oprosti krije.\n\nOblik oprostite stoji u pristojnom množinskom obliku čak i kad Ana govori jednoj osobi na vratima malog kafića. Izraz molim vas može slijediti oprostite mi kad želi da zahtjev zvuči pažljivo i toplo prema ljudima. Oblik izvinite putuje uz oprostite u svakodnevnom bosanskom govoru i nosi istu pristojnu mekoću na vratima. Učenik koji posjeduje te tri fraze može bez panike ući u neugodan trenutak u Sarajevu.\n\nOblik ana se ispričala Amiri pokazuje refleksivni glagol isprike sa se iza subjekta na drugom mjestu rečenice. Amira odgovara oblikom nema problema Ani kad želi da greška nestane bez ikakvog zaostalog prijekora poslije toga. Ta razmjena tri fraze oprostite mi, žao mi je i nema problema popravlja većinu nezgoda u kafiću. Recite ispriku prvo, imenujte završenu grešku drugo i poslije bez rasprave prihvatite ljubazan odgovor.",
+      "examples": [
+        {
+          "bosnian": "Oprostite mi, molim vas, razbila sam šoljicu danas ovdje.",
+          "english": "Excuse me, please, I broke the small cup here today."
+        },
+        {
+          "bosnian": "Žao mi je što sam razbila šoljicu danas ujutro.",
+          "english": "I am sorry that I broke the small cup this morning."
+        },
+        {
+          "bosnian": "Žao mi je što sam kasnila na dogovor danas ujutro.",
+          "english": "I am sorry that I was late for the meeting this morning."
+        },
+        {
+          "bosnian": "Ana se ispričala Amiri danas ujutro u kafiću ovdje.",
+          "english": "Ana apologised to Amira today this morning in the café here."
+        },
+        {
+          "bosnian": "Amira je rekla nema problema Ani danas ujutro ovdje.",
+          "english": "Amira said no problem to Ana today this morning right here."
+        }
+      ]
+    },
+    {
+      "title": "Šta se dogodilo questions in the past",
+      "explanation": "Past tense questions about mishaps ask what happened, where it happened, and why the finished action went wrong. Šta se dogodilo asks what happened with dogodilo in the neuter form for a whole event. Gdje si razbila šoljicu asks a woman where her finished breaking took place somewhere in the café. Da li si prolila kahvu asks whether spilling happened with li right after da in the question shape.\n\nAna answers šoljica je pala sa stola na pod u kafiću danas when Amira asks what happened at her table. She adds prolila sam kahvu i razbila sam šoljicu when Emir asks about the spill and the cup together. Amira then hears zašto si kasnila na dogovor inside Ana own honest explanation at the table afterwards. Every question therefore receives a past tense answer with the same woman subject inside it.\n\nEmir je zaboravio kartu shows the masculine mishap verbs that belong beside Ana feminine forms in practice. A listener hears zaboravio for Emir and zaboravila for Ana inside matching forgetful morning sentences. Keep mishap questions short at first so the past verb endings stay clear for everybody in the café. What happened can therefore be rebuilt calmly instead of guessed loudly beside a broken cup.",
+      "explanationBs": "Pitanja o nezgodama u prošlom vremenu pitaju šta se dogodilo, gdje se dogodilo i zašto je završena radnja pošla po zlu. Pitanje šta se dogodilo pita šta se dogodilo s oblikom dogodilo u srednjem rodu za događaj. Pitanje gdje si razbila šoljicu pita ženu gdje se njeno završeno lomljenje dogodilo negdje u kafiću. Pitanje da li si prolila kahvu pita da li se prolijevanje dogodilo s li odmah iza da.\n\nAna odgovara oblikom šoljica je pala sa stola na pod u kafiću kad Amira pita šta se dogodilo za stolom. Ona dodaje oblik prolila sam kahvu i razbila sam šoljicu kad Emir pita o prolijevanju i šoljici zajedno. Amira zatim unutar Aninog poštenog objašnjenja čuje pitanje zašto si kasnila na dogovor. Svako pitanje zato dobija odgovor u prošlom vremenu s istim ženskim subjektom unutar njega.\n\nOblik emir je zaboravio kartu pokazuje muške glagole nezgoda koji u vježbi pripadaju uz Anine ženske oblike za sto. Slušalac unutar odgovarajućih rečenica o zaboravljanju čuje zaboravio za Emira i zaboravila za Anu. Držite pitanja o nezgodama kratkim isprva da završeci glagola budu jasni svima u kafiću toga jutra. Ono što se dogodilo zato se može mirno obnoviti umjesto pogađanja pored slomljene šoljice.",
+      "examples": [
+        {
+          "bosnian": "Šta se dogodilo na tvom stolu danas ujutro ovdje?",
+          "english": "What happened on your table today this morning right here?"
+        },
+        {
+          "bosnian": "Gdje si razbila šoljicu danas ujutro u kafiću ovdje?",
+          "english": "Where did you break the small cup today this morning in the café here?"
+        },
+        {
+          "bosnian": "Da li si prolila kahvu po stolu u kafiću danas ujutro?",
+          "english": "Did you spill coffee across the table in the café today this morning?"
+        },
+        {
+          "bosnian": "Šoljica je pala sa stola na pod u kafiću danas.",
+          "english": "The small cup fell from the table to the floor in the café today."
+        },
+        {
+          "bosnian": "Emir je zaboravio kartu danas ujutro kod kuće sam.",
+          "english": "Emir forgot the ticket today this morning at home alone himself."
+        }
+      ]
+    },
+    {
+      "title": "Cleaning and forgiving after a mishap",
+      "explanation": "Fixing the moment means cleaning, helping, and offering a fresh start instead of merely saying sorry once. Ana je počistila sto poslije razbijene šoljice shows the cleanup with počistila as the feminine cleaning verb in the sentence. Emir je pomogao Ani počistiti sto shows helping with Ani in the dative and počistiti as the infinitive after it. Amira then offers a new šoljica kahve and closes the mishap without blame for anybody at the table.\n\nNema problema and u redu je are the kind answers that Bosnian speakers give after a sincere café apology. Amira says nema problema Ani when she wants Ana to breathe again beside the cleaned table that morning. Ana says hvala vam što ste mi oprostili grešku when she thanks Amira and Emir together for forgiving her. Ste oprostili fits the mixed pair at the table because Emir stands inside that forgiving group today.\n\nPopraviti vrata kafića by Emir after lunch shows fixing a literal door instead of trying to fix a broken cup. Ana learns that some mistakes can only be cleaned, apologised for, and replaced with a fresh kahva for the guest. Mrvica watches the whole repair from her chair and pretends that broken cups were never part of her café duties today. A repaired moment therefore teaches more Bosnian than a perfect morning without any mishap at all.",
+      "explanationBs": "Popravljanje trenutka znači čišćenje, pomaganje i nuđenje svježeg početka umjesto samog jednokratnog izvinjenja za sto. Oblik ana je počistila sto poslije razbijene šoljice pokazuje čišćenje s glagolom počistila u ženskom obliku. Oblik emir je pomogao Ani počistiti sto pokazuje pomaganje s oblikom Ani u dativu i glagolom počistiti iza njega. Amira zatim nudi novu šoljicu kahve i nezgodu zatvara bez prijekora za stolom.\n\nIzrazi nema problema i u redu je ljubazni su odgovori koje bosanski govornici daju poslije isprike. Amira kaže nema problema Ani kad želi da Ana pored očišćenog stola ponovo diše mirno. Ana kaže hvala vam što ste mi oprostili grešku kad Amiri i Emiru zajedno zahvaljuje na oproštenju. Oblik ste oprostili odgovara mješovitom paru za stolom jer Emir danas stoji unutar te grupe koja oprašta.\n\nOblik popraviti vrata kafića od Emira poslije ručka pokazuje popravljanje doslovnih vrata umjesto pokušaja popravljanja slomljene šoljice. Ana uči da se neke greške mogu samo počistiti, ispričati i zamijeniti svježom kahvom za sto. Mrvica cijelo popravljanje gleda sa svoje stolice i pravi se da slomljene šoljice nikad nisu bile dio njenih dužnosti u kafiću. Popravljen trenutak zato uči više bosanskog od savršenog jutra bez ikakve nezgode za stolom u kafiću.",
+      "examples": [
+        {
+          "bosnian": "Ana je počistila sto poslije razbijene šoljice danas.",
+          "english": "Ana cleaned the table after the broken small cup today here."
+        },
+        {
+          "bosnian": "Emir je pomogao Ani počistiti sto poslije ručka danas.",
+          "english": "Emir helped Ana clean the table after lunch today right here."
+        },
+        {
+          "bosnian": "U redu je, Ana, evo ti nova šoljica kahve za sto.",
+          "english": "It is all right, Ana, here is a new small cup of coffee."
+        },
+        {
+          "bosnian": "Hvala vam što ste mi oprostili grešku danas ujutro ovdje.",
+          "english": "Thank you for forgiving me this mistake today this morning here."
+        },
+        {
+          "bosnian": "Emir je popravio vrata kafića poslije ručka danas pažljivo.",
+          "english": "Emir repaired the café door carefully after lunch today himself."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Saying sorry well in a café",
+    "body": "An apology in a Bosnian café lands best when it is quick, clear, and followed by practical help at the table. Ana breaks a šoljica on a busy morning and immediately says oprostite mi to everybody near the counter. Amira hears the apology, asks šta se dogodilo calmly, and listens before anybody reaches for a broom behind the counter. A sincere sorry therefore opens repair instead of shame in a Sarajevo café where mistakes happen daily. Neighbours at the next table soften quickly when they hear oprostite mi spoken before any excuse about the broken cup.\n\nŽao mi je što sam razbila šoljicu carries more honesty than a bare oprostite because it names the finished mistake. Bosnian listeners trust a speaker who explains the spill, the fall, and the late arrival without hiding anything. Ana therefore retells prolila sam kahvu and kasnila sam na dogovor before she thanks everybody for forgiving her. That honest retelling turns a broken cup into a small lesson in past tense courage at the table. A fresh kahva in a new šoljica therefore becomes more than a drink because it carries forgiveness in ceramic form today.\n\nAmira answers nema problema Ani and immediately offers a fresh šoljica kahve for the shaken guest at the table. Emir helps Ana počistiti sto without making the mishap larger than one cleaned table and one new drink. Mrvica watches the repair from her chair and treats broken crockery as normal café weather in Sarajevo. Ana leaves the café having learned that saying sorry well is a complete Bosnian speaking skill by itself. Beginners who learn repair phrases early therefore survive broken cups, spilled kahva, and late mornings with dignity intact afterwards.",
+    "bodyBs": "Isprika u bosanskom kafiću najbolje slijeće kad je brza, jasna i praćena praktičnom pomoći za stolom kafića. Ana na prometno jutro lomi šoljicu i odmah svima blizu šaltera kaže oprostite mi pristojno u razgovoru. Amira ispriku čuje, mirno pita šta se dogodilo i sluša prije nego iko posegne za metlom iza šaltera kafića. Iskrena isprika zato u sarajevskom kafiću gdje se greške događaju svakodnevno otvara popravljanje umjesto srama. Komšije za susjednim stolom mekšaju kad čuju oprostite mi prije isprika o slomljenoj šoljici.\n\nOblik žao mi je što sam razbila šoljicu nosi više poštenja od samog oprostite jer imenuje završenu grešku govornika. Bosanski slušaoci vjeruju govorniku koji prolijevanje, pad i kašnjenje objasni bez skrivanja ikakve činjenice u priči. Ana zato prije zahvale svima na oproštenju pripovijeda prolila sam kahvu i kasnila sam na dogovor danas ujutro. To pošteno pripovijedanje slomljenu šoljicu pretvara u malu lekciju hrabrosti u prošlom vremenu za stolom kafića. Svježa kahva u novoj šoljici zato je više od pića jer nosi oproštenje keramikom.\n\nAmira odgovara oblikom nema problema Ani i odmah potresenom gostu za stolom nudi svježu šoljicu kahve bez prijekora. Emir Ani pomaže počistiti sto bez pravljenja nezgode većom od jednog očišćenog stola i jednog novog pića. Mrvica popravljanje gleda sa svoje stolice i slomljeno posuđe tretira kao obično vrijeme kafića u Sarajevu danas. Ana kafić napušta naučivši da je dobro izvinjenje samo po sebi potpuna govorna vještina bosanskog jezika u razgovoru. Početnici koji fraze popravljanja uče rano prežive slomljene šoljice i kašnjenja s dostojanstvom danas.",
+    "imageId": "hero-sarajevo-ferhadija-2011-10-28-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Oprostite mi before sorry",
+      "body": "Say oprostite mi first when a finished mistake has already troubled people around a café table suddenly. Ana razbila sam šoljicu danas ujutro follows the polite opening with her own finished action named honestly. Žao mi je što sam razbila šoljicu adds the reason clause that sincere listeners trust in Bosnian speech. Molim vas softens the whole apology when Ana speaks to strangers beside a busy Sarajevo café counter. The sharp sound stops every spoon in the café while Ana already reaches for the polite words in her notebook memory.\n\nIzvinite travels beside oprostite mi in doorways, shops, and market stalls across Bosnia every single day. Ana se ispričala Amiri shows the fuller apology verb with se and Amiri in the dative after ispričala. Amira je rekla nema problema Ani closes the exchange with a kind answer that removes blame completely afterwards. Three short phrases therefore repair a broken cup better than a long defensive explanation at the table. A neighbour who hears oprostite first usually helps with a cloth instead of staring at the wet tabletop in silence.\n\nPractise the apology shape aloud with your own finished mistake from yesterday inside the što sam clause. Say oprostite mi, name what happened with sam plus a past verb, and stop before excuses weaken the sentence. Listen for nema problema from a kind friend and accept that answer without arguing about the mistake again. A clean apology spoken early therefore becomes a complete speaking skill in Bosnian café life today. Write your apology sentences in the notebook before the next crowded morning tests your mouth in a real café doorway.",
+      "bodyBs": "Recite izraz oprostite mi prvo kad je završena greška već iznenada uznemirila ljude oko stola kafića ujutro. Oblik razbila sam šoljicu danas ujutro prati pristojno otvaranje s Aninom sopstvenom završenom radnjom pošteno imenovanom. Oblik žao mi je što sam razbila šoljicu dodaje razlog koji iskreni slušaoci vjeruju u bosanskom govoru svakodnevno. Izraz molim vas ublažava cijelu ispriku kad Ana govori strancima pored prometnog šaltera kafića u Sarajevu. Oštar zvuk zaustavlja svaku kašiku dok Ana već poseže za pristojnim riječima iz sjećanja.\n\nOblik izvinite putuje uz oprostite mi na vratima, u prodavnicama i na štandovima pijace širom Bosne svaki dan. Oblik ana se ispričala Amiri pokazuje puniji glagol isprike sa se i oblikom Amiri u dativu iza glagola ispričala. Oblik amira je rekla nema problema Ani razmjenu zatvara ljubaznim odgovorom koji poslije uklanja prijekor. Tri kratke fraze zato slomljenu šoljicu popravljaju bolje od dugog odbrambenog objašnjenja za stolom kafića. Komšija koji prvo čuje oprostite obično pomaže krpom umjesto tišine.\n\nVježbajte oblik isprike naglas sa sopstvenom završenom greškom od jučer unutar rečenice sa što sam u govoru. Recite oprostite mi, imenujte šta se dogodilo sa sam i glagolom u prošlom vremenu i stanite prije isprika. Slušajte izraz nema problema od ljubaznog prijatelja i poslije bez rasprave prihvatite taj odgovor u razgovoru. Čista isprika izgovorena rano zato danas postaje potpuna govorna vještina u životu kafića u Bosni. Ispriku upišite u bilježnicu prije nego vas prometno jutro iskuša na vratima kafića sutra.",
+      "tips": [
+        "Say oprostite mi first, then name the finished mistake with što sam and a past tense verb.",
+        "Add molim vas beside oprostite mi when you speak carefully to strangers in a café.",
+        "Accept nema problema without arguing so the kind answer can truly close the moment."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. What happened at your table",
+      "body": "Ask šta se dogodilo when a café mishap needs rebuilding calmly before anybody cleans anything at the table. Amira asks that question with dogodilo in the neuter form because the whole broken cup event needs naming first. Ana answers šoljica je pala sa stola na pod u kafiću danas ujutro with pala for the falling cup. Emir follows da li si prolila kahvu po stolu with li asking whether spilling happened that morning. A broom behind the counter waits patiently while words rebuild the morning before hands touch any broken pieces today.\n\nAna answers ja sam prolila kahvu i razbila šoljicu danas when she owns both finished actions honestly together. She adds žao mi je što sam kasnila na dogovor when lateness belongs inside the same morning story afterwards. Amira hears three past verbs prolila, razbila, and kasnila from one woman telling the truth at the table. A calm question therefore invites a complete honest answer instead of a frightened short denial beside the shards. Honest answers sound braver than perfect grammar because courage is what a frightened beginner actually needs at the table.\n\nSwap the questioner and let Ana ask Emir šta se dogodilo sa tvojom kartom danas ujutro kod kuće. Emir answers ja sam zaboravio kartu danas ujutro kod kuće with zaboravio for his own masculine mistake. Listeners therefore hear dogodilo open the story and two different past endings close their answers today. A mishap question thus becomes a safe speaking tool for every learner in the café after lunch. A clean table and a fresh kahva afterwards prove that repair can sound kinder than the first frightened apology did.",
+      "bodyBs": "Pitajte šta se dogodilo kad nezgodu u kafiću treba mirno obnoviti prije nego iko išta čisti za stolom ujutro. Amira to pitanje postavlja s oblikom dogodilo u srednjem rodu jer cijeli događaj slomljene šoljice prvo treba imenovati. Ana odgovara oblikom šoljica je pala sa stola na pod u kafiću danas ujutro s glagolom pala za šoljicu koja pada. Emir nastavlja oblikom da li si prolila kahvu po stolu s li pitanjem da li se prolijevanje dogodilo toga jutra. Metla iza šaltera čeka dok riječi obnavljaju jutro.\n\nAna odgovara oblikom ja sam prolila kahvu i razbila šoljicu danas kad obje završene radnje zajedno pošteno priznaje. Ona dodaje oblik žao mi je što sam kasnila na dogovor kad kašnjenje poslije pripada istoj jutarnjoj priči za stolom. Amira od jedne žene koja za stolom govori istinu čuje tri glagola u prošlom vremenu prolila, razbila i kasnila. Mirno pitanje zato umjesto uplašenog kratkog poricanja pored krhotina poziva potpun i pošten odgovor u razgovoru. Pošteni odgovori zvuče hrabrije od savršene gramatike danas.\n\nZamijenite ispitivača i pustite Anu da pita Emira šta se dogodilo s tvojom kartom danas ujutro kod kuće. Emir odgovara oblikom ja sam zaboravio kartu danas ujutro kod kuće s glagolom zaboravio za sopstvenu mušku grešku toga jutra. Slušaoci zato čuju kako dogodilo otvara priču i kako danas dva različita završetka zatvaraju njihove odgovore. Pitanje o nezgodi zato postaje siguran govorni alat za svakog učenika u kafiću poslije ručka u razgovoru. Čist sto i svježa kahva poslije dokazuju ljubaznije popravljanje.",
+      "tips": [
+        "Ask Šta se dogodilo before anyone cleans so the whole café event gets named calmly first.",
+        "Answer with pala, prolila, razbila, or zaboravila so the past ending matches the real actor.",
+        "Swap questioner and answerer with a partner until dogodilo opens mishaps without fear."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana fixes the broken cup moment",
+      "body": "Ana breaks a šoljica beside a crowded café table and the whole room turns toward the small sharp sound instantly. She says oprostite mi molim vas before anybody else speaks because panic must not steal the first polite sentence. Amira asks šta se dogodilo calmly while Emir already reaches for a cloth beside the wet table edge. Mrvica watches from her chair with ancient café wisdom about broken crockery on busy mornings in Sarajevo. Coffee smell spreads through the room while Ana already speaks the polite opening without waiting for rescue from Emir.\n\nAna tells how šoljica je pala sa stola na pod and how kahva spilled across the wooden tabletop that morning. She adds žao mi je što sam kasnila na dogovor because lateness started the rushed morning inside her story. Emir answers ja sam pomogao Ani počistiti sto poslije while Amira brings a fresh šoljica kahve for the guest. Ana je počistila sto pažljivo herself and says hvala vam što ste mi oprostili grešku to both helpers afterwards. A fresh cup arriving without blame teaches Ana that forgiveness can be faster than fear in a kind café today.\n\nAmira says nema problema Ani and u redu je when the cleaned table shines again under the morning lamps. Emir popravio vrata kafića poslije ručka danas pažljivo because the loose latch helped cause the crowded rush. Ana closes her notebook with oprostite mi, žao mi je, and nema problema written cleanly for tomorrow morning practice. A broken cup therefore becomes a complete Bosnian apology lesson that nobody in the café will forget today. Tomorrow this same broken cup story will carry Ana through a market spill or a late bus without panic today.",
+      "bodyBs": "Ana pored prepunog stola kafića lomi šoljicu i cijela prostorija se odmah okreće prema malom oštrom zvuku loma. Ona kaže oprostite mi molim vas prije nego iko drugi progovori jer panika ne smije ukrasti prvu pristojnu rečenicu. Amira mirno pita šta se dogodilo dok Emir već poseže za krpom pored mokrog ruba stola u kafiću ujutro. Mrvica sa svoje stolice gleda s drevnom mudrošću kafića o slomljenom posuđu na prometnim jutrima u Sarajevu. Miris kahve širi se prostorijom dok Ana govori.\n\nAna priča kako je šoljica pala sa stola na pod i kako se kahva toga jutra prolila po drvenoj površini stola. Ona dodaje žao mi je što sam kasnila na dogovor jer je žurba toga jutra unutar njene priče počela kašnjenjem. Emir odgovara ja sam pomogao Ani počistiti sto poslije dok Amira potresenom gostu donosi svježu šoljicu kahve za sto. Ana je sama pažljivo počistila sto i poslije oboma pomagačima kaže hvala vam što ste mi oprostili grešku danas. Svježa šoljica bez prijekora znači brzo oproštenje danas.\n\nAmira kaže nema problema Ani i u redu je kad očišćeni sto ponovo sja ispod jutarnjih lampi kafića. Emir je popravio vrata kafića poslije ručka danas pažljivo jer je labav zasun pomogao izazvati prometnu žurbu toga jutra. Ana svoju bilježnicu zatvara s izrazima oprostite mi, žao mi je i nema problema čistopisanima za sutrašnju jutarnju vježbu. Slomljena šoljica zato postaje potpuna lekcija bosanske isprike koju danas niko u kafiću neće zaboraviti za stolom. Sutra priča nosi Anu kroz nezgodu bez panike.",
+      "tips": [
+        "Say oprostite mi before panic speaks so politeness owns the first sentence after a mishap.",
+        "Name pala, prolila, and kasnila honestly before you thank helpers for forgiving the mistake.",
+        "Clean the table, accept nema problema, and write the apology phrases for tomorrow practice."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Greške i isprike",
+    "setting": "Amira café on a busy morning after Ana breaks a šoljica beside a crowded table. Coffee has spilled across the wood, neighbours turn toward the sound, and Emir reaches for a cloth before anybody panics around the counter. Neighbours lean across nearby tables with kind concern while the broom waits quietly behind the counter for orders. Ana apologises politely, explains prolila razbila and kasnila honestly, cleans the table, and accepts a fresh šoljica kahve from Amira.",
+    "imageId": "conversation-sarajevo-sebilj-49132384216-jpg",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Oprostite mi, molim vas, razbila sam šoljicu danas ujutro ovdje.",
+        "english": "Excuse me, please, I broke the small cup today this morning here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Šta se dogodilo na tvom stolu danas ujutro ovdje?",
+        "english": "What happened on your table today this morning right here yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Šoljica je pala sa stola na pod u kafiću danas ujutro.",
+        "english": "The small cup fell from the table to the floor in the café today this morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da li si prolila kahvu po stolu u kafiću danas ujutro?",
+        "english": "Did you spill coffee across the table in the café today this morning yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam prolila kahvu po stolu i razbila šoljicu danas.",
+        "english": "I spilled coffee across the table and broke the small cup today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Žao mi je što sam kasnila na dogovor danas ujutro ovdje.",
+        "english": "I am sorry that I was late for our meeting today this morning here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Nema problema, Ana, počisti sto molim te pažljivo sada.",
+        "english": "No problem, Ana, please clean the table carefully right now yourself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam pomogao Ani počistiti sto poslije ručka danas.",
+        "english": "I helped Ana clean the table after lunch today right here myself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Oprostite mi što sam zaboravila kartu danas ujutro kod kuće.",
+        "english": "Forgive me that I forgot the ticket today this morning at home."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "U redu je, Ana, evo ti nova šoljica kahve za sto.",
+        "english": "It is all right, Ana, here is a new small cup of coffee for your table."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ti si počistila sto pažljivo poslije ručka danas ovdje.",
+        "english": "You cleaned the table carefully after lunch today right here yourself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam što ste mi oprostili ovu grešku danas ujutro.",
+        "english": "Thank you for forgiving me this mistake today this morning yourselves."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Svi pravimo greške u kafiću, Ana, važno je oprostiti.",
+        "english": "We all make mistakes in the café, Ana, it is important to forgive."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the mishap verb form",
+      "prompt": "Match each past mishap form to the person it describes in the café story.",
+      "items": [
+        {
+          "left": "razbila",
+          "right": "she broke, feminine singular"
+        },
+        {
+          "left": "prolila",
+          "right": "she spilled, feminine singular"
+        },
+        {
+          "left": "kasnila",
+          "right": "she was late, feminine singular"
+        },
+        {
+          "left": "zaboravila",
+          "right": "she forgot, feminine singular"
+        },
+        {
+          "left": "zaboravio",
+          "right": "he forgot, masculine singular"
+        },
+        {
+          "left": "počistila",
+          "right": "she cleaned, feminine singular"
+        },
+        {
+          "left": "pomogao",
+          "right": "he helped, masculine singular"
+        },
+        {
+          "left": "pala",
+          "right": "she fell, feminine singular for the cup"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the apology phrase",
+      "prompt": "Match each apology or repair phrase to the job it does after a mishap.",
+      "items": [
+        {
+          "left": "oprostite mi",
+          "right": "asks politely for forgiveness"
+        },
+        {
+          "left": "žao mi je",
+          "right": "says I regret it honestly"
+        },
+        {
+          "left": "izvinite",
+          "right": "softens an awkward doorway moment"
+        },
+        {
+          "left": "nema problema",
+          "right": "removes blame kindly afterwards"
+        },
+        {
+          "left": "u redu je",
+          "right": "says it is all right now"
+        },
+        {
+          "left": "hvala vam",
+          "right": "thanks helpers for forgiving you"
+        },
+        {
+          "left": "šta se dogodilo",
+          "right": "asks what happened calmly first"
+        },
+        {
+          "left": "molim vas",
+          "right": "softens a polite request warmly"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write mistake in Bosnian for grešku in a sentence.",
+      "hint": "Ana made a mistake today",
+      "answer": "greška"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write apology in Bosnian for isprika in a sentence.",
+      "hint": "Ana apologised to Amira today",
+      "answer": "isprika"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write excuse me polite in Bosnian for oprostite mi.",
+      "hint": "Polite opening before sorry",
+      "answer": "oprostite"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write I am sorry in Bosnian for žao mi je.",
+      "hint": "With što sam razbila clause",
+      "answer": "žao mi je"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write to break in Bosnian as the verb before past forms.",
+      "hint": "Infinitive razbiti for breaking",
+      "answer": "razbiti"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write small cup in Bosnian for šoljicu in a sentence.",
+      "hint": "Accusative šoljicu after razbila",
+      "answer": "šoljica"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write to spill in Bosnian as the verb before past forms.",
+      "hint": "Infinitive proliti for spilling",
+      "answer": "proliti"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write to forget in Bosnian as the verb before past forms.",
+      "hint": "Infinitive zaboraviti for forgetting",
+      "answer": "zaboraviti"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write broke for a woman in Ana je ___ šoljicu danas.",
+      "hint": "Feminine form razbila",
+      "answer": "razbila"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write spilled for a woman in Ana je ___ kahvu danas.",
+      "hint": "Feminine form prolila",
+      "answer": "prolila"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write was late for a woman in Ana je ___ na dogovor danas.",
+      "hint": "Feminine form kasnila",
+      "answer": "kasnila"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write forgot for a man in Emir je ___ kartu danas ujutro.",
+      "hint": "Masculine form zaboravio",
+      "answer": "zaboravio"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write cleaned for a woman in Ana je ___ sto poslije ručka.",
+      "hint": "Feminine form počistila",
+      "answer": "počistila"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write helped for a man in Emir je ___ Ani počistiti sto.",
+      "hint": "Masculine form pomogao",
+      "answer": "pomogao"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write no problem in Bosnian for nema problema.",
+      "hint": "Amira kind answer to Ana",
+      "answer": "nema problema"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write I broke the small cup today in Bosnian.",
+      "hint": "Razbila sam šoljicu plus danas",
+      "answer": "Razbila sam šoljicu danas."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I am sorry that I was late this morning in Bosnian.",
+      "hint": "Žao mi je što sam kasnila plus danas ujutro",
+      "answer": "Žao mi je što sam kasnila danas ujutro."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write what happened on your table today in Bosnian.",
+      "hint": "Šta se dogodilo plus na tvom stolu",
+      "answer": "Šta se dogodilo na tvom stolu danas?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Oprostite opens awkward doorways politely",
+      "body": "Oprostite opens awkward doorways in Bosnian shops and cafés because the polite plural form sounds careful and respectful. Ana uses oprostite mi beside a crowded counter before she even explains which cup she broke that morning. Strangers hear that soft opening and listen longer than they would to a rushed excuse shouted across the room. A learner who owns oprostite therefore owns the first ten seconds of almost any Bosnian repair conversation.\n\nThe same word also asks for attention without pushing past somebody in a narrow market aisle or café doorway. Ana can say oprostite mi prodavaču when she needs the seller ear for one honest sentence at the stall. Sellers answer that polite opening with patience because the speaker has respected their time from the first word. Amira teaches that doorway softness before any broken cup appears in a Sarajevo café lesson at all.",
+      "bodyBs": "Oblik oprostite otvara neugodne trenutke na vratima bosanskih prodavnica i kafića jer pristojni množinski oblik zvuči pažljivo i poštovano. Ana oblik oprostite mi koristi pored prepunog šaltera prije nego uopće objasni koju je šoljicu toga jutra slomila na stolu. Stranci to meko otvaranje čuju i slušaju duže nego što bi slušali žurnu ispriku doviknutu preko prostorije kafića. Učenik koji posjeduje oblik oprostite zato posjeduje prvih deset sekundi gotovo svakog bosanskog razgovora popravljanja.\n\nIsta riječ također traži pažnju bez guranja pored nekoga u uskom hodniku pijace ili na vratima kafića. Ana može reći oprostite mi prodavaču kad za jednu poštenu rečenicu na štandu treba uho prodavača pijace. Prodavači tom pristojnom otvaranju odgovaraju strpljenjem jer je govornik od prve riječi poštovao njihovo vrijeme na pijaci. Amira tu mekoću na vratima uči prije nego se u sarajevskoj lekciji kafića uopće pojavi slomljena šoljica.",
+      "imageId": "funfact-sarajevo-ferhadija-2011-10-28-10-jpg"
+    },
+    {
+      "title": "Žao mi je names the mistake honestly",
+      "body": "Žao mi je carries more weight than a bare sorry because što sam clauses name the exact finished mistake afterwards. Ana says žao mi je što sam razbila šoljicu and everybody immediately knows which cup and which morning she means. She can therefore add prolila sam kahvu and kasnila sam na dogovor without hiding inside one vague apology. Listeners trust that honesty because the speaker has repaired the story before asking anybody for forgiveness.\n\nBosnian speakers use the same honest shape for spilled drinks, late arrivals, and forgotten tickets in cafés and shops. Emir therefore says žao mi je što sam zaboravio kartu when his own morning mistake needs naming at the table. The feminine zaboravila for Ana and masculine zaboravio for Emir teach gender inside real apologies today. Amira hears both forms and forgives both speakers without keeping score of who broke what first that morning.",
+      "bodyBs": "Izraz žao mi je nosi više težine od oprosti jer rečenice sa što sam poslije imenuju tačnu grešku govornika. Ana kaže žao mi je što sam razbila šoljicu i svi odmah znaju koju šoljicu i koje jutro misli. Ona zato može dodati prolila sam kahvu i kasnila sam na dogovor bez skrivanja unutar jedne nejasne isprike za sto. Slušaoci tom poštenju vjeruju jer je govornik priču popravio prije nego ikoga zamoli za oproštenje.\n\nBosanski govornici isti pošteni oblik koriste za prolivena pića, kasne dolaske i zaboravljene karte u kafićima. Emir zato kaže žao mi je što sam zaboravio kartu kad za stolom treba imenovati sopstvenu jutarnju grešku. Ženski oblik zaboravila za Anu i muški zaboravio za Emira unutar isprika uče rod u govoru. Amira čuje oba oblika i oboma govornicima oprašta bez brojanja ko je prvi šta slomio."
+    },
+    {
+      "title": "Nema problema closes a café mishap kindly",
+      "body": "Nema problema closes a café mishap kindly because Amira removes blame before Ana can apologise a second time afterwards. That short answer tells the shaken guest that one cleaned table and one fresh kahva are enough repair for this morning. Emir therefore helps počistiti sto quietly instead of turning a broken šoljica into a room full of commentary today. A kind closing phrase thus protects a beginner dignity while the practical cleaning happens around her.\n\nBosnian friends use the same answer for spilled coffee, late arrivals, and forgotten tickets during busy mornings together. Ana hears nema problema Ani from Amira and understands that forgiveness here is a spoken action rather than silent grudging. She therefore thanks both helpers with hvala vam što ste mi oprostili grešku before writing the phrases down. Amira smiles because forgiveness spoken aloud teaches faster than forgiveness merely felt inside one Sarajevo café.",
+      "bodyBs": "Izraz nema problema ljubazno zatvara nezgodu jer Amira prijekor uklanja prije nego se Ana drugi put ispriča. Taj kratak odgovor potresenom gostu govori da su jedan očišćeni sto i jedna svježa kahva dovoljno popravljanje za jutro. Emir zato tiho pomaže počistiti sto umjesto da slomljenu šoljicu danas pretvori u prostoriju punu komentara za stolom. Ljubazna završna fraza zato početnicino dostojanstvo štiti dok praktično čišćenje oko nje u kafiću napreduje.\n\nBosanski prijatelji isti odgovor koriste za prolivenu kahvu, kasne dolaske i zaboravljene karte tokom zajedničkih prometnih jutara. Ana od Amire čuje nema problema Ani i razumije da je oproštenje ovdje govorna radnja radije nego tiho zamjeranje. Ona zato oboma pomagačima zahvaljuje izrazom hvala vam što ste mi oprostili grešku prije nego fraze zapiše u bilježnicu. Amira se smiješi jer izgovoreno oproštenje uči brže od oproštenja samo osjećanog u kafiću."
+    },
+    {
+      "title": "Broken cups teach complete Bosnian",
+      "body": "A broken cup teaches complete Bosnian because one mishap needs apology, explanation, cleaning, helping, and forgiving together. Ana razbila šoljicu, prolila kahvu, and kasnila na dogovor inside one honest morning story at the café table. Amira asks šta se dogodilo, Emir helps počistiti sto, and both friends forgive her before the fresh kahva arrives. A learner therefore practises five living skills inside one small accident without opening a separate workbook page.\n\nTeachers love such mishaps because embarrassed beginners remember emotional sentences longer than calm example sentences afterwards. Ana will therefore remember oprostite mi and žao mi je long after a perfect café morning has faded from memory. Mrvica also remembers every broken cup because the whole room turns toward the sound with immediate interest today. Sarajevo cafés thus become forgiving classrooms where mistakes speak Bosnian more vividly than success ever could.",
+      "bodyBs": "Slomljena šoljica uči potpun bosanski jer jednoj nezgodi zajedno trebaju isprika, objašnjenje, čišćenje, pomaganje i oproštenje. Ana je razbila šoljicu, prolila kahvu i kasnila na dogovor unutar jedne poštene jutarnje priče za stolom kafića toga dana. Amira pita šta se dogodilo, Emir pomaže počistiti sto i oba prijatelja joj opraštaju prije nego svježa kahva stigne. Učenik zato unutar jedne male nezgode vježba pet živih vještina bez otvaranja vježbenice.\n\nUčitelji takve nezgode vole jer posramljeni početnici emocionalne rečenice pamte duže nego mirne primjerene rečenice poslije toga. Ana će zato oblike oprostite mi i žao mi je pamtiti nakon što jutro izblijedi. Mrvica također pamti svaku slomljenu šoljicu jer se cijela prostorija danas odmah okreće prema zvuku s neposrednim zanimanjem. Sarajevski kafići zato postaju opraštajuće učionice gdje greške bosanski govore življe nego što bi uspjeh ikad mogao za sto."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 6"
+    },
+    {
+      "label": "Next. Lesson 7. Ponavljanje",
+      "url": "/learn",
+      "note": "Review comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 6 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does greška mean when Ana makes a morning mistake in the café?",
+        "options": [
+          "A perfect sentence",
+          "A mistake or error",
+          "A fresh kahva",
+          "A kind answer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Greška means a mistake and ana je napravila grešku u kafiću danas ujutro names her finished morning error. She then repairs that greška with oprostite mi and practical cleaning at the table afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "What does oprostite mi do when Ana breaks a cup in a crowded café?",
+        "options": [
+          "It asks politely for forgiveness",
+          "It names the broken price",
+          "It closes the café door",
+          "It orders fresh kahva"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oprostite mi asks politely for forgiveness and ana je rekla oprostite mi prodavaču opens the repair. Molim vas can follow it when Ana wants the apology to sound extra careful today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Which sentence correctly says that Ana broke the small cup this morning?",
+        "options": [
+          "Ana je razbio šoljicu danas ujutro",
+          "Ana je razbila šoljicu danas ujutro",
+          "Ana sam razbila šoljicu danas ujutro",
+          "Ana si razbila šoljicu danas ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je razbila šoljicu danas ujutro matches a feminine subject with je and razbila in the sentence. Šoljicu stays accusative because Ana broke the small cup itself that morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does žao mi je add when Ana explains her broken cup honestly?",
+        "options": [
+          "It hides the mistake",
+          "It names regret with a reason",
+          "It orders a fresh ticket",
+          "It closes the notebook"
+        ],
+        "correctIndex": 1,
+        "explanation": "Žao mi je što sam razbila šoljicu danas ujutro names regret and gives the finished reason after što sam. Listeners trust that honesty more than a bare sorry beside the broken cup.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly says that Ana spilled coffee across the table today?",
+        "options": [
+          "Ana je prolila kahvu po stolu danas",
+          "Ana je prolilo kahvu po stolu danas",
+          "Ana je prolili kahvu po stolu danas",
+          "Ana sam prolila kahvu po stolu danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana je prolila kahvu po stolu u kafiću danas matches a feminine spiller with prolila and kahvu accusative. Po stolu carries the locative because the coffee spread across that table surface.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "How do you ask what happened on a table after a café mishap?",
+        "options": [
+          "Šta se dogodilo na tvom stolu",
+          "Šta se dogodila na tvom stolu",
+          "Šta sam se dogodilo na tvom stolu",
+          "Šta je se dogodilo na tvom stolu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šta se dogodilo na tvom stolu danas ujutro ovdje asks what happened with dogodilo in the neuter event form. Amira uses that calm question before anybody cleans the broken glass shards afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q7",
+        "question": "Why does dogodilo take the neuter form in šta se dogodilo?",
+        "options": [
+          "Because the cup is feminine",
+          "Because the whole event is subject",
+          "Because Ana is a woman",
+          "Because Emir is a man"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dogodilo takes the neuter form because the whole event itself is the subject of what happened that morning. Ana then answers with her own feminine verbs pala, prolila, and razbila in the retelling.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence correctly says that the small cup fell to the floor today?",
+        "options": [
+          "Šoljica je pala sa stola na pod danas",
+          "Šoljica je palo sa stola na pod danas",
+          "Šoljica je pali sa stola na pod danas",
+          "Šoljica sam pala sa stola na pod danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šoljica je pala sa stola na pod u kafiću danas matches a feminine cup with pala in the sentence. Sa stola carries the genitive because the cup fell from that table edge.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does isprika mean in Ana apologising to Amira in the café?",
+        "options": [
+          "A broken cup price",
+          "An apology to someone",
+          "A fresh kahva order",
+          "A late arrival excuse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Isprika means an apology and ana se ispričala Amiri danas ujutro u kafiću shows Ana apologising with se. Amiri stands in the dative because the apology travels toward Amira herself.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly says that Emir forgot the ticket at home this morning?",
+        "options": [
+          "Emir je zaboravila kartu kod kuće danas",
+          "Emir je zaboravio kartu kod kuće danas",
+          "Emir je zaboravili kartu kod kuće danas",
+          "Emir sam zaboravio kartu kod kuće danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je zaboravio kartu danas ujutro kod kuće matches a masculine forgetter with zaboravio in the sentence. Ana uses zaboravila when she owns the same ticket mistake in her apology.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What does kasniti mean in Ana late arrival to the café meeting?",
+        "options": [
+          "To break a cup",
+          "To be late somewhere",
+          "To spill kahva",
+          "To clean a table"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kasniti means to be late and ana je kasnila na dogovor danas ujutro u kafiću shows her finished late arrival. Žao mi je što sam kasnila carries honest regret for that late arrival at the table afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Which sentence correctly says that Ana was late for the meeting this morning?",
+        "options": [
+          "Ana je kasnio na dogovor danas ujutro",
+          "Ana je kasnila na dogovor danas ujutro",
+          "Ana je kasnili na dogovor danas ujutro",
+          "Ana sam kasnila na dogovor danas ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je kasnila na dogovor danas ujutro ovdje matches a feminine latecomer with kasnila in the sentence. Žao mi je što sam kasnila adds honest regret to that finished late arrival today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "How does Amira answer after Ana sincere café apology in the dialogue?",
+        "options": [
+          "She adds blame loudly",
+          "She says nema problema kindly",
+          "She hides the broom",
+          "She breaks another cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nema problema Ani danas ujutro u kafiću removes blame kindly after Ana apology and honest explanation. Amira then brings a fresh šoljica kahve for the table without keeping score afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Which sentence correctly says that Ana cleaned the table after the broken cup?",
+        "options": [
+          "Ana je počistila sto poslije razbijene šoljice danas",
+          "Ana je počistio sto poslije razbijene šoljice danas",
+          "Ana je počistili sto poslije razbijene šoljice danas",
+          "Ana sam počistila sto poslije razbijene šoljice danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana je počistila sto poslije razbijene šoljice danas matches a feminine cleaner with počistila in the sentence. Poslije razbijene šoljice carries the genitive because cleaning followed that broken cup.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "What does pomoći add when Emir helps Ana clean the table after lunch?",
+        "options": [
+          "It breaks the table",
+          "It helps Ana with cleaning",
+          "It spills fresh kahva",
+          "It hides the ticket"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je pomogao Ani počistiti sto poslije ručka danas shows helping with Ani in the dative after pomogao. Počistiti follows as the infinitive action that Emir helped Ana perform together today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Which sentence correctly thanks both friends for forgiving this morning mistake?",
+        "options": [
+          "Hvala vam što ste mi oprostili grešku danas",
+          "Hvala vam što ste mi oprostila grešku danas",
+          "Hvala vam što sam mi oprostili grešku danas",
+          "Hvala vam što je mi oprostili grešku danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hvala vam što ste mi oprostili ovu grešku danas ujutro fits Amira and Emir together with ste and oprostili. A mixed forgiving pair takes oprostili because Emir stands inside that group today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "What does šoljica mean in the broken cup café scene of this lesson?",
+        "options": [
+          "A large tray",
+          "A small cup",
+          "A table cloth",
+          "A café door"
+        ],
+        "correctIndex": 1,
+        "explanation": "Šoljica means a small cup and šoljica je pala sa stola na pod danas ujutro tells its finished fall. Ana razbila šoljicu in the same morning story before Amira brings a fresh one.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q18",
+        "question": "How do you ask whether Ana spilled coffee across the café table?",
+        "options": [
+          "Da li si prolila kahvu po stolu",
+          "Da li si prolilo kahvu po stolu",
+          "Da li sam prolila kahvu po stolu",
+          "Da li je prolila kahvu po stolu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da li si prolila kahvu po stolu u kafiću danas ujutro asks a woman about spilling with li after da. Emir uses that question before Ana owns both the spill and the broken cup together.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does izgubiti mean in Emir losing his bus ticket yesterday morning?",
+        "options": [
+          "To forget a ticket",
+          "To lose a thing",
+          "To break a cup",
+          "To be late"
+        ],
+        "correctIndex": 1,
+        "explanation": "Izgubiti means to lose a thing and emir je izgubio kartu za autobus jučer ujutro rano shows his ticket loss. Zaboraviti kartu is forgetting at home, while izgubiti kartu stresses losing the ticket itself.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q20",
+        "question": "Which sentence correctly shows Emir repairing the café door after lunch?",
+        "options": [
+          "Emir je popravila vrata kafića poslije ručka",
+          "Emir je popravio vrata kafića poslije ručka",
+          "Emir je popravili vrata kafića poslije ručka",
+          "Emir sam popravio vrata kafića poslije ručka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je popravio vrata kafića poslije ručka danas pažljivo matches a masculine repairer with popravio. Fixing a door replaces trying to fix the already broken šoljica on the table that day.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Why does Ana say oprostite mi before panic speaks in the story scene?",
+        "options": [
+          "To hide the broken cup",
+          "To own politeness first",
+          "To order fresh kahva",
+          "To blame Emir loudly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana says oprostite mi molim vas before anybody else speaks because politeness must own the first sentence. That opening lets Amira ask what happened calmly instead of shouting beside the broken cup.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "What does izvinite share with oprostite in everyday Bosnian doorway speech?",
+        "options": [
+          "Same polite softness",
+          "Same ticket price",
+          "Same broken cup",
+          "Same table cleaning"
+        ],
+        "correctIndex": 0,
+        "explanation": "Izvinite travels beside oprostite mi in doorways, shops, and market stalls across Bosnia every day. Emir je rekao izvinite prodavaču danas ujutro u kafiću shows that polite softness in practice.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which answer correctly closes the mishap with a kind response to Ana?",
+        "options": [
+          "U redu je, Ana, evo ti nova šoljica",
+          "U redu sam, Ana, evo ti nova šoljica",
+          "U redu je, šoljica, evo ti nova Ana",
+          "U redu je, Ana, evo sam nova šoljica"
+        ],
+        "correctIndex": 0,
+        "explanation": "U redu je, Ana, evo ti nova šoljica kahve za sto closes the mishap with a kind fresh start. Amira forgiving words therefore repair Ana dignity before the new drink even arrives.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "What does the lesson teach Ana about saying sorry well in a café?",
+        "options": [
+          "Hide mistakes quickly",
+          "Apologise clean and help",
+          "Blame the door loudly",
+          "Forget the broken cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana learns to apologise cleanly, name the finished mistake, clean the table, and accept nema problema kindly. That complete repair sequence turns one broken šoljica into lasting Bosnian speaking practice today.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "greška",
+      "english": "mistake",
+      "partOfSpeech": "noun",
+      "day": 6
+    },
+    {
+      "bosnian": "isprika",
+      "english": "apology",
+      "partOfSpeech": "noun",
+      "day": 6
+    },
+    {
+      "bosnian": "oprostite",
+      "english": "excuse me, forgive me, polite",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "žao mi je",
+      "english": "I am sorry, I regret it",
+      "partOfSpeech": "phrase",
+      "day": 6
+    },
+    {
+      "bosnian": "razbiti",
+      "english": "to break something",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "šoljica",
+      "english": "small cup",
+      "partOfSpeech": "noun",
+      "day": 6
+    },
+    {
+      "bosnian": "proliti",
+      "english": "to spill a liquid",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "zaboraviti",
+      "english": "to forget something",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "kasniti",
+      "english": "to be late",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "počistiti",
+      "english": "to clean up a place",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "pomoći",
+      "english": "to help, perfective",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "izgubiti",
+      "english": "to lose something",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "izvinite",
+      "english": "excuse me, sorry, polite",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "nema problema",
+      "english": "no problem",
+      "partOfSpeech": "phrase",
+      "day": 6
+    },
+    {
+      "bosnian": "popraviti",
+      "english": "to fix, to repair",
+      "partOfSpeech": "verb",
+      "day": 6
+    },
+    {
+      "bosnian": "oprostiti",
+      "english": "to forgive someone",
+      "partOfSpeech": "verb",
+      "day": 6
+    }
+  ],
+  "images": [
+    {
+      "id": "detail-traditional-bosnian-coffee-205928875-jpeg",
+      "alt": "Kilim palette polygon painting of traditional Bosnian coffee served in a small cup with a džezva pot.",
+      "localPath": "/images/book2/day-06-detail-traditional-bosnian-coffee-205928875-jpeg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Traditional_Bosnian_Coffee_%28205928875%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATraditional_Bosnian_Coffee_%28205928875%29.jpeg",
+      "author": "Justin W Flory",
+      "license": "CC BY-SA 3.0",
+      "credit": "Traditional Bosnian coffee"
+    },
+    {
+      "id": "hero-sarajevo-ferhadija-2011-10-28-jpg",
+      "alt": "Kilim palette polygon painting of Ferhadija pedestrian street with shopfronts in central Sarajevo.",
+      "localPath": "/images/book2/day-06-hero-sarajevo-ferhadija-2011-10-28-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sarajevo_Ferhadija_2011-10-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Ferhadija_2011-10-28.jpg",
+      "author": "Milan Suvajac",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ferhadija street, Sarajevo"
+    },
+    {
+      "id": "conversation-sarajevo-sebilj-49132384216-jpg",
+      "alt": "Kilim palette polygon painting of the Sebilj fountain and café square in Baščaršija, Sarajevo.",
+      "localPath": "/images/book2/day-06-conversation-sarajevo-sebilj-49132384216-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sarajevo_-_Sebilj_%2849132384216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Sebilj_%2849132384216%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Sebilj square, Sarajevo"
+    },
+    {
+      "id": "funfact-sarajevo-ferhadija-2011-10-28-10-jpg",
+      "alt": "Kilim palette polygon painting of baked pastry rolls arranged on a tray at a Ferhadija food stall in Sarajevo.",
+      "localPath": "/images/book2/day-06-funfact-sarajevo-ferhadija-2011-10-28-10-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sarajevo_Ferhadija_2011-10-28_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Ferhadija_2011-10-28_%2810%29.jpg",
+      "author": "Milan Suvajac",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pastry tray, Ferhadija"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Zdravo, Emire! Drago mi je da smo se upoznali.",
+        "english": "Hello, Emir! I am glad that we have met."
+      },
+      {
+        "bosnian": "Dobar dan! Ja sam Ana i prvi put sam u Sarajevu.",
+        "english": "Good day! I am Ana and this is my first time in Sarajevo."
+      },
+      {
+        "bosnian": "Doviđenja! Vidimo se sutra ujutro ovdje.",
+        "english": "Goodbye! We will see each other tomorrow morning here."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Apologise for a finished mistake with Oprostite mi and Žao mi je što sam plus a past verb.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write razbila, prolila, kasnila, zaboravila, and zaboravio beside Ana and Emir correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite šta se dogodilo partneru i odgovorite s pala, prolila i razbila redom naglas u razgovoru.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every oprostite and nema problema without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

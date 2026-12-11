@@ -6,7 +6,7 @@
   "coversDays": [15, 16, 17, 18, 19, 20, 21],
   "title": "Section 3 test",
   "titleEn": "Section 3 test · Getting around",
-  "intro": "Lessons 15 to 21. Three short parts: match words, fill a gap, then finish a conversation. Pass with 70% or higher.",
+  "intro": "Lessons 15 to 21. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
   "passPercent": 70,
   "parts": [
     {
@@ -32,7 +32,7 @@
       "question": "pravo",
       "options": ["behind", "near", "straight ahead", "left"],
       "correctIndex": 2,
-      "explanation": "In directions, pravo means straight ahead.",
+      "explanation": "In directions pravo means straight ahead on the street.",
       "skill": "vocabulary",
       "remediationDay": 15
     },
@@ -40,12 +40,7 @@
       "id": "q2",
       "part": "match",
       "question": "Dobar tek!",
-      "options": [
-        "Enjoy your meal!",
-        "I need a ticket.",
-        "Who is calling?",
-        "Turn left."
-      ],
+      "options": ["Enjoy your meal!", "I need a ticket.", "Who is calling?", "Turn left."],
       "correctIndex": 0,
       "explanation": "Dobar tek is what you say when food arrives.",
       "skill": "vocabulary",
@@ -67,7 +62,7 @@
       "question": "ko",
       "options": ["what", "when", "who", "why"],
       "correctIndex": 2,
-      "explanation": "Ko asks who. Šta asks what.",
+      "explanation": "Ko asks who and šta asks what in a question.",
       "skill": "vocabulary",
       "remediationDay": 20
     },
@@ -115,14 +110,9 @@
       "id": "q9",
       "part": "talk",
       "question": "Ana: Gdje je most? Emir: _____.",
-      "options": [
-        "Idi pravo, pa lijevo.",
-        "Dobar tek, karta.",
-        "Igram račun.",
-        "Ko je šetnja?"
-      ],
+      "options": ["Idi pravo, pa lijevo.", "Dobar tek, karta.", "Igram račun.", "Ko je šetnja?"],
       "correctIndex": 0,
-      "explanation": "A where-question wants a direction. Idi pravo, pa lijevo is go straight, then left.",
+      "explanation": "A where question wants a direction. Idi pravo, pa lijevo is go straight, then left.",
       "skill": "dialogue",
       "remediationDay": 15
     },
@@ -130,14 +120,9 @@
       "id": "q10",
       "part": "talk",
       "question": "Clerk: Jednosmjerna ili povratna? Ana: _____.",
-      "options": [
-        "Sretna Nova godina!",
-        "Jednosmjerna karta, molim.",
-        "Igram fudbal.",
-        "Ko je tamo?"
-      ],
+      "options": ["Sretna Nova godina!", "Jednosmjerna karta, molim.", "Igram fudbal.", "Ko je tamo?"],
       "correctIndex": 1,
-      "explanation": "The clerk asks one-way or return. Jednosmjerna karta, molim buys a one-way ticket.",
+      "explanation": "The clerk asks about ticket type. Jednosmjerna karta, molim buys a ticket in one direction.",
       "skill": "dialogue",
       "remediationDay": 16
     },
@@ -145,12 +130,7 @@
       "id": "q11",
       "part": "talk",
       "question": "Waiter: Izvoli. Emir: _____.",
-      "options": [
-        "Dobar tek!",
-        "Treba mi autobus.",
-        "Desna ili lijeva?",
-        "Hitno je praznik."
-      ],
+      "options": ["Dobar tek!", "Treba mi autobus.", "Desna ili lijeva?", "Hitno je praznik."],
       "correctIndex": 0,
       "explanation": "When the food arrives, Dobar tek! is the right toast.",
       "skill": "dialogue",
@@ -160,16 +140,256 @@
       "id": "q12",
       "part": "talk",
       "question": "Phone: Ko je tamo? Ana: _____.",
-      "options": [
-        "Račun, molim.",
-        "Ovdje Ana. Ćao, Emir!",
-        "Idi pravo na klepe.",
-        "Povratna karta je hobi."
-      ],
+      "options": ["Račun, molim.", "Ovdje Ana. Ćao, Emir!", "Idi pravo na klepe.", "Povratna karta je hobi."],
       "correctIndex": 1,
       "explanation": "Ko je tamo? asks who is calling. You answer with your name.",
       "skill": "dialogue",
       "remediationDay": 20
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "desna",
+      "options": ["left", "straight ahead", "right", "near"],
+      "correctIndex": 2,
+      "explanation": "Desna means right in the direction words for a turning street.",
+      "skill": "vocabulary",
+      "remediationDay": 15
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "autobus",
+      "options": ["ticket", "station", "driver", "bus"],
+      "correctIndex": 3,
+      "explanation": "Autobus means bus and it stops at the station for passengers.",
+      "skill": "vocabulary",
+      "remediationDay": 16
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "jelovnik",
+      "options": ["menu", "bill", "order", "waiter"],
+      "correctIndex": 0,
+      "explanation": "Jelovnik is the menu you read before you order your food.",
+      "skill": "vocabulary",
+      "remediationDay": 17
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "često",
+      "options": ["sometimes", "often", "rarely", "always"],
+      "correctIndex": 1,
+      "explanation": "Često means often and ponekad means sometimes in hobby sentences.",
+      "skill": "vocabulary",
+      "remediationDay": 18
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "Božić",
+      "options": ["Eid", "Christmas", "New Year", "holiday market"],
+      "correctIndex": 1,
+      "explanation": "Božić is Christmas and people greet each other warmly on that holiday.",
+      "skill": "culture",
+      "remediationDay": 19
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "kada",
+      "options": ["who", "what", "when", "why"],
+      "correctIndex": 2,
+      "explanation": "Kada asks when something happens and zašto asks why it happens.",
+      "skill": "vocabulary",
+      "remediationDay": 20
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "daleko",
+      "options": ["near", "far", "behind", "in front"],
+      "correctIndex": 1,
+      "explanation": "Daleko means far and blizu means near in place sentences.",
+      "skill": "vocabulary",
+      "remediationDay": 15
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "utakmica",
+      "options": ["team", "match", "goal", "player"],
+      "correctIndex": 1,
+      "explanation": "Utakmica means a sports match that a team plays together.",
+      "skill": "vocabulary",
+      "remediationDay": 18
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Skreni _____, pa pravo.",
+      "options": ["desna", "desno", "desni", "desnu"],
+      "correctIndex": 1,
+      "explanation": "Skreni desno uses the direction form that matches the turn instruction.",
+      "skill": "grammar",
+      "remediationDay": 15
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Treba mi _____ karta za Mostar.",
+      "options": ["povratni", "povratnu", "povratna", "povratne"],
+      "correctIndex": 2,
+      "explanation": "Povratna agrees with the feminine noun karta in this ticket phrase.",
+      "skill": "grammar",
+      "remediationDay": 16
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Hoću _____, molim.",
+      "options": ["japraka", "japraku", "japrak", "japrakom"],
+      "correctIndex": 2,
+      "explanation": "Hoću japrak orders the dish with the object form after hoću.",
+      "skill": "grammar",
+      "remediationDay": 17
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Često _____ fudbal.",
+      "options": ["igra", "igramo", "igrate", "igram"],
+      "correctIndex": 3,
+      "explanation": "Često igram uses the I form with ja implied in the sentence.",
+      "skill": "grammar",
+      "remediationDay": 18
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Sretna _____ godina!",
+      "options": ["Novu", "Nove", "Nova", "Novom"],
+      "correctIndex": 2,
+      "explanation": "Sretna Nova godina is the New Year greeting with feminine agreement.",
+      "skill": "grammar",
+      "remediationDay": 19
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Alo? Ko je ____?",
+      "options": ["ovdje", "kada", "tamo", "daleko"],
+      "correctIndex": 2,
+      "explanation": "Ko je tamo asks who is speaking on the phone call.",
+      "skill": "grammar",
+      "remediationDay": 20
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Gdje je telefon? Telefon je _____.",
+      "options": ["na stol", "u stolu", "na stolu", "u stol"],
+      "correctIndex": 2,
+      "explanation": "Na stolu is the static location phrase that answers where the phone is.",
+      "skill": "grammar",
+      "remediationDay": 21
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Vikend je dobar za _____.",
+      "options": ["šetnja", "šetnje", "šetnji", "šetnju"],
+      "correctIndex": 3,
+      "explanation": "Za šetnju names a walk as a good weekend activity here.",
+      "skill": "grammar",
+      "remediationDay": 21
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Ana: Gdje je most? Emir: _____",
+      "options": ["Treba mi karta, molim.", "Dobar tek, Ana!", "Igram fudbal često.", "Idi pravo, pa skreni desno."],
+      "correctIndex": 3,
+      "explanation": "Emir gives Ana a direction because she asks where the bridge is.",
+      "skill": "dialogue",
+      "remediationDay": 15
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Treba mi karta. Clerk: _____",
+      "options": ["Jednosmjerna ili povratna?", "Karta je desno.", "Igram fudbal danas.", "Sretna Nova godina!"],
+      "correctIndex": 0,
+      "explanation": "The clerk asks Ana which ticket type she wants for travel.",
+      "skill": "dialogue",
+      "remediationDay": 16
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Konobar: Izvoli, jelovnik. Emir: _____",
+      "options": ["Želim kartu, molim.", "Želim klepe, molim.", "Igram utakmicu danas.", "Treba mi autobus."],
+      "correctIndex": 1,
+      "explanation": "Emir orders klepe from the menu that the waiter brings him.",
+      "skill": "dialogue",
+      "remediationDay": 17
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Amira: Klepe ili japrak? Ana: _____",
+      "options": ["Karta je za autobus.", "Fudbal je danas.", "Japrak, molim. Volim japrak.", "Telefon je ovdje."],
+      "correctIndex": 2,
+      "explanation": "Ana chooses japrak because she loves that dish in the debate.",
+      "skill": "dialogue",
+      "remediationDay": 17
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Amira: Imaš li hobi? Ana: _____",
+      "options": ["Moj hobi je šetnja.", "Moj hobi je karta.", "Moj hobi je račun.", "Moj hobi je autobus."],
+      "correctIndex": 0,
+      "explanation": "Šetnja is a hobby activity while karta and račun are everyday objects.",
+      "skill": "dialogue",
+      "remediationDay": 18
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Amira: Sretan Bajram, Ana! Ana: _____",
+      "options": [
+        "Hvala! Treba mi karta.",
+        "Hvala! Dobar tek, Amira.",
+        "Hvala! Sretan Bajram, Amira!",
+        "Hvala! Idem pravo."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana returns the Bajram greeting warmly with the same holiday words.",
+      "skill": "dialogue",
+      "remediationDay": 19
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Ana: Alo, Emire, hitno je! Emir: _____",
+      "options": ["Šta se dešava?", "Gdje je karta?", "Koliko je račun?", "Dobar tek, Ana."],
+      "correctIndex": 0,
+      "explanation": "Emir asks what is happening because Ana says the call is urgent.",
+      "skill": "dialogue",
+      "remediationDay": 20
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Emir: Imaš li plan za vikend, Ana? Ana: _____. Idemo polako u park.",
+      "options": ["Imam kartu za autobus.", "Imam plan za vikend.", "Telefon je na stolu.", "Restoran je blizu."],
+      "correctIndex": 1,
+      "explanation": "Ana confirms her weekend plan and the next line continues to the park.",
+      "skill": "dialogue",
+      "remediationDay": 21
     }
   ]
 }

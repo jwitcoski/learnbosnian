@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Fresh pedagogy polish after Fact Checker. Theme and englishLies slogan/grammar fixes; look gloss fragments expanded; pattern close softened. Bosnian present forms retained (želim/želiš/želi…, radim…rade, idem…idu, sam…su, pijem/piju, imam). Status draft; reviewedAt null. Pending human publish decision. Soft-gap 0-8 pass 2026-09-09T14:59:41Z: t10 → oni/žele (table undrilled as target). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn the full now-map for doing-words you already say in pieces. Book 1 gave you želim, volim, and imam as ready chunks. Those endings are the same family on almost every everyday verb. English hangs I, you, and they in front and leaves the verb mostly still. Bosnian hangs the who on the end of the doing-word. This chapter is only the present map. Aspect and past wait for later."
@@ -156,6 +156,54 @@
       "pronunciation": "EE-mah-tee",
       "partOfSpeech": "verb",
       "example": "Imam pivo."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I want coffee",
+      "partOfSpeech": "phrase",
+      "example": "Želim kahvu."
+    },
+    {
+      "bosnian": "danas",
+      "english": "I work today",
+      "partOfSpeech": "phrase",
+      "example": "Radim danas."
+    },
+    {
+      "bosnian": "Sarajevu",
+      "english": "We work in Sarajevo",
+      "partOfSpeech": "phrase",
+      "example": "Radimo u Sarajevu."
+    },
+    {
+      "bosnian": "pivo",
+      "english": "I have a beer",
+      "partOfSpeech": "phrase",
+      "example": "Imam pivo."
+    },
+    {
+      "bosnian": "bosanski",
+      "english": "I speak Bosnian",
+      "partOfSpeech": "phrase",
+      "example": "Govorim bosanski."
+    },
+    {
+      "bosnian": "kući",
+      "english": "I go home",
+      "partOfSpeech": "phrase",
+      "example": "Idem kući."
+    },
+    {
+      "bosnian": "most",
+      "english": "Are you going to the bridge? Ideš is the you form of ići",
+      "partOfSpeech": "phrase",
+      "example": "Ideš na most?"
+    },
+    {
+      "bosnian": "sam",
+      "english": "I am here",
+      "partOfSpeech": "phrase",
+      "example": "Ovdje sam."
     }
   ],
   "speakTargets": [
@@ -357,7 +405,8 @@
           "Sam plus -la in the past"
         ],
         "correctIndex": 1,
-        "explanation": "Piles and jobs were earlier. Today is prezent."
+        "explanation": "Piles and jobs were earlier. Today is prezent.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -369,7 +418,8 @@
           "nobody. Ja does all the work."
         ],
         "correctIndex": 1,
-        "explanation": "M is the I ending. Ja is optional."
+        "explanation": "M is the I ending. Ja is optional.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -381,7 +431,8 @@
           "Because Emir is leftover"
         ],
         "correctIndex": 0,
-        "explanation": "Ići uses idem, ideš, ide. Memorize it."
+        "explanation": "Ići uses idem, ideš, ide. Memorize it.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -393,7 +444,8 @@
           "piti"
         ],
         "correctIndex": 2,
-        "explanation": "Biti has the short present sam, si, je, smo, ste, su."
+        "explanation": "Biti has the short present sam, si, je, smo, ste, su.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -405,7 +457,8 @@
           "they"
         ],
         "correctIndex": 2,
-        "explanation": "Te marks vi."
+        "explanation": "Te marks vi.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -417,7 +470,34 @@
           "Adjective matching only"
         ],
         "correctIndex": 1,
-        "explanation": "Chapter 9 is vid. Same coffee, new system."
+        "explanation": "Chapter 9 is vid. Same coffee, new system.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "We want coffee. Which form?",
+        "options": [
+          "Želim kahvu.",
+          "Želimo kahvu.",
+          "Žele kahvu.",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mo marks we.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "Someone says Ja želim every time. What is the soft fix?",
+        "options": [
+          "Add ja after every verb ending.",
+          "Drop ja when m already marks I.",
+          "Switch to English word order only.",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ending carries who. Ja is optional.",
+        "skill": "grammar"
       }
     ]
   },
@@ -468,5 +548,294 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "G.8a-c refs are not in attributions yet. Reused Book 1 coffee-set, Morića Han café, and Mostar stroll with original credits. A dedicated talking-heads panel for the who-row would sharpen the map later."
+  ],
+  "storyBeat": "Ana works through present tense for real with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "Želim, želiš, and želi show that who hangs on the end of the doing-word.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. Most everyday verbs take a short who-ending in the present. Ja takes m, so želim and radim. Ti takes š, so želiš and radiš.",
+      "examples": [
+        {
+          "bosnian": "Želim kahvu.",
+          "english": "I want coffee."
+        },
+        {
+          "bosnian": "Želiš kahvu?",
+          "english": "Do you want coffee? The š marks you."
+        },
+        {
+          "bosnian": "Želi kahvu.",
+          "english": "She wants coffee."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because the lines I want, you want, and they want keep the word want almost untouched. A tiny s on wants is the whole show for he and she. Bosnian changes the end for nearly every who, so želim is I want, želiš is you want, and želi is he or she wants.",
+      "examples": [
+        {
+          "bosnian": "Radim danas.",
+          "english": "I work today."
+        },
+        {
+          "bosnian": "Radimo u Sarajevu.",
+          "english": "We work in Sarajevo."
+        },
+        {
+          "bosnian": "Pijem kahvu.",
+          "english": "I drink coffee."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to keep saying ja želim as if ja does the real work. The m already marks I. Bosnian often drops ja, ti, and even on when the ending is clear.",
+      "examples": [
+        {
+          "bosnian": "Imam pivo.",
+          "english": "I have a beer."
+        },
+        {
+          "bosnian": "Govorim bosanski.",
+          "english": "I speak Bosnian."
+        },
+        {
+          "bosnian": "Idem kući.",
+          "english": "I go home."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Present tense for real",
+    "body": "Today you learn the full now-map for doing-words you already say in pieces. Book 1 gave you želim, volim, and imam as ready chunks. Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. That m on želim is the I mark. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "kahva"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Želim kahvu.",
+        "english": "I want coffee."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Present tense for real",
+      "body": "Today you learn the full now-map for doing-words you already say in pieces. Book 1 gave you želim, volim, and imam as ready chunks. Most everyday verbs take a short who-ending in the present. Ja takes m, so želim and radim. Ti takes š, so želiš and radiš. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. That m on želim is the I mark. The trap is to keep saying ja želim as if ja does the real work. The m already marks I. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Present tense for real at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kafana",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim kahvu.",
+        "english": "I want coffee. The m on želim marks I."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želiš kahvu?",
+        "english": "Do you want coffee? The š marks you."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Želi kahvu.",
+        "english": "She wants coffee. The bare ending marks he or she."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Radim danas.",
+        "english": "I work today. The same I mark rides on raditi."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Radimo u Sarajevu.",
+        "english": "We work in Sarajevo. Mo marks we."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Pijem kahvu.",
+        "english": "I drink coffee. The same I mark rides on piti."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Imam pivo.",
+        "english": "I have a beer. Imam is the same who-map."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Govorim bosanski.",
+        "english": "I speak Bosnian. Another Book 1 chunk on the same row."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "ja (I)",
+          "right": "radim"
+        },
+        {
+          "left": "ti (you)",
+          "right": "radiš"
+        },
+        {
+          "left": "on / ona (he / she)",
+          "right": "radi"
+        },
+        {
+          "left": "mi (we)",
+          "right": "radimo"
+        },
+        {
+          "left": "vi (you all / polite)",
+          "right": "radite"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Želim kahvu.",
+          "right": "I want coffee"
+        },
+        {
+          "left": "Želiš kahvu?",
+          "right": "Do you want coffee? The š marks you"
+        },
+        {
+          "left": "Želi kahvu.",
+          "right": "She wants coffee"
+        },
+        {
+          "left": "Radim danas.",
+          "right": "I work today"
+        },
+        {
+          "left": "Radimo u Sarajevu.",
+          "right": "We work in Sarajevo"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "I want coffee. Which form?",
+      "hint": "M marks I on željeti.",
+      "answer": "Želim kahvu."
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "You want coffee. Which form?",
+      "hint": "Š marks you.",
+      "answer": "Želiš kahvu."
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "She wants coffee. Which form?",
+      "hint": "Bare ending for on or ona in this family.",
+      "answer": "Želi kahvu."
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "I work today. Which form?",
+      "hint": "Same I mark on raditi.",
+      "answer": "Radim danas."
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "I go home. Which form?",
+      "hint": "Ići pest. Present is idem.",
+      "answer": "Idem kući."
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "I am here. Which form?",
+      "hint": "Biti pest. Short sam is the everyday present.",
+      "answer": "Ovdje sam."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "We want coffee. Which form?",
+      "hint": "Mo marks we.",
+      "answer": "Želimo kahvu."
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "Someone says Ja želim every time. What is the soft fix?",
+      "hint": "The ending carries who. Ja is optional.",
+      "answer": "Drop ja when m already marks I."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester hung who-marks on doing-words the way Bosnian still does. Singan could change for I, you, and they. Later English wore most of that off. You kept a scrap in am, is, and are, and a tiny s on wants.",
+      "imageId": "setnja"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because the lines I want, you want, and they want keep the word want almost untouched. A tiny s on wants is the whole show for he and she. Bosnian changes the end for nearly every who, so želim is I want, želiš is you want, and želi is he or she wants. The little words ja and ti are optional once the ending is clear."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

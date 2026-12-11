@@ -38,7 +38,7 @@ Source: Wikimedia Commons. Unknown author. Public domain.
 https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gacko.png
 
 
-In this lesson, we look at how Bosnian treats the thing you want differently from English. In English, "I want coffee" uses the same word for coffee as "This is coffee." But in Bosnian, the word changes. "Želim kahvu" shows the drink you want, while "Ovo je kahva" means "This is coffee." The word for who does the wanting, like Emir, stays the same. The word for the drink, kahva, changes to kahvu when it is what you want. You practice this change on other words: kuća to kuću, most stays most, pivo stays pivo, and Emir to Emira. Emir želi kahvu. Emir želi kuću. Emir želi pivo. Emir želi Emira.
+In this lesson, we look at how Bosnian treats the thing you want differently from English. In English, "I want coffee" uses the same word for coffee as "This is coffee." But in Bosnian, the word changes. "Želim kahvu" shows the drink you want, while "Ovo je kahva" means "This is coffee." The word for who does the wanting, like Emir, stays the same. The word for the drink, kahva, changes to kahvu when it is what you want. You practice this change on other words: kuća to kuću, most stays most, pivo stays pivo, and Emir to Emira. Emir želi kahvu. Emir želi kuću. Emir želi pivo. Ana želi Emira.
 
 ## Chapter B. Other examples
 
@@ -50,7 +50,7 @@ Next, let’s try the bridge, most. Unlike house, most usually doesn’t change.
 
 Beer, pivo, also usually stays the same. If you want beer, you simply say *želim pivo*.
 
-Finally, let’s try a name, Emir. When Emir is the thing you want, it changes to Emira. So, if you want Emir, you say *želim Emira*.
+Finally, try a name. The list word is Emir. When Ana wants Emir at the table, Amira says Ana želi Emira. Emir does not say Želim Emira about himself.
 
 ## The forms
 
@@ -80,7 +80,7 @@ Watch out. Želim kahvu, ne želim kahva. Be careful not to use the wrong form f
 Želim kuću.  
 Želim pivo.  
 Želim most.  
-Želim Emira.  
+Ana želi Emira.  
 Želim kahvu, ne kahva.
 
 ## The grammar name. Case marking
@@ -144,6 +144,6 @@ Lesson quiz. Note to mix questions on what stays the same, the noun form pairs, 
 1. Želim kahvu. (I want coffee.)
 2. Ana jede kuću. (Ana eats the house.)
 3. Emir vidi most. (Emir sees the bridge.)
-4. Amira piće pivo. (Amira drinks beer.)
-5. Emira želi auto. (Emir wants the car.)
+4. Amira pije pivo. (Amira drinks beer.)
+5. Emir želi auto. (Emir wants the car.)
 6. Emir vidi kuću. (Emir sees the house.)

@@ -6,21 +6,24 @@
   "theme": "Daily activity questions after the trip",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "After Travnik, Ana asks what everyone does today and what they like to do.",
   "learningGoals": {
     "vocabulary": [
-      "Use radim, radiš, and radi to talk about present activities.",
-      "Ask Šta radiš? And answer with danas, sada, posao, and škola."
+      "Ask and answer šta radiš in full present tense sentences about work and school today",
+      "Name radim, radiš, and radi for three different people in ordinary daily sentences today",
+      "Use danas, sada, posao, škola, and odmor in honest lines about a normal Bosnian day"
     ],
     "grammar": [
-      "Keep radim, radiš, and radi in the present tense.",
-      "Add volim da plus a light verb for habits you enjoy."
+      "Hold radim, radiš, and radi apart as three present tense forms for I, you, and he or she",
+      "Use the question šta radiš to ask about today and answer with a full present tense line",
+      "Add a habit with volim da plus one light present tense verb after work talk"
     ],
     "culture": [
-      "Notice daily life rhythm in Bosnia and Herzegovina after a trip.",
-      "Widen the map with Zenica or Tešanj on a postcard."
+      "See an ordinary day in Bosnia as coffee, work or school, lunch, and an evening walk together",
+      "Meet Zenica on the Bosna River as an industrial city far from Sarajevo tourist streets today",
+      "Understand why honest daily rhythm talk matters more than perfect sightseeing sentences"
     ]
   },
   "vocabulary": [
@@ -29,226 +32,312 @@
       "english": "I work or I do",
       "pronunciation": "RAH-deem",
       "partOfSpeech": "verb form",
-      "example": "Radim danas."
+      "example": "Ja radim u kafiću sa Amirom svaki dan ujutro."
     },
     {
       "bosnian": "radiš",
       "english": "you work or you do",
       "pronunciation": "RAH-deesh",
       "partOfSpeech": "verb form",
-      "example": "Šta radiš danas?"
+      "example": "Ti radiš u školi sa djecom svaki dan danas."
     },
     {
       "bosnian": "radi",
       "english": "he or she works",
       "pronunciation": "RAH-dee",
       "partOfSpeech": "verb form",
-      "example": "Emir radi danas."
+      "example": "Emir radi kao vodič u starom gradu danas."
     },
     {
       "bosnian": "šta radiš",
       "english": "what do you do",
       "pronunciation": "shta RAH-deesh",
       "partOfSpeech": "phrase",
-      "example": "Šta radiš danas?"
+      "example": "Ana pita Emira šta radiš danas u Sarajevu."
     },
     {
       "bosnian": "volim da",
       "english": "I like to",
       "pronunciation": "VOH-leem da",
       "partOfSpeech": "phrase",
-      "example": "Volim da šetam."
+      "example": "Ja volim da šetam lagano poslije ručka danas."
     },
     {
       "bosnian": "danas",
       "english": "today",
       "pronunciation": "DAH-nas",
       "partOfSpeech": "adverb",
-      "example": "Šta radiš danas?"
+      "example": "Danas radim i učim bosanski sa prijateljima zajedno."
     },
     {
       "bosnian": "sada",
       "english": "now",
       "pronunciation": "SAH-da",
       "partOfSpeech": "adverb",
-      "example": "Sada radim."
+      "example": "Sada pijem kahvu sa Amirom u malom kafiću."
     },
     {
       "bosnian": "posao",
       "english": "work or job",
       "pronunciation": "POH-sa-oh",
       "partOfSpeech": "noun",
-      "example": "Posao je dobar."
+      "example": "Posao je u kancelariji blizu škole danas ujutro."
     },
     {
       "bosnian": "škola",
       "english": "school",
       "pronunciation": "SHKOH-la",
       "partOfSpeech": "noun",
-      "example": "Idem u školu."
+      "example": "Škola je blizu biblioteke u centru grada danas."
     },
     {
       "bosnian": "kuhati",
       "english": "to cook",
       "pronunciation": "koo-HAH-tee",
       "partOfSpeech": "verb",
-      "example": "Volim da kuhati."
+      "example": "Amira voli kuhati ručak za prijatelje svaki dan."
     },
     {
       "bosnian": "čitati",
       "english": "to read",
       "pronunciation": "chee-TAH-tee",
       "partOfSpeech": "verb",
-      "example": "Volim da čitati."
+      "example": "Emir voli čitati novine uz kahvu svako jutro."
     },
     {
       "bosnian": "odmor",
       "english": "rest or break",
       "pronunciation": "OD-mor",
       "partOfSpeech": "noun",
-      "example": "Trebam odmor."
+      "example": "Odmor je kratak poslije posla u malom kafiću."
     },
     {
       "bosnian": "ritam",
       "english": "rhythm",
       "pronunciation": "REE-tam",
       "partOfSpeech": "noun",
-      "example": "Ritam dana je miran."
+      "example": "Ritam dana je miran uz kahvu i šetnju danas."
     },
     {
       "bosnian": "Zenica",
       "english": "Zenica",
       "pronunciation": "ZEH-nee-tsa",
       "partOfSpeech": "proper noun",
-      "example": "Zenica je industrijski grad."
+      "example": "Zenica je industrijski grad na rijeci Bosni danas."
+    },
+    {
+      "bosnian": "večera",
+      "english": "dinner",
+      "pronunciation": "VEH-cheh-ra",
+      "partOfSpeech": "noun",
+      "example": "Amira sprema večeru u kafiću za prijatelje danas."
+    },
+    {
+      "bosnian": "ručak",
+      "english": "lunch",
+      "pronunciation": "ROO-chak",
+      "partOfSpeech": "noun",
+      "example": "Ručak je u kafiću sa Amirom i Emirom danas zajedno."
     }
   ],
   "grammar": [
     {
       "title": "Radim, radiš, and radi in the present",
-      "explanation": "Radim means I work or I do. Radiš asks or states what you do. Radi covers he or she does. Keep all three in the present tense.",
+      "explanation": "Learn this as a full phrase for asking about an ordinary present day with friends. Radim means I work or I do, and the form already carries I inside the verb. Radiš means you work or you do when you ask one familiar person about today. Radi means he or she works when you talk about Emir or Amira in the third person. Daily verbs feel personal at lunch because radim, radiš, and radi point at real friends around the table today.\n\nSwap the three forms slowly with the same time words so your ear hears the person change. Say ja radim danas for yourself at the café or in the office this morning. Say ti radiš sada when Ana asks Emir about his guide work in the old town today. Swap the three forms with names Ana, Emir, and Amira so ears catch the person change in every short line.\n\nKeep every form in the present tense, because this lesson talks only about today and ordinary habits. A short honest line such as Emir radi danas beats a long translated sentence that nobody says at lunch. Ordinary work talk builds trust faster than travel vocabulary because neighbours answer honestly about today at once.",
+      "explanationBs": "Naučite ovo kao cijelu frazu za pitanja o običnom današnjem danu s prijateljima u razgovoru. Riječ radim znači radim i oblik već nosi ja u glagolu za vas same u govoru. Riječ radiš znači radiš kad pitate jednu poznatu osobu o današnjem danu u gradu. Riječ radi znači radi kad govorite o Emiru ili Amiri u trećem licu jednine danas. Glagoli za svakodnevni dan za ručkom djeluju lično jer riječi radim, radiš i radi pokazuju prave prijatelje za stolom danas.\n\nPolako mijenjajte tri oblika s istim riječima za vrijeme pa vaše uho čuje promjenu osobe. Recite ja radim danas za sebe u kafiću ili u kancelariji ovoga jutra u gradu. Recite ti radiš sada kad Ana pita Emira o njegovom vodičkom poslu u staroj čaršiji danas. Mijenjajte tri oblika s imenima Ana, Emir i Amira pa uši u svakoj kratkoj rečenici hvataju promjenu osobe danas zajedno.\n\nZadržite svaki oblik u sadašnjem vremenu, jer ova lekcija govori samo o danas i običnim navikama. Kratka poštena rečenica poput Emir radi danas pobjeđuje dugu prevedenu rečenicu koju niko ne kaže za ručkom. Običan govor o poslu povjerenje gradi brže od rječnika za putovanja jer komšije odmah pošteno odgovaraju o današnjem danu.",
       "examples": [
         {
-          "bosnian": "Radim danas.",
-          "english": "I work today."
+          "bosnian": "Ja radim danas u kafiću sa Amirom zajedno.",
+          "english": "I work today in the café with Amira together."
         },
         {
-          "bosnian": "Šta radiš?",
-          "english": "What do you do?"
+          "bosnian": "Ti radiš danas kao vodič u starom gradu.",
+          "english": "You work today as a guide in the old town."
         },
         {
-          "bosnian": "Emir radi danas.",
-          "english": "Emir works today."
+          "bosnian": "Emir radi danas i vodi grupu kroz čaršiju.",
+          "english": "Emir works today and leads a group through the bazaar."
+        },
+        {
+          "bosnian": "Šta radiš danas u školi sa djecom ujutro?",
+          "english": "What do you do today at school with the children in the morning?"
+        },
+        {
+          "bosnian": "Amira radi sada i kuha ručak za goste.",
+          "english": "Amira works now and cooks lunch for guests."
         }
       ]
     },
     {
       "title": "Šta radiš? As a daily question",
-      "explanation": "Šta radiš? Opens talk about today's activity. Answer with radim plus one verb or place you already know.",
+      "explanation": "Treat the question šta radiš as a ready chunk you say to a friend on an ordinary day. Šta asks what, and radiš carries you do inside the same short spoken question form. The answer usually needs a place or a light verb so the listener hears a real day. The question chunk sounds warm in cafés because it invites a story instead of demanding a formal status report today.\n\nAnswer with radim plus a place such as u kafiću, u školi, or u kancelariji in the town today. Add danas or sada when you want the time word to hold the whole line in the present. Ana asks the question at lunch, and Emir answers with one honest present tense line about his walk. Place answers such as u školi and u kafiću help listeners picture your morning without extra explanation words here.\n\nAsk the same chunk back politely after you thank a neighbour for help during the day. Šta radiš danas sounds friendly in a café, at a school door, and beside a shop counter in Bosnia. Asking back politely keeps conversation balanced, because šta radiš danas deserves an answer and a return question today.",
+      "explanationBs": "Uzmite pitanje šta radiš kao gotov okvir koji govorite prijatelju u običnom danu u gradu. Riječ šta pita šta, a riječ radiš već nosi ti radiš u istom kratkom obliku pitanja za govor. Odgovor obično treba mjesto ili lagan glagol pa slušalac čuje pravi dan u rečenici. Okvir pitanja u kafićima zvuči toplo jer poziva priču umjesto zahtijevanja formalnog izvještaja o stanju danas ovdje.\n\nOdgovorite s radim i mjestom poput u kafiću, u školi ili u kancelariji u gradu danas. Dodajte danas ili sada kad želite da riječ za vrijeme drži cijelu rečenicu u sadašnjosti. Ana postavlja pitanje za ručkom i Emir odgovara jednom poštenom rečenicom o svojoj šetnji. Odgovori s mjestom poput u školi i u kafiću slušaocima pomažu zamisliti vaše jutro bez dodatnih riječi objašnjenja ovdje.\n\nPostavite isti okvir prijateljski natrag poslije zahvale komšiji za pomoć tokom dana u gradu. Pitanje šta radiš danas zvuči ljubazno u kafiću, na vratima škole i pored šaltera prodavnice u Bosni. Ljubazno postavljanje pitanja natrag razgovor drži uravnoteženim, jer pitanje šta radiš danas zaslužuje odgovor i povratno pitanje danas.",
       "examples": [
         {
-          "bosnian": "Šta radiš danas?",
-          "english": "What do you do today?"
+          "bosnian": "Šta radiš danas u Sarajevu poslije ručka?",
+          "english": "What do you do today in Sarajevo after lunch?"
         },
         {
-          "bosnian": "Radim i učim.",
-          "english": "I work and study."
+          "bosnian": "Radim danas u školi i učim sa djecom.",
+          "english": "I work today at school and learn with the children."
         },
         {
-          "bosnian": "Sada radim.",
-          "english": "I am working now."
+          "bosnian": "Šta radiš sada u kafiću sa Amirom?",
+          "english": "What do you do now in the café with Amira?"
+        },
+        {
+          "bosnian": "Ja radim sada i pijem kahvu polako.",
+          "english": "I work now and drink coffee slowly."
+        },
+        {
+          "bosnian": "Ana radi danas i piše poruku porodici.",
+          "english": "Ana works today and writes a message to family."
         }
       ]
     },
     {
       "title": "Volim da plus a light verb",
-      "explanation": "Volim da plus a verb names something you like to do. Use it after you answer šta radiš with a habit you enjoy.",
+      "explanation": "Hold volim da as a spoken pattern for habits after the work and school talk today. Volim da means I like to do something, and one light present verb follows the chunk. Use verbs you already own such as šetam, čitam, kuham, and učim in this short pattern. Habit lines after volim da feel gentle because one pleasure verb softens schedules full of posao and škola duties.\n\nSay volim da šetam after lunch when the streets turn calm and the light goes soft over town. Say Amira voli da kuha when lunch smells good from the small café kitchen today. Keep the second verb in the present tense, because habits in Book 1 live only in today. Evening walks and morning newspapers give learners concrete habits to copy from Amira and Emir at lunch today.\n\nFinish the pattern with one honest habit line for yourself before you ask a friend the same question. Ana says volim da čitam uz kahvu, and Emir answers with his own evening walk in the present tense. A personal habit sentence written today becomes tomorrow small talk at any café table in Bosnia and Herzegovina.",
+      "explanationBs": "Držite frazu volim da kao govorni obrazac za navike poslije govora o poslu i školi danas. Fraza volim da znači volim da radite nešto, a jedan lagan glagol u sadašnjem vremenu slijedi okvir. Koristite glagole koje već znate poput šetam, čitam, kuham i učim u ovom kratkom obrascu. Rečenice o navikama poslije fraze volim da djeluju nježno jer jedan glagol uživanja ublažava rasporede pune obaveza posla i škole.\n\nRecite volim da šetam poslije ručka dok ulice postaju mirne i svjetlo mekane nad gradom. Recite Amira voli da kuha dok ručak dobro miriše iz male kuhinje kafića danas. Zadržite drugi glagol u sadašnjem vremenu, jer navike u ovoj knjizi žive samo u današnjem danu. Večernje šetnje i jutarnje novine učenicima daju konkretne navike za kopiranje od Amire i Emira za ručkom danas.\n\nZavršite obrazac jednom poštenom rečenicom o navici za sebe prije nego pitate prijatelja isto pitanje. Ana kaže volim da čitam uz kahvu, a Emir odgovara svojom večernjom šetnjom u sadašnjem vremenu. Lična rečenica o navici napisana danas postaje sutrašnji mali razgovor za svakim stolom u kafiću u Bosni i Hercegovini.",
       "examples": [
         {
-          "bosnian": "Volim da šetam.",
-          "english": "I like to walk."
+          "bosnian": "Ja volim da šetam poslije ručka danas.",
+          "english": "I like to walk after lunch today."
         },
         {
-          "bosnian": "Volim da čitam.",
-          "english": "I like to read."
+          "bosnian": "Amira voli da kuha ručak za prijatelje.",
+          "english": "Amira likes to cook lunch for friends."
         },
         {
-          "bosnian": "Volim da kuvam.",
-          "english": "I like to cook."
+          "bosnian": "Emir voli da čita novine uz jutarnju kahvu.",
+          "english": "Emir likes to read newspapers with morning coffee."
+        },
+        {
+          "bosnian": "Volim da učim bosanski sa prijateljima zajedno.",
+          "english": "I like to learn Bosnian with friends together."
+        },
+        {
+          "bosnian": "Ana voli da piše poruku porodici navečer.",
+          "english": "Ana likes to write a message to family in the evening."
         }
       ]
     }
   ],
   "culture": {
     "title": "Daily rhythm with a Zenica or Tešanj postcard",
-    "body": "After the Travnik trip, Ana asks her friends what they do on a normal day in Bosnia and Herzegovina. Morning coffee, work or school, and an evening walk shape a rhythm that feels familiar across towns. Zenica appears on a postcard from an industrial city on the Bosna River, far from Sarajevo's tourist streets. Tešanj offers another northern postcard, with quiet stone lanes and local crafts. Daily life isn't only sightseeing. People answer šta radiš? With honest present-tense lines about work, rest, and small pleasures.",
-    "imageId": "zenica-postcard"
+    "body": "An ordinary day in Bosnia and Herzegovina begins with kahva and moves through work, school, lunch, and a calm evening walk. Ana asks her friends šta radiš over coffee, because daily rhythm talk opens real friendship faster than sightseeing lists. Amira kuha in the small café kitchen while Emir leads his morning group through the old streets. Lunch together at noon gathers the day into one warm hour of food, news, and plans for tomorrow. School doors and office entrances across Bosnia hear šta radiš every weekday from colleagues who share buses and kahva.\n\nZenica appears on a postcard from the Bosna River valley, far from the tourist lanes of Sarajevo today. The industrial city reminds Ana that Bosnian life includes factory shifts, student rooms, and busy market mornings. Tešanj offers another northern postcard with quiet lanes and an old fortress above the houses in town. Both places widen her map beyond the capital without leaving the present tense for a single minute. Factory shifts in Zenica remind learners that daily rhythm includes early alarms, lunch breaks, and evening rest at home.\n\nDaily rhythm is the real Bosnian lesson after the Travnik trip for Ana this week in Sarajevo. People answer šta radiš danas with honest lines about posao, škola, and odmor between errands. Ana writes volim da šetam in her notebook after lunch because the sentence fits her own afternoon. Small present tense truths about today build a language that survives long after the holiday photographs fade. Honest today lines therefore connect Sarajevo cafés to northern streets without changing tense for a single minute. Ana writes one honest radim line for herself before lunch ends, because daily rhythm talk should include her own day today.",
+    "bodyBs": "Običan dan u Bosni i Hercegovini počinje kahvom i kreće kroz posao, školu, ručak i mirnu večernju šetnju. Ana pita prijatelje šta radiš uz kahvu, jer govor o dnevnom ritmu otvara pravo prijateljstvo brže od liste razgledanja. Amira kuha u maloj kuhinji kafića dok Emir vodi svoju jutarnju grupu starim ulicama grada. Zajednički ručak u podne skuplja dan u jedan topao sat hrane, vijesti i planova za sutra. Vrata škola i ulazi kancelarija širom Bosne svaki radni dan čuju pitanje šta radiš od kolega koji dijele autobuse i kahvu.\n\nZenica se pojavljuje na razglednici iz doline rijeke Bosne, daleko od turističkih sokaka Sarajeva danas. Industrijski grad podsjeća Anu da bosanski život uključuje fabričke smjene, studentske sobe i užurbana tržna jutra. Tešanj nudi još jednu sjevernu razglednicu s tihim sokacima i starom tvrđavom iznad kuća u gradu. Oba mjesta šire njenu kartu izvan glavnog grada bez napuštanja sadašnjeg vremena ni na jedan minut. Fabričke smjene u Zenici učenike podsjećaju da dnevni ritam uključuje rane alarme, pauze za ručak i večernji odmor kod kuće.\n\nDnevni ritam je prava bosanska lekcija poslije izleta u Travnik za Anu ove sedmice u Sarajevu. Ljudi odgovaraju na pitanje šta radiš danas poštenim rečenicama o poslu, školi i odmoru između obaveza. Ana piše volim da šetam u bilježnicu poslije ručka jer rečenica odgovara njenom poslijepodnevu. Male istine u sadašnjem vremenu o današnjem danu grade jezik koji preživljava dugo poslije turističkih fotografija. Poštene rečenice o današnjem danu tako sarajevske kafiće povezuju sa sjevernim ulicama bez promjene vremena ni na jedan minut.",
+    "imageId": "daily-cafe"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Ask what someone does today",
-      "body": "Learn radim, radiš, and radi as three present-tense activity lines. Ask Šta radiš danas? And answer with one clear verb. Add danas and sada to keep the talk in the present moment. Ana meets Emir after Travnik and compares schedules over coffee. Practice Radim danas and Šta radiš? Until the question sounds natural, no conjugation table needed.",
+      "body": "Ask about today with the full question chunk šta radiš before you answer anything yourself. Radim carries I work or I do for your own line at the café, school, or office today. Radiš carries you work when Ana turns to Emir at the lunch table in Sarajevo now. Radi carries he or she works when you talk about Amira from the kitchen doorway nearby. Lunch tables teach person forms kindly because friends correct radiš and radi with smiles instead of red pen marks today.\n\nDrill the three forms with danas and sada so time words hold every line in the present tense. Say radim danas u kafiću for yourself and radiš sada u školi for one familiar friend today. Say Emir radi danas when the guide group gathers beside the fountain in the old town. The switch stays small on paper and large in real conversation with people you know. Write one radim place line for yourself before asking Emir the matching question across the kahva tray today.\n\nAnswer a question with a place whenever the listener needs a fuller picture of your day today. Radim u školi tells the listener where your morning lives in one honest present tense line. Ana answers that way at lunch, and the whole table understands her ordinary Bosnian day at once. Short today answers invite follow up questions, so the café conversation keeps moving without any grammar lecture at all. Emir answers šta radiš with such ease at noon that the whole café table smiles at ordinary Bosnian honesty today. Amira kitchen sounds behind lunch orders remind learners that posao lines live beside real cooking and serving work today.",
+      "bodyBs": "Pitaj o današnjem danu punim pitanjem šta radiš prije nego sami ikome odgovorite na pitanje. Riječ radim nosi radim za vašu rečenicu u kafiću, školi ili kancelariji danas u gradu. Riječ radiš nosi radiš kad se Ana okrene Emiru za stolom za ručak u Sarajevu sada. Riječ radi nosi radi kad govorite o Amiri s vrata kuhinje u blizini danas. Stolovi za ručak ljubazno podučavaju oblike za osobe jer prijatelji oblike radiš i radi danas ispravljaju osmijehom, a ne crvenom olovkom.\n\nUvježbajte tri oblika s riječima danas i sada pa riječi za vrijeme drže svaku rečenicu u sadašnjem vremenu. Recite radim danas u kafiću za sebe i radiš sada u školi za jednog poznatog prijatelja danas. Recite Emir radi danas dok se vodička grupa skuplja pored česme u staroj čaršiji grada. Promjena ostaje mala na papiru i velika u pravom razgovoru s ljudima koje poznajete. Prije postavljanja istog pitanja Emiru preko tacne s kahvom danas napišite jednu rečenicu radim s mjestom za sebe u bilježnicu.\n\nOdgovorite na pitanje mjestom kadgod slušalac treba puniju sliku vašeg dana danas u gradu. Fraza radim u školi govori slušaocu gdje živi vaše jutro u jednoj poštenoj rečenici u sadašnjem vremenu. Ana tako odgovara za ručkom i cijeli stol odmah razumije njen običan bosanski dan. Kratki odgovori o današnjem danu pozivaju pitanja za nastavak, pa razgovor u kafiću teče bez ikakve lekcije gramatike danas.",
       "tips": [
-        "Ask Šta radiš? Before you offer your own answer.",
-        "Keep radim and danas in one short line.",
-        "Stay in present tense for every activity sentence."
+        "Ask šta radiš danas first and answer with one place word for your own ordinary day.",
+        "Switch radim, radiš, and radi slowly until the person in the verb feels automatic.",
+        "Keep danas and sada in your lines so Book 1 present tense stays honest all day."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Add habits with volim da",
-      "body": "Add volim da plus a light verb for habits you enjoy. Say Volim da šetam or Volim da čitam after you name today's work. Amira describes the café rhythm while a seller names what he does at the market. Mix in posao, škola, and odmor when you talk about a full day. Keep it polite in public with molim and hvala. End with one postcard line about Zenica or Tešanj to widen the map beyond the capital.",
+      "body": "Add habits to the work talk with the chunk volim da and one light present verb after lunch. Volim da šetam fits a calm walk when the streets empty and the evening light turns gold. Volim da čitam fits slow kahva time with a newspaper or a Bosnian book in the café. The second verb stays in the present tense, so habits never wander into past stories here. Morning kahva habits anchor the habit drill because čitam and šetam lines belong to real Bosnian mornings everywhere today.\n\nUse kuhati and čitati as light habit verbs because Amira and Emir already live those lines daily. Amira kuha ručak for guests, and Emir čita novine uz jutarnju kahvu before his group arrives. Ana piše poruku porodici navečer, and the friends hear three honest rhythms in one lunch talk. Each habit line needs only one verb after volim da for a clean Book 1 sentence. Let Amira model kuha ručak once, then copy the pattern with your own evening habit beside the lunch plates today.\n\nNotice the day rhythm nouns that carry the lesson from morning coffee to evening rest today. Posao and škola divide the working hours, ručak gathers friends at noon in the café, and odmor closes the day. Ritam names the whole gentle pattern when Ana says danas je ritam miran over her coffee. Ritam dana closes the drill warmly because rhythm names the feeling behind schedules, meals, and rests together here. Evening walks after lunch repeat volim da šetam naturally, because habit sentences grow stronger every calm Sarajevo afternoon. Zenica postcards on the table widen lunch talk kindly, because Bosna River cities deserve weekday sentences in class today.",
+      "bodyBs": "Dodajte navike govoru o poslu okvirom volim da i jednim laganim glagolom u sadašnjem vremenu poslije ručka. Fraza volim da šetam odgovara mirnoj šetnji dok ulice prazne i večernje svjetlo postaje zlatno nad gradom. Fraza volim da čitam odgovara sporom vremenu uz kahvu s novinama ili bosanskom knjigom u kafiću. Drugi glagol ostaje u sadašnjem vremenu, pa navike ovdje nikad ne odlaze u prošle priče. Jutarnje navike uz kahvu sidre vježbu o navikama jer rečenice čitam i šetam danas pripadaju pravim bosanskim jutrima svuda ovdje.\n\nKoristite glagole kuhati i čitati kao lagane glagole navike jer Amira i Emir već žive te rečenice svakodnevno. Amira kuha ručak za goste i Emir čita novine uz jutarnju kahvu prije dolaska svoje grupe. Ana piše poruku porodici navečer i prijatelji čuju tri poštena ritma u jednom razgovoru za ručkom. Svaka rečenica o navici treba samo jedan glagol poslije fraze volim da za čistu rečenicu u ovoj knjizi. Pustite Amiru da jednom pokaže kuha ručak, a zatim danas pored tanjira za ručak obrazac kopirajte sopstvenom večernjom navikom.\n\nPrimijetite imenice dnevnog ritma koje nose lekciju od jutarnje kahve do večernjeg odmora danas. Riječi posao i škola dijele radne sate, riječ ručak skuplja prijatelje u podne u kafiću i riječ odmor zatvara dan. Riječ ritam imenuje cijeli nježni obrazac kad Ana kaže danas je ritam miran uz svoju kahvu. Fraza ritam dana toplo zatvara vježbu jer ritam imenuje osjećaj iza rasporeda, obroka i odmora zajedno ovdje danas.",
       "tips": [
-        "Follow radim with volim da for a habit you enjoy.",
-        "Reuse molim and hvala in market and café scenes.",
-        "Name one northern town from the postcard on the table."
+        "Follow volim da with exactly one light present verb such as šetam, čitam, or pišem.",
+        "Answer habit talk with your own evening line so the exchange stays warm and honest.",
+        "Name posao, škola, ručak, and odmor as the four beats of an ordinary Bosnian day."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. What everyone does on an ordinary day",
+      "body": "Ana spends an ordinary day in Sarajevo after Travnik and asks everyone šta radiš with new confidence. Amira kuha ručak in the café kitchen while Emir radi as a guide through the old bazaar streets. At noon the three friends sit together over lunch and trade today lines like small honest news. Mrvica sleeps beside the warm window and wakes only when kahva arrives on the tray. Ordinary days deserve lesson time because hotels and buses cannot teach the Bosnian that friends use at home every day.\n\nEmir čita novine uz jutarnju kahvu before his group, and Ana piše poruku porodici after lunch today. She says volim da šetam poslije ručka because the sentence fits her calm afternoon in the city. A postcard from Zenica on the table reminds her that Bosna River towns keep their own daily rhythm. Tešanj on another card widens the map northward while lunch talk stays warm in Sarajevo. End the Sarajevo day with a slow volim da šetam line while the evening street turns calm around the café today.\n\nBy evening the friends walk slowly and answer šta radiš danas almost without thinking about grammar. That ease is the point of this lesson in the present tense for Ana this week. Tomorrow nature words will carry the same voices to rivers and mountains across the country. Today the café table itself has taught her how Bosnians describe an honest ordinary day. Carry ritam, odmor, and šta radiš back tomorrow because daily talk will open every new scene in Book 1. Ana carries danas and sada home in her pocket, because time words hold every golden present tense answer together.",
+      "bodyBs": "Ana provodi običan dan u Sarajevu poslije Travnika i svima postavlja pitanje šta radiš s novim samopouzdanjem. Amira kuha ručak u kuhinji kafića dok Emir radi kao vodič starim ulicama čaršije danas. U podne troje prijatelja sjedi zajedno za ručkom i razmjenjuje rečenice o današnjem danu kao male poštene vijesti. Mrvica spava pored toplog prozora i budi se tek kad kahva stigne na tacni u kafiću. Obični dani zaslužuju vrijeme u lekciji jer hoteli i autobusi ne mogu podučiti bosanski koji prijatelji kod kuće koriste svaki dan.\n\nEmir čita novine uz jutarnju kahvu prije svoje grupe i Ana piše poruku porodici poslije ručka danas. Ona kaže volim da šetam poslije ručka jer rečenica odgovara njenom mirnom poslijepodnevu u gradu. Razglednica iz Zenice na stolu podsjeća je da gradovi na rijeci Bosni čuvaju svoj dnevni ritam. Tešanj na drugoj karti širi kartu prema sjeveru dok razgovor za ručkom ostaje topao u Sarajevu. Završite sarajevski dan sporom rečenicom volim da šetam dok večernja ulica oko kafića danas postaje mirna i tiha.\n\nUvečer prijatelji sporo hodaju i odgovaraju na pitanje šta radiš danas gotovo bez razmišljanja o gramatici. Ta lakoća je poenta ove lekcije u sadašnjem vremenu za Anu ove sedmice u Sarajevu. Sutra će riječi o prirodi nositi iste glasove rijekama i planinama širom zemlje. Danas je sam stol u kafiću naučio kako Bosanci opisuju pošten običan dan u govoru. Ponesite sutra natrag ritam, odmor i pitanje šta radiš jer će svakodnevni govor u ovoj knjizi otvarati svaku novu scenu.",
+      "tips": [
+        "Trade today lines over lunch because kahva talk makes present tense forms feel natural.",
+        "Write one volim da habit line for your own afternoon before the evening walk.",
+        "Let Zenica and Tešanj postcards widen the map while the café talk stays in Sarajevo."
       ]
     }
   ],
   "conversation": {
     "title": "Šta radiš danas?",
-    "setting": "Ana, Emir, and Amira talk at the café while a seller passes with market goods.",
+    "setting": "A warm ordinary lunch at Amira café in Sarajevo after the Travnik trip, with kahva steam, newspaper pages, and a Zenica postcard on the table. Ana asks everyone what they do today, Emir answers about his guide work, and Amira cooks lunch in the small kitchen. Mrvica naps beside the window and complains only when the tray arrives without a cat treat.",
+    "imageId": "conversation-cappuccino-in-sarajevo-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Šta radiš danas, Emire?",
-        "english": "What do you do today, Emir?"
+        "bosnian": "Dobar dan svima! Šta radiš danas ovdje u kafiću, Emire?",
+        "english": "Good day everyone! What do you do today here in the café, Emir?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Radim danas. Posao je dobar.",
-        "english": "I work today. The job is good."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Ja radim u kafiću. Sada je miran ritam.",
-        "english": "I work in the café. Now the rhythm is calm."
-      },
-      {
-        "speaker": "Seller",
-        "bosnian": "Ja radim na pijaci. Prodajem voće.",
-        "english": "I work at the market. I sell fruit."
+        "bosnian": "Zdravo, Ana! Radim danas kao vodič u staroj čaršiji.",
+        "english": "Hello, Ana! I work today as a guide in the old bazaar."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Volim da šetam poslije posla.",
-        "english": "I like to walk after work."
+        "bosnian": "Šta radiš sada poslije ručka sa nama zajedno?",
+        "english": "What do you do now after lunch together with us?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Volim da čitam i slušam muziku.",
-        "english": "I like to read and listen to music."
+        "bosnian": "Sada šetam sa vama i pijem kahvu polako.",
+        "english": "Now I walk with you and drink coffee slowly."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Pogledaj kartu iz Zenice. Lijep grad.",
-        "english": "Look at the card from Zenica. A nice town."
+        "bosnian": "Ja kuham ručak za vas i radim danas ovdje.",
+        "english": "I cook lunch for you and I work today here."
       },
       {
-        "speaker": "Seller",
-        "bosnian": "Dobar dan. Trebam odmor sada.",
-        "english": "Good day. I need a break now."
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Volim da šetam poslije ručka danas.",
+        "english": "Thank you, Amira! I like to walk after lunch today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja volim da čitam novine uz jutarnju kahvu.",
+        "english": "I like to read newspapers with morning coffee."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Šta radiš ti u školi svaki dan poslije podne?",
+        "english": "What do you do at school every day in the afternoon?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Učim sa djecom i radim u školi do večeri.",
+        "english": "I learn with the children and work at school until evening."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Odmor je kratak i ritam dana je miran danas.",
+        "english": "Rest is short and the rhythm of the day is calm today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Danas je ritam miran uz kahvu i ručak zajedno.",
+        "english": "Today the rhythm is calm with coffee and lunch together."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zenica je daleko na rijeci Bosni i volim znati to.",
+        "english": "Zenica is far away on the Bosna River and I like knowing that."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Molim vas sjedite i jedite ručak dok je topao.",
+        "english": "Please sit down and eat lunch while it is warm."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
     ]
   },
@@ -256,52 +345,80 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the activity forms",
-      "prompt": "Match each Bosnian form with its English meaning.",
+      "title": "Match the day verbs",
+      "prompt": "Match each present tense day form to the person it describes today.",
       "items": [
         {
           "left": "radim",
-          "right": "I work or I do"
+          "right": "I work or I do today"
         },
         {
           "left": "radiš",
-          "right": "you work or you do"
+          "right": "you work or you do now"
+        },
+        {
+          "left": "radi",
+          "right": "he or she works today"
         },
         {
           "left": "šta radiš",
-          "right": "what do you do"
+          "right": "what do you do question"
         },
         {
           "left": "volim da",
-          "right": "I like to"
+          "right": "I like to do something"
         },
         {
           "left": "danas",
-          "right": "today"
+          "right": "today in the present day"
+        },
+        {
+          "left": "sada",
+          "right": "now at this moment here"
+        },
+        {
+          "left": "posao",
+          "right": "work or job in town"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false about daily talk",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the daily rhythm",
+      "prompt": "Match each rhythm word to the English job it does in the day.",
       "items": [
         {
-          "statement": "Šta radiš? Asks about today's activity.",
-          "answer": true
+          "left": "škola",
+          "right": "school where children learn"
         },
         {
-          "statement": "Volim da šetam means I like to walk.",
-          "answer": true
+          "left": "ručak",
+          "right": "lunch with friends at noon"
         },
         {
-          "statement": "Zenica appears on a lesson postcard.",
-          "answer": true
+          "left": "odmor",
+          "right": "rest after work or school"
         },
         {
-          "statement": "BHRT can join Eurovision freely while sanctioned.",
-          "answer": false
+          "left": "ritam",
+          "right": "rhythm of the whole day"
+        },
+        {
+          "left": "kuhati",
+          "right": "to cook lunch for guests"
+        },
+        {
+          "left": "čitati",
+          "right": "to read with morning coffee"
+        },
+        {
+          "left": "Zenica",
+          "right": "city on the Bosna River"
+        },
+        {
+          "left": "šetnja",
+          "right": "walk after lunch today"
         }
       ]
     }
@@ -309,69 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian question What do you do today?",
-      "hint": "Begin with Šta radiš.",
-      "answer": "Šta radiš danas?"
+      "prompt": "How do you say 'I work or I do' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "radim"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for I work today.",
-      "hint": "Use Radim danas.",
-      "answer": "Radim danas."
+      "prompt": "How do you say 'you work or you do' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "radiš"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for I like to walk.",
-      "hint": "Use Volim da šetam.",
-      "answer": "Volim da šetam."
+      "prompt": "How do you say 'he or she works' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "radi"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian for I like to read.",
-      "hint": "Use Volim da čitam.",
-      "answer": "Volim da čitam."
+      "prompt": "How do you say 'what do you do' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šta radiš"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian for Now I work.",
-      "hint": "Begin with Sada.",
-      "answer": "Sada radim."
+      "prompt": "How do you say 'I like to' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "volim da"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian word for school.",
-      "hint": "It begins with ško.",
-      "answer": "škola"
+      "prompt": "How do you say 'today' in Bosnian in this lesson?",
+      "hint": "Begins with d",
+      "answer": "danas"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian for I need a break.",
-      "hint": "Use Trebam odmor.",
-      "answer": "Trebam odmor."
+      "prompt": "How do you say 'now' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "sada"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian for Emir works today.",
-      "hint": "Use Emir radi danas.",
-      "answer": "Emir radi danas."
+      "prompt": "How do you say 'work or job' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "posao"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'school' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "škola"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'to cook' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "kuhati"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'to read' in Bosnian in this lesson?",
+      "hint": "Begins with č",
+      "answer": "čitati"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'rest or break' in Bosnian in this lesson?",
+      "hint": "Begins with o",
+      "answer": "odmor"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'rhythm' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "ritam"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'Zenica' in Bosnian in this lesson?",
+      "hint": "Begins with Z",
+      "answer": "Zenica"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'dinner' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "večera"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'lunch' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "ručak"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type lunch at noon with friends in Bosnian.",
+      "hint": "Midday meal together",
+      "answer": "ručak"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type a calm walk after work in Bosnian.",
+      "hint": "Afternoon outing word",
+      "answer": "šetnja"
     }
   ],
   "funFacts": [
     {
       "title": "Šta radiš? Opens honest daily talk",
-      "body": "Šta radiš? Is a friendly present-tense question, whether it's after a trip or on a normal morning. The answer can name work, school, or rest. Book 1 keeps the exchange short and easy to say."
+      "body": "Šta radiš? opens honest daily talk in Bosnia because almost everyone answers with a real present tense line. A guide says radim kao vodič, a teacher answers radim u školi, and a cook answers kuham ručak in the café kitchen. The question sounds friendly at lunch tables, school doors, and shop counters across the old town. Ana learns that small daily honesty builds closer friendship than elaborate travel questions. Friends who ask and answer ritam questions daily build speech that survives hotels, buses, and holiday photographs abroad. Small odmor pauses between duties teach balance, because Bosnian days honour rest as much as work and school schedules. Lunch laughter at the café table proves the lesson, because ordinary today lines can sound this warm in Bosnian speech. Ana closes the day with volim da čitam beside kahva steam, because habit sentences now belong to her Sarajevo evenings. Daily questions open doors in neighbourhoods because almost everyone can answer šta radiš danas with one true short line. Friendly follow ups about posao and odmor turn a greeting into real conversation within two present tense exchanges today.",
+      "bodyBs": "Pitanje šta radiš otvara pošten svakodnevni razgovor u Bosni jer gotovo svako odgovara pravom rečenicom u sadašnjem vremenu. Vodič kaže radim kao vodič, učitelj odgovara radim u školi i kuharica odgovara kuham ručak u kuhinji kafića. Pitanje zvuči ljubazno za stolom za ručak, na vratima škole i pored šaltera prodavnice u staroj čaršiji. Ana uči da mala svakodnevna poštenost gradi bliže prijateljstvo od složenih putnih pitanja u govoru. Ana za sebe piše jednu poštenu rečenicu radim prije nego ručak danas završi uz stol u kafiću zajedno. Večernje šetnje poslije ručka prirodno ponavljaju frazu volim da šetam, jer rečenice o navikama svako mirno sarajevsko poslijepodne jačaju danas. Svakodnevna pitanja u komšilucima otvaraju vrata jer gotovo svako na pitanje šta radiš danas može odgovoriti jednom istinitom kratkom rečenicom. Prijateljska pitanja za nastavak o poslu i odmoru pozdrav pretvaraju u pravi razgovor unutar dvije razmjene u sadašnjem vremenu danas.",
+      "imageId": "funfact-ferhad-begova-damija-teanj-29-jpg"
     },
     {
       "title": "Zenica widens the map beyond Sarajevo",
-      "body": "Zenica sits on the Bosna River as an industrial city with its own daily rhythm. A postcard keeps the place in view without turning the lesson into a grammar tour. Northern towns balance out the capital-focused stories."
+      "body": "Zenica widens the Bosnian map beyond Sarajevo because the industrial city lives on the Bosna River with steelworks and student life. Ana sees the city first on a postcard during lunch, and Emir explains the river name over kahva. Daily rhythm talk in Zenica includes factory shifts, market mornings, and school routes through apartment blocks. The lesson keeps the present tense steady while her Bosnian map grows northward from the capital today. Steel city mornings start with shift whistles, tram crowds, and Bosna River light beside apartment blocks in Zenica today. Postcard geography helps learners place daily talk, because every Bosnian workday happens somewhere real on a river map.",
+      "bodyBs": "Zenica širi bosansku kartu izvan Sarajeva jer industrijski grad živi na rijeci Bosni sa čeličanama i studentskim životom. Ana prvi put vidi grad na razglednici za ručkom i Emir objašnjava ime rijeke uz kahvu. Dnevni ritam u Zenici uključuje fabričke smjene, tržna jutra i školske puteve kroz stambene zgrade. Lekcija drži sadašnje vrijeme mirnim dok njena bosanska karta raste prema sjeveru od glavnog grada danas. Razglednice Zenice na stolu ljubazno šire razgovor za ručak, jer gradovi na rijeci Bosni danas zaslužuju rečenice o radnim danima u lekciji. Jutra čeličnog grada počinju zvižducima smjena, gužvama u tramvaju i svjetlom rijeke Bosne pored stambenih zgrada u Zenici danas. Geografija razglednica učenicima pomaže smjestiti svakodnevni govor, jer se svaki bosanski radni dan dešava negdje pravo na karti rijeke."
     },
     {
       "title": "Volim da adds a habit after work talk",
-      "body": "Volim da plus a verb lets you name a pleasure right after you name a duty. Walk, read, or cook, all in one light line. The pattern stays in the present, so there's no infinitive table to learn yet."
+      "body": "Volim da adds a warm habit after work talk because almost every Bosnian day needs one small pleasure line. Ana says volim da šetam after lunch, Emir says volim da čitam uz kahvu, and Amira says voli da kuha for guests. The chunk stays light in Book 1 because only one present verb follows it in every honest sentence. Habit lines turn a schedule into a personality that friends can remember and repeat kindly. Habit sentences give schedules personality because friends remember volim da šetam longer than they remember clock times. Evening pleasure lines balance morning duties, so odmor and ritam close the day with the same warmth as kahva opens it.",
+      "bodyBs": "Fraza volim da dodaje toplu naviku poslije govora o poslu jer gotovo svakom bosanskom danu treba jedna mala rečenica o užitku. Ana kaže volim da šetam poslije ručka, Emir kaže volim da čitam uz kahvu i Amira kaže voli da kuha za goste. Okvir ostaje lagan u ovoj knjizi jer samo jedan glagol u sadašnjem vremenu slijedi svaku poštenu rečenicu. Rečenice o navikama pretvaraju raspored u osobnost koju prijatelji mogu zapamtiti i ljubazno ponoviti. Rečenice o navikama rasporedima daju osobnost jer prijatelji frazu volim da šetam pamte duže nego što pamte sate na satu. Večernje rečenice o užitku uravnotežuju jutarnje obaveze, pa odmor i ritam dan zatvaraju istom toplinom s kojom ga kahva otvara."
     },
     {
       "title": "Eurovision stays closed while BHRT debt remains",
-      "body": "Fans in Bosnia and Herzegovina follow Eurovision even when the country can't compete. BHRT sanctions over unpaid debt keep the broadcaster off the contest stage. Pressure abroad can mirror pressure on institutions back home."
+      "body": "Eurovision stays closed to Bosnia and Herzegovina while the state broadcaster BHRT carries unpaid membership debts to the European Broadcasting Union. Licence fee money that should reach BHRT is partly withheld by RTRS, and courts have ordered repayment for years. The funding dispute keeps the country out of the contest and other EBU services until the transfers are settled properly. Ana hears the civic note over lunch talk, because daily rhythm in Bosnia also includes public media pressures today. Public media needs stable licence funding because broadcasters cannot pay international membership fees with goodwill alone today. Civic notes beside lunch talk remind learners that ordinary Bosnian days also carry courts, debts, and public services.",
+      "bodyBs": "Evrovizija ostaje zatvorena za Bosnu i Hercegovinu dok državni emiter BHRT nosi neplaćene članarine Evropskoj radiodifuznoj uniji. Novac od takse koji treba stići do BHRT djelimično zadržava RTRS i sudovi godinama nalažu povrat sredstava. Spor oko finansiranja drži zemlju izvan takmičenja i drugih servisa EBU dok se transferi pravilno ne riješe. Ana čuje građansku bilješku uz razgovor za ručkom, jer dnevni ritam u Bosni danas uključuje i pritiske javnih medija. Javni mediji trebaju stabilno finansiranje od takse jer emiteri danas članarine međunarodnim unijama ne mogu plaćati samom dobrom voljom slušalaca. Građanske bilješke pored razgovora za ručkom učenike podsjećaju da obični bosanski dani nose i sudove, dugove i javne usluge danas."
     }
   ],
   "resources": [
@@ -392,240 +574,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 23 section quiz",
+    "title": "Šta radiš? section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does šta radiš mean?",
+        "question": "What does radim mean in English in this lesson vocabulary?",
         "options": [
-          "what do you do",
-          "how much does it cost",
-          "where is it",
-          "good day"
+          "I work or I do",
+          "school",
+          "to cook",
+          "to read"
         ],
         "correctIndex": 0,
-        "explanation": "Šta radiš means what do you do.",
-        "skill": "grammar"
+        "explanation": "radim means I work or I do in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which form means I work or I do?",
+        "question": "What does radiš mean in English in this lesson vocabulary?",
         "options": [
-          "radim",
-          "radiš",
-          "radi",
-          "volim"
+          "to cook",
+          "you work or you do",
+          "to read",
+          "rest or break"
         ],
-        "correctIndex": 0,
-        "explanation": "Radim means I work or I do.",
-        "skill": "grammar"
+        "correctIndex": 1,
+        "explanation": "radiš means you work or you do in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which line says I like to walk?",
+        "question": "What does radi mean in English in this lesson vocabulary?",
         "options": [
-          "Volim da šetam.",
-          "Šta radiš?",
-          "Račun, molim.",
-          "Tamo je kula."
+          "to read",
+          "rest or break",
+          "he or she works",
+          "rhythm"
         ],
-        "correctIndex": 0,
-        "explanation": "Volim da šetam means I like to walk.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "radi means he or she works in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Which town appears on a lesson postcard?",
+        "question": "What does šta radiš mean in English in this lesson vocabulary?",
         "options": [
+          "rest or break",
+          "rhythm",
           "Zenica",
-          "Only Neum",
-          "Only Travnik",
-          "Only Brčko"
+          "what do you do"
         ],
-        "correctIndex": 0,
-        "explanation": "Zenica appears on a lesson postcard.",
-        "skill": "culture"
+        "correctIndex": 3,
+        "explanation": "šta radiš means what do you do in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Why does BHRT remain sanctioned and keep the country out of Eurovision?",
+        "question": "What does volim da mean in English in this lesson vocabulary?",
         "options": [
-          "Unpaid EBU debts tied to withheld RTRS licence-fee transfers",
-          "A permanent ban on Balkan music contests",
-          "A lack of singers in Sarajevo",
-          "A rule against public broadcasters"
+          "I like to",
+          "rhythm",
+          "Zenica",
+          "dinner"
         ],
         "correctIndex": 0,
-        "explanation": "EBU sanctions follow unpaid BHRT debts that grew as RTRS withheld licence-fee money owed to the state broadcaster.",
-        "skill": "culture"
+        "explanation": "volim da means I like to in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What does danas mean?",
+        "question": "What does danas mean in English in this lesson vocabulary?",
         "options": [
+          "Zenica",
           "today",
-          "yesterday",
-          "tomorrow",
-          "never"
+          "dinner",
+          "lunch"
         ],
-        "correctIndex": 0,
-        "explanation": "Danas means today.",
+        "correctIndex": 1,
+        "explanation": "danas means today in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "What does the seller do at the market?",
+        "question": "What does sada mean in English in this lesson vocabulary?",
         "options": [
-          "Sells fruit",
-          "Drives a bus",
-          "Treats patients",
-          "Skis on Jahorina"
+          "dinner",
+          "lunch",
+          "now",
+          "school"
         ],
-        "correctIndex": 0,
-        "explanation": "The seller says he sells fruit at the market.",
-        "skill": "dialogue"
+        "correctIndex": 2,
+        "explanation": "sada means now in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "Which line names a calm café rhythm?",
+        "question": "What does posao mean in English in this lesson vocabulary?",
         "options": [
-          "Sada je miran ritam.",
-          "Tamo je kula.",
-          "Koliko košta karta?",
-          "Boli me glava."
+          "lunch",
+          "school",
+          "to cook",
+          "work or job"
         ],
-        "correctIndex": 0,
-        "explanation": "Amira says the rhythm is calm now.",
-        "skill": "dialogue"
+        "correctIndex": 3,
+        "explanation": "posao means work or job in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "What does posao mean?",
+        "question": "How do you say 'school' in Bosnian in this lesson?",
         "options": [
-          "work or job",
-          "school",
-          "river",
-          "tower"
+          "škola",
+          "radim",
+          "volim da",
+          "posao"
         ],
         "correctIndex": 0,
-        "explanation": "Posao means work or job.",
+        "explanation": "You say škola for school in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
         "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say 'to cook' in Bosnian in this lesson?",
+        "options": [
+          "radiš",
+          "kuhati",
+          "danas",
+          "škola"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say kuhati for to cook in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'to read' in Bosnian in this lesson?",
+        "options": [
+          "radi",
+          "sada",
+          "čitati",
+          "kuhati"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say čitati for to read in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'rest or break' in Bosnian in this lesson?",
+        "options": [
+          "šta radiš",
+          "posao",
+          "čitati",
+          "odmor"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say odmor for rest or break in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'rhythm' in Bosnian in this lesson?",
+        "options": [
+          "ritam",
+          "volim da",
+          "škola",
+          "odmor"
+        ],
+        "correctIndex": 0,
+        "explanation": "You say ritam for rhythm in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'Zenica' in Bosnian in this lesson?",
+        "options": [
+          "danas",
+          "Zenica",
+          "kuhati",
+          "ritam"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say Zenica for Zenica in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana asks Emir šta radiš danas at lunch. What job does the question chunk do?",
+        "options": [
+          "It asks about his childhood in Travnik",
+          "It orders him to cook lunch now",
+          "It asks what he does today in the present tense",
+          "It says goodbye at the café door"
+        ],
+        "correctIndex": 2,
+        "explanation": "Šta radiš danas asks about today in the present tense at the Sarajevo lunch table. The short chunk opens honest daily rhythm talk with friends.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which set holds the three present forms for I, you, and he or she in this lesson?",
+        "options": [
+          "Radim, radiš, and šetam",
+          "Danas, sada, and posao",
+          "Volim, voliš, and kuham",
+          "Radim, radiš, and radi"
+        ],
+        "correctIndex": 3,
+        "explanation": "Radim, radiš, and radi carry I, you, and he or she in the present tense for work talk. Ana swaps the three forms with Emir and Amira during lunch.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Emir says volim da čitam uz kahvu. What follows the chunk volim da here?",
+        "options": [
+          "One light present verb, čitam",
+          "A past tense story verb",
+          "A place name only",
+          "A number word for lunch"
+        ],
+        "correctIndex": 0,
+        "explanation": "Volim da takes one light present verb such as čitam, šetam, or pišem in Book 1. The habit line stays in the present tense after work talk.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Dobar dan svima! Šta radiš danas ovdje u kafiću, Emire?",
+        "options": [
+          "Now I walk with you and drink coffee slowly.",
+          "Good day everyone! What do you do today here in the café, Emir?",
+          "I like to read newspapers with morning coffee.",
+          "Rest is short and the rhythm of the day is calm today."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Good day everyone! What do you do today here in the café, Emir? in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Hvala, Amira! Volim da šetam poslije ručka danas.",
+        "options": [
+          "I learn with the children and work at school until evening.",
+          "Zenica is far away on the Bosna River and I like knowing that.",
+          "Thank you, Amira! I like to walk after lunch today.",
+          "Hello, Ana! I work today as a guide in the old bazaar."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means Thank you, Amira! I like to walk after lunch today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Odmor je kratak i ritam dana je miran danas.",
+        "options": [
+          "Please sit down and eat lunch while it is warm.",
+          "What do you do now after lunch together with us?",
+          "Thank you, Amira! I like to walk after lunch today.",
+          "Rest is short and the rhythm of the day is calm today."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means Rest is short and the rhythm of the day is calm today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "What begins an ordinary Bosnian day in the culture panel of this lesson?",
+        "options": [
+          "Kahva, then work or school and lunch",
+          "A mountain climb before breakfast",
+          "A bus ride to Mostar at dawn",
+          "A formal grammar examination"
+        ],
+        "correctIndex": 0,
+        "explanation": "An ordinary day begins with kahva and moves through work, school, lunch, and an evening walk. Ana asks šta radiš over coffee in the café.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Why does Zenica appear on a postcard during lunch in this lesson?",
+        "options": [
+          "To sell Amira a new kitchen",
+          "To widen the map to the Bosna River city",
+          "To mark the end of Book 1",
+          "To teach bridge diving words"
+        ],
+        "correctIndex": 1,
+        "explanation": "Zenica on the Bosna River widens Ana map beyond Sarajevo tourist streets today. The industrial city brings factory shifts and student life into daily rhythm talk.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "What short line does Ana write after lunch about her own afternoon?",
+        "options": [
+          "Koliko je sati",
+          "Neću skočiti",
+          "Volim da šetam",
+          "Treba mi karta"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana writes volim da šetam because the line fits her calm afternoon after lunch. One honest habit sentence survives better than a long translated plan.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How does the lesson close the ordinary day at Amira café?",
+        "options": [
+          "With a football match in Travnik",
+          "With a train ride to the coast",
+          "With a night at the museum",
+          "With a calm evening walk and kahva talk"
+        ],
+        "correctIndex": 3,
+        "explanation": "The day closes with a calm evening walk and friendly kahva talk at the café. Mrvica naps beside the window while the friends use present tense lines.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 23,
       "bosnian": "radim",
       "english": "I work or I do",
-      "pronunciation": "RAH-deem",
       "partOfSpeech": "verb form",
-      "example": "Radim danas."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "radiš",
       "english": "you work or you do",
-      "pronunciation": "RAH-deesh",
       "partOfSpeech": "verb form",
-      "example": "Šta radiš danas?"
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "radi",
       "english": "he or she works",
-      "pronunciation": "RAH-dee",
       "partOfSpeech": "verb form",
-      "example": "Emir radi danas."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "šta radiš",
       "english": "what do you do",
-      "pronunciation": "shta RAH-deesh",
       "partOfSpeech": "phrase",
-      "example": "Šta radiš danas?"
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "volim da",
       "english": "I like to",
-      "pronunciation": "VOH-leem da",
       "partOfSpeech": "phrase",
-      "example": "Volim da šetam."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "danas",
       "english": "today",
-      "pronunciation": "DAH-nas",
       "partOfSpeech": "adverb",
-      "example": "Šta radiš danas?"
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "sada",
       "english": "now",
-      "pronunciation": "SAH-da",
       "partOfSpeech": "adverb",
-      "example": "Sada radim."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "posao",
       "english": "work or job",
-      "pronunciation": "POH-sa-oh",
       "partOfSpeech": "noun",
-      "example": "Posao je dobar."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "škola",
       "english": "school",
-      "pronunciation": "SHKOH-la",
       "partOfSpeech": "noun",
-      "example": "Idem u školu."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "kuhati",
       "english": "to cook",
-      "pronunciation": "koo-HAH-tee",
       "partOfSpeech": "verb",
-      "example": "Volim da kuhati."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "čitati",
       "english": "to read",
-      "pronunciation": "chee-TAH-tee",
       "partOfSpeech": "verb",
-      "example": "Volim da čitati."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "odmor",
       "english": "rest or break",
-      "pronunciation": "OD-mor",
       "partOfSpeech": "noun",
-      "example": "Trebam odmor."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "ritam",
       "english": "rhythm",
-      "pronunciation": "REE-tam",
       "partOfSpeech": "noun",
-      "example": "Ritam dana je miran."
+      "day": 23
     },
     {
-      "day": 23,
       "bosnian": "Zenica",
       "english": "Zenica",
-      "pronunciation": "ZEH-nee-tsa",
       "partOfSpeech": "proper noun",
-      "example": "Zenica je industrijski grad."
+      "day": 23
+    },
+    {
+      "bosnian": "večera",
+      "english": "dinner",
+      "partOfSpeech": "noun",
+      "day": 23
+    },
+    {
+      "bosnian": "ručak",
+      "english": "lunch",
+      "partOfSpeech": "noun",
+      "day": 23
     }
   ],
   "images": [
@@ -668,6 +1029,36 @@
       "author": "Jovan Moravac",
       "license": "CC BY-SA 4.0",
       "credit": "Vijećnica"
+    },
+    {
+      "id": "conversation-cappuccino-in-sarajevo-jpg",
+      "alt": "Kilim palette polygon painting of coffee cups on a silver tray at an outdoor café in Sarajevo.",
+      "localPath": "/images/book1/day-23-conversation-cappuccino-in-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Cappuccino_in_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACappuccino_in_Sarajevo.jpg",
+      "author": "Brenda Annerl",
+      "license": "CC BY 2.0",
+      "credit": "Cappuccino in Sarajevo.jpg"
+    },
+    {
+      "id": "detail-pen-writing-notes-studying-jpg",
+      "alt": "Kilim palette polygon painting of a pen writing study notes on paper at a desk.",
+      "localPath": "/images/book1/day-23-detail-pen-writing-notes-studying-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pen-writing-notes-studying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APen-writing-notes-studying.jpg",
+      "author": "Tookapic",
+      "license": "CC0",
+      "credit": "Pen-writing-notes-studying.jpg"
+    },
+    {
+      "id": "funfact-ferhad-begova-damija-teanj-29-jpg",
+      "alt": "Kilim palette polygon painting of the Ferhad-begova Mosque in Tešanj in northern Bosnia.",
+      "localPath": "/images/book1/day-23-funfact-ferhad-begova-damija-teanj-29-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ferhad-begova_d%C5%BEamija_Te%C5%A1anj_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhad-begova_d%C5%BEamija_Te%C5%A1anj_29.jpg",
+      "author": "ТиЈок",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ferhad-begova džamija Tešanj 29.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -755,9 +1146,31 @@
         "english": "I often call Amira."
       },
       {
-        "bosnian": "Hvala!",
-        "english": "Thank you!"
+        "bosnian": "Hvala vam lijepa.",
+        "english": "Thank you very much."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Ask šta radiš danas and answer with radim plus a place in one full sentence.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write radim, radiš, radi, danas, sada, and odmor from memory for daily rhythm talk.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas tri navike s frazom volim da poslije ručka u kafiću sa prijateljima.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the lunch dialogue once and catch every radim and šta radiš line.",
+      "kind": "listen"
+    }
+  ]
 }

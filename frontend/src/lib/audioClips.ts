@@ -40,6 +40,9 @@ export function grammarDialogueClipId(chapter: number, lineIndex: number) {
 export function collectGrammarSpokenLines(chapter: {
   knownLine?: { speaker?: string; bosnian?: string; english?: string };
   look?: { items?: { speaker?: string; bosnian: string; english?: string }[] };
+  conversation?: {
+    lines?: { speaker?: string; bosnian: string; english?: string }[];
+  };
 }): { speaker: string; bosnian: string; english: string }[] {
   const lines: { speaker: string; bosnian: string; english: string }[] = [];
   const seen = new Set<string>();
@@ -54,6 +57,7 @@ export function collectGrammarSpokenLines(chapter: {
       english: line.english || "",
     });
   };
+  (chapter.conversation?.lines || []).forEach(add);
   add(chapter.knownLine);
   (chapter.look?.items || []).forEach(add);
   return lines;

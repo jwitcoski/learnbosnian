@@ -5,468 +5,954 @@
   "titleEn": "Present tense for real",
   "theme": "Želim, želiš, and želi show that who hangs on the end of the doing-word.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Fresh pedagogy polish after Fact Checker. Theme and englishLies slogan/grammar fixes; look gloss fragments expanded; pattern close softened. Bosnian present forms retained (želim/želiš/želi…, radim…rade, idem…idu, sam…su, pijem/piju, imam). Status draft; reviewedAt null. Pending human publish decision. Soft-gap 0-8 pass 2026-09-09T14:59:41Z: t10 → oni/žele (table undrilled as target). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn the full now-map for doing-words you already say in pieces. Book 1 gave you želim, volim, and imam as ready chunks. Those endings are the same family on almost every everyday verb. English hangs I, you, and they in front and leaves the verb mostly still. Bosnian hangs the who on the end of the doing-word. This chapter is only the present map. Aspect and past wait for later."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because the lines I want, you want, and they want keep the word want almost untouched. A tiny s on wants is the whole show for he and she. Bosnian changes the end for nearly every who, so želim is I want, želiš is you want, and želi is he or she wants. The little words ja and ti are optional once the ending is clear. Schools call this prezent, which means the present. You can keep saying the now-map and still be right."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. That m on želim is the I mark. Emir can say Želiš kahvu when he means you want coffee, and Amira can say Želi kahvu when she means he or she wants coffee. Same verb stem. Different who. Today you stop treating želim as a frozen tourist phrase and start seeing the whole row.",
-    "speaker": "Ana",
-    "bosnian": "Želim kahvu.",
-    "english": "I want coffee."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "Most everyday verbs take a short who-ending in the present. Ja takes m, so želim and radim. Ti takes š, so želiš and radiš. On, ona, and ono often take a bare ending, so želi and radi. Mi takes mo, and vi takes te. They often take e, as in žele and rade, and some families take ju instead, as in piju from piti. Željeti and raditi are honest samples from the same town words you already know. You can keep ja and ti off the page when the ending already says who, and you learn the row first before watching for a few pests that refuse the cheat sheet.",
-    "table": {
-      "headers": [
-        "Who",
-        "Ending",
-        "željeti",
-        "raditi"
-      ],
-      "rows": [
-        [
-          "ja (I)",
-          "-m",
-          "želim",
-          "radim"
-        ],
-        [
-          "ti (you)",
-          "-š",
-          "želiš",
-          "radiš"
-        ],
-        [
-          "on / ona (he / she)",
-          "(bare)",
-          "želi",
-          "radi"
-        ],
-        [
-          "mi (we)",
-          "-mo",
-          "želimo",
-          "radimo"
-        ],
-        [
-          "vi (you all / polite)",
-          "-te",
-          "želite",
-          "radite"
-        ],
-        [
-          "oni (they)",
-          "-e",
-          "žele",
-          "rade"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two everyday verbs refuse the neat row, and you should memorize them early because Book 1 already uses both habits. Ići means to go, but the present is idem, ideš, ide, idemo, idete, idu, not a fake ićim. Biti means to be, and the short present is sam, si, je, smo, ste, su. Saying ja biti or ja ićim invents a tourist form. Do not argue with idem and sam. Just file them beside the regular map."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to keep saying ja želim as if ja does the real work. The m already marks I. Bosnian often drops ja, ti, and even on when the ending is clear. The other trap is to treat every Book 1 chunk as a frozen postcard. Volim, imam, and govorim are the same who-map as želim. If you invent English-style I want without the Bosnian ending, you erase the whole system this chapter teaches.",
-    "table": {
-      "headers": [
-        "English habit",
-        "Bosnian fix",
-        "Why"
-      ],
-      "rows": [
-        [
-          "I want coffee.",
-          "Želim kahvu.",
-          "m marks I"
-        ],
-        [
-          "You want coffee.",
-          "Želiš kahvu.",
-          "š marks you"
-        ],
-        [
-          "I go.",
-          "Idem.",
-          "ići pest, not ićim"
-        ],
-        [
-          "I am here.",
-          "Ovdje sam.",
-          "biti pest, short sam"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester hung who-marks on doing-words the way Bosnian still does. Singan could change for I, you, and they. Later English wore most of that off. You kept a scrap in am, is, and are, and a tiny s on wants. You speak the later version.\n\nBosnian never fired the who-marks on željeti. The present endings are leftover person marks from the same old habit. Schools call the tidy chart prezent. Today you only need the living row on coffee, work, and going. Tomorrow is whether the action is finished, which is a different system on the same verbs."
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana learns to carry the person on the end of the verb itself, ordering coffee, refusing sugar, and describing the morning routines of Emir and Amira without leaning on English word order.",
+  "learningGoals": {
+    "vocabulary": [
+      "Say želim želiš and želi for I want you want and she wants at the café counter in the morning",
+      "Say pijem pije jede and piše for drinking eating and writing actions happening around the breakfast table",
+      "Use ne želim sam si and je for refusing a drink and for being somebody at the table today"
+    ],
+    "grammar": [
+      "Attach person endings to željeti in želim želiš želi želimo želite and žele without repeating pronouns",
+      "Tell stem families apart in kuham píšem učim pijem and jedem across the six person endings",
+      "Negate with ne and ask with li in ne želim and želiš li kahvu at the counter and table"
+    ],
+    "culture": [
+      "See morning routines in kitchens and cafés as the natural home of present tense sentences in Bosnian",
+      "Hear orders refusals and descriptions at one table as present actions rather than stories about yesterday",
+      "Carry verb endings from the breakfast table into shops visits and street meetings with friends"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "željeti",
-      "english": "to want",
-      "pronunciation": "ZHEH-lyeh-tee",
+      "bosnian": "želim",
+      "english": "I want",
+      "pronunciation": "ZHEH-leem",
       "partOfSpeech": "verb",
-      "example": "Želim kahvu."
+      "example": "Želim kahvu sa šećerom u kafiću ujutro danas molim."
     },
     {
-      "bosnian": "raditi",
-      "english": "to work / to do",
-      "pronunciation": "RAH-dee-tee",
+      "bosnian": "želiš",
+      "english": "you want",
+      "pronunciation": "ZHEH-leesh",
       "partOfSpeech": "verb",
-      "example": "Radim danas."
+      "example": "Ana, želiš li kahvu sa šećerom u kafiću ujutro danas?"
     },
     {
-      "bosnian": "ići",
-      "english": "to go",
-      "pronunciation": "EE-chee",
+      "bosnian": "želi",
+      "english": "she/he wants",
+      "pronunciation": "ZHEH-lee",
       "partOfSpeech": "verb",
-      "example": "Idem kući."
+      "example": "Ana želi kahvu sa šećerom u kafiću svako jutro."
     },
     {
-      "bosnian": "biti",
-      "english": "to be",
-      "pronunciation": "BEE-tee",
+      "bosnian": "želimo",
+      "english": "we want",
+      "pronunciation": "ZHEH-lee-moh",
       "partOfSpeech": "verb",
-      "example": "Ovdje sam."
+      "example": "Želimo kahvu i čaj na stolu u kafiću ujutro danas."
     },
     {
-      "bosnian": "piti",
-      "english": "to drink",
-      "pronunciation": "PEE-tee",
+      "bosnian": "želite",
+      "english": "you (plural/formal) want",
+      "pronunciation": "ZHEH-lee-teh",
       "partOfSpeech": "verb",
-      "example": "Pijem kahvu."
+      "example": "Želite li kahvu sa šećerom u kafiću ujutro danas?"
     },
     {
-      "bosnian": "imati",
-      "english": "to have",
-      "pronunciation": "EE-mah-tee",
+      "bosnian": "žele",
+      "english": "they want",
+      "pronunciation": "ZHEH-leh",
       "partOfSpeech": "verb",
-      "example": "Imam pivo."
+      "example": "Emir i Ana žele kahvu na stolu u kafiću ujutro."
+    },
+    {
+      "bosnian": "pijem",
+      "english": "I drink",
+      "pronunciation": "PEE-yem",
+      "partOfSpeech": "verb",
+      "example": "Pijem čaj sa šećerom u kafiću ujutro svaki dan."
+    },
+    {
+      "bosnian": "pije",
+      "english": "she/he drinks",
+      "pronunciation": "PEE-yeh",
+      "partOfSpeech": "verb",
+      "example": "Emir pije čaj sa šećerom u kafiću svako jutro."
+    },
+    {
+      "bosnian": "jede",
+      "english": "she/he eats",
+      "pronunciation": "YEH-deh",
+      "partOfSpeech": "verb",
+      "example": "Ana jede hljeb za stolom u kuhinji ujutro danas."
+    },
+    {
+      "bosnian": "piše",
+      "english": "she/he writes",
+      "pronunciation": "PEE-sheh",
+      "partOfSpeech": "verb",
+      "example": "Amira piše bilježnicu olovkom kod kuće ujutro danas."
+    },
+    {
+      "bosnian": "kuha",
+      "english": "she/he cooks (coffee)",
+      "pronunciation": "KOO-hah",
+      "partOfSpeech": "verb",
+      "example": "Amira kuha kahvu u maloj džezvi ujutro kod kuće."
+    },
+    {
+      "bosnian": "učim",
+      "english": "I learn / I am learning",
+      "pronunciation": "OO-cheem",
+      "partOfSpeech": "verb",
+      "example": "Učim bosanski kod kuće svako jutro prije kahve."
+    },
+    {
+      "bosnian": "sam",
+      "english": "I am",
+      "pronunciation": "sahm",
+      "partOfSpeech": "verb",
+      "example": "Ja sam Ana i pijem kahvu u kafiću ujutro danas."
+    },
+    {
+      "bosnian": "si",
+      "english": "you are",
+      "pronunciation": "see",
+      "partOfSpeech": "verb",
+      "example": "Ti si Emir i piješ čaj u kafiću jutros danas opet."
+    },
+    {
+      "bosnian": "je",
+      "english": "she/he/it is",
+      "pronunciation": "yeh",
+      "partOfSpeech": "verb",
+      "example": "Kahva je vruća na stolu u kafiću ujutro danas."
+    },
+    {
+      "bosnian": "ne želim",
+      "english": "I do not want",
+      "pronunciation": "neh ZHEH-leem",
+      "partOfSpeech": "phrase",
+      "example": "Ne želim kahvu sa šećerom u kafiću ujutro danas."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "The ending names the person",
+      "explanation": "English carries the person in a separate little word before the verb, so I want and she wants look almost identical on the page. Bosnian hangs the person on the end of the doing word itself, and the pronoun before the verb becomes optional decoration. Želim means I want with im carrying the speaker, želiš means you want with iš carrying the listener, and želi means she wants with i carrying a third person.\n\nŽelimo and želite carry we and you plural or formal listeners, while žele carries they at the end of the same verb family. Ana želi kahvu keeps kahvu in the want it accusative coat after želi in every café order in this book. Želim kahvu molim works without ja at the front, because im already tells the counter staff exactly who is ordering. Learners should say the bare verb form first in practice, and add ja ti or ona only when contrast or clarity needs help.\n\nThe same person endings travel across every present verb in the lesson word set without changing their jobs. Pijem carries I drink, piješ carries you drink, and pije carries she drinks in the same small ending family as željeti. Učim and učiš and uči repeat the pattern for learning, because endings stay loyal while stems do the describing work. Memorise endings as a chant the mouth can run at a café counter, because orders never wait for a printed chart.",
+      "explanationBs": "Engleski nosi lice u maloj riječi ispred glagola, pa ja želim i ona želi izgledaju isto na papiru. Bosanski vješа lice na samom kraju glagola koji označava radnju, a zamjenica ispred glagola postaje neobavezan ukras u rečenici. Želim znači ja želim sa im koji nosi govornika, želiš znači ti želiš sa iš koji nosi slušatelja i želi znači ona želi sa i koji nosi treće lice.\n\nŽelimo želite i žele nose mi vi i oni na kraju iste porodice. Rečenica Ana želi kahvu drži kahvu u akuzativnom kaputu želje iza glagola želi u svakoj narudžbi u kafiću u ovoj knjizi. Želim kahvu molim radi bez ja ispred, jer im već govori osoblju kod šaltera tačno ko naručuje piće u kafiću. Učenici prvo govore goli oblik glagola i dodaju ja ti ili ona samo za kontrast.\n\nIsti završeci putuju kroz svaki prezentni glagol bez mijenjanja poslova. Pijem nosi ja pijem, piješ nosi ti piješ i pije nosi ona pije u istoj maloj porodici završetaka kao željeti u rečenicama. Učim i učiš i uči ponavljaju obrazac za učenje, jer završeci ostaju vjerni dok osnove rade posao opisivanja radnje. Zapamtite završetke kao napjev za šalter u kafiću, jer narudžbe ne čekaju tabelu.",
+      "examples": [
+        {
+          "bosnian": "Želim kahvu sa šećerom u kafiću ujutro.",
+          "english": "I want coffee with sugar in the café in the morning."
+        },
+        {
+          "bosnian": "Ana želi kahvu sa šećerom svako jutro.",
+          "english": "Ana wants coffee with sugar every morning."
+        },
+        {
+          "bosnian": "Emir i Ana žele kahvu na stolu ujutro.",
+          "english": "Emir and Ana want coffee on the table in the morning."
+        },
+        {
+          "bosnian": "Učim bosanski kod kuće prije kahve svako jutro.",
+          "english": "I learn Bosnian at home before coffee every morning."
+        },
+        {
+          "bosnian": "Ti piješ čaj sa šećerom u malom kafiću danas.",
+          "english": "You drink tea with sugar in the small café today."
+        }
+      ]
+    },
+    {
+      "title": "Stems change shape, endings stay loyal",
+      "explanation": "Each verb family keeps a stem shape that endings attach to in the present, and learners meet only the stems used at breakfast tables and shop counters. Kuhati gives kuham kuhaš kuha kuhamo kuhate and kuhaju with a plain a stem through the whole present chant. Pisati gives pišem pišeš piše pišemo pišete and pišu, because s softens into š before those vowel endings in ordinary speech.\n\nUčiti gives učim učiš uči učimo učite and uče with the i family familiar from željeti in the first panel. Piti gives pijem piješ pije pijemo pijete and piju, and jesti gives jedem jedeš jede jedemo jedete and jedu in the same breakfast chant. Amira kuha kahvu uses the third person a form for cooking, and standard Bosnian never accepts kuva in a teaching sentence anywhere. Ana jede hljeb and Emir pije čaj show eating and drinking actions happening at the same ordinary morning table.\n\nNegation rides in front of the verb with ne, because ne želim refuses a drink without any extra helper word in Bosnian speech. Questions keep the same verb shapes and soften with intonation, and the particle li in želiš li kahvu marks a polite yes or no question at the counter. Listen for the ending first when a sentence sounds fast, because the person usually hides there rather than in a separate pronoun word.",
+      "explanationBs": "Svaka porodica čuva osnovu na koju se završeci vežu i učenici uče osnove za stolove i šaltere. Kuhati daje kuham kuhaš kuha kuhamo kuhate i kuhaju s osnovom a kroz cijeli napjev. Glagol pisati daje pišem pišeš piše pišemo pišete i pišu, jer s omekša u š ispred tih samoglasničkih završetaka u običnom govoru.\n\nUčiti daje učim učiš uči učimo učite i uče s porodicom i od željeti. Glagol piti daje pijem piješ pije pijemo pijete i piju, a glagol jesti daje jedem jedeš jede jedemo jedete i jedu u istom napjevu za doručak. Rečenica Amira kuha kahvu koristi treće lice s a za kuhanje i standardni bosanski nikad ne prihvata kuva u nastavnoj rečenici nigdje u knjizi. Rečenice Ana jede hljeb i Emir pije čaj pokazuju jedenje i pijenje za jednim stolom.\n\nNegacija jaše ispred glagola s ne, jer ne želim odbija piće bez ikakve dodatne pomoćne riječi u bosanskom govoru svakog jutra. Pitanja zadržavaju iste oblike glagola i omekšavaju intonacijom, a čestica li u pitanju želiš li kahvu označava pristojno pitanje da ili ne kod šaltera u kafiću. Slušajte najprije završetak kad rečenica zvuči brzo, jer se lice obično krije tamo umjesto u posebnoj riječi zamjenice.",
+      "examples": [
+        {
+          "bosnian": "Amira kuha kahvu u džezvi ujutro kod kuće.",
+          "english": "Amira cooks coffee in a pot in the morning at home."
+        },
+        {
+          "bosnian": "Ana jede hljeb za stolom u kuhinji ujutro.",
+          "english": "Ana eats bread at the table in the kitchen in the morning."
+        },
+        {
+          "bosnian": "Emir pije čaj sa šećerom u kafiću svako jutro.",
+          "english": "Emir drinks tea with sugar in the café every morning."
+        },
+        {
+          "bosnian": "Ne želim kahvu sa šećerom u kafiću ujutro.",
+          "english": "I do not want coffee with sugar in the café in the morning."
+        },
+        {
+          "bosnian": "Želiš li kahvu sa šećerom u kafiću danas?",
+          "english": "Do you want coffee with sugar in the café today?"
+        }
+      ]
+    },
+    {
+      "title": "Being words and the verb that holds",
+      "explanation": "The being verb biti carries its own small present wardrobe that learners already met in greetings during the first Book 1 lessons. Sam means I am, si means you are, and je means she or he or it is in sentences such as ja sam Ana and kahva je vruća. Smo ste and su complete that wardrobe for we you plural and they in introductions at a café table with friends.\n\nPresent sentences hold together through verb endings even when word order moves subjects and objects around for emphasis. Daje meni kahvu Amira works with Amira at the end, because daje already signals third person action in the sentence. The ear follows endings rather than positions when Bosnian sentences rearrange their furniture for stress or politeness. Learners should trust the ending chant before trusting English habits about a fixed subject first position in every sentence.\n\nPiće as a noun and pije as a verb must stay apart in the ear, because English drink hides that difference inside one spelling. Piće means a drink as a thing that can be hot or cold on a tray, while pije carries the action of somebody drinking at that moment. Ana pije kahvu sa šećerom keeps the verb and the wanted drink in their proper separate jobs inside one breakfast sentence.",
+      "explanationBs": "Glagol biti nosi malu garderobu koju učenici već znaju iz pozdrava prve knjige. Sam znači ja sam, si znači ti si i je znači ona ili on ili ono jeste u rečenicama kao ja sam Ana i kahva je vruća na stolu. Smo ste i su dovršavaju tu garderobu za mi vi i oni u upoznavanjima za stolom u kafiću s prijateljima u gradu.\n\nPrezentne rečenice drže se završecima čak i kad red riječi miče riječi radi naglaska. Rečenica Daje meni kahvu Amira radi s Amirom na kraju, jer daje već označava radnju trećeg lica u rečenici pred ljudima za stolom. Uho prati završetke umjesto položaja kad bosanske rečenice premještaju svoj namještaj radi naglaska ili pristojnosti u razgovoru. Učenici trebaju vjerovati završecima prije engleskih navika o fiksnom subjektu.\n\nPiće kao imenica i pije kao glagol moraju ostati razdvojeni u uhu, jer engleska riječ drink krije tu razliku unutar jednog pravopisa. Piće znači piće kao stvar koja može biti vruća ili hladna na tacni i pije nosi radnju nekoga ko pije u tom trenutku za stolom. Rečenica Ana pije kahvu sa šećerom drži glagol i željeno piće u njihovim pravilnim odvojenim poslovima unutar jedne rečenice za doručak.",
+      "examples": [
+        {
+          "bosnian": "Ja sam Ana i pijem kahvu u kafiću ujutro.",
+          "english": "I am Ana and I drink coffee in the café in the morning."
+        },
+        {
+          "bosnian": "Kahva je vruća na stolu u malom kafiću danas.",
+          "english": "The coffee is hot on the table in the small café today."
+        },
+        {
+          "bosnian": "Ti si Emir i piješ čaj sa šećerom ujutro.",
+          "english": "You are Emir and you drink tea with sugar in the morning."
+        },
+        {
+          "bosnian": "Amira kuha kahvu i daje meni čaj ujutro.",
+          "english": "Amira cooks coffee and gives me tea in the morning."
+        },
+        {
+          "bosnian": "Emir i Ana su prijatelji i žele kahvu ujutro.",
+          "english": "Emir and Ana are friends and want coffee in the morning."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "Morning verbs around kitchen tables",
+    "body": "Bosnian mornings in the lesson world run on present tense verbs spoken around kitchen tables and café counters before the town fully wakes. Amira kuha kahvu while Ana jede hljeb and Emir pije čaj, and the three endings carry three people without pronouns at all. A learner who listens for endings hears a crowded room clearly even when names stay unspoken in the sentences.\n\nOrders at the counter rely on the same endings in thinner air and faster speech near the till. Želim kahvu sa šećerom molim compresses a whole polite request into a chant the mouth learns in a few mornings. Ne želim refuses sugar or coffee with the same small ne in front of the verb in a crowded shop doorway. Želiš li kahvu asks after a guest preference with li softening the question at a kitchen table in the evening.\n\nWriting and learning verbs belong to the same morning picture beside notebooks and cups on wooden surfaces. Ana piše bilježnicu olovkom while Ana says učim bosanski about her own study beside the cup on the wooden surface. Amira piše listu for the market and kuha kahvu for the guests in the same bright kitchen hour. Present tense therefore describes routines that repeat daily rather than news about a finished yesterday in the town.\n\nBeing words open every introduction at those tables before coffee or tea even arrives for the guests. Ja sam Ana introduces the speaker with sam carrying the first person in that short wardrobe of biti. Kahva je vruća describes the cup in front of everybody without naming a subject beyond the drink itself on the tray. Persons vanish into verb endings through the whole morning at home and in cafés across the old town.",
+    "bodyBs": "Bosanska jutra u svijetu lekcija teku prezentnim glagolima izgovorenim oko kuhinjskih stolova i šaltera u kafićima prije nego se grad potpuno probudi ujutro. Amira kuha kahvu dok Ana jede hljeb i Emir pije čaj i tri završetka nose tri osobe bez zamjenica uopće u rečenicama. Učenik koji sluša završetke čuje sobu jasno i bez imena u rečenicama.\n\nNarudžbe kod šaltera koriste iste završetke u bržem govoru pored kase ujutro. Želim kahvu sa šećerom molim sabija cijeli pristojan zahtjev u napjev koji usta uče za nekoliko jutara u kafiću. Ne želim odbija šećer ili kahvu istim malim ne ispred glagola u prepunim vratima prodavnice na ulici u gradu. Želiš li kahvu pita o želji gosta s li koji omekšava pitanje za kuhinjskim stolom u večeri kod kuće.\n\nGlagoli pisanja pripadaju istoj jutarnjoj slici pored bilježnica i šalica. Ana piše bilježnicu olovkom dok Emir nikad ne govori učim o sebi u tom obliku, pa sto čuje učim bosanski od Ane o njenom vlastitom učenju. Amira piše listu i kuha kahvu za goste u istom kuhinjskom satu. Prezent opisuje rutine koje se ponavljaju svakodnevno, a ne vijesti o jučer.\n\nRiječi bivanja otvaraju svako upoznavanje za tim stolovima prije nego kahva ili čaj uopće stigne za goste u kući. Ja sam Ana predstavlja govornika sa sam koji nosi prvo lice u toj kratkoj garderobi glagola biti u govoru. Kahva je vruća opisuje šalicu bez imenovanja subjekta izvan pića na tacni. Ličnosti nestaju u završecima glagola tokom cijelog jutra u kući i kafiću širom stare čaršije grada.",
+    "imageId": "hero-old-town-in-sarajevo-2645610543-jpg"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four present tense lines you already say at the table.",
+    "lines": [
       {
-        "speaker": "Ana",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee. The m on želim marks I."
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Želiš kahvu?",
-        "english": "Do you want coffee? The š marks you."
+        "bosnian": "Ana pije kahvu ujutro.",
+        "english": "Ana drinks coffee in the morning."
       },
       {
-        "speaker": "Amira",
-        "bosnian": "Želi kahvu.",
-        "english": "She wants coffee. The bare ending marks he or she."
+        "bosnian": "Dolazim kod tebe danas.",
+        "english": "I am coming to your place today."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Radim danas.",
-        "english": "I work today. The same I mark rides on raditi."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Radimo u Sarajevu.",
-        "english": "We work in Sarajevo. Mo marks we."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Pijem kahvu.",
-        "english": "I drink coffee. The same I mark rides on piti."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Imam pivo.",
-        "english": "I have a beer. Imam is the same who-map."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Govorim bosanski.",
-        "english": "I speak Bosnian. Another Book 1 chunk on the same row."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Idem kući.",
-        "english": "I go home. Ići uses idem, not a fake ićim."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Ideš na most?",
-        "english": "Are you going to the bridge? Ideš is the you form of ići."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Ovdje sam.",
-        "english": "I am here. Biti uses short sam."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Želite kahvu?",
-        "english": "Do you want coffee? Te is you-all or polite you."
+        "bosnian": "Ja sam Ana.",
+        "english": "I am Ana."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Chant the endings until they stick",
+      "body": "Start with the željeti chant spoken slowly at the counter, because endings learned as music survive faster than endings memorised as letters. Želim želiš želi želimo želite and žele carry six persons on one stem, and kahvu stays accusative after every form in a café order. Ana želi Emira can appear in a third person sentence about Ana wanting Emir in a story, because speakers name other people in that lock example. That self object order never belongs in a drill, because a speaker does not order himself as a drink at a counter.\n\nAdd breakfast stems next, because kuham pijem jedem pišem and učim share the same person endings with small stem changes inside. Amira kuha kahvu gives the third person a form for cooking coffee in a džezva at home each morning. Emir pije čaj and Ana jede hljeb repeat the third person pattern for drinking and eating at one table. Pišem olovkom u bilježnicu gives the first person writing form that Ana uses beside her notebook every morning at home.\n\nNegation and questions close the system chant, because ne želim and želiš li kahvu ride on the same endings without new machinery. Ne pijem čaj sa šećerom refuses tea politely at a crowded table without apology or explanation in the sentence. Želiš li kahvu sa šećerom asks with li in the middle position after želiš in a friendly kitchen question. Say the whole chant aloud at counter speed, because morning orders reward endings that arrive without thinking first. Say the chant once at the till before sitting down, because orders arrive faster than explanations do.",
+      "bodyBs": "Počnite s napjevom glagola željeti izgovorenim polako kod šaltera, jer završeci naučeni kao muzika preživljavaju brže od završetaka zapamćenih kao slova na papiru. Želim želiš želi želimo želite i žele nose šest lica na jednoj osnovi i kahvu ostaje u akuzativu iza svakog oblika u narudžbi. Rečenica Ana želi Emira može se pojaviti u rečenici trećeg lica o Ani u priči, jer govornici imenuju druge ljude u tom zaključanom primjeru. Taj red sa samim sobom nikad ne pripada vježbi, jer govornik ne naručuje samog sebe kao piće kod šaltera.\n\nDodajte zatim osnove za doručak, jer kuham pijem jedem pišem i učim dijele iste završetke lica s malim promjenama osnove unutar oblika. Rečenica Amira kuha kahvu daje oblik trećeg lica s a za kuhanje kahve u džezvi kod kuće svako jutro u gradu. Emir pije čaj i Ana jede hljeb ponavljaju obrazac trećeg lica za pijenje i jedenje za jednim stolom u kuhinji. Pišem olovkom u bilježnicu daje oblik prvog lica za pisanje koji Ana koristi pored bilježnice svako jutro kod kuće.\n\nNegacija i pitanja zatvaraju napjev sistema, jer ne želim i želiš li kahvu jašu na istim završecima bez nove mašinerije u govoru. Ne pijem čaj sa šećerom pristojno odbija čaj za prepunim stolom bez izvinjenja ili objašnjenja u rečenici pred ljudima. Pitanje želiš li kahvu sa šećerom pita s li u srednjem položaju iza glagola želiš u prijateljskom pitanju u kuhinji. Recite cijeli napjev naglas brzinom šaltera, jer jutarnje narudžbe nagrađuju završetke koji stižu bez razmišljanja najprije u glavi.",
+      "tips": [
+        "Chant želim through žele aloud at the counter, because music fixes endings faster than letters.",
+        "Keep kahvu accusative after every želim form, because the drink job never changes with person.",
+        "Refuse with ne želim in one breath, because negation rides in front without helpers."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Run a morning routine in present verbs",
+      "body": "Rehearse one whole morning in present verbs, because routines give every ending a real action at a real table. Amira kuha kahvu u džezvi opens the kitchen scene while Ana jede hljeb za stolom beside the window in morning light. Emir pije čaj sa šećerom answers from the doorway with pije carrying third person action for the drinking man. Ana piše bilježnicu olovkom adds writing to the routine, and učim bosanski describes her own study beside the cup.\n\nIntroduce the room with being words next, because sam si je smo ste and su open every table greeting in the morning. Ja sam Ana i učim bosanski u kafiću identifies the speaker before any coffee order enters the conversation at all. Ti si Emir i piješ čaj names the listener in the same breath as his drinking action at the table. Kahva je vruća and čaj je vruć describe the cups without pronouns beyond the drinks themselves on the tray.\n\nMove objects around for stress at the end of the rehearsal, because present endings keep sentences together under rearrangement. Daje meni kahvu Amira puts the giver at the end when emphasis falls on the hostess in that kitchen report. Čita tvoju knjigu Ana fronts the book for emphasis while čita still signals third person reading action in the sentence. Say the routine once slowly and once at counter speed today, because endings must survive both the lesson pace and the morning rush. Run the kitchen routine aloud from stove to table, because each verb belongs to a visible morning action here.",
+      "bodyBs": "Uvježbajte cijelo jedno jutro prezentnim glagolima, jer rutine daju svakom završetku pravu radnju za pravim stolom u kući. Amira kuha kahvu u džezvi otvara scenu u kuhinji dok Ana jede hljeb za stolom pored prozora u jutarnjem svjetlu u gradu. Emir pije čaj sa šećerom odgovara s vrata s pije koji nosi radnju trećeg lica za čovjeka koji pije čaj za stolom. Ana piše bilježnicu olovkom dodaje pisanje rutini i učim bosanski opisuje njeno vlastito učenje pored šalice na stolu.\n\nPredstavite zatim sobu riječima bivanja, jer sam si je smo ste i su otvaraju svaki jutarnji pozdrav za stolom s prijateljima. Rečenica Ja sam Ana i učim bosanski u kafiću identificira govornika prije nego bilo kakva narudžba kahve uđe u razgovor uopće. Ti si Emir i piješ čaj imenuje slušatelja u istom dahu kao njegovu radnju pijenja za stolom u kafiću ujutro. Kahva je vruća i čaj je vruć opisuju šalice bez zamjenica izvan samih pića na tacni na stolu pred ljudima.\n\nPomjerajte predmete radi naglaska na kraju probe, jer prezentni završeci drže rečenice zajedno pod premještanjem riječi u govoru. Rečenica Daje meni kahvu Amira stavlja davaoca na kraj kad naglasak pada na domaćicu u tom izvještaju iz kuhinje. Čita tvoju knjigu Ana ističe knjigu na početak dok čita i dalje označava radnju čitanja trećeg lica u rečenici pred ljudima. Recite rutinu jednom polako i jednom brzinom šaltera, jer završeci moraju preživjeti i tempo lekcije i jutarnju žurbu u gradu.",
+      "tips": [
+        "Open the kitchen with Amira kuha kahvu, because cooking starts the routine in third person.",
+        "Introduce with ja sam Ana before ordering, because being words open every table.",
+        "Rearrange one sentence for stress aloud, because endings hold Bosnian sentences together."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Ana runs the whole morning herself",
+      "body": "Ana wakes in her small room and immediately runs the morning in present verbs aloud beside the window before breakfast. Učim bosanski kod kuće svako jutro prije kahve opens her self report, because učim carries first person study without ja in front. Pripremam doručak u kuhinji adds a fresh first person stem for preparing breakfast in the small kitchen downstairs. She writes the new verb beside želim and pijem in the notebook, because breakfast machinery belongs in the same chant family.\n\nAmira arrives with kuha kahvu in her kitchen report from the doorway, and the standard a form steers Ana away from the wrong sounding variant forever. Emir pije čaj i jede hljeb beside them, and Ana čita tvoju knjigu reports her reading without repeating tvoju as a subject word. Ne želim šećer danas refuses sugar in a short first person sentence that the table accepts without comment at breakfast. Želiš li kahvu sa šećerom asks the guest with li resting politely in the middle of the question in the kitchen.\n\nBy the time the cups stand empty, Ana carries mornings, orders, refusals, questions, and introductions on verb endings alone. Ja sam Ana i pijem kahvu identifies herself at any counter where sentences must begin with a name and an action. Tomorrow the aspect chapter will split eating into eating along the way and eating up beside a finished plate. She closes the notebook after chanting želim through žele once more at kitchen speed before washing the cups. Close the notebook only after the chant runs cleanly at breakfast speed beside the empty cups.",
+      "bodyBs": "Ana se budi u svojoj maloj sobi i odmah izgovara jutro prezentnim glagolima naglas pored prozora prije doručka u kući. Učim bosanski kod kuće svako jutro prije kahve otvara njen vlastiti izvještaj, jer učim nosi učenje prvog lica bez ja ispred glagola. Pripremam doručak u kuhinji dodaje svježu osnovu prvog lica za pripremanje doručka u maloj kuhinji dolje u kući. Ona piše novi glagol pored želim i pijem u bilježnicu, jer mašinerija doručka pripada istoj porodici napjeva u učenju.\n\nAmira dolazi s kuha kahvu u svom izvještaju iz kuhinje s vrata i standardni oblik s a usmjerava Anu dalje od pogrešno zvučećeg oblika zauvijek. Emir pije čaj i jede hljeb pored njih i Ana čita tvoju knjigu izvještava o njenom čitanju bez ponavljanja tvoju kao riječi subjekta u rečenici. Ne želim šećer danas odbija šećer u kratkoj rečenici prvog lica koju sto prihvata bez komentara za doručkom u kuhinji. Pitanje želiš li kahvu sa šećerom pita gosta s li koji pristojno počiva u sredini pitanja u kuhinji kod kuće.\n\nKad šalice stoje prazne, Ana nosi jutra, narudžbe, odbijanja, pitanja i upoznavanja na samim završecima glagola u govoru. Rečenica Ja sam Ana i pijem kahvu identificira je kod bilo kojeg šaltera gdje rečenice moraju početi imenom i radnjom. Sutra će poglavlje o vidu podijeliti jedenje na jedenje u hodu i jedenje do kraja pored završene ploče na stolu. Ona zatvara bilježnicu nakon što još jednom izrecituje želim kroz žele brzinom kuhinje prije pranja šalica.",
+      "tips": [
+        "Report your own morning with učim first, because first person endings carry the speaker alone.",
+        "Refuse sugar with ne želim today, because negation needs no helper or apology.",
+        "Chant the ending family at kitchen speed, because cups get washed after breakfast ends."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "A morning in present verbs",
+    "setting": "A kitchen and café table in the Sarajevo old town across one bright morning of routines between friends. Amira cooks coffee in a small pot, Ana eats bread and writes in a notebook beside her cup, Emir drinks tea with sugar and reads a book belonging to his host, and Mrvica supervises the routine from the windowsill while person endings carry every action in the room.",
+    "lines": [
       {
-        "id": "t1",
-        "prompt": "I want coffee. Which form?",
-        "options": [
-          "Želim kahvu.",
-          "Želiš kahvu.",
-          "Želi kahvu."
-        ],
-        "correctIndex": 0,
-        "explanation": "M marks I on željeti."
+        "speaker": "Ana",
+        "bosnian": "Ja sam Ana i učim bosanski kod kuće svako jutro.",
+        "english": "I am Ana and I learn Bosnian at home every morning."
       },
       {
-        "id": "t2",
-        "prompt": "You want coffee. Which form?",
-        "options": [
-          "Želim kahvu.",
-          "Želiš kahvu.",
-          "Želimo kahvu."
-        ],
-        "correctIndex": 1,
-        "explanation": "Š marks you."
+        "speaker": "Amira",
+        "bosnian": "Kuham kahvu u džezvi i dajem tebi čaj ujutro.",
+        "english": "I cook coffee in a pot and give you tea in the morning."
       },
       {
-        "id": "t3",
-        "prompt": "She wants coffee. Which form?",
-        "options": [
-          "Želim kahvu.",
-          "Želiš kahvu.",
-          "Želi kahvu."
-        ],
-        "correctIndex": 2,
-        "explanation": "Bare ending for on or ona in this family."
+        "speaker": "Ana",
+        "bosnian": "Želim dobru kahvu sa šećerom u kafiću ujutro danas.",
+        "english": "I want good coffee with sugar in the café this morning today."
       },
       {
-        "id": "t4",
-        "prompt": "I work today. Which form?",
-        "options": [
-          "Radim danas.",
-          "Radiš danas.",
-          "Rade danas."
-        ],
-        "correctIndex": 0,
-        "explanation": "Same I mark on raditi."
+        "speaker": "Emir",
+        "bosnian": "Ja sam Emir i pijem čaj sa šećerom u kafiću ujutro.",
+        "english": "I am Emir and I drink tea with sugar in the café in the morning."
       },
       {
-        "id": "t5",
-        "prompt": "I go home. Which form?",
-        "options": [
-          "Ićim kući.",
-          "Idem kući.",
-          "Idemo kući."
-        ],
-        "correctIndex": 1,
-        "explanation": "Ići pest. Present is idem."
+        "speaker": "Ana",
+        "bosnian": "Želiš li kahvu sa šećerom ili čaj sa šećerom danas?",
+        "english": "Do you want coffee with sugar or tea with sugar today?"
       },
       {
-        "id": "t6",
-        "prompt": "I am here. Which form?",
-        "options": [
-          "Ovdje biti.",
-          "Biti ovdje without sam.",
-          "Ovdje sam."
-        ],
-        "correctIndex": 2,
-        "explanation": "Biti pest. Short sam is the everyday present."
+        "speaker": "Emir",
+        "bosnian": "Ne želim kahvu danas, pijem čaj sa šećerom ujutro.",
+        "english": "I do not want coffee today, I drink tea with sugar in the morning."
       },
       {
-        "id": "t7",
-        "prompt": "We want coffee. Which form?",
-        "options": [
-          "Želim kahvu.",
-          "Želimo kahvu.",
-          "Žele kahvu."
-        ],
-        "correctIndex": 1,
-        "explanation": "Mo marks we."
+        "speaker": "Amira",
+        "bosnian": "Ana jede hljeb za stolom i piše bilježnicu olovkom.",
+        "english": "Ana eats bread at the table and writes her notebook with a pencil."
       },
       {
-        "id": "t8",
-        "prompt": "Someone says Ja želim every time. What is the soft fix?",
-        "options": [
-          "Add ja after every verb ending.",
-          "Drop ja when m already marks I.",
-          "Switch to English word order only."
-        ],
-        "correctIndex": 1,
-        "explanation": "The ending carries who. Ja is optional."
+        "speaker": "Ana",
+        "bosnian": "Čitam tvoju knjigu na stolu i pijem kahvu polako.",
+        "english": "I read your book on the table and drink coffee slowly."
       },
       {
-        "id": "t9",
-        "prompt": "Polite you want coffee. Which form?",
-        "options": [
-          "Želiš kahvu.",
-          "Želite kahvu.",
-          "Žele kahvu."
-        ],
-        "correctIndex": 1,
-        "explanation": "Te covers you-all and polite you."
+        "speaker": "Emir",
+        "bosnian": "Želimo kahvu na stolu u kafiću ujutro s Amirom.",
+        "english": "We want coffee on the table in the café in the morning with Amira."
       },
       {
-        "id": "t10",
-        "prompt": "They want coffee. Which form?",
-        "options": [
-          "Želi kahvu.",
-          "Želimo kahvu.",
-          "Žele kahvu."
-        ],
-        "correctIndex": 2,
-        "explanation": "Oni take -e on željeti: žele. -ju is a later preview on some verbs like piti, not today’s željeti map."
+        "speaker": "Amira",
+        "bosnian": "Kahva je vruća na stolu i čaj je vruć pored nje.",
+        "english": "The coffee is hot on the table and the tea is hot beside it."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pripremam doručak u kuhinji i učim nove glagole ujutro.",
+        "english": "I prepare breakfast in the kitchen and learn new verbs in the morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pijem čaj i jedem hljeb za stolom kod Amire danas.",
+        "english": "I drink tea and eat bread at the table at Amira's place today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želimo kahvu i čaj na stolu prije izlaska na ulicu.",
+        "english": "We want coffee and tea on the table before going out into the street."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-bosnian-coffee-serving-on-a-outdoor-table-in-bla"
   },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the person ending",
+      "prompt": "Match each Bosnian verb form to the person carrying the action in the sentence.",
+      "items": [
+        {
+          "left": "želim",
+          "right": "I want, speaker acting"
+        },
+        {
+          "left": "želiš",
+          "right": "you want, listener acting"
+        },
+        {
+          "left": "želi",
+          "right": "she or he wants, third person"
+        },
+        {
+          "left": "želimo",
+          "right": "we want, the group acting"
+        },
+        {
+          "left": "želite",
+          "right": "you plural want in polite address"
+        },
+        {
+          "left": "žele",
+          "right": "they want, several people acting"
+        },
+        {
+          "left": "pijem",
+          "right": "I drink at the table"
+        },
+        {
+          "left": "pije",
+          "right": "she or he drinks at the table"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the morning action",
+      "prompt": "Match each Bosnian morning sentence shape to the action it carries at the table.",
+      "items": [
+        {
+          "left": "Amira kuha kahvu",
+          "right": "Amira cooks coffee in the pot"
+        },
+        {
+          "left": "Ana jede hljeb",
+          "right": "Ana eats bread at the table"
+        },
+        {
+          "left": "Emir pije čaj",
+          "right": "Emir drinks tea with sugar"
+        },
+        {
+          "left": "Ana piše bilježnicu",
+          "right": "Ana writes in her notebook"
+        },
+        {
+          "left": "učim bosanski",
+          "right": "I learn Bosnian at home"
+        },
+        {
+          "left": "ne želim kahvu",
+          "right": "I do not want coffee today"
+        },
+        {
+          "left": "ja sam Ana",
+          "right": "I am Ana at the table"
+        },
+        {
+          "left": "kahva je vruća",
+          "right": "the coffee is hot on the table"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type I want for the speaker ordering at the counter.",
+      "hint": "Želim with im ending",
+      "answer": "želim"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type you want for the listener in a café question.",
+      "hint": "Želiš with iš ending",
+      "answer": "želiš"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type she wants for Ana ordering coffee every morning.",
+      "hint": "Želi with i ending",
+      "answer": "želi"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type we want for the group ordering at the big table.",
+      "hint": "Želimo with imo ending",
+      "answer": "želimo"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type you plural want in a polite café question.",
+      "hint": "Želite with ite ending",
+      "answer": "želite"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type they want for Emir and Ana together at the table.",
+      "hint": "Žele with e ending",
+      "answer": "žele"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type I drink for the speaker with tea at the table.",
+      "hint": "Pijem with jem ending",
+      "answer": "pijem"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type you drink for Emir with tea in the café.",
+      "hint": "Piješ with ješ ending",
+      "answer": "piješ"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type she drinks for Ana with coffee in the morning.",
+      "hint": "Pije as a verb never noun",
+      "answer": "pije"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type I eat for the speaker with bread at breakfast.",
+      "hint": "Jedem from jesti stem",
+      "answer": "jedem"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type she eats for Ana with bread in the kitchen.",
+      "hint": "Jede third person form",
+      "answer": "jede"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type I write for Ana with a pencil in her notebook.",
+      "hint": "Pišem with š before endings",
+      "answer": "pišem"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type she writes for Amira with a pencil at home.",
+      "hint": "Piše third person form",
+      "answer": "piše"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type I cook for the speaker with coffee in a pot.",
+      "hint": "Kuham with a stem",
+      "answer": "kuham"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type she cooks for Amira with coffee every morning.",
+      "hint": "Kuha never kuva in Bosnian",
+      "answer": "kuha"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type I learn for Ana studying Bosnian before coffee.",
+      "hint": "Učim with im ending",
+      "answer": "učim"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type I am for Ana introducing herself at the table.",
+      "hint": "Sam from biti wardrobe",
+      "answer": "sam"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type I do not want for refusing coffee at the counter.",
+      "hint": "Ne plus želim together",
+      "answer": "ne želim"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Endings do the pointing",
+      "body": "A Bosnian listener often knows who acts in a sentence before any name or pronoun appears in the speech. Želim points at the speaker through im at the very end of the verb in a café order. Želi points away from the speaker toward a third person drinking beside the counter in the morning crowd. The chant želim želiš želi želimo želite žele fits inside one breath at a busy till. Learners who drill the chant aloud stop hunting for subject words in every quick street sentence. Ana writes the chant beside a cup ring in her notebook. The ring marks the spot where the lesson became a habit. Endings point faster than fingers at a counter. Counter staff decode the ending before the drink name even arrives in a fast morning order. A notebook chant beside the cup ring becomes a pocket lesson for the walk to work.",
+      "bodyBs": "Bosanski slušatelj često zna ko djeluje u rečenici prije nego bilo kakvo ime ili zamjenica uđe u govor za stolom. Želim pokazuje na govornika kroz im na samom kraju glagola u narudžbi u kafiću ujutro s ljudima. Želi pokazuje dalje od govornika prema trećem licu koje pije pored šaltera u jutarnjoj gužvi u kafiću. Napjev želim želiš želi želimo želite žele staje u jedan dah kod zaposlene kase u prodavnici. Učenici koji vježbaju napjev naglas prestaju tražiti riječi subjekta u svakoj brzoj uličnoj rečenici u gradu. Osoblje kod šaltera dekodira završetak prije nego ime pića uopće stigne u brzoj jutarnjoj narudžbi. Napjev iz bilježnice pored traga šalice postaje džepna lekcija za put na posao ujutro.",
+      "imageId": "funfact-percolator-coffee-and-kettle-on-the-stove-top-jp"
+    },
+    {
+      "title": "S softens into Š while writing",
+      "body": "Writing verbs change their stem sound in Bosnian while the person endings remain perfectly loyal through the chant. Pisati becomes pišem pišeš piše pišemo pišete and pišu in the present tense at a school desk. The letter s softens into š before vowel endings in ordinary spoken Bosnian every day of the week. Ana piše bilježnicu uses that softened stem beside a pencil each morning at a kitchen table. Learners hear the hat over š and know a writing verb is nearby in the sentence. The ending still tells the person without any extra word. Stem music and ending jobs divide the labour between them. Schoolchildren writing sentences in classrooms hear the same stem softening from the front rows. The hat on š signals a writing verb long before the listener finishes the whole sentence.",
+      "bodyBs": "Glagoli pisanja mijenjaju zvuk svoje osnove u bosanskom dok završeci lica ostaju savršeno vjerni kroz cijeli napjev u govoru. Pisati postaje pišem pišeš piše pišemo pišete i pišu u prezentu za školskim stolom kod kuće. Slovo s omekša u š ispred samoglasničkih završetaka u običnom govornom bosanskom svaki dan sedmice u gradu. Ana piše bilježnicu koristi tu omekšanu osnovu pored olovke svako jutro za kuhinjskim stolom kod kuće. Školska djeca koja pišu rečenice u učionicama čuju isto omekšavanje osnove iz prvih redova. Šeširić na š označava glagol pisanja davno prije nego slušatelj završi cijelu rečenicu u govoru."
+    },
+    {
+      "title": "Kuha never becomes kuva here",
+      "body": "Standard Bosnian cooking verbs carry a small sound difference that learners can hear across any busy kitchen in town. Amira kuha kahvu uses kuha with h inside the stem in every teaching sentence of this book without exception. The variant with v belongs to neighbouring standards and never enters Bosnian lessons at the breakfast table. Ana hears kuha beside the džezva each morning until the h feels ordinary in her own mouth. Emir pije čaj while the pot sings and nobody at the table corrects anybody aloud. One cooking sound therefore guards a whole morning routine in the kitchen. Listen for h and the sentence sounds Bosnian at once. Market shoppers hear kuha from kitchen windows and know coffee is already under way at home. A learner repeating kuha daily stops translating the stove sound into English helper words.",
+      "bodyBs": "Standardni bosanski glagoli kuhanja nose malu razliku u zvuku koju učenici mogu čuti kroz svaku zaposlenu kuhinju u gradu. Rečenica Amira kuha kahvu koristi kuha sa h unutar osnove u svakoj nastavnoj rečenici ove knjige bez iznimke uopće. Oblik sa v pripada susjednim standardima i nikad ne ulazi u bosanske lekcije za stolom za doručak kod kuće. Ana čuje kuha pored džezve svako jutro dok h ne postane običan u njenim vlastitim ustima tokom vježbe. Kupci na pijaci čuju kuha iz kuhinjskih prozora i znaju da je kahva već na putu kod kuće. Učenik koji svakodnevno ponavlja kuha prestaje prevoditi zvuk peći u engleske pomoćne riječi."
+    },
+    {
+      "title": "Pije the verb, piće the noun",
+      "body": "English drink performs two jobs with one spelling, and Bosnian politely splits those jobs into two different words. Pije carries the action when Emir pije čaj sa šećerom at a café table in the morning light. Piće names the drink itself as a thing that can stand hot or cold on a wooden tray for guests. Learners who keep the pair apart stop mixing action and object inside early Bosnian sentences at breakfast. Ana pije kahvu keeps piće out of the verb slot entirely in that ordinary kitchen sentence. The noun waits for menu words and tray descriptions later in the day. Two words do the work of one English spelling. Menu readers meet piće on trays while pije lives comfortably inside spoken kitchen sentences. Keeping action and object apart makes early breakfast conversations sound calm and natural.",
+      "bodyBs": "Engleska riječ drink obavlja dva posla jednim pravopisom, a bosanski pristojno dijeli te poslove u dvije različite riječi u govoru. Pije nosi radnju u rečenici Emir pije čaj sa šećerom za stolom u kafiću u jutarnjem svjetlu danas. Piće imenuje samo piće kao stvar koja može stajati vruća ili hladna na drvenoj tacni za goste u kući. Učenici koji drže par razdvojenim prestaju miješati radnju i predmet unutar ranih bosanskih rečenica za doručkom kod kuće. Čitatelji jelovnika susreću piće na tacnama dok pije udobno živi unutar govornih rečenica u kuhinji. Razdvajanje radnje i predmeta čini rane razgovore za doručkom mirnim i prirodnim u govoru."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 8 quiz. Present tense for real",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What is today’s system?",
+        "question": "What does želim mean when Ana orders at the café counter?",
         "options": [
-          "Filing he, she, and leftover piles",
-          "The present who-map on doing-words",
-          "Eat versus eat up",
-          "Sam plus -la in the past"
+          "She wants coffee every morning there",
+          "I want with the speaker carrying im",
+          "You want in a polite café question there",
+          "They want coffee on the big table there"
         ],
         "correctIndex": 1,
-        "explanation": "Piles and jobs were earlier. Today is prezent."
+        "explanation": "Želim carries I want because im at the end of the verb already names the speaker in that order. The pronoun ja can stand in front for emphasis without changing the underlying order at the counter.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "The m on želim marks which who?",
+        "question": "Which form correctly means she wants in Ana želi kahvu?",
         "options": [
-          "you",
-          "I",
-          "they",
-          "nobody. Ja does all the work."
+          "Želim beside a she subject there",
+          "Želiš beside a she subject there",
+          "Želi beside a she subject there",
+          "Žele beside a she subject there"
         ],
-        "correctIndex": 1,
-        "explanation": "M is the I ending. Ja is optional."
+        "correctIndex": 2,
+        "explanation": "Želi carries third person wanting with i at the end of the verb in that café sentence about Ana. Želim and želiš would name the speaker and listener instead of Ana at the table.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "Why is Idem kući correct, not Ićim kući?",
+        "question": "Why can Želim kahvu molim work without ja at the front?",
         "options": [
-          "Because ići is a pest in the present",
-          "Because going has no present",
-          "Because kući forces a bare ending",
-          "Because Emir is leftover"
+          "Because counters forbid pronouns in orders there",
+          "Because im already names the speaker ordering there",
+          "Because kahvu carries the person job in orders there",
+          "Because molim replaces every verb ending in speech there"
         ],
-        "correctIndex": 0,
-        "explanation": "Ići uses idem, ideš, ide. Memorize it."
+        "correctIndex": 1,
+        "explanation": "Im at the end of želim already tells the staff who is ordering in that short polite counter sentence. Ja remains available for emphasis whenever a speaker wants to point at herself explicitly.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "Ovdje sam uses which pest verb?",
+        "question": "Which chant sequence correctly runs the željeti persons in order?",
         "options": [
-          "željeti",
-          "raditi",
-          "biti",
-          "piti"
+          "Želim želiš želi želimo želite žele in order",
+          "Želiš želim žele želi želimo želite in order",
+          "Žele želimo želi želiš želim želite in order",
+          "Želim žele želiš žimo želi želijte in pieces there"
         ],
-        "correctIndex": 2,
-        "explanation": "Biti has the short present sam, si, je, smo, ste, su."
+        "correctIndex": 0,
+        "explanation": "The chant runs želim želiš želi želimo želite žele with im iš i imo ite and e endings in that order. Learners memorise the sequence as spoken music for fast counter work each morning.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Želite kahvu is which who?",
+        "question": "What does kahvu do after želi in Ana želi kahvu svako jutro?",
         "options": [
-          "I",
-          "he",
-          "you-all or polite you",
-          "they"
+          "Carries the with instrumental job there",
+          "Carries the want it accusative job there",
+          "Carries the calling vocative job there across stones",
+          "Carries the at home locative job in a pot there"
         ],
-        "correctIndex": 2,
-        "explanation": "Te marks vi."
+        "correctIndex": 1,
+        "explanation": "Kahvu carries the accusative want it job after želi because it is the drink being wanted in that sentence. It is never locative, because locative waits for places such as u džezvi or na stolu.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "What comes next after the present map?",
+        "question": "Which sentence correctly forbids the self object drill in this chapter?",
         "options": [
-          "Seven noun jobs on one page",
-          "Aspect. Eat versus eat up on two verbs",
-          "Clitics in second place only",
-          "Adjective matching only"
+          "A self object order as a counter drill for speakers",
+          "Ana želi Emira in a third person story sentence",
+          "Želim sebe as a counter drill for speakers there",
+          "Emir želi Emira as a counter drill there"
         ],
         "correctIndex": 1,
-        "explanation": "Chapter 9 is vid. Same coffee, new system."
+        "explanation": "Ana želi Emira keeps the wanted person in third person inside a story sentence about two other people. A speaker never orders himself in learner drills at a café counter.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "How does pisati change its stem in pišem piše and pišu?",
+        "options": [
+          "S disappears completely from every form there",
+          "S softens into š before vowel endings there",
+          "P doubles into pp before consonant endings there",
+          "A becomes e in every person form there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pisati softens s into š in pišem pišeš piše and the rest of that present family in ordinary speech. The person endings stay loyal while the stem music changes beside them at the desk.",
+        "skill": "listening"
+      },
+      {
+        "id": "q8",
+        "question": "Which cooking sentence uses standard Bosnian correctly at the stove?",
+        "options": [
+          "Amira kuva kahvu in a džezva ujutro kod kuće",
+          "Amira kuha kahvu in a džezva ujutro kod kuće",
+          "Amira pije kahvu in a džezva ujutro kod kuće",
+          "Amira želi kahvu in a džezva ujutro kod kuće"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu uses the standard Bosnian cooking verb kuha with h inside the stem at the stove. The variant kuva never belongs in standard Bosnian teaching sentences anywhere in this book.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does pije mean beside piće as a noun in the lesson?",
+        "options": [
+          "Pije names a cold drink on a tray there",
+          "Pije carries drinking action as a verb there",
+          "Pije names sugar stirred into a hot cup there",
+          "Pije carries wanting action at a counter there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije carries drinking action as a verb while piće names a drink as a noun standing on a tray. Emir pije čaj keeps the verb and the wanted drink in separate proper jobs at the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which refusal correctly uses ne with the present verb at the table?",
+        "options": [
+          "Ne sa šećerom kahvu ujutro danas u kafiću",
+          "Ne želim kahvu sa šećerom ujutro u kafiću",
+          "Želim ne kahvu sa šećerom ujutro u kafiću",
+          "Kahvu ne želim sa šećerom ujutro u kafiću"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ne želim places ne directly in front of the verb for a polite refusal without extra helper words. Bosnian negation rides in front because the verb ending already carries the person in that sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "How does želiš li kahvu mark a polite question at the counter?",
+        "options": [
+          "Li rests after želiš in the question there",
+          "Li replaces kahvu at the end of orders there",
+          "Li stands before molim in every refusal there",
+          "Li changes želiš into a past tense form there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Li rests after želiš to mark a yes or no question about wanting coffee at the counter. The verb shape stays present while li softens the asking music in that kitchen sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What does sam mean in Ja sam Ana i učim bosanski?",
+        "options": [
+          "I want coffee at the counter there",
+          "I am with sam carrying first person there",
+          "You are with si shortened in speech there",
+          "She is with je softened in speech there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sam carries I am in first person from the small biti wardrobe used in introductions everywhere. Ja sam Ana identifies the speaker before any drinking or learning action follows in the sentence.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Kahva je vruća describes the cup with which being form?",
+        "options": [
+          "Sam for the speaker at the table there",
+          "Si for the listener at the table there",
+          "Je for the coffee itself on the tray there",
+          "Su for the friends around the table there"
+        ],
+        "correctIndex": 2,
+        "explanation": "Je carries is for the coffee itself because kahva is a she noun standing hot on the table in that sentence. The being verb agrees with the cup rather than with any drinker beside it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which sentence keeps jem and jede stem actions together correctly?",
+        "options": [
+          "Pijem čaj and jede hljeb at the same table",
+          "Jedem hljeb and Ana jede hljeb at breakfast",
+          "Jedem čaj and Ana pije hljeb at breakfast there",
+          "Piješ hljeb and jedem čaj at breakfast there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jedem carries I eat and jede carries she eats from the same jesti stem family at breakfast. Piti and jesti keep drinking and eating actions apart inside one ordinary morning routine.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Daje meni kahvu Amira still works. Why does word order freedom survive there?",
+        "options": [
+          "Because daje already signals third person action there",
+          "Because meni replaces the verb ending entirely there",
+          "Because Amira at the end becomes an object there",
+          "Because kahvu moves into the locative job there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Daje signals third person action by its ending even when Amira moves to the end for emphasis in that report. Listeners follow endings rather than fixed positions in Bosnian present sentences at the table.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "Which hearing check catches the person in fast café speech most reliably?",
+        "options": [
+          "The final ending on the verb in the order there",
+          "The first word of the sentence in the order there",
+          "The sugar bowl sitting beside the cup there",
+          "The notebook open beside the drinking glass there"
+        ],
+        "correctIndex": 0,
+        "explanation": "The final verb ending tells the listener who orders before any pronoun word appears in fast counter speech. Im iš and i endings point at speaker listener and third person through the morning rush.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "Učim bosanski kod kuće works without ja. What carries the speaker there?",
+        "options": [
+          "Bosanski as the named language in the sentence",
+          "Im ending on učim at the verb end there",
+          "Kod kuće as the place phrase after the verb there",
+          "Kahve as the missing drink in the morning there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Im at the end of učim already carries the speaker learning Bosnian at home before coffee each morning. Adding ja would emphasise the learner without changing the basic morning report at all.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Which dialogue line best fits Amira opening the kitchen routine?",
+        "options": [
+          "Amira kuva kahvu while guests wait quietly there",
+          "Amira kuha kahvu while Ana jede hljeb za stolom",
+          "Amira pije kahvu while Ana kuha hljeb za stolom",
+          "Amira želi kahvu while Ana pije džezvu za stolom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu opens the routine while Ana jede hljeb beside her at the kitchen table in morning light. Cooking drinking and eating verbs each carry their third person endings in that paired picture.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "Why does present tense fit routines better than finished stories here?",
+        "options": [
+          "Because routines repeat daily around kitchen tables there",
+          "Because past verbs are forbidden in Bosnian homes there",
+          "Because mornings never involve cooking or drinking there",
+          "Because endings disappear whenever the sun rises there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present verbs describe actions happening now and routines repeating every morning around kitchen and café tables. Finished yesterday stories belong to later chapters with different verb machinery entirely.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Which opening best fits Ana introducing herself before ordering coffee?",
+        "options": [
+          "Ja sam Emir and I drink tea this morning here today",
+          "Ja sam Ana and I learn Bosnian every morning here",
+          "Ti si Ana and you want coffee every morning here",
+          "Kahva sam and it wants sugar every morning here today"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja sam Ana identifies the speaker with sam before učim bosanski describes her morning study habit at home. Being words open introductions before orders or routines enter the conversation.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Pripremam doručak adds which new stem habit to Ana morning report?",
+        "options": [
+          "A first person stem for preparing breakfast there",
+          "A past stem for finished breakfast yesterday there",
+          "A noun stem for a drink on a tray there",
+          "A calling stem for a friend across the street there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pripremam carries I prepare with im at the end beside učim in Ana self report before breakfast. New everyday stems join the same loyal ending family without needing a new chart to memorise.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "Smo ste and su complete biti for which persons at the table?",
+        "options": [
+          "I you singular and she in introductions there",
+          "We you plural and they in introductions there",
+          "Mine yours and hers beside describing nouns there",
+          "Me him and her beside doorstep little words there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Smo ste and su carry we you plural and they in introductions such as Emir i Ana su prijatelji at the table. The small biti wardrobe stays complete beside the regular verb families in the lesson.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "What habit closes Ana morning in the story scene?",
+        "options": [
+          "Guessing persons from English word order there",
+          "Chanting endings aloud until orders feel automatic there",
+          "Splitting every verb into stem and letters there",
+          "Calling every ending as if naming a person there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chanting želim through žele once more at kitchen speed closes the morning with a mouth habit. Endings become automatic through aloud repetition beside real cups and real breakfast actions.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "Tomorrow eating splits into two verbs. What will aspect add beyond today?",
+        "options": [
+          "Finished eating beside an empty plate tomorrow there",
+          "Past tense stories about yesterday evening there",
+          "Future promises about tomorrow morning plans there",
+          "Commands shouted across a street to a friend there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aspect will split eating into eating along the way beside a full plate and eating up beside an empty plate. Present endings learned today stay in place while that completion contrast arrives tomorrow.",
+        "skill": "grammar"
       }
     ]
   },
   "next": {
-    "body": "You now have the present who-map behind želim, radim, and the Book 1 chunks, plus the pests idem and sam. Chapter 9 is why Bosnian often needs two verbs for one English verb, eat versus eat up. The who-endings stay. The finish-line changes.",
+    "body": "Present endings now carry persons through orders, refusals, questions, and morning routines without leaning on separate pronouns. Chapter 9 splits eating and drinking into open actions and sealed finishes, because jesti and pojesti point at different plate pictures. Bring the ending chant from this kitchen morning, and keep Amira kuha kahvu beside the new aspect pairs.",
     "chapter": 9
   },
+  "speakTargets": [
+    0,
+    2,
+    5
+  ],
   "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "kafana",
-    "afterNerd": "setnja"
+    "hero": "hero-old-town-in-sarajevo-2645610543-jpg",
+    "afterPattern": "detail-taking-notes-with-a-pencil-unsplash-jpg",
+    "afterNerd": "funfact-percolator-coffee-and-kettle-on-the-stove-top-jp"
   },
   "images": [
     {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Želim kahvu puts the I mark on the doing-word, which is the present map behind Ana’s Book 1 line."
-    },
-    {
-      "id": "kafana",
-      "alt": "Polygon painting of Morića Han courtyard café tables in Sarajevo",
-      "localPath": "/images/book1/day-04-cafe-family.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mori%C4%87a_Han_(1).JPG",
-      "author": "JoJan",
-      "license": "CC BY 3.0",
-      "credit": "Morića Han courtyard café, Sarajevo",
-      "grammarCaption": "Pijem, radiš, and žele are the same who-row on different people at the same table."
-    },
-    {
-      "id": "setnja",
-      "alt": "Polygon painting of people walking through Mostar old town streets",
-      "localPath": "/images/book1/day-05-mostar-stroll.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Old_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOld_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "id": "hero-old-town-in-sarajevo-2645610543-jpg",
+      "alt": "A Sarajevo old town morning shows present verbs like želim and pije carrying people in their endings at tables and counters.",
+      "localPath": "/images/grammar/ch-08-hero-old-town-in-sarajevo-2645610543-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Old_Town_in_Sarajevo_%282645610543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Town_in_Sarajevo_%282645610543%29.jpg",
+      "author": "Raphael Schön from Vienna, Austria",
       "license": "CC BY 2.0",
-      "credit": "Mostar old town",
-      "grammarCaption": "Idem is the present of ići, a pest that refuses a fake ićim when someone is going now."
+      "credit": "Sarajevo old town morning",
+      "grammarCaption": "A Sarajevo old town morning shows present verbs like želim and pije carrying people in their endings at tables and counters."
+    },
+    {
+      "id": "conversation-bosnian-coffee-serving-on-a-outdoor-table-in-bla",
+      "alt": "A Bosnian coffee serving in Blagaj shows Amira kuha kahvu while Ana jede hljeb and Emir pije čaj at one table.",
+      "localPath": "/images/grammar/ch-08-conversation-bosnian-coffee-serving-on-a-outdoor-table-in-bla.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bosnian_coffee_serving_on_a_outdoor_table_in_Blagaj-bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_coffee_serving_on_a_outdoor_table_in_Blagaj-bs.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bosnian coffee serving in Blagaj",
+      "grammarCaption": "A Bosnian coffee serving in Blagaj shows Amira kuha kahvu while Ana jede hljeb and Emir pije čaj at one table."
+    },
+    {
+      "id": "detail-taking-notes-with-a-pencil-unsplash-jpg",
+      "alt": "Notes taken with a pencil show piše and pišem carrying the writer inside the verb ending at a desk.",
+      "localPath": "/images/grammar/ch-08-detail-taking-notes-with-a-pencil-unsplash-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Taking_notes_with_a_pencil_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATaking_notes_with_a_pencil_%28Unsplash%29.jpg",
+      "author": "Thought Catalog thoughtcatalog",
+      "license": "CC0",
+      "credit": "Taking notes with a pencil",
+      "grammarCaption": "Notes taken with a pencil show piše and pišem carrying the writer inside the verb ending at a desk."
+    },
+    {
+      "id": "funfact-percolator-coffee-and-kettle-on-the-stove-top-jp",
+      "alt": "A kettle on the stove shows kuha in Amira kuha kahvu starting the whole morning routine at home.",
+      "localPath": "/images/grammar/ch-08-funfact-percolator-coffee-and-kettle-on-the-stove-top-jp.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Percolator_coffee_and_kettle_on_the_stove_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APercolator_coffee_and_kettle_on_the_stove_top.jpg",
+      "author": "Emily Allen",
+      "license": "CC BY 2.0",
+      "credit": "Coffee percolator and kettle on stove",
+      "grammarCaption": "A kettle on the stove shows kuha in Amira kuha kahvu starting the whole morning routine at home."
     }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "G.8a-c refs are not in attributions yet. Reused Book 1 coffee-set, Morića Han café, and Mostar stroll with original credits. A dedicated talking-heads panel for the who-row would sharpen the map later."
   ]
 }

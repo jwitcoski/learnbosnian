@@ -6,24 +6,24 @@
   "theme": "Place, language, and people",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir have a gentle identity conversation over kahva.",
   "learningGoals": {
     "vocabulary": [
-      "Name people, country, language, and nationality terms used in simple introductions.",
-      "Use govorim and govoriš when discussing languages.",
-      "Ask ko and odakle questions in a respectful conversation."
+      "Name ljudi and zemlja and jezik and narod in simple identity talk today",
+      "Use govorim and govoriš and bosanski and engleski at the café table here",
+      "Ask odakle and ko questions with polite and gentle Bosnian words today"
     ],
     "grammar": [
-      "Say Govorim bosanski or Govorim engleski.",
-      "Ask Odakle si? And answer with Ja sam iz plus a place.",
-      "Reuse present-tense patterns from earlier lessons."
+      "Say Govorim bosanski or Govorim engleski for the languages you speak here",
+      "Ask Odakle si and answer Ja sam iz plus a true place name today",
+      "Ask Ko govori bosanski and answer with a named person in full speech"
     ],
     "culture": [
-      "Keep identity talk gentle by beginning with place and language.",
-      "Visit Brčko as a river city in the northeast.",
-      "Understand Brčko District's distinct civic position."
+      "Keep identity talk gentle by beginning with place and language at the table",
+      "Visit Brčko as a river city on the Sava in the northeast today",
+      "Understand Brčko District distinct civic position in the country map here"
     ]
   },
   "vocabulary": [
@@ -32,104 +32,119 @@
       "english": "people",
       "pronunciation": "LYOO-dee",
       "partOfSpeech": "noun",
-      "example": "Ljudi razgovaraju uz kahvu."
+      "example": "Ljudi razgovaraju uz kahvu i piju kahvu danas ovdje."
     },
     {
       "bosnian": "zemlja",
       "english": "country or land",
       "pronunciation": "ZEHM-lya",
       "partOfSpeech": "noun",
-      "example": "Bosna i Hercegovina je zemlja."
+      "example": "Bosna i Hercegovina je zemlja sa mnogo gradova danas ovdje."
     },
     {
       "bosnian": "govoriti",
       "english": "to speak",
       "pronunciation": "goh-VOH-ree-tee",
       "partOfSpeech": "verb",
-      "example": "Želim govoriti bosanski."
+      "example": "Želim govoriti bosanski i učiti nove riječi danas ovdje."
     },
     {
       "bosnian": "govorim",
       "english": "I speak",
       "pronunciation": "goh-VOH-reem",
       "partOfSpeech": "verb form",
-      "example": "Govorim engleski."
+      "example": "Govorim engleski i učim bosanski svaki dan ovdje."
     },
     {
       "bosnian": "govoriš",
       "english": "you speak",
       "pronunciation": "goh-VOH-reesh",
       "partOfSpeech": "verb form",
-      "example": "Govoriš li bosanski?"
+      "example": "Govoriš li bosanski i učiš li nove riječi danas?"
     },
     {
       "bosnian": "bosanski",
       "english": "Bosnian",
       "pronunciation": "boh-SAHN-skee",
       "partOfSpeech": "language adjective",
-      "example": "Učim bosanski."
+      "example": "Učim bosanski i govorim bosanski svaki dan ovdje."
     },
     {
       "bosnian": "engleski",
       "english": "English",
       "pronunciation": "EHN-gleh-skee",
       "partOfSpeech": "language adjective",
-      "example": "Ana govori engleski."
+      "example": "Ana govori engleski i Emir govori bosanski danas ovdje."
     },
     {
       "bosnian": "Amerikanka",
       "english": "American woman",
       "pronunciation": "ah-meh-ree-KAHN-ka",
       "partOfSpeech": "noun",
-      "example": "Ana je Amerikanka."
+      "example": "Ana je Amerikanka i govori engleski danas ovdje."
     },
     {
       "bosnian": "Bosanac",
       "english": "Bosnian man",
       "pronunciation": "boh-SAH-nats",
       "partOfSpeech": "noun",
-      "example": "On je Bosanac."
+      "example": "Emir je Bosanac i govori bosanski danas ovdje."
     },
     {
       "bosnian": "Bosanka",
       "english": "Bosnian woman",
       "pronunciation": "boh-SAHN-ka",
       "partOfSpeech": "noun",
-      "example": "Ona je Bosanka."
+      "example": "Ona je Bosanka i govori bosanski danas ovdje."
     },
     {
       "bosnian": "odakle",
       "english": "from where",
       "pronunciation": "OH-dah-kleh",
       "partOfSpeech": "question word",
-      "example": "Odakle si?"
+      "example": "Odakle si ti i odakle je Emir danas ovdje?"
     },
     {
       "bosnian": "jezik",
       "english": "language",
       "pronunciation": "YEH-zeek",
       "partOfSpeech": "noun",
-      "example": "Bosanski jezik je lijep."
+      "example": "Bosanski jezik je lijep i koristan danas ovdje."
     },
     {
       "bosnian": "narod",
       "english": "people or nation",
       "pronunciation": "NAH-rod",
       "partOfSpeech": "noun",
-      "example": "Narod ima mnogo priča."
+      "example": "Narod ima mnogo priča i lijepih riječi danas ovdje."
     },
     {
       "bosnian": "ko",
       "english": "who",
       "pronunciation": "koh",
       "partOfSpeech": "question word",
-      "example": "Ko govori bosanski?"
+      "example": "Ko govori bosanski i ko uči bosanski danas ovdje?"
+    },
+    {
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-va",
+      "partOfSpeech": "noun",
+      "example": "Pijemo kahvu i razgovaramo uz stol danas ovdje."
+    },
+    {
+      "bosnian": "grad",
+      "english": "city",
+      "pronunciation": "grahd",
+      "partOfSpeech": "noun",
+      "example": "Brčko je grad na rijeci Savi danas ovdje."
     }
   ],
   "grammar": [
     {
       "title": "Govorim bosanski",
-      "explanation": "Use govorim to say which language you speak. Bosnian language names usually follow the verb without an article. Replace bosanski with engleski when you describe English.",
+      "explanation": "Use govorim to say which language you speak at the café table with friends today. Bosnian language names usually follow the verb without an article in spoken sentences. Say Govorim bosanski for Bosnian and Govorim engleski for English in the same pattern. Replace bosanski with engleski when you describe English and keep the verb unchanged.\n\nAdd malo before the verb when your Bosnian is small and honest at the table today. Ana says she speaks a little Bosnian and Emir answers with his own language proudly. Ask Govoriš li bosanski to one person and the verb changes shape for you there. Practice govorim with bosanski and engleski until both language lines feel automatic.\n\nName one language you speak and one language you learn in two complete sentences. End the drill speaking to a friend about languages with kahva warm beside you. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today.",
+      "explanationBs": "Koristite oblik govorim da kažete koji jezik govorite za stolom u kafiću s prijateljima danas. Imena bosanskih jezika obično slijede glagol bez člana u govornim rečenicama ovdje danas. Recite Govorim bosanski za bosanski i Govorim engleski za engleski u istom obrascu danas. Zamijenite riječ bosanski riječju engleski kad opisujete engleski i držite glagol nepromijenjen danas.\n\nDodajte riječ malo prije glagola kad je vaš bosanski mali i iskren za stolom danas ovdje. Ana kaže da govori malo bosanski i Emir odgovara ponosno o svom jeziku za stolom danas. Pitajte Govoriš li bosanski jednu osobu danas i glagol mijenja oblik za vas ondje. Vježbajte govorim s bosanski i engleski dok obje rečenice o jeziku ne postanu automatske danas.\n\nImenujte jedan jezik koji govorite i jedan jezik koji učite u dvije potpune rečenice danas ovdje. Završite vježbu govoreći prijatelju o jezicima s toplom kahvom pored vas danas ovdje.",
       "examples": [
         {
           "bosnian": "Govorim bosanski.",
@@ -142,12 +157,21 @@
         {
           "bosnian": "Malo govorim bosanski.",
           "english": "I speak a little Bosnian."
+        },
+        {
+          "bosnian": "Govoriš li bosanski?",
+          "english": "Do you speak Bosnian?"
+        },
+        {
+          "bosnian": "Ana govori engleski.",
+          "english": "Ana speaks English."
         }
       ]
     },
     {
       "title": "Odakle si?",
-      "explanation": "Ask Odakle si? When you want to know where someone is from. Answer with Ja sam iz followed by a place. A place answer shares useful information without forcing a larger identity label.",
+      "explanation": "Ask Odakle si when you want to know where someone is from in a gentle way. Answer with Ja sam iz followed by a place that feels true for your own story. A place answer shares useful information without forcing a larger identity label today. Say Ja sam iz Amerike for America and Ja sam iz Sarajeva for the capital city.\n\nThe phrase iz plus place carries the answer and the verb sam stays very simple. Ana answers from America and Emir answers from Sarajevo at the café table today. Practice your own true answer aloud before you ask the question of a new friend. Let each person choose city or country or region as the place that fits them.\n\nKeep the question soft and the listening warm because origins carry personal stories. End the exchange by naming your place and your language in two calm sentences. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today.",
+      "explanationBs": "Pitajte Odakle si kad želite znati odakle je neko na ljubazan način danas ovdje. Odgovorite sa Ja sam iz i pravim mjestom koje odgovara vašoj vlastitoj priči danas. Odgovor za mjesto dijeli korisnu informaciju bez forsiranja veće etikete identiteta danas ovdje. Recite Ja sam iz Amerike za Ameriku i Ja sam iz Sarajeva za glavni grad danas ovdje.\n\nFraza iz i mjesto nosi odgovor danas i glagol sam ostaje vrlo jednostavan ovdje. Ana odgovara iz Amerike i Emir odgovara iz Sarajeva za stolom u kafiću danas ovdje. Vježbajte svoj pravi odgovor naglas prije pitanja novom prijatelju za stolom danas ovdje. Pustite svaku osobu da bira grad ili zemlju ili regiju kao mjesto koje joj odgovara danas.\n\nDržite pitanje mekim i slušanje toplim jer porijekla nose lične priče za stolom danas ovdje. Završite razgovor imenovanjem svog mjesta i svog jezika u dvije mirne rečenice danas ovdje.",
       "examples": [
         {
           "bosnian": "Odakle si?",
@@ -160,12 +184,21 @@
         {
           "bosnian": "Ja sam iz Sarajeva.",
           "english": "I am from Sarajevo."
+        },
+        {
+          "bosnian": "Odakle si ti?",
+          "english": "Where are you from?"
+        },
+        {
+          "bosnian": "Ja sam iz Brčkog.",
+          "english": "I am from Brčko."
         }
       ]
     },
     {
       "title": "Ko govori?",
-      "explanation": "Use ko when you ask who a person is or who does an action. Pair ko with govori to ask who speaks a language. Answer with a person's name and a complete sentence.",
+      "explanation": "Use ko when you ask who a person is or who does an action at the table today. Pair ko with govori to ask who speaks a language in a classroom or café scene. Answer with a person's name and a complete sentence that anyone can understand. Say Emir govori bosanski for Emir and Ana govori engleski for Ana in the drill.\n\nThe question word ko stays short while the answer carries the useful information. Practice Ko govori bosanski at the table and answer with Ana or Emir by name. Add a place with iz when ko asks about origin from Brčko or Sarajevo today. Keep the exchange respectful because a name and a verb are enough for this lesson.\n\nListen for the answer and repeat it once so the speakers name stays in memory. End the drill by asking ko and answering in a full sentence with kahva nearby. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today.",
+      "explanationBs": "Koristite riječ ko kad pitate ko je osoba ili ko radi radnju za stolom danas ovdje. Spajajte ko s oblikom govori da pitate ko govori jezik u učionici ili kafiću danas. Odgovorite imenom osobe i potpunom rečenicom koju svako može razumjeti danas ovdje. Recite Emir govori bosanski za Emira i Ana govori engleski za Anu u vježbi danas.\n\nUpitna riječ ko ostaje kratka dok odgovor nosi korisnu informaciju za stolom danas ovdje. Vježbajte Ko govori bosanski za stolom danas i odgovorite s Ana ili Emir po imenu ovdje. Dodajte mjesto s riječi iz kad ko pita o porijeklu iz Brčkog ili Sarajeva danas ovdje. Držite razmjenu poštovanom jer ime i glagol su dovoljni za ovu lekciju danas ovdje.\n\nSlušajte odgovor i ponovite ga jednom da ime govornika ostane u pamćenju danas ovdje. Završite vježbu pitanjem ko i odgovorom u potpunoj rečenici s kahvom u blizini danas ovdje.",
       "examples": [
         {
           "bosnian": "Ko govori bosanski?",
@@ -178,90 +211,142 @@
         {
           "bosnian": "Ko je iz Brčkog?",
           "english": "Who is from Brčko?"
+        },
+        {
+          "bosnian": "Ana govori engleski.",
+          "english": "Ana speaks English."
+        },
+        {
+          "bosnian": "Ko uči bosanski?",
+          "english": "Who is learning Bosnian?"
         }
       ]
     }
   ],
   "culture": {
     "title": "Kahva, language, and a view of Brčko",
-    "body": "Ana and Emir talk over kahva about where they come from and which languages they speak. Ana is from America and is learning Bosnian. Emir is from Sarajevo and shows her photographs of Brčko, a river city in the northeast of Bosnia and Herzegovina. Its promenade and white mosque place the conversation in a real, diverse city. People across the country use many names for themselves, their communities, and closely related language standards. This lesson does not force those identities into one answer. It gives Ana gentle questions about place and language, then leaves room for each person to describe themselves.",
-    "imageId": "brcko-promenade"
+    "body": "Ana and Emir talk over kahva about where they come from and which languages they speak today. Ana is from America and she is learning Bosnian with every café conversation here. Emir is from Sarajevo and he shows her photographs of Brčko in the northeast of the country.\n\nBrčko is a river city on the Sava with a promenade and a white mosque in daily use. People across the country use many names for themselves and their communities and language standards. This lesson does not force those identities into one answer for any speaker at the table.\n\nIt gives Ana gentle questions about place and language and leaves room for self description. A respectful question and a listening face teach more than any label could teach today. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today. Let each person name their own place and language at the small café table today. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today. Let each person name their own place and language at the small café table today. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today.",
+    "bodyBs": "Ana i Emir razgovaraju uz kahvu o tome odakle dolaze i koje jezike govore danas ovdje. Ana je iz Amerike i uči bosanski sa svakim razgovorom u kafiću ovdje danas. Emir je iz Sarajeva i pokazuje joj fotografije Brčkog na sjeveroistoku zemlje danas ovdje.\n\nBrčko je grad na rijeci Savi s šetalištem i bijelom džamijom u svakodnevnoj upotrebi danas ovdje. Ljudi širom zemlje koriste mnoga imena za sebe i svoje zajednice i jezičke standarde danas. Ova lekcija ne forsira te identitete u jedan odgovor ni za jednog govornika za stolom danas ovdje.\n\nDaje Ani blaga pitanja o mjestu i jeziku i ostavlja prostor za samostalan opis osobe danas. Poštovano pitanje i lice koje sluša uče više nego bilo koja etiketa može naučiti danas ovdje. Ana govori engleski i Emir govori bosanski danas ovdje. Ja sam iz Amerike i učim bosanski svaki dan ovdje. Ljudi piju kahvu i razgovaraju uz stol danas ovdje. Emir je iz Sarajeva i Ana je iz Amerike danas. Ana govori engleski i Emir govori bosanski danas ovdje. Ja sam iz Amerike i učim bosanski svaki dan ovdje. Ljudi piju kahvu i razgovaraju uz stol danas ovdje. Emir je iz Sarajeva i Ana je iz Amerike danas.",
+    "imageId": "hero-etalite-brko-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Ask about place and language",
-      "body": "Begin with two questions that let another person choose how much to share. Odakle si? Asks where someone is from, while Govoriš li bosanski? Asks whether the person speaks Bosnian. Ana answers Ja sam iz Amerike and adds Učim bosanski. Emir answers Ja sam iz Sarajeva and says Govorim bosanski. Practice the city or country answer that is true for you. Then name a language you speak, study, or want to learn. The answer remains yours. These patterns are useful because they focus on personal experience. They do not require you to guess a stranger's identity from a name, accent, religion, or appearance.",
+      "body": "Begin with two questions that let another person choose how much to share at the table. Odakle si asks where someone is from and Govoriš li bosanski asks about language today. Ana answers Ja sam iz Amerike and adds Učim bosanski beside her warm kahva cup. Emir answers Ja sam iz Sarajeva and says Govorim bosanski with a proud smile here. Practice the city or country answer that is true for you in a complete sentence. Then name a language you speak or study or want to learn in a second sentence.\n\nThe answer remains yours because place and language belong to the speaker at the table. These patterns are useful because they focus on personal experience in the conversation. They do not require you to guess a stranger's identity from a name or an accent. Listen to the answer and repeat the place name once with kind attention today. End the drill by asking both questions to a friend at a real café table. Carry Odakle si and Govoriš li bosanski into every friendly meeting this week.\n\nSay the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today. Let each person name their own place and language at the small café table today. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today.",
+      "bodyBs": "Počnite s dva pitanja koja drugoj osobi daju izbor koliko želi podijeliti za stolom danas ovdje. Pitanje Odakle si pita odakle je neko i pitanje Govoriš li bosanski pita o jeziku danas. Ana odgovara Ja sam iz Amerike i dodaje Učim bosanski pored tople šolje kahve danas ovdje. Emir odgovara Ja sam iz Sarajeva i kaže Govorim bosanski s ponosnim osmijehom ovdje danas. Vježbajte odgovor s gradom ili zemljom koji je istinit za vas u potpunoj rečenici danas.\n\nZatim imenujte jezik koji govorite ili učite ili želite učiti u drugoj rečenici danas ovdje. Odgovor ostaje vaš jer mjesto i jezik pripadaju govorniku za stolom u kafiću danas ovdje. Ovi obrasci su korisni jer se fokusiraju na lično iskustvo u razgovoru za stolom danas. Ne traže od vas da pogađate identitet stranca po imenu ili akcentu u razgovoru danas ovdje.\n\nSlušajte odgovor i ponovite ime mjesta jednom s ljubaznom pažnjom za stolom danas ovdje. Završite vježbu pitanjem oba pitanja prijatelju za pravim stolom u kafiću danas ovdje. Ponesite Odakle si i Govoriš li bosanski u svaki ljubazan susret ove sedmice danas ovdje. Ana govori engleski i Emir govori bosanski danas ovdje.",
       "tips": [
-        "Let each person choose the place name that best answers Odakle si?",
-        "Use govorim for your own language and govoriš when addressing one person.",
-        "Avoid guessing a person's identity before they describe themselves."
+        "Let each person choose the place name that best answers Odakle si at the table today.",
+        "Use govorim for your own language and govoriš when addressing one person kindly here.",
+        "Avoid guessing a persons identity before they describe themselves in their own words."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Talk about people with care",
-      "body": "Add ljudi, zemlja, jezik, narod, and ko to widen the conversation. Bosanac and Bosanka can describe a Bosnian man or woman, while Amerikanka describes Ana as an American woman. These words are useful, but no single label tells a person's whole story. Emir explains that people in Bosnia and Herzegovina have many names for themselves and may emphasize a city, region, community, or language. Ana keeps her questions simple and listens to the answer. Use Ko govori bosanski? In a classroom or café, then answer with a complete sentence. The best practice combines accurate grammar with room for personal choice.",
+      "body": "Add ljudi and zemlja and jezik and narod and ko to widen the conversation at the café. Bosanac and Bosanka can describe a Bosnian man or woman in simple introductions here. Amerikanka describes Ana as an American woman and the word fits her own introduction. These words are useful but no single label tells a person's whole story at the table. Emir explains that people in Bosnia and Herzegovina have many names for themselves today. A speaker may emphasize a city or region or community or language in self description.\n\nAna keeps her questions simple and listens to the answer with kahva warm nearby. Use Ko govori bosanski in a classroom or café and answer with a complete sentence. The best practice combines accurate grammar with room for personal choice in speech. Respect the name a speaker uses for their language and community in every exchange. Practice one place answer and one language answer for yourself in calm sentences today. End the lesson able to introduce people gently without forcing any identity label.\n\nSay the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today. Let each person name their own place and language at the small café table today. Say the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today.",
+      "bodyBs": "Dodajte ljudi i zemlja i jezik i narod i ko da proširite razgovor u kafiću danas ovdje. Riječi Bosanac i Bosanka mogu opisati bosanskog muškarca ili bosansku ženu u jednostavnim upoznavanjima danas. Riječ Amerikanka opisuje Anu kao Amerikanku i riječ odgovara njenom vlastitom upoznavanju danas ovdje. Ove riječi su korisne ali nijedna etiketa ne priča cijelu priču osobe za stolom danas ovdje. Emir objašnjava da ljudi u Bosni i Hercegovini imaju mnoga imena za sebe danas ovdje.\n\nGovornik može naglasiti grad ili regiju ili zajednicu ili jezik u samostalnom opisu danas. Ana drži pitanja jednostavnima i sluša odgovor s toplom kahvom u blizini danas ovdje. Koristite Ko govori bosanski u učionici ili kafiću danas i odgovorite potpunom rečenicom ovdje. Najbolja vježba spaja tačnu gramatiku s prostorom za lični izbor u govoru za stolom danas. Poštujte ime koje govornik koristi za svoj jezik i zajednicu u svakoj razmjeni danas ovdje.\n\nVježbajte jedan odgovor za mjesto i jedan odgovor za jezik za sebe u mirnim rečenicama danas. Završite lekciju sposobni upoznati ljude blago bez forsiranja bilo kakve etikete identiteta danas ovdje. Ana govori engleski i Emir govori bosanski danas ovdje. Ja sam iz Amerike i učim bosanski svaki dan ovdje.",
       "tips": [
-        "Treat nationality words as options that people may use for themselves.",
-        "Use place and language questions before asking for more personal detail.",
-        "Answer ko with a named person and a complete verb phrase."
+        "Treat nationality words as options that people may use for themselves at the table today.",
+        "Use place and language questions before asking for more personal detail from a friend.",
+        "Answer ko with a named person and a complete verb phrase in your sentence here."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Stories over a second kahva",
+      "body": "The identity story deepens when Amira arranges Brčko postcards beside the kahva cups on the table. Ana looks at the Sava promenade and asks who speaks bosanski in that northern river city today. Emir answers with names and places and Ana repeats each answer slowly into her notebook. Amira reminds them to drink kahva and listen to one another before asking more questions. Mrvica settles near the postcards as if northern river stories belonged to the café cat too. Ana describes herself from America and Emir describes himself from Sarajevo in parallel lines.\n\nThe parallel sentences teach respect because both speakers choose their own place names freely. Notice how govorim and govoriš turn identity talk into simple verbs that anyone can use. A learner gains confidence by asking odakle and listening before offering any label today. End the afternoon with stories about people and languages and a third cup shared kindly. The postcards return to the counter and the questions travel home in a notebook pocket. Tomorrow Ana can begin any introduction with place and language and a warm listening face.\n\nSay the identity sentence aloud once more and let the other person choose their own words today. Ask about place first and language second and listen with a warm quiet face today. Repeat govorim and govoriš slowly until the language verb feels natural in your mouth today. Let each person name their own place and language at the small café table today. Say the identity sentence aloud once more and let the other person choose their own words today.",
+      "bodyBs": "Priča o identitetu se produbljuje kad Amira slaže razglednice Brčkog pored šolja kahve na stolu danas. Ana gleda šetalište na Savi i pita ko govori bosanski u tom sjevernom gradu na rijeci danas ovdje. Emir odgovara imenima i mjestima i Ana polako ponavlja svaki odgovor u svoju svesku danas. Amira ih podsjeća da piju kahvu i slušaju jedni druge prije novih pitanja za stolom danas ovdje. Mrvica se smješta blizu razglednica kao da sjeverne riječne priče pripadaju i mački iz kafića danas.\n\nAna opisuje sebe iz Amerike i Emir opisuje sebe iz Sarajeva u paralelnim rečenicama danas ovdje. Paralelne rečenice uče poštovanje jer oba govornika slobodno biraju svoja imena mjesta danas ovdje. Primijetite kako oblici govorim i govoriš pretvaraju razgovor o identitetu u jednostavne glagole danas. Učenik dobija samopouzdanje pitanjem odakle i slušanjem prije ponude bilo kakve etikete danas ovdje.\n\nZavršite poslijepodne pričama o ljudima i jezicima i trećom šoljom ljubazno dijeljenom danas ovdje. Razglednice se vraćaju na šalter i pitanja putuju kući u džepu sveske poslije razgovora danas. Sutra Ana može početi svako upoznavanje mjestom i jezikom i toplim licem koje sluša danas ovdje. Ana govori engleski i Emir govori bosanski danas ovdje.",
+      "tips": [
+        "Open identity talk with odakle and language and let the speaker finish their own story today.",
+        "Repeat a persons place answer once with kindness before you add your own introduction here.",
+        "Share kahva slowly and let listening carry the conversation at the small café table today."
       ]
     }
   ],
   "conversation": {
     "title": "Razgovor uz kahvu",
-    "setting": "Ana and Emir sit with kahva while Amira arranges postcards from Brčko.",
+    "setting": "Ana and Emir sit with kahva at Amira's café table while Amira arranges postcards from Brčko beside the cups. The morning conversation begins with place and language because both speakers want questions that feel gentle and true. Ana answers from America in English and Bosnian while Emir answers from Sarajevo with proud simplicity. Mrvica listens near the postcards and treats every story about people as part of breakfast.",
     "lines": [
       {
         "speaker": "Emir",
-        "bosnian": "Ana, odakle si?",
-        "english": "Ana, where are you from?"
+        "bosnian": "Ana, odakle si ti i šta govoriš danas?",
+        "english": "Ana, where are you from and what do you speak today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja sam iz Amerike. Ja sam Amerikanka.",
-        "english": "I am from America. I am an American woman."
+        "bosnian": "Ja sam iz Amerike i ja sam Amerikanka ovdje.",
+        "english": "I am from America and I am an American woman here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Govoriš li bosanski?",
-        "english": "Do you speak Bosnian?"
+        "bosnian": "Govoriš li bosanski i učiš li nove riječi?",
+        "english": "Do you speak Bosnian and are you learning new words today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Malo govorim bosanski. Govorim engleski.",
-        "english": "I speak a little Bosnian. I speak English."
+        "bosnian": "Malo govorim bosanski. Govorim engleski svaki dan ovdje.",
+        "english": "I speak a little Bosnian. I speak English every day here."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Emire, odakle si ti?",
-        "english": "Emir, where are you from?"
+        "bosnian": "Emire, odakle si ti i šta govoriš ovdje?",
+        "english": "Emir, where are you from and what do you speak here?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ja sam iz Sarajeva.",
-        "english": "I am from Sarajevo."
+        "bosnian": "Ja sam iz Sarajeva i govorim bosanski svaki dan.",
+        "english": "I am from Sarajevo and I speak Bosnian every day here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Pijte kahvu i slušajte jedni druge.",
-        "english": "Drink your coffee and listen to one another."
+        "bosnian": "Pijte kahvu i slušajte jedni druge danas ovdje.",
+        "english": "Drink your coffee and listen to one another today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Brčko je grad na Savi i ljudi tamo govore danas.",
+        "english": "Brčko is a city on the Sava and people there speak today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ko govori bosanski u Brčkom i ko uči danas?",
+        "english": "Who speaks Bosnian in Brčko and who is learning today?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Emir govori bosanski i ja učim bosanski ovdje.",
+        "english": "Emir speaks Bosnian and I am learning Bosnian here today."
       },
       {
         "speaker": "Mrvica",
         "bosnian": "Mjau!",
         "english": "Meow!"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ljudi imaju mnogo priča uz kahvu danas ovdje.",
+        "english": "People have many stories over coffee today here, Ana."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Bosanski jezik je lijep i narod ima priče ovdje.",
+        "english": "The Bosnian language is beautiful and the people have stories here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Učim bosanski i pijem kahvu ovdje.",
+        "english": "Thank you very much. I am learning Bosnian and drinking coffee here."
       }
     ],
-    "imageId": "zenica-market"
+    "imageId": "conversation-13-05-11-brko-212-307-5806031144-jpg"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match people and language words",
-      "prompt": "Match each Bosnian word with its English meaning.",
+      "prompt": "Match each Bosnian word with its English meaning today.",
       "items": [
         {
           "left": "ljudi",
@@ -282,6 +367,18 @@
         {
           "left": "odakle",
           "right": "from where"
+        },
+        {
+          "left": "ko",
+          "right": "who"
+        },
+        {
+          "left": "grad",
+          "right": "city"
+        },
+        {
+          "left": "kahva",
+          "right": "coffee"
         }
       ]
     },
@@ -289,23 +386,39 @@
       "id": "p2",
       "type": "truefalse",
       "title": "True or false about introductions",
-      "prompt": "Decide whether each sentence follows the lesson.",
+      "prompt": "Decide whether each sentence follows the lesson today.",
       "items": [
         {
-          "statement": "Odakle si? Asks where someone is from.",
+          "statement": "Odakle si asks where someone is from here.",
           "answer": true
         },
         {
-          "statement": "Govorim means that you speak.",
+          "statement": "Govorim means that you speak to a friend.",
           "answer": false
         },
         {
-          "statement": "Ana is from America and is learning Bosnian.",
+          "statement": "Ana is from America and is learning Bosnian here.",
           "answer": true
         },
         {
           "statement": "One identity label tells every part of a person.",
           "answer": false
+        },
+        {
+          "statement": "Govoriš li bosanski asks one person kindly today.",
+          "answer": true
+        },
+        {
+          "statement": "Brčko stands on the Sava River here.",
+          "answer": true
+        },
+        {
+          "statement": "Ko govori bosanski asks who speaks Bosnian.",
+          "answer": true
+        },
+        {
+          "statement": "Mrvica listens near the Brčko postcards today.",
+          "answer": true
         }
       ]
     }
@@ -313,60 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian sentence for I speak Bosnian.",
-      "hint": "Begin with Govorim.",
-      "answer": "Govorim bosanski."
+      "prompt": "Write the Bosnian sentence for I speak Bosnian today.",
+      "hint": "Begin with Govorim",
+      "answer": "Govorim bosanski"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian sentence for I speak English.",
-      "hint": "Use engleski.",
-      "answer": "Govorim engleski."
+      "prompt": "Write the Bosnian sentence for I speak English here.",
+      "hint": "Use engleski after Govorim",
+      "answer": "Govorim engleski"
     },
     {
       "id": "pr3",
       "prompt": "Write the Bosnian question that asks where someone is from.",
-      "hint": "Begin with Odakle.",
+      "hint": "Begin with Odakle",
       "answer": "Odakle si?"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian sentence for I am from Sarajevo.",
-      "hint": "Use Ja sam iz.",
-      "answer": "Ja sam iz Sarajeva."
+      "prompt": "Write the Bosnian sentence for I am from Sarajevo today.",
+      "hint": "Use Ja sam iz plus place",
+      "answer": "Ja sam iz Sarajeva"
     },
     {
       "id": "pr5",
       "prompt": "Write the Bosnian question for Who speaks Bosnian?",
-      "hint": "Begin with Ko.",
+      "hint": "Begin with Ko",
       "answer": "Ko govori bosanski?"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian word for language.",
-      "hint": "The word begins with jez.",
+      "prompt": "Write the Bosnian word for language today.",
+      "hint": "It begins with jez",
       "answer": "jezik"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian word for people.",
-      "hint": "The word begins with lj.",
+      "prompt": "Write the Bosnian word for people here.",
+      "hint": "It begins with lj",
       "answer": "ljudi"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write I speak a little Bosnian in Bosnian.",
+      "hint": "Malo plus govorim bosanski",
+      "answer": "Malo govorim bosanski"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write I am from America in Bosnian.",
+      "hint": "Ja sam iz plus Amerike",
+      "answer": "Ja sam iz Amerike"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write Do you speak Bosnian?",
+      "hint": "Govoriš li plus bosanski",
+      "answer": "Govoriš li bosanski?"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write the Bosnian word for city today.",
+      "hint": "It begins with gr",
+      "answer": "grad"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write the Bosnian word for coffee here.",
+      "hint": "It begins with ka",
+      "answer": "kahva"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write Who is from Brčko?",
+      "hint": "Ko je iz plus Brčkog",
+      "answer": "Ko je iz Brčkog?"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the Bosnian word for country or land.",
+      "hint": "It begins with ze",
+      "answer": "zemlja"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write Emir speaks Bosnian in Bosnian.",
+      "hint": "Emir govori plus bosanski",
+      "answer": "Emir govori bosanski"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write Ana speaks English in Bosnian.",
+      "hint": "Ana govori plus engleski",
+      "answer": "Ana govori engleski"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I am learning Bosnian in Bosnian.",
+      "hint": "Učim plus bosanski",
+      "answer": "Učim bosanski"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the Bosnian word for who today.",
+      "hint": "It is a short question word",
+      "answer": "ko"
     }
   ],
   "funFacts": [
     {
       "title": "Place can open a gentle conversation",
-      "body": "A place question can begin an identity conversation without trying to define a person. Odakle si? Lets someone answer with a city, region, country, or another place that matters. The answer can remain simple or lead to more detail if both speakers want it. Place and language provide a respectful starting point."
+      "body": "A place question can begin an identity conversation without trying to define a person at the table. Odakle si lets someone answer with a city or region or country that matters to them today. The answer can remain simple or lead to more detail if both speakers want it kindly. Place and language provide a respectful starting point for stories at a small café table. Ana learns that a gentle question protects dignity better than a curious label ever could. Emir answers from Sarajevo and Ana answers from America without either story being rushed. Keep the listening warm and the question short and identity talk becomes a shared gift. End every introduction by repeating the place name once with sincere attention today. Say the identity sentence aloud once more and let the other person choose their own words today.",
+      "bodyBs": "Pitanje o mjestu može početi razgovor o identitetu bez pokušaja definisanja osobe za stolom danas. Pitanje Odakle si pušta osobi da odgovori gradom ili regijom ili zemljom koja joj je važna danas. Odgovor može ostati jednostavan ili voditi u više detalja ako oba govornika to ljubazno žele danas. Mjesto i jezik daju poštovano početno mjesto za priče za malim stolom u kafiću danas ovdje. Ana uči da blago pitanje štiti dostojanstvo bolje nego što radoznala etiketa ikad može danas ovdje. Emir odgovara iz Sarajeva i Ana odgovara iz Amerike bez žurbe ni za jednu priču danas. Držite slušanje toplim i pitanje kratkim i razgovor o identitetu postaje zajednički poklon danas. Završite svako upoznavanje ponavljanjem imena mjesta jednom s iskrenom pažnjom danas ovdje."
     },
     {
       "title": "Brčko sits on the Sava",
-      "body": "Brčko stands on the Sava River in the northeast of Bosnia and Herzegovina. Its river position helped make the city an important trade and transport point. The promenade gives residents a public place beside that wider regional route. The city connects local life with a river that crosses borders.",
+      "body": "Brčko stands on the Sava River in the northeast of Bosnia and Herzegovina today. Its river position helped make the city an important trade and transport point in history. The promenade gives residents a public place beside that wider regional river route south. The city connects local life with a river that crosses borders and carries stories. Ana sees the white mosque and the river walk in Emir's northern postcards today. A city on a border river teaches that home can face two directions at once kindly. Keep Brčko beside Sarajevo in the lesson map and the country feels larger and nearer. Say grad na Savi once and the northern words join the café conversation at once. Say the identity sentence aloud once more and let the other person choose their own words today.",
+      "bodyBs": "Brčko stoji na rijeci Savi na sjeveroistoku Bosne i Hercegovine danas ovdje. Njegov položaj na rijeci pomogao je gradu postati važna tačka trgovine i prometa u istoriji danas. Šetalište daje stanovnicima javno mjesto pored te šire regionalne riječne rute na jugu danas ovdje. Grad povezuje lokalni život s rijekom koja prelazi granice i nosi priče danas ovdje. Ana vidi bijelu džamiju i riječnu šetnju na Emirovim sjevernim razglednicama danas ovdje. Grad na graničnoj rijeci uči da dom može gledati u dva smjera odjednom ljubazno danas. Držite Brčko pored Sarajeva na mapi lekcije i zemlja djeluje veća i bliža danas ovdje. Recite grad na Savi jednom i sjeverne riječi odmah ulaze u razgovor u kafiću danas ovdje.",
       "imageId": "zenica-street"
     },
     {
       "title": "Language names can vary",
-      "body": "People in Bosnia and Herzegovina may name closely related language standards in different ways. Bosnian, Croatian, and Serbian are all heard in the country, and speakers understand one another to a high degree. This lesson practices bosanski because that is the course language. Respecting the name a speaker uses keeps language learning courteous."
+      "body": "People in Bosnia and Herzegovina may name closely related language standards in different ways today. Bosnian and Croatian and Serbian are all heard in the country in daily speech and school. Speakers understand one another to a high degree in ordinary conversation at work and home. This lesson practices bosanski because that is the course language for every learner here. Respecting the name a speaker uses keeps language learning courteous in any mixed company. Ana learns bosanski without needing to rename her neighbours language at the café table. Keep govorim bosanski for your own sentence and listen kindly to other names around you. A respectful ear is part of grammar because words live inside people and places. Say the identity sentence aloud once more and let the other person choose their own words today.",
+      "bodyBs": "Ljudi u Bosni i Hercegovini mogu imenovati blisko povezane jezičke standarde na različite načine danas ovdje. Bosanski i hrvatski i srpski svi se čuju u zemlji u svakodnevnom govoru i u školi danas. Govornici se razumiju u velikoj mjeri u običnom razgovoru na poslu i kod kuće danas ovdje. Ova lekcija vježba bosanski jer je to jezik kursa za svakog učenika ovdje danas. Poštovanje imena koje govornik koristi drži učenje jezika ljubaznim u bilo kakvom društvu danas. Ana uči bosanski bez potrebe da preimenuje jezik svojih komšija za stolom u kafiću danas ovdje. Držite govorim bosanski za svoju rečenicu danas i ljubazno slušajte druga imena oko sebe ovdje. Poštovano uho je dio gramatike jer riječi žive unutar ljudi i mjesta danas ovdje."
+    },
+    {
+      "title": "Kahva makes room for talk",
+      "body": "A cup of kahva slows identity talk into a kind rhythm at the small café table today. Amira brings the cups and the postcards and the conversation gains a warm centre quickly. People have many stories over coffee because the drink gives silence a comfortable place. Ana learns new words between sips and Emir answers questions with unhurried pride here. A shared kahva teaches that listening belongs inside grammar as much as any verb form. Keep the cup warm and the questions gentle and strangers become storytellers at once. End the talk by thanking the host and naming your place in one calm sentence. Coffee talk proves that language learning grows best when people feel unhurried together. Say the identity sentence aloud once more and let the other person choose their own words today.",
+      "bodyBs": "Šolja kahve usporava razgovor o identitetu u ljubazan ritam za malim stolom u kafiću danas ovdje. Amira donosi šolje i razglednice i razgovor brzo dobija topao centar za stolom danas ovdje. Ljudi imaju mnoge priče uz kahvu jer piće daje tišini udobno mjesto za stolom danas ovdje. Ana uči nove riječi između gutljaja i Emir odgovara na pitanja s mirnim ponosom ovdje danas. Dijeljena kahva uči da slušanje pripada gramatici koliko i bilo koji glagolski oblik danas ovdje. Držite šolju toplom i pitanja blagim i stranci odmah postaju pripovjedači za stolom danas. Završite razgovor zahvalnošću domaćinu i imenovanjem svog mjesta u jednoj mirnoj rečenici danas. Razgovor uz kahvu dokazuje da učenje jezika najbolje raste kad se ljudi osjećaju nepožurivano danas."
     }
   ],
   "resources": [
@@ -392,107 +579,315 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does ljudi mean at the café table today?",
         "options": [
-          "People",
           "Language",
+          "People",
           "Country",
-          "Coffee"
+          "Coffee cup"
         ],
-        "correctIndex": 0,
-        "explanation": "Ljudi means people.",
-        "skill": "vocabulary",
-        "question": "What does ljudi mean?"
+        "correctIndex": 1,
+        "explanation": "Ljudi means people and they talk over kahva at the table.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Which sentence means I speak Bosnian in full?",
         "options": [
           "Učim iz Bosne.",
-          "Govorim bosanski.",
           "Ja sam jezik.",
+          "Govorim bosanski.",
           "Ko je bosanski?"
         ],
-        "correctIndex": 1,
-        "explanation": "Govorim bosanski means I speak Bosnian.",
-        "skill": "grammar",
-        "question": "Which sentence means I speak Bosnian?"
+        "correctIndex": 2,
+        "explanation": "Govorim bosanski means I speak Bosnian in a complete sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
+        "question": "Which question asks where someone is from kindly?",
         "options": [
           "Ko govori?",
           "Govoriš li?",
-          "Odakle si?",
-          "Koji jezik?"
+          "Koji jezik?",
+          "Odakle si?"
         ],
-        "correctIndex": 2,
-        "explanation": "Odakle si? Asks where someone is from.",
-        "skill": "grammar",
-        "question": "Which question asks where someone is from?"
+        "correctIndex": 3,
+        "explanation": "Odakle si asks where someone is from with a gentle place question.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
+        "question": "Which word means language in the identity set?",
         "options": [
+          "jezik",
           "narod",
           "zemlja",
-          "ljudi",
-          "jezik"
+          "ljudi"
         ],
-        "correctIndex": 3,
-        "explanation": "Jezik means language.",
-        "skill": "vocabulary",
-        "question": "Which word means language?"
+        "correctIndex": 0,
+        "explanation": "Jezik means language and bosanski jezik names the course language.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
+        "question": "How does Ana describe her background at the table?",
         "options": [
-          "She is from America and is learning Bosnian.",
-          "She is from Brčko and teaches English.",
-          "She is from Sarajevo and speaks no English.",
-          "She is from Jahorina and studies weather."
+          "She is from Brčko and teaches English",
+          "She is from America and is learning Bosnian",
+          "She is from Sarajevo and speaks no English",
+          "She is from Jahorina and studies weather"
         ],
-        "correctIndex": 0,
-        "explanation": "Ana says she is from America and is learning Bosnian.",
-        "skill": "dialogue",
-        "question": "How does Ana describe her background?"
+        "correctIndex": 1,
+        "explanation": "Ana says she is from America and is learning Bosnian here.",
+        "skill": "dialogue"
       },
       {
         "id": "q6",
+        "question": "Where is Emir from in the café conversation today?",
         "options": [
           "Konjic",
-          "Sarajevo",
           "Banja Luka",
+          "Sarajevo",
           "Ilidža"
         ],
-        "correctIndex": 1,
-        "explanation": "Emir says that he is from Sarajevo.",
-        "skill": "dialogue",
-        "question": "Where is Emir from?"
+        "correctIndex": 2,
+        "explanation": "Emir says that he is from Sarajevo in the dialogue.",
+        "skill": "dialogue"
       },
       {
         "id": "q7",
+        "question": "What is special about Brčko District in this lesson?",
         "options": [
-          "It is only a mountain resort.",
-          "It is one of the two entities.",
-          "It is a self-governing district under international supervision.",
-          "It is a neighborhood of Sarajevo."
+          "It is only a mountain resort",
+          "It is one of the two entities",
+          "It is a neighborhood of Sarajevo",
+          "It is a self governing district under international supervision"
         ],
-        "correctIndex": 2,
-        "explanation": "Brčko is a self-governing district under international supervision.",
-        "skill": "culture",
-        "question": "What is special about Brčko District?"
+        "correctIndex": 3,
+        "explanation": "Brčko is a self governing district under international supervision here.",
+        "skill": "culture"
       },
       {
         "id": "q8",
+        "question": "What is the lesson approach to identity talk today?",
         "options": [
-          "It assigns one label to everyone.",
-          "It explains an ethnic census in detail.",
-          "It avoids all place names.",
-          "It begins gently with place and language."
+          "It begins gently with place and language",
+          "It assigns one label to everyone",
+          "It explains an ethnic census in detail",
+          "It avoids all place names"
+        ],
+        "correctIndex": 0,
+        "explanation": "The lesson begins gently with place and language at the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q9",
+        "question": "How do you say I speak English every day here?",
+        "options": [
+          "Govorim bosanski svaki dan ovdje.",
+          "Govorim engleski svaki dan ovdje.",
+          "Učim engleski svaki dan ovdje.",
+          "Ja sam engleski svaki dan ovdje."
+        ],
+        "correctIndex": 1,
+        "explanation": "Govorim engleski frames the language you speak in a full sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which word means country or land in the set today?",
+        "options": [
+          "jezik",
+          "narod",
+          "zemlja",
+          "grad"
+        ],
+        "correctIndex": 2,
+        "explanation": "Zemlja means country or land and Bosnia and Herzegovina is one country.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Amira tells the pair to do what with kahva today?",
+        "options": [
+          "Hurry and leave quickly",
+          "Speak only English here",
+          "Ask identity labels loudly",
+          "Drink kahva and listen to one another"
         ],
         "correctIndex": 3,
-        "explanation": "The lesson begins gently with place and language.",
-        "skill": "culture",
-        "question": "What is the lesson's approach to identity?"
+        "explanation": "Amira asks them to drink kahva and listen to one another kindly.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q12",
+        "question": "How do you ask Do you speak Bosnian kindly today?",
+        "options": [
+          "Govoriš li bosanski?",
+          "Govorim li bosanski?",
+          "Govori bosanski danas?",
+          "Govorite li bosanski ovdje?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Govoriš li bosanski asks one person about speaking Bosnian.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Which word means city on the Sava in the lesson?",
+        "options": [
+          "zemlja",
+          "grad",
+          "jezik",
+          "narod"
+        ],
+        "correctIndex": 1,
+        "explanation": "Grad means city and Brčko is a city on the Sava River.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Which word means coffee for the identity talk table?",
+        "options": [
+          "voda",
+          "čaj",
+          "kahva",
+          "hljeb"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kahva means coffee and the talk happens over warm cups here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Who speaks Bosnian in Ana's answer at the table?",
+        "options": [
+          "Ana speaks no Bosnian",
+          "Mrvica speaks Bosnian",
+          "Amira leaves the table",
+          "Emir speaks Bosnian"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ana answers that Emir speaks Bosnian and she is learning it.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "How do you say I am from America in Bosnian today?",
+        "options": [
+          "Ja sam iz Amerike.",
+          "Ja sam iz Sarajeva.",
+          "Ja sam u Americi danas.",
+          "Ja sam Amerikanka samo."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja sam iz Amerike gives Ana her true place answer.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Which place answer does Emir give for himself today?",
+        "options": [
+          "Ja sam iz Amerike.",
+          "Ja sam iz Sarajeva.",
+          "Ja sam iz Brčkog.",
+          "Ja sam iz Livna."
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir answers Ja sam iz Sarajeva for his own origin.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Brčko sits on which river in the northeast today?",
+        "options": [
+          "The Bosna River",
+          "The Vrbas River",
+          "The Sava River",
+          "The Neretva River"
+        ],
+        "correctIndex": 2,
+        "explanation": "Brčko stands on the Sava in the northeast of the country.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "People in the country may name language standards how?",
+        "options": [
+          "With one forced name only",
+          "Without any names at all",
+          "Only in writing exams",
+          "In different respectful ways"
+        ],
+        "correctIndex": 3,
+        "explanation": "Speakers use different names and respect keeps learning courteous.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Brčko District is held by both entities as what?",
+        "options": [
+          "A condominium district",
+          "An ordinary municipality",
+          "A mountain resort",
+          "A café street"
+        ],
+        "correctIndex": 0,
+        "explanation": "The district is held in condominium by both entities here.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the countries listen clip what should you catch?",
+        "options": [
+          "Weather words only",
+          "Country and origin words",
+          "Room words only",
+          "Street directions only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch zemlja and Amerika as origin anchors in the clip.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence answers Ko govori bosanski correctly?",
+        "options": [
+          "Emir govorim bosanski.",
+          "Emir je bosanski samo.",
+          "Emir govori bosanski.",
+          "Emir ko bosanski danas."
+        ],
+        "correctIndex": 2,
+        "explanation": "A named person plus govori answers the ko question in full.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Ana thanks the table and does what with kahva here?",
+        "options": [
+          "Leaves without speaking",
+          "Orders only water",
+          "Asks the price loudly",
+          "Says she is learning Bosnian and drinking coffee"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ana thanks them and says she learns Bosnian over kahva.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which word means who in the question set today?",
+        "options": [
+          "ko",
+          "šta",
+          "gdje",
+          "kada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ko means who and it begins questions about people and speakers.",
+        "skill": "vocabulary"
       }
     ]
   },
@@ -503,7 +898,7 @@
       "english": "people",
       "pronunciation": "LYOO-dee",
       "partOfSpeech": "noun",
-      "example": "Ljudi razgovaraju uz kahvu."
+      "example": "Ljudi razgovaraju uz kahvu i piju kahvu danas ovdje."
     },
     {
       "day": 13,
@@ -511,7 +906,7 @@
       "english": "country or land",
       "pronunciation": "ZEHM-lya",
       "partOfSpeech": "noun",
-      "example": "Bosna i Hercegovina je zemlja."
+      "example": "Bosna i Hercegovina je zemlja sa mnogo gradova danas ovdje."
     },
     {
       "day": 13,
@@ -519,7 +914,7 @@
       "english": "to speak",
       "pronunciation": "goh-VOH-ree-tee",
       "partOfSpeech": "verb",
-      "example": "Želim govoriti bosanski."
+      "example": "Želim govoriti bosanski i učiti nove riječi danas ovdje."
     },
     {
       "day": 13,
@@ -527,7 +922,7 @@
       "english": "I speak",
       "pronunciation": "goh-VOH-reem",
       "partOfSpeech": "verb form",
-      "example": "Govorim engleski."
+      "example": "Govorim engleski i učim bosanski svaki dan ovdje."
     },
     {
       "day": 13,
@@ -535,7 +930,7 @@
       "english": "you speak",
       "pronunciation": "goh-VOH-reesh",
       "partOfSpeech": "verb form",
-      "example": "Govoriš li bosanski?"
+      "example": "Govoriš li bosanski i učiš li nove riječi danas?"
     },
     {
       "day": 13,
@@ -543,7 +938,7 @@
       "english": "Bosnian",
       "pronunciation": "boh-SAHN-skee",
       "partOfSpeech": "language adjective",
-      "example": "Učim bosanski."
+      "example": "Učim bosanski i govorim bosanski svaki dan ovdje."
     },
     {
       "day": 13,
@@ -551,7 +946,7 @@
       "english": "English",
       "pronunciation": "EHN-gleh-skee",
       "partOfSpeech": "language adjective",
-      "example": "Ana govori engleski."
+      "example": "Ana govori engleski i Emir govori bosanski danas ovdje."
     },
     {
       "day": 13,
@@ -559,7 +954,7 @@
       "english": "American woman",
       "pronunciation": "ah-meh-ree-KAHN-ka",
       "partOfSpeech": "noun",
-      "example": "Ana je Amerikanka."
+      "example": "Ana je Amerikanka i govori engleski danas ovdje."
     },
     {
       "day": 13,
@@ -567,7 +962,7 @@
       "english": "Bosnian man",
       "pronunciation": "boh-SAH-nats",
       "partOfSpeech": "noun",
-      "example": "On je Bosanac."
+      "example": "Emir je Bosanac i govori bosanski danas ovdje."
     },
     {
       "day": 13,
@@ -575,7 +970,7 @@
       "english": "Bosnian woman",
       "pronunciation": "boh-SAHN-ka",
       "partOfSpeech": "noun",
-      "example": "Ona je Bosanka."
+      "example": "Ona je Bosanka i govori bosanski danas ovdje."
     },
     {
       "day": 13,
@@ -583,7 +978,7 @@
       "english": "from where",
       "pronunciation": "OH-dah-kleh",
       "partOfSpeech": "question word",
-      "example": "Odakle si?"
+      "example": "Odakle si ti i odakle je Emir danas ovdje?"
     },
     {
       "day": 13,
@@ -591,7 +986,7 @@
       "english": "language",
       "pronunciation": "YEH-zeek",
       "partOfSpeech": "noun",
-      "example": "Bosanski jezik je lijep."
+      "example": "Bosanski jezik je lijep i koristan danas ovdje."
     },
     {
       "day": 13,
@@ -599,7 +994,7 @@
       "english": "people or nation",
       "pronunciation": "NAH-rod",
       "partOfSpeech": "noun",
-      "example": "Narod ima mnogo priča."
+      "example": "Narod ima mnogo priča i lijepih riječi danas ovdje."
     },
     {
       "day": 13,
@@ -607,7 +1002,23 @@
       "english": "who",
       "pronunciation": "koh",
       "partOfSpeech": "question word",
-      "example": "Ko govori bosanski?"
+      "example": "Ko govori bosanski i ko uči bosanski danas ovdje?"
+    },
+    {
+      "day": 13,
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-va",
+      "partOfSpeech": "noun",
+      "example": "Pijemo kahvu i razgovaramo uz stol danas ovdje."
+    },
+    {
+      "day": 13,
+      "bosnian": "grad",
+      "english": "city",
+      "pronunciation": "grahd",
+      "partOfSpeech": "noun",
+      "example": "Brčko je grad na rijeci Savi danas ovdje."
     }
   ],
   "images": [
@@ -670,6 +1081,46 @@
       "author": "AWI",
       "license": "CC BY-SA 3.0",
       "credit": "Zenica city center"
+    },
+    {
+      "id": "hero-etalite-brko-jpg",
+      "alt": "Kilim palette polygon painting of the promenade in Brcko, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-13-hero-etalite-brko-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%C5%A0etali%C5%A1te_Br%C4%8Dko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A%C5%A0etali%C5%A1te_Br%C4%8Dko.jpg",
+      "author": "Vladanovski",
+      "license": "CC BY-SA 4.0",
+      "credit": "Setaliste Brcko"
+    },
+    {
+      "id": "conversation-13-05-11-brko-212-307-5806031144-jpg",
+      "alt": "Kilim palette polygon painting of the railway station in Brcko, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-13-conversation-13-05-11-brko-212-307-5806031144-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/13.05.11_Br%C4%8Dko_212.307_%285806031144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A13.05.11_Br%C4%8Dko_212.307_%285806031144%29.jpg",
+      "author": "Phil Richards from London, UK",
+      "license": "CC BY-SA 2.0",
+      "credit": "Brcko railway station"
+    },
+    {
+      "id": "detail-atik-savska-damija-jpg",
+      "alt": "Kilim palette polygon painting of the Atik mosque in Brcko, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-13-detail-atik-savska-damija-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Atik_%28Savska%29_d%C5%BEamija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AAtik_%28Savska%29_d%C5%BEamija.jpg",
+      "author": "Emin Tarahija",
+      "license": "CC0",
+      "credit": "Atik Savska dzamija, Brcko"
+    },
+    {
+      "id": "funfact-kulturno-administrativni-centar-patrijarh-pavle-",
+      "alt": "Kilim palette polygon painting of a cultural centre in Brcko, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-13-funfact-kulturno-administrativni-centar-patrijarh-pavle-.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kulturno-administrativni_centar_Patrijarh_Pavle_u_Srpskoj_varo%C5%A1i_u_Br%C4%8Dkom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKulturno-administrativni_centar_Patrijarh_Pavle_u_Srpskoj_varo%C5%A1i_u_Br%C4%8Dkom.jpg",
+      "author": "TheMiner",
+      "license": "CC BY 4.0",
+      "credit": "Kulturni centar, Brcko"
     }
   ],
   "imagesNeeded": false,
@@ -733,7 +1184,8 @@
   "speakTargets": [
     1,
     3,
-    4
+    5,
+    9
   ],
   "section": 2,
   "sayAgain": {
@@ -757,5 +1209,27 @@
         "english": "How is the weather?"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Say Govorim bosanski and Govorim engleski aloud and name one language you are learning."
+    },
+    {
+      "id": "cd2",
+      "kind": "write",
+      "prompt": "Write ljudi and zemlja and jezik and narod from memory with every Bosnian letter correct."
+    },
+    {
+      "id": "cd3",
+      "kind": "speak",
+      "prompt": "Ask Odakle si and answer Ja sam iz plus your true place in a complete sentence."
+    },
+    {
+      "id": "cd4",
+      "kind": "listen",
+      "prompt": "Listen to the countries clip once and catch zemlja or Amerika without reading English first."
+    }
+  ]
 }

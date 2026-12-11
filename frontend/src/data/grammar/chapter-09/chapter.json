@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Mold polish re-applied after concurrent Bosnian-editor overwrite. English-first titleEn/theme; thesis-support-close on whyHere/englishLies/pattern; past bleed removed from knownLine and trick table; look glosses full sentences; try distractors cleaned; afterNerd bridge image for ići/otići. Bosnian retained: jesti/pojesti, piti/popiti, raditi/uraditi, ići/otići; Popij/Pojedi/Otiđi; Nemoj + open and morati + sealed look lines; Popijem sealed-present pest note; hljeb ijekavian. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Soft-gap pass 2026-09-09T14:57:28Z: replaced meta t10 with morati+sealed (Moraš pojesti hljeb). Trebati n/a. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn why Bosnian often needs two doing-words for one English verb. English says eat for the ongoing plate and for the empty plate, but Bosnian splits that work. Jesti is eat along the way, and pojesti is eat up when the whole thing is done. You already have the present who-map from Chapter 8, and this chapter is only the finish-line. Schools call the split vid, which means aspect, and you can keep saying open versus done and still be right."
@@ -139,6 +139,54 @@
       "pronunciation": "u-RAH-dee-tee",
       "partOfSpeech": "verb",
       "example": "Uradi to."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I am drinking coffee, and that is the open twin while the cup is still in progress",
+      "partOfSpeech": "phrase",
+      "example": "Pijem kahvu."
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "I eat bread, and the open twin covers a habit or a bite in progress",
+      "partOfSpeech": "phrase",
+      "example": "Jedem hljeb."
+    },
+    {
+      "bosnian": "burek",
+      "english": "Eat the burek up, and that is the sealed twin on food",
+      "partOfSpeech": "phrase",
+      "example": "Pojedi burek."
+    },
+    {
+      "bosnian": "danas",
+      "english": "I work today, and the open twin keeps the work going along the way",
+      "partOfSpeech": "phrase",
+      "example": "Radim danas."
+    },
+    {
+      "bosnian": "to",
+      "english": "Get that done, and uraditi is the sealed twin of raditi",
+      "partOfSpeech": "phrase",
+      "example": "Uradi to."
+    },
+    {
+      "bosnian": "most",
+      "english": "I am going to the bridge, and ići is open going while you are still on the way",
+      "partOfSpeech": "phrase",
+      "example": "Idem na most."
+    },
+    {
+      "bosnian": "kući",
+      "english": "Leave for home, and otići seals leaving as the whole trip",
+      "partOfSpeech": "phrase",
+      "example": "Otiđi kući."
+    },
+    {
+      "bosnian": "pivo",
+      "english": "We are drinking beer, and the open twin fits shared cup time",
+      "partOfSpeech": "phrase",
+      "example": "Pijemo pivo."
     }
   ],
   "speakTargets": [
@@ -340,7 +388,8 @@
           "Future with ću only"
         ],
         "correctIndex": 0,
-        "explanation": "Vid means aspect. Two verbs for one English verb."
+        "explanation": "Vid means aspect. Two verbs for one English verb.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -352,7 +401,8 @@
           "A noun job"
         ],
         "correctIndex": 1,
-        "explanation": "Mid-cup uses the open twin piti."
+        "explanation": "Mid-cup uses the open twin piti.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -364,7 +414,8 @@
           "Switch to past tense"
         ],
         "correctIndex": 2,
-        "explanation": "Popiti is the sealed twin."
+        "explanation": "Popiti is the sealed twin.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -376,7 +427,8 @@
           "Because sealed means finished as a kind of action, not time alone"
         ],
         "correctIndex": 3,
-        "explanation": "Chapter 10 adds sam and gender. Aspect is the finish-line."
+        "explanation": "Chapter 10 adds sam and gender. Aspect is the finish-line.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -388,7 +440,8 @@
           "željeti"
         ],
         "correctIndex": 0,
-        "explanation": "Uraditi means get it done."
+        "explanation": "Uraditi means get it done.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -400,7 +453,34 @@
           "Adjective matching only"
         ],
         "correctIndex": 2,
-        "explanation": "Chapter 10 is prošlost. Gender shows up on the past form."
+        "explanation": "Chapter 10 is prošlost. Gender shows up on the past form.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "I am going to the bridge, still on the way.",
+        "options": [
+          "Idem na most.",
+          "Otiđi na most.",
+          "Popij na most.",
+          "None of these"
+        ],
+        "correctIndex": 0,
+        "explanation": "Open ići for going in progress.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "Which pair matches drink / drink up?",
+        "options": [
+          "jesti / pojesti",
+          "piti / popiti",
+          "ići / raditi",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Piti open. Popiti sealed.",
+        "skill": "grammar"
       }
     ]
   },
@@ -451,5 +531,290 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "G.9a to G.9c refs are not in attributions yet. Reused Book 1 burek, coffee, and bridge with original credits. A before-and-after empty-cup panel would sharpen drink versus drink up later."
+  ],
+  "storyBeat": "Ana works through eat versus eat up with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "English eat splits into two Bosnian verbs, one open along the way and one sealed when the plate is done.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. Think of an open film versus a sealed photo. The open verb covers habits and action in progress, and the sealed verb covers the whole event with a finish line. Coffee uses piti while the cup is open and popiti when the drink is meant to be finished, and bread uses jesti and pojesti the same way.",
+      "examples": [
+        {
+          "bosnian": "Pijem kahvu.",
+          "english": "I am drinking coffee, and that is the open twin while the cup is still in progress."
+        },
+        {
+          "bosnian": "Popij kahvu.",
+          "english": "Drink the coffee up, and that is the sealed twin with a finish line."
+        },
+        {
+          "bosnian": "Jedem hljeb.",
+          "english": "I eat bread, and the open twin covers a habit or a bite in progress."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because one verb covers both habits. I eat bread can mean a habit, a bite in progress, or a finished meal, and English leans on extra words like up or finished when it cares. Bosnian builds the finish into a second verb, so piti is drink along the way and popiti is drink up.",
+      "examples": [
+        {
+          "bosnian": "Pojedi burek.",
+          "english": "Eat the burek up, and that is the sealed twin on food."
+        },
+        {
+          "bosnian": "Radim danas.",
+          "english": "I work today, and the open twin keeps the work going along the way."
+        },
+        {
+          "bosnian": "Uradi to.",
+          "english": "Get that done, and uraditi is the sealed twin of raditi."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to call the sealed verb past tense. Pojesti is still a doing-word about finishing, not a time machine by itself. Past tense hangs sam and gender endings on top, and that is tomorrow.",
+      "examples": [
+        {
+          "bosnian": "Idem na most.",
+          "english": "I am going to the bridge, and ići is open going while you are still on the way."
+        },
+        {
+          "bosnian": "Otiđi kući.",
+          "english": "Leave for home, and otići seals leaving as the whole trip."
+        },
+        {
+          "bosnian": "Volim kahvu.",
+          "english": "I like coffee, and feeling verbs often stay on the open side."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Eat versus eat up",
+    "body": "Today you learn why Bosnian often needs two doing-words for one English verb. English says eat for the ongoing plate and for the empty plate, but Bosnian splits that work. Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Wanting sits outside today’s twin pick. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "burek"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Pijem kahvu.",
+        "english": "I am drinking coffee."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Eat versus eat up",
+      "body": "Today you learn why Bosnian often needs two doing-words for one English verb. English says eat for the ongoing plate and for the empty plate, but Bosnian splits that work. Think of an open film versus a sealed photo. The open verb covers habits and action in progress, and the sealed verb covers the whole event with a finish line. Coffee uses piti while the cup is open and popiti when the drink is meant to be finished, and bread uses jesti and pojesti the same way. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Wanting sits outside today’s twin pick. The trap is to call the sealed verb past tense. Pojesti is still a doing-word about finishing, not a time machine by itself. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Eat versus eat up at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kahva",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Pijem kahvu.",
+        "english": "I am drinking coffee, and that is the open twin while the cup is still in progress."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Popij kahvu.",
+        "english": "Drink the coffee up, and that is the sealed twin with a finish line."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Jedem hljeb.",
+        "english": "I eat bread, and the open twin covers a habit or a bite in progress."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pojedi burek.",
+        "english": "Eat the burek up, and that is the sealed twin on food."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Radim danas.",
+        "english": "I work today, and the open twin keeps the work going along the way."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Uradi to.",
+        "english": "Get that done, and uraditi is the sealed twin of raditi."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idem na most.",
+        "english": "I am going to the bridge, and ići is open going while you are still on the way."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Otiđi kući.",
+        "english": "Leave for home, and otići seals leaving as the whole trip."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "eat / eat up",
+          "right": "pojesti"
+        },
+        {
+          "left": "drink / drink up",
+          "right": "popiti"
+        },
+        {
+          "left": "do / get done",
+          "right": "uraditi"
+        },
+        {
+          "left": "go / leave",
+          "right": "otići"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Pijem kahvu.",
+          "right": "I am drinking coffee, and that is the open twin while the cup is still in progress"
+        },
+        {
+          "left": "Popij kahvu.",
+          "right": "Drink the coffee up, and that is the sealed twin with a finish line"
+        },
+        {
+          "left": "Jedem hljeb.",
+          "right": "I eat bread, and the open twin covers a habit or a bite in progress"
+        },
+        {
+          "left": "Pojedi burek.",
+          "right": "Eat the burek up, and that is the sealed twin on food"
+        },
+        {
+          "left": "Radim danas.",
+          "right": "I work today, and the open twin keeps the work going along the way"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "Mid-cup. I am drinking coffee.",
+      "hint": "Open twin for action in progress.",
+      "answer": "Pijem kahvu."
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "Tell Emir to drink the coffee up.",
+      "hint": "Sealed twin for the finish.",
+      "answer": "Popij kahvu."
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Habit. I eat bread.",
+      "hint": "Open twin for habit.",
+      "answer": "Jedem hljeb."
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Tell Ana to eat the burek up.",
+      "hint": "Pojesti is the sealed twin.",
+      "answer": "Pojedi burek."
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "Get that done.",
+      "hint": "Uraditi seals raditi.",
+      "answer": "Uradi to."
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "Is pojesti already past tense?",
+      "hint": "Past is Chapter 10. Aspect is finish-line.",
+      "answer": "No. Sealed means finished as a kind of action."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "I am going to the bridge, still on the way.",
+      "hint": "Open ići for going in progress.",
+      "answer": "Idem na most."
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "Which pair matches drink / drink up?",
+      "hint": "Piti open. Popiti sealed.",
+      "answer": "piti / popiti"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. It cared a lot about time on the verb, and later English kept that habit with will, did, and have. English never built a clean open-versus-done twin system the way Bosnian did. Particles like up and out are a different patch. Eat up is a clue, not a full system.",
+      "imageId": "most"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because one verb covers both habits. I eat bread can mean a habit, a bite in progress, or a finished meal, and English leans on extra words like up or finished when it cares. Bosnian builds the finish into a second verb, so piti is drink along the way and popiti is drink up. Raditi is work or do along the way, and uraditi is get it done."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

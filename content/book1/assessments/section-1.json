@@ -6,7 +6,7 @@
   "coversDays": [1, 2, 3, 4, 5, 6, 7],
   "title": "Section 1 test",
   "titleEn": "Section 1 test · Survive day one",
-  "intro": "Lessons 1 to 7. Three short parts: match words, fill a gap, then finish a conversation. Pass with 70% or higher.",
+  "intro": "Lessons 1 to 7. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
   "passPercent": 70,
   "parts": [
     {
@@ -32,7 +32,7 @@
       "question": "zdravo",
       "options": ["hello", "goodbye", "please", "thank you"],
       "correctIndex": 0,
-      "explanation": "Zdravo is the everyday informal hello.",
+      "explanation": "Zdravo is the everyday informal hello you say to friends.",
       "skill": "vocabulary",
       "remediationDay": 1
     },
@@ -42,7 +42,7 @@
       "question": "doviđenja",
       "options": ["good morning", "please", "goodbye", "coffee"],
       "correctIndex": 2,
-      "explanation": "Doviđenja is how you say goodbye.",
+      "explanation": "Doviđenja is how you say goodbye when you leave people.",
       "skill": "vocabulary",
       "remediationDay": 1
     },
@@ -62,7 +62,7 @@
       "question": "danas",
       "options": ["tomorrow", "today", "Friday", "hour"],
       "correctIndex": 1,
-      "explanation": "Danas means today. Sutra means tomorrow.",
+      "explanation": "Danas means today and sutra means tomorrow in the week.",
       "skill": "vocabulary",
       "remediationDay": 6
     },
@@ -72,7 +72,7 @@
       "question": "_____ sam Ana.",
       "options": ["Ti", "Ja", "On", "Ona"],
       "correctIndex": 1,
-      "explanation": "Ja sam means I am. That is the first-person form of biti.",
+      "explanation": "Ja sam means I am. That is the first person form of biti.",
       "skill": "grammar",
       "remediationDay": 2
     },
@@ -92,7 +92,7 @@
       "question": "_____ je Mostar?",
       "options": ["Ko", "Koliko", "Gdje", "Kada"],
       "correctIndex": 2,
-      "explanation": "Gdje je asks where something is.",
+      "explanation": "Gdje je asks where something is located in a place.",
       "skill": "grammar",
       "remediationDay": 5
     },
@@ -110,12 +110,7 @@
       "id": "q9",
       "part": "talk",
       "question": "Amira: Zdravo, Ana! Ana: _____.",
-      "options": [
-        "Zdravo, Amira!",
-        "Danas je otac.",
-        "Gdje je sati?",
-        "Ja sam iz petak."
-      ],
+      "options": ["Zdravo, Amira!", "Danas je otac.", "Gdje je sati?", "Ja sam iz petak."],
       "correctIndex": 0,
       "explanation": "A greeting gets a greeting back. Zdravo, Amira! is the natural reply.",
       "skill": "dialogue",
@@ -125,12 +120,7 @@
       "id": "q10",
       "part": "talk",
       "question": "Emir: Kako se zoveš? Ana: _____.",
-      "options": [
-        "Dobro jutro, sati.",
-        "Zovem se Ana.",
-        "Moj otac je ovdje.",
-        "Doviđenja, kahva."
-      ],
+      "options": ["Dobro jutro, sati.", "Zovem se Ana.", "Moj otac je ovdje.", "Doviđenja, kahva."],
       "correctIndex": 1,
       "explanation": "Kako se zoveš? asks your name. Zovem se Ana answers it.",
       "skill": "dialogue",
@@ -140,12 +130,7 @@
       "id": "q11",
       "part": "talk",
       "question": "Ana (at the café): _____. Amira: Izvoli.",
-      "options": [
-        "Jednu kahvu, molim.",
-        "Gdje je petak?",
-        "Ja sam iz džezve.",
-        "Moj brat je tri."
-      ],
+      "options": ["Jednu kahvu, molim.", "Gdje je petak?", "Ja sam iz džezve.", "Moj brat je tri."],
       "correctIndex": 0,
       "explanation": "Jednu kahvu, molim is a polite coffee order. Izvoli is Amira handing it over.",
       "skill": "dialogue",
@@ -155,16 +140,251 @@
       "id": "q12",
       "part": "talk",
       "question": "Ana: Ko je to? Emir: _____.",
-      "options": [
-        "Danas je subota.",
-        "To je Mrvica. Ona je mačka.",
-        "Koliko je Mostar?",
-        "Ja sam iz sati."
-      ],
+      "options": ["Danas je subota.", "To je Mrvica. Ona je mačka.", "Koliko je Mostar?", "Ja sam iz sati."],
       "correctIndex": 1,
       "explanation": "Ko je to? asks who that is. Mrvica is the café cat.",
       "skill": "dialogue",
       "remediationDay": 4
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "dobro jutro",
+      "options": ["good night", "good morning", "good evening", "goodbye"],
+      "correctIndex": 1,
+      "explanation": "Dobro jutro is the greeting you use in the early morning hours.",
+      "skill": "vocabulary",
+      "remediationDay": 1
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "molim",
+      "options": ["thank you", "goodbye", "please", "yes"],
+      "correctIndex": 2,
+      "explanation": "Molim means please when you politely ask for something.",
+      "skill": "vocabulary",
+      "remediationDay": 1
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "zovem se",
+      "options": ["I come from", "I live here", "I speak Bosnian", "I am called"],
+      "correctIndex": 3,
+      "explanation": "Zovem se introduces your name when you meet someone new.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "vodič",
+      "options": ["guide", "friend", "teacher", "cat"],
+      "correctIndex": 0,
+      "explanation": "Vodič means guide and Emir works as a guide in Sarajevo.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "fildžan",
+      "options": ["coffee pot", "small coffee cup", "tea glass", "bread"],
+      "correctIndex": 1,
+      "explanation": "A fildžan is the small cup used for Bosnian kahva.",
+      "skill": "culture",
+      "remediationDay": 3
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "moja sestra",
+      "options": ["my brother", "your mother", "my sister", "his father"],
+      "correctIndex": 2,
+      "explanation": "Moja sestra means my sister and it uses the feminine form moja.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "ovdje",
+      "options": ["there", "where", "far", "here"],
+      "correctIndex": 3,
+      "explanation": "Ovdje means here and it points to a place near you.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "subota",
+      "options": ["Friday", "Sunday", "Saturday", "Monday"],
+      "correctIndex": 2,
+      "explanation": "Subota means Saturday in the Bosnian week that starts on Monday.",
+      "skill": "vocabulary",
+      "remediationDay": 6
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Ti _____ Emir.",
+      "options": ["sam", "si", "je", "smo"],
+      "correctIndex": 1,
+      "explanation": "Ti si is the you are form and it goes with Ti.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Ona je moja _____.",
+      "options": ["prijatelj", "brat", "prijateljica", "otac"],
+      "correctIndex": 2,
+      "explanation": "Moja needs a feminine noun so prijateljica agrees with moja here.",
+      "skill": "grammar",
+      "remediationDay": 4
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Jednu _____, molim.",
+      "options": ["kahva", "kahve", "kahvu", "kahvi"],
+      "correctIndex": 2,
+      "explanation": "Jednu kahvu is the coffee order you say at the café counter.",
+      "skill": "grammar",
+      "remediationDay": 3
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Gdje je mapa? Mapa je _____.",
+      "options": ["na stolu", "na stol", "u stolu", "u stol"],
+      "correctIndex": 0,
+      "explanation": "Na stolu uses the location form after na for a static place.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Danas je petak, a _____ je subota.",
+      "options": ["sutra", "danas", "večer", "jutro"],
+      "correctIndex": 0,
+      "explanation": "Sutra means tomorrow and the next day after Friday is Saturday.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Pet je _____.",
+      "options": ["sat", "sati", "danas", "kahva"],
+      "correctIndex": 1,
+      "explanation": "Pet je sati gives the hour answer after Koliko je sati.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Emir je iz _____.",
+      "options": ["Sarajevo", "Sarajevu", "Sarajevom", "Sarajeva"],
+      "correctIndex": 3,
+      "explanation": "Iz Sarajeva answers where Emir comes from with the form after iz.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "_____ jutro, Amira!",
+      "options": ["Dobar", "Dobra", "Dobro", "Dobri"],
+      "correctIndex": 2,
+      "explanation": "Dobro jutro uses the neuter greeting form that goes with jutro.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Amira: Dobro jutro, Ana! Ana: _____.",
+      "options": ["Doviđenja, Amira!", "Koliko je sati?", "Dobro jutro, Amira!", "Gdje je mapa?"],
+      "correctIndex": 2,
+      "explanation": "A morning greeting gets the same morning greeting back from Ana.",
+      "skill": "dialogue",
+      "remediationDay": 1
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Gdje je Sebilj? Emir: _____.",
+      "options": ["Sebilj je lijep.", "Ja sam iz Sebilja.", "Koliko je sati?", "Sebilj je ovdje."],
+      "correctIndex": 3,
+      "explanation": "Emir answers the where question by saying Sebilj is here.",
+      "skill": "dialogue",
+      "remediationDay": 5
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Amira: Koliko lokuma? Ana: _____",
+      "options": ["Dva lokuma, molim.", "Lokum je ovdje.", "Gdje je lokum?", "Danas je lokum."],
+      "correctIndex": 0,
+      "explanation": "Dva lokuma answers the how many question at the café counter.",
+      "skill": "dialogue",
+      "remediationDay": 3
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Ana: Koliko je sati? Emir: _____. Popodne je.",
+      "options": ["Danas je subota.", "Ja sam iz Sarajeva.", "Pet je sati.", "Dobro jutro, Ana."],
+      "correctIndex": 2,
+      "explanation": "Pet je sati answers the time question and fits the afternoon note.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Amira: Danas je petak. Ana: _____",
+      "options": ["Sutra je petak.", "Sutra je subota.", "Danas je subota.", "Sutra je nedjelja."],
+      "correctIndex": 1,
+      "explanation": "Friday is today so tomorrow in the week is Saturday.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Emir: Gdje je mapa? Ana: _____",
+      "options": ["Mapa je ovdje.", "Mostar je tamo.", "Danas je subota.", "Koliko je sati?"],
+      "correctIndex": 0,
+      "explanation": "Mapa je ovdje answers where the map is in this room.",
+      "skill": "dialogue",
+      "remediationDay": 5
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Emir: Ja sam Emir. Ana: _____",
+      "options": ["Doviđenja, Emir.", "Koliko je sati, Emir?", "Drago mi je. Zovem se Ana.", "Gdje je Emir?"],
+      "correctIndex": 2,
+      "explanation": "Drago mi je is the friendly reply when Emir introduces himself.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Amira: Dobra večer, Ana! Ana: _____",
+      "options": ["Dobro jutro, Amira!", "Dobra večer, Amira!", "Koliko je sati?", "Danas je večer."],
+      "correctIndex": 1,
+      "explanation": "Dobra večer gets the same evening greeting back from Ana.",
+      "skill": "dialogue",
+      "remediationDay": 1
     }
   ]
 }

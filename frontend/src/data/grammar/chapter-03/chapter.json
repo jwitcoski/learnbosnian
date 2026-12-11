@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Bosnian editor pass. Genitive forms check out (kahve, kuće, mosta, piva, Sarajeva, Emira, auta, mora; nema/iz/od/ispred/još/šolja + gen; tri kahve). Fixed garbled pattern opener (end in a swap…). Kahvu vs kahve contrast intact. List-form vocab kept. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Soft-gap 0-8 pass 2026-09-09T14:59:41Z: q1 → Tri kahve measure genitive (look undrilled). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn the of, from, and none job on the same coffee you already filed and wanted. Amira can say Nema kahve when the pot is empty, and that e is not the want-it u from Chapter 2. English hangs of and from in front as separate words. Bosnian hangs the job on the end again. You get one new outfit on the same small word set."
@@ -133,6 +133,54 @@
       "english": "Emir",
       "pronunciation": "EH-meer",
       "partOfSpeech": "noun",
+      "example": "To je od Emira."
+    },
+    {
+      "bosnian": "kahve",
+      "english": "There is no coffee",
+      "partOfSpeech": "phrase",
+      "example": "Nema kahve."
+    },
+    {
+      "bosnian": "piva",
+      "english": "There is no beer",
+      "partOfSpeech": "phrase",
+      "example": "Nema piva."
+    },
+    {
+      "bosnian": "mosta",
+      "english": "There is no bridge here",
+      "partOfSpeech": "phrase",
+      "example": "Nema mosta."
+    },
+    {
+      "bosnian": "Sarajeva",
+      "english": "I am from Sarajevo",
+      "partOfSpeech": "phrase",
+      "example": "Ja sam iz Sarajeva."
+    },
+    {
+      "bosnian": "kuće",
+      "english": "I am in front of the house",
+      "partOfSpeech": "phrase",
+      "example": "Ja sam ispred kuće."
+    },
+    {
+      "bosnian": "molim",
+      "english": "Three coffees, please",
+      "partOfSpeech": "phrase",
+      "example": "Tri kahve, molim."
+    },
+    {
+      "bosnian": "auta",
+      "english": "There is no car",
+      "partOfSpeech": "phrase",
+      "example": "Nema auta."
+    },
+    {
+      "bosnian": "Emira",
+      "english": "That is from Emir",
+      "partOfSpeech": "phrase",
       "example": "To je od Emira."
     }
   ],
@@ -335,7 +383,8 @@
           "With-job ending"
         ],
         "correctIndex": 1,
-        "explanation": "After tri, coffee takes the of-and-none form kahve. Same shelf as nema kahve."
+        "explanation": "After tri, coffee takes the of-and-none form kahve. Same shelf as nema kahve.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -347,7 +396,8 @@
           "A new he-pile word"
         ],
         "correctIndex": 2,
-        "explanation": "Kahva became kahve. The pile stayed she."
+        "explanation": "Kahva became kahve. The pile stayed she.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -359,7 +409,8 @@
           "Add a like mosta"
         ],
         "correctIndex": 0,
-        "explanation": "Kahve and kuće. The u was yesterday’s want-it mark."
+        "explanation": "Kahve and kuće. The u was yesterday’s want-it mark.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -371,7 +422,8 @@
           "It should be iz Sarajevu"
         ],
         "correctIndex": 1,
-        "explanation": "Book 1 already used that line. Today you know why the ending moved."
+        "explanation": "Book 1 already used that line. Today you know why the ending moved.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -383,7 +435,8 @@
           "Because Amira only says English"
         ],
         "correctIndex": 1,
-        "explanation": "Wanting is kahvu. None is kahve."
+        "explanation": "Wanting is kahvu. None is kahve.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -395,7 +448,34 @@
           "autu"
         ],
         "correctIndex": 1,
-        "explanation": "Nema takes the of/none form. Pest auto still follows he habits, so auta."
+        "explanation": "Nema takes the of/none form. Pest auto still follows he habits, so auta.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "Someone says Nema kahva. What went wrong?",
+        "options": [
+          "Coffee switched piles.",
+          "They left coffee in the name-it form.",
+          "They needed the want-it u.",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nema needs kahve. Kahva only names it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "Želim još kahve uses which job on coffee?",
+        "options": [
+          "Name-it",
+          "Want-it u",
+          "Of / none e after još",
+          "None of these"
+        ],
+        "correctIndex": 2,
+        "explanation": "Još takes the of form. The wanting is already in želim.",
+        "skill": "grammar"
       }
     ]
   },
@@ -446,5 +526,286 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "A clearly empty džezva would sharpen Nema kahve beside the full tray. The Book 1 kahva photo still teaches the drink in the of and none job."
+  ],
+  "storyBeat": "Ana works through of, from, none with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "Nema kahve. English of is a separate word here.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. She-pile words swap that final a for e in the of, from, and none job. Kahva becomes kahve, and kuća becomes kuće. He-pile words usually add a, so most becomes mosta and auto becomes auta.",
+      "examples": [
+        {
+          "bosnian": "Nema kahve.",
+          "english": "There is no coffee."
+        },
+        {
+          "bosnian": "Želim još kahve.",
+          "english": "I want more coffee."
+        },
+        {
+          "bosnian": "Nema piva.",
+          "english": "There is no beer."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because a cup of coffee, coffee from Sarajevo, and there is no coffee keep the word coffee still. You only add little words in front. Bosnian moves the ending instead.",
+      "examples": [
+        {
+          "bosnian": "Nema mosta.",
+          "english": "There is no bridge here."
+        },
+        {
+          "bosnian": "Ja sam iz Sarajeva.",
+          "english": "I am from Sarajevo."
+        },
+        {
+          "bosnian": "Ja sam ispred kuće.",
+          "english": "I am in front of the house."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to treat every moved ending as the want-it job. Kahvu and kahve are neighbors, not twins. Ana wants kahvu.",
+      "examples": [
+        {
+          "bosnian": "Tri kahve, molim.",
+          "english": "Three coffees, please."
+        },
+        {
+          "bosnian": "Nema auta.",
+          "english": "There is no car."
+        },
+        {
+          "bosnian": "To je od Emira.",
+          "english": "That is from Emir."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Of, from, none",
+    "body": "Today you learn the of, from, and none job on the same coffee you already filed and wanted. Amira can say Nema kahve when the pot is empty, and that e is not the want-it u from Chapter 2. Book 1 already put Emir in Sarajevo with iz Sarajeva, and it already let Ana want more coffee with Želim još kahve. Today those endings get a name. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "kahva"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Nema kahve.",
+        "english": "There is no coffee."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Of, from, none",
+      "body": "Today you learn the of, from, and none job on the same coffee you already filed and wanted. Amira can say Nema kahve when the pot is empty, and that e is not the want-it u from Chapter 2. She-pile words swap that final a for e in the of, from, and none job. Kahva becomes kahve, and kuća becomes kuće. He-pile words usually add a, so most becomes mosta and auto becomes auta. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already put Emir in Sarajevo with iz Sarajeva, and it already let Ana want more coffee with Želim još kahve. Today those endings get a name. The trap is to treat every moved ending as the want-it job. Kahvu and kahve are neighbors, not twins. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Of, from, none at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kuca",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Nema kahve.",
+        "english": "There is no coffee. The e marks the of and none job on the she-word."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim još kahve.",
+        "english": "I want more coffee. Još takes the of form, not the want-it u by itself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Nema piva.",
+        "english": "There is no beer. Leftover pivo became piva in this job."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Nema mosta.",
+        "english": "There is no bridge here. He-pile most became mosta."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam iz Sarajeva.",
+        "english": "I am from Sarajevo. Iz takes the of and from form Sarajeva."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam ispred kuće.",
+        "english": "I am in front of the house. English of sits on kuće as e."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Tri kahve, molim.",
+        "english": "Three coffees, please. Numbers two to four take this of form on the singular."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Nema auta.",
+        "english": "There is no car. Pest auto still follows the he pile and becomes auta."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "she (ona)",
+          "right": "kahve, kuće"
+        },
+        {
+          "left": "he (on)",
+          "right": "mosta, auta"
+        },
+        {
+          "left": "leftover (ono)",
+          "right": "piva, Sarajeva"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Nema kahve.",
+          "right": "There is no coffee"
+        },
+        {
+          "left": "Želim još kahve.",
+          "right": "I want more coffee"
+        },
+        {
+          "left": "Nema piva.",
+          "right": "There is no beer"
+        },
+        {
+          "left": "Nema mosta.",
+          "right": "There is no bridge here"
+        },
+        {
+          "left": "Ja sam iz Sarajeva.",
+          "right": "I am from Sarajevo"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "Amira has no coffee. Which form?",
+      "hint": "Nema takes the of and none form, so the right word is kahve.",
+      "answer": "kahve"
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "Ana wants coffee. Which form?",
+      "hint": "Want-it from Chapter 2 is still kahvu. Do not steal today’s e for wanting.",
+      "answer": "kahvu"
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Emir is from Sarajevo. Which form after iz?",
+      "hint": "Iz takes the of and from form. Leftover Sarajevo becomes Sarajeva.",
+      "answer": "Sarajeva"
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "There is no beer. Which form?",
+      "hint": "Nema piva. Leftover o became a.",
+      "answer": "piva"
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "Roof of the house. Which form of kuća?",
+      "hint": "She-pile a became e for the of job.",
+      "answer": "kuće"
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "There is no bridge. Which form?",
+      "hint": "He-pile things add a here, so the right word is mosta.",
+      "answer": "mosta"
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "Someone says Nema kahva. What went wrong?",
+      "hint": "Nema needs kahve. Kahva only names it.",
+      "answer": "They left coffee in the name-it form."
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "Želim još kahve uses which job on coffee?",
+      "hint": "Još takes the of form. The wanting is already in želim.",
+      "answer": "Of / none e after još"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester marked of and from on the end of a thing-word. A scrap survived in later English as the possessive s on names, and as of sitting in front. You speak the later version, so coffee itself stays still while of does the work. Bosnian never fired that older habit on kahva.",
+      "imageId": "sarajevo"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because a cup of coffee, coffee from Sarajevo, and there is no coffee keep the word coffee still. You only add little words in front. Bosnian moves the ending instead. Kahva becomes kahve in that job."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

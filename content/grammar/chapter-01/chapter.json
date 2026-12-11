@@ -5,436 +5,959 @@
   "titleEn": "Why coffee is a she",
   "theme": "Coffee is she because of the last letter, not because the drink is girly.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Bosnian editor pass. Gender filing forms check out (kahva she, most/dan/hljeb he, pivo/more/ime/Sarajevo leftover, pests tata/auto, ovdje ijekavian, Želim kahvu still she). Fixed whyHere prose that hid Bosnian on inside English 'are on', and broken more-image alt. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn why kahva lives in the she pile, and how to file the next word the same way. The three pile labels are on, ona, and ono. On means he. Ona means she. Ono means leftover. People follow the person, so Emir is on and Ana is ona without a spelling trick. Things follow the last letter of the list word. Filing is the whole job for this chapter. Later jobs will copy whatever pile you pick today, so a wrong pile today wrecks the endings tomorrow."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because it uses he and she for people and it for almost every thing. Your husband is he, your wife is she, and coffee, a bridge, and a city are all it. Bosnian still uses on, ona, and ono for people, and it uses those same words for things. Coffee landed in the she pile, a bridge landed in the he pile, and beer landed in the leftover pile. The drink did not become a woman. The last letter a stuffed kahva into an old club with kuća. The Bosnian word for this is rod, which means gender, and you can forget the school label as long as you remember the piles."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Ignore the moved letter for one more chapter. The list word is kahva, and that last a is the pile stamp. Kahvu is still coffee in the she pile. Chapter 2 will explain the job that changed the ending. Today you only file kahva as she, because she-pile words take she-pile endings later.",
-    "speaker": "Ana",
-    "bosnian": "Želim kahvu.",
-    "english": "I want coffee."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "You guess the pile from the last letter of the list word, which is the boring form sitting in a vocab list. A word that ends in a usually belongs to the she pile, such as kahva, kuća, and ulica, because those words joined an old a club. A word that ends in a consonant usually belongs to the he pile, such as most, dan, and hljeb. A word that ends in o or e usually belongs to the leftover pile, such as pivo, more, and Sarajevo. People skip that cheat sheet because Emir is a man and Ana is a woman. Keep the sheet for coffee, and remember the pile is a filing club, not a vibe.",
-    "table": {
-      "headers": [
-        "Last letter",
-        "Pile",
-        "Examples"
-      ],
-      "rows": [
-        [
-          "a",
-          "she (ona)",
-          "kahva, kuća, ulica, Ana"
-        ],
-        [
-          "a consonant",
-          "he (on)",
-          "most, dan, hljeb, Emir"
-        ],
-        [
-          "o or e",
-          "leftover (ono)",
-          "pivo, more, ime, Sarajevo"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two words refuse the cheat sheet, and you should memorize them today because they prove the last letter is a guess, not a law. Tata means dad and ends in a, but it is still he, because dad is a man. Auto means car and ends in o, but it is still he, because this loanword joined the he club anyway. Do not argue with them. More pests will show up later, and these two are enough for this chapter."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to hear kahvu and think the coffee switched piles to he. It did not. Kahva and kahvu are the same she. The a is the pile stamp on the list word. The u is a later job mark for the thing Ana wants. He-pile most will get a different mark in that same job, and leftover-pile pivo will get a different mark again. If you file coffee as he because you heard a u, you will pick the wrong ending forever.",
-    "table": {
-      "headers": [
-        "Job",
-        "Form",
-        "Pile"
-      ],
-      "rows": [
-        [
-          "This is coffee.",
-          "kahva",
-          "she (ona)"
-        ],
-        [
-          "I want coffee.",
-          "kahvu",
-          "still she"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester filed things into three piles the way Bosnian still does. Stone sat in the he pile even though a stone is not a man. Sun sat in the she pile. Wife sat in the leftover pile, which is the proof that the pile was a filing club, not a personality. That system wore off in English. You speak the later version. Bosnian kept the three piles.\n\nCoffee is she because kahva ends in a. Words that end in a usually sit in the she pile, and kahva does too. The drink is not girly. The last letter is the filing tip you can use today. Later jobs will copy that pile, which is why getting the pile wrong today wrecks the endings tomorrow."
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana and Emir sort market words into he, she, and leftover piles by last letter, pests tata and auto included.",
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED bilingual chapter with fresh grammar images pending.",
+  "learningGoals": {
+    "vocabulary": [
+      "File kahva, kuća, žena, ulica, and džezva in the she pile from memory at the market",
+      "File most, dan, hljeb, čaj, and grad in the he pile without pausing at each stall",
+      "File pivo, more, ime, and Sarajevo in leftover and memorise pests tata and auto in he"
+    ],
+    "grammar": [
+      "Sort an unseen everyday noun by its last letter into she, he, or leftover piles",
+      "Recite the cheat sheet she ends in a, he ends in a consonant, leftover ends in o or e",
+      "Name feminine, masculine, and neuter in school words only after the plain piles feel familiar"
+    ],
+    "culture": [
+      "See the morning market as a sorting classroom where children shout piles playfully at stalls",
+      "Understand that coffee is she by last letter rather than by any feeling about femininity",
+      "Carry tata and auto as beloved pests that every Bosnian household teaches small children early"
+    ]
   },
   "vocabulary": [
     {
       "bosnian": "kahva",
       "english": "coffee",
-      "pronunciation": "KAH-hvah",
+      "pronunciation": "KAH-vah",
       "partOfSpeech": "noun",
-      "example": "To je kahva."
+      "example": "Amira kuha kahvu u maloj džezvi svako jutro."
+    },
+    {
+      "bosnian": "kuća",
+      "english": "house",
+      "pronunciation": "KOO-chah",
+      "partOfSpeech": "noun",
+      "example": "Kuća kraj ulice ima mala vrata i topli prozor."
+    },
+    {
+      "bosnian": "žena",
+      "english": "woman",
+      "pronunciation": "ZHEH-nah",
+      "partOfSpeech": "noun",
+      "example": "Žena u prodavnici kaže dobar dan Ani rano ujutro."
+    },
+    {
+      "bosnian": "ulica",
+      "english": "street",
+      "pronunciation": "OO-lee-tsa",
+      "partOfSpeech": "noun",
+      "example": "Ova ulica vodi od Sebilja do stare pijace."
+    },
+    {
+      "bosnian": "džezva",
+      "english": "coffee pot",
+      "pronunciation": "JEZ-vah",
+      "partOfSpeech": "noun",
+      "example": "Mala džezva kuha kahvu na šporetu svako jutro."
     },
     {
       "bosnian": "most",
       "english": "bridge",
       "pronunciation": "most",
       "partOfSpeech": "noun",
-      "example": "To je most."
+      "example": "Stari most stoji mirno iznad rijeke u Sarajevu."
+    },
+    {
+      "bosnian": "dan",
+      "english": "day",
+      "pronunciation": "dan",
+      "partOfSpeech": "noun",
+      "example": "Danas je lijep dan za hod po staroj čaršiji."
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "bread",
+      "pronunciation": "hlyeb",
+      "partOfSpeech": "noun",
+      "example": "Svježi hljeb stiže u prodavnicu svako jutro rano."
+    },
+    {
+      "bosnian": "čaj",
+      "english": "tea",
+      "pronunciation": "chai",
+      "partOfSpeech": "noun",
+      "example": "Ana pije čaj u maloj prodavnici kraj Sebilja."
+    },
+    {
+      "bosnian": "grad",
+      "english": "city",
+      "pronunciation": "grad",
+      "partOfSpeech": "noun",
+      "example": "Ovaj grad ima stare ulice i male kafiće svuda."
     },
     {
       "bosnian": "pivo",
       "english": "beer",
-      "pronunciation": "PEE-vo",
+      "pronunciation": "PEE-voh",
       "partOfSpeech": "noun",
-      "example": "To je pivo."
+      "example": "Hladno pivo stoji na stolu u kafiću danas."
     },
     {
       "bosnian": "more",
       "english": "sea",
       "pronunciation": "MOH-reh",
       "partOfSpeech": "noun",
-      "example": "To je more."
+      "example": "More je daleko od Sarajeva i planine stoje između."
+    },
+    {
+      "bosnian": "ime",
+      "english": "name",
+      "pronunciation": "EE-meh",
+      "partOfSpeech": "noun",
+      "example": "Njeno ime je Ana i ona uči bosanski ovdje."
+    },
+    {
+      "bosnian": "Sarajevo",
+      "english": "Sarajevo",
+      "pronunciation": "sah-rah-YEH-voh",
+      "partOfSpeech": "proper noun",
+      "example": "Ana stiže u Sarajevo rano ujutro i hoda sama."
     },
     {
       "bosnian": "tata",
       "english": "dad",
       "pronunciation": "TAH-tah",
       "partOfSpeech": "noun",
-      "example": "Tata je ovdje."
+      "example": "Tata čita novine za stolom u kuhinji svako jutro."
     },
     {
       "bosnian": "auto",
       "english": "car",
       "pronunciation": "OW-toh",
       "partOfSpeech": "noun",
-      "example": "To je auto."
+      "example": "Crveni auto stoji ispred kuće na ulici svako jutro."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "Three plain piles for every noun",
+      "explanation": "Every Bosnian noun lives in one of three small piles, and learners meet those piles in plain words first. Call the first pile she, because kahva and kuća and žena belong there in everyday speech. Call the second pile he, because most and dan and hljeb belong there beside Emir at the café. Call the third pile leftover, because pivo and more and ime belong there without a strong reason of their own.\n\nThose plain pile names are kinder than school words for a tired learner at a market stall. Nobody imagines that coffee deserves a skirt, and nobody apologises when a bridge lands in the he pile. The pile is only a filing habit that Bosnian mouths learned long before any grammar book arrived. Your job today is to sort familiar words quickly and trust the pile more than your feelings about the thing itself.\n\nAna already knows every word in this paragraph from Book 1 walks through town and cafés. She has bought bread, crossed bridges, and drunk coffee without once asking which pile carried each word. Today she simply puts labels on shelves she has used blindly for weeks in Sarajevo. That small labelling work feels miraculous, because shelves suddenly explain endings she will meet in the next chapters.",
+      "explanationBs": "Svaka bosanska imenica živi u jednoj od tri male gomile i učenici te gomile prvo susreću običnim riječima. Prvu gomilu nazovite she, jer kahva i kuća i žena pripadaju ondje u svakodnevnom govoru ljudi. Drugu gomilu nazovite he, jer most i dan i hljeb pripadaju ondje pored Emira u kafiću ujutro. Treću gomilu nazovite leftover, jer pivo i more i ime pripadaju ondje bez jakog vlastitog razloga.\n\nTe obične riječi za gomile ljubaznije su od školskih riječi za umornog učenika na pijaci. Niko ne zamišlja da je kahva zaslužila suknju i niko se ne izvinjava kad most završi u muškoj gomili. Gomila je samo navika sortiranja koju su bosanska usta naučila davno prije ikakve knjige gramatike. Vaš posao danas sortiranje je poznatih riječi brzo i vjerovanje gomili više nego osjećajima o samoj stvari.\n\nAna već poznaje svaku riječ iz ovog pasusa iz šetnji prve knjige kroz grad i kafiće. Kupovala je hljeb, prelazila mostove i pila kahvu bez ijednom pitanja koja gomila nosi svaku riječ. Danas ona jednostavno stavlja oznake na police koje je nedjeljama koristila naslijepo u Sarajevu. Taj mali posao označavanja čini se čudesan, jer police iznenada objašnjavaju završetke iz sljedećih poglavlja.",
+      "examples": [
+        {
+          "bosnian": "Kahva je u ženskoj gomili.",
+          "english": "Coffee is in the she pile."
+        },
+        {
+          "bosnian": "Most je u muškoj gomili.",
+          "english": "The bridge is in the he pile."
+        },
+        {
+          "bosnian": "Pivo je u gomili leftover.",
+          "english": "Beer is in the leftover pile."
+        },
+        {
+          "bosnian": "Ana je she.",
+          "english": "Ana is she."
+        },
+        {
+          "bosnian": "Emir je he.",
+          "english": "Emir is he."
+        },
+        {
+          "bosnian": "Kuća je she.",
+          "english": "The house is she."
+        }
+      ]
+    },
+    {
+      "title": "The last-letter cheat sheet and two pests",
+      "explanation": "Look at the very last letter of a word, because that letter usually announces its pile before anything else. Words ending in the letter a sit in the she pile, so kahva and kuća and žena file together there. Words ending in a consonant sit in the he pile, so most and dan and hljeb file together there. Words ending in o or e sit in leftover, so pivo and more and ime file together there in calm order.\n\nTwo friendly pests refuse that neat system, and every learner meets them sooner or later in a Bosnian kitchen. Tata means dad and ends in a, yet it sits firmly in the he pile beside Emir himself. Auto means car and ends in o, yet it sits firmly in the he pile beside most and dan. Learn those two pests by heart today, because a pest remembered is a pest that cannot embarrass you at the market.\n\nSay the cheat sheet out loud twice before you read the next panel in this chapter. She ends in a, he ends in a consonant, and leftover ends in o or e in ordinary words. Then add the two pests in the same breath, with tata in he and auto in he despite their looks. Ana repeats that short chant at the market stall until neighbourhood children repeat it back to her with laughter.",
+      "explanationBs": "Pogledajte samo posljednje slovo riječi, jer to slovo obično najavljuje njenu gomilu prije svega drugog u govoru. Riječi koje završavaju slovom a stoje u ženskoj gomili, pa kahva i kuća i žena ondje sortiraju zajedno. Riječi koje završavaju suglasnikom stoje u muškoj gomili, pa most i dan i hljeb ondje sortiraju zajedno. Riječi koje završavaju slovom o ili e stoje u gomili leftover i ondje mirno sortiraju svaki dan.\n\nDva prijateljska štetočina odbijaju taj uredni sistem i svaki učenik ih susreće prije ili kasnije u kuhinji. Tata znači otac i završava na a, a ipak čvrsto stoji u muškoj gomili pored samog Emira. Auto znači automobil i završava na o, a ipak čvrsto stoji u muškoj gomili pored mosta i dana. Naučite danas napamet te dvije štetočine, jer zapamćena štetočina ne može posramiti vas na pijaci nikada.\n\nIzrecite varalicu naglas dvaput prije čitanja sljedeće ploče u ovom poglavlju za učenje. Ženska gomila završava na a, muška na suglasnik, a leftover na o ili e u običnim riječima. Zatim istim dahom dodajte dvije štetočine, s tatom u muškoj i autom u muškoj uprkos izgledu. Ana ponavlja tu kratku pjesmicu na pijaci dok joj je komšijska djeca ne ponove nazad sa smijehom.",
+      "examples": [
+        {
+          "bosnian": "Kahva završava na a.",
+          "english": "Kahva ends in a."
+        },
+        {
+          "bosnian": "Most završava na t.",
+          "english": "Most ends in t."
+        },
+        {
+          "bosnian": "Pivo završava na o.",
+          "english": "Pivo ends in o."
+        },
+        {
+          "bosnian": "Tata je ovdje.",
+          "english": "Dad is here. He pile, even though tata ends in a."
+        },
+        {
+          "bosnian": "To je auto.",
+          "english": "That is a car. He pile, even though auto ends in o."
+        }
+      ]
+    },
+    {
+      "title": "School names after plain piles",
+      "explanation": "Schools give the three piles proper names, and you may learn those names now that the piles feel familiar. The she pile is called feminine in school words, and kahva belongs to feminine in every Bosnian classroom. The he pile is called masculine, and most belongs to masculine beside dan and hljeb at the market. The leftover pile is called neuter, and pivo belongs to neuter beside more and ime in quiet company.\n\nA noun in grammar talk is simply a word for a person, a place, or a thing in the sentence. Gender in grammar talk is simply the pile that the noun lives in for the rest of its life. Neither word describes real women or real men outside the sentence on the page in front of you. Coffee is feminine because of its last letter, and that is the whole honest reason in this handbook.\n\nPeople follow nature in the piles when Bosnian speaks of Ana, Amira, Emir, and tata at the table. Ana and Amira sit in she, while Emir and tata sit in he even though tata ends in a. Things follow the last letter instead, which is why auto surprises learners until they memorise the pest. Carry both habits calmly today, and Chapter 2 will show those piles changing clothes for different jobs.",
+      "explanationBs": "Škole daju trima gomilama prava imena i možete ih naučiti sada kad su gomile već poznate učeniku. Ženska gomila zove se feminine u školskim riječima i kahva pripada feminine u svakoj bosanskoj učionici. Muška gomila zove se masculine i most pripada masculine pored dana i hljeba na pijaci svaki dan. Gomila leftover zove se neuter i pivo pripada neuter pored mora i imena u tihom društvu riječi.\n\nImenica u govoru o gramatici jednostavno je riječ za osobu, mjesto ili stvar u rečenici pred vama. Rod u govoru o gramatici jednostavno je gomila u kojoj imenica živi ostatak svojeg života u jeziku. Nijedna od tih riječi ne opisuje stvarne žene niti stvarne muškarce izvan rečenice na stranici. Kahva je feminine zbog svog posljednjeg slova i to je ceo pošteni razlog u ovom priručniku za vas.\n\nLjudi slijede prirodu kad bosanski govori o Ani, Amiri, Emiru i tati. Ana i Amira stoje u ženskoj gomili, dok Emir i tata stoje u muškoj uprkos tome što tata završava na a. Stvari umjesto toga slijede posljednje slovo, zato auto iznenađuje učenike dok ne zapamte štetočinu. Danas mirno nosite obje navike i poglavlje dva pokazat će te gomile u drugoj odjeći za razne poslove.",
+      "examples": [
+        {
+          "bosnian": "Kahva je feminine.",
+          "english": "Kahva is feminine."
+        },
+        {
+          "bosnian": "Most je masculine.",
+          "english": "Most is masculine."
+        },
+        {
+          "bosnian": "Pivo je neuter.",
+          "english": "Pivo is neuter."
+        },
+        {
+          "bosnian": "Žena je feminine.",
+          "english": "Žena is feminine."
+        },
+        {
+          "bosnian": "Dan je masculine.",
+          "english": "Dan is masculine."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "The market sorting game by the river",
+    "body": "The morning market near the river fills with women carrying baskets and men arguing cheerfully over plums. Ana walks between the stalls with Emir, and every vegetable suddenly seems to ask which pile it belongs in. Tomatoes and onions and loaves all end in different letters, so the market becomes a sorting game along the aisle. Emir laughs and sorts bread into he while Ana sorts coffee words into she beside him without hesitation.\n\nMarket sellers encourage the game because Bosnian children learn piles the same playful way at home. A child points at a bridge in a picture book and shouts he before anyone explains masculine or feminine. The last letter does the teaching, and laughter keeps the lesson gentle for tired grownups as well. Ana writes auto and tata on a receipt and tucks the two pests safely into her notebook pocket. Market sellers nod approvingly whenever a stranger sorts bread and bridges without asking for meanings first.\n\nBy the time the baskets are full, Ana can file twenty new market words without pausing at each stall. She names the piles aloud for a passing child and receives a delighted thumbs up in return. The morning ends with full baskets, cold hands, and a notebook page covered in tidy columns. She no longer asks whether coffee feels feminine, because the question itself now sounds delightfully beside the point. The piles simply live inside Bosnian words the way seeds live inside plums on the counter. That market morning proves sorting by last letter works in noise, hurry, and cheerful human company together. Emir buys plums from each pile and names them one by one for practice at the counter.",
+    "bodyBs": "Jutarnja pijaca kod rijeke puni se ženama s korpama i muškarcima koji veselo raspravljaju o šljivama. Ana hoda između tezgi s Emirom i svako povrće iznenada kao da pita u koju gomilu pripada danas. Paradajz i luk i hljebovi završavaju različitim slovima, pa pijaca postaje igra sortiranja duž prolaza. Emir se smiješi i hljeb sortira u mušku gomilu, dok Ana pored njega bez oklijevanja kahvu sortira u žensku.\n\nProdavači na pijaci potiču tu igru jer bosanska djeca kod kuće uče gomile istim razigranim načinom. Dijete pokazuje na most u slikovnici i viče he prije nego iko objasni masculine ili feminine. Posljednje slovo radi poučavanje, a smijeh lekciju čini nježnom i za umorne odrasle ljude također. Ana piše auto i tata na račun i dvije štetočine sigurno sprema u džep bilježnice.\n\nKad se korpe napune, Ana može sortirati dvadeset novih riječi s pijace bez zastajanja kod svake tezge. Prolazećem djetetu naglas imenuje gomile i zauzvrat dobija oduševljen palac gore u prolazu. Jutro završava punim korpama, hladnim rukama i stranicom bilježnice pokrivenom urednim kolonama. Prodavači odobravajuće kimaju kad stranac hljeb i most sortira bez pitanja o značenju. Više ne pita je li kahva feminine po osjećaju, jer joj samo pitanje sada zvuči divno pored poente. Gomile jednostavno žive unutar bosanskih riječi onako kako sjemenke žive unutar šljiva na šalteru. To pijacino jutro dokazuje da sortiranje po posljednjem slovu radi u buci, žurbi i veselom ljudskom društvu zajedno.",
+    "imageId": "hero-gradskatrnicamarkalesarajevo-jpg"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four café lines from the map chapter before sorting today.",
+    "lines": [
       {
-        "speaker": "Amira",
         "bosnian": "To je kahva.",
-        "english": "That is coffee, and the last letter a puts it in the she pile, not because the drink is girly."
+        "english": "That is coffee."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "To je most.",
-        "english": "That is a bridge, and the last letter t puts it in the he pile."
+        "bosnian": "Želim kahvu, Amira, i hvala ti lijepa danas.",
+        "english": "I want coffee, Amira, and thank you very much today."
       },
       {
-        "speaker": "Amira",
-        "bosnian": "To je pivo.",
-        "english": "That is beer, and the last letter o puts it in the leftover pile."
+        "bosnian": "Ana pije kahvu u malom kafiću kod Sebilja.",
+        "english": "Ana is drinking coffee in the small café by Sebilj."
       },
       {
-        "speaker": "Ana",
-        "bosnian": "To je kuća.",
-        "english": "That is a house, and the last letter a puts it in the she pile."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "To je ulica.",
-        "english": "That is a street, and the last letter a puts it in the she pile."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je dan.",
-        "english": "That is a day, and the last letter n puts it in the he pile."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "To je hljeb.",
-        "english": "That is bread, and the last letter b puts it in the he pile."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je more.",
-        "english": "That is the sea, and the last letter e puts it in the leftover pile."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "To je ime.",
-        "english": "That is a name, and the last letter e puts it in the leftover pile."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je Sarajevo.",
-        "english": "That is Sarajevo, and the last letter o puts it in the leftover pile."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Emir je ovdje.",
-        "english": "Emir is here. He is a man, so he pile, and you do not use the last letter for people."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee. Same she-word. The u is a job mark, not a new pile."
+        "bosnian": "Amira kuha kahvu svako jutro u džezvi.",
+        "english": "Amira is cooking coffee every morning in the pot."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. File sixteen words into three piles",
+      "body": "Sort the sixteen words in this lesson into three piles on paper before you read one more sentence today. Write kahva, kuća, žena, ulica, and džezva in the she column with a steady and unhurried hand. Write most, dan, hljeb, čaj, and grad in the he column and feel the consonants click into place. Pat each he word once while you whisper he, because a small gesture anchors the pile in memory. Write pivo, more, ime, and Sarajevo in the leftover column and pat each word like a familiar neighbour.\n\nNow add the two pests at the bottom of the he column in red or bold letters if your notebook allows. Tata belongs there despite its final a, and auto belongs there despite its final o in daily speech. Say Tata je ovdje and To je auto aloud several times, and file each line in the he pile as you say it. Repetition helps memory, and memory is exactly what a pest needs from a tired learner today.\n\nFinish by testing a partner with five fresh nouns from the market or the kitchen around you. Point at a chair, a window, a street, and a loaf while your partner calls she, he, or leftover. Errors at this stage are cheap and cheerful, because the market forgives faster than any classroom ever has. Each mistake lasts one breath, draws one laugh, and leaves the correct pile shining more brightly. Ana and Emir play three rounds by the plum stall and finish laughing among the baskets together. A seller joins the game for one round and applauds the pests in the he column loudly.",
+      "bodyBs": "Uzmite papir i sortirajte šesnaest riječi iz ove lekcije u tri gomile prije čitanja još jedne rečenice danas. Napišite kahva, kuća, žena, ulica i džezva u žensku kolonu mirnom i nezažurenom rukom na papiru. Napišite most, dan, hljeb, čaj i grad u mušku kolonu i osjetite kako suglasnici sjedaju na mjesto. Svaku mušku riječ jednom pomilujte šapćući he, jer mali gest gomilu sidri u pamćenju. Napišite pivo, more, ime i Sarajevo u gomilu leftover i svaku riječ pomilujte kao poznatog komšiju.\n\nSada dvije štetočine dodajte na dno muške kolone crvenim ili podebljanim slovima ako bilježnica dopušta. Tata pripada ondje uprkos završnom a i auto pripada ondje uprkos završnom o u svakodnevnom govoru. Izrecite naglas rečenice Tata je ovdje i To je auto nekoliko puta, pa svaku svrstajte u grupu on. Ponavljanje pomaže pamćenju i pamćenje je upravo ono što štetočina treba od umornog učenika danas.\n\nZavršite provjerom partnera s pet svježih imenica s pijace ili iz kuhinje oko vas u stanu. Pokažite na stolicu, prozor, ulicu i hljeb dok partner viče she, he ili leftover naglas. Greške u ovoj fazi jeftine su i vesele, jer pijaca oprašta brže od svake učionice ikada. Svaka greška traje jedan dah, privlači jedan smijeh i ostavlja tačnu gomilu još svjetliju. Ana i Emir igraju tri runde kod tezge sa šljivama i završavaju smijući se među korpama. Prodavač se pridružuje igri na jednu rundu i glasno pljesće štetočinama u muškoj koloni.",
+      "tips": [
+        "Write she words in one column and he words in a second column with a steady hand.",
+        "Add tata and auto in bold at the bottom of he, because pests belong there.",
+        "Test a partner with five fresh nouns and accept cheerful errors at the plum stall."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Sort the market aisle out loud",
+      "body": "Walk the market aisle again with the cheat sheet singing quietly at the back of your mind today. She ends in a, he ends in a consonant, and leftover ends in o or e in ordinary Bosnian words. Point at each stall as you pass and whisper the pile before Emir confirms it with a nod. A loaf lands in he, a street lands in she, and a car parked beyond the market lands in he as the famous pest. Emir points at the car for the third time and grins like a teacher whose favourite example finally lands.\n\nNotice how little the meaning of the thing matters during this cheerful sorting exercise outdoors. A bridge can be ancient and beloved yet still sit in he because its last letter t says so. Coffee can be strong and black yet still sit in she because its last letter a says so. The market teaches that indifference kindly, because nobody there apologises for piles that history settled centuries ago. Sellers shrug happily whenever a tourist protests a pile, because history never asked their permission either.\n\nBuy one thing from each pile before you leave and say its name correctly at the stall counter. Ask for hljeb in he, point to ulica in she, and admire pivo in leftover with genuine respect. The seller hears a learner sorting alive rather than memorising silently at home alone. She repeats the pile names under her breath all the way home through the old town streets. Ana carries her three purchases home like three small trophies from the sorting games of the morning.",
+      "bodyBs": "Prošetajte ponovno pijacnim prolazom s varalicom koja mirno pjeva na stražnjoj strani vašeg uma danas. Ženska gomila završava na a, muška na suglasnik, a leftover na o ili e u običnim bosanskim riječima. Pokažite na svaku tezgu u prolazu i šapnite gomilu prije nego je Emir potvrdi kimanjem glave. Hljeb slijeće u mušku gomilu, ulica u žensku, a automobil ispred pijace u mušku kao slavna štetočina. Emir treći put pokazuje na automobil i smiješi se kao učitelj čiji je omiljeni primjer konačno sjeo.\n\nPrimijetite kako značenje stvari malo znači tokom ove vesele vježbe sortiranja napolju na pijaci. Most može biti star i voljen, a ipak stoji u muškoj jer tako kaže njegovo posljednje slovo t. Kahva može biti jaka i crna, a ipak stoji u ženskoj jer tako kaže njeno posljednje slovo a. Pijaca ljubazno uči tu ravnodušnost, jer se ondje niko ne izvinjava za gomile koje je historija odredila davno. Prodavači sretno sliježu ramenima kad se turista buni protiv gomile, jer historija ni njih nije pitala.\n\nPrije odlaska kupite po jednu stvar iz svake gomile i izrecite njeno ime tačno na štandu. Pitajte za hljeb u muškoj gomili, pokažite ulicu u ženskoj i pivo u leftover divite se s poštovanjem. Prodavač čuje učenika koji sortira živ, a ne učenika koji kod kuće sam memorira tiho. Ana kući nosi svoje tri kupovine kao tri mala trofeja jutarnjih igara sortiranja.",
+      "tips": [
+        "Whisper the pile at each stall before Emir confirms it with a friendly nod.",
+        "Ignore the meaning of the thing, because the last letter settles the pile alone.",
+        "Buy one thing from each pile and name it correctly at the counter today."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Ana copies the cheat sheet for tomorrow",
+      "body": "Emir spreads a newspaper on a café table and writes three pile names across the top in careful letters. Ana fills the she column with kahva, kuća, and žena while Emir fills he with most, dan, and tata. The leftover column receives pivo, more, and ime, and both friends admire the tidy columns in peaceful silence. Mrvica steps delicately across the page and sits on auto, as if the cat also votes for the pest.\n\nAmira brings coffee and reads the columns over Ana shoulder with the pride of a teacher at harvest time. She taps kahva and says she, taps most and says he, and taps pivo for leftover without ever smiling condescendingly. Ana understands then that piles are not a classroom invention imposed on innocent words. They are old habits of the language, visible in every market basket and café tray in town.\n\nAna reads the newspaper columns once more alone at the table while the café empties around her slowly. She underlines auto twice, because pests remembered in bold letters rarely ambush anyone at the market later. That evening Ana copies the cheat sheet into her notebook front cover beside the four-box map from Chapter 0. She adds tata and auto in bold letters and draws a small car beside auto for later laughter. Tomorrow Chapter 2 will dress those same words in job endings, beginning with kahva becoming kahvu. Amira pours one last cup for the road and wishes the notebook a long and useful life today. Ana closes the notebook happily, because sorting today makes changing clothes tomorrow feel perfectly natural.",
+      "bodyBs": "Emir raširi novine na sto u kafiću i pažljivim slovima na vrhu napiše tri imena gomila pred Anom. Ana žensku kolonu puni kahvom, kućom i ženom, dok Emir mušku puni mostom, danom i tatom. Gomila leftover prima pivo, more i ime i oboje prijatelja dive se urednim kolonama u mirnoj tišini. Mrvica pažljivo kroči preko stranice i sjeda na auto, kao da i mačka glasa za štetočinu.\n\nAmira donosi kahvu i čita kolone preko Anina ramena s ponosom učiteljice u doba žetve na selu danas. Ona kuca kahva i kaže she, kuca most i kaže he, a pivo kuca za leftover bez ikakvog pokroviteljskog osmijeha. Ana tada razumije da gomile nisu izum učionice nametnut nevinim riječima u jeziku. One su stare navike jezika, vidljive u svakoj pijacinoj korpi i kafićkoj tacni u gradu.\n\nTe večeri Ana varalicu prepisuje na prednje korice bilježnice pored karte s četiri kutije iz poglavlja nula. Ona podebljana slova dodaje tatu i auto i crta mali auto za kasniji smijeh. Sutra će poglavlje dva iste riječi obući u poslovne završetke, počevši od kahve koja postaje kahvu. Ana sretno zatvara bilježnicu, jer sortiranje danas mijenjanje odjeće sutra čini potpuno prirodnim.",
+      "tips": [
+        "Tap kahva for she, most for he, and pivo for leftover at the café table.",
+        "Copy the cheat sheet beside your Chapter 0 map in your notebook front cover.",
+        "Welcome Chapter 2 calmly, because job endings dress these same pile words tomorrow."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Sorting words at the morning market",
+    "setting": "A busy morning market near the river in Sarajevo with colourful stalls, baskets of plums and bread, and neighbours arguing cheerfully over prices. Ana walks the aisle with Emir and sorts every new noun by its last letter, while sellers laugh kindly and Mrvica watches from a warm crate beside the flowers. The whole scene smells of fresh bread, ripe fruit, and strong coffee from a nearby café.",
+    "lines": [
       {
-        "id": "t1",
-        "prompt": "kahva",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 1,
-        "explanation": "The last letter is a, so she pile."
+        "speaker": "Emir",
+        "bosnian": "Zdravo, Ana! Danas sortiramo riječi s pijace po posljednjem slovu.",
+        "english": "Hello, Ana! Today we are sorting market words by their last letter."
       },
       {
-        "id": "t2",
-        "prompt": "most",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 0,
-        "explanation": "The last letter is t, a consonant, so he pile."
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Kahva je she, zar ne, a most je he?",
+        "english": "Hello, Emir! Coffee is she, right, and the bridge is he?"
       },
       {
-        "id": "t3",
-        "prompt": "pivo",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 2,
-        "explanation": "The last letter is o, so leftover pile."
+        "speaker": "Emir",
+        "bosnian": "Tačno tako, Ana. Kuća je she, a hljeb je he danas.",
+        "english": "Exactly right, Ana. The house is she, and the bread is he today."
       },
       {
-        "id": "t4",
-        "prompt": "ulica. Last letter is a. Which pile?",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 1,
-        "explanation": "A means she, unless the word is a pest."
+        "speaker": "Ana",
+        "bosnian": "A pivo je leftover, Emire, jer završava na o u govoru.",
+        "english": "And beer is leftover, Emir, because it ends in o in speech."
       },
       {
-        "id": "t5",
-        "prompt": "tata. Last letter is a. Which pile?",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 0,
-        "explanation": "This is a pest. Tata means dad, so it stays in the he pile even though it ends in a."
+        "speaker": "Emir",
+        "bosnian": "Bravo, Ana! Ime i more također su leftover riječi ovdje.",
+        "english": "Bravo, Ana! Name and sea are also leftover words here."
       },
       {
-        "id": "t6",
-        "prompt": "auto. Last letter is o. Which pile?",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 0,
-        "explanation": "This is a pest. Auto is he even though the list word ends in o."
+        "speaker": "Ana",
+        "bosnian": "Šta je s autom, Emire? Auto završava na o, zar ne?",
+        "english": "What about the car, Emir? The car ends in o, does it not?"
       },
       {
-        "id": "t7",
-        "prompt": "more",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 2,
-        "explanation": "The last letter is e, so leftover pile, the same pile as pivo."
+        "speaker": "Emir",
+        "bosnian": "Auto je slavna štetočina, Ana i stoji u he gomili.",
+        "english": "The car is a famous pest, Ana, and it sits in the he pile."
       },
       {
-        "id": "t8",
-        "prompt": "Ana says Želim kahvu. Did coffee switch to the he pile?",
-        "options": [
-          "Yes. The u means he.",
-          "No. It is still she. The job changed.",
-          "Yes. Wanting something makes it male."
-        ],
-        "correctIndex": 1,
-        "explanation": "Kahvu is still she. The u marks the thing she wants. Chapter 2 is that job."
+        "speaker": "Ana",
+        "bosnian": "A tata? Tata završava na a, ali je tata he, zar ne?",
+        "english": "And dad? Dad ends in a, but dad is he, is he not?"
       },
       {
-        "id": "t9",
-        "prompt": "Ana",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 1,
-        "explanation": "Ana is a woman, so she pile. People follow the person, not the letter."
+        "speaker": "Emir",
+        "bosnian": "Tata je druga štetočina, Ana i tata je uvijek he.",
+        "english": "Dad is the second pest, Ana, and dad is always he."
       },
       {
-        "id": "t10",
-        "prompt": "Why is kahva a she?",
-        "options": [
-          "Because Ana is a woman",
-          "Because the list word ends in a",
-          "Because Ana wants it"
-        ],
-        "correctIndex": 1,
-        "explanation": "Kahva joined the old a club, so it is she. Kahvu is a later job mark on that same she-word."
+        "speaker": "Ana",
+        "bosnian": "Ulica je she, a dan je he, Emire, kažem li dobro danas?",
+        "english": "The street is she, and the day is he, Emir, am I saying it well today?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Odlično, Ana! Žena je she, a grad je he na pijaci.",
+        "english": "Excellent, Ana! Woman is she, and city is he at the market."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sarajevo je leftover, Emire, jer završava na o u imenu.",
+        "english": "Sarajevo is leftover, Emir, because it ends in o in the name."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Bravo, djeco! Sada na kahvu u kafiću kod Sebilja danas.",
+        "english": "Bravo, children! Now for coffee at the café by Sebilj today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-20120708-osec-lsc-0128"
   },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the word to its usual pile",
+      "prompt": "Match each everyday noun to the plain pile where Bosnian files it in daily speech.",
+      "items": [
+        {
+          "left": "kahva",
+          "right": "she pile, ends in a"
+        },
+        {
+          "left": "kuća",
+          "right": "she pile, ends in a"
+        },
+        {
+          "left": "most",
+          "right": "he pile, ends in t"
+        },
+        {
+          "left": "dan",
+          "right": "he pile, ends in n"
+        },
+        {
+          "left": "pivo",
+          "right": "leftover pile, ends in o"
+        },
+        {
+          "left": "ime",
+          "right": "leftover pile, ends in e"
+        },
+        {
+          "left": "tata",
+          "right": "he pile pest, ends in a"
+        },
+        {
+          "left": "auto",
+          "right": "he pile pest, ends in o"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the school name to its pile",
+      "prompt": "Match each school name to the plain pile it labels after learners know the piles.",
+      "items": [
+        {
+          "left": "feminine",
+          "right": "she pile, kahva and kuća"
+        },
+        {
+          "left": "masculine",
+          "right": "he pile, most and dan"
+        },
+        {
+          "left": "neuter",
+          "right": "leftover pile, pivo and ime"
+        },
+        {
+          "left": "kahva",
+          "right": "feminine, ends in a"
+        },
+        {
+          "left": "hljeb",
+          "right": "masculine, ends in b"
+        },
+        {
+          "left": "more",
+          "right": "neuter, ends in e"
+        },
+        {
+          "left": "Sarajevo",
+          "right": "neuter name, ends in o"
+        },
+        {
+          "left": "auto",
+          "right": "masculine pest, ends in o"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type coffee in Bosnian. It sits in she.",
+      "hint": "Ends in a",
+      "answer": "kahva"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type house in Bosnian with the hat letter č.",
+      "hint": "Ends in a",
+      "answer": "kuća"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type woman in Bosnian starting with ž.",
+      "hint": "Measure sound",
+      "answer": "žena"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type street in Bosnian starting with u.",
+      "hint": "Ends in a",
+      "answer": "ulica"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type the coffee pot word starting with dž.",
+      "hint": "She pile pot",
+      "answer": "džezva"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type bridge in Bosnian. He pile.",
+      "hint": "Ends in t",
+      "answer": "most"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type day in Bosnian. He pile.",
+      "hint": "Ends in n",
+      "answer": "dan"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type bread in Bosnian. He pile.",
+      "hint": "Ends in b",
+      "answer": "hljeb"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type tea in Bosnian with č. He pile.",
+      "hint": "Hot glass drink",
+      "answer": "čaj"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type city in Bosnian. He pile consonant.",
+      "hint": "Ends in d",
+      "answer": "grad"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type beer in Bosnian. Leftover pile.",
+      "hint": "Ends in o",
+      "answer": "pivo"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type sea in Bosnian. Leftover pile.",
+      "hint": "Ends in e",
+      "answer": "more"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type name in Bosnian. Leftover pile.",
+      "hint": "Ends in e",
+      "answer": "ime"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type the capital city name. Leftover.",
+      "hint": "Ends in o",
+      "answer": "Sarajevo"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type dad in Bosnian. Famous he pest.",
+      "hint": "Ends in a yet he",
+      "answer": "tata"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type car in Bosnian. Famous he pest.",
+      "hint": "Ends in o yet he",
+      "answer": "auto"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Which pile sign goes with kahva? Type she, he, or leftover.",
+      "hint": "Ends in a",
+      "answer": "she"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Which pile sign goes with pivo? Type she, he, or leftover.",
+      "hint": "Ends in o",
+      "answer": "leftover"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Coffee is she by last letter",
+      "body": "Coffee is a she in Bosnian because the word kahva ends in the letter a in daily speech. Nobody chose that pile during a committee meeting about femininity and drinks in a café. History settled the ending centuries ago when the word travelled into Bosnian kitchens and markets. Learners who sort by last letter therefore arrive at the same she pile as every native child does. That path feels fair, because the eye and the ear receive exactly the same honest clue together. Ana therefore sorts kahva into she in the café without consulting her feelings about coffee at all. Emir sorts most into he beside her and both piles sit quietly on the page for the rest of the morning. The next chapter will simply dress those sorted piles for new jobs in sentences.",
+      "bodyBs": "Kahva je u ženskoj gomili u bosanskom jer riječ kahva završava slovom a u svakodnevnom govoru. Niko tu gomilu nije odabrao na sastanku o ženstvenosti i pićima u nekom kafiću. Historija je završetak odredila prije stoljeća kad je riječ putovala u bosanske kuhinje i pijace. Učenici koji sortiraju po posljednjem slovu zato stižu u istu žensku gomilu kao i svako domaće dijete. Taj put čini se pravedan, jer oko i uho zajedno primaju potpuno isti pošten trag u govoru. Ana zato kahvu sortira u žensku gomilu u kafiću bez ikakvog savjetovanja osjećaja o kahvi. Emir pored nje most sortira u mušku i obje gomile mirno stoje na stranici ostatak jutra.",
+      "imageId": "funfact-historic-konjic-bridge-2024-1-jpg"
+    },
+    {
+      "title": "Tata, the beloved he pest",
+      "body": "Tata is the beloved pest of every Bosnian classroom because its last letter a screams she at first sight. Fathers and grandfathers nevertheless sit in he beside Emir at tables across the country every evening. Children learn that exception the way they learn birthdays, by hearing the word at home many times. A learner who memorises tata early stops flinching when the word appears in family stories at cafés. Grandmothers correct children gently whenever a small voice files tata with the she words at dinner. That gentle correction repeats so often across Bosnia that the pest becomes a family joke worth keeping. Ana writes tata in bold letters and smiles every time the household exception appears in reading. Neighbours laugh kindly at the pest too, because every Bosnian family keeps one beloved exception at home.",
+      "bodyBs": "Tata je voljena štetočina svake bosanske učionice jer njeno posljednje slovo a na prvi pogled viče she. Očevi i djedovi ipak sjede u muškoj gomili pored Emira za stolovima širom zemlje svake večeri. Djeca tu iznimku uče onako kako uče rođendane, slušajući kod kuće mnogo puta tata je za stolom. Učenik koji tatu zapamti rano prestaje se trgnuti kad se riječ pojavi u porodičnim pričama u kafićima. Bake nježno ispravljaju djecu kad mali glas tatu sortira sa ženskim riječima za večerom kod kuće. To nježno ispravljanje ponavlja se toliko često širom Bosne da štetočina postaje porodična šala za pamćenje. Ana tatu piše podebljanim slovima i smiješi se svaki put kad iznimka u porodici izađe u čitanju."
+    },
+    {
+      "title": "Auto, the famous he pest",
+      "body": "Auto is the second famous pest because its last letter o politely suggests leftover to visiting eyes. Yet the car sits in he beside most at every parking place from Sarajevo to Bihać in daily speech. Mechanics name the car in the he pile without apology, and learners simply borrow that confidence from the garage. Two pests memorised cheerfully will save more embarrassment than twenty tidy rules learned fearfully by heart. Neighbours repeat Tata je ovdje and To je auto at garages and markets until the he pile assignment sounds like common sense itself. A visitor who laughs at the pest usually remembers it forever after at the parking place. Ana draws a tiny car beside auto in her notebook margin for later amusement during reviews. The little drawing makes classmates smile, and smiling students remember he corrections far longer.",
+      "bodyBs": "Auto je druga slavna štetočina jer njeno posljednje slovo o ljubazno sugeriše leftover stranim očima. Ipak automobil stoji u muškoj gomili pored mosta na svakom parkingu od Sarajeva do Bihaća u govoru. Mehaničari auto spominju u muškoj gomili bez izvinjenja i učenici tu sigurnost posuđuju iz garaže. Dvije zapamćene štetočine donijet će više mira nego dvadeset pravila naučenih strahom napamet kod kuće. Komšije u garažama i na pijacama ponavljaju rečenice Tata je ovdje i To je auto dok svrstavanje ne postane zdrav razum. Posjetilac koji se štetočini nasmije obično je zauvijek zapamti poslije na parkingu pred kućom. Ana pored auta u bilježnici crta mali automobil za kasniju zabavu tokom ponavljanja lekcije."
+    },
+    {
+      "title": "Market children shout the piles",
+      "body": "Market children sort words by shouting piles at passing cars, bridges, and bread loaves with total confidence. Their game sounds like noise to tourists, yet it drills the cheat sheet better than flashcards ever could. Ana joins the shouting for one delighted minute and feels the last letters click in her ears. A handbook for tired adults can borrow that playground energy without ever becoming childish or silly. Teachers in Sarajevo schools use the same shouting game with small children every September in classrooms. The method survives because last letters stay visible on every word a child meets at home. Ana leaves the market louder and happier than she arrived, with piles ringing in her ears. She hums the cheat sheet on the walk home the way children hum counting rhymes at school.",
+      "bodyBs": "Pijacna djeca sortiraju riječi vičući gomile prolazećim automobilima, mostovima i veknama hljeba s punim samopouzdanjem. Njihova igra turistima zvuči kao buka, a ipak varalicu uvježbava bolje od kartica ikada u učionici. Ana se na jednu oduševljenu minutu pridružuje vikanju i osjeća kako joj posljednja slova klikću u ušima. Priručnik za umorne odrasle može posuditi tu energiju igrališta bez ijedne djetinjaste ili glupe primjedbe. Učitelji u sarajevskim školama istu igru vikanja koriste s malom djecom svakog septembra u učionicama. Metoda preživljava jer posljednja slova ostaju vidljiva na svakoj riječi koju dijete susreće kod kuće. Ana s pijace odlazi glasnija i sretnija nego što je došla, s gomilama koje joj zvone u ušima."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 1 quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "How do you know which pile a thing-word belongs to?",
+        "question": "Which pile holds kahva in everyday Bosnian speech?",
         "options": [
-          "Look at the last letter",
-          "Guess from the English meaning",
-          "Count how many syllables it has",
-          "Use it and wait for a native speaker"
+          "He pile",
+          "She pile",
+          "Leftover pile",
+          "No pile at all"
         ],
-        "correctIndex": 0,
-        "explanation": "Look at the last letter. A means she. A consonant means he. O or E means leftover. People follow the person."
+        "correctIndex": 1,
+        "explanation": "Kahva ends in a and sits in the she pile in everyday speech. Schools later call that pile feminine in class.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "Last letter a usually means which pile?",
+        "question": "Coffee is she in Bosnian mainly because of what?",
         "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)",
-          "none. A is only for people."
+          "Its dark colour",
+          "Its warm smell",
+          "Its last letter a",
+          "Its small cup size"
         ],
-        "correctIndex": 1,
-        "explanation": "Kahva, kuća, and ulica follow that rule. Tata is the pest you memorized."
+        "correctIndex": 2,
+        "explanation": "The last letter a places kahva in she for every learner sorting by ending. Colour and smell never enter the filing system.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "Why is coffee a she?",
+        "question": "Which pile holds most in everyday Bosnian speech?",
         "options": [
-          "Because Ana drinks it every morning",
-          "Because Ana drinks it",
-          "Because kahva ends in a, an old club stamp",
-          "Because wanting it makes it female"
+          "She pile",
+          "Leftover pile",
+          "He pile",
+          "No pile at all"
         ],
         "correctIndex": 2,
-        "explanation": "Stone was a he in older English and wife was leftover. The pile is a club, not a vibe. Later jobs copy that pile."
+        "explanation": "Most ends in a consonant and sits in the he pile beside dan. Schools later call that pile masculine in class.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Why is tata a pest?",
+        "question": "Which pile holds pivo in everyday Bosnian speech?",
         "options": [
-          "It is a loanword from English",
-          "It has no last letter",
-          "It belongs in the leftover pile",
-          "It ends in a but it is still he"
+          "She pile",
+          "He pile",
+          "Leftover pile",
+          "Two piles at once"
         ],
-        "correctIndex": 3,
-        "explanation": "Dad is he. Auto is the other pest today. It ends in o and is still he."
+        "correctIndex": 2,
+        "explanation": "Pivo ends in o and sits in leftover in the plain piles. Schools later call that pile neuter for leftover words.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Želim kahvu vs kahva. Same drink. What happened?",
+        "question": "What usually announces the pile of a Bosnian noun?",
         "options": [
-          "The job changed. Kahvu is still she.",
-          "Coffee switched to the he pile.",
-          "Kahvu is a different drink.",
-          "Bosnian adds u for politeness."
+          "Its first letter",
+          "Its very last letter",
+          "Its price in the shop",
+          "Its colour in a picture"
         ],
-        "correctIndex": 0,
-        "explanation": "The pile stays she. Chapter 2 is subject versus the thing you want."
+        "correctIndex": 1,
+        "explanation": "The very last letter usually announces the pile before anything else. That single habit sorts most everyday nouns correctly.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "most ends in t. Which pile?",
+        "question": "A word ending in a usually sits in which pile?",
         "options": [
-          "she (ona)",
-          "leftover (ono)",
-          "he (on)",
-          "pest, like tata"
+          "He pile",
+          "Leftover pile",
+          "She pile",
+          "No pile today"
         ],
         "correctIndex": 2,
-        "explanation": "T is a consonant, so he pile. This one is regular, not a pest."
+        "explanation": "Words ending in a usually sit in she, like kahva and kuća. The famous pest tata is the exception to memorise.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "A word ending in a consonant usually sits in which pile?",
+        "options": [
+          "He pile",
+          "She pile",
+          "Leftover pile",
+          "No pile today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Words ending in a consonant usually sit in he, like most and dan. Hljeb and čaj follow the same consonant habit.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "A word ending in o or e usually sits in which pile?",
+        "options": [
+          "She pile",
+          "He pile",
+          "Leftover pile",
+          "No pile today"
+        ],
+        "correctIndex": 2,
+        "explanation": "Words ending in o or e usually sit in leftover, like pivo and ime. Sarajevo and more follow that leftover habit too.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Why is tata called a pest in this chapter?",
+        "options": [
+          "It ends in a yet sits in he",
+          "It means a bridge",
+          "It is too long to say",
+          "It costs too much bread"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tata ends in a yet sits firmly in he beside Emir. Learners memorise that pest by heart on purpose.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Why is auto called a pest in this chapter?",
+        "options": [
+          "It ends in o yet sits in he",
+          "It means coffee",
+          "It parks near Sebilj",
+          "It sounds like Ana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Auto ends in o yet sits firmly in he beside most. Learners memorise that pest so it cannot surprise them.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which pile holds dan in this lesson?",
+        "options": [
+          "He pile",
+          "She pile",
+          "Leftover pile",
+          "No pile at all"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dan ends in n and sits in he in the plain piles. That consonant ending matches most and hljeb exactly.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Which pile holds kuća in this lesson?",
+        "options": [
+          "He pile",
+          "She pile",
+          "Leftover pile",
+          "No pile at all"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kuća ends in a and sits in she in the plain piles. Kahva and žena follow the same final a habit.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Which pile holds ime in this lesson?",
+        "options": [
+          "He pile",
+          "She pile",
+          "Leftover pile",
+          "No pile at all"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ime ends in e and sits in leftover in the plain piles. More ends in e and files beside ime quietly.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Which pile holds Sarajevo in this lesson?",
+        "options": [
+          "She pile",
+          "He pile",
+          "Leftover pile",
+          "No pile at all"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sarajevo ends in o and sits in leftover as a proper name. Its final o matches pivo in the same pile.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "What is the school name for the she pile?",
+        "options": [
+          "Masculine pile",
+          "Feminine pile",
+          "Neuter pile",
+          "Leftover pile"
+        ],
+        "correctIndex": 1,
+        "explanation": "Schools call the she pile feminine once learners know the piles. Kahva belongs to feminine in every classroom.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What is the school name for the he pile?",
+        "options": [
+          "Feminine pile",
+          "Neuter pile",
+          "Masculine pile",
+          "Leftover pile"
+        ],
+        "correctIndex": 2,
+        "explanation": "Schools call the he pile masculine once learners know the piles. Most belongs to masculine beside dan and hljeb.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "What is the school name for the leftover pile?",
+        "options": [
+          "Feminine pile",
+          "Masculine pile",
+          "Neuter pile",
+          "She pile"
+        ],
+        "correctIndex": 2,
+        "explanation": "Schools call the leftover pile neuter once learners know the piles. Pivo belongs to neuter beside more and ime.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does gender mean in simple grammar talk?",
+        "options": [
+          "Real men outside sentences",
+          "The pile a noun lives in",
+          "The colour of a thing",
+          "The price of coffee"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gender simply means the pile that a noun lives in for life. It describes the word rather than real people outside.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Which pile holds Ana as a person name?",
+        "options": [
+          "He pile",
+          "Leftover pile",
+          "She pile",
+          "No pile at all"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana is she as a person and her name ends in a too. People follow nature in the piles at the table.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q20",
+        "question": "Which pile holds Emir as a person name?",
+        "options": [
+          "She pile",
+          "He pile",
+          "Leftover pile",
+          "No pile at all"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir is he as a person beside tata at the table alone. His name ends in a consonant and matches nature.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q21",
+        "question": "Why does kahva never imply a real woman in speech?",
+        "options": [
+          "Coffee has no pile",
+          "The pile files words not people",
+          "Women dislike coffee",
+          "Markets sell no kahva"
+        ],
+        "correctIndex": 1,
+        "explanation": "The pile files words rather than describing real people outside. Kahva is she only because its last letter is a.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "How do market children learn the piles in this chapter?",
+        "options": [
+          "From silent charts only",
+          "By shouting piles playfully",
+          "From English dictionaries",
+          "By ignoring last letters"
+        ],
+        "correctIndex": 1,
+        "explanation": "Market children learn piles by shouting them playfully at stalls. Ana joins that game and feels letters click.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "What should a learner do with tata and auto today?",
+        "options": [
+          "Ignore both pests completely",
+          "Memorise both pests by heart",
+          "Invent two new piles",
+          "Sort them by feelings"
+        ],
+        "correctIndex": 1,
+        "explanation": "Memorise tata and auto by heart so their looks cannot mislead you. Both pests sit in he despite their endings.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What will Chapter 2 do with these same pile words?",
+        "options": [
+          "Forget kahva completely",
+          "Dress them in job endings",
+          "Ban market words forever",
+          "Rename every pile secretly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chapter 2 dresses the same pile words in job endings for sentences. Kahva becomes kahvu when someone wants the coffee.",
+        "skill": "grammar"
       }
     ]
   },
+  "speakTargets": [
+    0,
+    3,
+    6
+  ],
   "next": {
-    "body": "You now know why coffee, the bridge, and beer live in different piles, and that the pile is a filing club. Kahvu did not make coffee a he. Chapter 2 is why Želim kahvu is not Želim kahva, which is naming the coffee versus wanting it. You still will not get a seven-job chart.",
+    "body": "Chapter 2 keeps these same pile words and now changes their clothes for jobs in a sentence, beginning with kahva becoming kahvu when someone wants the coffee. Bring your three piles with you, because the wanted form only makes sense on a word you have already filed.",
     "chapter": 2
-  },
-  "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "most",
-    "afterNerd": "more"
   },
   "images": [
     {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Kahva ends in a, so it belongs in the she pile, not because coffee is girly."
+      "id": "hero-gradskatrnicamarkalesarajevo-jpg",
+      "alt": "This Markale market hall entrance in Sarajevo shows the market where Ana sorts Bosnian nouns into she, he, and leftover piles.",
+      "localPath": "/images/grammar/ch-01-hero-gradskatrnicamarkalesarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/GradskaTr%C5%BEnicaMarkaleSarajevo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGradskaTr%C5%BEnicaMarkaleSarajevo.JPG",
+      "author": "CeeGee",
+      "license": "CC BY-SA 4.0",
+      "credit": "Markale market Sarajevo",
+      "grammarCaption": "This Markale market hall entrance in Sarajevo shows the market where Ana sorts Bosnian nouns into she, he, and leftover piles."
     },
     {
-      "id": "most",
-      "alt": "Polygon painting of the old stone bridge crossing the Neretva in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
-      "author": "Julian Nyča",
-      "license": "CC BY-SA 3.0",
-      "credit": "Old Bridge, Konjic",
-      "grammarCaption": "Most ends in t, so it belongs in the he pile."
+      "id": "detail-sarajevo-49122293626-jpg",
+      "alt": "This parked car on a Sarajevo street shows auto, the famous he pest that ends in o yet files with most.",
+      "localPath": "/images/grammar/ch-01-detail-sarajevo-49122293626-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sarajevo_%2849122293626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_%2849122293626%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Parked car Sarajevo street",
+      "grammarCaption": "This parked car on a Sarajevo street shows auto, the famous he pest that ends in o yet files with most."
     },
     {
-      "id": "more",
-      "alt": "Polygon painting of a beach curving along the Adriatic at Neum.",
-      "localPath": "/images/book1/day-16-neum-coast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Zenit_Beach_in_Neum%2C_2024_1.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AZenit_Beach_in_Neum%2C_2024_1.jpg",
+      "id": "funfact-historic-konjic-bridge-2024-1-jpg",
+      "alt": "This historic bridge at Konjic shows most, a he word ending in a consonant that children sort without thinking.",
+      "localPath": "/images/grammar/ch-01-funfact-historic-konjic-bridge-2024-1-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Historic_Konjic_Bridge_2024_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHistoric_Konjic_Bridge_2024_1.jpg",
       "author": "Bdx",
       "license": "CC0",
-      "credit": "Zenit Beach, Neum",
-      "grammarCaption": "More ends in e, so it belongs in the leftover pile with pivo."
+      "credit": "Konjic bridge",
+      "grammarCaption": "This historic bridge at Konjic shows most, a he word ending in a consonant that children sort without thinking."
+    },
+    {
+      "id": "conversation-20120708-osec-lsc-0128",
+      "alt": "This farmers market with shoppers and stalls shows where Ana sorts bread, street, and car words into piles aloud.",
+      "localPath": "/images/grammar/ch-01-conversation-20120708-osec-lsc-0128.png",
+      "sourceUrl": "https://live.staticflickr.com/8167/7531877594_ebafc72752_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/41284017@N08/7531877594",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "credit": "Farmers market",
+      "grammarCaption": "This farmers market with shoppers and stalls shows where Ana sorts bread, street, and car words into piles aloud."
     }
   ],
   "imagesNeeded": false,
-  "imageBriefs": [
-    "A dedicated pivo glass would be better than the sea for the leftover pile. More still teaches o or e. Paint a Sarajevsko or a pint when we have one."
-  ]
+  "imageSlots": {
+    "hero": "hero-gradskatrnicamarkalesarajevo-jpg",
+    "afterPattern": "detail-sarajevo-49122293626-jpg",
+    "afterNerd": "funfact-historic-konjic-bridge-2024-1-jpg"
+  }
 }

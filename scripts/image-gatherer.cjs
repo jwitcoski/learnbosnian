@@ -158,7 +158,7 @@ async function applyCandidate() {
   await download(candidate.downloadUrl || candidate.sourceUrl, sourcePath);
 
   const polygonizer = path.join(__dirname, "polygonize-photo.py");
-  const result = spawnSync("python", [polygonizer, sourcePath, outputPath], { encoding: "utf8", stdio: "inherit" });
+  const result = spawnSync("python", [polygonizer, sourcePath, outputPath, "--kilim"], { encoding: "utf8", stdio: "inherit" });
   if (result.status !== 0) throw new Error("Polygonization failed. The chapter was not changed.");
 
   const entry = {

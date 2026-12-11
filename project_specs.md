@@ -7,6 +7,7 @@
 - Portable JSON → website, Scribus book pack, YouTube scripts, future Expo app
 - Nightly cadence: AI draft → human review → publish
 - Latin script only; Bosnian-focused; kilim-inspired theme
+- **Expansion standard (2026-12-10):** all four books teach in full bilingual paragraphs (English body plus Bosnian twin in `bodyBs` fields), no short fragment sentences in prose, per-lesson quiz of 24 questions (about twenty minutes), section tests of 36 and a 48-question final, and at least four brand-new kilim-palette images per lesson with zero photo reuse corpus-wide. Standard: `content/EXPANSION_STANDARD.md`. Gate: `python scripts/validate-expansion.py`. No invented grammar anywhere — standard Bosnian frames only, simplified rather than guessed
 - YouTube companions for [@HowtospeakBosnian](https://www.youtube.com/@HowtospeakBosnian)
 
 ## Pedagogy locks (Book 1)
@@ -79,7 +80,7 @@ Ana (learner), Emir (guide), Amira (café), Mrvica (cat)
 
 ## Books 2–3
 
-Teaser outlines only — see `content/book2/outline.json` and `content/book3/outline.json`.
+Full 30-lesson outlines written 2026-12-10 — see `content/book2/outline.json` (A2 to B1 past and future storytelling, cases on the road, longer stay) and `content/book3/outline.json` (B1 to B2 register, media, writing, debate, capstone). Opening lessons are being written to the expansion standard in `content/EXPANSION_STANDARD.md`.
 
 ## Grammar handbook
 
@@ -87,9 +88,9 @@ Parallel notebook, not Book 2. Title: *How to Speak Bosnian: Grammar*. Lives at 
 
 | Chapter | Title | Status |
 |---------|-------|--------|
-| 0 | Zašto je teško? / Why this feels hard | draft (on site). Fatter map of piles, jobs, matching, doing-words |
-| 1 | Zašto je kahva ona? / Why coffee is a she | draft (on site, copy this). Fatter why-she. No job chart |
-| 2–13 | Rest of the outline | outlined |
+| 0 | Zašto je teško? / Why this feels hard | **Full rewrite in progress** to `content/EXPANSION_STANDARD.md`. Old stub prose discarded |
+| 1 | Zašto je kahva ona? / Why coffee is a she | **Full rewrite in progress**. Gender piles content facts kept, prose and borrowed photos discarded |
+| 2–13 | Same Lesson 1 chapter shape | **Full rewrite in progress**. Correctness locks kept from the 2026-10-14 human pass (no Želim Emira self-line, kahvu is accusative never locative, TE Gacko thermal not hydro, pije not piće). No Grammar photo may reuse a Book 1 photo |
 
 ## Completed platform work
 

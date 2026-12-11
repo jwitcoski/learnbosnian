@@ -6,228 +6,303 @@
   "theme": "Directions near Latin Bridge",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana gets lost near Latin Bridge and asks for polite directions.",
   "learningGoals": {
     "vocabulary": [
-      "Use right, left, and straight-ahead words to follow a route.",
-      "Locate a street, bridge, café, or museum with distance and position words.",
-      "Add molim vas when asking a stranger for help."
+      "Ask gdje je a place in Sarajevo and answer with ovdje, tamo, kod, blizu, or daleko in a full spoken sentence",
+      "Name desna, lijeva, pravo, most, ulica, ispred, iza, and kod without dropping the direction words in practice",
+      "Use molim vas to open a polite direction question and hvala to close the exchange with a stranger"
     ],
     "grammar": [
-      "Use skreni for an informal singular direction.",
-      "Use idite and other polite forms with a stranger or group.",
-      "Reuse present-tense patterns from earlier lessons."
+      "Switch between skreni for a friend and idite or skrenite for a stranger in polite street directions",
+      "Point at a landmark with ispred mosta, iza vas, kod Sebilja, and blizu or daleko in present tense sentences",
+      "Build a short route with pravo do ulice and then a turn with desno or lijevo at the corner"
     ],
     "culture": [
-      "Navigate near Latin Bridge in Sarajevo.",
-      "Compare Latin Bridge with the old stone bridge in Konjic.",
-      "Understand why marked landmine areas still restrict movement."
+      "See Latinska ćuprija as one of the two great Sarajevo crossing routes between the old bazaar and the newer streets",
+      "Understand why Oprostite and molim vas open a direction question before any street name is spoken out loud",
+      "Meet the Miljacka river, the museum quarter, and the bridge streets as one walkable classroom for directions"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "desna",
-      "english": "right",
-      "pronunciation": "DEHS-na",
+      "english": "right (f.)",
+      "pronunciation": "DES-nah",
       "partOfSpeech": "adjective",
-      "example": "Desna ulica vodi do mosta."
+      "example": "Ova desna ulica je blizu Latinske ćuprije danas ujutro."
     },
     {
       "bosnian": "lijeva",
-      "english": "left",
-      "pronunciation": "LYEH-va",
+      "english": "left (f.)",
+      "pronunciation": "LYEH-vah",
       "partOfSpeech": "adjective",
-      "example": "Lijeva strana je uz rijeku."
+      "example": "Lijeva strana ulice je blizu muzeja i trga."
     },
     {
       "bosnian": "pravo",
       "english": "straight ahead",
-      "pronunciation": "PRAH-vo",
+      "pronunciation": "PRAH-voh",
       "partOfSpeech": "adverb",
-      "example": "Idite pravo."
+      "example": "Idite pravo do ulice kod mosta danas ujutro."
     },
     {
       "bosnian": "skreni",
-      "english": "turn",
+      "english": "turn (to a friend)",
       "pronunciation": "SKREH-nee",
-      "partOfSpeech": "informal imperative",
-      "example": "Skreni lijevo."
+      "partOfSpeech": "verb form",
+      "example": "Skreni lijevo kod mosta i pitaj za muzej."
     },
     {
       "bosnian": "ulica",
       "english": "street",
       "pronunciation": "OO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ova ulica je kratka."
+      "example": "Ova ulica vodi od Sebilja do stare džamije."
     },
     {
       "bosnian": "most",
       "english": "bridge",
-      "pronunciation": "mohst",
+      "pronunciation": "most",
       "partOfSpeech": "noun",
-      "example": "Most je blizu."
+      "example": "Most je blizu muzeja i iznad rijeke danas."
     },
     {
       "bosnian": "blizu",
       "english": "near",
       "pronunciation": "BLEE-zoo",
       "partOfSpeech": "adverb",
-      "example": "Latinska ćuprija je blizu."
+      "example": "Muzej je blizu mosta i blizu tihe ulice."
     },
     {
       "bosnian": "daleko",
       "english": "far",
-      "pronunciation": "DAH-leh-ko",
+      "pronunciation": "DAH-leh-koh",
       "partOfSpeech": "adverb",
-      "example": "Konjic nije daleko."
+      "example": "Daleko je, ali ćuprija je blizu mosta danas."
     },
     {
       "bosnian": "ispred",
       "english": "in front of",
-      "pronunciation": "EES-pred",
+      "pronunciation": "IS-pred",
       "partOfSpeech": "preposition",
-      "example": "Kafić je ispred mosta."
+      "example": "Muzej je ispred mosta i miran je danas."
     },
     {
       "bosnian": "iza",
       "english": "behind",
-      "pronunciation": "EE-za",
+      "pronunciation": "EE-zah",
       "partOfSpeech": "preposition",
-      "example": "Muzej je iza ugla."
+      "example": "Muzej je iza vas, a most je ispred vas."
     },
     {
       "bosnian": "idite",
-      "english": "go",
+      "english": "go (polite)",
       "pronunciation": "EE-dee-teh",
-      "partOfSpeech": "polite imperative",
-      "example": "Idite pravo, molim vas."
+      "partOfSpeech": "verb form",
+      "example": "Idite pravo do mosta i skrenite lijevo tamo."
     },
     {
       "bosnian": "molim vas",
-      "english": "please",
+      "english": "please (polite)",
       "pronunciation": "MOH-leem vahs",
-      "partOfSpeech": "polite phrase",
-      "example": "Pomozite mi, molim vas."
+      "partOfSpeech": "phrase",
+      "example": "Oprostite, molim vas, gdje je Latinska ćuprija danas?"
+    },
+    {
+      "bosnian": "gdje",
+      "english": "where",
+      "pronunciation": "gdyay",
+      "partOfSpeech": "question word",
+      "example": "Gdje je muzej, molim vas, u ovoj ulici?"
+    },
+    {
+      "bosnian": "ovdje",
+      "english": "here",
+      "pronunciation": "OV-dyeh",
+      "partOfSpeech": "adverb",
+      "example": "Sebilj je ovdje i čaj je vruć ovdje."
+    },
+    {
+      "bosnian": "tamo",
+      "english": "there",
+      "pronunciation": "TAH-moh",
+      "partOfSpeech": "adverb",
+      "example": "Most je tamo i muzej je tamo iza."
+    },
+    {
+      "bosnian": "kod",
+      "english": "at / by",
+      "pronunciation": "kod",
+      "partOfSpeech": "preposition",
+      "example": "Emir čeka Anu kod Sebilja svako jutro danas."
     }
   ],
   "grammar": [
     {
       "title": "Skreni and idite",
-      "explanation": "Use skreni when you tell one familiar person to turn. Use idite when you address a stranger politely or speak to more than one person. Add a direction word to make the instruction complete.",
+      "explanation": "Learn this as a spoken switch between a friend and a stranger, and do not treat the two verb forms as a spelling puzzle for silent study. Skreni is the short turn word you say to a friend beside you on the street today. Idite is the polite go word you say to a stranger, an older person, or a small group near the bridge.\n\nSkrenite is the polite turn word that matches idite in the same respectful voice with strangers in public. A friend hears skreni lijevo in a quick street exchange between two people who already know each other well. A stranger hears idite pravo and then skrenite lijevo in a slower exchange with clear politeness every time.\n\nHajde da idemo belongs to friends making a plan together, and it sounds wrong when you direct a stranger politely. Ana learns that small social switch on the first morning near Latinska ćuprija in the old town. She says skreni to Emir as a friend and idite to the passerby as a polite stranger in the street. Practise both voices out loud with a partner until the polite form feels automatic in your mouth.",
+      "explanationBs": "Naučite ovo kao govorni prebacivanje za prijatelja i za nepoznatog čovjeka na ulici danas. Riječ skreni govorite prijatelju pored vas na ulici danas ujutro. Riječ idite je pristojna riječ za hodanje koju govorite nepoznatom čovjeku kod mosta.\n\nRiječ skrenite je pristojna riječ za skretanje i ide uz riječ idite u istom glasu danas. Prijatelj čuje skreni lijevo u kratkoj razmjeni na ulici danas ujutro. Nepoznat čovjek čuje idite pravo i skrenite lijevo u mirnoj razmjeni na ulici.\n\nHajde da idemo govorite prijateljima na ulici danas ujutro bez pristojnog oblika. Ana kaže skreni Emiru i idite nepoznatom čovjeku danas na ulici. Ana vježba skreni i idite blizu ćuprije u Sarajevu danas ujutro. Ana vježba oba oblika naglas pored rijeke svako jutro danas. Nepoznat čovjek uvijek dobija pristojan oblik u javnoj razmjeni na ulici.",
       "examples": [
         {
-          "bosnian": "Skreni lijevo.",
-          "english": "Turn left."
+          "bosnian": "Skreni lijevo kod mosta i pitaj za muzej.",
+          "english": "Turn left by the bridge and ask about the museum."
         },
         {
-          "bosnian": "Idite pravo.",
-          "english": "Go straight."
+          "bosnian": "Idite pravo do ulice kod mosta danas ujutro.",
+          "english": "Go straight to the street by the bridge this morning."
         },
         {
-          "bosnian": "Idite desno.",
-          "english": "Go right."
+          "bosnian": "Skrenite lijevo kod ugla i most je blizu.",
+          "english": "Turn left at the corner and the bridge is near."
+        },
+        {
+          "bosnian": "Idite pravo, molim vas, do muzeja u ovoj ulici.",
+          "english": "Go straight, please, to the museum in this street."
+        },
+        {
+          "bosnian": "Hajde da idemo kod Sebilja i pijemo kahvu tamo.",
+          "english": "Let us go to Sebilj and drink coffee there."
         }
       ]
     },
     {
       "title": "Polite directions with molim vas",
-      "explanation": "Molim vas adds please when you speak politely to a stranger or a group. Pair it with the polite imperative idite. A calm tone and the polite form make a direction sound helpful rather than abrupt.",
+      "explanation": "Take this as a complete public opening that you say before you ask for any street at all. Oprostite, molim vas is the polite door opener for a stranger on a Sarajevo street in daytime. The passerby hears respect first, and only then does the question about the bridge arrive in your voice. A rushed question without that opener often earns a short answer and a closed face in return.\n\nListen for idite pravo, skrenite lijevo, and skrenite desno in the answer that follows your question. Those three short moves build the whole route from the corner where you stand to the bridge ahead. Blizu and daleko close the answer by telling you whether the walk feels short or long today. Ask the question once slowly, and follow the turn words with your feet at walking speed.\n\nClose every exchange with hvala and a smile, because politeness is part of the direction itself in this city. Ana opens with oprostite and molim vas, listens for the turn words, and thanks the passerby warmly. That small shape works at bridges, markets, cafés, and tram stops across the whole old town today. Ana thanks every passerby by name when she can, and the street seems to grow friendlier by the corner.",
+      "explanationBs": "Uzmite ovo kao potpuno javno otvaranje koje govorite prije pitanja za bilo koju ulicu danas. Fraza oprostite, molim vas je pristojno otvaranje vrata za nepoznatog čovjeka na ulici u Sarajevu. Prolaznik prvo čuje poštovanje i tek poslije dolazi pitanje za most u vašem glasu. Brzo pitanje bez tog otvaranja često dobija kratak odgovor na ulici danas.\n\nSlušajte riječi idite pravo i skrenite lijevo i skrenite desno u odgovoru na vaše pitanje. Te tri kratke radnje grade cijelu rutu od ugla do mosta ispred vas danas. Riječi blizu i daleko zatvaraju odgovor i govore je li hod kratak ili dug danas. Pitajte pitanje jednom polako i hodajte za riječima za skretanje danas.\n\nZatvorite svaku razmjenu riječju hvala i osmijehom na ulici u starom gradu. Ana počinje riječima oprostite i molim vas i sluša riječi za skretanje pažljivo. Taj mali oblik radi kod mostova, pijaca, kafića i stanica tramvaja u gradu. Ana kaže hvala svakom prolazniku i ulica je prijatna na svakom uglu danas.",
       "examples": [
         {
-          "bosnian": "Idite pravo, molim vas.",
-          "english": "Go straight, please."
+          "bosnian": "Oprostite, molim vas, gdje je Latinska ćuprija danas?",
+          "english": "Excuse me, please, where is Latin Bridge today?"
         },
         {
-          "bosnian": "Skrenite lijevo, molim vas.",
-          "english": "Turn left, please."
+          "bosnian": "Idite pravo do ulice i most je ispred vas.",
+          "english": "Go straight to the street and the bridge is ahead of you."
         },
         {
-          "bosnian": "Pomozite mi, molim vas.",
-          "english": "Please help me."
+          "bosnian": "Hvala vam lijepa na pomoći kod mosta danas.",
+          "english": "Thank you very much for the help by the bridge today."
+        },
+        {
+          "bosnian": "Je li muzej blizu mosta ili daleko odavde danas?",
+          "english": "Is the museum near the bridge or far from here today?"
+        },
+        {
+          "bosnian": "Molim vas, je li trg iza ugla ili ispred nas?",
+          "english": "Please, is the square around the corner or ahead of us?"
         }
       ]
     },
     {
       "title": "Locate a landmark",
-      "explanation": "Use blizu and daleko to describe distance. Use ispred for in front of and iza for behind. Connect these words to a visible landmark such as a bridge, street, café, or museum.",
+      "explanation": "Hold this as a location answer built from one landmark and one small preposition in present tense. Gdje je most asks for the bridge, and the answer places the bridge beside another known thing. Ispred mosta puts the museum in front of the bridge, and iza vas puts the museum behind you. A good location answer names a place you can already see with your own eyes today.\n\nKod Sebilja places a thing at the fountain, and kod mosta places a thing right by the bridge today. Blizu muzeja and daleko odavde tell you how the walk feels without any numbers at all. Ana checks each answer against the stone arches and the river that she can already see ahead. Ana points with words first and with a finger second, because the river makes pointing easy here.\n\nBuild your own answer with words you already own, because a location sentence beats a pointing finger every time. Say muzej je iza vas and most je ispred vas until both halves feel automatic in speech. Tomorrow the same frame will carry you through bus stations, markets, and cafés without new grammar. Write one location sentence for your own street before you close the notebook for the night.",
+      "explanationBs": "Držite ovo kao odgovor za mjesto od jednog poznatog mjesta i jedne male prijedložne riječi. Pitanje gdje je most traži most i odgovor stavlja most pored druge poznate stvari. Riječ ispred mosta stavlja muzej ispred mosta i riječ iza vas stavlja muzej iza vas. Dobar odgovor za mjesto govori vidljivo mjesto ispred vas danas.\n\nFraza kod Sebilja stavlja stvar kod česme i fraza kod mosta stavlja stvar pored mosta danas. Riječi blizu muzeja i daleko odavde govore kakav je hod bez ikakvih brojeva. Ana prvo pokazuje riječima i tek poslije prstom pored rijeke danas. Ana provjerava svaki odgovor prema kamenim lukovima i rijeci ispred sebe danas.\n\nNapravite svoj odgovor riječima koje već imate u ustima svaki dan. Recite muzej je iza vas i most je ispred vas dok oba dijela ne postanu automatska. Sutra isti oblik nosi vas kroz stanice, pijace i kafiće bez nove gramatike. Napišite jednu rečenicu za mjesto za svoju ulicu prije zatvaranja bilježnice danas.",
       "examples": [
         {
-          "bosnian": "Most je blizu.",
-          "english": "The bridge is near."
+          "bosnian": "Muzej je iza vas, a most je ispred vas.",
+          "english": "The museum is behind you, and the bridge is ahead of you."
         },
         {
-          "bosnian": "Kafić je ispred mosta.",
-          "english": "The café is in front of the bridge."
+          "bosnian": "Gdje je ćuprija, molim vas, u ovoj ulici danas?",
+          "english": "Where is the old bridge, please, in this street today?"
         },
         {
-          "bosnian": "Muzej je iza ugla.",
-          "english": "The museum is behind the corner."
+          "bosnian": "Sebilj je ovdje i most je blizu muzeja tamo.",
+          "english": "Sebilj is here and the bridge is near the museum there."
+        },
+        {
+          "bosnian": "Trg je ispred muzeja i ćuprija je iza ugla.",
+          "english": "The square is in front of the museum and the bridge is around the corner."
+        },
+        {
+          "bosnian": "Kafić je kod mosta i ulica je blizu trga.",
+          "english": "The café is by the bridge and the street is near the square."
         }
       ]
     }
   ],
   "culture": {
     "title": "Two bridges and two city routes",
-    "body": "Ana loses her bearings near Latin Bridge, where the Miljacka River bends through central Sarajevo. The stone bridge is easy to recognize, but the streets around it still send her in circles. Emir has also given her a postcard of the old bridge in Konjic, a graceful reconstructed Ottoman crossing over the Neretva. The two bridges belong to different rivers and different city stories. Ana asks a passerby for help with molim vas, then follows pravo, desna, and lijeva carefully. Directions become memorable when a real landmark waits at the end of the route.",
+    "body": "Latin Bridge is one of the oldest stone crossings over the Miljacka in Sarajevo, and its arches still carry everyday walkers between two city eras. The small stone bridge links the Ottoman bazaar streets on one bank with the straighter Austro-Hungarian streets on the other bank today. Every layer of the city seems to meet on those few arches, from copper shops and cafés to tram lines and museum doors. Bakers, barbers, and bookbinders still open shutters along the lanes that climb away from the arches today. The stones look quiet at dawn, and the bridge fills with talk by the time the cafés open their doors.\n\nAna gets lost near this bridge because the two sides of the river speak two different street languages at once. Old town lanes curve, climb, and narrow toward the bazaar, while the newer grid runs straight in longer blocks on the far bank. A newcomer who reads only one side of the crossing will miss turns on the other side every single time. A visitor who crosses twice a day learns both street languages without ever opening a map in public. River steps, museum corners, and bakery queues all teach the newcomer where the turns actually hide.\n\nThat is why this lesson drills polite asking before it drills any map work at all in the old town. A passerby who hears oprostite and molim vas will happily build a route from pravo, skrenite lijevo, and blizu muzeja in one breath. Ana arrives at the arches with hvala in her mouth, and the bridge becomes the place where listening turns into walking. Ana rehearses oprostite and molim vas under her breath before she approaches the first friendly stranger. The reward arrives quickly, because a kind passerby builds the whole route in one patient breath.",
+    "bodyBs": "Latinska ćuprija je jedan od najstarijih kamenih mostova preko Miljacke u Sarajevu i danas. Mali kameni most spaja ulice stare čaršije na jednoj obali i ravne ulice na drugoj obali rijeke. Svaki sloj grada susreće se na tim lukovima, od bakarnih radnji i kafića do tramvaja i vrata muzeja. U sokacima iznad mosta rade pekare, radnje i mali kafići svaki dan. Kamen je miran rano ujutro i most je pun razgovora poslije.\n\nAna se gubi blizu ovog mosta jer dvije strane rijeke govore dva različita jezika ulice istovremeno danas. Ulice stare čaršije krivudaju, penju se i sužavaju prema pijaci u srcu grada. Novije ulice idu pravo u dužim blokovima na drugoj strani rijeke svaki dan. Posjetilac na mostu vidi obje strane rijeke bez mape danas. Red u pekari i vrata muzeja pokazuju novom čovjeku gdje su skretanja.\n\nZato ova lekcija vježba pristojno pitanje prije svake vježbe s mapom u starom gradu. Prolaznik koji čuje oprostite i molim vas rado gradi rutu od riječi pravo i skrenite lijevo i blizu muzeja. Ana stiže do lukova s riječju hvala u ustima i most postaje mjesto gdje slušanje postaje hodanje. Ana tiho vježba oprostite i molim vas prije prvog prolaznika danas. Nagrada dolazi brzo jer prolaznik gradi cijelu rutu u jednom strpljivom dahu.",
     "imageId": "latin-bridge"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Follow the route",
-      "body": "Stand at an imaginary street corner near Latin Bridge and listen for three core directions. Pravo sends you straight ahead, desno sends you right, and lijevo sends you left. The vocabulary list gives desna and lijeva because they can describe a feminine noun such as ulica or strana, while the direction phrases use desno and lijevo. Add most and ulica so each instruction points toward something visible. Ana checks every bridge against her Konjic postcard and briefly follows the wrong river. Trace a route with your finger while saying each turn. Movement makes the contrast between right, left, and straight much easier to retain.",
+      "body": "Say the whole route system out loud once at walking speed, and then say it again slowly like a person reading street signs. Pravo sends you straight ahead, desno sends you right, and lijevo sends you left at the corner ahead. Skreni and skrenite both mean turn, so the politeness of the pair depends entirely on the person in front of you. Desno and lijevo always agree with feminine street nouns in the short answers you hear today. Practise the agreement pair at the corner with one hand gently raised toward each turn.\n\nNext, place every landmark with one small preposition, because Sarajevo directions lean on kod, ispred, iza, and blizu in daily speech. Kod mosta puts you right by the bridge, and ispred muzeja puts you in front of the museum doors. Iza ugla hides the square behind the corner, and daleko odavde warns you that the walk runs long today. Ispred vas and iza vas work with any landmark, from fountains to museum doors on the busy corner. Blizu and daleko finish the answer by telling your legs how long the coming walk really feels.\n\nFinish the system drill with gdje je questions, because every answer in this lesson begins with that small question word. Ask gdje je most, gdje je muzej, and gdje je Sebilj until your mouth stops translating each word. Ana drills the full set beside the river, then turns the corner already knowing the three turn words by heart. Ana repeats gdje je Sebilj three times at the fountain before she trusts her own ears at all. Written practice follows spoken practice, because your fingers must learn the same turns as your mouth.",
+      "bodyBs": "Izrecite cijeli sistem rute naglas jednom brzinom hodanja i zatim ga izrecite polako kao čovjek koji čita natpise na ulici. Riječ pravo šalje vas pravo naprijed i riječ desno šalje vas desno na uglu ispred vas. Riječi skreni i skrenite znače skretanje i pristojnost para ovisi o čovjeku ispred vas. Odgovori s riječima desna i lijeva zvuče prirodno na uglu danas.\n\nZatim stavite svako poznato mjesto s jednom malom prijedložnom riječi u svakodnevnom govoru. Fraza kod mosta stavlja vas pored mosta i fraza ispred muzeja stavlja vas ispred vrata muzeja. Fraza iza ugla krije trg iza ugla i riječ daleko odavde govori da je hod dug ili kratak danas. Fraze ispred vas i iza vas rade s bilo kojim poznatim mjestom na uglu danas. Riječi blizu i daleko zatvaraju odgovor i govore da je hod dug ili kratak danas.\n\nZavršite sistemsku vježbu pitanjima gdje je jer svaki odgovor u ovoj lekciji počinje tim malim pitanjem. Pitajte gdje je most i gdje je muzej i gdje je Sebilj dok vaša usta ne prestanu prevoditi svaku riječ. Ana vježba cijeli skup pored rijeke i zatim skreće na uglu već znajući riječi za skretanje. Ana uči skretanja dvaput, jednom ustima i jednom prstima danas.",
       "tips": [
-        "Keep the full ije spelling in lijeva and lijevo.",
-        "Use pravo when the route continues straight ahead.",
-        "Connect every turn to a visible street or bridge."
+        "Use skreni with friends and skrenite with strangers so the turn word itself carries your politeness.",
+        "Place every landmark with kod, ispred, iza, or blizu instead of pointing silently at the street.",
+        "Drill gdje je most and gdje je muzej until the question word starts every route by itself."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Ask and answer politely",
-      "body": "Use a polite form when you ask a stranger for directions. Begin with Oprostite or Molim vas, then listen for idite, skrenite, blizu, daleko, ispred, or iza. A friend may tell Ana Skreni lijevo, but a passerby can say Idite pravo, molim vas. The difference marks the relationship and number of people rather than a different route. Ana repeats each instruction to confirm it before walking away. Courtesy helps the exchange move smoothly. Practice a short exchange in which one person asks for the bridge and another gives two steps. End with Hvala so the interaction sounds complete and courteous in a real Sarajevo street.",
+      "body": "Memorize this mini exchange as complete spoken moves, because each polite phrase does a small job in a real street conversation. Oprostite, molim vas opens the exchange, and the passerby answers with dobar dan before any street name appears. Polite openings also protect your pride, because a warm question earns a patient answer in return. Repeat the opener silently once before you speak, and your voice will stay calm at the corner. Idite pravo, skrenite lijevo, and kod ugla build the route in three short moves that anyone can follow.\n\nListen for ispred vas and iza vas in the answer, because those two phrases fix your body against the bridge and museum. Blizu mosta tells you the walk stays short, and daleko odavde warns you to settle in for a longer climb. Hvala closes the exchange, and doviđenja leaves the corner warmly without any extra ceremony at all. Answer the passerby with a smile and a nod while the turn words land in your ears one by one. Short answers carry long help when every word lands in the right polite place today.\n\nPractise the whole exchange with a partner on a real street corner if you can find one near your home. Stand where two streets meet, ask the question politely, and listen only for the turn words on the first pass. Ana walks the full exchange beside the Miljacka, and the bridge arrives in view before the second corner appears. Ana practises both roles with Emir afterwards, so she learns the asking side and the answering side together. Role practice at the café table makes the real corner feel familiar before she ever arrives there.",
+      "bodyBs": "Naučite ovu malu razmjenu kao potpune govorne poteze jer svaka pristojna fraza radi mali posao u razgovoru na ulici. Fraza oprostite, molim vas otvara razmjenu i prolaznik odgovara riječju dobar dan prije imena ulice. Riječi idite pravo i skrenite lijevo i kod ugla grade rutu u tri kratka poteza za svakoga. Pristojno otvaranje je dobro i za vaš ponos jer toplo pitanje dobija strpljiv odgovor. Recite otvaranje tiho jednom prije pitanja i vaš glas ostaje miran na uglu.\n\nSlušajte fraze ispred vas i iza vas u odgovoru jer te dvije fraze učvršćuju vaše tijelo prema mostu i muzeju. Fraza blizu mosta govori da je hod kratak i riječ daleko odavde upozorava na duži hod danas. Riječ hvala zatvara razmjenu i riječ doviđenja ostavlja ugao ljubazno bez ceremonije. Prolazniku kažete hvala osmijehom dok čujete riječi za skretanje danas. Kratki odgovori nose dugu pomoć u pristojnoj razmjeni na ulici danas.\n\nVježbajte cijelu razmjenu s partnerom na pravom uglu dviju ulica blizu vaše kuće danas. Stanite gdje se dvije ulice susreću, pitajte pristojno i slušajte samo riječi za skretanje u prvom prolazu. Ana hoda cijelu razmjenu pored Miljacke i most dolazi u vidokrug prije drugog ugla. Ana vježba obje uloge s Emirom poslije i uči pitanje i odgovor zajedno danas. Vježba uloga za stolom kafića je dobra vježba i za pravi ugao na ulici.",
       "tips": [
-        "Use idite or skrenite when you address a stranger politely.",
-        "Repeat the route in your own words before you begin walking.",
-        "Finish a request for help with molim vas and a response with hvala."
+        "Open with oprostite and molim vas before you name any bridge, museum, or street in your question.",
+        "Listen only for idite, skrenite, ispred, and iza on your first pass through a stranger answer.",
+        "Close with hvala every time, because a thanked passerby remembers the next lost walker kindly."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana finds the bridge on foot",
+      "body": "Ana leaves the café with her notebook open and a brave plan to reach Latinska ćuprija entirely on foot this morning. She walks toward the Miljacka while the old town wakes around her with bread smells, tram bells, and shop shutters. Mrvica watches from a doorway and refuses to help, which Ana accepts as the cat position on all direction questions. She rehearses gdje je most under her breath at every doorway, and the question grows steadier with each corner. Shopkeepers smile at the notebook, and one baker even points toward the river with a floury hand.\n\nAt the first corner she stops a passerby with oprostite and molim vas, then asks gdje je most in her clearest voice. The answer arrives in three polite moves, namely idite pravo, skrenite lijevo kod ugla, and most je ispred vas. Ana thanks the passerby, walks the route exactly as spoken, and sees the stone arches above the river within minutes. Ana repeats the turn words quietly while she walks, because speaking them locks the route into her legs.\n\nEmir waits for her by the museum with coffee in his hand and a grin that says he followed her all along. Ana writes pravo, lijevo, and ispred in her notebook before the next corner, because written turns survive the walk home. Tomorrow she will direct a stranger herself, and the bridge streets will already feel smaller, kinder, and entirely hers. The café table feels like a classroom afterwards, with coffee cooling beside maps and handwritten turns. Ana promises herself one solo walk each morning, because the bridge streets reward brave repetition daily.",
+      "bodyBs": "Ana izlazi iz kafića s otvorenom bilježnicom i hrabrom namjerom da dođe do Latinske ćuprije pješice ovog jutra. Hoda prema Miljacki dok se stara čaršija budi oko nje s mirisom hljeba i zvonima tramvaja i roletama radnji. Mrvica gleda s vrata i odbija pomoći i Ana prihvata mačji stav o svim pitanjima za pravac danas. Ona vježba pitanje gdje je most pri svakom pragu u starom gradu danas.\n\nNa prvom uglu ona zaustavlja prolaznika riječima oprostite i molim vas i pita gdje je most najjasnijim glasom. Odgovor dolazi u tri pristojna poteza, naime idite pravo i skrenite lijevo kod ugla i most je ispred vas. Ana zahvaljuje prolazniku, hoda rutu tačno kako je rečeno i vidi kamene lukove iznad rijeke u nekoliko minuta. Ana tiho vježba riječi za skretanje dok hoda i ruta ulazi u njene noge danas.\n\nEmir je čeka kod muzeja s kahvom u ruci i osmijehom koji govori da je prati cijelo vrijeme danas. Ana upisuje pravo i lijevo i ispred u bilježnicu prije sljedećeg ugla jer zapisana skretanja prežive put kući. Sutra će ona sama usmjeravati nepoznatog čovjeka i ulice mosta već će se osjećati manje i ljubaznije. Sto kafića poslije izgleda kao učionica s kahvom pored mape i skretanja u bilježnici.",
+      "tips": [
+        "Walk one real route after every drill, because feet remember turns longer than eyes remember lists.",
+        "Say the turn words out loud at each corner, even when nobody is listening on the street.",
+        "Write pravo, lijevo, desno, and ispred in your notebook before the walk home begins today."
       ]
     }
   ],
   "conversation": {
     "title": "Gdje je Latinska ćuprija?",
-    "setting": "Amira points Ana toward Latin Bridge. Ana asks a passerby when the streets confuse her.",
+    "setting": "A bright morning corner near Latinska ćuprija in Sarajevo, where the Miljacka runs below stone arches and museum doors open onto one busy street. Ana arrives with a notebook and a lost feeling, Emir waits by the museum with coffee, Amira watches from the café doorway, and Mrvica supervises everything from warm stones beside the bridge. Morning bread smells mix with tram bells while shopkeepers lift shutters and neighbours greet each other warmly on the stones.",
+    "imageId": "conversation-miljacka-and-the-latin-bridge-55018397907-jpg",
     "lines": [
       {
-        "speaker": "Amira",
-        "bosnian": "Latinska ćuprija je blizu. Pitaj nekoga.",
-        "english": "Latin Bridge is near. Ask someone."
-      },
-      {
         "speaker": "Ana",
-        "bosnian": "Oprostite, gdje je Latinska ćuprija, molim vas?",
-        "english": "Excuse me, where is Latin Bridge, please?"
+        "bosnian": "Oprostite, molim vas, ja sam izgubljena blizu mosta danas.",
+        "english": "Excuse me, please, I am lost near the bridge today."
       },
       {
         "speaker": "Passerby",
-        "bosnian": "Idite pravo do ulice.",
-        "english": "Go straight to the street."
+        "bosnian": "Dobar dan! Latinska ćuprija je blizu vas u ovoj ulici.",
+        "english": "Good day! Latin Bridge is near you in this street."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Onda desno ili lijevo?",
-        "english": "Then should I go right or left?"
+        "bosnian": "Hvala lijepa. Je li most ispred mene ili iza mene?",
+        "english": "Thank you very much. Is the bridge in front of me or behind me?"
       },
       {
         "speaker": "Passerby",
-        "bosnian": "Skrenite lijevo. Most je blizu.",
-        "english": "Turn left. The bridge is near."
+        "bosnian": "Idite pravo do ulice i most je ispred vas tamo.",
+        "english": "Go straight to the street and the bridge is ahead of you there."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Je li muzej ispred mosta?",
-        "english": "Is the museum in front of the bridge?"
+        "bosnian": "Desno ili lijevo kod ugla, molim vas, sada?",
+        "english": "Right or left at the corner, please, now?"
+      },
+      {
+        "speaker": "Passerby",
+        "bosnian": "Skrenite lijevo kod ugla i most je blizu muzeja tamo.",
+        "english": "Turn left at the corner and the bridge is near the museum there."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Je li muzej ispred mosta ili iza mosta danas?",
+        "english": "Is the museum in front of the bridge or behind the bridge today?"
       },
       {
         "speaker": "Passerby",
@@ -235,31 +310,63 @@
         "english": "The museum is behind you, and the bridge is in front of you."
       },
       {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Sada vidim most i muzej ovdje.",
+        "english": "Thank you very much. Now I see the bridge and the museum here."
+      },
+      {
         "speaker": "Emir",
-        "bosnian": "Bravo, Ana! Našla si most.",
-        "english": "Bravo, Ana! You found the bridge."
+        "bosnian": "Zdravo, Ana! Ti si kod mosta i kod muzeja sada.",
+        "english": "Hello, Ana! You are by the bridge and by the museum now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Ja sam kod mosta i znam put dalje.",
+        "english": "Hello, Emir! I am by the bridge and I know the way further."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Odlično, Ana. Kahva je vruća i ti si kod mene sada.",
+        "english": "Excellent, Ana. The coffee is hot and you are with me now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira. Idemo kod Sebilja i pijemo kahvu tamo.",
+        "english": "Thank you, Amira. Let us go to Sebilj and drink coffee there."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ],
-    "imageId": "latin-bridge"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match direction words",
-      "prompt": "Match each Bosnian direction word with its English meaning.",
+      "title": "Match the direction words",
+      "prompt": "Match each Bosnian direction word to the English move it makes on the street.",
       "items": [
         {
           "left": "desna",
-          "right": "right"
+          "right": "right (f.)"
         },
         {
           "left": "lijeva",
-          "right": "left"
+          "right": "left (f.)"
         },
         {
           "left": "pravo",
           "right": "straight ahead"
+        },
+        {
+          "left": "blizu",
+          "right": "near"
+        },
+        {
+          "left": "daleko",
+          "right": "far"
         },
         {
           "left": "ispred",
@@ -268,30 +375,50 @@
         {
           "left": "iza",
           "right": "behind"
+        },
+        {
+          "left": "kod",
+          "right": "at / by"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false about directions",
-      "prompt": "Decide whether each sentence correctly describes Lesson 15.",
+      "type": "match",
+      "title": "Match places near the bridge",
+      "prompt": "Match each Bosnian place word to the English place you pass near Latinska ćuprija.",
       "items": [
         {
-          "statement": "Idite can be a polite or plural command.",
-          "answer": true
+          "left": "most",
+          "right": "bridge"
         },
         {
-          "statement": "Daleko means near.",
-          "answer": false
+          "left": "ulica",
+          "right": "street"
         },
         {
-          "statement": "Ana is looking for Latin Bridge.",
-          "answer": true
+          "left": "muzej",
+          "right": "museum"
         },
         {
-          "statement": "The postcard bridge is in Mostar.",
-          "answer": false
+          "left": "ćuprija",
+          "right": "old stone bridge"
+        },
+        {
+          "left": "rijeka",
+          "right": "river"
+        },
+        {
+          "left": "trg",
+          "right": "square"
+        },
+        {
+          "left": "Sebilj",
+          "right": "Sebilj fountain in the square"
+        },
+        {
+          "left": "kafić",
+          "right": "café"
         }
       ]
     }
@@ -299,60 +426,133 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian instruction that tells one familiar person to turn left.",
-      "hint": "Use skreni and lijevo.",
-      "answer": "Skreni lijevo."
+      "prompt": "Write left in Bosnian for the street turn word skreni lijevo.",
+      "hint": "Ends with vo",
+      "answer": "lijevo"
     },
     {
       "id": "pr2",
-      "prompt": "Write the polite Bosnian instruction for Go straight.",
-      "hint": "Begin with Idite.",
-      "answer": "Idite pravo."
+      "prompt": "Write right in Bosnian for the street turn word skreni desno.",
+      "hint": "Ends with no",
+      "answer": "desno"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian sentence for The bridge is near.",
-      "hint": "Use most and blizu.",
-      "answer": "Most je blizu."
+      "prompt": "Write straight ahead in Bosnian for idite pravo.",
+      "hint": "One adverb",
+      "answer": "pravo"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian phrase for in front of.",
-      "hint": "The word begins with isp.",
-      "answer": "ispred"
+      "prompt": "Write the polite go word for a stranger in the street.",
+      "hint": "Starts with i",
+      "answer": "idite"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian phrase for behind.",
-      "hint": "The word begins with i.",
-      "answer": "iza"
+      "prompt": "Write the polite turn word for a stranger at the corner.",
+      "hint": "Starts with sk",
+      "answer": "skrenite"
     },
     {
       "id": "pr6",
-      "prompt": "Write the polite Bosnian phrase for please.",
-      "hint": "The second word is vas.",
-      "answer": "molim vas"
+      "prompt": "Write the friend turn word you say to Emir on the street.",
+      "hint": "Shorter than skrenite",
+      "answer": "skreni"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian word for street.",
-      "hint": "The word begins with ul.",
+      "prompt": "Write in front of in Bosnian for ispred mosta.",
+      "hint": "One preposition",
+      "answer": "ispred"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write behind in Bosnian for iza vas at the museum.",
+      "hint": "Starts with i",
+      "answer": "iza"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write near in Bosnian for blizu mosta this morning.",
+      "hint": "Starts with bl",
+      "answer": "blizu"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write far in Bosnian for daleko odavde in the answer.",
+      "hint": "Starts with da",
+      "answer": "daleko"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write where in Bosnian to ask gdje je most politely.",
+      "hint": "Question word",
+      "answer": "gdje"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write here in Bosnian for Sebilj je ovdje in the square.",
+      "hint": "Starts with ov",
+      "answer": "ovdje"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write there in Bosnian for most je tamo by the river.",
+      "hint": "Starts with ta",
+      "answer": "tamo"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the small preposition in kod Sebilja and kod mosta.",
+      "hint": "Three letters",
+      "answer": "kod"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type bridge in Bosnian and keep the letter st together.",
+      "hint": "Stone crossing word",
+      "answer": "most"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type street in Bosnian for the word ulica near the bridge.",
+      "hint": "Starts with u",
       "answer": "ulica"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write please in the polite two word form for strangers.",
+      "hint": "Molim plus vas",
+      "answer": "molim vas"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the full question Where is the bridge in Bosnian.",
+      "hint": "Gdje je plus most",
+      "answer": "Gdje je most?"
     }
   ],
   "funFacts": [
     {
       "title": "Latin Bridge carries layered history",
-      "body": "Latin Bridge crosses the Miljacka River in central Sarajevo. A nearby street corner became internationally known after the 1914 assassination of Archduke Franz Ferdinand. The bridge itself has older Ottoman roots and has served ordinary city movement for generations. It is both an everyday crossing and a landmark tied to world history."
+      "body": "Latin Bridge looks simple from the riverbank, and that calm surface hides more than a century of city change in its stones. Ottoman builders raised the crossing for carts and walkers long before tram bells echoed over the Miljacka every morning. Later street corners beside the bridge gathered museums, cafés, and newer apartment blocks in straight confident rows. Ana crosses those layers in two minutes on foot, and both centuries fit inside one short morning walk together. Tram tracks curve past the museum quarter, and walkers cross from market noise to quieter stone streets in minutes. People watch the arches glow at evening, and workers carry crates across the bridge early every morning. The bridge teaches newcomers that Sarajevo history lives in ordinary errands, not only in museum glass cases today. Ana counts the arches aloud in Bosnian, and the counting turns sightseeing into a small spoken victory.",
+      "bodyBs": "Latinska ćuprija izgleda jednostavno s obale rijeke i ta mirna površina krije više od stoljeća gradskih promjena u svom kamenu. Osmanski graditelji podigli su prelaz za kola i pješake davno prije tramvajskih zvona nad Miljackom svako jutro. Kasniji uglovi ulica pored mosta skupili su muzeje, kafiće i novije stambene zgrade u ravnim sigurnim redovima. Ana prelazi te slojeve pješice za dvije minute i oba stoljeća stanu u jednu kratku jutarnju šetnju zajedno. Tramvaj ide pored muzeja i pješaci idu iz pijace u tihe ulice svaki dan. Ljudi gledaju most uvečer i radnici nose sanduke preko mosta rano ujutro. Ana kaže broj lukova naglas pored rijeke u Sarajevu danas."
     },
     {
       "title": "Konjic rebuilt an older crossing",
-      "body": "The old stone bridge in Konjic crosses the Neretva River. The original Ottoman bridge was destroyed during the Second World War, and a careful reconstruction opened in 2009. Its stone arch again links the two sides of the town center. The restored crossing gives direction practice a second bridge beyond Sarajevo.",
-      "imageId": "konjic-bridge"
+      "body": "Konjic keeps an old stone bridge over the Neretva that walkers in Herzegovina still cross with pleasure every day. War destroyed the old crossing, and builders later rebuilt the arches stone by stone for people, weddings, and market days. The new old bridge now looks ancient from the riverbank, yet local feet trust every step across the bright water. Ana learns in Sarajevo that a rebuilt bridge can carry a town back together in one brave act. Fishermen cast lines from the old parapet, and swimmers watch the green Neretva turn below the arches today. Visitors in bright holiday clothes cross for photographs, and their pictures keep the rebuilt stones inside family albums forever. The bridge joins two banks that war once divided, and every crossing now feels like a small promise kept. Ana writes Konjic in her notebook carefully, because the town name teaches her fingers the letters k and j together.",
+      "bodyBs": "Konjic čuva stari kameni most preko Neretve koji pješaci u Hercegovini i danas rado prelaze svaki dan. Rat je uništio stari prelaz i graditelji su poslije ponovo sagradili lukove kamen po kamen za ljude i pazarne dane. Novi stari most sada izgleda drevno s obale rijeke i lokalna stopala vjeruju svakom koraku preko svijetle vode. Ana uči u Sarajevu da ponovo sagrađen most može ponovo spojiti grad u jednom hrabrom činu. Ljudi gledaju zelenu Neretvu ispod mosta u Konjicu svaki dan. Ljudi u svijetloj odjeći prelaze most i fotografije čuvaju kamen za porodice. Most spaja dvije obale i svaki prelazak je malo obećanje danas."
     },
     {
       "title": "Lijeva keeps its full spelling",
-      "body": "The Bosnian word for left is lijeva in the feminine form used with strana or ulica. The ije sequence is important in the course spelling. Saying the word slowly helps the middle sound remain audible. Accurate lijeva keeps a left turn from becoming a spelling shortcut."
+      "body": "The word lijeva looks long on the page, and beginners often shorten it by mistake when they type too quickly. Bosnian writes the je sound at the start of the word, and that spelling carries the left meaning in every street sign. Drop the letters and the word limps, much like a walker who forgets one turn at the corner near the bridge. Ana writes lijeva in full in her notebook, and the corner at Latinska ćuprija finally makes sense on paper. Street signs in the old town use the same full spelling on every corner board you pass while walking slowly. Ana traces the letters in the air at the corner, and the gesture fixes the spelling in her muscle memory. One dropped letter can change a clean direction into a community joke at the bakery queue by noon. Full spelling looks slower at first, and fluent readers later thank the careful beginner inside themselves.",
+      "bodyBs": "Riječ lijeva izgleda dugo na papiru i početnici je često skrate greškom kad tipkaju prebrzo svaki dan. Bosanski piše glas je na početku riječi i taj pravopis nosi značenje lijevo na svakom natpisu ulice. Izostavite slova i riječ šepa, baš kao pješak koji zaboravi jedno skretanje na uglu kod mosta. Ana piše lijeva u punom obliku u bilježnicu i ugao kod ćuprije konačno ima smisla na papiru. Natpisi ulica u staroj čaršiji koriste pun pravopis na svakom uglu danas. Ana prati slova prstom u zraku na uglu i pravopis ulazi u mišićnu memoriju. Slovo bez pažnje mijenja čist pravac u šalu zajednice u redu pekare."
+    },
+    {
+      "title": "Asking well is a Sarajevo street skill",
+      "body": "Sarajevo streets reward a polite question more than a perfect map folded in a nervous hand on the first morning. Shopkeepers, tram drivers, and grandmothers all build routes for strangers who begin with dobar dan and a smile. A lost walker who asks well hears pravo, lijevo, and kod mosta in one friendly breath from a passerby. Ana discovers that directions in this city travel through kindness first and through corners only second every day. Grandmothers on the bridge steps answer lost walkers with directions and a warning about the wind today. Tram drivers lean from windows to confirm a corner, and their shrugs carry as much information as words. Ana learns to thank the street itself after every kind answer, because kindness trains her ears for listening. Tomorrow she will stand at the same corner and guide a newcomer toward the arches with confidence.",
+      "bodyBs": "Sarajevske ulice nagrađuju pristojno pitanje više od savršene mape u nervoznoj ruci prvog jutra u gradu. Prodavači, vozači tramvaja i bake grade rute za nepoznate ljude koji počinju pozdravom i osmijehom svaki dan. Izgubljen pješak koji dobro pita čuje pravo i lijevo i kod mosta u jednom prijateljskom dahu prolaznika. Ana otkriva da pravci u ovom gradu putuju prvo kroz ljubaznost i tek poslije kroz uglove svaki dan. Bake grade rute za izgubljene pješake na mostu svaki dan. Vozači tramvaja pokazuju ugao kroz prozor i pomažu riječima prolaznicima danas. Ana kaže hvala ulici poslije svakog odgovora i ljubaznost vježba njene uši danas. Sutra Ana pokazuje most novom čovjeku na istom uglu s pouzdanjem."
     }
   ],
   "resources": [
@@ -378,206 +578,414 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does desna mean when Ana looks for the right turn near the bridge?",
         "options": [
-          "Straight ahead",
-          "Behind",
-          "Near",
-          "Right"
+          "Right, for a feminine noun",
+          "Left, for a feminine noun",
+          "Straight ahead on the street",
+          "Behind the museum today"
         ],
         "correctIndex": 0,
-        "explanation": "Pravo means straight ahead in a direction.",
-        "skill": "vocabulary",
-        "question": "What does pravo mean in a direction?"
+        "explanation": "Desna means right and it agrees with feminine nouns such as ulica on the street. Lijeva carries the opposite turn toward the other side of the corner.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Which word sends Ana straight ahead toward the street by the bridge?",
         "options": [
-          "Idite pravo.",
-          "Skreni lijevo.",
-          "Most je blizu.",
-          "Ulica je desna."
+          "Iza",
+          "Pravo",
+          "Daleko",
+          "Kod"
         ],
         "correctIndex": 1,
-        "explanation": "Skreni lijevo tells one familiar person to turn left.",
-        "skill": "grammar",
-        "question": "Which instruction tells one familiar person to turn left?"
+        "explanation": "Pravo means straight ahead and it starts many polite route answers in the old town. Past the corner, a turn word usually follows the straight move.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
+        "question": "What does blizu tell Ana about the walk to the bridge today?",
         "options": [
-          "ulica",
-          "ispred",
-          "most",
-          "daleko"
+          "The walk is very far",
+          "The walk stays near",
+          "The bridge is behind her",
+          "The museum closes early"
         ],
-        "correctIndex": 2,
-        "explanation": "Most means bridge.",
-        "skill": "vocabulary",
-        "question": "Which word means bridge?"
+        "correctIndex": 1,
+        "explanation": "Blizu means near and it promises a short walk to the place you named before it. Daleko carries the warning that the walk will run long today.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
+        "question": "Which preposition puts the museum in front of the bridge in the lesson answer?",
         "options": [
-          "desna",
-          "blizu",
-          "ispred",
-          "iza"
+          "Iza",
+          "Kod",
+          "Ispred",
+          "Daleko"
         ],
-        "correctIndex": 3,
-        "explanation": "Iza means behind.",
-        "skill": "vocabulary",
-        "question": "Which phrase means behind?"
+        "correctIndex": 2,
+        "explanation": "Ispred puts one place in front of another place in a clear location sentence. Iza vas uses the same pattern with the pronoun vas for behind you.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
+        "question": "Ana hears iza vas at the corner. Where is the museum in that answer?",
         "options": [
-          "She is trying to reach Latin Bridge.",
-          "She is trying to reach Jahorina.",
-          "She is trying to reach Vrelo Bosne.",
-          "She is trying to reach Brčko."
+          "In front of her",
+          "Behind her today",
+          "Right by Sebilj fountain",
+          "Far across the river"
         ],
-        "correctIndex": 0,
-        "explanation": "Ana is trying to reach Latin Bridge.",
-        "skill": "dialogue",
-        "question": "Where is Ana trying to go?"
+        "correctIndex": 1,
+        "explanation": "Iza vas means behind you and it fixes the museum on the far side of Ana. The bridge answer pairs it with ispred vas for the crossing ahead.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
+        "question": "What does the small word kod do in kod Sebilja and kod mosta?",
         "options": [
-          "skreni",
-          "idite",
-          "lijeva",
-          "pravo"
+          "It counts the arches",
+          "It places a thing at a known spot",
+          "It asks the time of day",
+          "It thanks the passerby"
         ],
         "correctIndex": 1,
-        "explanation": "Idite is a polite or plural command form.",
-        "skill": "grammar",
-        "question": "Which form is polite or plural?"
+        "explanation": "Kod places a thing at or by a known spot such as Sebilj or the bridge today. Sarajevo directions lean on kod because fountains and bridges anchor every answer.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
+        "question": "Which question word starts Ana polite question about the bridge location today?",
         "options": [
-          "The bridge at Brčko",
-          "The bridge at Mostar",
-          "The old bridge at Konjic",
-          "The bridge at Doboj"
+          "Kada",
+          "Gdje",
+          "Zašto",
+          "Koliko"
         ],
-        "correctIndex": 2,
-        "explanation": "The old stone bridge at Konjic appears on the postcard.",
-        "skill": "culture",
-        "question": "Which other bridge appears on a postcard?"
+        "correctIndex": 1,
+        "explanation": "Gdje starts a where question and it carries the whole location request in one word. Kada asks when, and zašto asks why in a different kind of exchange.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
+        "question": "Ana speaks to a stranger at the corner. Which verb form fits the polite voice?",
         "options": [
-          "The signs mark private cafés.",
-          "The paths close for weather.",
-          "The bridges need tickets.",
-          "Landmines can remain lethal for decades."
+          "Skreni only",
+          "Idite and skrenite",
+          "Hajde da idemo",
+          "Smije se"
         ],
-        "correctIndex": 3,
-        "explanation": "Landmines can remain lethal for decades after a war ends.",
-        "skill": "culture",
-        "question": "Why must travelers respect marked mine areas?"
+        "correctIndex": 1,
+        "explanation": "Idite and skrenite carry the polite voice toward a stranger or an older person. Skreni alone belongs to friends who already know each other well.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Why does skreni sound wrong when Ana directs a passerby near the bridge?",
+        "options": [
+          "It is too polite for streets",
+          "It belongs to friends, not strangers",
+          "It means go straight ahead",
+          "It asks about the museum"
+        ],
+        "correctIndex": 1,
+        "explanation": "Skreni is the friend form of the turn word in a quick street exchange. A stranger hears the polite pair idite and skrenite instead today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which route sentence follows the pattern idite pravo do ulice from the lesson?",
+        "options": [
+          "Muzej je iza vas danas",
+          "Idite pravo do mosta tamo",
+          "Kahva je vruća danas",
+          "Trg je daleko odavde"
+        ],
+        "correctIndex": 1,
+        "explanation": "Idite pravo do mosta copies the lesson route with straight movement toward a named place. The do phrase ends at the goal and the turn can follow next.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "How does the answer most je ispred vas help Ana at the corner today?",
+        "options": [
+          "It hides the bridge behind her",
+          "It places the bridge ahead of her",
+          "It counts the stone arches",
+          "It closes the museum doors"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ispred vas places the bridge directly ahead of Ana in a clear location sentence. She can walk forward with confidence once the arches come into view.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which opener begins Ana polite direction question to the passerby correctly?",
+        "options": [
+          "Doviđenja, molim vas",
+          "Oprostite, molim vas",
+          "Hajde da idemo",
+          "Kahvu, molim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oprostite, molim vas opens a polite public question before any street name appears. The passerby answers dobar dan and then builds the route warmly.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does Ana ask at the corner after the first straight move in the dialogue?",
+        "options": [
+          "Where the coffee is",
+          "Right or left at the corner",
+          "What time the museum opens",
+          "Who waits by Sebilj"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana asks desno ili lijevo kod ugla after the straight move toward the street. The passerby answers with the polite turn word skrenite lijevo.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "How does the dialogue close the exchange between Ana and the passerby kindly?",
+        "options": [
+          "With silent pointing at the river",
+          "With hvala from Ana warmly",
+          "With a question about time",
+          "With an order to hurry"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hvala vam lijepa closes the exchange and leaves the corner warmly for both people. Politeness counts as part of the direction in Sarajevo streets.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "What is Latinska ćuprija in the culture panel of this lesson?",
+        "options": [
+          "A mountain above Travnik",
+          "An old stone bridge over the Miljacka",
+          "A type of cheese pie",
+          "The Bosnian alphabet itself"
+        ],
+        "correctIndex": 1,
+        "explanation": "Latinska ćuprija is the old stone crossing over the Miljacka in central Sarajevo today. Its arches link the bazaar streets with the newer streets across the river.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Why does the lesson drill polite asking before map work near the bridge?",
+        "options": [
+          "Because maps are forbidden in Sarajevo",
+          "Because asking well opens a friendly route",
+          "Because bridges need no directions",
+          "Because corners hide every street"
+        ],
+        "correctIndex": 1,
+        "explanation": "A polite question earns a built route from pravo, skrenite lijevo, and blizu muzeja. The passerby becomes a guide before any map comes out of a pocket.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "Which two city eras meet on Latin Bridge according to the culture panel?",
+        "options": [
+          "Coast and mountain eras",
+          "Ottoman bazaar and newer street eras",
+          "Winter and summer eras",
+          "River and lake eras"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Ottoman bazaar streets meet the straighter newer streets on the far bank today. Both eras share the same small stone arches above the Miljacka.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does Ana see within minutes after walking the route exactly as spoken?",
+        "options": [
+          "The sea near Neum",
+          "Stone arches above the river",
+          "A bus station board",
+          "Snow on Trebević mountain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana sees the stone arches above the Miljacka after following idite pravo and skrenite lijevo. The spoken route becomes a real walk within a few corners.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "Which sound stays in the ear when the passerby says idite pravo quickly?",
+        "options": [
+          "A tram bell only",
+          "The polite go word idite",
+          "The word for museum",
+          "The cat name Mrvica"
+        ],
+        "correctIndex": 1,
+        "explanation": "Idite is the polite go word that opens most route answers from a helpful passerby. Listen for it first, and the turn word usually follows.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Ana listens for which pair in the answer after her polite question today?",
+        "options": [
+          "Ispred vas and iza vas",
+          "Dobar dan and doviđenja",
+          "Kahva and čaj only",
+          "Sutra and danas only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ispred vas and iza vas fix the bridge and museum against Ana body at the corner. Those two phrases turn a spoken answer into a walkable picture.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Which word tells Ana the bridge walk stays short in the passerby answer?",
+        "options": [
+          "Daleko",
+          "Blizu",
+          "Iza",
+          "Kod"
+        ],
+        "correctIndex": 1,
+        "explanation": "Blizu mosta promises that the bridge stays near on the walk ahead today. Daleko odavde would warn her that the climb runs much longer.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Emir waits by the museum in the story scene. What does he hold in his hand?",
+        "options": [
+          "A bus ticket",
+          "Coffee, warm and friendly",
+          "A street map only",
+          "A cat on a leash"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir waits with kahva in his hand and a grin beside the museum doors today. Ana reaches him after following the spoken route across the corner.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does Ana write in her notebook before the next corner in Lesson C?",
+        "options": [
+          "pravo, lijevo, and ispred",
+          "Numbers one to twenty",
+          "Holiday greeting words",
+          "Phone question words"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana writes the turn words pravo, lijevo, and ispred before the next corner appears. Written turns survive the walk home better than a remembered sound alone.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend at every real street corner in Sarajevo?",
+        "options": [
+          "Point silently and walk away",
+          "Ask politely and listen for turns",
+          "Wait for perfect pronunciation",
+          "Skip hvala at the end"
+        ],
+        "correctIndex": 1,
+        "explanation": "Asking politely and listening for idite and skrenite builds a route you can actually walk. Hvala closes the exchange and keeps the next question welcome.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 15,
       "bosnian": "desna",
-      "english": "right",
-      "pronunciation": "DEHS-na",
+      "english": "right (f.)",
       "partOfSpeech": "adjective",
-      "example": "Desna ulica vodi do mosta."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "lijeva",
-      "english": "left",
-      "pronunciation": "LYEH-va",
+      "english": "left (f.)",
       "partOfSpeech": "adjective",
-      "example": "Lijeva strana je uz rijeku."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "pravo",
       "english": "straight ahead",
-      "pronunciation": "PRAH-vo",
       "partOfSpeech": "adverb",
-      "example": "Idite pravo."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "skreni",
-      "english": "turn",
-      "pronunciation": "SKREH-nee",
-      "partOfSpeech": "informal imperative",
-      "example": "Skreni lijevo."
+      "english": "turn (to a friend)",
+      "partOfSpeech": "verb form",
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "ulica",
       "english": "street",
-      "pronunciation": "OO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ova ulica je kratka."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "most",
       "english": "bridge",
-      "pronunciation": "mohst",
       "partOfSpeech": "noun",
-      "example": "Most je blizu."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "blizu",
       "english": "near",
-      "pronunciation": "BLEE-zoo",
       "partOfSpeech": "adverb",
-      "example": "Latinska ćuprija je blizu."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "daleko",
       "english": "far",
-      "pronunciation": "DAH-leh-ko",
       "partOfSpeech": "adverb",
-      "example": "Konjic nije daleko."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "ispred",
       "english": "in front of",
-      "pronunciation": "EES-pred",
       "partOfSpeech": "preposition",
-      "example": "Kafić je ispred mosta."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "iza",
       "english": "behind",
-      "pronunciation": "EE-za",
       "partOfSpeech": "preposition",
-      "example": "Muzej je iza ugla."
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "idite",
-      "english": "go",
-      "pronunciation": "EE-dee-teh",
-      "partOfSpeech": "polite imperative",
-      "example": "Idite pravo, molim vas."
+      "english": "go (polite)",
+      "partOfSpeech": "verb form",
+      "day": 15
     },
     {
-      "day": 15,
       "bosnian": "molim vas",
-      "english": "please",
-      "pronunciation": "MOH-leem vahs",
-      "partOfSpeech": "polite phrase",
-      "example": "Pomozite mi, molim vas."
+      "english": "please (polite)",
+      "partOfSpeech": "phrase",
+      "day": 15
+    },
+    {
+      "bosnian": "gdje",
+      "english": "where",
+      "partOfSpeech": "question word",
+      "day": 15
+    },
+    {
+      "bosnian": "ovdje",
+      "english": "here",
+      "partOfSpeech": "adverb",
+      "day": 15
+    },
+    {
+      "bosnian": "tamo",
+      "english": "there",
+      "partOfSpeech": "adverb",
+      "day": 15
+    },
+    {
+      "bosnian": "kod",
+      "english": "at / by",
+      "partOfSpeech": "preposition",
+      "day": 15
     }
   ],
   "images": [
@@ -602,16 +1010,6 @@
       "credit": "Latin Bridge, Sarajevo"
     },
     {
-      "id": "konjic-bridge",
-      "alt": "People cross the old stone bridge in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Konjic,%20Bosnia%20and%20Herzegovina.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Konjic%2C_Bosnia_and_Herzegovina.jpg",
-      "author": "Boris Maric",
-      "license": "CC0",
-      "credit": "Konjic old town"
-    },
-    {
       "id": "civic-mines",
       "alt": "Polygon painting of a warning sign marking landmine danger",
       "localPath": "/images/book1/day-15-civic-mines.png",
@@ -620,6 +1018,36 @@
       "author": "Darij & Ana",
       "license": "CC BY 2.0",
       "credit": "Landmine warning sign in BiH"
+    },
+    {
+      "id": "conversation-miljacka-and-the-latin-bridge-55018397907-jpg",
+      "alt": "Kilim palette polygon painting of Latin Bridge and the Miljacka river in Sarajevo.",
+      "localPath": "/images/book1/day-15-conversation-miljacka-and-the-latin-bridge-55018397907-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Miljacka_and_the_Latin_bridge_%2855018397907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMiljacka_and_the_Latin_bridge_%2855018397907%29.jpg",
+      "author": "Filip Maljković from Belgrade, Serbia",
+      "license": "CC BY-SA 4.0",
+      "credit": "Latin Bridge, Sarajevo"
+    },
+    {
+      "id": "funfact-historic-konjic-bridge-2024-2-jpg",
+      "alt": "Kilim palette polygon painting of the rebuilt old bridge in Konjic over the Neretva river.",
+      "localPath": "/images/book1/day-15-funfact-historic-konjic-bridge-2024-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Historic_Konjic_Bridge_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHistoric_Konjic_Bridge_2024_2.jpg",
+      "author": "Bdx",
+      "license": "CC0",
+      "credit": "Old bridge, Konjic"
+    },
+    {
+      "id": "detail-latin-bridge-7185486383-jpg",
+      "alt": "Kilim palette polygon painting of the stone arches of Latin Bridge in Sarajevo.",
+      "localPath": "/images/book1/day-15-detail-latin-bridge-7185486383-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Latin_Bridge_%287185486383%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ALatin_Bridge_%287185486383%29.jpg",
+      "author": "Francisco Antunes from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "credit": "Latin Bridge arches, Sarajevo"
     }
   ],
   "imagesNeeded": false,
@@ -681,9 +1109,9 @@
     }
   },
   "speakTargets": [
-    1,
-    3,
-    5
+    0,
+    2,
+    4
   ],
   "section": 3,
   "sayAgain": {
@@ -707,5 +1135,27 @@
         "english": "Please."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Ask where Latinska ćuprija is with Oprostite and molim vas in a full polite sentence out loud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write desna, lijeva, pravo, ispred, iza, and kod from memory with correct Bosnian letters.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every idite and skrenite without reading the English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite cijelu rutu naglas od Sebilja do mosta sa riječima pravo, lijevo i desno.",
+      "kind": "speak"
+    }
+  ]
 }

@@ -2,8 +2,8 @@
   "title": "Photo attributions",
   "intro": "Every photo used on the site, in Book 1, and in the Grammar handbook, listed for citation. Use this when you credit images for print, Scribus export, or YouTube. Lesson images come from each lesson file; grammar images come from each grammar chapter; homepage photos are added by hand.",
   "citationNote": "For Creative Commons works, credit the author, note the license, and link to the source page. For Pexels, credit the photographer and Pexels. Derivative treatments (polygon paint, background removal) still require attribution of the source photo.",
-  "generatedAt": "2026-09-12",
-  "total": 204,
+  "generatedAt": "2026-12-11",
+  "total": 212,
   "entries": [
     {
       "id": "book1-day-00-mostar-neretva",
@@ -78,65 +78,80 @@
       "day": 0
     },
     {
-      "id": "grammar-ch-00-kahva",
+      "id": "grammar-ch-00-dzezva",
       "ref": "G.0a",
-      "title": "Bosnian coffee",
+      "title": "Bosnian džezve",
       "whereUsed": [
-        "Grammar · Chapter 0 - Why this feels hard",
         "Grammar · Chapter 0 — Why this feels hard"
       ],
-      "author": "Michał Huniewicz",
+      "author": "Ekaterina Kvelidze",
       "source": "Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "localPath": "/images/book1/day-03-kahva.png",
-      "credit": "Michał Huniewicz / Wikimedia Commons (CC BY 2.0)",
-      "notes": "Kahva is the drink English would never change, and this map starts with why Bosnian will.",
+      "license": "CC BY-SA 4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_cezves.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_cezves.jpg",
+      "localPath": "/images/grammar/ch-00-dzezva.png",
+      "credit": "Ekaterina Kvelidze / Wikimedia Commons (CC BY-SA 4.0)",
+      "notes": "English keeps the word coffee still, and Bosnian dresses that same drink again starting with the pot on the table.",
       "book": "G",
       "day": 0
     },
     {
-      "id": "grammar-ch-00-kuca",
+      "id": "grammar-ch-00-fildzan",
       "ref": "G.0b",
-      "title": "Počitelj panorama",
+      "title": "Empty fincan",
       "whereUsed": [
-        "Grammar · Chapter 0 - Why this feels hard",
         "Grammar · Chapter 0 — Why this feels hard"
       ],
-      "author": "Pudelek (Marcin Szala)",
+      "author": "Arne Krueger",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "credit": "Pudelek (Marcin Szala) / Wikimedia Commons (CC BY-SA 3.0)",
-      "notes": "Kuća is one of the same few words this notebook will reuse while each system waits its turn.",
+      "license": "CC BY-SA 2.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fincan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fincan.jpg",
+      "localPath": "/images/grammar/ch-00-fildzan.png",
+      "credit": "Arne Krueger / Wikimedia Commons (CC BY-SA 2.0)",
+      "notes": "English leaves coffee alone in the cup, and Bosnian still puts the work on the end of the word.",
       "book": "G",
       "day": 0
     },
     {
-      "id": "grammar-ch-00-most",
+      "id": "grammar-ch-00-tray",
       "ref": "G.0c",
-      "title": "Old Bridge, Konjic",
+      "title": "Coffee set, Museum of Semberija",
       "whereUsed": [
-        "Grammar · Chapter 0 - Why this feels hard",
         "Grammar · Chapter 0 — Why this feels hard"
       ],
-      "author": "Julian Nyča",
+      "author": "Aleksandra Đuričić",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "credit": "Julian Nyča / Wikimedia Commons (CC BY-SA 3.0)",
-      "notes": "Most is a bridge on the map, and its pile day comes before any job chart.",
+      "license": "CC BY-SA 4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Set_za_kafu_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Set_za_kafu_01.jpg",
+      "localPath": "/images/grammar/ch-00-tray.png",
+      "credit": "Aleksandra Đuričić / Wikimedia Commons (CC BY-SA 4.0)",
+      "notes": "The whole coffee set is still one drink in English, and Bosnian will change the ending when the job changes.",
       "book": "G",
       "day": 0
+    },
+    {
+      "id": "book1-day-01-hero-baarija-square-sarajevo-jpg",
+      "ref": "1.1a",
+      "title": "Baščaršija square, Sarajevo",
+      "whereUsed": [
+        "Book 1 · Lesson 1 — Hello, Sarajevo!"
+      ],
+      "author": "Julian Lupyan",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABa%C5%A1%C4%8Dar%C5%A1ija_Square%2C_Sarajevo.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ba%C5%A1%C4%8Dar%C5%A1ija_Square%2C_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "/images/book1/day-01-hero-baarija-square-sarajevo-jpg.png",
+      "credit": "Julian Lupyan / Wikimedia Commons (Public domain)",
+      "notes": "",
+      "book": 1,
+      "day": 1
     },
     {
       "id": "book1-day-01-bascarsija",
-      "ref": "1.1a",
+      "ref": "1.1b",
       "title": "Baščaršija, Sarajevo",
       "whereUsed": [
         "Book 1 · Lesson 1 — Hello, Sarajevo!"
@@ -154,7 +169,7 @@
     },
     {
       "id": "book1-day-01-sebilj",
-      "ref": "1.1b",
+      "ref": "1.1c",
       "title": "Sebilj fountain, Sarajevo",
       "whereUsed": [
         "Book 1 · Lesson 1 — Hello, Sarajevo!"
@@ -172,7 +187,7 @@
     },
     {
       "id": "book1-day-01-gazi-mosque",
-      "ref": "1.1c",
+      "ref": "1.1d",
       "title": "Gazi Husrev-beg complex, Sarajevo",
       "whereUsed": [
         "Book 1 · Lesson 1 — Hello, Sarajevo!"
@@ -185,24 +200,6 @@
       "localPath": "/images/book1/day-01-gazi-mosque.png",
       "credit": "Mattan / Wikimedia Commons (CC BY-SA 4.0)",
       "notes": "Lesson 1 full-bleed polygon paint treatment of the source photo.",
-      "book": 1,
-      "day": 1
-    },
-    {
-      "id": "book1-day-01-street-festival",
-      "ref": "1.1d",
-      "title": "Sarajevo Street Food Festival stage",
-      "whereUsed": [
-        "Book 1 · Lesson 1 — Hello, Sarajevo!"
-      ],
-      "author": "Rudolph.A.furtado",
-      "source": "Wikimedia Commons",
-      "license": "CC0",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Street_Food_Festival_in_Sarajevo_Old_Town.JPG",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Street_Food_Festival_in_Sarajevo_Old_Town.JPG",
-      "localPath": "/images/book1/day-01-street-festival.png",
-      "credit": "Rudolph.A.furtado / Wikimedia Commons (CC0)",
-      "notes": "",
       "book": 1,
       "day": 1
     },
@@ -225,8 +222,62 @@
       "day": 1
     },
     {
-      "id": "book1-day-01-civic-ohr",
+      "id": "book1-day-01-street-festival",
       "ref": "1.1f",
+      "title": "Sarajevo Street Food Festival stage",
+      "whereUsed": [
+        "Book 1 · Lesson 1 — Hello, Sarajevo!"
+      ],
+      "author": "Rudolph.A.furtado",
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Street_Food_Festival_in_Sarajevo_Old_Town.JPG",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Street_Food_Festival_in_Sarajevo_Old_Town.JPG",
+      "localPath": "/images/book1/day-01-street-festival.png",
+      "credit": "Rudolph.A.furtado / Wikimedia Commons (CC0)",
+      "notes": "",
+      "book": 1,
+      "day": 1
+    },
+    {
+      "id": "book1-day-01-detail-bosnian-cezves-jpg",
+      "ref": "1.1g",
+      "title": "Bosnian cezves",
+      "whereUsed": [
+        "Book 1 · Lesson 1 — Hello, Sarajevo!"
+      ],
+      "author": "Ekaterina Kvelidze",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_cezves.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bosnian_cezves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "/images/book1/day-01-detail-bosnian-cezves-jpg.png",
+      "credit": "Ekaterina Kvelidze / Wikimedia Commons (CC BY-SA 4.0)",
+      "notes": "",
+      "book": 1,
+      "day": 1
+    },
+    {
+      "id": "book1-day-01-conversation-sarajevo-sebilj-49090400881-jpg",
+      "ref": "1.1h",
+      "title": "Sebilj fountain, Sarajevo",
+      "whereUsed": [
+        "Book 1 · Lesson 1 — Hello, Sarajevo!"
+      ],
+      "author": "Fred Romero from Paris, France",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Sebilj_%2849090400881%29.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sarajevo_-_Sebilj_%2849090400881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "/images/book1/day-01-conversation-sarajevo-sebilj-49090400881-jpg.png",
+      "credit": "Fred Romero from Paris, France / Wikimedia Commons (CC BY 2.0)",
+      "notes": "",
+      "book": 1,
+      "day": 1
+    },
+    {
+      "id": "book1-day-01-civic-ohr",
+      "ref": "1.1i",
       "title": "Office of the High Representative, Sarajevo",
       "whereUsed": [
         "Book 1 · Lesson 1 — Hello, Sarajevo!"
@@ -408,12 +459,29 @@
       "day": 2
     },
     {
+      "id": "grammar-ch-02-g1",
+      "ref": "G.2a",
+      "title": "The Coat of Arms of Gacko symbolizes the town's history.",
+      "whereUsed": [
+        "Grammar · Chapter 2 — Subject and the thing you want"
+      ],
+      "author": "Unknown author",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gacko.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Coat_of_Arms_of_Gacko.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "",
+      "credit": "Unknown author / Wikimedia Commons (Public domain)",
+      "notes": "",
+      "book": "G",
+      "day": 2
+    },
+    {
       "id": "grammar-ch-02-kahva",
       "ref": "G.2a",
       "title": "Bosnian coffee set, Baščaršija",
       "whereUsed": [
-        "Grammar · Chapter 2 - Subject and the thing you want",
-        "Grammar · Chapter 2 — Subject and the thing you want"
+        "Grammar · Chapter 2 - Subject and the thing you want"
       ],
       "author": "İhsan Işık",
       "source": "Wikimedia Commons",
@@ -427,12 +495,29 @@
       "day": 2
     },
     {
+      "id": "grammar-ch-02-g2",
+      "ref": "G.2b",
+      "title": "Gacko, a town near a power plant on a plain.",
+      "whereUsed": [
+        "Grammar · Chapter 2 — Subject and the thing you want"
+      ],
+      "author": "Martin Brož",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou,_t.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gacko%2C_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou%2C_t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "",
+      "credit": "Martin Brož / Wikimedia Commons (CC BY 3.0)",
+      "notes": "",
+      "book": "G",
+      "day": 2
+    },
+    {
       "id": "grammar-ch-02-kuca",
       "ref": "G.2b",
       "title": "Počitelj panorama",
       "whereUsed": [
-        "Grammar · Chapter 2 - Subject and the thing you want",
-        "Grammar · Chapter 2 — Subject and the thing you want"
+        "Grammar · Chapter 2 - Subject and the thing you want"
       ],
       "author": "Pudelek (Marcin Szala)",
       "source": "Wikimedia Commons",
@@ -446,12 +531,29 @@
       "day": 2
     },
     {
+      "id": "grammar-ch-02-g3",
+      "ref": "G.2c",
+      "title": "View of Gacko's town from a hill.",
+      "whereUsed": [
+        "Grammar · Chapter 2 — Subject and the thing you want"
+      ],
+      "author": "Aktron",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_pohled_na_m%C4%9Bsto.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gacko%2C_pohled_na_m%C4%9Bsto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "",
+      "credit": "Aktron / Wikimedia Commons (CC BY 3.0)",
+      "notes": "",
+      "book": "G",
+      "day": 2
+    },
+    {
       "id": "grammar-ch-02-pivo",
       "ref": "G.2c",
       "title": "Sarajevsko bottle and glass",
       "whereUsed": [
-        "Grammar · Chapter 2 - Subject and the thing you want",
-        "Grammar · Chapter 2 — Subject and the thing you want"
+        "Grammar · Chapter 2 - Subject and the thing you want"
       ],
       "author": "Fanny Schertzer",
       "source": "Wikimedia Commons",
@@ -461,6 +563,42 @@
       "localPath": "/images/grammar/ch-02-pivo.png",
       "credit": "Fanny Schertzer / Wikimedia Commons (CC BY-SA 3.0)",
       "notes": "Pivo often stays pivo when you want the beer, the leftover stay-still habit beside the she-word move on kahva.",
+      "book": "G",
+      "day": 2
+    },
+    {
+      "id": "grammar-ch-02-g4",
+      "ref": "G.2d",
+      "title": "Arriving in Gacko, a small town in Bosnia and Herzegovina.",
+      "whereUsed": [
+        "Grammar · Chapter 2 — Subject and the thing you want"
+      ],
+      "author": "Aktron",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gacko%2C_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "",
+      "credit": "Aktron / Wikimedia Commons (CC BY 3.0)",
+      "notes": "",
+      "book": "G",
+      "day": 2
+    },
+    {
+      "id": "grammar-ch-02-g5",
+      "ref": "G.2e",
+      "title": "The coal-fired thermal plant TE Gacko stands on the plain.",
+      "whereUsed": [
+        "Grammar · Chapter 2 — Subject and the thing you want"
+      ],
+      "author": "Julian Nyča",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko_%E2%80%93_Power_Plant_1.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gacko_%E2%80%93_Power_Plant_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "localPath": "",
+      "credit": "Julian Nyča / Wikimedia Commons (CC BY-SA 3.0)",
+      "notes": "",
       "book": "G",
       "day": 2
     },

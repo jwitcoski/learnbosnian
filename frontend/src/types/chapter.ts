@@ -11,6 +11,8 @@ export type VocabEntry = {
 export type GrammarBite = {
   title: string;
   explanation: string;
+  /** Bosnian parallel paragraphs for the same explanation. */
+  explanationBs?: string;
   examples?: { bosnian: string; english: string }[];
 };
 
@@ -140,6 +142,8 @@ export type Chapter = {
   culture?: {
     title: string;
     body: string;
+    /** Bosnian parallel paragraphs for the same culture body. */
+    bodyBs?: string;
     imageId?: string | null;
   };
   /** Fact-based civic note on structural pressures facing BiH, with its own image */
@@ -158,6 +162,8 @@ export type Chapter = {
     id: string;
     title: string;
     body: string;
+    /** Bosnian parallel paragraphs for the same block body. */
+    bodyBs?: string;
     tips?: string[];
   }[];
   conversation?: {
@@ -171,7 +177,13 @@ export type Chapter = {
   speakTargets?: number[];
   puzzles: Puzzle[];
   practice: PracticeItem[];
-  funFacts: { title: string; body: string; imageId?: string }[];
+  funFacts: {
+    title: string;
+    body: string;
+    /** Bosnian parallel paragraphs for the same fun fact. */
+    bodyBs?: string;
+    imageId?: string;
+  }[];
   /** Authentic speaker/singer listening beat (Čuj Bosnu) */
   authenticListen?: AuthenticListen;
   /** Section or lesson can-do self-checks */

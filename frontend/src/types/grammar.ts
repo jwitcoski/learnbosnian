@@ -1,8 +1,18 @@
-import type { ChapterImage, ChapterStatus, QuizQuestion, VocabEntry } from "./chapter";
+import type {
+  ChapterImage,
+  ChapterStatus,
+  GrammarBite,
+  PracticeItem,
+  Puzzle,
+  QuizQuestion,
+  VocabEntry,
+} from "./chapter";
 
 export type GrammarSlot = {
   heading: string;
   body: string;
+  /** Bosnian parallel paragraphs for the same slot body. */
+  bodyBs?: string;
   speaker?: string;
   bosnian?: string;
   english?: string;
@@ -40,13 +50,55 @@ export type GrammarChapter = {
   reviewedAt?: string | null;
   reviewerNotes?: string;
   estimatedMinutes?: number;
-  whyHere: GrammarSlot;
-  englishLies: GrammarSlot;
-  knownLine: GrammarSlot;
-  pattern: GrammarSlot;
+  storyBeat?: string;
+  learningGoals?: {
+    vocabulary: string[];
+    grammar: string[];
+    culture: string[];
+  };
+  grammar?: GrammarBite[];
+  sayAgain?: {
+    title: string;
+    intro?: string;
+    lines: { bosnian: string; english: string }[];
+  };
+  culture?: {
+    title: string;
+    body: string;
+    /** Bosnian parallel paragraphs for the same culture body. */
+    bodyBs?: string;
+    imageId?: string | null;
+  };
+  lessonBlocks?: {
+    id: string;
+    title: string;
+    body: string;
+    /** Bosnian parallel paragraphs for the same block body. */
+    bodyBs?: string;
+    tips?: string[];
+  }[];
+  conversation?: {
+    title: string;
+    setting: string;
+    imageId?: string;
+    lines: { speaker: string; bosnian: string; english: string }[];
+  };
+  puzzles?: Puzzle[];
+  practice?: PracticeItem[];
+  funFacts?: {
+    title: string;
+    body: string;
+    /** Bosnian parallel paragraphs for the same fun fact. */
+    bodyBs?: string;
+    imageId?: string;
+  }[];
+  whyHere?: GrammarSlot;
+  englishLies?: GrammarSlot;
+  knownLine?: GrammarSlot;
+  pattern?: GrammarSlot;
   howYouGuess?: GrammarSlot;
   trick?: GrammarSlot;
-  nerd: GrammarSlot;
+  nerd?: GrammarSlot;
   vocabulary?: VocabEntry[];
   /** 0-based indexes into look.items for Speak Check. Default: first few spoken lines. */
   speakTargets?: number[];
@@ -73,6 +125,23 @@ export type GrammarChapter = {
     afterNerd?: string;
   };
   images: GrammarImage[];
+  resources?: { label: string; url: string; note?: string }[];
+  quickReview?: { title: string; body: string };
+  sectionQuizzes?: {
+    id: string;
+    title: string;
+    questions: QuizQuestion[];
+  }[];
+  beats?: {
+    kind: string;
+    title?: string;
+    body?: string;
+    /** Bosnian parallel paragraphs for light beats. */
+    bodyBs?: string;
+    imageId?: string;
+    blockId?: string;
+    quizId?: string;
+  }[];
   imagesNeeded?: boolean;
   imageBriefs?: string[];
 };

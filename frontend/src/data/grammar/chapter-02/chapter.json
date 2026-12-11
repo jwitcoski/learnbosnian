@@ -5,87 +5,252 @@
   "titleEn": "Subject and the thing you want",
   "theme": "Želim kahvu shows who does the wanting versus the thing you want.",
   "status": "draft",
-  "reviewerNotes": "Qwen pipeline import. Ready for human review.",
+  "reviewerNotes": "Draft for human review.",
   "estimatedMinutes": 60,
+  "learningGoals": {
+    "vocabulary": [
+      "kahva names the coffee",
+      "kahvu is the coffee you want",
+      "kuća names the house, kuću is the house you want",
+      "most and pivo keep the same form",
+      "Emir names him, Emira is the want-it form"
+    ],
+    "grammar": [
+      "English keeps coffee in both jobs",
+      "Bosnian moves the ending when the word is what you want"
+    ],
+    "culture": [
+      "Gacko stands on Gatačko polje in eastern Herzegovina",
+      "TE Gacko is the coal-fired plant on that plain"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "kahva",
+      "english": "coffee, when you name it"
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "coffee, when you want it"
+    },
+    {
+      "bosnian": "kuća",
+      "english": "house, when you name it"
+    },
+    {
+      "bosnian": "kuću",
+      "english": "house, when you want it"
+    },
+    {
+      "bosnian": "most",
+      "english": "bridge, same form either way"
+    },
+    {
+      "bosnian": "pivo",
+      "english": "beer, same form either way"
+    },
+    {
+      "bosnian": "Emir",
+      "english": "Emir, when you name him"
+    },
+    {
+      "bosnian": "Emira",
+      "english": "Emir, when you want him. Same letters as the woman's name Emira."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nominative and accusative",
+      "explanation": "Bosnian uses one noun, and the ending tells you the job. To je kahva means \"this is coffee.\" The noun is only being named, so it stays in the dictionary form. Želim kahvu means \"I want coffee.\" The noun is now the thing the verb reaches, so the ending changes. You did not learn a second word for coffee. You learned a case mark. Schools call the naming form the nominative and the want-it form the accusative.\n\nEnglish still shows the same split, but only on pronouns. He becomes him. She becomes her. The noun coffee does not change, which is why an English speaker cannot hear this job on a thing. Bosnian marks it on the noun, and the class of the noun decides the shape. In the singular, a noun that ends in a, such as kahva or kuća, takes u. A thing such as most or pivo usually keeps the nominative shape in the accusative. A masculine person takes a, so Emir becomes Emira. This chapter is singular only. Plurals come later.\n\nThe ending, not the seat in the line, carries the job. Emir vidi Anu means \"Emir sees Ana.\" Ana vidi Emira means \"Ana sees Emir.\" Swap the endings and you swap who sees and who is seen.",
+      "examples": [
+        {
+          "bosnian": "To je kahva.",
+          "english": "This is coffee."
+        },
+        {
+          "bosnian": "Želim kahvu.",
+          "english": "I want coffee."
+        },
+        {
+          "bosnian": "Ana želi Emira.",
+          "english": "Ana wants Emir."
+        }
+      ]
+    }
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Last chapter sorted the list words into piles. Say these four lines before any ending moves.",
+    "lines": [
+      {
+        "bosnian": "To je kahva.",
+        "english": "This is coffee. Kahva sits in the she pile."
+      },
+      {
+        "bosnian": "To je most.",
+        "english": "This is a bridge. Most sits in the he pile."
+      },
+      {
+        "bosnian": "To je pivo.",
+        "english": "This is beer. Pivo sits in the leftover pile."
+      },
+      {
+        "bosnian": "To je kuća.",
+        "english": "This is a house. Kuća sits in the she pile."
+      }
+    ]
+  },
   "lessonBlocks": [
     {
-      "id": "s1",
-      "title": "Lesson goals",
-      "body": "What we are working on\nEnglish keeps the same word for the thing you want.\nBosnian changes the word for the thing you want.\nWhat stays the same\nThe word for who does the wanting.\nOne example\nkahva to kahvu\nTry it on other words\nkuća to kuću, most stays most, pivo stays pivo, Emir to Emira\nSay it\nŽelim kahvu. The word for who wants stays the same.",
+      "id": "a",
+      "title": "Lesson A. Final a becomes u",
+      "body": "This lesson is the class that ends in a. The nominative forms are kahva and kuća. To je kahva means \"this is coffee.\" To je kuća means \"this is a house.\" Both are feminine nouns of the a-class, which is why the last chapter filed them in the she pile. The pile was a filing fact. It did not yet say anything about wanting.\n\nIn the accusative, final a becomes u. Želim kahvu means \"I want coffee.\" Želim kuću is the drill sentence \"I want the house.\" You do not need to want a house. You need to hear the same replacement on a second noun, so the rule is not a private fact about coffee. Emir želi kahvu keeps Emir in the nominative, because he is the subject. The object takes the new ending.\n\nŽelim kahva is the wrong line. A listener can recover your meaning and still hear the nominative sitting in the accusative slot. The repair is the vowel. Name the drink with kahva. Want it with kahvu.",
       "tips": []
     },
     {
-      "id": "s2",
-      "title": "Watch the companion video",
-      "body": "Watch the companion video. This video complements the lesson on changing word endings for objects in Bosnian. It shows how to transform kahva to kahvu when you want coffee. The video explains that the subject, Emir, stays the same while the object becomes Emira. You will see how to change kuća (house) to kuću and understand that pivo (beer) often stays the same. This helps you recognize and apply these changes accurately for other words.",
+      "id": "b",
+      "title": "Lesson B. The thing stays",
+      "body": "Most and pivo are a different class, and the accusative does not give them a new letter. To je most means \"this is a bridge.\" To je pivo means \"this is beer.\" Most is a masculine thing ending in a consonant. Pivo is a neuter noun ending in o. You filed those piles already. The new question is what the accusative does to them.\n\nIt leaves them unchanged. Želim most means \"I want the bridge.\" Želim pivo means \"I want beer.\" Emir želi most and Emir želi pivo are the full lines. This is still the accusative, the same job as kahvu. For these two classes, in the singular, the accusative has the same shape as the nominative. Sameness is the mark. It is not a missing mark.\n\nDo not build mostu or pivu to make them look like kahvu. Those forms are not the accusative of these words. A listener hears a noun from another case, or a noun that does not exist. When the class stays, say the nominative shape and mean the accusative.",
       "tips": []
     },
     {
-      "id": "s3",
-      "title": "Say again",
-      "body": "In English, the word for the thing you want stays the same, like \"I want coffee.\"",
-      "tips": [
-        "In Bosnian, the word for the thing you want changes, like \"I want kahvu.\"",
-        "What stays the same is the word for who does the wanting. For example, \"I want\" does not change.",
-        "One example is \"kahva\" to \"kahvu.\"",
-        "Try it on other words: \"kuća\" to \"kuću,\" \"most\" stays \"most,\" \"pivo\" stays \"pivo,\" \"Emir\" becomes \"Emira.\"",
-        "Say it:\nŽelim kahvu. The word for who wants stays the same."
-      ]
-    },
-    {
-      "id": "s4",
-      "title": "Chapter A. Subject and the thing you want",
-      "body": "1. The Coat of Arms of Gacko symbolizes the town's history.\nSource: Wikimedia Commons. Unknown author. Public domain.\nhttps://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gacko.png",
-      "tips": [
-        "In this lesson, we look at how Bosnian treats the thing you want differently from English. In English, \"I want coffee\" uses the same word for coffee as \"This is coffee.\" But in Bosnian, the word changes. \"Želim kahvu\" shows the drink you want, while \"Ovo je kahva\" means \"This is coffee.\" The word for who does the wanting, like Emir, stays the same. The word for the drink, kahva, changes to kahvu when it is what you want. You practice this change on other words: kuća to kuću, most stays most, pivo stays pivo, and Emir to Emira. Emir želi kahvu. Emir želi kuću. Emir želi pivo. Emir želi Emira."
-      ]
-    },
-    {
-      "id": "s5",
-      "title": "Chapter B. Other examples",
-      "body": "In this chapter, we look at more examples of how Bosnian changes the word for the thing you want. We already saw that kahva becomes kahvu when it's the object. Let’s see this happen with other words.",
-      "tips": [
-        "First, take the word for house, kuća. When it’s the thing you want, it becomes kuću. So, if you want a house, you say *želim kuću*.",
-        "Next, let’s try the bridge, most. Unlike house, most usually doesn’t change. So, if you want a bridge, you still say *želim most*.",
-        "Beer, pivo, also usually stays the same. If you want beer, you simply say *želim pivo*.",
-        "Finally, let’s try a name, Emir. When Emir is the thing you want, it changes to Emira. So, if you want Emir, you say *želim Emira*."
-      ]
-    },
-    {
-      "id": "s6",
-      "title": "The forms",
-      "body": "2. Gacko, a town near a power plant on a plain.\nSource: Wikimedia Commons. Martin Brož. CC BY 3.0.\nhttps://commons.wikimedia.org/wiki/File:Gacko,_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou,_t.jpg",
-      "tips": [
-        "kahva | kahvu\nkuća | kuću\nmost | most\npivo | pivo\nEmir | Emira"
-      ]
-    },
-    {
-      "id": "s7",
-      "title": "Watch out. Želim kahvu, ne želim kahva",
-      "body": "3. View of Gacko's town from a hill.\nSource: Wikimedia Commons. Aktron. CC BY 3.0.\nhttps://commons.wikimedia.org/wiki/File:Gacko,_pohled_na_m%C4%9Bsto.jpg",
-      "tips": [
-        "Watch out. Želim kahvu, ne želim kahva. Be careful not to use the wrong form for the object. For example, saying \"Želim kahva\" instead of \"Želim kahvu\" is incorrect."
-      ]
-    },
-    {
-      "id": "s8",
-      "title": "The grammar name. Case marking",
-      "body": "In English, you say \"I want coffee\" and \"This is coffee\" using the same word \"coffee.\" In Bosnian, the word \"kahva\" changes to \"kahvu\" when you want the coffee. This change tells you what job the word is doing in the sentence, not a second word for coffee. You apply this change to other words too. For example, \"kuća\" (house) becomes \"kuću\" when it is the object you want. \"Most\" (bridge) often stays the same. \"Pivo\" (beer) usually stays the same too. When talking about people, \"Emir\" changes to \"Emira\" when he is the object. This shows how words change to show their job in the sentence. This job marking is called case marking. The form \"kahvu\" is the accusative case, and \"kahva\" is the nominative case.",
+      "id": "c",
+      "title": "Lesson C. A man takes a",
+      "body": "Masculine persons do not follow the thing-rule from the last lesson. Emir is masculine because he is a man, not because of a final consonant. To je Emir means \"that is Emir,\" in the nominative. A bridge is also masculine, and the bridge stayed most. A man does not stay. Living masculine nouns take a different accusative from lifeless ones.\n\nThe accusative adds a. Ana želi Emira means \"Ana wants Emir.\" Vidim Emira means \"I see Emir.\" Ana and the implied subject of vidim stay in the nominative. Emir is the object, so the name wears a. That a is the same shape you will meet next chapter on a different job, after nema. Today it means only this: a masculine person as the object.\n\nThe letters Emira are also a woman's name, in the nominative. To je Emira can mean \"that is Emira,\" a woman being named. Ana želi Emira means \"Ana wants Emir,\" a man as the object. The sentence around the word tells you which one you heard. A bridge never takes this a. Vidim most is the thing. Vidim Emir, with no a, puts the nominative where the accusative belongs.",
       "tips": []
-    },
+    }
+  ],
+  "sectionQuizzes": [
     {
-      "id": "s9",
-      "title": "Želim kahvu.",
-      "body": "Želim kahvu. This sentence shows how the object form changes in Bosnian. When you name the drink, it's kahva, but when it's the thing you want, it's kahvu. The person who wants the coffee doesn't change. For example, if Emir wants coffee, you say Emir želi kahvu. Emir becomes Emira. You practice this with other words: kuća becomes kuću, most stays most, and pivo stays pivo.",
-      "tips": []
-    },
-    {
-      "id": "s10",
-      "title": "Fun facts",
-      "body": "5. A power plant stands in Gacko.\nSource: Wikimedia Commons. Julian Nyča. CC BY-SA 3.0.\nhttps://commons.wikimedia.org/wiki/File:Gacko_%E2%80%93_Power_Plant_1.jpg",
-      "tips": [
-        "In Bosnian, the word for coffee, kahva, changes to kahvu when it is the object you want. This change shows that kahvu is the thing being desired, not the subject doing the wanting. Similarly, kuća (house) changes to kuću when it is the object of a verb, indicating it is the house being eaten or visited. However, most (bridge) often stays the same in such sentences, and pivo (beer) also typically remains unchanged. When referring to a person, Emir, the form changes to Emira to show it is the person being wanted or given to, not the subject. These changes help clarify the role of nouns in a sentence."
+      "id": "a",
+      "title": "Coffee and the house",
+      "questions": [
+        {
+          "id": "a-1",
+          "question": "How do you say I want coffee?",
+          "options": [
+            "Želim kahvu.",
+            "Želim kahva.",
+            "Želim kahve.",
+            "Želim kahvi."
+          ],
+          "correctIndex": 0,
+          "explanation": "The drink you want takes u.",
+          "skill": "grammar"
+        }
       ]
+    },
+    {
+      "id": "b",
+      "title": "The bridge and the beer",
+      "questions": [
+        {
+          "id": "b-1",
+          "question": "How do you say I see the bridge?",
+          "options": [
+            "Vidim most.",
+            "Vidim mosta.",
+            "Vidim mostu.",
+            "Vidim mostom."
+          ],
+          "correctIndex": 0,
+          "explanation": "The bridge stays in this job.",
+          "skill": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "His name",
+      "questions": [
+        {
+          "id": "c-1",
+          "question": "How do you say Ana wants Emir?",
+          "options": [
+            "Ana želi Emira.",
+            "Ana želi Emir.",
+            "Ana želi Emiru.",
+            "Ana želi Emire."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ana is speaking. His name takes a.",
+          "skill": "grammar"
+        }
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Ana and Emir",
+    "setting": "Looking at a street",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "To je kahva.",
+        "english": "This is coffee."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim kahvu.",
+        "english": "I want coffee."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "To je kuća.",
+        "english": "That is a house."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim kuću.",
+        "english": "I want the house."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Vidim most.",
+        "english": "I see the bridge."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ana želi Emira.",
+        "english": "Ana wants Emir."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "pr-1",
+      "prompt": "How do you say I want coffee?",
+      "hint": "The drink moves.",
+      "answer": "Želim kahvu."
+    },
+    {
+      "id": "pr-2",
+      "prompt": "How do you say Ana wants the house?",
+      "hint": "The house moves.",
+      "answer": "Ana želi kuću."
+    },
+    {
+      "id": "pr-3",
+      "prompt": "How do you say I do not like the bridge?",
+      "hint": "The bridge stays.",
+      "answer": "Ne volim most."
+    },
+    {
+      "id": "pr-4",
+      "prompt": "How do you say I am holding the beer?",
+      "hint": "The beer stays.",
+      "answer": "Držim pivo."
+    },
+    {
+      "id": "pr-5",
+      "prompt": "How do you say I like Emir?",
+      "hint": "The person moves.",
+      "answer": "Volim Emira."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why the shapes disagree",
+      "body": "Older English marked this job on nouns as well as on pronouns. Modern English kept the pronoun leftover, he becomes him, and let ordinary nouns collapse, so coffee looks the same in both jobs. Bosnian, like the rest of South Slavic, kept case on the noun. The accusative is not a decoration added to a dictionary word. It is the form that tells the listener the noun is the object.\n\nThe shapes disagree because the nouns belong to different historical classes. Feminine a-class nouns replace final a with u, which is why kahva becomes kahvu and kuća becomes kuću. Masculine nouns that end in a consonant, when they are things, show no new letter in the singular accusative, which is why most stays most. Masculine nouns for people took the a of Emira. A man and a bridge can share a pile and still not share an accusative."
     }
   ],
   "puzzles": [
@@ -118,42 +283,15 @@
       ]
     }
   ],
-  "practice": [
+  "quickReview": {
+    "title": "Quick review",
+    "body": "Nominative names the noun. Accusative makes it the object. Final a becomes u: kahva, kahvu, kuća, kuću. Most and pivo stay, and that unchanged form is still the accusative. A masculine person takes a: Ana želi Emira. Those letters are also the woman's name."
+  },
+  "resources": [
     {
-      "id": "pr-1",
-      "prompt": "Želim kahvu.",
-      "hint": "Use the form of kahva when it is the thing you want.",
-      "answer": "kahvu"
-    },
-    {
-      "id": "pr-2",
-      "prompt": "Ana želi kuću.",
-      "hint": "Use the form of kuća when it is the thing you want.",
-      "answer": "kuću"
-    },
-    {
-      "id": "pr-3",
-      "prompt": "Ne volim most.",
-      "hint": "The form of most does not change when it is the thing you want.",
-      "answer": "most"
-    },
-    {
-      "id": "pr-4",
-      "prompt": "Držim pivo.",
-      "hint": "The form of pivo does not change when it is the thing you want.",
-      "answer": "pivo"
-    },
-    {
-      "id": "pr-5",
-      "prompt": "Volim Emira.",
-      "hint": "Use the form of Emir when it is the person you are talking about.",
-      "answer": "Emira"
-    },
-    {
-      "id": "pr-6",
-      "prompt": "Želim kahvu, ne kahva.",
-      "hint": "Correct the form of kahva when it is the thing you want.",
-      "answer": "kahvu"
+      "label": "Companion video",
+      "url": "",
+      "note": "Not posted yet"
     }
   ],
   "quiz": {
@@ -162,80 +300,80 @@
     "questions": [
       {
         "id": "q1",
-        "question": "Želim kahvu.",
+        "question": "How do you say I want coffee?",
         "options": [
-          "kahva",
-          "kahvu",
-          "kahva, ne kahva",
-          "kahva, ne kahvu"
+          "Želim kahvu.",
+          "Želim kahva.",
+          "Želim kahve.",
+          "Želim kahvi."
         ],
-        "correctIndex": 1,
-        "explanation": "Želim kahvu is the correct form when you want coffee.",
+        "correctIndex": 0,
+        "explanation": "The drink you want takes u.",
         "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "Ana jede kuću.",
+        "question": "How do you say I want the house?",
         "options": [
-          "Ana jede kuća",
-          "Ana jede kuću",
-          "Ana jede kuća, ne kuću",
-          "Ana jede kuću, ne kuća"
+          "Želim kuću.",
+          "Želim kuća.",
+          "Želim kuće.",
+          "Želim kući."
         ],
-        "correctIndex": 1,
-        "explanation": "Ana jede kuću is the correct form when Ana eats the house.",
+        "correctIndex": 0,
+        "explanation": "The house takes the same u as kahvu.",
         "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "Emir vidi most.",
+        "question": "How do you say I see the bridge?",
         "options": [
-          "Emir vidi mosta",
-          "Emir vidi most",
-          "Emir vidi most, ne mosta",
-          "Emir vidi most, ne most"
+          "Vidim most.",
+          "Vidim mosta.",
+          "Vidim mostu.",
+          "Vidim mostom."
         ],
-        "correctIndex": 1,
-        "explanation": "Emir vidi most is the correct form when Emir sees the bridge.",
+        "correctIndex": 0,
+        "explanation": "The bridge stays in this job.",
         "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "Amira piće pivo.",
+        "question": "How do you say I want beer?",
         "options": [
-          "Amira piće piva",
-          "Amira piće pivo",
-          "Amira piće piva, ne pivo",
-          "Amira piće pivo, ne piva"
+          "Želim pivo.",
+          "Želim piva.",
+          "Želim pivu.",
+          "Želim pive."
         ],
-        "correctIndex": 1,
-        "explanation": "Amira piće pivo is the correct form when Amira drinks beer.",
+        "correctIndex": 0,
+        "explanation": "Beer stays in this job.",
         "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Emira želi auto.",
+        "question": "How do you say Ana wants Emir?",
         "options": [
-          "Emira želi avto",
-          "Emira želi auto",
-          "Emira želi avto, ne auto",
-          "Emira želi auto, ne avto"
+          "Ana želi Emira.",
+          "Ana želi Emir.",
+          "Ana želi Emiru.",
+          "Ana želi Emire."
         ],
-        "correctIndex": 1,
-        "explanation": "Emira želi auto is the correct form when Emir wants the car.",
+        "correctIndex": 0,
+        "explanation": "His name takes a. The speaker is Ana.",
         "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "Emir vidi kuću.",
+        "question": "How do you say this is coffee?",
         "options": [
-          "Emir vidi kuća",
-          "Emir vidi kuću",
-          "Emir vidi kuća, ne kuću",
-          "Emir vidi kuću, ne kuća"
+          "To je kahva.",
+          "To je kahvu.",
+          "To je kahve.",
+          "To je kahvi."
         ],
-        "correctIndex": 1,
-        "explanation": "Emir vidi kuću is the correct form when Emir sees the house.",
+        "correctIndex": 0,
+        "explanation": "Naming the drink keeps kahva.",
         "skill": "grammar"
       }
     ]
@@ -247,6 +385,144 @@
   "imageSlots": {
     "hero": ""
   },
-  "images": [],
-  "imagesNeeded": true
+  "images": [
+    {
+      "id": "g1",
+      "alt": "The Coat of Arms of Gacko symbolizes the town's history.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Coat_of_Arms_of_Gacko.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gacko.png",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "credit": "The Coat of Arms of Gacko symbolizes the town's history."
+    },
+    {
+      "id": "g2",
+      "alt": "Gacko, a town near a power plant on a plain.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gacko%2C_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou%2C_t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou,_t.jpg",
+      "author": "Martin Brož",
+      "license": "CC BY 3.0",
+      "credit": "Gacko, a town near a power plant on a plain."
+    },
+    {
+      "id": "g3",
+      "alt": "View of Gacko's town from a hill.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gacko%2C_pohled_na_m%C4%9Bsto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_pohled_na_m%C4%9Bsto.jpg",
+      "author": "Aktron",
+      "license": "CC BY 3.0",
+      "credit": "View of Gacko's town from a hill."
+    },
+    {
+      "id": "g4",
+      "alt": "Arriving in Gacko, a small town in Bosnia and Herzegovina.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gacko%2C_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg",
+      "author": "Aktron",
+      "license": "CC BY 3.0",
+      "credit": "Arriving in Gacko, a small town in Bosnia and Herzegovina."
+    },
+    {
+      "id": "g5",
+      "alt": "The coal-fired thermal plant TE Gacko stands on the plain.",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gacko_%E2%80%93_Power_Plant_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko_%E2%80%93_Power_Plant_1.jpg",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "The coal-fired thermal plant TE Gacko stands on the plain."
+    }
+  ],
+  "imagesNeeded": true,
+  "beats": [
+    {
+      "kind": "goals"
+    },
+    {
+      "kind": "video"
+    },
+    {
+      "kind": "light",
+      "title": "Gacko",
+      "body": "Gacko is a town on Gatačko polje in eastern Herzegovina. The coat of arms is the municipal mark for that town.",
+      "imageId": "g1"
+    },
+    {
+      "kind": "vocab",
+      "imageId": "g2"
+    },
+    {
+      "kind": "grammar"
+    },
+    {
+      "kind": "sayAgain"
+    },
+    {
+      "kind": "lesson",
+      "blockId": "a"
+    },
+    {
+      "kind": "sectionQuiz",
+      "quizId": "a"
+    },
+    {
+      "kind": "light",
+      "title": "Gacko",
+      "body": "The town sits on a wide karst plain. The plant on the plain is TE Gacko, a coal-fired thermal station.",
+      "imageId": "g3"
+    },
+    {
+      "kind": "lesson",
+      "blockId": "b"
+    },
+    {
+      "kind": "sectionQuiz",
+      "quizId": "b"
+    },
+    {
+      "kind": "light",
+      "title": "Gacko",
+      "body": "From the hill the houses sit low, and the plain opens around the town.",
+      "imageId": "g4"
+    },
+    {
+      "kind": "conversation"
+    },
+    {
+      "kind": "practice"
+    },
+    {
+      "kind": "funFacts"
+    },
+    {
+      "kind": "picture",
+      "title": "Gacko",
+      "body": "TE Gacko is the coal-fired thermal plant on Gatačko polje. The station burns coal.",
+      "imageId": "g5"
+    },
+    {
+      "kind": "lesson",
+      "blockId": "c"
+    },
+    {
+      "kind": "sectionQuiz",
+      "quizId": "c"
+    },
+    {
+      "kind": "light",
+      "title": "Gacko",
+      "body": "Gacko is a town on Gatačko polje in eastern Herzegovina. The coat of arms is the municipal mark for that town."
+    },
+    {
+      "kind": "game"
+    },
+    {
+      "kind": "review"
+    },
+    {
+      "kind": "resources"
+    },
+    {
+      "kind": "quiz"
+    }
+  ]
 }

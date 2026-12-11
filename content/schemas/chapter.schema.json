@@ -16,8 +16,8 @@
     "dictionaryEntries"
   ],
   "properties": {
-    "day": { "type": "integer", "minimum": 1, "maximum": 30 },
-    "book": { "type": "integer", "const": 1 },
+    "day": { "type": "integer", "minimum": 0, "maximum": 30 },
+    "book": { "type": "integer", "enum": [1, 2, 3] },
     "title": { "type": "string" },
     "titleEn": { "type": "string" },
     "theme": { "type": "string" },
@@ -61,6 +61,7 @@
         "properties": {
           "title": { "type": "string" },
           "explanation": { "type": "string" },
+          "explanationBs": { "type": "string", "description": "Bosnian parallel paragraphs for the same explanation" },
           "examples": {
             "type": "array",
             "items": {
@@ -79,6 +80,7 @@
       "properties": {
         "title": { "type": "string" },
         "body": { "type": "string" },
+        "bodyBs": { "type": "string", "description": "Bosnian parallel paragraphs for the same culture body" },
         "imageId": { "type": "string" }
       }
     },
@@ -91,6 +93,7 @@
           "id": { "type": "string" },
           "title": { "type": "string" },
           "body": { "type": "string" },
+          "bodyBs": { "type": "string", "description": "Bosnian parallel paragraphs for the same block body" },
           "tips": { "type": "array", "items": { "type": "string" } }
         }
       }
@@ -154,6 +157,7 @@
         "properties": {
           "title": { "type": "string" },
           "body": { "type": "string" },
+          "bodyBs": { "type": "string", "description": "Bosnian parallel paragraphs for the same fun fact" },
           "imageId": { "type": "string" }
         }
       }

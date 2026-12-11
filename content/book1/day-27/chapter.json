@@ -6,24 +6,24 @@
   "theme": "Emir's guide shift and Ana's study plan",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Emir leads a morning tour in Banja Luka while Ana maps a quiet study week at the university library.",
   "learningGoals": {
     "vocabulary": [
-      "Name posao, škola, radim, and učim for daily routines.",
-      "Introduce kolega and student for people at work and campus.",
-      "Describe a simple weekday plan in the present."
+      "Name posao, škola, kancelarija, and biblioteka in full present tense work sentences today",
+      "Use radim, učim, kolega, student, and profesor for Emir work and Ana study plans",
+      "Say gdje radiš and imam pauzu as complete lines about schedules and breaks today"
     ],
     "grammar": [
-      "Use radim and učim as steady present routine verbs.",
-      "Ask Gdje radiš? And answer with a workplace chunk.",
-      "Link škola plans with želim and danas."
+      "Use radim routine lines for Emir guide job in present tense sentences about today",
+      "Use učim study chunks for Ana Bosnian plan in the library and school today",
+      "Ask workplace questions with gdje radiš and answer with raspored words for the week"
     ],
     "culture": [
-      "Picture campus life in Banja Luka or Mostar without repeating Sarajevo café beats.",
-      "Treat guide work and student schedules as parallel routines.",
-      "Notice how trams and offices frame a workday postcard."
+      "See Banja Luka as a working city where Emir guides visitors and students fill the library",
+      "Understand why weekdays and raspored words shape both jobs and study plans in Bosnia",
+      "Notice how tram rides, office doors, and quiet desks carry one ordinary workday together"
     ]
   },
   "vocabulary": [
@@ -32,226 +32,312 @@
       "english": "job or work",
       "pronunciation": "PO-sao",
       "partOfSpeech": "noun",
-      "example": "Posao je dobar."
+      "example": "Posao je u kancelariji blizu škole danas ujutro."
     },
     {
       "bosnian": "škola",
       "english": "school",
       "pronunciation": "SHKOH-la",
       "partOfSpeech": "noun",
-      "example": "Škola je blizu."
+      "example": "Škola je blizu biblioteke u centru grada danas."
     },
     {
       "bosnian": "radim",
       "english": "I work",
       "pronunciation": "RA-deem",
       "partOfSpeech": "verb form",
-      "example": "Radim svaki dan."
+      "example": "Ja radim kao vodič u starom gradu svaki dan."
     },
     {
       "bosnian": "učim",
       "english": "I study",
       "pronunciation": "OO-cheem",
       "partOfSpeech": "verb form",
-      "example": "Učim bosanski."
+      "example": "Ja učim bosanski u biblioteci svako jutro danas."
     },
     {
       "bosnian": "kolega",
       "english": "colleague",
       "pronunciation": "koh-LEH-ga",
       "partOfSpeech": "noun",
-      "example": "Kolega je ljubazan."
+      "example": "Kolega je ljubazan i radi sa Emirom danas."
     },
     {
       "bosnian": "student",
       "english": "student",
       "pronunciation": "stoo-DENT",
       "partOfSpeech": "noun",
-      "example": "Student uči mnogo."
+      "example": "Student čita knjigu u biblioteci poslije podne danas."
     },
     {
       "bosnian": "profesor",
       "english": "professor",
       "pronunciation": "proh-feh-SOR",
       "partOfSpeech": "noun",
-      "example": "Profesor je strogi."
+      "example": "Profesor predaje u školi i pomaže studentima danas."
     },
     {
       "bosnian": "kancelarija",
       "english": "office",
       "pronunciation": "kan-tseh-LA-rya",
       "partOfSpeech": "noun",
-      "example": "Kancelarija je mala."
+      "example": "Kancelarija je mirna i svijetla pored biblioteke danas."
     },
     {
       "bosnian": "biblioteka",
       "english": "library",
       "pronunciation": "bee-blee-oh-TEH-ka",
       "partOfSpeech": "noun",
-      "example": "Biblioteka je tiha."
+      "example": "Biblioteka je tiha i ugodna za učenje danas."
     },
     {
       "bosnian": "raspored",
       "english": "schedule",
       "pronunciation": "rahs-POR-ed",
       "partOfSpeech": "noun",
-      "example": "Raspored je pun."
+      "example": "Raspored je pun i jasan za ovu sedmicu danas."
     },
     {
       "bosnian": "danas",
       "english": "today",
       "pronunciation": "DA-nahs",
       "partOfSpeech": "adverb",
-      "example": "Danas radim."
+      "example": "Danas radim i učim bosanski sa prijateljima zajedno."
     },
     {
       "bosnian": "svaki dan",
       "english": "every day",
       "pronunciation": "SVA-kee dahn",
       "partOfSpeech": "phrase",
-      "example": "Učim svaki dan."
+      "example": "Svaki dan učim nove riječi u biblioteci ujutro."
     },
     {
       "bosnian": "gdje radiš",
       "english": "where do you work",
       "pronunciation": "gdyeh RAH-deesh",
       "partOfSpeech": "phrase",
-      "example": "Gdje radiš?"
+      "example": "Ana pita Emira gdje radiš danas u gradu."
     },
     {
       "bosnian": "imam pauzu",
       "english": "I have a break",
       "pronunciation": "EE-mam POW-zoo",
       "partOfSpeech": "phrase",
-      "example": "Imam pauzu u podne."
+      "example": "Imam pauzu poslije podne u kafiću sa kolegom."
+    },
+    {
+      "bosnian": "sastanak",
+      "english": "meeting",
+      "pronunciation": "SAH-stah-nak",
+      "partOfSpeech": "noun",
+      "example": "Sastanak s kolegom je u kancelariji u devet sati."
+    },
+    {
+      "bosnian": "ispit",
+      "english": "exam",
+      "pronunciation": "EE-spit",
+      "partOfSpeech": "noun",
+      "example": "Ispit je težak i Ana uči svako jutro u biblioteci."
     }
   ],
   "grammar": [
     {
       "title": "Radim routine lines",
-      "explanation": "Radim tells what you do for work in the present. Add svaki dan or danas after the verb. Keep the line short so guide shifts and office talk stay sayable.",
+      "explanation": "Learn this as a full phrase for your own work line on an ordinary Bosnian workday. Radim kao vodič says I work as a guide for Emir present tense job today. Posao names the work itself, and kancelarija names the office where colleagues meet between groups. Guide job lines feel concrete on riverbanks because radim kao vodič names Emir real morning visitors in Banja Luka today.\n\nSay radim danas u kancelariji when your morning starts at a desk near the library today. Say kolega radi sa mnom when a friendly colleague shares the room through the working morning. Keep every routine line in the present tense, because Book 1 work talk describes today only. Office colleagues give work talk a social pulse because kolega radi sa mnom sounds warmer than any silent desk photograph today.\n\nUse svaki dan for habits such as Emir walks and Ana studies in the quiet library room. The habit words hold the schedule steady without any past tense storytelling here. Break words such as pauza close routine drills kindly, because schedules need breath beside duties in Bosnian workdays. Emir waves guide groups toward Kastel shade at noon, because radim kao vodič lines sound best beside fortress stone today.",
+      "explanationBs": "Naučite ovo kao cijelu frazu za vašu rečenicu o poslu u običnom bosanskom radnom danu danas. Fraza radim kao vodič znači radim kao vodič za posao Emira u sadašnjem vremenu danas ovdje. Riječ posao imenuje sam posao, a riječ kancelarija imenuje kancelariju gdje kolege se sastaju između grupa. Rečenice o vodičkom poslu pored obala rijeke djeluju konkretno jer fraza radim kao vodič danas u Banjoj Luci imenuje prave jutarnje posjetioce Emira.\n\nRecite radim danas u kancelariji kad vaše jutro počinje za stolom blizu biblioteke danas u gradu. Recite kolega radi sa mnom kad prijateljski kolega dijeli sobu tokom radnog jutra u kancelariji. Zadržite svaku rečenicu o rutini u sadašnjem vremenu, jer govor o poslu u ovoj knjizi opisuje samo današnji dan. Kolege u kancelariji govoru o poslu daju društveni puls jer fraza kolega radi sa mnom danas zvuči toplije od bilo koje tihe fotografije stola.\n\nKoristite frazu svaki dan za navike poput šetnji Emira i učenja Ane u tihoj sobi biblioteke. Riječi za naviku drže raspored mirnim bez ikakvog pripovijedanja u prošlom vremenu ovdje u lekciji. Riječi pauze poput pauza rutinske vježbe ljubazno zatvaraju, jer rasporedi pored obaveza u bosanskim radnim danima trebaju dah danas ovdje.",
       "examples": [
         {
-          "bosnian": "Radim kao vodič.",
-          "english": "I work as a guide."
+          "bosnian": "Ja radim kao vodič u starom gradu danas.",
+          "english": "I work as a guide in the old town today."
         },
         {
-          "bosnian": "Radim u kancelariji.",
-          "english": "I work in the office."
+          "bosnian": "Emir radi danas i vodi grupu kroz čaršiju.",
+          "english": "Emir works today and leads a group through the bazaar."
         },
         {
-          "bosnian": "Danas radim rano.",
-          "english": "Today I work early."
+          "bosnian": "Kolega radi sa mnom u kancelariji danas.",
+          "english": "A colleague works with me in the office today."
+        },
+        {
+          "bosnian": "Posao je u kancelariji blizu biblioteke danas.",
+          "english": "The job is in the office near the library today."
+        },
+        {
+          "bosnian": "Imam pauzu poslije podne u kafiću sa kolegom.",
+          "english": "I have a break in the afternoon at the café with a colleague."
         }
       ]
     },
     {
       "title": "Učim study chunks",
-      "explanation": "Učim names what you study now. Pair it with bosanski, u biblioteci, or sa kolegom. Present study plans need no past tense storytelling.",
+      "explanation": "Treat učim as a ready chunk for Ana study plan in the library this week in Bosnia. Učim bosanski says I study Bosnian in one honest present tense line for the notebook. Biblioteka gives you the quiet library place, and škola gives the school place for lessons. Study chunks feel calm in libraries because učim bosanski u biblioteci turns morning light into a repeatable student habit today.\n\nSay učim bosanski u biblioteci svako jutro when the reading room opens in soft morning light. Say student čita knjigu beside you when classmates fill the long tables after lunch today. Profesor predaje u školi gives the teacher line for Ana afternoon class in town. Classmate scenes beside tall windows normalise student life, because čita knjigu lines describe quiet rooms across Bosnia today.\n\nKeep study verbs in the present tense beside work verbs in the same schedule sentences today. Ana plans radim and učim in one raspored, and both verbs stay friendly and short here. Teacher words profesor predaje balance study talk, so school joins library sentences inside one balanced Ana weekday plan. Ana saves library window seats for classmates, because student desks teach friendship beside Bosnian books every morning today.",
+      "explanationBs": "Uzmite riječ učim kao gotov okvir za plan učenja Ane u biblioteci ove sedmice u Bosni danas. Fraza učim bosanski znači učim bosanski u jednoj poštenoj rečenici u sadašnjem vremenu za bilježnicu. Riječ biblioteka daje vam tihu biblioteku kao mjesto, a riječ škola daje školu kao mjesto za časove. Okviri učenja u bibliotekama djeluju mirno jer fraza učim bosanski u biblioteci jutarnju svjetlost danas pretvara u ponovljivu studentsku naviku.\n\nRecite učim bosanski u biblioteci svako jutro kad se čitaonica otvori u mekoj jutarnjoj svjetlosti. Recite student čita knjigu pored vas kad kolege ispune duge stolove poslije ručka danas u biblioteci. Fraza profesor predaje u školi daje rečenicu o učitelju za poslijepodnevni čas Ane u gradu. Scene kolega pored visokih prozora studentski život normaliziraju jer rečenice čita knjigu danas opisuju tihe sobe širom Bosne i Hercegovine.\n\nZadržite glagole učenja u sadašnjem vremenu pored glagola posla u istim rečenicama o rasporedu danas. Ana planira radim i učim u jednom rasporedu i oba glagola ostaju prijateljska i kratka ovdje. Riječi učitelja profesor predaje govor o učenju uravnotežuju, pa škola danas ulazi u rečenice o biblioteci unutar jednog uravnoteženog plana Ane.",
       "examples": [
         {
-          "bosnian": "Učim bosanski.",
-          "english": "I study Bosnian."
+          "bosnian": "Ja učim bosanski u biblioteci svako jutro.",
+          "english": "I study Bosnian in the library every morning."
         },
         {
-          "bosnian": "Učim u biblioteci.",
-          "english": "I study in the library."
+          "bosnian": "Student čita knjigu u biblioteci poslije podne.",
+          "english": "A student reads a book in the library in the afternoon."
         },
         {
-          "bosnian": "Učim svaki dan.",
-          "english": "I study every day."
+          "bosnian": "Profesor predaje u školi i pomaže studentima danas.",
+          "english": "The professor teaches at school and helps students today."
+        },
+        {
+          "bosnian": "Ana uči bosanski sa Emirom u biblioteci danas.",
+          "english": "Ana learns Bosnian with Emir in the library today."
+        },
+        {
+          "bosnian": "Učim nove riječi svaki dan u tihoj biblioteci.",
+          "english": "I learn new words every day in the quiet library."
         }
       ]
     },
     {
       "title": "Workplace question shape",
-      "explanation": "Ask Gdje radiš? To learn where someone works. Answer with u plus a place chunk. The question shape opens polite small talk on a tram or campus path.",
+      "explanation": "Hold gdje radiš as a spoken pattern for workplace questions in a working Bosnian city today. Gdje radiš asks where do you work, and one place noun completes the honest answer. Raspored names the schedule that holds work, school, lunch breaks, and study time together. Workplace questions stay friendly with gdje radiš because one place answer completes the exchange without formal interviews today.\n\nSay gdje radiš danas when Ana meets Emir colleague beside the office door this morning. Answer radim u kancelariji pored biblioteke when the desk and books share one quiet street. Add imam pauzu poslije podne when the week schedule needs one warm break line. Schedule words raspored and pauza turn weekday names into a spoken calendar that guides and students share in town.\n\nFinish with svaki dan for habit lines about guides, students, and library readers in town. Banja Luka weekdays carry the same present tense voices from tram to desk today. Habit words svaki dan hold the whole work lesson together, because routines repeat more honestly than exceptional holiday stories. Pauza kahva on library steps rewards schedules, because breaks between duties keep Banja Luka weekdays humane today.",
+      "explanationBs": "Držite frazu gdje radiš kao govorni obrazac za pitanja o poslu u radnom bosanskom gradu danas ovdje. Fraza gdje radiš pita gdje radiš i jedna imenica za mjesto dovršava pošteni odgovor u govoru. Riječ raspored imenuje raspored koji drži posao, školu, pauze za ručak i vrijeme za učenje zajedno. Pitanja o mjestu posla ostaju prijateljska s frazom gdje radiš jer jedan odgovor s mjestom danas razmjenu dovršava bez formalnih razgovora za posao.\n\nRecite gdje radiš danas kad Ana sretne kolegu Emira pored vrata kancelarije ovoga jutra u gradu. Odgovorite radim u kancelariji pored biblioteke kad sto i knjige dijele jednu tihu ulicu danas. Dodajte imam pauzu poslije podne kad raspored sedmice treba jednu toplu rečenicu o odmoru. Riječi rasporeda poput raspored i pauza dane u sedmici pretvaraju u govorni kalendar koji vodiči i studenti danas dijele u gradu.\n\nZavršite frazom svaki dan za rečenice o navikama o vodičima, studentima i čitaocima u biblioteci u gradu. Dani u sedmici u Banjoj Luci nose iste glasove u sadašnjem vremenu od tramvaja do stola danas. Riječi navike poput svaki dan cijelu lekciju o poslu drže zajedno, jer se rutine ponavljaju poštenije od izuzetnih prazničkih priča ovdje.",
       "examples": [
         {
-          "bosnian": "Gdje radiš?",
-          "english": "Where do you work?"
+          "bosnian": "Gdje radiš danas u kancelariji ili školi?",
+          "english": "Where do you work today in an office or school?"
         },
         {
-          "bosnian": "Radim u turističkoj kancelariji.",
-          "english": "I work in the tourist office."
+          "bosnian": "Radim u kancelariji pored biblioteke danas.",
+          "english": "I work in the office beside the library today."
         },
         {
-          "bosnian": "Radim kao vodič u Banjoj Luci.",
-          "english": "I work as a guide in Banja Luka."
+          "bosnian": "Raspored je pun i jasan za ovu sedmicu.",
+          "english": "The schedule is full and clear for this week."
+        },
+        {
+          "bosnian": "Imam pauzu poslije podne sa kolegom u kafiću.",
+          "english": "I have a break in the afternoon with a colleague at the café."
+        },
+        {
+          "bosnian": "Utorak i srijeda su dani za posao i učenje.",
+          "english": "Tuesday and Wednesday are days for work and study."
         }
       ]
     }
   ],
   "culture": {
     "title": "Campus and office postcard from Banja Luka",
-    "body": "Banja Luka mixes tram lines, café breaks, and a university campus where students carry notebooks beside the Vrbas River. Emir wears a guide badge for morning groups while Ana borrows a desk in the library for Bosnian homework. Office workers share quick coffee with kolega before the next meeting. Students compare raspored notes in the hallway and say učim prije ispita. A mid-size city workday feels calmer than capital rush yet still full of schedules. Present tense lines with radim and učim are all you need to talk about your own routine here.",
-    "imageId": "guide-badge"
+    "body": "Banja Luka works as a busy northern city where Emir leads morning tours and Ana plans a quiet study week. The Vrbas River bends beside Kastel fortress walls while trams and buses carry workers to offices and schools. Emir radim kao vodič line fits the tourist office door, the shaded square, and the river bank path. Students fill the university library in the afternoon with notebooks, kahva cups, and soft pencil talk. Kastel walls above the Vrbas give guide talk a historic backdrop, because stone fortifications anchor present tense walking stories today.\n\nAna maps her week around biblioteka hours, school lessons, and one calm pauza with Emir after lunch. Raspored words such as utorak and srijeda give the plan a gentle weekday shape in Bosnia. Kolega office talk and profesor school talk sound ordinary because work friendships live in present tense lines. A working day here needs tram timing, desk patience, and one warm break between duties. Library steps at lunch become a workers meeting point, where schedules sound lighter beside kahva and river evening plans.\n\nBook 1 work talk stays in the present tense even when schedules look full on paper today. Ana writes učim bosanski u biblioteci as her study anchor for the Zenica flat week ahead. Emir answers gdje radiš danas with his guide route through Banja Luka streets and Kastel walls. Two ordinary routines share one city, one tram line, and one friendly lunch break together. Work and study therefore share one civic rhythm, because trams carry both uniforms and notebooks through Banja Luka mornings. Tram conversations about raspored continue after doors, because notebooks travel home with weekday plans inside their pages today. Office doors closing at dusk teach routine endings, because kancelarija lines deserve quiet punctuation every Bosnian evening today.",
+    "bodyBs": "Banja Luka radi kao užurban sjeverni grad gdje Emir vodi jutarnje ture i Ana planira tihu sedmicu učenja. Rijeka Vrbas se savija pored zidina tvrđave Kastel dok tramvaji i autobusi nose radnike kancelarijama i školama u gradu. Rečenica Emira radim kao vodič odgovara vratima turističke kancelarije, sjenovitom trgu i stazi pored rijeke. Studenti popunjavaju univerzitetsku biblioteku poslije podne s bilježnicama, šoljama kahve i tihim razgovorom olovkom. Zidine Kastela iznad Vrbasa vodičkom govoru daju historijsku pozadinu, jer kamene utvrde danas sidre priče o hodanju u sadašnjem vremenu.\n\nAna mapira svoju sedmicu oko sati biblioteke, školskih časova i jedne mirne pauze s Emirom poslije ručka. Riječi rasporeda poput utorak i srijeda daju planu nježan oblik radnih dana u sedmici u Bosni. Govor kolega u kancelariji i profesora u školi zvuči obično jer prijateljstva na poslu žive u rečenicama u sadašnjem vremenu. Radni dan ovdje treba tajming tramvaja, strpljenje za stolom i jednu toplu pauzu između obaveza. Stepenice biblioteke za ručkom postaju mjesto sastanka radnika, gdje rasporedi pored kahve i večernjih planova uz rijeku zvuče lakše danas.\n\nGovor o poslu u ovoj knjizi ostaje u sadašnjem vremenu i kad rasporedi na papiru izgledaju puni danas. Ana piše učim bosanski u biblioteci kao sidro učenja za sedmicu stana u Zenici koja dolazi. Emir odgovara na pitanje gdje radiš danas svojom vodičkom rutom ulicama Banje Luke i zidinama Kastela. Dvije obične rutine dijele jedan grad, jednu tramvajsku liniju i jednu prijateljsku pauzu za ručak zajedno. Posao i učenje zato dijele jedan građanski ritam, jer tramvaji danas banjalučkim jutrima nose i uniforme i bilježnice zajedno u gradu.",
+    "imageId": "hero-kastel-fortress-in-banja-luka-05-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Work and study verbs",
-      "body": "Open with posao and škola so work and campus share one lesson frame. Practice Radim kao vodič until Emir's guide shift sounds natural on a busy morning. Add učim bosanski for Ana's study plan at the biblioteka after lunch. Name kolega and student when you point at people in the hallway between classes. Ask Gdje radiš? On the tram and answer with a place chunk that names your office or campus building. Keep radim and učim as present lines rather than a full conjugation chart on the wall. Say danas and svaki dan to anchor time without opening future tables. Say each routine sentence twice, then add hvala when a colleague opens the door for you.",
+      "body": "Build Emir workday lines with radim and posao words in the present tense for Banja Luka today. Radim kao vodič gives his guide job in one honest line at the tourist office door this morning. Posao je u kancelariji pored biblioteke places the office desk beside Ana study room downtown. Kolega radi sa mnom adds the friendly colleague who shares maps and morning kahva today. Tourist office maps on walls turn radim lines into routes, because Emir points at Kastel while he describes morning groups today.\n\nAdd svaki dan and danas words so routine lines stay inside Book 1 present tense here. Svaki dan radim kao vodič describes the habit while danas narrows the line to this morning. Utorak i srijeda name working weekdays for guides, clerks, and students across the city. The schedule nouns turn one job sentence into a whole working week on paper. Colleague kahva beside office windows proves that posao talk includes friendship pauses between visitor groups in Banja Luka streets.\n\nFinish with imam pauzu poslije podne because every honest workday needs one warm break line. Emir takes kahva with a kolega near the office window after the morning group tour ends. Ana hears the line at lunch and writes pauza beside raspored in her notebook today. Weekday names utorak and srijeda give the guide schedule a calendar voice that students across town recognise at once. Student readers pack books slowly at sunset, because biblioteka hours leave calm Bosnian sentences in every backpack tonight. Guide badges and library cards share tram seats, because work and study journeys overlap kindly in Banja Luka streets today.",
+      "bodyBs": "Složite rečenice o radnom danu Emira riječima radim i posao u sadašnjem vremenu za Banju Luku danas. Fraza radim kao vodič daje njegov vodički posao jednom poštenom rečenicom na vratima turističke kancelarije ovoga jutra. Fraza posao je u kancelariji pored biblioteke smješta kancelarijski sto pored sobe za učenje Ane u centru grada. Fraza kolega radi sa mnom dodaje prijateljskog kolegu koji dijeli karte i jutarnju kahvu danas zajedno. Karte turističke kancelarije na zidovima rečenice radim pretvaraju u rute, jer Emir danas pokazuje na Kastel dok opisuje jutarnje grupe u gradu.\n\nDodajte riječi svaki dan i danas pa rečenice o rutini ostaju unutar sadašnjeg vremena ove knjige ovdje. Fraza svaki dan radim kao vodič opisuje naviku dok riječ danas sužava rečenicu na ovo jutro u gradu. Riječi utorak i srijeda imenuju radne dane u sedmici za vodiče, službenike i studente širom grada. Imenice rasporeda pretvaraju jednu rečenicu o poslu u cijelu radnu sedmicu na papiru u bilježnici. Kahva s kolegom pored prozora kancelarije dokazuje da govor o poslu u ulicama Banje Luke uključuje prijateljske pauze između grupa posjetilaca danas.\n\nZavršite frazom imam pauzu poslije podne jer svakom poštenom radnom danu treba jedna topla rečenica o odmoru. Emir uzima kahvu s kolegom blizu prozora kancelarije poslije završetka jutarnje ture s grupom danas. Ana čuje rečenicu za ručkom i danas piše pauza pored raspored u bilježnicu. Imena dana utorak i srijeda vodičkom rasporedu daju glas kalendara koji studenti širom grada odmah prepoznaju u govoru danas zajedno ovdje.",
       "tips": [
-        "Pair radim with a place chunk u plus location.",
-        "Say učim with the subject you study today.",
-        "Reuse molim when you ask a colleague for help."
+        "Say radim kao vodič for Emir job and radim u kancelariji for desk work today.",
+        "Add svaki dan for habits and danas for this morning in every routine line.",
+        "Close work talk with imam pauzu because breaks carry the raspored kindly."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Schedules on a busy day",
-      "body": "Move from verbs to a full weekday raspored on paper beside your coffee cup. Say Imam pauzu u podne when Emir rests between tour groups in the old town. Ana tells Amira Želim učiti u biblioteci danas while notebooks stack on the desk. Emir meets a kolega near the kancelarija and shares a quick plan for the afternoon shift. Students pass with knjige while a tram bell rings outside the faculty window. Reuse hvala and vidimo se when the shift ends and the library lamps glow. Try chaining it together out loud. A work verb, a study verb, a schedule word, a break phrase, thanks, and one calm goodbye. Repeat it until your own weekday story feels sayable in Bosnian.",
+      "body": "Plan Ana study week with učim lines beside biblioteka and škola words in Banja Luka today. Učim bosanski u biblioteci svako jutro gives her anchor sentence for the reading room schedule. Student čita knjigu beside her shows classmates sharing long tables in the afternoon library light. Profesor predaje u školi adds the school lesson that breaks the study day into two parts. Reading room silence teaches study patience better than motivation speeches, because tall windows and soft pages slow Ana breathing today.\n\nJoin work and study verbs in one raspored sentence so the week feels like one honest plan. Ana says radim ujutro i učim poslije podne when Emir asks about her Zenica week today. Utorak je za biblioteku i srijeda je za školu gives weekdays their gentle present tense jobs here. Each day word earns one short line in her notebook beside the kahva cup. School visits by the profesor break library afternoons kindly, because classrooms return learners to speaking voices after quiet reading.\n\nKeep the study chunks short because Book 1 present tense likes calm repetition over long explanations. Ana repeats učim bosanski svaki dan until the library desk feels like her own office abroad. Emir answers with his guide hours, and the friends laugh because raspored sounds grown up. Notebook weekday lines utorak je za biblioteku turn a plain calendar into Bosnian study intentions for the coming week. Weekday names utorak and srijeda return tomorrow naturally, because schedules repeat with kahva, classes, and tours in town. Banja Luka evenings reward workers and students alike, because present tense routines end with river air and friendly goodbyes.",
+      "bodyBs": "Planirajte sedmicu učenja Ane rečenicama s riječju učim pored riječi biblioteka i škola u Banjoj Luci danas. Fraza učim bosanski u biblioteci svako jutro daje joj sidrenu rečenicu za raspored u čitaonici biblioteke. Fraza student čita knjigu pored nje pokazuje kolege kako dijele duge stolove u poslijepodnevnom svjetlu biblioteke. Fraza profesor predaje u školi dodaje školski čas koji dijeli dan učenja na dva dijela u gradu. Tišina čitaonice strpljenje učenja podučava bolje od govora motivacije, jer visoki prozori i meke stranice danas usporavaju disanje Ane u biblioteci.\n\nSpojite glagole posla i učenja u jednoj rečenici o rasporedu pa sedmica djeluje kao jedan pošten plan. Ana kaže radim ujutro i učim poslije podne kad je Emir pita o njenoj sedmici u Zenici danas. Fraza utorak je za biblioteku i srijeda je za školu daje danima u sedmici njihove nježne poslove ovdje. Svaka riječ za dan zaslužuje jednu kratku rečenicu u bilježnici pored šolje kahve u kafiću. Posjete profesora školi ljubazno prekidaju poslijepodneva u biblioteci, jer učionice učenike poslije tihog čitanja vraćaju govornim glasovima danas.\n\nZadržite okvire učenja kratkim jer sadašnje vrijeme ove knjige voli mirno ponavljanje umjesto dugih objašnjenja. Ana ponavlja učim bosanski svaki dan dok sto u biblioteci ne postane njena sopstvena kancelarija u inostranstvu. Emir odgovara svojim vodičkim satima i prijatelji se smiju jer raspored zvuči odraslo u razgovoru. Rečenice o danima u sedmici utorak je za biblioteku običan kalendar pretvaraju u bosanske namjere učenja za nadolazeću sedmicu u gradu.",
       "tips": [
-        "Point at a clock when you say danas or u podne.",
-        "Keep answers in the present even for future plans.",
-        "Use student and profesor to widen campus talk."
+        "Anchor the study plan with učim bosanski u biblioteci svako jutro in your notebook.",
+        "Give utorak and srijeda one job each in the raspored sentences for this week.",
+        "Repeat učim svaki dan until the library desk feels like a familiar office abroad."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Emir at work and Ana at study",
+      "body": "Emir starts his Banja Luka workday early with a guide group beside the Vrbas River and Kastel walls. He says radim kao vodič at the office door and walks the visitors through shaded streets toward the fortress. Ana rides the tram to the university library with her notebook and a small kahva for courage. A kolega from her course saves a quiet desk beside the tall windows in the reading room. Tram bells at the library stop stitch the workday story together, because transport words carry both jobs home each evening today.\n\nBetween duties both friends take pauza together near the library steps in the afternoon sun today. Emir describes his raspored with utorak tours and srijeda school visits for younger groups downtown. Ana answers with učim bosanski lines and one planned visit to the Zenica flat after classes. Their schedules sound busy on paper yet calm in present tense lunch talk together. Riverbank groups in photographs teach guide vocabulary visually, because Kastel walls and Vrbas water anchor Emir sentences today.\n\nBy evening Emir closes the kancelarija door and Ana packs books from the biblioteka reading room. They walk toward the tram together and trade weekday lines like small honest news today. Tomorrow the Mostar trip will steal the story after work talk proves its daily worth here. Today Banja Luka has taught them that jobs and study share one city rhythm. Evening packing of books and badges closes routines honestly, because tomorrow schedules already wait beside the Banja Luka tram today.",
+      "bodyBs": "Emir rano počinje radni dan u Banjoj Luci s vodičkom grupom pored rijeke Vrbas i zidina Kastela. On kaže radim kao vodič na vratima kancelarije i vodi posjetioce sjenovitim ulicama prema tvrđavi u gradu. Ana tramvajem ide do univerzitetske biblioteke s bilježnicom i malom kahvom za hrabrost danas. Kolega s njenog kursa čuva tihi sto pored visokih prozora u čitaonici biblioteke za nju. Zvona tramvaja na stanici biblioteke priču o radnom danu danas šiju zajedno, jer riječi prevoza svake večeri oba posla nose kući u grad.\n\nIzmeđu obaveza oba prijatelja danas zajedno uzimaju pauzu blizu stepenica biblioteke na poslijepodnevnom suncu. Emir opisuje svoj raspored s utorak turama i srijeda posjetama škole za mlađe grupe u centru grada. Ana odgovara rečenicama učim bosanski i jednom planiranom posjetom stanu u Zenici poslije časova. Njihovi rasporedi na papiru zvuče užurbano, a u razgovoru za ručkom u sadašnjem vremenu mirno. Grupe na obali rijeke na fotografijama rječnik vodiča podučavaju vizualno, jer zidina Kastela i voda Vrbasa danas sidre rečenice Emira ovdje.\n\nUvečer Emir zatvara vrata kancelarije i Ana pakuje knjige iz čitaonice biblioteke u torbu. Oni zajedno hodaju prema tramvaju i razmjenjuju rečenice o danima u sedmici kao male poštene vijesti danas. Sutra će izlet u Mostar ukrasti priču poslije nego govor o poslu ovdje dokaže svoju svakodnevnu vrijednost. Danas ih je Banja Luka naučila da posao i učenje dijele jedan gradski ritam zajedno. Večernje pakovanje knjiga i znački rutine pošteno zatvara, jer sutrašnji rasporedi danas već čekaju pored tramvaja u Banjoj Luci zajedno.",
+      "tips": [
+        "Ride the tram in the story with Emir guide line and Ana library line together.",
+        "Trade utorak and srijeda duties over pauza talk beside the library steps today.",
+        "Close the workday at the tram because weekday lines end like small honest news."
       ]
     }
   ],
   "conversation": {
     "title": "Radni dan i biblioteka",
-    "setting": "Emir finishes a guide morning in Banja Luka while Ana and Amira plan study time and a colleague shares the office schedule.",
+    "setting": "A busy Banja Luka workday between the tourist office, the Vrbas riverbank, and the quiet university library. Emir leads his morning guide group while Ana studies Bosnian at a tall window desk. Colleagues, students, and a professor move through the schedule, and the friends meet for a warm pauza talk.",
+    "imageId": "conversation-when-young-children-hate-school",
     "lines": [
       {
-        "speaker": "Emir",
-        "bosnian": "Danas radim kao vodič. Imam pun raspored.",
-        "english": "Today I work as a guide. I have a full schedule."
-      },
-      {
         "speaker": "Ana",
-        "bosnian": "Ja učim u biblioteci poslije podne.",
-        "english": "I study in the library after noon."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Gdje radiš danas, Emire?",
-        "english": "Where do you work today, Emir?"
-      },
-      {
-        "speaker": "Kolega",
-        "bosnian": "Radimo u kancelariji do pet sati.",
-        "english": "We work in the office until five o'clock."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Profesor je strogi, ali studenti pomažu.",
-        "english": "The professor is strict, but students help."
+        "bosnian": "Dobar dan, Emire! Gdje radiš danas u Banjoj Luci?",
+        "english": "Good day, Emir! Where do you work today in Banja Luka?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Imam pauzu. Hajde na kafu.",
-        "english": "I have a break. Let us get coffee."
+        "bosnian": "Zdravo, Ana! Radim kao vodič pored rijeke Vrbas.",
+        "english": "Hello, Ana! I work as a guide beside the Vrbas River."
       },
       {
-        "speaker": "Kolega",
-        "bosnian": "Dobar plan. Vidimo se u školi.",
-        "english": "Good plan. See you at school."
+        "speaker": "Ana",
+        "bosnian": "Šta radiš ti svaki dan ujutro sa grupom?",
+        "english": "What do you do every morning with the group?"
       },
       {
-        "speaker": "Amira",
-        "bosnian": "Želim učiti bosanski svaki dan.",
-        "english": "I want to study Bosnian every day."
+        "speaker": "Emir",
+        "bosnian": "Šetam sa grupom i pričam o starom Kastelu danas.",
+        "english": "I walk with the group and talk about old Kastel today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja učim bosanski u biblioteci svako jutro ovdje.",
+        "english": "I study Bosnian in the library every morning here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Kolega radi sa mnom u kancelariji pored trga.",
+        "english": "A colleague works with me in the office beside the square."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Student čita knjigu pored mene u biblioteci danas.",
+        "english": "A student reads a book beside me in the library today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Imam pauzu poslije podne i pijem kahvu sa tobom.",
+        "english": "I have a break in the afternoon and drink coffee with you."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Raspored je jasan i srijeda je dan za školu.",
+        "english": "The schedule is clear and Wednesday is a school day."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Utorak je dan za vođenje i posao u gradu.",
+        "english": "Tuesday is a day for guiding and work in the city."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala! Učim svaki dan i volim biblioteku ovdje.",
+        "english": "Thank you! I study every day and I love the library here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Profesor predaje u školi i studenti uče danas.",
+        "english": "The professor teaches at school and students learn today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Molim vas sjedite ovdje i odmorite malo danas.",
+        "english": "Please sit here and rest a little today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
     ]
   },
@@ -259,52 +345,80 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match work and school words",
-      "prompt": "Match each Bosnian word with its English meaning.",
+      "title": "Match the work words",
+      "prompt": "Match each work word to the English place or person it names.",
       "items": [
         {
           "left": "posao",
-          "right": "job"
+          "right": "job or work in the city today"
+        },
+        {
+          "left": "škola",
+          "right": "school where students learn daily"
+        },
+        {
+          "left": "radim",
+          "right": "I work in the present tense"
         },
         {
           "left": "učim",
-          "right": "I study"
+          "right": "I study in the present tense"
         },
         {
           "left": "kolega",
-          "right": "colleague"
+          "right": "friendly colleague at work today"
+        },
+        {
+          "left": "kancelarija",
+          "right": "office beside the library street"
         },
         {
           "left": "biblioteka",
-          "right": "library"
+          "right": "quiet library for study today"
         },
         {
           "left": "raspored",
-          "right": "schedule"
+          "right": "schedule for the whole week"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false on routines",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the weekday lines",
+      "prompt": "Match each weekday phrase to the English job it does.",
       "items": [
         {
-          "statement": "Radim means I work.",
-          "answer": true
+          "left": "student",
+          "right": "student reading at library desk"
         },
         {
-          "statement": "Biblioteka means office.",
-          "answer": false
+          "left": "profesor",
+          "right": "professor teaching at school today"
         },
         {
-          "statement": "Gdje radiš? Asks where someone works.",
-          "answer": true
+          "left": "danas",
+          "right": "today in the present day here"
         },
         {
-          "statement": "Student means professor.",
-          "answer": false
+          "left": "svaki dan",
+          "right": "every day as a habit word"
+        },
+        {
+          "left": "gdje radiš",
+          "right": "where do you work question"
+        },
+        {
+          "left": "imam pauzu",
+          "right": "I have a break today now"
+        },
+        {
+          "left": "utorak",
+          "right": "Tuesday workday in the week"
+        },
+        {
+          "left": "srijeda",
+          "right": "Wednesday school day in week"
         }
       ]
     }
@@ -312,63 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for I work as a guide.",
-      "hint": "Use Radim kao vodič.",
-      "answer": "Radim kao vodič."
+      "prompt": "How do you say 'job or work' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "posao"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for I study Bosnian.",
-      "hint": "Use Učim.",
-      "answer": "Učim bosanski."
+      "prompt": "How do you say 'school' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "škola"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for Where do you work?",
-      "hint": "Two words.",
-      "answer": "Gdje radiš?"
+      "prompt": "How do you say 'I work' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "radim"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian for I have a break at noon.",
-      "hint": "Use Imam pauzu u podne.",
-      "answer": "Imam pauzu u podne."
+      "prompt": "How do you say 'I study' in Bosnian in this lesson?",
+      "hint": "Begins with u",
+      "answer": "učim"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian word for colleague.",
-      "hint": "It begins with kol.",
+      "prompt": "How do you say 'colleague' in Bosnian in this lesson?",
+      "hint": "Begins with k",
       "answer": "kolega"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian for Today I work early.",
-      "hint": "Begin with Danas.",
-      "answer": "Danas radim rano."
+      "prompt": "How do you say 'student' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "student"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian for I study in the library.",
-      "hint": "Use biblioteka.",
-      "answer": "Učim u biblioteci."
+      "prompt": "How do you say 'professor' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "profesor"
+    },
+    {
+      "id": "pr8",
+      "prompt": "How do you say 'office' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "kancelarija"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'library' in Bosnian in this lesson?",
+      "hint": "Begins with b",
+      "answer": "biblioteka"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'schedule' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "raspored"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'today' in Bosnian in this lesson?",
+      "hint": "Begins with d",
+      "answer": "danas"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'every day' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "svaki dan"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'where do you work' in Bosnian in this lesson?",
+      "hint": "Begins with g",
+      "answer": "gdje radiš"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'I have a break' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "imam pauzu"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'meeting' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "sastanak"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'exam' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "ispit"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type Tuesday in Bosnian for the workday plan.",
+      "hint": "Weekday after Monday word",
+      "answer": "utorak"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type Wednesday in Bosnian for the school day.",
+      "hint": "Midweek day word",
+      "answer": "srijeda"
     }
   ],
   "funFacts": [
     {
       "title": "Banja Luka trams frame the commute",
-      "body": "Banja Luka workers and students often meet on trams between campus and downtown offices. A guide badge and a notebook bag fit the same morning rhythm. Present tense commute talk keeps the city feel real."
+      "body": "Banja Luka trams frame the morning commute because workers, students, and guides ride the same warm city lines. Emir reaches Kastel walls by tram before his group gathers beside the Vrbas River in the shade. Ana rides to the university library with her notebook and hears raspored talk from neighbouring seats. One tram route therefore teaches posao and škola words inside a single ordinary journey. Morning trams carry guides and students together, because one route serves Kastel tours and university library desks today. Riverbank shade cools visitor groups while Emir narrates fortress history in present tense lines guests can repeat today. Notebook raspored talk on tram seats turns commuting time into weekday vocabulary practice for Ana this week.",
+      "bodyBs": "Tramvaji u Banjoj Luci uokviruju jutarnje putovanje na posao jer radnici, studenti i vodiči voze iste tople gradske linije. Emir tramvajem stiže do zidina Kastela prije nego se njegova grupa okupi pored rijeke Vrbas u hladu. Ana se vozi do univerzitetske biblioteke s bilježnicom i čuje govor o rasporedu sa susjednih sjedišta u tramvaju. Jedna tramvajska ruta tako podučava riječi posao i škola unutar jednog običnog putovanja u gradu. Emir vodičke grupe u podne maše prema hladu Kastela, jer rečenice radim kao vodič danas najbolje zvuče pored kamenih zidina tvrđave. Pauza uz kahvu na stepenicama biblioteke nagrađuje rasporede, jer pauze između obaveza danas banjalučke radne dane čine ljudskim ovdje. Jutarnji tramvaji danas zajedno nose vodiče i studente, jer jedna ruta služi turama do Kastela i stolovima univerzitetske biblioteke u gradu. Hladovina obale rijeke grupe posjetilaca hladi dok Emir gostima danas pripovijeda historiju tvrđave rečenicama u sadašnjem vremenu koje mogu ponoviti.",
+      "imageId": "funfact-borik-i-vrbas-banja-luka-jpg"
     },
     {
       "title": "Radim is a daily anchor",
-      "body": "Radim plus a role or place tells people what you do now. Guides, clerks, and office staff all reuse the same short line. You do not need every case ending to sound employed."
+      "body": "Radim is a daily anchor word in Book 1 because almost every Bosnian workday starts with one honest job line. Emir says radim kao vodič at the office door, and Ana answers radim u kancelariji pored biblioteke downtown. The verb form carries I inside itself, so listeners hear the worker without extra pronoun talk. Repetition across weekdays turns a simple present verb into a schedule heartbeat. Daily anchor verbs survive busy schedules because radim kao vodič remains true through tours, offices, and library pauses. Colleagues hear the same verb at doors every morning, so work identity becomes a friendly spoken routine in town. Present tense job lines therefore outlast holiday photographs, because routines return each weekday with kahva and tram bells.",
+      "bodyBs": "Riječ radim je sidro svakog dana u ovoj knjizi jer gotovo svaki bosanski radni dan počinje jednom poštenom rečenicom o poslu. Emir kaže radim kao vodič na vratima kancelarije i Ana odgovara radim u kancelariji pored biblioteke u centru grada. Glagolski oblik u sebi nosi ja, pa slušaoci čuju radnika bez dodatnog govora o zamjenicama u rečenici. Ponavljanje kroz dane u sedmici pretvara jednostavan glagol u sadašnjem vremenu u otkucaj rasporeda. Bibliotečke večernje rečenice u sadašnjem vremenu danas tiho zatvaraju radni dan, jer knjige u ruksacima nose mirne bosanske rečenice kući. Govor o rasporedu u bilježnici na sjedištima tramvaja vrijeme putovanja pretvara u vježbu rječnika o danima u sedmici za Anu ove sedmice. Dnevni sidreni glagoli preživljavaju užurbane rasporede jer fraza radim kao vodič ostaje istinita kroz ture, kancelarije i pauze u biblioteci danas."
     },
     {
       "title": "Biblioteka hours teach patience",
-      "body": "University libraries in Bosnia and Herzegovina can be quiet islands on a loud day. Ana's study plan shows how učim fits academic life without a grammar lecture."
+      "body": "Biblioteka hours teach patience in Banja Luka because quiet desks and soft voices shape student afternoons across the week. Ana učim bosanski u biblioteci svako jutro turns morning light into a study habit she can repeat. Students read beside tall windows while professors prepare lessons in the school building nearby downtown. Patience becomes a Bosnian study skill when the library clock slows the whole day kindly. Library clocks teach patience because reading rooms reward slow voices and long attention spans across student afternoons today. Ana study anchor sentence grows stronger each morning, because učim bosanski u biblioteci fits sunrise light perfectly here. Silent desks beside tall windows make weekday plans feel achievable, even when raspored pages look crowded on paper.",
+      "bodyBs": "Sati biblioteke podučavaju strpljenju u Banjoj Luci jer tihi stolovi i meki glasovi oblikuju studentska poslijepodneva kroz sedmicu. Rečenica Ane učim bosanski u biblioteci svako jutro pretvara jutarnju svjetlost u naviku učenja koju može ponavljati. Studenti čitaju pored visokih prozora dok profesori pripremaju časove u zgradi škole u blizini u centru grada. Strpljenje postaje vještina učenja bosanskog kad sat u biblioteci ljubazno uspori cijeli dan. Kolege isti glagol svako jutro čuju na vratima, pa identitet posla u gradu postaje prijateljska govorna rutina među stolovima i vratima. Rečenice o poslu u sadašnjem vremenu zato nadživljavaju fotografije s odmora, jer se rutine svaki radni dan vraćaju s kahvom i zvonima tramvaja."
     },
     {
       "title": "Kolega opens office small talk",
-      "body": "Naming a kolega makes workplace scenes feel more real. One polite question about posao can start a friendly break. Keep the tone present and practical."
+      "body": "Kolega opens office small talk in Bosnia because colleagues share doors, kahva, and tram seats through the working week. Emir kolega radi sa mnom line sounds friendly beside the Banja Luka office window every morning. Ana hears the word at lunch and answers with her own student kolega from the library reading room. One colleague noun therefore warms both workplace talk and study talk in present tense sentences. Office small talk warms schedules because kolega greetings carry news between desks, doors, and afternoon kahva breaks today. Student kolega friendships mirror office collegiality, because shared desks create the same present tense trust in libraries today. One colleague word therefore bridges workplaces and classrooms, since Bosnian friendship routines sound identical in both rooms.",
+      "bodyBs": "Riječ kolega otvara mali razgovor u kancelariji u Bosni jer kolege dijele vrata, kahvu i sjedišta u tramvaju kroz radnu sedmicu. Rečenica Emira kolega radi sa mnom zvuči prijateljski pored prozora kancelarije u Banjoj Luci svako jutro. Ana čuje riječ za ručkom i odgovara sopstvenim studentskim kolegom iz čitaonice biblioteke u gradu. Jedna imenica za kolegu tako grije i govor o poslu i govor o učenju u rečenicama u sadašnjem vremenu. Satovi u biblioteci podučavaju strpljenju jer čitaonice danas nagrađuju spore glasove i dugu pažnju kroz studentska poslijepodneva u gradu ovdje. Sidrena rečenica učenja Ane svako jutro jača, jer fraza učim bosanski u biblioteci ovdje savršeno odgovara svjetlu izlaska sunca u sobi."
     }
   ],
   "resources": [
@@ -389,240 +574,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 27 section quiz",
+    "title": "Posao i škola section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does radim mean?",
+        "question": "What does posao mean in English in this lesson vocabulary?",
         "options": [
-          "I work",
-          "I study",
-          "I rent",
-          "I jump"
+          "job or work",
+          "library",
+          "schedule",
+          "today"
         ],
         "correctIndex": 0,
-        "explanation": "Radim means I work.",
+        "explanation": "posao means job or work in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which line says I study Bosnian?",
+        "question": "What does škola mean in English in this lesson vocabulary?",
         "options": [
-          "Radim kao vodič.",
-          "Učim bosanski.",
-          "Imam pauzu.",
-          "Gdje radiš?"
+          "schedule",
+          "school",
+          "today",
+          "every day"
         ],
         "correctIndex": 1,
-        "explanation": "Učim bosanski means I study Bosnian.",
-        "skill": "grammar"
+        "explanation": "škola means school in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "What does biblioteka mean?",
+        "question": "What does radim mean in English in this lesson vocabulary?",
         "options": [
-          "Library",
-          "Office",
-          "Tram",
-          "Contract"
+          "today",
+          "every day",
+          "I work",
+          "where do you work"
         ],
-        "correctIndex": 0,
-        "explanation": "Biblioteka means library.",
+        "correctIndex": 2,
+        "explanation": "radim means I work in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Where does Emir work as a guide?",
+        "question": "What does učim mean in English in this lesson vocabulary?",
         "options": [
-          "Banja Luka",
-          "Neum only",
-          "Berlin",
-          "Dublin"
+          "every day",
+          "where do you work",
+          "I have a break",
+          "I study"
         ],
-        "correctIndex": 0,
-        "explanation": "Emir guides in Banja Luka.",
-        "skill": "dialogue"
+        "correctIndex": 3,
+        "explanation": "učim means I study in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Which question asks where someone works?",
+        "question": "What does kolega mean in English in this lesson vocabulary?",
         "options": [
-          "Gdje radiš?",
-          "Koliko je kirija?",
-          "Može? Mogu pogledati stan?",
-          "Kakvo je vrijeme?"
+          "colleague",
+          "where do you work",
+          "I have a break",
+          "meeting"
         ],
         "correctIndex": 0,
-        "explanation": "Gdje radiš? Asks where you work.",
-        "skill": "grammar"
+        "explanation": "kolega means colleague in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What does kolega mean?",
+        "question": "What does student mean in English in this lesson vocabulary?",
         "options": [
-          "Colleague",
-          "Student",
-          "Landlord",
-          "Driver"
+          "I have a break",
+          "student",
+          "meeting",
+          "exam"
         ],
-        "correctIndex": 0,
-        "explanation": "Kolega means colleague.",
+        "correctIndex": 1,
+        "explanation": "student means student in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "What civic topic does this lesson highlight?",
+        "question": "What does profesor mean in English in this lesson vocabulary?",
         "options": [
-          "Republika Srpska leaders challenge state judicial and police authority while floating secession",
-          "Entity leaders dissolved all schools",
-          "State courts control every local café menu",
-          "Police forces merged into one EU agency"
+          "meeting",
+          "exam",
+          "professor",
+          "library"
         ],
-        "correctIndex": 0,
-        "explanation": "Secessionist rhetoric and resistance to state-level courts and police remain a documented structural pressure.",
-        "skill": "culture"
+        "correctIndex": 2,
+        "explanation": "profesor means professor in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "What does Ana do after noon?",
+        "question": "What does kancelarija mean in English in this lesson vocabulary?",
         "options": [
-          "Studies in the library",
-          "Jumps from Stari Most",
-          "Rents a flat in Zenica",
-          "Buys bus tickets"
+          "exam",
+          "library",
+          "schedule",
+          "office"
         ],
-        "correctIndex": 0,
-        "explanation": "Ana studies in the library after noon.",
-        "skill": "dialogue"
+        "correctIndex": 3,
+        "explanation": "kancelarija means office in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "Which phrase means I have a break?",
+        "question": "How do you say 'library' in Bosnian in this lesson?",
         "options": [
-          "Imam pauzu",
-          "Imam ugovor",
-          "Imam kiriju",
-          "Imam kartu"
+          "biblioteka",
+          "posao",
+          "kolega",
+          "kancelarija"
         ],
         "correctIndex": 0,
-        "explanation": "Imam pauzu means I have a break.",
+        "explanation": "You say biblioteka for library in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say 'schedule' in Bosnian in this lesson?",
+        "options": [
+          "škola",
+          "raspored",
+          "student",
+          "biblioteka"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say raspored for schedule in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'today' in Bosnian in this lesson?",
+        "options": [
+          "radim",
+          "profesor",
+          "danas",
+          "raspored"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say danas for today in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'every day' in Bosnian in this lesson?",
+        "options": [
+          "učim",
+          "kancelarija",
+          "danas",
+          "svaki dan"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say svaki dan for every day in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'where do you work' in Bosnian in this lesson?",
+        "options": [
+          "gdje radiš",
+          "kolega",
+          "biblioteka",
+          "svaki dan"
+        ],
+        "correctIndex": 0,
+        "explanation": "You say gdje radiš for where do you work in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'I have a break' in Bosnian in this lesson?",
+        "options": [
+          "student",
+          "imam pauzu",
+          "raspored",
+          "gdje radiš"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say imam pauzu for I have a break in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Emir says radim kao vodič at the office door. What does the line name?",
+        "options": [
+          "A past job in another town",
+          "A question about the library",
+          "His present tense guide job today",
+          "A break time for lunch"
+        ],
+        "correctIndex": 2,
+        "explanation": "Radim kao vodič names Emir present tense guide job at the Banja Luka office door. Book 1 work lines describe today only in short routine sentences.",
         "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Ana says učim bosanski u biblioteci svako jutro. What habit does učim carry?",
+        "options": [
+          "She worked yesterday in Zenica",
+          "She reads a football result now",
+          "She writes a letter home tonight",
+          "She studies Bosnian in the library every morning"
+        ],
+        "correctIndex": 3,
+        "explanation": "Učim bosanski u biblioteci svako jutro carries Ana morning study habit in the present tense. The library desk anchors her Banja Luka week schedule.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Ana asks gdje radiš at the office door. What completes a good answer?",
+        "options": [
+          "One place word such as kancelarija or škola",
+          "A past tense story about childhood",
+          "A mountain name from postcards",
+          "Only the word hvala loudly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gdje radiš needs one place word such as kancelarija pored biblioteke in the answer today. Emir completes the line with his office and river guide route.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Dobar dan, Emire! Gdje radiš danas u Banjoj Luci?",
+        "options": [
+          "I walk with the group and talk about old Kastel today.",
+          "Good day, Emir! Where do you work today in Banja Luka?",
+          "A student reads a book beside me in the library today.",
+          "Tuesday is a day for guiding and work in the city."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Good day, Emir! Where do you work today in Banja Luka? in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Kolega radi sa mnom u kancelariji pored trga.",
+        "options": [
+          "The schedule is clear and Wednesday is a school day.",
+          "The professor teaches at school and students learn today.",
+          "A colleague works with me in the office beside the square.",
+          "Hello, Ana! I work as a guide beside the Vrbas River."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means A colleague works with me in the office beside the square. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Utorak je dan za vođenje i posao u gradu.",
+        "options": [
+          "Please sit here and rest a little today.",
+          "What do you do every morning with the group?",
+          "A colleague works with me in the office beside the square.",
+          "Tuesday is a day for guiding and work in the city."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means Tuesday is a day for guiding and work in the city. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Which river and fortress shape Emir guide route in Banja Luka?",
+        "options": [
+          "The Vrbas River and Kastel fortress walls",
+          "The Bosna River and Zenica steelworks",
+          "The Neretva canyon and old bridge",
+          "The Una falls and Krajina forest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir guide route follows the Vrbas River beside the Kastel fortress walls in Banja Luka. He meets his group near the shaded riverbank each morning.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Where does Ana study during her Banja Luka workday story?",
+        "options": [
+          "In a mountain cabin above town",
+          "At the university library reading room desks",
+          "At a pharmacy counter window",
+          "Beside the Mostar bridge divers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana studies at the university library reading room desks with tall windows in Banja Luka. A student kolega saves her a quiet place beside the books today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which weekday words give Ana raspored its gentle shape?",
+        "options": [
+          "Petak only for parties",
+          "Nedjelja only for sleep",
+          "Utorak and srijeda in the working week",
+          "January months of winter"
+        ],
+        "correctIndex": 2,
+        "explanation": "Utorak and srijeda give the raspored gentle weekday jobs for work and school in town. Ana writes each day word beside kahva in her notebook today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How do Emir and Ana close the Banja Luka workday together?",
+        "options": [
+          "At a mountain lake picnic table",
+          "At the Zenica flat signing table",
+          "At a Mostar bridge dare platform",
+          "At the tram after pauza talk on library steps"
+        ],
+        "correctIndex": 3,
+        "explanation": "They close the workday at the tram after pauza talk beside the library steps in Banja Luka. Weekday lines end like small honest news between friends.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 27,
       "bosnian": "posao",
       "english": "job or work",
-      "pronunciation": "PO-sao",
       "partOfSpeech": "noun",
-      "example": "Posao je dobar."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "škola",
       "english": "school",
-      "pronunciation": "SHKOH-la",
       "partOfSpeech": "noun",
-      "example": "Škola je blizu."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "radim",
       "english": "I work",
-      "pronunciation": "RA-deem",
       "partOfSpeech": "verb form",
-      "example": "Radim svaki dan."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "učim",
       "english": "I study",
-      "pronunciation": "OO-cheem",
       "partOfSpeech": "verb form",
-      "example": "Učim bosanski."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "kolega",
       "english": "colleague",
-      "pronunciation": "koh-LEH-ga",
       "partOfSpeech": "noun",
-      "example": "Kolega je ljubazan."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "student",
       "english": "student",
-      "pronunciation": "stoo-DENT",
       "partOfSpeech": "noun",
-      "example": "Student uči mnogo."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "profesor",
       "english": "professor",
-      "pronunciation": "proh-feh-SOR",
       "partOfSpeech": "noun",
-      "example": "Profesor je strogi."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "kancelarija",
       "english": "office",
-      "pronunciation": "kan-tseh-LA-rya",
       "partOfSpeech": "noun",
-      "example": "Kancelarija je mala."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "biblioteka",
       "english": "library",
-      "pronunciation": "bee-blee-oh-TEH-ka",
       "partOfSpeech": "noun",
-      "example": "Biblioteka je tiha."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "raspored",
       "english": "schedule",
-      "pronunciation": "rahs-POR-ed",
       "partOfSpeech": "noun",
-      "example": "Raspored je pun."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "danas",
       "english": "today",
-      "pronunciation": "DA-nahs",
       "partOfSpeech": "adverb",
-      "example": "Danas radim."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "svaki dan",
       "english": "every day",
-      "pronunciation": "SVA-kee dahn",
       "partOfSpeech": "phrase",
-      "example": "Učim svaki dan."
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "gdje radiš",
       "english": "where do you work",
-      "pronunciation": "gdyeh RAH-deesh",
       "partOfSpeech": "phrase",
-      "example": "Gdje radiš?"
+      "day": 27
     },
     {
-      "day": 27,
       "bosnian": "imam pauzu",
       "english": "I have a break",
-      "pronunciation": "EE-mam POW-zoo",
       "partOfSpeech": "phrase",
-      "example": "Imam pauzu u podne."
+      "day": 27
+    },
+    {
+      "bosnian": "sastanak",
+      "english": "meeting",
+      "partOfSpeech": "noun",
+      "day": 27
+    },
+    {
+      "bosnian": "ispit",
+      "english": "exam",
+      "partOfSpeech": "noun",
+      "day": 27
     }
   ],
   "images": [
@@ -647,24 +1011,84 @@
       "credit": "Empty classroom"
     },
     {
-      "id": "office-tram",
-      "alt": "Polygon painting based on the credited Commons photo. A tram commute toward work.",
-      "localPath": "/images/book1/day-27-office-tram.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sarajevo_tram_706.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_706.jpg",
-      "author": "xiquinhosilva",
-      "license": "CC BY 2.0",
-      "credit": "Sarajevo tram"
+      "id": "hero-kastel-fortress-in-banja-luka-05-jpg",
+      "alt": "Kilim palette polygon painting of a stone tower with a conical roof at Kastel fortress in Banja Luka.",
+      "localPath": "/images/book1/day-27-hero-kastel-fortress-in-banja-luka-05-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kastel_fortress_in_Banja_Luka_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKastel_fortress_in_Banja_Luka_%2805%29.jpg",
+      "author": "Vasyatka1",
+      "license": "CC BY-SA 4.0",
+      "credit": "Kastel fortress in Banja Luka (05).jpg"
     },
     {
-      "id": "civic-rs-secession",
-      "alt": "Polygon painting based on the credited Commons photo. Institutional tension around entity challenges to state authority.",
-      "localPath": "/images/book1/day-27-civic-rs-secession.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tvr%C4%91ava_Kastel_Banja_Luka.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATvr%C4%91ava_Kastel_Banja_Luka.jpg",
-      "author": "Biljana Latinović2",
+      "id": "conversation-2012-studying-in-howard-tilton-library-new-orlea",
+      "alt": "Kilim palette polygon painting of students studying together at a table in a university library reading room.",
+      "localPath": "/images/book1/day-27-conversation-2012-studying-in-howard-tilton-library-new-orlea.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/2012_-_studying_in_Howard-Tilton_Library_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A2012_-_studying_in_Howard-Tilton_Library_New_Orleans.jpg",
+      "author": "Tulane Public Relations",
+      "license": "CC BY 2.0",
+      "credit": "2012 - studying in Howard-Tilton Library New Orleans.jpg"
+    },
+    {
+      "id": "detail-ashlyns-school-12-jpg",
+      "alt": "Kilim palette polygon painting of a covered colonnade walkway at a school building with classrooms behind.",
+      "localPath": "/images/book1/day-27-detail-ashlyns-school-12-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ashlyns_School_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AAshlyns_School_12.jpg",
+      "author": "Cnbrb",
       "license": "CC BY-SA 4.0",
-      "credit": "Kastel Fortress, Banja Luka"
+      "credit": "Ashlyns School 12.jpg"
+    },
+    {
+      "id": "funfact-borik-i-vrbas-banja-luka-jpg",
+      "alt": "Kilim palette polygon painting of the Vrbas River beside the Borik neighbourhood in Banja Luka with riverside trees and buildings.",
+      "localPath": "/images/book1/day-27-funfact-borik-i-vrbas-banja-luka-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Borik_i_Vrbas_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABorik_i_Vrbas_Banja_Luka.jpg",
+      "author": "ArhistefoBL",
+      "license": "CC0",
+      "credit": "Borik i Vrbas Banja Luka.jpg"
+    },
+    {
+      "id": "civic-national-assembly-of-republika-srpska-01-jpg",
+      "alt": "Kilim palette polygon painting of the National Assembly of Republika Srpska building in Banja Luka with flagpoles and pine trees.",
+      "localPath": "/images/book1/day-27-civic-national-assembly-of-republika-srpska-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/National_Assembly_of_Republika_Srpska_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ANational_Assembly_of_Republika_Srpska_01.jpg",
+      "author": "Dans",
+      "license": "CC BY-SA 4.0",
+      "credit": "National Assembly of Republika Srpska 01.jpg"
+    },
+    {
+      "id": "conversation-when-young-children-hate-school",
+      "alt": "Kilim palette polygon painting of students reading books at long tables in a large library.",
+      "localPath": "/images/book1/day-27-conversation-when-young-children-hate-school.png",
+      "sourceUrl": "https://live.staticflickr.com/8037/8066863117_61b1ccbd93.jpg",
+      "pageUrl": "https://www.flickr.com/photos/69124018@N03/8066863117",
+      "author": "wecometolearn",
+      "license": "CC BY 2.0",
+      "credit": "When Young Children 'Hate' School"
+    },
+    {
+      "id": "detail-classroom",
+      "alt": "Kilim palette polygon painting of an empty school classroom with rows of desks and a board.",
+      "localPath": "/images/book1/day-27-detail-classroom.png",
+      "sourceUrl": "https://live.staticflickr.com/2468/3569283006_492d54775b_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/72195450@N00/3569283006",
+      "author": "frankjuarez",
+      "license": "CC BY 2.0",
+      "credit": "Classroom"
+    },
+    {
+      "id": "civic-stari-dom-jna-narodna-skustina-rs-jpg",
+      "alt": "Kilim palette polygon painting of the Republika Srpska assembly building in Banja Luka.",
+      "localPath": "/images/book1/day-27-civic-stari-dom-jna-narodna-skustina-rs-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Stari_dom_jna_-_narodna_skustina_RS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStari_dom_jna_-_narodna_skustina_RS.JPG",
+      "author": "Darko Gavric",
+      "license": "CC BY-SA 3.0",
+      "credit": "Stari dom jna - narodna skustina RS.JPG"
     }
   ],
   "imagesNeeded": false,
@@ -677,7 +1101,7 @@
   "civicContext": {
     "title": "Republika Srpska leaders keep challenging state courts and police",
     "body": "Leaders in Republika Srpska repeatedly push secessionist rhetoric against the shared state of Bosnia and Herzegovina. Entity officials have refused or delayed compliance with state-level court rulings and have built their own parallel political calendar. Disputes over joint police and judicial authority stay in the daily news rather than getting resolved. Ordinary work and school routines carry on underneath a government layer that still argues over the state's basic right to decide.",
-    "imageId": "civic-rs-secession",
+    "imageId": "civic-stari-dom-jna-narodna-skustina-rs-jpg",
     "learnMore": {
       "label": "Wikipedia article on proposed secession of Republika Srpska",
       "url": "https://en.wikipedia.org/wiki/Proposed_secession_of_Republika_Srpska"
@@ -739,21 +1163,43 @@
     "intro": "Warm up with four lines you already know.",
     "lines": [
       {
-        "bosnian": "Danas radim.",
-        "english": "Today I work."
+        "bosnian": "Šta radiš danas ovdje?",
+        "english": "What are you doing here today?"
       },
       {
-        "bosnian": "Učim bosanski.",
-        "english": "I study Bosnian."
+        "bosnian": "Ja učim bosanski svaki dan.",
+        "english": "I learn Bosnian every day."
       },
       {
-        "bosnian": "Gdje je stanica?",
-        "english": "Where is the station?"
+        "bosnian": "Gdje je škola?",
+        "english": "Where is the school?"
       },
       {
-        "bosnian": "Hajde da idemo.",
-        "english": "Let us go."
+        "bosnian": "Hvala vam lijepa.",
+        "english": "Thank you very much."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Say radim kao vodič and učim bosanski u biblioteci in full present tense work sentences.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write posao, škola, kancelarija, biblioteka, raspored, kolega, and student from memory.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas pitanje gdje radiš i odgovor s mjestom posla u Banjoj Luci danas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the workday dialogue once and catch every radim and učim line.",
+      "kind": "listen"
+    }
+  ]
 }

@@ -1,0 +1,214 @@
+{
+  "chapter": 2,
+  "kind": "grammar",
+  "title": "Nominativ i akuzativ",
+  "titleEn": "Subject and the thing you want",
+  "theme": "Želim kahvu shows who does the wanting versus the thing you want.",
+  "status": "outlined",
+  "reviewedAt": "2026-10-12T12:00:00Z",
+  "reviewerNotes": "LOCAL QWEN 14B TEST. Do not publish. Side draft from Ollama qwen2.5:14b on the laptop. Teaching prose is thin, one rewrite pass inverted a fact, and look glosses do not teach. Official chapter remains content/grammar/chapter-02/chapter.json.",
+  "estimatedMinutes": 45,
+  "whyHere": {
+    "heading": "Why you are here",
+    "body": "Why here do we talk of kahva and kahvu? Because in Bosnian you change coffee from kahva to kahvu to show it is the thing you want. We need that change so Ana can say what she wants clearly. English keeps coffee still in both jobs. Bosnian dresses the word again."
+  },
+  "englishLies": {
+    "heading": "Why English lies",
+    "body": "English lies when it says I want coffee with the same letters as this is coffee. In Bosnian you must change coffee from kahva to kahvu to show it is what you want. The list form names the drink. The moved ending marks the want-it job."
+  },
+  "knownLine": {
+    "heading": "A line you already say",
+    "body": "Ana's Book 1 line Želim kahvu means I want coffee. Kahva is the list form. Kahvu shows the coffee is what Ana wants. This change marks the she-word as the thing she wants, not a new pile.",
+    "speaker": "Ana",
+    "bosnian": "Želim kahvu.",
+    "english": "I want coffee."
+  },
+  "pattern": {
+    "heading": "The pattern",
+    "body": "She-pile words change a to u. Kahva becomes kahvu and kuća becomes kuću. He-pile things often stay the same, so most stays most. Leftover words usually stay as they are, so pivo stays pivo. The person who wants something stays named, as in Ana želi kahvu.",
+    "table": {
+      "headers": ["Pile", "Name-it", "Want-it"],
+      "rows": [
+        ["she (ona)", "kahva, kuća", "kahvu, kuću"],
+        ["he thing (on)", "most", "most"],
+        ["leftover (ono)", "pivo", "pivo"]
+      ]
+    }
+  },
+  "howYouGuess": {
+    "heading": "The pests",
+    "body": "Avoid saying Želim kahva because it is wrong. When you see him, Emir often becomes Emira. Bridges do not change. Most stays most."
+  },
+  "trick": {
+    "heading": "The bit that tricks you",
+    "body": "Remember, kahvu did not switch piles. Do not try to force most to change like kahva does. Keep the she-word in the she pile even when the ending moved.",
+    "table": {
+      "headers": ["English job", "Form", "What changed"],
+      "rows": [
+        ["That is coffee.", "kahva", "name-it, list form"],
+        ["I want coffee.", "kahvu", "want-it, still she"],
+        ["I want a bridge.", "most", "want-it, he thing stays"],
+        ["I see Emir.", "Emira", "want-it, he person takes a"]
+      ]
+    }
+  },
+  "nerd": {
+    "heading": "Why it's like this",
+    "body": "In Old English, a thousand years ago, they had job marks like I and me. Coffee lost these marks in later English. Bosnian kept them. Schools teach this as the family case. Tomorrow you learn of and none on the same coffee."
+  },
+  "vocabulary": [
+    {"bosnian": "kahva", "english": "coffee", "pronunciation": "KAH-hvah", "partOfSpeech": "noun", "example": "Želim kahvu."},
+    {"bosnian": "kuća", "english": "house", "pronunciation": "KOO-cha", "partOfSpeech": "noun", "example": "Želim kuću."},
+    {"bosnian": "most", "english": "bridge", "pronunciation": "most", "partOfSpeech": "noun", "example": "Želim most."},
+    {"bosnian": "pivo", "english": "beer", "pronunciation": "PEE-vo", "partOfSpeech": "noun", "example": "Želim pivo."},
+    {"bosnian": "Emir", "english": "Emir", "pronunciation": "EH-meer", "partOfSpeech": "noun", "example": "Vidim Emira."},
+    {"bosnian": "Ana", "english": "Ana", "pronunciation": "AH-nah", "partOfSpeech": "noun", "example": "Ana želi kahvu."}
+  ],
+  "speakTargets": [0, 1, 2],
+  "look": {
+    "heading": "Look at these",
+    "items": [
+      {"speaker": "Ana", "bosnian": "To je kahva.", "english": "This is coffee."},
+      {"speaker": "Emir", "bosnian": "Želim kahvu.", "english": "I want coffee."},
+      {"speaker": "Amira", "bosnian": "To je most.", "english": "This is a bridge."},
+      {"speaker": "Ana", "bosnian": "Želim most.", "english": "I want a bridge."},
+      {"speaker": "Emir", "bosnian": "To je kuća.", "english": "This is a house."},
+      {"speaker": "Amira", "bosnian": "Želim kuću.", "english": "I want a house."},
+      {"speaker": "Ana", "bosnian": "To je pivo.", "english": "This is beer."},
+      {"speaker": "Emir", "bosnian": "Želim pivo.", "english": "I want beer."},
+      {"speaker": "Amira", "bosnian": "To je Emir.", "english": "This is Emir."},
+      {"speaker": "Ana", "bosnian": "Vidim Emira.", "english": "I see Emir."},
+      {"speaker": "Emir", "bosnian": "Ana želi kahvu.", "english": "Ana wants coffee."},
+      {"speaker": "Amira", "bosnian": "Emir želi pivo.", "english": "Emir wants beer."}
+    ]
+  },
+  "try": {
+    "heading": "Try these",
+    "items": [
+      {
+        "id": "t1",
+        "prompt": "How do you say This is coffee in Bosnian?",
+        "options": ["Želim kahvu.", "To je kahva.", "Vidim kahvu."],
+        "correctIndex": 1,
+        "explanation": "To je introduces the name-it form when stating what something is."
+      },
+      {
+        "id": "t2",
+        "prompt": "How would you express I want a house in Bosnian?",
+        "options": ["To je kuća.", "Želim kuću.", "Vidim kuću."],
+        "correctIndex": 1,
+        "explanation": "Želim takes the want-it form kuću on the same she-word."
+      },
+      {
+        "id": "t3",
+        "prompt": "How do you say I see Emir in Bosnian?",
+        "options": ["To je Emir.", "Želim Emira.", "Vidim Emira."],
+        "correctIndex": 2,
+        "explanation": "Vidim takes Emira. He-pile people often take a in the want-it job."
+      },
+      {
+        "id": "t4",
+        "prompt": "How would you say Emir wants beer in Bosnian?",
+        "options": ["To je pivo.", "Emir želi pivo.", "Emir vidit pivo."],
+        "correctIndex": 1,
+        "explanation": "Pivo often stays still in the want-it job. (Qwen also invented the fake form vidit.)"
+      }
+    ]
+  },
+  "quiz": {
+    "title": "Quick check",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Želim kahvu uses which form of coffee?",
+        "options": ["Name-it list form", "Want-it form on the same she-word", "A new he-pile word", "A leftover form"],
+        "correctIndex": 1,
+        "explanation": "Kahva became kahvu because Ana wants it."
+      },
+      {
+        "id": "q2",
+        "question": "Which line is the pest?",
+        "options": ["Želim kahvu.", "Želim kahva.", "Želim most.", "Želim pivo."],
+        "correctIndex": 1,
+        "explanation": "Wanting needs kahvu. Kahva is the list form for naming it."
+      },
+      {
+        "id": "q3",
+        "question": "Vidim Emira. Why not Emir?",
+        "options": ["He-pile people often take a in the want-it job", "Emir switched to the she pile", "Seeing someone always needs u", "Emira is a different man"],
+        "correctIndex": 0,
+        "explanation": "A bridge stays most. Emir often becomes Emira."
+      },
+      {
+        "id": "q4",
+        "question": "Kahvu still belongs to which pile?",
+        "options": ["he (on)", "she (ona)", "leftover (ono)", "none"],
+        "correctIndex": 1,
+        "explanation": "The u is a job mark. The pile stayed she."
+      },
+      {
+        "id": "q5",
+        "question": "Why does most often look the same when you want it?",
+        "options": ["Because bridges are leftover", "Because he-pile things often keep the list form in this job", "Because Bosnian never marks bridges", "Because most is she"],
+        "correctIndex": 1,
+        "explanation": "She-words move. Many he things stay still."
+      },
+      {
+        "id": "q6",
+        "question": "What comes next after name-it and want-it?",
+        "options": ["A full seven-job chart tomorrow", "Adjective matching only", "The of and none job on the same coffee", "Past tense only"],
+        "correctIndex": 2,
+        "explanation": "Chapter 3 is genitive. Nema kahve is the preview."
+      }
+    ]
+  },
+  "next": {
+    "body": "You now know why Želim kahvu is not Želim kahva, and why most and pivo often look unchanged in that same job. Chapter 3 is the of and none job on the same coffee.",
+    "chapter": 3
+  },
+  "imageSlots": {
+    "hero": "kahva",
+    "afterPattern": "kuca",
+    "afterNerd": "pivo"
+  },
+  "images": [
+    {
+      "id": "kahva",
+      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
+      "localPath": "/images/book1/day-03-coffee-set.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+      "author": "İhsan Işık",
+      "license": "CC BY 3.0",
+      "credit": "Bosnian coffee set, Baščaršija",
+      "grammarCaption": "Ana wants the coffee as kahvu."
+    },
+    {
+      "id": "kuca",
+      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
+      "localPath": "/images/book1/day-07-pocitelj.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "credit": "Počitelj panorama",
+      "grammarCaption": "Kuća becomes kuću in the want-it job."
+    },
+    {
+      "id": "pivo",
+      "alt": "Polygon painting of a Sarajevsko bottle and glass",
+      "localPath": "/images/grammar/ch-02-pivo.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sarajevsko.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sarajevsko.jpg",
+      "author": "Fanny Schertzer",
+      "license": "CC BY-SA 3.0",
+      "credit": "Sarajevsko bottle and glass",
+      "grammarCaption": "Pivo often stays pivo when you want the beer."
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [
+    "Qwen local test reused Chapter 2 photos. Do not publish this JSON."
+  ]
+}

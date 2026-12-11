@@ -6,263 +6,352 @@
   "theme": "Bus tickets and coast dreams",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir buy bus tickets and dream of Jablanica lake views and Neum on the coast.",
   "learningGoals": {
     "vocabulary": [
-      "Buy a bus ticket with karta, stanica, and price phrases.",
-      "Name seat, window, driver, departure, and arrival words.",
-      "Talk about a coast trip toward Neum."
+      "Name autobus, karta, stanica, vozač, sjedalo, and prozor as the six words that carry every station conversation",
+      "Choose between jednosmjerna karta and povratna karta at the counter without hesitating over the ticket type",
+      "Use dolazak and odlazak to read the station board and to ask when the coach leaves the station"
     ],
     "grammar": [
-      "Use Treba mi and trebaš to say what you need.",
-      "Ask Koliko košta karta? Then choose jednosmjerna or povratna.",
-      "Read odlazak and dolazak on a station board."
+      "Say what you need with treba mi plus the nominative noun, as in treba mi karta for a ticket at the counter",
+      "Ask a companion with trebaš li kartu and hear the accusative ending on karta in a polite station question",
+      "Build a price question with koliko košta karta and a destination phrase with za Neum or za Jablanica today"
     ],
     "culture": [
-      "Start from the Sarajevo bus station toward lake and coast.",
-      "Picture Jablaničko Lake on the southbound road.",
-      "Notice how road corridors and entity borders affect travel."
+      "See the Sarajevo bus station as the doorway between mountain streets and the lake road toward the coast",
+      "Understand why a return ticket matters when the dream destination sits far south beyond Jablanica lake",
+      "Meet the window seat as the place where Ana watches mountains, water, and villages roll past the coach"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "autobus",
-      "english": "bus",
+      "english": "bus / coach",
       "pronunciation": "OW-toh-boos",
       "partOfSpeech": "noun",
-      "example": "Autobus ide do Neuma."
+      "example": "Autobus je velik i ide do Jablanice danas."
     },
     {
       "bosnian": "karta",
       "english": "ticket",
-      "pronunciation": "KAR-ta",
+      "pronunciation": "KAR-tah",
       "partOfSpeech": "noun",
-      "example": "Treba mi karta."
+      "example": "Treba mi jedna karta za Neum, molim vas, danas."
     },
     {
       "bosnian": "stanica",
       "english": "station",
-      "pronunciation": "STA-nee-tsa",
+      "pronunciation": "STAH-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Stanica je blizu."
+      "example": "Ova stanica je velika i ima karte za Neum danas."
     },
     {
       "bosnian": "vozač",
       "english": "driver",
-      "pronunciation": "VO-zach",
+      "pronunciation": "VOH-zach",
       "partOfSpeech": "noun",
-      "example": "Vozač čeka putnike."
+      "example": "Vozač kaže dobar dan ljudima na stanici danas."
     },
     {
       "bosnian": "sjedalo",
       "english": "seat",
-      "pronunciation": "SYEH-da-lo",
+      "pronunciation": "SYEH-dah-loh",
       "partOfSpeech": "noun",
-      "example": "Imam sjedalo uz prozor."
+      "example": "Imam sjedalo uz prozor u autobusu danas ujutro."
     },
     {
       "bosnian": "prozor",
       "english": "window",
-      "pronunciation": "PRO-zor",
+      "pronunciation": "PROH-zor",
       "partOfSpeech": "noun",
-      "example": "Sjedalo uz prozor je lijepo."
+      "example": "Prozor je velik i pogled je lijep iz autobusa danas."
     },
     {
       "bosnian": "dolazak",
       "english": "arrival",
-      "pronunciation": "DO-la-zak",
+      "pronunciation": "DOH-lah-zahk",
       "partOfSpeech": "noun",
-      "example": "Dolazak je u pet sati."
+      "example": "Dolazak autobusa je poslije podne i stanica je puna ljudi danas."
     },
     {
       "bosnian": "odlazak",
       "english": "departure",
-      "pronunciation": "OD-la-zak",
+      "pronunciation": "OD-lah-zahk",
       "partOfSpeech": "noun",
-      "example": "Odlazak je uskoro."
+      "example": "Odlazak je uskoro i Ana ima kartu u ruci danas."
     },
     {
       "bosnian": "treba mi",
       "english": "I need",
-      "pronunciation": "TREH-ba mee",
-      "partOfSpeech": "phrase",
-      "example": "Treba mi karta za Neum."
+      "pronunciation": "TREH-bah mee",
+      "partOfSpeech": "verb phrase",
+      "example": "Treba mi karta i mapa za put do Neuma danas."
     },
     {
       "bosnian": "trebaš",
       "english": "you need",
       "pronunciation": "TREH-bash",
       "partOfSpeech": "verb form",
-      "example": "Trebaš kartu, molim."
+      "example": "Trebaš li kartu za autobus danas ujutro, molim?"
     },
     {
       "bosnian": "koliko košta",
       "english": "how much does it cost",
-      "pronunciation": "KO-lee-ko KOSH-ta",
+      "pronunciation": "KOH-lee-koh KOSH-tah",
       "partOfSpeech": "phrase",
-      "example": "Koliko košta karta?"
+      "example": "Koliko košta povratna karta za Neum, molim vas?"
     },
     {
       "bosnian": "jednosmjerna",
-      "english": "one-way",
-      "pronunciation": "YED-no-smyeh-rna",
+      "english": "one-way (f.)",
+      "pronunciation": "yeh-dnoh-SMYER-nah",
       "partOfSpeech": "adjective",
-      "example": "Jednosmjerna karta, molim."
+      "example": "Jednosmjerna karta je za jedan put, molim vas, danas."
     },
     {
       "bosnian": "povratna",
-      "english": "return",
-      "pronunciation": "POV-rat-na",
+      "english": "return (f.)",
+      "pronunciation": "POH-vraht-nah",
       "partOfSpeech": "adjective",
-      "example": "Povratna karta, molim."
+      "example": "Povratna karta je za dva puta u sedmici danas."
     },
     {
       "bosnian": "more",
       "english": "sea",
-      "pronunciation": "MO-reh",
+      "pronunciation": "MOH-reh",
       "partOfSpeech": "noun",
-      "example": "Želim more u Neumu."
+      "example": "More je blizu Neuma i voda je hladna danas."
+    },
+    {
+      "bosnian": "put",
+      "english": "road / trip",
+      "pronunciation": "poot",
+      "partOfSpeech": "noun",
+      "example": "Put do mora ide preko planina i sela danas."
+    },
+    {
+      "bosnian": "polako",
+      "english": "slowly",
+      "pronunciation": "POH-lah-koh",
+      "partOfSpeech": "adverb",
+      "example": "Idemo polako do stanice s kartom u ruci danas."
     }
   ],
   "grammar": [
     {
       "title": "Treba mi and trebaš",
-      "explanation": "Treba mi means I need, and the thing you need comes right after it. Trebaš means you need, for one person you know well. Keep the phrase together and stay in the present tense.",
+      "explanation": "Learn this as the station need chunk, and say the whole phrase before you worry about any verb table at all. Treba mi karta means I need a ticket, and the noun karta stays in its plain nominative form after those two words. Treba nam karta carries the same chunk into our voice when friends or family travel together today.\n\nTrebaš li kartu asks you need a ticket in the polite question voice toward a companion at the counter. Notice the small ending change from karta to kartu, because trebaš li takes a direct object in this question. Emir uses treba mi for himself, treba nam for the group, and trebaš li when he asks Ana about her own ticket.\n\nAna practises the three forms beside the departure board until the switch feels automatic in her mouth at the station. She says treba mi povratna karta for Neum, then asks Emir trebaš li kartu za Jablanica with a smile. That tiny pair of endings carries her through ticket counters on every later trip in the book. Say the pair treba mi karta and trebaš li kartu together ten times, and the ending switch will feel natural at the counter.",
+      "explanationBs": "Naučite ovo kao frazu potrebe na stanici i recite cijelu frazu prije bilo kakve tabele glagola danas. Fraza treba mi karta znači trebam kartu i imenica karta ostaje u nominativu poslije te dvije riječi. Fraza treba nam karta nosi istu frazu u glas grupe kad prijatelji putuju zajedno danas.\n\nPitanje trebaš li kartu pita treba li ti karta u pristojnom glasu prema saputniku na šalteru stanice. Primijetite malu promjenu završetka od karta u kartu jer pitanje trebaš li uzima direktan objekat. Emir koristi frazu treba mi za sebe i frazu treba nam za grupu i pitanje trebaš li za Anu danas.\n\nAna vježba tri oblika pored table odlazaka dok Ana ne kaže oba oblika bez greške na stanici. Ona kaže treba mi povratna karta za Neum i pita Emira trebaš li kartu za Jablanicu s osmijehom. Taj mali par završetaka prati Anu na svakom sljedećem putovanju u knjizi danas.",
       "examples": [
         {
-          "bosnian": "Treba mi karta.",
-          "english": "I need a ticket."
+          "bosnian": "Treba mi jedna karta za Neum, molim vas, danas.",
+          "english": "I need one ticket to Neum, please, today."
         },
         {
-          "bosnian": "Treba mi autobus.",
-          "english": "I need a bus."
+          "bosnian": "Treba nam povratna karta za put do mora danas.",
+          "english": "We need a return ticket for the trip to the sea today."
         },
         {
-          "bosnian": "Trebaš kartu, molim.",
-          "english": "You need a ticket, please."
+          "bosnian": "Trebaš li kartu za autobus danas ujutro, molim?",
+          "english": "Do you need a ticket for the bus this morning, please?"
+        },
+        {
+          "bosnian": "Treba mi karta i mapa za put do Neuma danas.",
+          "english": "I need a ticket and a map for the trip to Neum today."
+        },
+        {
+          "bosnian": "Trebaš li sjedalo uz prozor u autobusu danas?",
+          "english": "Do you need a window seat in the bus today?"
         }
       ]
     },
     {
       "title": "Ticket questions at the counter",
-      "explanation": "Ask Koliko košta karta? To find the price. Add jednosmjerna or povratna before karta to choose one-way or return. Finish with molim when you speak to the clerk.",
+      "explanation": "Treat this as a complete counter script that you can run from greeting to ticket in under a minute. Dobar dan opens the exchange, and jedna karta za Neum, molim states the destination in one clean phrase. Koliko košta karta asks the price, and the clerk answers with the number before any payment moves hands. A queue behind you listens to every word, so calm pronunciation earns patience from strangers as well as clerks.\n\nJednosmjerna says one way, and povratna says return, so the clerk asks which shape your journey needs today. Ana chooses povratna karta because the coast dream includes a safe ride home to Sarajevo afterwards. A destination phrase with za plus a town name carries the whole question without extra grammar at all.\n\nEmir stands beside Ana with the mapa folded in his pocket and listens for odlazak on the board above the counter. The ticket arrives with sjedalo uz prozor written into the plan, because Ana studies lakes better from a window seat. Practise the full script out loud until greeting, destination, price, and thanks flow as one polite chain. Ana repeats the destination phrase under her breath while the queue shuffles forward toward the warm counter light.",
+      "explanationBs": "Uzmite ovo kao potpunu skriptu šaltera koju možete izvesti od pozdrava do karte za manje od minute. Pozdrav dobar dan otvara razmjenu i fraza jedna karta za Neum, molim navodi odredište u jednoj čistoj frazi. Pitanje koliko košta karta pita cijenu i službenik odgovara brojem prije novca u rukama.\n\nRiječ jednosmjerna znači u jednom pravcu i riječ povratna znači povratak pa službenik pita kakav oblik putovanje treba danas. Ana bira povratnu kartu jer san o moru uključuje siguran povratak u Sarajevo poslije toga. Fraza za grad s prijedlogom za nosi cijelo pitanje bez dodatne gramatike uopšte.\n\nEmir stoji pored Ane s mapom u džepu i sluša riječ odlazak na tabli iznad šaltera danas. Karta dolazi sa sjedalom uz prozor u planu jer Ana gleda jezera pažljivo sa sjedala uz prozor danas. Vježbajte cijelu skriptu naglas dok pozdrav, odredište, cijena i hvala teku kao jedan pristojan lanac. Ana vježba frazu odredišta tiho dok red ide prema toplom svjetlu šaltera danas.",
       "examples": [
         {
-          "bosnian": "Koliko košta karta?",
-          "english": "How much does the ticket cost?"
+          "bosnian": "Koliko košta povratna karta za Neum, molim vas?",
+          "english": "How much does a return ticket to Neum cost, please?"
         },
         {
-          "bosnian": "Jednosmjerna karta, molim.",
-          "english": "A one-way ticket, please."
+          "bosnian": "Jedna karta za Neum, molim vas, danas ujutro.",
+          "english": "One ticket to Neum, please, this morning today."
         },
         {
-          "bosnian": "Povratna karta, molim.",
-          "english": "A return ticket, please."
+          "bosnian": "Treba mi povratna karta za put do mora danas.",
+          "english": "I need a return ticket for the trip to the sea today."
+        },
+        {
+          "bosnian": "Jednosmjerna karta je za jedan put, molim vas, danas.",
+          "english": "A one-way ticket is for one trip, please, today."
+        },
+        {
+          "bosnian": "Hvala vam lijepa. Imam kartu i sjedalo uz prozor danas.",
+          "english": "Thank you very much. I have a ticket and a window seat today."
         }
       ]
     },
     {
       "title": "Station timing phrases",
-      "explanation": "Use odlazak for departure and dolazak for arrival. Pair each word with a clock time you already know. These present-tense lines help you read a board without learning a new tense.",
+      "explanation": "Hold this as board reading practice, because station boards speak in dolazak and odlazak before they speak in hours. Odlazak je uskoro tells Ana that departure stands close, and the whole platform suddenly moves faster around her. Dolazak autobusa je poslije podne tells her when the returning coach should roll back into the station bay. Boards reward slow readers, because one missed odlazak can cost a whole evening at the coast with friends.\n\nKoliko je sati still works at the board, and ujutro, danas, and sutra carry the day without any numbers at all. Vozač kaže dobar dan ljudima na stanici, and his voice settles the crowd before the doors open wide. Ana checks odlazak first, then dolazak, because a return dream needs both times written in her notebook.\n\nSay odlazak je uskoro and dolazak je poslije podne out loud at the board until both phrases feel like station furniture. Polako belongs here too, because hurried travellers miss boards, doors, and friendly drivers every single morning. Tomorrow the same timing words will carry Ana through markets, cafés, and clinic waiting rooms without effort. Write both timing phrases in your notebook tonight, and tomorrow the station board will feel familiar instantly.",
+      "explanationBs": "Držite ovo kao vježbu čitanja table jer table stanice govore riječju dolazak i riječju odlazak prije časova. Fraza odlazak je uskoro govori Ani da je polazak blizu i cijeli peron se odjednom brže kreće oko nje. Fraza dolazak autobusa je poslije podne govori joj kad se autobus vraća u stanicu poslije podne.\n\nPitanje koliko je sati i dalje radi na tabli i riječi ujutro i danas i sutra nose dan bez brojeva. Vozač kaže dobar dan ljudima na stanici i njegov glas smiruje gužvu prije širokih vrata danas. Dobra tabla je prijatelj sporom čitaocu na stanici svako jutro. Ana prvo provjerava odlazak i zatim dolazak jer povratni san treba oba vremena u bilježnici.\n\nRecite odlazak je uskoro i dolazak je poslije podne naglas na tabli dok obje fraze ne postanu namještaj stanice. Riječ polako pripada i ovdje jer žurni putnici propuste table, vrata i ljubazne vozače svako jutro. Sutra iste riječi za vrijeme nose Anu kroz pijace, kafiće i čekaonice bez napora.",
       "examples": [
         {
-          "bosnian": "Odlazak je uskoro.",
-          "english": "Departure is soon."
+          "bosnian": "Odlazak je uskoro i Ana ima kartu u ruci danas.",
+          "english": "Departure is soon and Ana has her ticket in her hand today."
         },
         {
-          "bosnian": "Dolazak je u pet sati.",
-          "english": "Arrival is at five o'clock."
+          "bosnian": "Dolazak autobusa je poslije podne i stanica je puna ljudi danas.",
+          "english": "The bus arrival is after noon and the station is full of people today."
         },
         {
-          "bosnian": "Autobus ide do Neuma.",
-          "english": "The bus goes to Neum."
+          "bosnian": "Koliko je sati, molim vas, na ovoj tabli danas?",
+          "english": "What time is it, please, on this board today?"
+        },
+        {
+          "bosnian": "Vozač kaže dobar dan ljudima na stanici danas.",
+          "english": "The driver says good day to people at the station today."
+        },
+        {
+          "bosnian": "Idemo polako do stanice s kartom u ruci danas.",
+          "english": "Let us go slowly to the station with the ticket in hand today."
         }
       ]
     }
   ],
   "culture": {
     "title": "From the station toward lake and coast",
-    "body": "Sarajevo's main bus station sends coaches and minibuses toward the lakes and the coast. Ana buys a ticket while Emir shows her a postcard of Jablaničko Lake, the blue water you pass on the road south. What they really want is Neum, the short stretch of Adriatic coast that gives Bosnia and Herzegovina a seaside town. From a window seat, they picture the sea air waiting after the mountain tunnels. The departure board lists odlazak times while travelers wait nearby with coffee and bags. A few ticket phrases turn a daydream about the coast into an actual trip.",
+    "body": "The Sarajevo bus station is the loud doorway between the mountain city and the long road south toward water and sun. Coaches stand in numbered bays under departure boards while travellers carry bags, babies, bread parcels, and holiday hopes through the hall. Ana arrives there with a small notebook and a large coast dream, and the station instantly becomes her geography classroom. Vendors sell grilled corn and bottled water near the bays, and children wave at every coach that sighs to a stop. The timetable board hangs above the noise like a promise, and Ana reads it twice before she joins any queue.\n\nThe road from Sarajevo climbs away from the basin and then drops toward Jablanica lake through tunnels, bends, and village roofs. Bosnia and Herzegovina holds only one short stretch of Adriatic coast at Neum, so the sea feels close and precious from every inland town. Emir calls Neum the dream on the timetable, and Ana buys a return ticket because dreams still need a ride home. Tunnels punch brief darkness through the climb, and passengers count the echoes while the lake waits below the bends. Older travellers swap stories about the old road, and younger ones charge phones quietly beside the window glass.\n\nLearning ticket words here is therefore practical geography in spoken form rather than dry vocabulary for a silent test. Treba mi karta, koliko košta, and sjedalo uz prozor carry Ana from the counter to the window in one polite chain. By the time the coach pulls out past the lake, the whole lesson sits folded in her pocket beside the ticket. Emir folds the return ticket into Ana notebook, because a cared for ticket survives pockets, rain, and busy markets.",
+    "bodyBs": "Sarajevska autobuska stanica je bučna kapija između planinskog grada i dugog puta na jug prema vodi i suncu. Autobusi stoje ispred stanice dok putnici nose torbe, bebe i hljeb kroz halu. Ana stiže tamo s malom bilježnicom i velikim snom o moru i stanica odmah postaje njena učionica geografije. Djeca mašu svakom autobusu na stanici i ljudi nose vodu i hljeb u torbama danas.\n\nPut iz Sarajeva penje se iz kotline i zatim se spušta prema Jablaničkom jezeru kroz tunele, krivine i krovove sela. Bosna i Hercegovina ima samo kratak dio obale Jadrana kod Neuma pa more zvuči blizu i dragocjeno iz svakog grada u unutrašnjosti. Emir zove Neum snom na redu vožnje i Ana ima povratnu kartu jer snovi trebaju povratak kući danas. Tuneli prave kratku tamu na usponu i putnici broje krivine dok jezero čeka ispod planina danas.\n\nUčenje riječi za karte ovdje je zato praktična geografija u govornom obliku a ne suhi rječnik za tihi test u učionici. Fraze treba mi karta i koliko košta i sjedalo uz prozor nose Anu od šaltera do prozora u jednom pristojnom lancu. Kad autobus ide pored jezera cijela lekcija je u njenom džepu pored karte danas. Povratna karta je u Aninoj bilježnici i karta je sigurna u džepu na pijaci danas.",
     "imageId": "sarajevo-bus-station"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Ticket counter phrases",
-      "body": "Start with autobus, karta, and stanica so the station feels familiar before you even reach the doors. Add vozač, sjedalo, and prozor for concrete nouns you can point to on the ride. Practice Treba mi karta until it sounds automatic at a busy counter, then ask Koliko košta karta? And choose jednosmjerna or povratna before you pay. Ana stands at the Sarajevo counter with Emir, already picturing the lake stop near Jablanica. You don't need every case ending to buy a ticket, just these few working lines. Try each counter line a couple of times, then look at the board and name odlazak or dolazak in a full sentence.",
+      "body": "Say the ticket counter system out loud once at reading speed, and then say it again slowly like a person standing in a real queue. Treba mi karta opens the need, koliko košta karta asks the price, and jedna karta za Neum names the destination clearly. Vozač, sjedalo, and prozor complete the picture because a ticket only becomes a journey at the window seat. A ticket only becomes a journey when the window seat, the driver, and the departure board agree together in your plan. Repeat the counter chunk twice with a partner, and the price question will stop feeling like a test.\n\nNext, choose the ticket shape with jednosmjerna and povratna before any money leaves your hand at the counter. Jednosmjerna karta carries you one way, and povratna karta promises the ride home inside the same small paper rectangle. Ana chooses povratna for Neum because the coast dream sits far south and Sarajevo still holds her café room. Ana practises the choice phrase while she waits in the queue, because a ready answer earns smiles from the clerk. Emir listens for povratna in Ana voice, because return tickets protect the whole weekend dream from fading.\n\nFinish the system drill with destinations, because za plus a town name turns vocabulary into a real departure. Say za Neum, za Jablanicu, and za Sarajevo until the little word za feels like a station sign in your mouth. Emir drills the destinations beside the board, and Ana writes each town name into her notebook before the queue moves. Say the three destinations za Neum, za Jablanicu, and za Sarajevo in one breath at the board today.",
+      "bodyBs": "Izrecite sistem šaltera za karte naglas jednom brzinom čitanja i zatim ga izrecite polako kao čovjek u pravom redu. Fraza treba mi karta otvara potrebu i pitanje koliko košta karta pita cijenu na šalteru danas. Fraza jedna karta za Neum imenuje odredište jasno i riječi vozač i sjedalo i prozor dovršavaju sliku. Karta je putovanje tek sa sjedalom uz prozor i vozačem i tablom odlazaka danas.\n\nZatim izaberite oblik karte riječima jednosmjerna i povratna prije novca u vašoj ruci na šalteru. Karta jednosmjerna nosi vas u jednom pravcu i karta povratna obećava povratak kući u istom malom papiru. Ana bira povratnu kartu za Neum jer san o moru leži daleko na jugu i Sarajevo i dalje čuva njenu sobu. Ana vježba frazu izbora u redu i službenik se smiješi na šalteru danas.\n\nZavršite sistemsku vježbu odredištima jer fraza za grad pretvara rječnik u pravi polazak sa stanice. Recite za Neum i za Jablanicu i za Sarajevo dok mala riječ za ne postane znak stanice u ustima. Emir vježba odredišta pored table i Ana čita svako ime grada u bilježnici na stanici. Recite tri odredišta za Neum i za Jablanicu i za Sarajevo u jednom dahu na tabli danas.",
       "tips": [
-        "Keep Treba mi and the noun together as one phrase.",
-        "Add molim when you speak to the ticket clerk.",
-        "Choose jednosmjerna or povratna before you pay."
+        "Say treba mi karta as one chunk at the counter before you translate any single word inside it.",
+        "Choose jednosmjerna or povratna out loud first, because the ticket shape decides the whole journey home.",
+        "Name the destination with za plus the town, as in za Neum, before you ask about the price."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Board and dream of Neum",
-      "body": "Move from the counter to your seat once the ticket is in your hand. Say Imam sjedalo uz prozor when you claim a window seat for the lake view later. Reuse Molim and Hvala with the clerk, then tell a friend Trebaš kartu before the doors close. Ana wants Neum, Emir wants the lake view, and Mrvica stays home with Amira for the day. Stay in the present tense. You can buy and board today without touching past or future forms. Chain the pieces together out loud: need, price, ticket type, seat, thank you, and one calm boarding line. Run through the chain a few times until boarding feels easy.",
+      "body": "Memorize this board reading set as complete spoken moves, because each timing phrase does a small job on a busy platform. Odlazak je uskoro warns the queue that departure stands close, and dolazak autobusa je poslije podne promises the return slot. Koliko je sati still works beside the board, and ujutro, danas, and sutra carry the day without clock numbers. Platform announcements roll over the hall in calm Bosnian, and travellers lift their faces toward the speakers together.\n\nVozač kaže dobar dan ljudima na stanici, and his calm voice settles travellers before the wide doors open. Sjedalo uz prozor then turns the waiting into landscape study, with mountains, tunnels, and lake water rolling past glass. Ana looks through the window at first, because her eyes stay busy learning the road south instead of taking photographs. Ana opens her notebook beside the window seat plan, because written odlazak times survive excitement at departure.\n\nPractise the full board set with a partner at home or at the station this morning today. Read odlazak first and dolazak second, because return times decide how freely a traveller can dream at the coast. Ana reads both times into her notebook, and the station board stops feeling like a wall of warning signs. Emir reads the board aloud once for the group, and the shared reading turns waiting into a small team exercise. A calm queue moves faster than a pushing crowd, and polako at the board protects everyone morning plans today. Ana writes both board lines beside the ticket in her notebook, because ink remembers departures longer than excitement does.",
+      "bodyBs": "Naučite ovaj skup čitanja table kao potpune govorne poteze jer svaka fraza za vrijeme radi mali posao na peronu. Fraza odlazak je uskoro upozorava red da je polazak blizu i fraza dolazak autobusa je poslije podne obećava povratni termin. Pitanje koliko je sati i dalje radi pored table i riječi ujutro i danas i sutra nose dan bez brojeva sata. Objave na peronu idu mirnim bosanskim jezikom kroz halu i putnici gledaju prema zvučnicima danas.\n\nVozač kaže dobar dan ljudima na stanici i njegov miran glas smiruje putnike prije širokih vrata danas. Sjedalo uz prozor zatim pretvara čekanje u učenje krajolika s planinama, tunelima i vodom jezera pored stakla. Ana gleda kroz prozor i uči put na jug pažljivo umjesto fotografija. Ana otvara bilježnicu pored plana sjedala i čita vrijeme odlazaka pažljivo na tabli danas.\n\nVježbajte cijeli skup table s partnerom kod kuće ili na stanici danas ujutro. Čitajte odlazak prvo i dolazak drugo jer povratna vremena odlučuju koliko slobodno putnik sanja na moru. Ana upisuje oba vremena u bilježnicu i tabla stanice prestaje izgledati kao zid znakova upozorenja. Emir čita tablu naglas za grupu i zajedničko čitanje pretvara čekanje u vježbu na stanici.",
       "tips": [
-        "Reuse Hvala after you receive the ticket.",
-        "Practice sjedalo uz prozor before you sit.",
-        "Stay in present tense even when you talk about the coast dream."
+        "Read odlazak before dolazak at every board, because departure decides your next ten minutes today.",
+        "Keep koliko je sati ready beside the board even when the timetable shows no clock numbers.",
+        "Claim the window seat early in your plan, because sjedalo uz prozor teaches the road south."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana buys the coast ticket",
+      "body": "Ana arrives at the station early with Emir beside her and Amira waving from the café doorway behind them. The hall smells of diesel, fresh bread, and strong coffee while departure boards blink above the ticket counters. Mrvica is not invited today, and the suitcase stays home with the cat in dignified silence. A porter stacks suitcases beside the bays, and the diesel smell grows stronger as the morning coaches wake. Queue numbers move slowly, and Ana uses the waiting to rehearse koliko košta karta in a whisper.\n\nAna steps to the counter, smiles at the clerk, and says dobra dan with jedna povratna karta za Neum, molim vas in full. The clerk answers with the price question shape, and Emir adds treba nam mapa za jezero on the way south. Koliko košta povratna karta arrives clearly, the money moves calmly, and warm paper lands in Ana hand. Ana holds the warm ticket with both hands for one photograph, because the paper proves the dream to her eyes.\n\nBy the platform Ana already holds sjedalo uz prozor in her plans and Jablanica lake in her daydreams for the road. Emir points at odlazak je uskoro on the board, and the whole group relaxes into coffee near the bays. Tomorrow the coach will climb out of the basin, and Ana will watch the dream destination appear through glass. Emir folds the map into his jacket pocket, and Amira calls polako toward the glass doors with a laugh. The group walks toward the bays together, and the station slowly gives them back to the road south.",
+      "bodyBs": "Ana stiže na stanicu rano s Emirom pored sebe i Amirom koja maše s vrata kafića iza njih danas. Hala miriše na dizel, svježi hljeb i jaku kahvu dok table odlazaka svijetle iznad šaltera karata ujutro. Mrvica ne putuje danas i kofer ostaje kod kuće s mačkom. Nosaci nose torbe pored autobusa i miris dizela je jak na stanici danas ujutro.\n\nAna prilazi šalteru, smiješi se službeniku i kaže dobar dan s frazom jedna povratna karta za Neum, molim vas. Službenik odgovara pitanjem o cijeni i Emir dodaje frazu treba nam mapa za jezero na putu na jug. Pitanje koliko košta povratna karta dolazi jasno, novac ide mirno i karte stižu u Aninu ruku danas. Ana gleda kartu u rukama i smiješi se jer papir u ruci izgleda kao pravi san danas.\n\nNa peronu Ana već drži sjedalo uz prozor u planovima i Jablaničko jezero u snovima o putu na jug danas. Emir pokazuje na tablu odlazak je uskoro i cijela grupa se opušta uz kahvu pored autobusa na stanici. Sutra autobus ide iz kotline i Ana gleda odredište sna kroz staklo prozora autobusa. Emir ima mapu u džepu jakne i Amira zove polako prema vratima uz smijeh danas.",
+      "tips": [
+        "Arrive early enough to read odlazak twice, because calm travellers miss fewer boards and doors.",
+        "Say jedna povratna karta za Neum as one polite chunk before the clerk asks any question.",
+        "Write odlazak and dolazak in your notebook beside the ticket before the coach leaves the bay."
       ]
     }
   ],
   "conversation": {
     "title": "Karta za more",
-    "setting": "Ana, Emir, and Amira buy tickets at the Sarajevo bus station while a clerk works the window.",
+    "setting": "A busy morning inside the Sarajevo bus station, where departure boards glow above ticket counters and coaches idle in numbered bays outside the glass doors. Ana stands at the counter with Emir and Amira, the clerk waits with stamped tickets, travellers queue with bags and bread parcels, and Mrvica sends her absence like a small comic shadow over every plan.",
+    "imageId": "conversation-sarajevo-bus-402-line-15-2011-11-04-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Jedna karta za Neum, molim.",
-        "english": "One ticket to Neum, please."
+        "bosnian": "Dobar dan! Jedna povratna karta za Neum, molim vas, danas.",
+        "english": "Good day! One return ticket to Neum, please, today."
       },
       {
         "speaker": "Clerk",
-        "bosnian": "Jednosmjerna ili povratna?",
-        "english": "One-way or return?"
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Treba nam povratna karta.",
-        "english": "We need a return ticket."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Koliko košta karta?",
-        "english": "How much does the ticket cost?"
+        "bosnian": "Dobar dan, Ana! Povratna karta je dobra za put do mora.",
+        "english": "Good day, Ana! A return ticket is good for the trip to the sea."
       },
       {
         "speaker": "Ana",
-        "bosnian": "I Jablanica je na putu, zar ne?",
-        "english": "And Jablanica is on the way, right?"
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Da. Jezero je lijepo.",
-        "english": "Yes. The lake is beautiful."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Hvala. Idemo polako.",
-        "english": "Thank you. We are going slowly."
+        "bosnian": "Koliko košta povratna karta za Neum, molim vas, danas?",
+        "english": "How much does a return ticket to Neum cost, please, today?"
       },
       {
         "speaker": "Clerk",
-        "bosnian": "Molim. Stanica je tamo.",
-        "english": "You are welcome. The platform is over there."
+        "bosnian": "Karta je ovdje i sjedalo je uz prozor u autobusu.",
+        "english": "Your ticket is here and the seat is by the window in the bus."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Treba nam i mapa za jezero i planine na putu danas.",
+        "english": "We also need a map for the lake and mountains on the way today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Treba mi sjedalo uz prozor i pogled na jezero iz autobusa danas.",
+        "english": "I need a window seat and a view of the lake from the bus today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Jablanica je na putu i jezero je lijepo iz autobusa.",
+        "english": "Jablanica is on the way and the lake is beautiful from the bus."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Odlazak je uskoro i vozač čeka ljude kod autobusa sada.",
+        "english": "Departure is soon and the driver is waiting for people by the bus now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Imam kartu i sjedalo uz prozor danas.",
+        "english": "Thank you very much. I have a ticket and a window seat today."
+      },
+      {
+        "speaker": "Clerk",
+        "bosnian": "Molim vas, stanica je ovdje i autobus čeka ispred vrata.",
+        "english": "Please, the station is here and the bus waits in front of the doors."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Idemo polako do mora i pijemo kahvu na stanici prije puta.",
+        "english": "Let us go slowly to the sea and drink coffee at the station before the trip."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala! More je blizu Neuma i put je lijep danas.",
+        "english": "Thank you! The sea is near Neum and the road is beautiful today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Treba ti karta i mapa za put do mora danas.",
+        "english": "You need a ticket and a map for the trip to the sea today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ],
-    "imageId": "bus-station"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match travel words",
-      "prompt": "Match each Bosnian travel word with its English meaning.",
+      "title": "Match the travel words",
+      "prompt": "Match each Bosnian travel word to the English word you use at the station.",
       "items": [
+        {
+          "left": "autobus",
+          "right": "bus / coach"
+        },
         {
           "left": "karta",
           "right": "ticket"
@@ -272,40 +361,64 @@
           "right": "station"
         },
         {
+          "left": "vozač",
+          "right": "driver"
+        },
+        {
+          "left": "sjedalo",
+          "right": "seat"
+        },
+        {
+          "left": "prozor",
+          "right": "window"
+        },
+        {
           "left": "odlazak",
           "right": "departure"
         },
         {
           "left": "dolazak",
           "right": "arrival"
-        },
-        {
-          "left": "more",
-          "right": "sea"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false on the bus",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the ticket phrases",
+      "prompt": "Match each Bosnian ticket phrase to the English move it makes at the counter.",
       "items": [
         {
-          "statement": "Treba mi karta means I need a ticket.",
-          "answer": true
+          "left": "treba mi",
+          "right": "I need"
         },
         {
-          "statement": "Jednosmjerna means a return ticket.",
-          "answer": false
+          "left": "koliko košta",
+          "right": "how much does it cost"
         },
         {
-          "statement": "Neum is on the Adriatic coast.",
-          "answer": true
+          "left": "jednosmjerna karta",
+          "right": "one-way ticket"
         },
         {
-          "statement": "Odlazak means arrival.",
-          "answer": false
+          "left": "povratna karta",
+          "right": "return ticket"
+        },
+        {
+          "left": "za Neum",
+          "right": "to Neum, destination phrase"
+        },
+        {
+          "left": "uz prozor",
+          "right": "by the window"
+        },
+        {
+          "left": "odlazak je uskoro",
+          "right": "departure is soon"
+        },
+        {
+          "left": "sjedalo uz prozor",
+          "right": "window seat"
         }
       ]
     }
@@ -313,64 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian phrase for I need a ticket.",
-      "hint": "Begin with Treba mi.",
-      "answer": "Treba mi karta."
+      "prompt": "Write ticket in Bosnian for the word karta at the counter.",
+      "hint": "Starts with ka",
+      "answer": "karta"
     },
     {
       "id": "pr2",
-      "prompt": "Write the polite price question for a ticket.",
-      "hint": "Begin with Koliko.",
-      "answer": "Koliko košta karta?"
-    },
-    {
-      "id": "pr3",
-      "prompt": "Write the Bosnian for A return ticket, please.",
-      "hint": "Use povratna and molim.",
-      "answer": "Povratna karta, molim."
-    },
-    {
-      "id": "pr4",
-      "prompt": "Write the Bosnian for Departure is soon.",
-      "hint": "Use odlazak.",
-      "answer": "Odlazak je uskoro."
-    },
-    {
-      "id": "pr5",
-      "prompt": "Write the Bosnian for I have a window seat.",
-      "hint": "Use sjedalo and prozor.",
-      "answer": "Imam sjedalo uz prozor."
-    },
-    {
-      "id": "pr6",
-      "prompt": "Write the Bosnian word for bus.",
-      "hint": "It begins with auto.",
+      "prompt": "Write bus in Bosnian for the word autobus outside the station.",
+      "hint": "Starts with au",
       "answer": "autobus"
     },
     {
-      "id": "pr7",
-      "prompt": "Write the Bosnian word for station.",
-      "hint": "It begins with sta.",
+      "id": "pr3",
+      "prompt": "Write station in Bosnian for the word stanica with the boards.",
+      "hint": "Starts with st",
       "answer": "stanica"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write driver in Bosnian and keep the č hat letter.",
+      "hint": "Person at the wheel",
+      "answer": "vozač"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write seat in Bosnian for sjedalo uz prozor on the coach.",
+      "hint": "Starts with sj",
+      "answer": "sjedalo"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write window in Bosnian for prozor beside the seat.",
+      "hint": "Starts with pr",
+      "answer": "prozor"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write departure in Bosnian for odlazak on the station board.",
+      "hint": "Starts with od",
+      "answer": "odlazak"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write arrival in Bosnian for dolazak back at the station.",
+      "hint": "Starts with do",
+      "answer": "dolazak"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write sea in Bosnian for more near Neum on the coast.",
+      "hint": "Starts with mo",
+      "answer": "more"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write road in Bosnian for put do mora in the lesson.",
+      "hint": "Starts with pu",
+      "answer": "put"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write slowly in Bosnian for polako before the trip.",
+      "hint": "Starts with po",
+      "answer": "polako"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write I need in Bosnian as the chunk treba mi.",
+      "hint": "Two words",
+      "answer": "treba mi"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write how much does it cost in Bosnian for koliko košta.",
+      "hint": "Two words",
+      "answer": "koliko košta"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write one-way in Bosnian for jednosmjerna karta at the counter.",
+      "hint": "Long word with sj",
+      "answer": "jednosmjerna"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write return in Bosnian for povratna karta back to Sarajevo.",
+      "hint": "Starts with po",
+      "answer": "povratna"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the full need chunk I need a ticket in Bosnian.",
+      "hint": "Treba mi plus karta",
+      "answer": "Treba mi karta."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the full price question How much does the ticket cost in Bosnian.",
+      "hint": "Koliko košta plus karta",
+      "answer": "Koliko košta karta?"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write departure is soon in Bosnian for the station board.",
+      "hint": "Odlazak je plus uskoro",
+      "answer": "Odlazak je uskoro."
     }
   ],
   "funFacts": [
     {
       "title": "Neum is the short coast",
-      "body": "Neum is the Adriatic town that gives Bosnia and Herzegovina a coastline. The stretch is short compared with neighboring countries, but it still has beaches and good seafood. Most travelers reach it by road from inland cities. The coast dream in this lesson is a real destination, not just a postcard fantasy."
+      "body": "Neum gives Bosnia and Herzegovina its only window onto the Adriatic Sea, and that small coast carries an outsized place in the national imagination. Inland families count the summer drive toward Neum the way coastal towns count ferry times in easier countries. Beaches fill with mountain accents each July, and the sea air feels earned after hours of bends and tunnels. Ana buys her ticket with that whole summer inside it, because one short coastline can hold a very large dream. Border booths nearer the coast remind travellers that one short shoreline still needs stamps, patience, and summer planning. Grandparents who drove the old mountain road still measure Neum by tunnels counted on one tired hand each evening. Ana stores the beach name in her notebook beside odlazak, because a timetable can hold a whole season of hope.",
+      "bodyBs": "Neum daje Bosni i Hercegovini jedini prozor prema Jadranskom moru i taj mali dio obale nosi veliko mjesto u mašti zemlje. Porodice iz unutrašnjosti broje ljetnu vožnju prema Neumu s osmijehom svako ljeto. Plaže su pune planinskim naglascima svakog jula i morski zrak je svjež poslije krivina i tunela. Ana ima kartu s cijelim ljetom u srcu jer jedna kratka obala nosi velik san. Granica blizu obale je blizu i putnici nose strpljenje i planiranje ljeta svake godine. Djedovi i bake broje krivine na umornoj ruci svake večeri kod kuće danas. Ana ima ime plaže u bilježnici pored odlazaka i red vožnje nosi cijelu sezonu nade."
     },
     {
       "title": "Jablanica sits on the lake road",
-      "body": "Jablaničko Lake appears on many southbound routes from Sarajevo. The water sits in a mountain corridor and often becomes a rest stop in travelers' stories. Emir's postcard keeps the lake in view while Ana buys tickets. It's a reminder that the trip to the coast includes some inland beauty too.",
+      "body": "Jablanica lake stretches long and bright beside the road south from Sarajevo, and every passenger window becomes a postcard frame. Coaches slow near the shore while travellers press phones against glass and point at green slopes above the water. The lake marks the turning point where mountain air gives way to warmer southern light on the journey. Ana watches Jablanica pass from sjedalo uz prozor, and the ticket in her pocket suddenly feels like a map. Old stone houses above the lake keep boats and nets in cool shade through the hottest summer afternoons. Drivers slow for sheep crossings near the shore, and passengers forgive every delay for one lake view through glass. Ana writes Jablanica in large letters, because the town name feels like a bookmark between mountains and sea.",
+      "bodyBs": "Jablaničko jezero proteže se dugo i svijetlo pored puta na jug iz Sarajeva i svaki prozor autobusa postaje okvir razglednice. Autobusi voze polako pored obale i putnici gledaju zelene padine iznad vode. Jezero je mjesto gdje topli zrak dolazi na putu na jug danas. Ana gleda Jablanicu pored sebe sa sjedala uz prozor i karta u džepu odjednom izgleda kao mapa puta. Stare kamene kuće iznad jezera imaju mreže i barke u hladu toplih ljetnih dana. Vozači voze polako pored obale i putnici gledaju jezero kroz staklo autobusa danas. Ana piše Jablanicu velikim slovima jer ime grada izgleda kao znak planina i mora na putu danas.",
       "imageId": "jablanica-lake"
     },
     {
       "title": "Treba mi is a survival phrase",
-      "body": "Treba mi plus a noun is one of the fastest ways to name what you need at a counter. You don't need a full conjugation table to buy a ticket. Pair it with molim and you'll sound ready for any clerk. Simple present-tense phrases like this keep Book 1 practical."
+      "body": "Treba mi karta does more work in one station morning than a pocketful of memorised verb endings at a quiet desk. The chunk carries need, destination, and politeness together, and clerks answer it instantly in queues across the country. Ana hears treba mi at counters, clinics, shops, and markets, and each hearing makes the phrase feel more like home speech. A learner who owns treba mi owns the first sentence of almost every practical errand in Bosnian daily life. Clinics, bakeries, and phone shops all answer the same small chunk with the same patient nodding heads every day. Ana teaches the chunk to a new traveller at the counter, and teaching it aloud fixes the words in her own memory. A pocket phrasebook can wait inside a bag today, because treba mi already walks beside her through the station.",
+      "bodyBs": "Fraza treba mi karta radi više posla u jednom jutru na stanici od džepa punog naučenih završetaka glagola za stolom. Ta fraza nosi potrebu, odredište i pristojnost zajedno i službenici na nju odmah odgovaraju u redovima širom zemlje. Ana čuje frazu treba mi na šalterima i u prodavnicama svaki dan u gradu. Učenik s frazom treba mi ima prvu rečenicu za svaku obavezu u životu. Klinike, pekare i prodavnice telefona odgovaraju na istu frazu strpljivim klimanjem svaki dan u gradu. Ana uči frazu novom putniku na šalteru i riječi ostaju u njenoj memoriji danas. Knjiga s frazama čeka u torbi danas jer fraza treba mi hoda pored nje na stanici."
     },
     {
       "title": "Window seats teach prozor",
-      "body": "Sjedalo uz prozor turns furniture words into travel comfort. You already know a few short location phrases, and a window seat makes them stick. Ana picks hers for the view toward the lake and coast. Suddenly vocabulary practice comes with real scenery."
+      "body": "A window seat turns an ordinary coach ride into a moving geography lesson without any extra effort at all. Ana watches river bends, lake shores, tunnel mouths, and village roofs slide past the glass in one bright sequence. Children claim prozor seats first in lively families, and photographers guard them jealously on famous mountain roads. Sjedalo uz prozor therefore belongs in the first ticket lesson, because the view teaches as surely as the timetable. Tunnel mouths flash past the glass with echoes, and children count the dark gaps aloud for the whole coach today. Ana sketches one lake bend in her notebook margin, because a drawn turn survives better than a rushed photograph. The driver slows near the shore without being asked, and the whole bus exhales together at the view.",
+      "bodyBs": "Sjedalo uz prozor pretvara običnu vožnju autobusom u pokretnu lekciju geografije bez ikakvog dodatnog napora danas. Ana gleda krivine rijeke, obale jezera, ulaze u tunele i krovove sela kako prolaze pored stakla u jednom svijetlom nizu. Djeca sjede prva uz prozor i fotografi gledaju pogled iz autobusa pažljivo danas. Ulaz u tunel ide pored stakla i djeca broje praznine naglas u autobusu danas. Ana crta jednu krivinu jezera u bilježnici pored karte na putu na jug danas. Vozač vozi polako pored obale bez pitanja i cijeli autobus diše mirno kod pogleda danas. Sjedalo uz prozor zato pripada prvoj lekciji karata jer pogled uči jednako sigurno kao red vožnje svaki dan."
     }
   ],
   "resources": [
@@ -396,235 +579,414 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does karta mean at the station?",
+        "question": "What does karta mean at the Sarajevo bus station counter in this lesson?",
         "options": [
-          "Ticket",
-          "Driver",
-          "Window",
-          "Lake"
+          "A window seat",
+          "A ticket for travel",
+          "The station board",
+          "The coach driver"
         ],
-        "correctIndex": 0,
-        "explanation": "Karta means ticket in this travel context.",
+        "correctIndex": 1,
+        "explanation": "Karta means a ticket and it carries destination, price, and seat inside one small paper rectangle. Ana buys hers with povratna written into the plan.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which phrase means I need a ticket?",
+        "question": "Which word names the coach that carries Ana toward Jablanica lake today?",
         "options": [
-          "Koliko košta karta?",
-          "Treba mi karta.",
-          "Odlazak je uskoro.",
-          "Imam sjedalo."
+          "Stanica",
+          "Autobus",
+          "Sjedalo",
+          "Prozor"
         ],
         "correctIndex": 1,
-        "explanation": "Treba mi karta means I need a ticket.",
-        "skill": "grammar"
+        "explanation": "Autobus names the coach itself in the station bay outside the glass doors today. Stanica names the building, and sjedalo names the seat inside the coach.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which word means departure?",
+        "question": "What does vozač do in the station scene of this lesson dialogue?",
         "options": [
-          "dolazak",
-          "stanica",
-          "odlazak",
-          "sjedalo"
+          "He sells coffee",
+          "He greets people at the station",
+          "He reads the timetable",
+          "He drives the tram"
         ],
-        "correctIndex": 2,
-        "explanation": "Odlazak means departure.",
+        "correctIndex": 1,
+        "explanation": "Vozač kaže dobar dan ljudima na stanici and settles the crowd before departure. His calm voice belongs to the timing phrases of this lesson.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Which ticket is a return ticket?",
+        "question": "Which pair names the two ticket shapes at the counter in this lesson?",
         "options": [
-          "jednosmjerna",
-          "povratna",
-          "prozor",
-          "vozač"
+          "Karta and prozor",
+          "Jednosmjerna and povratna",
+          "Odlazak and dolazak",
+          "Stanica and autobus"
         ],
         "correctIndex": 1,
-        "explanation": "Povratna means return.",
+        "explanation": "Jednosmjerna carries one way and povratna promises the ride home in the same paper. Ana chooses povratna because Sarajevo still holds her room.",
         "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "What coast town do Ana and Emir dream about?",
+        "question": "What does odlazak tell Ana on the station board above the counter today?",
         "options": [
-          "Neum",
-          "Brčko",
-          "Zenica",
-          "Livno"
+          "The arrival time home",
+          "The departure slot ahead",
+          "The ticket price here",
+          "The window seat number"
         ],
-        "correctIndex": 0,
-        "explanation": "They dream about Neum on the Adriatic coast.",
-        "skill": "dialogue"
+        "correctIndex": 1,
+        "explanation": "Odlazak names the departure slot and it moves the queue faster around the hall. Ana reads odlazak first because return dreams depend on leaving well.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "How do you politely ask the price?",
+        "question": "Which phrase asks the ticket price politely at the counter in this lesson?",
         "options": [
-          "Trebaš kartu.",
-          "Autobus ide.",
-          "Koliko košta karta?",
-          "Dolazak je u pet sati."
+          "Treba mi karta",
+          "Koliko košta karta",
+          "Odlazak je uskoro",
+          "Sjedalo uz prozor"
         ],
-        "correctIndex": 2,
-        "explanation": "Koliko košta karta? Asks the price.",
-        "skill": "grammar"
+        "correctIndex": 1,
+        "explanation": "Koliko košta karta asks the price in one clean chunk at the ticket counter today. The clerk answers with the number before any money moves hands.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Which lake appears on the route postcard?",
+        "question": "How does karta change form in the question trebaš li kartu from the lesson?",
         "options": [
-          "Jablaničko Lake",
-          "Una only",
-          "Pliva only",
-          "The Adriatic itself"
+          "It stays karta in both forms",
+          "It becomes kartu as the direct object",
+          "It becomes karte in the plural",
+          "It disappears from the question"
         ],
-        "correctIndex": 0,
-        "explanation": "Jablaničko Lake appears on Emir's postcard.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "Trebaš li kartu takes kartu as the direct object of the question in this lesson pattern. Treba mi karta keeps the plain nominative form after mi instead.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
-        "question": "What civic pressure does this bus lesson highlight?",
+        "question": "Which chunk says I need a ticket in the nominative pattern of this lesson?",
         "options": [
-          "Corridor Vc remains only partly built while other routes move on separate timelines",
-          "Perfect motorways already cover every canton",
-          "No buses exist in Sarajevo",
-          "Tickets are free nationwide"
+          "Trebaš li kartu",
+          "Treba mi karta",
+          "Koliko košta kartu",
+          "Imam sjedalo uz prozor"
         ],
-        "correctIndex": 0,
-        "explanation": "Corridor Vc is still incomplete after years of delays, and other motorway projects move forward on their own separate timelines.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "Treba mi karta keeps karta in plain form after mi in the need chunk you memorise today. Trebaš li kartu asks a companion with the object ending instead.",
+        "skill": "grammar"
       },
       {
         "id": "q9",
-        "question": "Which sentence claims a window seat?",
+        "question": "Ana needs a map with the ticket at the counter. Which opener fits her need?",
         "options": [
-          "Imam sjedalo uz prozor.",
-          "Treba mi more.",
-          "Vozač čeka.",
-          "Stanica je daleko."
+          "Treba mi karta i mapa",
+          "Koliko je sati",
+          "Odlazak je uskoro",
+          "Dobar dan, vozaču"
         ],
         "correctIndex": 0,
-        "explanation": "Imam sjedalo uz prozor claims a window seat.",
+        "explanation": "Treba mi karta i mapa joins two plain nouns after mi in one practical station sentence. Emir adds the map for the lake road south today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which destination phrase turns vocabulary into a real departure in this lesson?",
+        "options": [
+          "Za Neum, plus kota",
+          "Za plus a town name",
+          "Karta plus stanica",
+          "Prozor plus sjedalo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Za plus a town name such as za Neum carries the destination in one clean phrase. The clerk hears where you travel before any price is spoken.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which timing sentence warns Ana that departure stands close today?",
+        "options": [
+          "Dolazak je poslije podne",
+          "Koliko je sati danas",
+          "Odlazak je uskoro",
+          "Stanica je puna ljudi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Odlazak je uskoro tells the queue that departure stands close in the station hall today. Ana reads that board line before she relaxes with coffee.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "How does Ana open the counter exchange in the dialogue of this lesson?",
+        "options": [
+          "With silent pointing at the board",
+          "With dobar dan and a ticket phrase",
+          "With a question about the sea",
+          "With thanks before ordering"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar dan with jedna povratna karta za Neum opens the exchange in one polite chain. Greeting, destination, and price follow in the right spoken order.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does the clerk confirm about Ana seat in the dialogue today?",
+        "options": [
+          "It faces the driver",
+          "It sits by the window in the bus",
+          "It stands near the café door",
+          "It waits beside the lake"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sjedalo je uz prozor u autobusu confirms the window seat Ana studies lakes from. The ticket plan includes the view before the coach even moves.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Why does Ana choose a return ticket in the story scene at the station?",
+        "options": [
+          "Because one way is cheaper",
+          "Because Sarajevo still holds her room",
+          "Because Neum has no station",
+          "Because the lake blocks the road"
+        ],
+        "correctIndex": 1,
+        "explanation": "Povratna karta promises the ride home to Sarajevo after the coast dream south. Ana chooses the return shape because home still anchors the journey.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "What is Neum in the culture panel of this lesson according to the text?",
+        "options": [
+          "A mountain above Travnik",
+          "The short Adriatic coast outlet",
+          "A type of cheese pie",
+          "The Bosnian alphabet itself"
+        ],
+        "correctIndex": 1,
+        "explanation": "Neum holds the only short stretch of Adriatic coast for Bosnia and Herzegovina today. Inland families dream toward that water every summer holiday season.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Which lake marks the turning point on the road south in the culture panel?",
+        "options": [
+          "Jablanica lake",
+          "Lake Bihać",
+          "Una lake",
+          "Travnik lake"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jablanica lake stretches beside the road south where mountain air turns warmer. Coaches slow near the shore while passengers frame postcards through glass.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "Why does the lesson call treba mi karta a survival phrase at the station?",
+        "options": [
+          "Because clerks ignore verb endings",
+          "Because need and destination ride together",
+          "Because tickets cost nothing here",
+          "Because maps fold themselves"
+        ],
+        "correctIndex": 1,
+        "explanation": "Treba mi karta carries need, destination, and politeness in one chunk at the counter. Clerks answer it instantly in queues across the country today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does Ana watch from sjedalo uz prozor during the lesson journey?",
+        "options": [
+          "Only the timetable board",
+          "Mountains, lake, and villages",
+          "The clerk at the counter",
+          "Snow on the station roof"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mountains, tunnels, lake water, and village roofs roll past the window seat in sequence. The view teaches geography as surely as the timetable does.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which board word does Ana listen for first at the station in this lesson?",
+        "options": [
+          "Dolazak only",
+          "Odlazak first, then dolazak",
+          "Koliko only",
+          "Polako only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Odlazak first tells departure urgency, and dolazak second promises the return slot home. Ana writes both times beside the ticket in her notebook.",
         "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "The driver greets the crowd at the station. What does he say in the lesson?",
+        "options": [
+          "Doviđenja svima",
+          "Dobar dan ljudima na stanici",
+          "Karta za Neum odmah",
+          "Odlazak je uskoro sada"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vozač kaže dobar dan ljudima na stanici and settles travellers before the doors open. His greeting belongs to the timing and politeness set together.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Which question still works beside the board even without clock numbers?",
+        "options": [
+          "Gdje je more",
+          "Koliko je sati",
+          "Šta je mapa",
+          "Ko je vozač"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko je sati works at the board while ujutro and danas carry the day. Ana checks the clock question beside odlazak and dolazak lines.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Amira joins the station scene in the dialogue. What does she drink before the trip?",
+        "options": [
+          "Tea by the window",
+          "Coffee at the station",
+          "Water on the platform",
+          "Juice near the counter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira drinks kahvu at the station before the trip south in the dialogue today. Coffee belongs to waiting rooms and farewells across this whole book.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does Emir add to the counter plan beside Ana in Lesson C today?",
+        "options": [
+          "A return ticket only",
+          "A map for the lake road",
+          "A window photograph",
+          "A second suitcase"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir adds treba nam mapa za jezero for the lake and mountains on the way south. The map joins the ticket inside the pocket before departure.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend at every real station board today?",
+        "options": [
+          "Read dolazak only and relax",
+          "Read odlazak first, then dolazak",
+          "Skip the notebook entirely",
+          "Hurry past polako signs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reading odlazak first and dolazak second keeps departures and returns safely planned together. Polako waiting protects boards, doors, and friendly drivers alike.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 16,
       "bosnian": "autobus",
-      "english": "bus",
-      "pronunciation": "OW-toh-boos",
+      "english": "bus / coach",
       "partOfSpeech": "noun",
-      "example": "Autobus ide do Neuma."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "karta",
       "english": "ticket",
-      "pronunciation": "KAR-ta",
       "partOfSpeech": "noun",
-      "example": "Treba mi karta."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "stanica",
       "english": "station",
-      "pronunciation": "STA-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Stanica je blizu."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "vozač",
       "english": "driver",
-      "pronunciation": "VO-zach",
       "partOfSpeech": "noun",
-      "example": "Vozač čeka putnike."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "sjedalo",
       "english": "seat",
-      "pronunciation": "SYEH-da-lo",
       "partOfSpeech": "noun",
-      "example": "Imam sjedalo uz prozor."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "prozor",
       "english": "window",
-      "pronunciation": "PRO-zor",
       "partOfSpeech": "noun",
-      "example": "Sjedalo uz prozor je lijepo."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "dolazak",
       "english": "arrival",
-      "pronunciation": "DO-la-zak",
       "partOfSpeech": "noun",
-      "example": "Dolazak je u pet sati."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "odlazak",
       "english": "departure",
-      "pronunciation": "OD-la-zak",
       "partOfSpeech": "noun",
-      "example": "Odlazak je uskoro."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "treba mi",
       "english": "I need",
-      "pronunciation": "TREH-ba mee",
-      "partOfSpeech": "phrase",
-      "example": "Treba mi karta za Neum."
+      "partOfSpeech": "verb phrase",
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "trebaš",
       "english": "you need",
-      "pronunciation": "TREH-bash",
       "partOfSpeech": "verb form",
-      "example": "Trebaš kartu, molim."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "koliko košta",
       "english": "how much does it cost",
-      "pronunciation": "KO-lee-ko KOSH-ta",
       "partOfSpeech": "phrase",
-      "example": "Koliko košta karta?"
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "jednosmjerna",
-      "english": "one-way",
-      "pronunciation": "YED-no-smyeh-rna",
+      "english": "one-way (f.)",
       "partOfSpeech": "adjective",
-      "example": "Jednosmjerna karta, molim."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "povratna",
-      "english": "return",
-      "pronunciation": "POV-rat-na",
+      "english": "return (f.)",
       "partOfSpeech": "adjective",
-      "example": "Povratna karta, molim."
+      "day": 16
     },
     {
-      "day": 16,
       "bosnian": "more",
       "english": "sea",
-      "pronunciation": "MO-reh",
       "partOfSpeech": "noun",
-      "example": "Želim more u Neumu."
+      "day": 16
+    },
+    {
+      "bosnian": "put",
+      "english": "road / trip",
+      "partOfSpeech": "noun",
+      "day": 16
+    },
+    {
+      "bosnian": "polako",
+      "english": "slowly",
+      "partOfSpeech": "adverb",
+      "day": 16
     }
   ],
   "images": [
@@ -649,16 +1011,6 @@
       "credit": "Jablaničko jezero"
     },
     {
-      "id": "neum-coast",
-      "alt": "Polygon painting of a beach curves along the Adriatic at Neum.",
-      "localPath": "/images/book1/day-16-neum-coast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Zenit_Beach_in_Neum%2C_2024_1.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AZenit_Beach_in_Neum%2C_2024_1.jpg",
-      "author": "Bdx",
-      "license": "CC0",
-      "credit": "Zenit Beach, Neum"
-    },
-    {
       "id": "civic-a1-corridor",
       "alt": "Polygon painting of a motorway section near Banja Luka",
       "localPath": "/images/book1/day-16-civic-a1-corridor.png",
@@ -677,6 +1029,26 @@
       "author": "Milan Suvajac",
       "license": "CC BY-SA 4.0",
       "credit": "Sarajevo bus station"
+    },
+    {
+      "id": "detail-sarajevo-bus-818-line-41-2011-10-01-jpg",
+      "alt": "Kilim palette polygon painting of the bus station building in Sarajevo.",
+      "localPath": "/images/book1/day-16-detail-sarajevo-bus-818-line-41-2011-10-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sarajevo_Bus-818_Line-41_2011-10-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Bus-818_Line-41_2011-10-01.jpg",
+      "author": "Milan Suvajac",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sarajevo bus station building"
+    },
+    {
+      "id": "funfact-zenit-beach-in-neum-2024-2-jpg",
+      "alt": "Kilim palette polygon painting of the beach and town at Neum on the Adriatic coast.",
+      "localPath": "/images/book1/day-16-funfact-zenit-beach-in-neum-2024-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Zenit_Beach_in_Neum%2C_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AZenit_Beach_in_Neum%2C_2024_2.jpg",
+      "author": "Bdx",
+      "license": "CC0",
+      "credit": "Neum beach and town"
     }
   ],
   "imagesNeeded": false,
@@ -738,7 +1110,8 @@
   },
   "speakTargets": [
     0,
-    4
+    2,
+    5
   ],
   "section": 3,
   "sayAgain": {
@@ -762,5 +1135,27 @@
         "english": "Thank you!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Buy a return ticket out loud with dobar dan, jedna karta za Neum, and koliko košta karta in one polite chain.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write autobus, karta, stanica, vozač, sjedalo, prozor, odlazak, and dolazak from memory correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every treba mi and koliko košta without reading the English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite odlazak je uskoro i dolazak je poslije podne naglas pored table na stanici danas.",
+      "kind": "speak"
+    }
+  ]
 }

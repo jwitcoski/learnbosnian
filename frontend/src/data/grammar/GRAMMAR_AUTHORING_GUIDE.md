@@ -1,107 +1,101 @@
 # Grammar handbook authoring guide
 
 **Book title:** How to Speak Bosnian: Grammar  
-**Exemplar:** Chapter 1 (`content/grammar/chapter-01/chapter.json`)  
-**Shorter exception:** Chapter 0. Same voice. It is the map of later systems. It is not a full grammar lesson and not a seven-job chart.
+**Exemplar for a nice chapter:** Book 1 Lesson 1 (`content/book1/day-01/chapter.json`)  
+**Do not copy** the old notebook shape in Grammar Chapter 1 (`whyHere` / `englishLies` / `Look at these`). That was a stub mold. A grammar chapter should feel like Lesson 1.
 
-Copy Chapter 1. Do not invent a new shape. Headings on the page sound like talk. Call them Chapter 1, Chapter 2. Not Lesson. Not Day.
+Headings on the page say **Chapter N**, not Lesson N and not Day N.
 
-This book is a notebook. Book 1 is the walk through town. One weird English habit, one Bosnian fix, a small chart, some tries, a check.
+This book is still a grammar handbook. Book 1 is the walk through town. One system per chapter. Same small word set. Kahva. Most. Kuća. Ana. Emir. Pivo. Sarajevo. Auto. More.
 
-About 40 minutes. Keep the same words. Kahva. Most. Kuća. Ana. Emir. Pivo. Sarajevo. Auto. More. Do not invent a new grocery list every chapter.
+**Audience.** Everyday English speakers. Write for a tired spouse who does not study this.
 
-**Audience.** Everyday English speakers. Write for a tired spouse who does not study this. Not for classroom linguists. The nerd box is the one treat for people who like the history.
+## What you copy from Lesson 1
+
+Copy the **shape** of a nice lesson. Goals board. Culture hook. Fat vocabulary. Grammar panels. Chapter A then Chapter B. A conversation with the cast. Two puzzles. Typed practice. Fun facts. A real quiz. Three pictures.
+
+Do **not** copy Book 1 product extras that belong to the tourist course.
+
+- No civic notes. No Bosnia today. No politics.
+- One linguistics aside. See **The grammar name** below.
+- No Čuj Bosnu authentic listen.
+- No website-only accent-button instructions in JSON.
+- Latin script only. Standard Bosnian. No HR/SR sidebars.
+
+Chapter 0 stays the map, like Lesson 0 is orientation. Same voice. Shorter. It is not a seven-job chart.
+
+## Lesson 1 recipe, with grammar names
+
+Fill `content/grammar/chapter-XX/chapter.json` completely before calling it done.
+
+| Section | Count / rule | Notes |
+|--------|----------------|-------|
+| **Metadata** | `chapter`, `kind`, `title`, `titleEn`, `theme`, `storyBeat`, `status`, `estimatedMinutes: 60` | Titles from outline. One-sentence storyBeat with Ana, Emir, or Amira |
+| **learningGoals** | 2–3 bullets each. vocabulary / grammar / culture | No empty goals |
+| **vocabulary** | **12–16** entries | Same fields as Lesson 1. Tap-to-hear only |
+| **grammar** | **2–3** panels | Chunks-first first sentence. Rotate openers. Sayable examples |
+| **culture** | **80–120 words** + `imageId` | Place or café ritual that makes today’s system visible. Full sentences |
+| **sayAgain** | **Exactly 4** recycled lines | Prior chapter or Book 1 frames only |
+| **lessonBlocks** | **Exactly A + B** | A = today’s system. B = use it in the café or street scene |
+| **conversation** | Title, setting, **6–8 lines** | BS + EN. Ana, Emir, Amira. Mrvica may steal one line |
+| **puzzles** | **2** | Prefer match + (match or truefalse) |
+| **practice** | **6–8** typed items | Force accents when the chapter taught them |
+| **funFacts** | **3–4** | Mix. Keep them short. The linguistic detail lives in the aside, not here |
+| **quiz** | **8–10** MCQs | Four options. `skill` on each. `passPercent: 70` |
+| **speakTargets** | 2–3 indexes into **conversation** lines | Record yourself lives on the dialogue |
+| **images** | **3** polygon scenes | Hero = culture. Mid scene. Object that teaches the grammar |
+| **next** | Short paragraph | Points at the next chapter. Not a slogan |
+
+Keep `look` / `try` / old notebook slots only as a migration dump until a chapter is rewritten. New writing goes in the Lesson 1 fields.
 
 ## Locks (do not skip)
 
-These are the chapter rules. Follow them without being asked again.
-
 - **One system per chapter.** Gender is not case. Case is not aspect. Name the pile in English first (he, she, leftover). Then the last-letter cheat sheet. Then the Bosnian or school word once, glossed. Do not open with feminine / masculine / neuter. Never imply kahvu is he. The u is a job mark on the same she-word.
-- **Thesis, then two or three full support sentences, then a close.** Every teaching block. Why you are here, English lies, known line, pattern, pests, trick, nerd, next, and image captions. No phrase fragments punctuated as sentences.
-- **Every Bosnian line has a speaker.** Ana, Emir, or Amira on `knownLine` and on every `look.items` line. The site plays that line like Book 1 dialogue.
-- **Record yourself lives on the dialogue, not the word cards.** `speakTargets` is two or three 0-based indexes into `look.items`. The button sits on that same spoken line. Do not duplicate the Bosnian under the card. Do not put Speak Check on `vocabulary`. Do not put it on every line. Do not mention AWS or Transcribe in learner copy.
-- **Sample words are tap-to-hear only.** Four to six cards. Not a 15-word dump.
-- **Photos teach the grammar and use Grammar refs.** `G.0a`, `G.1b`. Caption is one complete sentence. Credit line with the ref links to `/attributions`. Full license stays on that page. Reuse a Book 1 photo when it is already that object.
-- **Parallel handbook.** Not Book 2. No civic notes. No cat plot. No Lesson A and Lesson B. No culture postcard. No authentic listen. Latin script only.
+- **Thesis, then two or three full support sentences, then a close.** Culture, fun facts, Chapter A, Chapter B, image captions.
+- **Every Bosnian line has a speaker.**
+- **Block titles** use a period after the letter. `Chapter A. File the coffee.` Not a colon.
+- No em dashes. No semicolons. No colons inside learner-facing sentences.
+- No can-do, journey, unlock, mental model, you’ve got this.
+- **Accusative is not locative.** Kahvu is the want-it job (akuzativ). Never call it locative, lokativ, or “ženski rod s locativom.” Locative waits for in and on.
+- **No first-person self-object drills.** Emir never says Želim Emira. Use a third person: Ana želi Emira. Or a see-line: Vidim Emira.
+- **Conjugate the verb.** Drinks is pije. Piće is a noun meaning a drink. Check every quiz key against the present-tense chart before save.
+- **No model chatter.** Quick review, culture, fun facts, and Chapter A/B stay in textbook English (or a short Bosnian example with a gloss). No mixed AI lecture, no “na primer kad recite,” no Wikimedia credit dumps in learner prose.
+- **Geography must be checkable.** Do not invent plants, rivers, dams, or coat-of-arms animals. Gacko’s landmark plant is TE Gacko, a coal-fired thermal station on Gatačko polje. It is not a hydro plant named Zetva on the Bistrica. If you cannot source a town fact, drop the fact.
+- **Say again is four spoken lines.** Bosnian plus English. No pile debris glued onto a bare noun. No empty English glosses.
 
-## Voice
+## Chapter A and Chapter B
 
-Write like you are explaining coffee to a tired spouse. If a sentence could sit on a startup landing page, cut it.
+Same writing rules as Lesson 1 blocks.
 
-**Banned in learner text**
+- **Chapter A title:** `Chapter A. …` (forms, piles, pattern)
+- **Chapter B title:** `Chapter B. …` (use it in today’s scene)
+- Body **~100–180 words**, not essays
+- **2–3 tips** each
+- Teach chunks learners can say today. Full case tables wait.
 
-- Can-do, objective, by the end of this chapter, you will be able to
-- Unlock, journey, dive in, let’s explore, it’s important to note
-- Robust, leverage, framework, mental model, the machine, the wall
-- Stacked “Do not X. Do not Y. Do not Z.”
-- Three parallel slogans in a row
-- Phrase fragments punctuated as sentences. Bad. “Open the dictionary form. The boring form. The one in the vocab list.”
-- Em dashes. Colon dumps. Semicolons
-- Colons inside learner-facing sentences
-- “English speakers often struggle with…”
-- Fake cheer. “You’ve got this.” “Great job noticing gender.”
+## The grammar name
 
-**Do this instead**
+One in-depth section per chapter. It sits after Chapter A and Chapter B, once the idea has already been said in everyday words. Same slot family as Bosnia today in Book 1. Bosnia today is the country. This section is the linguistics.
 
-Every teaching block uses the same shape as Book 1 civic notes and fun facts.
+Field: `grammarName` { `title`, `body` }. No image. No learn-more link. Body is three or four short paragraphs, about 180 to 280 words.
 
-1. **Thesis.** One first sentence that states the point.
-2. **Support.** Two or three complete sentences with a real thing in them. Coffee. A bridge. Tata.
-3. **Summary.** One closing sentence that lands the idea.
+- Title names the school term. Chapter 2 is "Nominative and accusative." The present-tense chapter is "Present tense."
+- Each term is defined in simple English before it is used. A noun is a word for a person, a place, or a thing. A case is the job that noun is doing in the sentence. A verb is the doing-word. Present means the action is happening now.
+- Then say the Bosnian fact in those terms. Use the real labels. Do not hide them, and do not open the chapter with them.
+- Coffee, a bridge, or a name appears only as the example of the ending. Do not reteach the scene. Do not order a drink. Do not add culture or politics.
 
-Name a Bosnian word inside a sentence and gloss it there. Rod means gender. Then move. If Book 1 already used the word, say so in a full sentence. Tables are allowed. Keep them small.
+## Quick review template
 
-## Spoken lines and sample words
+`quickReview.body` is English plus one or two glossed Bosnian lines. Fill this mold. Do not free-write a lecture.
 
-Every Bosnian line on the page needs a speaker from the Book 1 cast. Ana. Emir. Amira. Put `speaker` on `knownLine` and on every `look.items` line. The site plays the line like Book 1 dialogue.
+Say Želim kahvu, not Želim kahva. Kahvu is the want-it form. Schools call that job accusative. Do not call it locative. Then one she-word pair, one still word, and one name in the third person (Ana želi Emira).
 
-Keep a short `vocabulary` list. Four to six sample words is enough. Not a 15-word dump. Those cards get tap-to-hear only. No Record yourself on the cards.
+## Grammar panels
 
-`speakTargets` is `[0, 1]` or `[0, 1, 2]` into `look.items`. That is the dialogue between characters. Record yourself sits on those same lines. Never a second copy of the Bosnian. Never AWS jargon on the page.
-
-## The nerd box
-
-Every chapter gets **Why it's like this**. Same thesis, support, summary shape. A real linguistics fact, told like a person who read one good book. Write for someone who has not sat in an English class in twenty years. The husband can skip it. A linguist should still grin.
-
-- One fact. Not a history of Slavic.
-- Name the thing in English first. Then the fancy word once if you must. Gloss it.
-- If you mention Old English, say who spoke it, about when, and why the reader speaks a later English. Do not assume they know the name.
-- Tie it to today’s pattern.
-- No “Interestingly.” No “scholars note.” No “it is believed.”
-- No school labels without a plain-English job first. Do not dump noun, case, nominative, analytic, or synthetic on a tired reader.
-
-## Chapter bits, in this order
-
-1. Why you are here
-2. Why English lies
-3. A line you already say
-4. The pattern
-5. How you guess (then the pests)
-6. The bit that tricks you
-7. Why it's like this
-8. Look at these (8 to 12 spoken lines, each with a speaker)
-9. Try these (8 to 10)
-10. Quick check (6 multiple choice)
-11. Next (a short thesis paragraph, not a slogan)
-
-Chapter 0 is the map. It still needs English lies, a Book 1 line with a speaker, the nerd box, a few tries, and a check. Do not dump piles, jobs, matching, and doing-words as working charts. Name them. Point to later chapters. Stop.
-
-**Never put in a grammar chapter.** Civic notes. Authentic listen. Cat-and-bazaar fun facts. Culture postcard. A 15-word vocab list. Say again. Lesson A and Lesson B.
+Open with a chunks-first line from the Book 1 phrase bank. Rotate so two panels in one chapter do not start the same way. Examples are sayable (`To je kahva.`, `Želim kahvu.`).
 
 ## Images
 
-Three pictures per chapter. Same polygon-paint treatment as Book 1. Credit the photographer with the same ref codes the site already uses. Grammar photos are `G.0a`, `G.1b`, and so on, and they link to `/attributions`. Reuse a Book 1 photo when it is already that object, and still give it a Grammar ref.
-
-1. Hero. The chapter’s main object.
-2. After the pattern.
-3. After the nerd box, before the drills.
-
-The picture has to teach the grammar. Caption is one complete sentence, then the Book 1-style credit line. If you can swap the photo into another chapter and the caption still works, pick a different photo.
+Three pictures. They teach the grammar. Caption is one complete sentence. Reuse a Book 1 photo when it is already that object. Credit with Grammar refs `G.1a` and so on.
 
 No civic buildings. No pink and blue gender clipart. No whiteboard stock.
-
-Until a new file exists, reuse a Book 1 `localPath` and keep the original author, license, and pageUrl. Set `imagesNeeded` only when nothing honest is on disk yet.
-
-## JSON fields
-
-See Chapter 1. Required on a normal chapter: `chapter`, `kind`, `title`, `titleEn`, `theme`, `status`, `estimatedMinutes`, the slot objects, `vocabulary`, `speakTargets`, `quiz`, `next`, `images`, `imageSlots`.

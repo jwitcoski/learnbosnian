@@ -5,451 +5,954 @@
   "titleEn": "Eat versus eat up",
   "theme": "English eat splits into two Bosnian verbs, one open along the way and one sealed when the plate is done.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Mold polish re-applied after concurrent Bosnian-editor overwrite. English-first titleEn/theme; thesis-support-close on whyHere/englishLies/pattern; past bleed removed from knownLine and trick table; look glosses full sentences; try distractors cleaned; afterNerd bridge image for ići/otići. Bosnian retained: jesti/pojesti, piti/popiti, raditi/uraditi, ići/otići; Popij/Pojedi/Otiđi; Nemoj + open and morati + sealed look lines; Popijem sealed-present pest note; hljeb ijekavian. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Soft-gap pass 2026-09-09T14:57:28Z: replaced meta t10 with morati+sealed (Moraš pojesti hljeb). Trebati n/a. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn why Bosnian often needs two doing-words for one English verb. English says eat for the ongoing plate and for the empty plate, but Bosnian splits that work. Jesti is eat along the way, and pojesti is eat up when the whole thing is done. You already have the present who-map from Chapter 8, and this chapter is only the finish-line. Schools call the split vid, which means aspect, and you can keep saying open versus done and still be right."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because one verb covers both habits. I eat bread can mean a habit, a bite in progress, or a finished meal, and English leans on extra words like up or finished when it cares. Bosnian builds the finish into a second verb, so piti is drink along the way and popiti is drink up. Raditi is work or do along the way, and uraditi is get it done. The pair is not past tense. It is whether the action is open or sealed."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s line Želim kahvu, which means I want coffee. Wanting sits outside today’s twin pick. When Amira is mid-cup she says Pijem kahvu, which means I am drinking coffee. That is the open twin of piti. The sealed twin is popiti, the drink-it-up verb Emir uses when he says Popij kahvu. Today you only need the shock that piti and popiti are a pair. Past endings wait for Chapter 10.",
-    "speaker": "Amira",
-    "bosnian": "Pijem kahvu.",
-    "english": "I am drinking coffee."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "Think of an open film versus a sealed photo. The open verb covers habits and action in progress, and the sealed verb covers the whole event with a finish line. Coffee uses piti while the cup is open and popiti when the drink is meant to be finished, and bread uses jesti and pojesti the same way. Work uses raditi along the way and uraditi when the job should be done, and going uses ići on the road and otići when leaving is the whole trip. Prefixes like po-, u-, and o- often mark the sealed twin, but you learn pairs, not a fake math rule. Keep the Chapter 8 who-endings on whichever twin you pick, because the finish-line is a different system from who.",
-    "table": {
-      "headers": [
-        "English",
-        "Open",
-        "Sealed"
-      ],
-      "rows": [
-        [
-          "eat / eat up",
-          "jesti",
-          "pojesti"
-        ],
-        [
-          "drink / drink up",
-          "piti",
-          "popiti"
-        ],
-        [
-          "do / get done",
-          "raditi",
-          "uraditi"
-        ],
-        [
-          "go / leave",
-          "ići",
-          "otići"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two pests will trip English ears today. The first pest is translating every English present with a sealed verb because it feels more complete. Pijem kahvu is normal for a cup in progress. Popijem kahvu picks the sealed twin and usually looks ahead to a finished cup, not a sip in progress. Popij kahvu is the finish command on that same sealed twin. The second pest is hunting a sealed twin for every word on day one. Some verbs live mostly open, and some pairs you just memorize with coffee and bread. Do not invent fake prefixes. Learn the town pairs first."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to call the sealed verb past tense. Pojesti is still a doing-word about finishing, not a time machine by itself. Past tense hangs sam and gender endings on top, and that is tomorrow. The other trap is to force English up onto every Bosnian line. Sometimes Bosnian picks the open verb for a habit even when English would say finished. Listen for open versus done, not for a magic English particle.",
-    "table": {
-      "headers": [
-        "Scene",
-        "Better twin",
-        "Why"
-      ],
-      "rows": [
-        [
-          "Mid-cup at the café",
-          "Pijem kahvu.",
-          "open, in progress"
-        ],
-        [
-          "Finish that coffee",
-          "Popij kahvu.",
-          "sealed command"
-        ],
-        [
-          "Habit. I eat bread.",
-          "Jedem hljeb.",
-          "open habit"
-        ],
-        [
-          "Eat the burek up",
-          "Pojedi burek.",
-          "sealed command"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. It cared a lot about time on the verb, and later English kept that habit with will, did, and have. English never built a clean open-versus-done twin system the way Bosnian did. Particles like up and out are a different patch. Eat up is a clue, not a full system.\n\nBosnian kept the twin system. Schools call it vid, which means aspect. Slavic languages treat the finish-line as basic furniture, the way English treats tense. That is why one English eat becomes jesti and pojesti. Today's coffee and burek are the same objects from Book 1. The new work is picking the twin."
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana watches a plate of bread move from full to empty, learns why jesti and pojesti are different verbs, and finishes a letter she has been writing all morning at Amira kitchen table.",
+  "learningGoals": {
+    "vocabulary": [
+      "Say jesti and pojesti for eating along the way and eating up beside a plate that ends empty",
+      "Say piti and popiti for drinking tea slowly and finishing the cup before leaving the café table",
+      "Use pisati and napisati for writing a notebook entry and finishing a letter into the bag"
+    ],
+    "grammar": [
+      "Keep open verbs in ongoing scenes with Ana jede hljeb sada and Emir pije čaj polako at the table",
+      "Use sealed verbs in sequences and commands with kad Ana pojede hljeb and popij kahvu molim today",
+      "Choose between piši polako for continuing and napiši pismo for finishing the letter in the notebook"
+    ],
+    "culture": [
+      "See finished plates and empty cups as the visible sign that a sealed verb has done its work",
+      "Hear hosts urge guests with pojedi and popij at kitchen tables without any sense of rudeness at all",
+      "Carry the open against sealed choice from breakfast tables into letters lists and farewell coffee"
+    ]
   },
   "vocabulary": [
     {
       "bosnian": "jesti",
-      "english": "to eat (open)",
-      "pronunciation": "YEH-stee",
+      "english": "to eat (in progress)",
+      "pronunciation": "YEHS-tee",
       "partOfSpeech": "verb",
-      "example": "Jedem hljeb."
+      "example": "Ana jede hljeb za stolom u kuhinji ujutro danas."
     },
     {
       "bosnian": "pojesti",
-      "english": "to eat up (sealed)",
-      "pronunciation": "po-YEH-stee",
+      "english": "to eat up (finish)",
+      "pronunciation": "POH-yes-tee",
       "partOfSpeech": "verb",
-      "example": "Pojedi burek."
+      "example": "Ana pojede hljeb i onda pije kahvu u kuhinji."
     },
     {
       "bosnian": "piti",
-      "english": "to drink (open)",
+      "english": "to drink (in progress)",
       "pronunciation": "PEE-tee",
       "partOfSpeech": "verb",
-      "example": "Pijem kahvu."
+      "example": "Emir pije čaj sa šećerom u kafiću svako jutro."
     },
     {
       "bosnian": "popiti",
-      "english": "to drink up (sealed)",
-      "pronunciation": "po-PEE-tee",
+      "english": "to drink up (finish)",
+      "pronunciation": "POH-pee-tee",
       "partOfSpeech": "verb",
-      "example": "Popij kahvu."
+      "example": "Emir popije čaj i onda čita knjigu na stolu."
     },
     {
-      "bosnian": "raditi",
-      "english": "to do / to work (open)",
-      "pronunciation": "RAH-dee-tee",
+      "bosnian": "pisati",
+      "english": "to write (in progress)",
+      "pronunciation": "PEE-sah-tee",
       "partOfSpeech": "verb",
-      "example": "Radim danas."
+      "example": "Amira piše listu za pijacu olovkom kod kuće ujutro."
     },
     {
-      "bosnian": "uraditi",
-      "english": "to get done (sealed)",
-      "pronunciation": "u-RAH-dee-tee",
+      "bosnian": "napisati",
+      "english": "to write out (finish)",
+      "pronunciation": "NAH-pee-sah-tee",
       "partOfSpeech": "verb",
-      "example": "Uradi to."
+      "example": "Amira napiše listu i ide na pijacu ujutro danas."
+    },
+    {
+      "bosnian": "jede",
+      "english": "she/he eats (in progress)",
+      "pronunciation": "YEH-deh",
+      "partOfSpeech": "verb",
+      "example": "Ana jede hljeb za stolom u kuhinji ujutro danas."
+    },
+    {
+      "bosnian": "pojede",
+      "english": "she/he eats up (finishes)",
+      "pronunciation": "POH-yeh-deh",
+      "partOfSpeech": "verb",
+      "example": "Kad Ana pojede hljeb, pije kahvu sa šećerom ujutro."
+    },
+    {
+      "bosnian": "pije",
+      "english": "she/he drinks (in progress)",
+      "pronunciation": "PEE-yeh",
+      "partOfSpeech": "verb",
+      "example": "Emir pije čaj sa šećerom u kafiću svako jutro danas."
+    },
+    {
+      "bosnian": "popije",
+      "english": "she/he drinks up (finishes)",
+      "pronunciation": "POH-pee-yeh",
+      "partOfSpeech": "verb",
+      "example": "Kad Emir popije čaj, čita novine na stolu mirno."
+    },
+    {
+      "bosnian": "piše",
+      "english": "she/he writes (in progress)",
+      "pronunciation": "PEE-sheh",
+      "partOfSpeech": "verb",
+      "example": "Ana piše bilježnicu olovkom kod kuće svako jutro."
+    },
+    {
+      "bosnian": "napiše",
+      "english": "she/he writes out (finishes)",
+      "pronunciation": "NAH-pee-sheh",
+      "partOfSpeech": "verb",
+      "example": "Ana napiše pismo i stavlja ga u torbu danas."
+    },
+    {
+      "bosnian": "jedi",
+      "english": "eat! (keep eating)",
+      "pronunciation": "YEH-dee",
+      "partOfSpeech": "verb",
+      "example": "Jedi hljeb polako za stolom u kuhinji ujutro danas."
+    },
+    {
+      "bosnian": "pojedi",
+      "english": "eat up! (finish it)",
+      "pronunciation": "POH-yeh-dee",
+      "partOfSpeech": "verb",
+      "example": "Pojedi hljeb do kraja za stolom u kuhinji danas."
+    },
+    {
+      "bosnian": "popij",
+      "english": "drink up! (finish it)",
+      "pronunciation": "POH-peey",
+      "partOfSpeech": "verb",
+      "example": "Popij kahvu sa šećerom u kafiću ujutro prije odlaska."
+    },
+    {
+      "bosnian": "napiši",
+      "english": "write it out! (finish it)",
+      "pronunciation": "NAH-pee-shee",
+      "partOfSpeech": "verb",
+      "example": "Napiši pismo olovkom u bilježnicu kod kuće danas."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "One English verb, two Bosnian roads",
+      "explanation": "English eat covers both nibbling along the way and finishing the last piece on a plate without changing the verb at all. Bosnian splits that single road into two verbs, one open for the journey and one sealed for the arrival. Jesti carries eating in progress, so Ana jede hljeb sada pictures bread still being eaten at the kitchen table. Pojesti carries eating up to completion, so a plate emptied by that verb tells the whole story without extra words.\n\nPiti and popiti repeat the same split for drinking at café tables during a slow morning with friends. Emir pije čaj sa šećerom keeps the tea in progress while conversation continues around the small wooden table. Emir popije čaj i onda čita novine seals the cup first, and reading begins only after the tea is finished. The little po at the front works like a seal stamped on the verb before the action begins in the sentence.\n\nLearners should picture a road and a doorway when choosing between the pair at a real table. Jesti walks along the road while bread remains, and pojesti steps through the doorway when the last piece disappears. Amira kuha kahvu in the kitchen while guests already jesti and piju in the next room during visits. Open verbs describe the middle of breakfast scenes, and sealed verbs describe their endings at the table.",
+      "explanationBs": "Engleska riječ eat pokriva i grickanje u hodu i dovršavanje posljednjeg komada na tanjiru bez mijenjanja glagola uopće u govoru. Bosanski dijeli taj jedan put u dva glagola, jedan otvoren za putovanje i jedan zapečaćen za dolazak na cilj. Jesti nosi jedenje u toku, pa rečenica Ana jede hljeb sada prikazuje hljeb koji se još jede za kuhinjskim stolom ujutro. Pojesti nosi jedenje do kraja, pa tanjir ispražnjen tim glagolom priča cijelu priču bez dodatnih riječi u rečenici.\n\nPiti i popiti ponavljaju istu podjelu za pijenje za stolovima u kafićima tokom sporog jutra s prijateljima u gradu. Rečenica Emir pije čaj sa šećerom drži čaj u toku dok razgovor nastavlja oko malog drvenog stola u kafiću. Emir popije čaj i onda čita novine zapečaćuje šalicu najprije i čitanje počinje tek nakon što je čaj dovršen za stolom. Malo po ispred radi kao pečat udaren na glagol prije nego radnja počne u rečenici pred ljudima.\n\nUčenici trebaju zamisliti put i vrata pri izboru između para za pravim stolom u kući ili kafiću. Jesti hoda putem dok hljeb ostaje i pojesti prolazi kroz vrata kad posljednji komad nestane s tanjira. Otvoreni glagoli opisuju sredinu, a zapečaćeni krajeve za stolom.",
+      "examples": [
+        {
+          "bosnian": "Ana jede hljeb za stolom u kuhinji ujutro.",
+          "english": "Ana eats bread at the table in the kitchen in the morning."
+        },
+        {
+          "bosnian": "Emir pije čaj sa šećerom u kafiću svako jutro.",
+          "english": "Emir drinks tea with sugar in the café every morning."
+        },
+        {
+          "bosnian": "Ana pojede hljeb i onda pije kahvu ujutro.",
+          "english": "Ana eats up the bread and then drinks coffee in the morning."
+        },
+        {
+          "bosnian": "Emir popije čaj i onda čita novine na stolu.",
+          "english": "Emir drinks up the tea and then reads the newspaper on the table."
+        },
+        {
+          "bosnian": "Amira kuha kahvu dok gosti jedu hljeb za stolom.",
+          "english": "Amira cooks coffee while guests eat bread at the table."
+        }
+      ]
+    },
+    {
+      "title": "Sealed presents point at the finish line",
+      "explanation": "Sealed verbs still have present forms in Bosnian, and learners meet those forms inside sequence and command sentences rather than ongoing scenes. Kad Ana pojede hljeb pije kahvu places the finished bread before the coffee in one morning sequence at the table. Pojedeš and popiješ carry the same finish line pointing in questions about sequences after breakfast in the kitchen. The present shape alone does not mean happening right now in a sealed verb sentence at a table.\n\nCommands make the pair unmistakable at any kitchen table in the country during a warm visit with guests. Pojedi hljeb do kraja urges a guest to finish the bread completely before leaving the table for the street. Popij kahvu sa šećerom prije odlaska seals the cup before a farewell at the café door in the morning. Jedi hljeb polako and pij čaj polako keep the actions open and unhurried beside the same plates and cups.\n\nRead kad clauses as timetable signs rather than as clocks showing the present moment in the room. Kad Emir popije čaj čita novine orders cup finishing before newspaper reading in a calm morning routine. Čim Ana napiše pismo ide na pijacu would carry the same sealed order for a letter finished at a desk. Open verbs fill the time between signs, and sealed verbs stamp each sign with completion in the sentence.",
+      "explanationBs": "Zapečaćeni glagoli i dalje imaju prezentne oblike u bosanskom i učenici susreću te oblike unutar rečenica slijeda i naredbi umjesto scena u toku za stolom. Rečenica Kad Ana pojede hljeb pije kahvu stavlja dovršeni hljeb prije kahve u jednom jutarnjem slijedu za stolom u kuhinji. Pojedeš i popiješ nose isto pokazivanje na ciljnu liniju u pitanjima o slijedu nakon doručka u kuhinji kod kuće. Sam prezentni oblik ne znači dešavanje sada u toj rečenici.\n\nNaredbe čine par neospornim za bilo kojim kuhinjskim stolom u zemlji tokom tople posjete s gostima u kući. Pojedi hljeb do kraja potiče gosta da dovrši hljeb u potpunosti prije napuštanja stola za ulicu vani. Popij kahvu sa šećerom prije odlaska zapečaćuje šalicu prije rastanka na vratima kafića ujutro u gradu. Jedi hljeb polako i pij čaj polako drže radnje otvorenima i nepožurnima pored istih tanjira i šalica na stolu.\n\nČitajte klauzule s kad kao znakove reda vožnje umjesto satova koji pokazuju sadašnji trenutak u sobi pred ljudima. Rečenica Kad Emir popije čaj čita novine uređuje dovršavanje šalice prije čitanja novina u mirnoj jutarnjoj rutini kod kuće. Otvoreni glagoli ispunjavaju vrijeme između znakova i zapečaćeni glagoli udaraju svaki znak dovršenjem u rečenici.",
+      "examples": [
+        {
+          "bosnian": "Kad Ana pojede hljeb, pije kahvu sa šećerom.",
+          "english": "When Ana eats up the bread, she drinks coffee with sugar."
+        },
+        {
+          "bosnian": "Pojedi hljeb do kraja za stolom u kuhinji.",
+          "english": "Eat up the bread completely at the table in the kitchen."
+        },
+        {
+          "bosnian": "Popij kahvu sa šećerom prije odlaska iz kafića.",
+          "english": "Drink up coffee with sugar before leaving the café."
+        },
+        {
+          "bosnian": "Jedi hljeb polako za stolom u kuhinji ujutro.",
+          "english": "Eat bread slowly at the table in the kitchen in the morning."
+        },
+        {
+          "bosnian": "Kad Emir popije čaj, čita novine na stolu.",
+          "english": "When Emir drinks up the tea, he reads the newspaper on the table."
+        }
+      ]
+    },
+    {
+      "title": "Writing along versus writing out",
+      "explanation": "Pisati and napisati carry the same open against sealed split for writing at desks and kitchen tables during the day. Ana piše bilježnicu olovkom pictures notebook writing in progress while coffee cools beside her hand on the wooden table. Ana napiše pismo i stavlja ga u torbu danas seals the letter first, and the bag receives it only after writing ends. The na at the front stamps completion in the same way that po stamps the eating and drinking pairs at breakfast.\n\nCommands expose the contrast most clearly whenever a host urges a guest to continue or to finish something at the table. Piši polako olovkom u bilježnicu kod kuće keeps the pencil moving slowly through an unfinished notebook entry this morning. Napiši pismo olovkom u bilježnicu kod kuće danas seals a specific letter into existence before the writer stands up from the desk. Amira piše listu za pijacu currently in progress becomes Amira napiše listu i ide na pijacu in sequence sentences after breakfast.\n\nChoose the pair by asking whether the object should still exist unfinished after the sentence ends at the table. Hljeb being jesti still sits partly on the plate, while hljeb being pojesti has vanished from the plate entirely. Pismo being napisano belongs to the same completion picture without opening the whole passive system in this chapter today.",
+      "explanationBs": "Pisati i napisati nose istu podjelu otvoreno nasuprot zapečaćeno za pisanje za stolovima i kuhinjskim stolovima tokom dana u kući. Ana piše bilježnicu olovkom prikazuje pisanje u toku dok se kahva hladi pored njene ruke. Rečenica Ana napiše pismo i stavlja ga u torbu danas zapečaćuje pismo najprije i torba ga prima tek nakon što pisanje završi. Na ispred udara dovršenje na isti način na koji po udara parove jedenja i pijenja za doručkom kod kuće.\n\nNaredbe najjasnije otkrivaju kontrast kad god domaćin potiče gosta da nastavi ili da dovrši nešto za stolom u kući. Piši polako olovkom u bilježnicu kod kuće drži olovku u pokretu polako kroz nedovršeni zapis u bilježnici ovog jutra. Napiši pismo olovkom u bilježnicu kod kuće danas zapečaćuje određeno pismo u postojanje prije nego pisac ustane od stola u kući.\n\nIzaberite par pitajući hoće li predmet i dalje postojati nedovršen nakon što rečenica završi za stolom u kuhinji. Hljeb koji se jede i dalje sjedi djelomično na tanjiru, a hljeb koji se pojede potpuno je nestao s tanjira za stolom. Pismo napisano pripada istoj slici dovršenja bez otvaranja cijelog pasivnog sistema u ovom poglavlju danas.",
+      "examples": [
+        {
+          "bosnian": "Ana piše bilježnicu olovkom kod kuće svako jutro.",
+          "english": "Ana writes her notebook with a pencil at home every morning."
+        },
+        {
+          "bosnian": "Ana napiše pismo i stavlja ga u torbu danas.",
+          "english": "Ana writes out the letter and puts it in her bag today."
+        },
+        {
+          "bosnian": "Piši polako olovkom u bilježnicu kod kuće danas.",
+          "english": "Write slowly with a pencil in the notebook at home today."
+        },
+        {
+          "bosnian": "Napiši pismo olovkom u bilježnicu kod kuće danas.",
+          "english": "Write out the letter with a pencil in the notebook at home today."
+        },
+        {
+          "bosnian": "Amira napiše listu i ide na pijacu ujutro danas.",
+          "english": "Amira writes out the list and goes to the market this morning today."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "Finished plates and farewell cups",
+    "body": "Sarajevo kitchen tables teach aspect with plates more clearly than any chart pinned above a stove in a classroom. A host watches bread disappear and knows jesti has become pojesti when only crumbs remain on the enamel plate. Guests hear pojedi hljeb do kraja as warmth rather than pressure, because finishing food signals that the visit mattered. Coffee arrives Amira kuha kahvu in a small pot while bread still travels open ended across the table in the morning.\n\nFarewell cups at café doors carry the drinking pair into the street in the gentlest possible form every day. Popij kahvu sa šećerom prije odlaska seals a visit with a finished cup before coats and bags gather at the threshold. Emir pije čaj polako keeps a morning open ended while newspapers and notebooks compete for the same wooden surface. Mrvica asleep beside an empty plate completes the picture of a sealed breakfast without needing any comment from the table.\n\nLetters at kitchen desks extend the same picture writing pair into family news that travels beyond one room and one morning. Ana piše bilježnicu olovkom for herself in the morning and napiše pismo for a sister in another town after breakfast. Amira piše listu za pijacu in progress becomes a finished list when the pencil stops and the market bag opens by the door. Open verbs keep mornings alive inside houses, and sealed verbs close errands before streets and shops begin outside.\n\nHosts in old town homes judge visits by cups and plates rather than by clocks hanging on kitchen walls above stoves. An empty džezva and a clean plate tell Amira that pojesti and popiti have finished their hospitality work for that morning. Ana jede hljeb sada beside the window while the town outside still smells of fresh bread from hidden ovens in the old streets. Aspect therefore lives in mouths and hands at tables long before it lives in grammar books anywhere on shelves.",
+    "bodyBs": "Kuhinjski stolovi u Sarajevu uče vid tanjirima jasnije od tabele prikvačene iznad peći u učionici. Domaćin gleda kako hljeb nestaje i zna da je jesti postalo pojesti kad ostanu samo mrvice na emajliranom tanjiru za stolom. Kahva stiže Amira kuha kahvu u malom loncu dok hljeb još putuje otvoreno preko stola ujutro u kuhinji.\n\nŠalice za rastanak na vratima kafića nose par pijenja u ulicu u najblažem mogućem obliku svaki dan u gradu. Popij kahvu sa šećerom prije odlaska zapečaćuje posjetu dovršenom šalicom prije nego kaputi i torbe okupe se na pragu kafića.\n\nPisma za kuhinjskim stolovima šire istu slikovnu par pisanja u porodične vijesti koje putuju izvan jedne sobe i jednog jutra. Ana piše bilježnicu olovkom za sebe ujutro i napiše pismo za sestru u drugom gradu nakon doručka kod kuće. Amira piše listu za pijacu u toku postaje dovršena lista kad olovka stane i torba za pijacu otvori se pored vrata u kući. Otvoreni glagoli drže jutra živima unutar kuća i zapečaćeni glagoli zatvaraju obaveze prije nego ulice i prodavnice počnu vani.\n\nDomaćini u kućama stare čaršije sude posjete po šalicama i tanjirima, a ne po satovima koji vise na kuhinjskim zidovima iznad peći. Prazna džezva i čist tanjir govore Amiri da su pojesti i popiti dovršili svoj posao gostoprimstva za to jutro u kući. Ana jede hljeb sada pored prozora dok grad vani još miriše na svježi hljeb iz skrivenih peći u starim ulicama grada. Vid stoga živi u ustima i rukama za stolovima davno prije nego živi u knjigama gramatike bilo gdje na policama u kućama.",
+    "imageId": "hero-delicious-plate-of-grilled-meat-served-with-cris"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four present lines from breakfast tables and café counters.",
+    "lines": [
       {
-        "speaker": "Amira",
-        "bosnian": "Pijem kahvu.",
-        "english": "I am drinking coffee, and that is the open twin while the cup is still in progress."
+        "bosnian": "Ana jede hljeb ujutro.",
+        "english": "Ana eats bread in the morning."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Popij kahvu.",
-        "english": "Drink the coffee up, and that is the sealed twin with a finish line."
+        "bosnian": "Emir pije čaj ujutro.",
+        "english": "Emir drinks tea in the morning."
       },
       {
-        "speaker": "Ana",
-        "bosnian": "Jedem hljeb.",
-        "english": "I eat bread, and the open twin covers a habit or a bite in progress."
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Pojedi burek.",
-        "english": "Eat the burek up, and that is the sealed twin on food."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Radim danas.",
-        "english": "I work today, and the open twin keeps the work going along the way."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Uradi to.",
-        "english": "Get that done, and uraditi is the sealed twin of raditi."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Idem na most.",
-        "english": "I am going to the bridge, and ići is open going while you are still on the way."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Otiđi kući.",
-        "english": "Leave for home, and otići seals leaving as the whole trip."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Volim kahvu.",
-        "english": "I like coffee, and feeling verbs often stay on the open side."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Pijemo pivo.",
-        "english": "We are drinking beer, and the open twin fits shared cup time."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Nemoj jesti sve.",
-        "english": "Do not eat it all, and the warning keeps the open verb inside nemoj."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Moraš pojesti hljeb.",
-        "english": "You must eat the bread up, and morati often takes the sealed twin when a finish is required."
+        "bosnian": "Amira kuha kahvu danas.",
+        "english": "Amira cooks coffee today."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Open road, sealed doorway",
+      "body": "Begin with a full plate and an empty plate side by side in the mind, because the object decides which verb belongs in a sentence. Ana jede hljeb sada keeps bread on the plate during the eating, and the open verb jesti fits that unfinished picture at the table. Ana pojede hljeb i onda pije kahvu empties the plate first, and the sealed verb pojesti fits that finished sequence in the morning. Emir pije čaj polako keeps conversation open beside the cup, while Emir popije čaj i onda čita novine seals the cup before reading.\n\nSequence signs make the sealed wardrobe behave in present sentences without pretending the action happens right now. Kad pojedeš hljeb piješ kahvu puts finishing before drinking in a timetable sentence at a kitchen table. Kad popijem čaj čitam novine signs the same order for a first person morning routine at home. Čim napišem pismo idem na pijacu would sign letter finishing before market going in a fuller sequence sentence later. Open verbs fill the stretches between timetable signs during ordinary mornings in houses across the old town.\n\nCommands train the ear fastest at real tables, because hosts urge finishing and continuing in the same friendly breath. Pojedi hljeb do kraja and popij kahvu prije odlaska seal food and drink before a guest leaves the house. Jedi hljeb polako and pij čaj polako keep the same food and drink open beside the same plates and cups. Say one open sentence and one sealed sentence for every object on the table, because contrast fixes aspect faster than definitions alone.",
+      "bodyBs": "Počnite s punim tanjirom i praznim tanjirom jedan pored drugoga u glavi, jer predmet odlučuje koji glagol pripada rečenici za stolom. Rečenica Ana jede hljeb sada drži hljeb na tanjiru tokom jedenja i otvoreni glagol jesti pristaje toj nedovršenoj slici za stolom. Ana pojede hljeb i onda pije kahvu prazni tanjir najprije i zapečaćeni glagol pojesti pristaje tom dovršenom slijedu ujutro u kuhinji. Emir pije čaj polako drži razgovor otvorenim pored šalice, a Emir popije čaj i onda čita novine zapečaćuje šalicu prije čitanja novina.\n\nZnakovi slijeda čine da se zapečaćena garderoba ponaša u prezentnim rečenicama bez pretvaranja da se radnja dešava baš sada. Rečenica Kad pojedeš hljeb piješ kahvu stavlja dovršavanje prije pijenja u rečenici reda vožnje za kuhinjskim stolom u kući. Kad popijem čaj čitam novine potpisuje isti red za jutarnju rutinu prvog lica kod kuće s gostima za stolom. Čim napišem pismo idem na pijacu potpisalo bi dovršavanje pisma prije odlaska na pijacu u punijoj rečenici slijeda kasnije.\n\nNaredbe najbrže treniraju uho za pravim stolovima, jer domaćini potiču dovršavanje i nastavljanje u istom prijateljskom dahu za stolom. Pojedi hljeb do kraja i popij kahvu prije odlaska zapečaćuju hranu i piće prije nego gost napusti kuću za ulicu. Jedi hljeb polako i pij čaj polako drže istu hranu i piće otvorenima pored istih tanjira i šalica na stolu u kući. Recite jednu otvorenu rečenicu i jednu zapečaćenu rečenicu za svaki predmet na stolu, jer kontrast pričvršćuje vid brže od definicija samih na papiru.",
+      "tips": [
+        "Picture the plate first, because full plates take jesti and empty plates take pojesti.",
+        "Read kad clauses as timetable signs, because sealed presents order actions rather than show them.",
+        "Urge with pojedi and popij at the table, because commands make completion unmistakable."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Eat, drink, and finish at one table",
+      "body": "Rehearse a full breakfast in both wardrobes, because eating and drinking pairs belong together at one ordinary morning table. Amira kuha kahvu while Ana jede hljeb and Emir pije čaj sets the open scene before any plate empties in the bright kitchen during the slow first minutes of the morning. Ana pojede hljeb i onda pije kahvu sa šećerom moves the scene into sequence with a finished plate and a sealed cup. Emir popije čaj i onda čita novine repeats that finished order for the second guest beside the same worn wooden table surface in the warm kitchen air.\n\nHosts speak in commands next, because kitchen tables run on gentle urgency between bites and sips with friends. Pojedi hljeb do kraja molim pushes the sealed verb toward a guest who still hesitates over the last piece of bread. Jedi polako u kuhinji would mix a place phrase awkwardly, so say jedi hljeb polako za stolom u kuhinji for natural table speech. Popij kahvu prije odlaska seals the farewell cup before coats gather at the café door in the morning light outside.\n\nWriting closes the rehearsal, because a letter belongs to the same morning table beside bread and cups for guests. Ana piše bilježnicu olovkom in progress while Emir jede hljeb beside her at the same table in the kitchen. Ana napiše pismo i stavlja ga u torbu danas finishes the letter for a bag before anyone stands up from the table. Piši polako keeps a guest writing open ended, and napiši pismo seals that same desk work into a finished errand.",
+      "bodyBs": "Uvježbajte cijeli doručak u obje garderobe, jer parovi jedenja i pijenja pripadaju zajedno za jednim običnim jutarnjim stolom u kuhinji. Rečenica Amira kuha kahvu dok Ana jede hljeb i Emir pije čaj postavlja otvorenu scenu prije nego bilo koji tanjir postane prazan u kuhinji. Ana pojede hljeb i onda pije kahvu sa šećerom pomiče scenu u slijed s dovršenim tanjirom i zapečaćenom šalicom za stolom. Emir popije čaj i onda čita novine ponavlja taj dovršeni red za drugog gosta pored iste drvene površine stola u kući.\n\nDomaćini zatim govore naredbama, jer kuhinjski stolovi teku blagom hitnošću između zalogaja i gutljaja s prijateljima za stolom. Pojedi hljeb do kraja molim gura zapečaćeni glagol prema gostu koji još oklijeva oko posljednjeg komada hljeba na tanjiru. Jedi polako u kuhinji miješalo bi frazu mjesta nespretno, pa recite jedi hljeb polako za stolom u kuhinji za prirodan govor za stolom. Popij kahvu prije odlaska zapečaćuje šalicu za rastanak prije nego kaputi okupe se na vratima kafića u jutarnjem svjetlu vani.\n\nPisanje zatvara probu, jer pismo pripada istom jutarnjem stolu pored hljeba i šalica za goste u kuhinji kod kuće. Ana piše bilježnicu olovkom u toku dok Emir jede hljeb pored nje za istim stolom u kuhinji ujutro kod kuće. Ana napiše pismo i stavlja ga u torbu danas dovršava pismo za torbu prije nego iko ustane od stola u kuhinji. Piši polako drži pisanje gosta otvorenim, a napiši pismo zapečaćuje isti rad za stolom u dovršenu obavezu za taj dan.",
+      "tips": [
+        "Open the scene with Amira kuha kahvu, because cooking starts breakfast before plates move.",
+        "Sequence with pojede and then pije, because finished bread orders the coffee that follows.",
+        "Close with napiši pismo for a bag, because sealed writing turns desk work into an errand."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Bread, coffee, and a finished letter",
+      "body": "Ana spends the whole morning at Amira kitchen table, because bread, coffee, and a letter for her sister share one wooden surface today. Amira kuha kahvu in the small pot while Ana jede hljeb slowly beside the window in clear morning light from the street. Emir pije čaj sa šećerom across the table and čita novine after he popije čaj in the finished order for guests. Ana piše bilježnicu olovkom fills the open middle of the morning while cups steam and bread travels toward completion.\n\nHost urging turns the middle into an ending before anyone thinks about leaving the warm kitchen for the street outside. Pojedi hljeb do kraja Ana laughs at the command and finishes the last piece beside the empty plate on the table. Popij kahvu sa šećerom prije odlaska seals her cup before the letter errand begins at the same crowded wooden table. Jedi hljeb polako would have kept eating open ended, and the laughter shows that both commands belong in warm kitchen speech.\n\nThe letter finishes last because Ana napiše pismo i stavlja ga u torbu danas only after coffee and bread reach their sealed ends. Piši polako olovkom u bilježnicu kod kuće danas kept the morning writing gentle and unfinished until the final lines arrived. Napiši pismo olovkom u bilježnicu kod kuće danas would be the command that seals those lines into a finished letter for travel. She stands with an empty plate, a finished cup, and a sealed letter, because aspect has done its work at one table. Aspect closes the morning at the table before streets and shops take over outside.",
+      "bodyBs": "Ana provodi cijelo jutro za kuhinjskim stolom Amire, jer hljeb, kahva i pismo za njenu sestru dijele jednu drvenu površinu danas u kući. Amira kuha kahvu u malom loncu dok Ana jede hljeb polako pored prozora u jutarnjem svjetlu s ulice. Emir pije čaj sa šećerom preko stola i čita novine nakon što popije čaj u dovršenom redu za goste u kuhinji. Ana piše bilježnicu olovkom ispunjava otvorenu sredinu jutra dok šalice pare i hljeb putuje prema dovršenju za stolom.\n\nPotiče domaćina pretvara sredinu u kraj prije nego iko pomisli na napuštanje tople kuhinje za ulicu vani u gradu. Pojedi hljeb do kraja Ana se smije naredbi i dovršava posljednji komad pored praznog tanjira na stolu u kuhinji. Popij kahvu sa šećerom prije odlaska zapečaćuje njenu šalicu prije nego obaveza pisma počne za istim prepunim drvenim stolom. Jedi hljeb polako držalo bi jedenje otvorenim, a smijeh pokazuje da obje naredbe pripadaju toplom govoru u kuhinji među prijateljima.\n\nPismo završava posljednje jer rečenica Ana napiše pismo i stavlja ga u torbu danas dolazi tek nakon što kahva i hljeb dostignu svoje zapečaćene krajeve za stolom. Piši polako olovkom u bilježnicu kod kuće danas držalo je jutarnje pisanje blagim i nedovršenim do dolaska posljednjih redova u bilježnici. Napiši pismo olovkom u bilježnicu kod kuće danas bila bi naredba koja zapečaćuje te redove u dovršeno pismo za putovanje u torbi. Ona stoji s praznim tanjirom, dovršenom šalicom i zapečaćenim pismom, jer je vid obavio svoj posao za jednim stolom u kuhinji.",
+      "tips": [
+        "Let bread finish before coffee seals, because pojede orders the morning sequence naturally.",
+        "Laugh with pojedi at the table, because host commands carry warmth rather than pressure.",
+        "Finish the letter last into the bag, because napiše turns morning writing into travel."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Bread finishes, a letter closes",
+    "setting": "Amira kitchen table in the Sarajevo old town across one whole morning with bread, coffee, tea, a notebook, and a letter for a sister in another town. Amira cooks coffee while guests eat in progress, urges them to finish bread and cups with warm commands, reads a finished list for the market, and watches Ana seal a letter into her bag while Mrvica sleeps beside a clean empty plate.",
+    "lines": [
       {
-        "id": "t1",
-        "prompt": "Mid-cup. I am drinking coffee.",
-        "options": [
-          "Pijem kahvu.",
-          "Popijem kahvu.",
-          "Piti sam kahvu."
-        ],
-        "correctIndex": 0,
-        "explanation": "Open twin for action in progress."
+        "speaker": "Amira",
+        "bosnian": "Kuham kahvu u džezvi dok vi jedete hljeb za stolom.",
+        "english": "I cook coffee in a pot while you eat bread at the table."
       },
       {
-        "id": "t2",
-        "prompt": "Tell Emir to drink the coffee up.",
-        "options": [
-          "Pij kahvu.",
-          "Popij kahvu.",
-          "Jedem kahvu."
-        ],
-        "correctIndex": 1,
-        "explanation": "Sealed twin for the finish."
+        "speaker": "Ana",
+        "bosnian": "Jedem hljeb polako za stolom i pijem kahvu sa šećerom.",
+        "english": "I eat bread slowly at the table and drink coffee with sugar."
       },
       {
-        "id": "t3",
-        "prompt": "Habit. I eat bread.",
-        "options": [
-          "Jedem hljeb.",
-          "Pojedem hljeb.",
-          "Uradi hljeb."
-        ],
-        "correctIndex": 0,
-        "explanation": "Open twin for habit."
+        "speaker": "Emir",
+        "bosnian": "Pijem čaj sa šećerom i čitam novine na stolu mirno.",
+        "english": "I drink tea with sugar and read the newspaper on the table calmly."
       },
       {
-        "id": "t4",
-        "prompt": "Tell Ana to eat the burek up.",
-        "options": [
-          "Jedi burek.",
-          "Pojedi burek.",
-          "Jedem burek."
-        ],
-        "correctIndex": 1,
-        "explanation": "Pojesti is the sealed twin."
+        "speaker": "Amira",
+        "bosnian": "Pojedi hljeb do kraja, molim, prije odlaska iz kuhinje.",
+        "english": "Eat up the bread completely, please, before leaving the kitchen."
       },
       {
-        "id": "t5",
-        "prompt": "Get that done.",
-        "options": [
-          "Radi to.",
-          "Uradi to.",
-          "Idi to."
-        ],
-        "correctIndex": 1,
-        "explanation": "Uraditi seals raditi."
+        "speaker": "Ana",
+        "bosnian": "Kad pojedem hljeb, pijem kahvu u kuhinji ujutro.",
+        "english": "When I eat up the bread, I drink coffee in the kitchen in the morning."
       },
       {
-        "id": "t6",
-        "prompt": "Is pojesti already past tense?",
-        "options": [
-          "Yes. Sealed means past.",
-          "No. Sealed means finished as a kind of action.",
-          "Yes. Only with coffee."
-        ],
-        "correctIndex": 1,
-        "explanation": "Past is Chapter 10. Aspect is finish-line."
+        "speaker": "Emir",
+        "bosnian": "Kad popijem čaj, čitam novine na stolu kod Amire.",
+        "english": "When I drink up the tea, I read the newspaper on the table at Amira's."
       },
       {
-        "id": "t7",
-        "prompt": "I am going to the bridge, still on the way.",
-        "options": [
-          "Idem na most.",
-          "Otiđi na most.",
-          "Popij na most."
-        ],
-        "correctIndex": 0,
-        "explanation": "Open ići for going in progress."
+        "speaker": "Amira",
+        "bosnian": "Popij kahvu sa šećerom prije odlaska iz kafića danas.",
+        "english": "Drink up coffee with sugar before leaving the café today."
       },
       {
-        "id": "t8",
-        "prompt": "Which pair matches drink / drink up?",
-        "options": [
-          "jesti / pojesti",
-          "piti / popiti",
-          "ići / raditi"
-        ],
-        "correctIndex": 1,
-        "explanation": "Piti open. Popiti sealed."
+        "speaker": "Ana",
+        "bosnian": "Pišem bilježnicu olovkom i pijem kahvu za stolom polako.",
+        "english": "I write my notebook with a pencil and drink coffee slowly at the table."
       },
       {
-        "id": "t9",
-        "prompt": "Someone always picks the sealed twin for every present sentence. What went wrong?",
-        "options": [
-          "Nothing. Sealed is safer.",
-          "They forgot open verbs cover habits and progress.",
-          "They needed a leftover noun ending."
-        ],
-        "correctIndex": 1,
-        "explanation": "Open verbs are normal for mid-action and habits."
+        "speaker": "Emir",
+        "bosnian": "Jedi hljeb polako i čitaj novine za stolom kod Amire.",
+        "english": "Eat bread slowly and read the newspaper at the table at Amira's."
       },
       {
-        "id": "t10",
-        "prompt": "You must eat the bread up. Which line?",
-        "options": [
-          "Moraš jesti hljeb.",
-          "Moraš pojesti hljeb.",
-          "Nemoj pojesti hljeb."
-        ],
-        "correctIndex": 1,
-        "explanation": "Morati often takes the sealed twin for a finish-it obligation. Moraš pojesti is on the Look shelf."
+        "speaker": "Amira",
+        "bosnian": "Napišem listu za pijacu i idem na pijacu ujutro danas.",
+        "english": "I write out the list for the market and go to the market this morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Napišem pismo za sestru i stavljam ga u torbu danas.",
+        "english": "I write out a letter for my sister and put it in my bag today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Piši polako olovkom i završi pismo za sestru danas ovdje.",
+        "english": "Write slowly with a pencil and finish the letter for your sister here today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pojedem hljeb, popijem kahvu i završavam pismo za sestru.",
+        "english": "I eat up the bread, drink up the coffee, and finish the letter for my sister."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-family-eating-a-meal-jpg"
   },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match open and sealed pairs",
+      "prompt": "Match each Bosnian verb pair to the open or sealed picture it carries at the table.",
+      "items": [
+        {
+          "left": "jesti",
+          "right": "eat along the way, plate still full"
+        },
+        {
+          "left": "pojesti",
+          "right": "eat up, plate ends empty"
+        },
+        {
+          "left": "piti",
+          "right": "drink along the way, cup still full"
+        },
+        {
+          "left": "popiti",
+          "right": "drink up, cup ends empty"
+        },
+        {
+          "left": "pisati",
+          "right": "write along the way, letter unfinished"
+        },
+        {
+          "left": "napisati",
+          "right": "write out, letter finished for travel"
+        },
+        {
+          "left": "jedi",
+          "right": "eat slowly, keep going command"
+        },
+        {
+          "left": "pojedi",
+          "right": "eat up completely command now"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the table sentence",
+      "prompt": "Match each Bosnian table sentence to the English action picture it completes.",
+      "items": [
+        {
+          "left": "Ana jede hljeb sada",
+          "right": "Ana is eating bread right now here"
+        },
+        {
+          "left": "Kad Ana pojede hljeb",
+          "right": "when Ana finishes the bread completely"
+        },
+        {
+          "left": "Emir pije čaj polako",
+          "right": "Emir drinks tea slowly in progress"
+        },
+        {
+          "left": "Kad Emir popije čaj",
+          "right": "when Emir finishes the tea completely"
+        },
+        {
+          "left": "Ana piše bilježnicu",
+          "right": "Ana is writing the notebook entry"
+        },
+        {
+          "left": "Ana napiše pismo",
+          "right": "Ana writes out the finished letter"
+        },
+        {
+          "left": "Popij kahvu prije odlaska",
+          "right": "drink up coffee before leaving here"
+        },
+        {
+          "left": "Piši polako olovkom",
+          "right": "write slowly with a pencil now"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type to eat in progress for bread still on the plate.",
+      "hint": "Jesti open verb",
+      "answer": "jesti"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type to eat up for bread finished from the plate.",
+      "hint": "Pojesti with po seal",
+      "answer": "pojesti"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type to drink in progress for tea at the café table.",
+      "hint": "Piti open verb",
+      "answer": "piti"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type to drink up for a cup finished before leaving.",
+      "hint": "Popiti with po seal",
+      "answer": "popiti"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type to write in progress for a notebook entry underway.",
+      "hint": "Pisati open verb",
+      "answer": "pisati"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type to write out for a letter finished into a bag.",
+      "hint": "Napisati with na seal",
+      "answer": "napisati"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type she eats in progress for Ana at the kitchen table.",
+      "hint": "Jede open form",
+      "answer": "jede"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type she eats up in the kad sequence after bread.",
+      "hint": "Pojede sealed form",
+      "answer": "pojede"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type she drinks in progress for Emir with tea slowly.",
+      "hint": "Pije verb never noun here",
+      "answer": "pije"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type she drinks up in the kad sequence after tea.",
+      "hint": "Popije sealed form",
+      "answer": "popije"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type she writes in progress for Ana in her notebook.",
+      "hint": "Piše open form with š",
+      "answer": "piše"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type she writes out for Ana letter into the bag.",
+      "hint": "Napiše sealed form",
+      "answer": "napiše"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type eat slowly command for a guest at the table.",
+      "hint": "Jedi open command",
+      "answer": "jedi"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type eat up completely command for the last piece.",
+      "hint": "Pojedi sealed command",
+      "answer": "pojedi"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type drink up command before leaving the café.",
+      "hint": "Popij sealed command",
+      "answer": "popij"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type write out command for a letter finished today.",
+      "hint": "Napiši sealed command",
+      "answer": "napiši"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type write slowly command for a notebook entry underway.",
+      "hint": "Piši open command",
+      "answer": "piši"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type she cooks coffee for Amira at home every morning.",
+      "hint": "Kuha never kuva in Bosnian",
+      "answer": "kuha"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Crumbs tell the aspect story",
+      "body": "An enamel plate after breakfast carries the whole aspect lesson in crumbs scattered across a clean white surface. Ana jede hljeb while the plate still holds bread for the next bite at the kitchen table. Ana pojede hljeb finishes that same plate until only crumbs remain beside a finished cup of coffee. Hosts read crumbs the way sailors read clouds over the harbour before a morning departure. Pojedi hljeb do kraja sounds affectionate because an empty plate proves the visit was welcome here. Mrvica sleeping beside results proves the same lesson without any words at all from the table. Plates remember completion long after mouths have forgotten the commands that urged them. Sailors reading harbour clouds and hosts reading crumbs both trust visible signs over spoken promises at breakfast. A clean plate beside a sleeping cat tells the whole grammar story better than a definition on paper.",
+      "bodyBs": "Emajlirani tanjir nakon doručka nosi cijelu lekciju o vidu u mrvicama rasutim po čistoj bijeloj površini za stolom. Ana jede hljeb dok tanjir još drži hljeb za sljedeći zalogaj za kuhinjskim stolom ujutro kod kuće. Ana pojede hljeb dovršava isti tanjir dok ostanu samo mrvice pored dovršene šalice kahve na stolu. Domaćini čitaju mrvice onako kako mornari čitaju oblake nad lukom prije jutarnjeg odlaska u grad. Pojedi hljeb do kraja zvuči nježno jer prazan tanjir dokazuje da je posjeta bila dobrodošla u kući. Mornari koji čitaju oblake nad lukom i domaćini koji čitaju mrvice oboje vjeruju vidljivim znakovima više od obećanja. Čist tanjir pored spavajuće mačke priča cijelu gramatičku priču bolje od definicije na papiru za stolom.",
+      "imageId": "funfact-writing-a-letter-of-resignation-jpg"
+    },
+    {
+      "title": "Farewell cups seal visits",
+      "body": "Coffee drinking at a café door separates a lingering visit from a sealed goodbye in one small spoken command. Emir pije čaj polako keeps the morning open while newspapers and notebooks share the wooden table surface. Popij kahvu sa šećerom prije odlaska closes that same visit before coats gather at the narrow doorway threshold. The sealed verb popiti carries no rudeness at all in a warm host voice across a crowded café table. Ana hears the command as kindness because finishing proves the coffee was welcome in the first place. Empty cups at the door therefore speak louder than clocks on the wall above the counter. Completion tastes like hospitality when the voice stays gentle. Regulars at the café door time their last sip by the same gentle command from a smiling host voice. An empty cup carried to the counter closes a visit more politely than any clock on the wall could.",
+      "bodyBs": "Pijenje kahve na vratima kafića odvaja produljenu posjetu od zapečaćenog rastanka jednom malom govornom naredbom za stolom. Emir pije čaj polako drži jutro otvorenim dok novine i bilježnice dijele drvenu površinu stola u kafiću s prijateljima. Popij kahvu sa šećerom prije odlaska zatvara istu posjetu prije nego kaputi okupe se na uskom pragu vrata kafića. Zapečaćeni glagol popiti ne nosi nikakvu nepristojnost u toplom glasu domaćina preko prepunog stola u kafiću. Stalni gosti na vratima kafića mjere posljednji gutljaj istom blagom naredbom iz nasmijanog glasa domaćina. Prazna šalica odnesena do šaltera zatvara posjetu pristojnije od bilo kojeg sata na zidu iznad kase."
+    },
+    {
+      "title": "Letters finish into bags",
+      "body": "A letter travelling to another town must be sealed in sense before any envelope closes over the folded paper. Ana piše bilježnicu olovkom keeps morning notes open ended beside a cooling cup on the kitchen table surface. Ana napiše pismo i stavlja ga u torbu danas seals that same desk work into an errand for the street outside. Piši polako protects handwriting from hurry while napiši pismo protects the journey from unfinished sentences. Amira piše listu za pijacu becomes Amira napiše listu i ide na pijacu in one market morning sequence. Paper objects therefore carry aspect into pockets bags and post offices. Finished writing travels farther than unfinished writing ever does. Post offices accept finished letters happily while unfinished notebook pages stay safely at home on desks. A market list sealed by a stopped pencil sends its owner out the door with complete morning confidence.",
+      "bodyBs": "Pismo koje putuje u drugi grad mora biti zapečaćeno u smislu prije nego bilo kakva kovertа zatvori presavijeni papir za stolom. Ana piše bilježnicu olovkom drži jutarnje bilješke otvorenima pored hladne šalice na površini kuhinjskog stola u kući. Ana napiše pismo i stavlja ga u torbu danas zapečaćuje isti rad za stolom u obavezu za ulicu vani u gradu. Piši polako čuva rukopis od žurbe dok napiši pismo čuva putovanje od nedovršenih rečenica u pismu. Pošte rado prihvataju dovršena pisma dok nedovršene stranice bilježnice sigurno ostaju kod kuće za stolovima. Lista za pijacu zapečaćena zaustavljenom olovkom šalje vlasnika kroz vrata s potpunom jutarnjom sigurnošću."
+    },
+    {
+      "title": "Po and na stamp completion",
+      "body": "Small prefixes at the front of Bosnian verbs work like seals pressed into warm wax on an envelope. Po stamps pojesti and popiti with completion before bread or tea even reaches the mouth at a table. Na stamps napisati with the same finished picture for a letter moving toward a bag and a street outside. Jesti piti and pisati travel without those stamps while actions remain open ended around kitchen tables. Learners hear the stamp syllable first and know the plate or letter will end inside the sentence. Amira kuha kahvu stays outside the pair system while guests finish her cooking work at the table. Prefix music therefore announces endings before verbs even begin. Envelope seals and verb prefixes share one job in daily life across kitchens desks and café counters. Hearing po or na first lets a listener picture the finished plate before the sentence even ends.",
+      "bodyBs": "Mali prefiksi na početku bosanskih glagola rade kao pečati utisnuti u topao vosak na koverti za pismo na stolu. Po udara pojesti i popiti dovršenjem prije nego hljeb ili čaj uopće stigne do usta za stolom u kući. Na udara napisati istom dovršenom slikom za pismo koje se kreće prema torbi i ulici vani u gradu. Jesti piti i pisati putuju bez tih pečata dok radnje ostaju otvorene oko kuhinjskih stolova s gostima. Pečati na kovertama i prefiksi glagola dijele jedan posao u svakodnevnom životu kroz kuhinje stolove i šaltere. Čevši po ili na najprije slušatelj može zamisliti dovršeni tanjir prije nego rečenica uopće završi govor."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 9 quiz. Eat versus eat up",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What is today’s system?",
+        "question": "What does jesti picture in Ana jede hljeb sada at the table?",
         "options": [
-          "Open versus sealed verb twins",
-          "Name-it versus want-it on nouns",
-          "Clitics in second place",
-          "Future with ću only"
+          "Bread finished completely from the plate there",
+          "Eating in progress with bread still remaining there",
+          "Bread waiting uncooked inside a hot oven there",
+          "Bread called by name across the street there"
         ],
-        "correctIndex": 0,
-        "explanation": "Vid means aspect. Two verbs for one English verb."
+        "correctIndex": 1,
+        "explanation": "Jesti carries eating in progress while bread still remains on the plate during that kitchen scene. The open verb pictures the middle of breakfast rather than its sealed ending at the table.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "Pijem kahvu is which twin?",
+        "question": "What does pojesti add to the same plate in Ana pojede hljeb?",
         "options": [
-          "Sealed",
-          "Open",
-          "Past",
-          "A noun job"
+          "Completion until the plate ends empty there",
+          "Cooking begun inside a small hot pot there",
+          "Calling a guest across the stones loudly there",
+          "Sugar stirred into coffee in a small cup there"
         ],
-        "correctIndex": 1,
-        "explanation": "Mid-cup uses the open twin piti."
+        "correctIndex": 0,
+        "explanation": "Pojesti seals the eating action until the bread is finished and the plate ends empty at the table. The po prefix stamps completion before the action even begins in that sentence.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Popij kahvu tells someone to do what?",
+        "question": "Emir pije čaj polako keeps which picture open at the café table?",
         "options": [
-          "Start liking coffee",
-          "File coffee as leftover",
-          "Drink the coffee up",
-          "Switch to past tense"
+          "A finished cup before newspaper reading there",
+          "Drinking in progress beside an unfinished cup there",
+          "Tea poured into a letter envelope there today",
+          "Coffee cooked inside a copper pot there now"
         ],
-        "correctIndex": 2,
-        "explanation": "Popiti is the sealed twin."
+        "correctIndex": 1,
+        "explanation": "Piti keeps drinking in progress while Emir talks slowly over tea with sugar at the café table. Popiti would seal that same cup before newspaper reading begins in a sequence sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "Why is pojesti not already the past?",
+        "question": "Why does Kad Ana pojede hljeb pije kahvu use a sealed present?",
         "options": [
-          "Because Bosnian has no past",
-          "Because burek is she",
-          "Because prefixes erase tense",
-          "Because sealed means finished as a kind of action, not time alone"
+          "Because pojede points at finishing before coffee there",
+          "Because pojede means cooking bread in an oven there",
+          "Because pojede calls Ana across the kitchen loudly there",
+          "Because pojede names bread as a leftover pile there"
         ],
-        "correctIndex": 3,
-        "explanation": "Chapter 10 adds sam and gender. Aspect is the finish-line."
+        "correctIndex": 0,
+        "explanation": "Kad Ana pojede hljeb places finished bread before coffee in a timetable sequence at the kitchen table. Sealed presents point at the finish line rather than ongoing action in that room.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Raditi pairs with which sealed twin?",
+        "question": "What is careful truth about sealed present forms in this chapter?",
         "options": [
-          "uraditi",
-          "otići",
-          "popiti",
-          "željeti"
+          "They always mean happening right now everywhere there",
+          "They point at completion in sequences and commands there",
+          "They forbid kad clauses in Bosnian sentences there",
+          "They replace open verbs in every breakfast scene there"
         ],
-        "correctIndex": 0,
-        "explanation": "Uraditi means get it done."
+        "correctIndex": 1,
+        "explanation": "Sealed presents point at completion inside kad sequences and commands rather than ongoing scenes at a table. Learners meet pojede and popije mainly after kad or in urging commands to guests.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "What comes next?",
+        "question": "Pojedi hljeb do kraja urges which result at a kitchen table?",
         "options": [
-          "A seven-job noun chart",
-          "Only polite commands",
-          "Past tense with sam and -o / -la / -lo",
-          "Adjective matching only"
+          "Bread kept partly on the plate for later there",
+          "Bread finished completely before leaving the table there",
+          "Bread cooked slowly inside a copper pot there",
+          "Bread read aloud from a notebook page there"
         ],
-        "correctIndex": 2,
-        "explanation": "Chapter 10 is prošlost. Gender shows up on the past form."
+        "correctIndex": 1,
+        "explanation": "Pojedi urges the guest to finish the bread completely before leaving the kitchen table for the street. The sealed command carries warmth rather than rudeness in a host voice at breakfast.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q7",
+        "question": "Jedi hljeb polako keeps which opposite picture beside the same plate?",
+        "options": [
+          "Eating open ended and unhurried at the table there",
+          "Eating finished completely before any coffee arrives there",
+          "Cooking bread inside a pot on the stove there",
+          "Writing bread as a word in a notebook there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jedi keeps eating open ended beside the plate while the guest takes bread slowly at the kitchen table. The open command protects the unhurried middle of breakfast from any sealed pressure.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Popij kahvu sa šećerom prije odlaska seals which farewell moment?",
+        "options": [
+          "A cup finished before leaving the café door there",
+          "A cup poured for the first time that morning there",
+          "Coffee called by name across the street there",
+          "Sugar cooked inside a džezva pot there today now"
+        ],
+        "correctIndex": 0,
+        "explanation": "Popij seals the farewell cup before coats gather at the café door in the morning light outside. Kahvu stays accusative because it is the drink being finished in that command sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q9",
+        "question": "Ana piše bilježnicu olovkom pictures which writing stage at the desk?",
+        "options": [
+          "A letter already sealed inside a travel bag there",
+          "Notebook writing in progress beside a cooling cup there",
+          "A market list finished before the pencil stops there",
+          "A newspaper read completely on the kitchen table there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pisati keeps notebook writing in progress beside a cooling cup while the morning continues around the table. Napisati would seal a specific letter into a bag before the writer stands up today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Ana napiše pismo i stavlja ga u torbu orders which sequence?",
+        "options": [
+          "Bagging an unfinished letter before writing ends there",
+          "Writing out the letter before putting it in the bag there",
+          "Cooking coffee before any letter reaches the desk there",
+          "Calling a sister across the street before writing there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Napiše seals the letter first and stavlja ga u torbu receives that finished letter into the bag afterward. The na prefix stamps completion before the bag action begins in that sequence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Piši polako olovkom keeps which desk picture open for a guest?",
+        "options": [
+          "Writing continuing slowly through an unfinished entry there",
+          "Writing sealed completely into a travel bag there now",
+          "Bread eaten slowly beside a cooling cup there today",
+          "Tea drunk slowly beside a newspaper page there today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Piši keeps the pencil moving slowly through an unfinished notebook entry at a kitchen desk this morning. Napiši pismo would seal that same desk work into a finished letter for travel.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Napiši pismo olovkom seals which object into existence at the desk?",
+        "options": [
+          "A specific finished letter before standing up there",
+          "Bread eaten completely from an enamel plate there",
+          "Tea drunk completely from a small glass there now",
+          "Coffee cooked completely inside a small pot there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Napiši seals a specific letter into finished existence before the writer stands from the desk at home. Pismo remains a leftover pile noun while the sealed verb decides its completion picture.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Amira piše listu becomes Amira napiše listu i ide na pijacu. What changed?",
+        "options": [
+          "List in progress became finished before market going there",
+          "Market going became list writing after shopping there",
+          "Coffee cooking became bread eating at the table there",
+          "Letter sealing became notebook writing at the desk there"
+        ],
+        "correctIndex": 0,
+        "explanation": "The list moves from pisati in progress to napisati finished before market going begins in that sequence. Open and sealed writing therefore order a whole market morning at the kitchen table.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Which word keeps pije as verb apart from piće as noun here?",
+        "options": [
+          "Pije carries drinking action while piće names a drink there",
+          "Pije names a drink while piće carries drinking action there",
+          "Both words mean finishing a cup completely there today",
+          "Both words mean cooking coffee in a pot there today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pije carries drinking action as a verb while piće names a drink as a thing on a tray at the table. Aspect pairs attach to the verb pije family rather than to the noun piće in sentences.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Amira kuha kahvu still anchors the breakfast. Why does kuha matter here?",
+        "options": [
+          "Because kuha is the sealed partner of jesti there",
+          "Because kuha is standard Bosnian for cooking coffee there",
+          "Because kuha means drinking up a farewell cup there",
+          "Because kuha replaces napiši in letter sentences there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu anchors the cooking scene with the standard Bosnian verb kuha in a small pot. The variant kuva never belongs in Bosnian teaching sentences at any breakfast table here.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Which hearing check catches completion in kitchen speech most reliably?",
+        "options": [
+          "Po or na stamp at the front of the verb there",
+          "Final vowel of the bread noun on the plate there",
+          "Colour of the cup sitting beside the notebook there",
+          "Speed of the pencil moving across the notebook there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Po in pojesti popiti or na in napisati stamps completion at the front of the verb in kitchen speech. Listeners hear that stamp before plates letters or cups show their finished results.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "Why do hosts use pojedi without sounding rude at the table?",
+        "options": [
+          "Because finishing food signals that the visit mattered there",
+          "Because sealed verbs are forbidden in Bosnian homes there",
+          "Because guests hear commands as clocks hanging there",
+          "Because bread always disappears without any verb there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pojedi sounds affectionate because an empty plate proves the meal and the visit were welcome at that home. Hosts therefore urge completion as hospitality rather than pressure during breakfast.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "Kad Emir popije čaj čita novine orders the morning how?",
+        "options": [
+          "Newspaper reading before tea finishing at the table there",
+          "Tea finishing completely before newspaper reading begins there",
+          "Coffee cooking before bread eating starts there now today",
+          "Letter writing before market going begins there today now"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kad Emir popije čaj seals the cup before čita novine begins reading in that calm morning routine. The timetable sign therefore orders finished tea ahead of the newspaper action at the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Which sentence correctly drinks up coffee with accusative kahvu kept?",
+        "options": [
+          "Popij kahva sa šećerom prije odlaska iz kafića danas",
+          "Popij kahvu sa šećerom prije odlaska iz kafića danas",
+          "Popij kahve sa šećerom prije odlaska iz kafića danas",
+          "Popij kahvom sa šećerom prije odlaska iz kafića danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Popij kahvu keeps kahvu accusative because the coffee is the drink being finished by that sealed command. Aspect changes the verb picture without changing the case job of the wanted drink.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "Ana želi Emira belongs where in aspect teaching scenes?",
+        "options": [
+          "As a self object drill spoken by Ana herself there",
+          "As a third person story sentence about Ana and Emir there",
+          "As a sealed command urging Emir to finish coffee there",
+          "As a locative place phrase inside a hot pot there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana želi Emira stays third person because it describes Ana wanting Emir inside a story rather than a self object drill. Aspect chapters keep that lock intact while verbs gain completion pictures.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Which opening best fits Amira urging a guest to finish bread warmly?",
+        "options": [
+          "Jedi hljeb polako do kraja za stolom u kuhinji danas",
+          "Pojedi hljeb do kraja za stolom u kuhinji danas molim",
+          "Piše hljeb do kraja za stolom u kuhinji danas molim",
+          "Kuha hljeb do kraja za stolom u kuhinji danas molim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pojedi hljeb do kraja urges completion with molim softening the sealed command at a warm kitchen table. Jedi polako would keep the same bread open ended rather than finished on the plate.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "What object test chooses between jesti and pojesti most reliably?",
+        "options": [
+          "Whether bread still remains unfinished on the plate there",
+          "Whether the host speaks loudly across the kitchen there",
+          "Whether the cup holds sugar or stays black there today",
+          "Whether the letter travels by bag or by pocket there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bread remaining unfinished on the plate calls jesti while bread vanished from the plate calls pojesti at the table. Object pictures therefore choose aspect faster than definitions memorised from a chart alone.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Pismo napisano appears as a picture. Why does the chapter not chase it?",
+        "options": [
+          "Because passive participles belong to a later fuller system there",
+          "Because letters never finish in Bosnian homes there at all",
+          "Because sealed verbs forbid finished objects in sentences there",
+          "Because notebooks dislike travel pictures in their pages there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pismo napisano names the finished letter picture without opening the whole passive system in this chapter. Learners stay with commands sequences and pair choices that the breakfast table can check today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What habit closes the morning of bread coffee and letter?",
+        "options": [
+          "Guessing aspect from English word order there quickly",
+          "Checking plates cups and letters for finished results there",
+          "Splitting every verb into prefix letters alone there",
+          "Calling every object as if naming a person there now"
+        ],
+        "correctIndex": 1,
+        "explanation": "Checking an empty plate finished cup and sealed letter closes the morning with visible aspect results. Learners carry that object test into every later pair choice at tables and desks.",
+        "skill": "culture"
       }
     ]
   },
   "next": {
-    "body": "You now know why jesti and pojesti both translate eat, and why the sealed twin is not automatically past. Chapter 10 hangs sam and the gender endings -o, -la, and -lo on those same verbs. Emir was there and Ana was there will finally split on the doing-word.",
+    "body": "Open and sealed verbs now divide every breakfast and letter into journeys and arrivals you can see on plates and desks. Chapter 10 builds past stories with sam si je and participles, because yesterday will need its own verb wardrobe beside today. Bring the aspect pair pictures from this kitchen morning, and keep pojedi hljeb beside the past tense stories ahead.",
     "chapter": 10
   },
+  "speakTargets": [
+    0,
+    3,
+    10
+  ],
   "imageSlots": {
-    "hero": "burek",
-    "afterPattern": "kahva",
-    "afterNerd": "most"
+    "hero": "hero-delicious-plate-of-grilled-meat-served-with-cris",
+    "afterPattern": "detail-finished-meal-empty-plate-at-highgate-cricket-cl",
+    "afterNerd": "funfact-writing-a-letter-of-resignation-jpg"
   },
   "images": [
     {
-      "id": "burek",
-      "alt": "Polygon painting of a tray of golden burek pastry",
-      "localPath": "/images/book1/day-08-burek.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Burek_photo_Moma_SM.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABurek_photo_Moma_SM.jpg",
-      "author": "photo Moma SM",
-      "license": "CC BY-SA 4.0",
-      "credit": "Burek",
-      "grammarCaption": "Jedem burek is the open bite, and pojesti is eat the burek up when the tray is the finish line."
-    },
-    {
-      "id": "kahva",
-      "alt": "Polygon painting of Bosnian coffee with džezva and fildžan on a copper tray",
-      "localPath": "/images/book1/day-03-kahva.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "author": "Michał Huniewicz",
+      "id": "hero-delicious-plate-of-grilled-meat-served-with-cris",
+      "alt": "A plate of grilled meat shows jesti in progress beside pojesti when the plate ends empty at a shared table.",
+      "localPath": "/images/grammar/ch-09-hero-delicious-plate-of-grilled-meat-served-with-cris.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Delicious_plate_of_grilled_meat_served_with_crispy_fries_and_fresh_vegetables_on_a_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ADelicious_plate_of_grilled_meat_served_with_crispy_fries_and_fresh_vegetables_on_a_wooden_table.jpg",
+      "author": "Shixart1985",
       "license": "CC BY 2.0",
-      "credit": "Bosnian coffee",
-      "grammarCaption": "Pijem kahvu keeps the cup open, while popiti seals the same drink as drink up."
+      "credit": "Grilled meat plate",
+      "grammarCaption": "A plate of grilled meat shows jesti in progress beside pojesti when the plate ends empty at a shared table."
     },
     {
-      "id": "most",
-      "alt": "Polygon painting of the old stone bridge crossing the Neretva in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
-      "author": "Julian Nyča",
-      "license": "CC BY-SA 3.0",
-      "credit": "Old Bridge, Konjic",
-      "grammarCaption": "Idem na most keeps going open, and otići seals leaving as the whole trip."
+      "id": "conversation-family-eating-a-meal-jpg",
+      "alt": "A family eating a meal at a table shows jede hljeb polako against a plate finished with pojedi before coffee.",
+      "localPath": "/images/grammar/ch-09-conversation-family-eating-a-meal-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Family_eating_a_meal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFamily_eating_a_meal.jpg",
+      "author": "Rhoda Baer (Photographer)",
+      "license": "Public domain",
+      "credit": "Family eating a meal",
+      "grammarCaption": "A family eating a meal at a table shows jede hljeb polako against a plate finished with pojedi before coffee."
+    },
+    {
+      "id": "detail-finished-meal-empty-plate-at-highgate-cricket-cl",
+      "alt": "An empty plate after a finished meal shows pojesti completed beside popij kahvu sealed before a farewell.",
+      "localPath": "/images/grammar/ch-09-detail-finished-meal-empty-plate-at-highgate-cricket-cl.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Finished_meal_empty_plate_at_Highgate_Cricket_Club%2C_Crouch_End%2C_angle_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFinished_meal_empty_plate_at_Highgate_Cricket_Club%2C_Crouch_End%2C_angle_view.jpg",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "credit": "Finished meal, empty plate",
+      "grammarCaption": "An empty plate after a finished meal shows pojesti completed beside popij kahvu sealed before a farewell."
+    },
+    {
+      "id": "funfact-writing-a-letter-of-resignation-jpg",
+      "alt": "A handwritten letter shows piše in progress becoming napiše pismo finished into a travel bag at a desk.",
+      "localPath": "/images/grammar/ch-09-funfact-writing-a-letter-of-resignation-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Writing_a_Letter_of_Resignation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWriting_a_Letter_of_Resignation.jpg",
+      "author": "CIPHR Connect",
+      "license": "CC BY 2.0",
+      "credit": "Writing a letter",
+      "grammarCaption": "A handwritten letter shows piše in progress becoming napiše pismo finished into a travel bag at a desk."
     }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "G.9a to G.9c refs are not in attributions yet. Reused Book 1 burek, coffee, and bridge with original credits. A before-and-after empty-cup panel would sharpen drink versus drink up later."
   ]
 }

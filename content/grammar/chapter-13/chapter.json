@@ -5,460 +5,972 @@
   "titleEn": "Patterns English speakers get wrong",
   "theme": "This mixed review walks the whole-book map without opening a new system.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Pedagogy re-audit after Fact Checker. Mixed review only. Kept Bosnian-editor aspect soft-gap (pests jesti/pojesti, try t10, quiz q1). Compressed whyHere/pattern/next slogan stacks, folded englishLies It-list, fixed pests colon, swapped se/moja vocab to Ana/Emir list heads, normalized q3 punctuation. Bosnian morphology untouched. Still draft. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you walk the whole notebook again without learning a new system. Piles, jobs, matching, doing-words, and little words already have their shelves, from coffee as she to se in second place. English will still push you toward one wrong habit from each shelf. This chapter names those habits and checks the map."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because it keeps coffee still in every job, uses it for almost every thing, lets my stay still while the noun moves, uses one eat for ongoing and finished action, and lets myself wander to the front of a sentence. Bosnian answers each lie with a different shelf from this book. The mix-up starts when you grab the wrong shelf for the headache in front of you."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s coffee line Želim kahvu, and Chapter 12 just parked Ja se zovem Ana. Together they carry three systems you now own. Kahva is she from the pile chapter. Kahvu is the want-it job on that same she-word. Se sits in second place after Ja. Today you only rehearse those shelves side by side. You do not open a new chart.",
-    "speaker": "Ana",
-    "bosnian": "Želim kahvu.",
-    "english": "I want coffee."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "Use the map before you invent a fix, and ask which shelf is broken. Last-letter filing is piles. Moved endings for name-it, want-it, none-of-it, to-it, or with-it are jobs. My or big copying the noun is matching. Time or finished action is doing-words, including eat versus eat up. A little word that tried to open the line is second place. The whole review is one headache mapped to one shelf.",
-    "table": {
-      "headers": [
-        "Shelf",
-        "Plain English",
-        "English-shaped miss"
-      ],
-      "rows": [
-        [
-          "Piles",
-          "He, she, leftover from the last letter",
-          "Filing coffee by vibe"
-        ],
-        [
-          "Jobs",
-          "Name it, want it, none, to it, with it",
-          "Calling kahvu a tense"
-        ],
-        [
-          "Matching",
-          "My and big ride with the noun",
-          "Moja kahvu"
-        ],
-        [
-          "Doing-words",
-          "Now, past, future, eat vs eat up",
-          "One English verb for both"
-        ],
-        [
-          "Little words",
-          "Se, mi, je, sam, ću in second place",
-          "Se zovem"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Five pests come back today, one from each shelf. Tata ends in a and still sits in the he pile. Želim kahva leaves coffee in the name-it form. Moja kahvu matches the pile and misses the job. Jesti and pojesti are not free twins for every eat. Open jesti covers action in progress or habit, and sealed pojesti covers finish it up. Se zovem parks the little word in first place. Name the pest, then open the right older chapter. Do not build a sixth system."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to treat every wrong ending as the same kind of mistake. Kahvu is not a pile change, not a tense, and not a matching failure. It is the want-it job on a she-word you already filed. Se zovem is not a pile problem either. It is a parking problem. If you swing one hammer at every miss, you invent grammar nobody in Sarajevo said.",
-    "table": {
-      "headers": [
-        "Miss",
-        "Wrong guess",
-        "Right shelf"
-      ],
-      "rows": [
-        [
-          "Želim kahva",
-          "Needs past tense",
-          "Want-it job"
-        ],
-        [
-          "Kahvu must be he",
-          "The u changed the pile",
-          "Still she"
-        ],
-        [
-          "Moja kahvu",
-          "Coffee is leftover",
-          "Matching missed the job"
-        ],
-        [
-          "Se zovem Ana",
-          "Needs a new pile",
-          "Second place"
-        ],
-        [
-          "Sam pio pivo",
-          "Sam can lead",
-          "Sam stays second"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester hung work on the ends of words, filed things into piles, and clustered small words early. Later English moved a lot of that work into little separate words and freer order. You speak the later version.\n\nBosnian kept more of the older toolkit on the word itself. That is why this notebook needed shelves instead of one mega chart. English speakers go wrong when they expect one English habit to cover five Bosnian jobs. The map is the fix. The coffee stayed the same coffee the whole time."
+  "reviewedAt": null,
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED draft follows the bilingual paragraph standard throughout.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana Emir and Amira gather at a final café evening and repair kahvu past future name and polite command patterns together.",
+  "learningGoals": {
+    "vocabulary": [
+      "Use kahvu piće pije and kuha correctly in café orders and kitchen sentences",
+      "Recognise radio radila sutra and ću in yesterday and tomorrow stories",
+      "Say ime zove se daj and dajte with the right social meaning in speech"
+    ],
+    "grammar": [
+      "Repair Želim kahvu Amira kuha and Emir pije without dictionary shape mistakes",
+      "Sort yesterday radio or radila from tomorrow ću plus infinitive in one conversation",
+      "Place se sam je ću and li after firm opening chunks in spoken lines"
+    ],
+    "culture": [
+      "Hear a final café table where review patterns become neighbourly conversation tonight",
+      "Notice how polite dajte forms keep guests comfortable at a busy counter today",
+      "Leave the handbook hearing everyday Bosnian speech in cafés markets and doors"
+    ]
   },
   "vocabulary": [
     {
       "bosnian": "kahva",
-      "english": "coffee",
-      "pronunciation": "KAH-hvah",
+      "english": "coffee (dictionary form)",
+      "pronunciation": "KAH-va",
       "partOfSpeech": "noun",
-      "example": "Želim kahvu."
+      "example": "Kahva je topla u maloj džezvi svako jutro ovdje."
     },
     {
-      "bosnian": "most",
-      "english": "bridge",
-      "pronunciation": "most",
-      "partOfSpeech": "noun",
-      "example": "To je most."
+      "bosnian": "kahvu",
+      "english": "coffee (wanted thing form)",
+      "pronunciation": "KAH-voo",
+      "partOfSpeech": "noun form",
+      "example": "Želim kahvu molim u ovom malom kafiću danas."
     },
     {
-      "bosnian": "kuća",
-      "english": "house",
-      "pronunciation": "KOO-cha",
+      "bosnian": "piće",
+      "english": "a drink (noun)",
+      "pronunciation": "PEE-cheh",
       "partOfSpeech": "noun",
-      "example": "Želim kuću."
+      "example": "Piće stoji na stolu kraj prozora u kafiću."
     },
     {
-      "bosnian": "pivo",
-      "english": "beer",
-      "pronunciation": "PEE-vo",
-      "partOfSpeech": "noun",
-      "example": "Pio sam pivo."
+      "bosnian": "pije",
+      "english": "drinks (verb)",
+      "pronunciation": "PEE-yeh",
+      "partOfSpeech": "verb form",
+      "example": "Emir pije vodu poslije duge šetnje po gradu danas."
     },
     {
-      "bosnian": "Ana",
-      "english": "Ana",
-      "pronunciation": "AH-nah",
-      "partOfSpeech": "noun",
-      "example": "Ja se zovem Ana."
+      "bosnian": "kuha",
+      "english": "cooks (verb)",
+      "pronunciation": "KOO-hah",
+      "partOfSpeech": "verb form",
+      "example": "Amira kuha kahvu gostima u kafiću svako jutro."
     },
     {
-      "bosnian": "Emir",
-      "english": "Emir",
-      "pronunciation": "EH-meer",
+      "bosnian": "raditi",
+      "english": "to work",
+      "pronunciation": "RAH-dee-tee",
+      "partOfSpeech": "verb",
+      "example": "Sutra ću raditi u prodavnici poslije ručka ovdje."
+    },
+    {
+      "bosnian": "radio",
+      "english": "worked (male)",
+      "pronunciation": "RAH-dee-oh",
+      "partOfSpeech": "verb form",
+      "example": "Emir je radio na pijaci jučer cijelo jutro rano."
+    },
+    {
+      "bosnian": "radila",
+      "english": "worked (female)",
+      "pronunciation": "rah-DEE-lah",
+      "partOfSpeech": "verb form",
+      "example": "Ana je radila u prodavnici jučer poslije ručka ovdje."
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "pronunciation": "SOO-tra",
+      "partOfSpeech": "adverb",
+      "example": "Sutra ćemo putovati u Mostar rano ujutro zajedno."
+    },
+    {
+      "bosnian": "ću",
+      "english": "will (I)",
+      "pronunciation": "choo",
+      "partOfSpeech": "future helper",
+      "example": "Ja ću raditi u kafiću sutra cijelo jutro ovdje."
+    },
+    {
+      "bosnian": "ime",
+      "english": "name",
+      "pronunciation": "EE-meh",
       "partOfSpeech": "noun",
-      "example": "Zovem se Emir."
+      "example": "Moje ime je Ana i živim u Sarajevu danas."
+    },
+    {
+      "bosnian": "zove se",
+      "english": "is called",
+      "pronunciation": "ZOH-veh seh",
+      "partOfSpeech": "verb phrase",
+      "example": "Ona se zove Amira i kuha kahvu svaki dan."
+    },
+    {
+      "bosnian": "daj",
+      "english": "give (familiar)",
+      "pronunciation": "digh",
+      "partOfSpeech": "verb form",
+      "example": "Amira kaže Emiru daj mi kahvu molim kod kuće."
+    },
+    {
+      "bosnian": "dajte",
+      "english": "give (polite/plural)",
+      "pronunciation": "DIGH-teh",
+      "partOfSpeech": "verb form",
+      "example": "Gost kaže Amiri dajte mi kahvu molim u kafiću."
+    },
+    {
+      "bosnian": "molim",
+      "english": "please",
+      "pronunciation": "MOH-leem",
+      "partOfSpeech": "word",
+      "example": "Želim kahvu molim u kafiću poslije ručka danas."
+    },
+    {
+      "bosnian": "hvala",
+      "english": "thank you",
+      "pronunciation": "HVAH-lah",
+      "partOfSpeech": "word",
+      "example": "Hvala vam na kahvi i na toploj dobrodošlici danas."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "Kahvu after želi and kuha in the café",
+      "explanation": "English speakers often carry the dictionary shape kahva into a wanted thing sentence. Želim kahva fails because želi asks for the wanted thing form kahvu after it. Kahvu is the accusative job form and it never takes a locative label here. Say Želim kahvu molim in a café and the order sounds complete and polite. The small u ending therefore carries the whole object job in that sentence.\n\nAmira kuha kahvu shows the present verb form for cooking coffee every morning. Kuha is correct in Bosnian and the false form kuva belongs to other learner habits. Emir pije vodu shows pije as the doing verb for drinking water after work. Piće is a noun meaning a drink and it does not conjugate like pije. Keep pije for the action and piće for the thing on the table.\n\nFirst person drills about wanting a person caused another common learner mistake. A first person sentence wanting a named man should not be drilled as a model here. Ana želi Emira gives the same wanting job in third person with želi correctly. Vidim Emira gives a safe seeing sentence with Emira as the seen person. Those models protect learners from a form Bosnian speakers do not use that way.",
+      "explanationBs": "Govornici engleskog često nose rječnički oblik kahva u rečenicu sa željenom stvari. Želim kahva ne radi jer želi traži oblik željene stvari kahvu iza sebe. Kahvu je oblik za posao akuzativa i nikad ne uzima oznaku lokativa u ovoj lekciji. Recite Želim kahvu molim u kafiću i narudžba zvuči potpuno i ljubazno. Mali nastavak u zato nosi cijeli posao objekta u toj rečenici.\n\nAmira kuha kahvu pokazuje sadašnji glagolski oblik za kuhanje kahve svako jutro. Kuha je tačno u bosanskom a lažni oblik kuva pripada drugim učeničkim navikama govora. Emir pije vodu pokazuje pije kao glagol radnje za pijenje vode poslije posla. Piće je imenica za napitak i ne konjugira se kao pije u rečenici govora. Držite pije za radnju i piće za stvar na stolu u kafiću za slušatelje.\n\nVježbe u prvom licu o želji za osobom izazvale su drugu čestu učeničku grešku. Rečenica u prvom licu sa željom za imenovanog muškarca ne treba biti uzor u priručniku. Ana želi Emira daje isti posao želje u trećem licu sa želi pravilno. Vidim Emira daje sigurnu rečenicu viđenja s Emira kao viđenom osobom u priči. Ti uzori štite učenike od oblika koji bosanski govornici ne koriste na taj način.",
+      "examples": [
+        {
+          "bosnian": "Želim kahvu molim u malom kafiću.",
+          "english": "I want coffee please in the small café."
+        },
+        {
+          "bosnian": "Amira kuha kahvu svako jutro ovdje.",
+          "english": "Amira cooks coffee every morning here."
+        },
+        {
+          "bosnian": "Emir pije vodu poslije posla danas.",
+          "english": "Emir drinks water after work today."
+        },
+        {
+          "bosnian": "Piće stoji na stolu u kafiću.",
+          "english": "The drink stands on the table in the café."
+        },
+        {
+          "bosnian": "Ana želi vidjeti Emira na pijaci danas.",
+          "english": "Ana wants to see Emir at the market today."
+        },
+        {
+          "bosnian": "Vidim Emira kod tezge na pijaci.",
+          "english": "I see Emir by the stall at the market."
+        }
+      ]
+    },
+    {
+      "title": "Yesterday splits and tomorrow stays whole",
+      "explanation": "Past sentences split by person shape because the helper and ending work together. Emir je radio jučer and Ana je radila jučer tell two workers apart clearly. Ono je radilo gives the leftover ending for a thing in a drill sentence. Mi smo radili and Ana i Amira su radile show group endings for mixed and female groups. English speakers should name the people first so the ending can follow correctly.\n\nTomorrow sentences keep one infinitive whole after every future helper form. Sutra ću raditi and sutra će Ana raditi both keep raditi unchanged there. Ćeš ćemo ćete and će carry you we you plural and they toward tomorrow. No la or lo ending appears after a future helper in these sentences. The contrast therefore stays simple when yesterday and tomorrow stand side by side.\n\nWant must need and can review four attitudes before one infinitive in speech. Hoću raditi mora raditi trebam raditi and mogu raditi differ only in attitude. Ana hoće raditi Ana mora raditi Ana treba raditi and Ana može raditi all work. Trebati stays with the infinitive pattern trebam raditi in this handbook review. Four helpers therefore sort feelings and duties without changing the action word.",
+      "explanationBs": "Prošle rečenice dijele se po obliku osobe jer pomoćnik i nastavak rade zajedno. Emir je radio jučer i Ana je radila jučer jasno razlikuju dva radnika u priči. Ono je radilo daje preostali nastavak za stvar u rečenici vježbe. Mi smo radili i Ana i Amira su radile pokazuju nastavke za mješovitu i žensku grupu. Govornici engleskog trebaju prvo imenovati ljude da nastavak može pravilno slijediti.\n\nRečenice za sutra drže jedan infinitiv cijelim iza svakog oblika budućeg pomoćnika. Sutra ću raditi i sutra će Ana raditi oba drže raditi nepromijenjenim u tim rečenicama. Ćeš ćemo ćete i će nose ti mi vi i oni prema sutrašnjem danu u govoru ljudi. Nikakav nastavak la ili lo ne pojavljuje se iza budućeg pomoćnika u tim rečenicama. Kontrast zato ostaje jednostavan kada jučer i sutra stoje jedan pored drugog.\n\nŽeljeti morati trebati i moći pregledaju četiri stava prije jednog infinitiva. Hoću raditi mora raditi trebam raditi i mogu raditi razlikuju se samo u stavu. Ana hoće raditi Ana mora raditi Ana treba raditi i Ana može raditi svi rade. Trebati ostaje s obrascem infinitiva trebam raditi u ovom pregledu priručnika. Četiri pomoćnika zato razvrstavaju osjećaje i dužnosti bez promjene riječi radnje.",
+      "examples": [
+        {
+          "bosnian": "Emir je radio jučer na pijaci ujutro.",
+          "english": "Emir worked at the market yesterday morning."
+        },
+        {
+          "bosnian": "Ana je radila jučer u prodavnici poslije ručka.",
+          "english": "Ana worked in the shop yesterday after lunch."
+        },
+        {
+          "bosnian": "Oni su radili jučer zajedno na pijaci.",
+          "english": "They worked together at the market yesterday."
+        },
+        {
+          "bosnian": "Sutra ću raditi u kafiću cijelo jutro.",
+          "english": "Tomorrow I will work in the café all morning."
+        },
+        {
+          "bosnian": "Ana hoće raditi sutra ujutro u prodavnici.",
+          "english": "Ana wants to work tomorrow morning in the shop."
+        },
+        {
+          "bosnian": "Ana može govoriti polako s gostima ovdje.",
+          "english": "Ana can speak slowly with guests here."
+        }
+      ]
+    },
+    {
+      "title": "Leaning words and polite commands finish the map",
+      "explanation": "Name sentences need a first chunk before se in every spoken Bosnian introduction. Ja se zovem Ana works and se zovem Ana fails for a listener at once. Kako se zoveš asks a name with se leaning after kako in the question. Želim kahvu needs no leaning word because želi and kahvu already carry that order. Learners should copy whole name frames before building new introduction sentences.\n\nSam je and ću also lean after an opening chunk in ordinary speech patterns. Jučer sam radio and jučer je Emir radio both lean after jučer there. Sutra ću raditi leans ću after sutra in a future plan sentence tomorrow. U kafiću je Ana radila jučer leans je after a whole place phrase first. One placement habit therefore covers names past stories and tomorrow plans together.\n\nCommands finish the map with a social choice before every ending is chosen. Daj mi kahvu belongs with familiar speech at home among close people today. Dajte mi kahvu molim belongs with polite speech to guests in a café room. Idi kući and idite kući carry the same social contrast for going home today. Bosnian politeness therefore lives in small verb shapes as well as in endings.",
+      "explanationBs": "Rečenicama s imenom treba prvi dio prije se u svakom govornom bosanskom upoznavanju. Ja se zovem Ana radi a se zovem Ana ne radi za slušatelja odmah. Kako se zoveš pita za ime sa se koje se naslanja iza kako u upitnoj rečenici. Želim kahvu ne treba riječ koja se naslanja jer želi i kahvu već nose taj redoslijed. Učenici trebaju kopirati cijele okvire s imenom prije gradnje novih rečenica upoznavanja.\n\nSam je i ću također se naslanjaju iza otvarajućeg dijela u običnim govornim obrascima. Jučer sam radio i jučer je Emir radio oba se naslanjaju iza jučer u tim rečenicama. Sutra ću raditi naslanja ću iza sutra u rečenici plana za sutrašnji dan. U kafiću je Ana radila jučer naslanja je iza cijelog izraza za mjesto prvo. Jedna navika smještanja zato pokriva imena prošle priče i planove za sutra zajedno.\n\nNaredbe završavaju mapu društvenim izborom prije izbora svakog nastavka u govoru. Daj mi kahvu pripada poznatom govoru kod kuće među bliskim ljudima. Dajte mi kahvu molim pripada ljubaznom govoru gostima u prostoriji kafića. Idi kući i idite kući nose isti društveni kontrast za odlazak kući. Ljubaznost u bosanskom zato živi u malim glagolskim oblicima kao i u nastavcima.",
+      "examples": [
+        {
+          "bosnian": "Ja se zovem Ana i živim u Sarajevu.",
+          "english": "I am called Ana and I live in Sarajevo."
+        },
+        {
+          "bosnian": "Kako se zoveš i odakle dolaziš danas.",
+          "english": "What is your name and where do you come from today."
+        },
+        {
+          "bosnian": "Jučer sam radio na pijaci cijelo jutro.",
+          "english": "Yesterday I worked at the market all morning."
+        },
+        {
+          "bosnian": "Sutra ću raditi u kafiću cijelo jutro.",
+          "english": "Tomorrow I will work in the café all morning."
+        },
+        {
+          "bosnian": "Daj mi kahvu molim te kod kuće.",
+          "english": "Give me coffee please at home."
+        },
+        {
+          "bosnian": "Dajte mi kahvu molim vas u kafiću.",
+          "english": "Give me coffee please in the café."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "The café table gathers the whole handbook",
+    "body": "The final grammar chapter returns learners to a café table where every earlier pattern speaks. Amira kuha kahvu in the present while friends retell yesterday in past sentences beside her. Ana says what she did yesterday and Emir answers with his own finished morning story. Tomorrow plans arrive with ću and će before infinitives that stay calm and unchanged. Names open the exchange with ja se zovem before questions about coffee and work follow.\n\nA guest at the next table hears kahvu after želi and knows the order is correct. The same guest hears dajte in a polite request and feels welcomed rather than hurried along. Ana and Emir close yesterday stories with radila and radio before lunch orders begin. Such a table shows grammar as neighbourly behaviour rather than as marks on a page alone. Learners who hear the whole scene can place each small pattern in a real human moment.\n\nMrvica sleeps beside the window while the friends gather endings helpers and questions. She has heard kahvu se zovem and sutra ću raditi in many forms by now. Her indifference proves that the patterns belong to daily speech rather than to examinations. Ana can now order coffee retell work plan tomorrow and ask a name politely. That complete beginner voice is the honest gift of this grammar handbook today. No new system enters this final chapter because review needs room to breathe. Mistakes from earlier chapters return here as friendly repairs at a familiar table. A correct kahvu a clear radila and a firm ja se zovem rebuild confidence quickly. Learners leave with spoken moves they can use in cafés markets and workshop doors. The handbook closes here while real Bosnian conversation continues beyond its pages daily.",
+    "bodyBs": "Zadnje gramatičko poglavlje vraća učenike za kafićki sto gdje svaki raniji obrazac govori. Amira kuha kahvu u sadašnjem vremenu dok prijatelji pored nje prepričavaju jučer. Ana kaže šta je radila jučer i Emir odgovara vlastitim završenim jutarnjim pričama. Planovi za sutra stižu s ću i će prije infinitiva koji ostaju mirni i nepromijenjeni. Imena otvaraju razmjenu s ja se zovem prije pitanja o kahvi i poslu.\n\nGost za sljedećim stolom čuje kahvu iza želi i zna da je redoslijed pravilan. Isti gost čuje dajte u ljubaznom zahtjevu i osjeća se dobrodošlim a ne požurivanim. Ana i Emir zatvaraju priče za jučer s radila i radio prije početka narudžbi. Takav sto pokazuje gramatiku kao komšijsko ponašanje a ne samo kao oznake. Učenici koji čuju cijelu scenu mogu smjestiti svaki mali obrazac.\n\nMrvica spava kraj prozora dok prijatelji skupljaju nastavke pomoćnike i pitanja. Čula je kahvu se zovem i sutra ću raditi u mnogim oblicima do sada. Njena ravnodušnost dokazuje da obrasci pripadaju svakodnevnom govoru a ne ispitima. Ana sada može naručiti kahvu prepričati posao planirati sutra i ljubazno pitati za ime. Taj potpuni početnički glas iskreni je dar ovog gramatičkog priručnika. Nikakav novi sistem ne ulazi u ovo zadnje poglavlje jer pregledu treba prostora za disanje. Greške iz ranijih poglavlja vraćaju se ovdje kao prijateljske popravke. Tačno kahvu jasan radila i čvrsto ja se zovem brzo obnavljaju samopouzdanje učenika. Učenici odlaze s govornim pokretima koje mogu koristiti u kafićima. Priručnik se zatvara ovdje dok pravi bosanski razgovor svakodnevno nastavlja izvan njegovih stranica.",
+    "imageId": "hero-sarajevo-city-panorama-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Repair the café order in one breath",
+      "body": "Repair the café order first because kahva and kahvu confuse many English speakers. Želim kahva carries the dictionary shape into a sentence that needs kahvu. Želim kahvu molim gives the wanted thing its accusative ending after želi. Amira kuha kahvu then shows the present cooking verb in a complete sentence. Kuha never becomes kuva in correct Bosnian café speech at any busy café table today.\n\nSeparate the drinking verb from the drink noun in the next spoken pair. Emir pije vodu uses pije for the action of drinking after work today. Piće stoji na stolu uses piće for the drink itself resting on the table. English drink does both jobs and Bosnian therefore needs attention in this pair. A learner who separates pije and piće avoids a very common mixed sentence.\n\nRepair person wanting sentences with third person models from earlier chapters. Ana želi Emira keeps želi with a third person subject and Emira as object. Vidim Emira keeps the seeing job clear without first person wanting drills. Kahvu after želi and Emira after želi therefore share one accusative pattern. The café order and the person models now stand on the same firm ending rule. Close the repair by ordering once more for the whole table in complete sentences. Ana želi kahvu and Emir želi vodu both take accusative things after želi. Amira kuha kahvu while Mrvica watches the cups arrive at the table today. Every repaired ending lands in the right job before the coffee cools down. That small success carries the whole case system into daily café speech now.",
+      "bodyBs": "Prvo popravite narudžbu u kafiću jer kahva i kahvu zbunjuju mnoge govornike engleskog. Želim kahva nosi rječnički oblik u rečenicu koja treba kahvu iza glagola želje. Želim kahvu molim daje željenoj stvari njen akuzativni nastavak iza želi. Amira kuha kahvu zatim pokazuje sadašnji glagol kuhanja u potpunoj rečenici za slušatelje. Kuha nikad ne postaje kuva u tačnom bosanskom govoru.\n\nRazlikujte glagol pijenja od imenice piće u sljedećem govornom paru za učenike. Emir pije vodu koristi pije za radnju pijenja vode poslije posla danas u gradu. Piće stoji na stolu koristi piće za samo piće koje počiva na stolu. Englesko drink radi oba posla i bosanskom zato treba pažnja u ovom paru riječi. Učenik koji razdvoji pije i piće izbjegava vrlo čestu miješanu rečenicu.\n\nPopravite rečenice želje za osobom uzorima u trećem licu iz ranijih poglavlja. Ana želi Emira drži želi sa subjektom u trećem licu i Emira kao objekat. Vidim Emira drži posao viđenja jasnim bez vježbi želje u prvom licu za učenike. Kahvu iza želi i Emira iza želi zato dijele jedan akuzativni obrazac. Narudžba u kafiću i uzori za osobu sada stoje na istom čvrstom pravilu nastavka. Zatvorite popravku naručivanjem još jednom za cijeli sto u potpunim rečenicama. Ana želi kahvu i Emir želi vodu oba uzimaju akuzativne stvari iza želi. Amira kuha kahvu dok Mrvica gleda dolazak šolja na sto. Svaki popravljeni nastavak slijeće u pravi posao prije nego kahva ostane hladna. Taj mali uspjeh nosi cijeli sistem padeža u svakodnevni govor.",
+      "tips": [
+        "Želim kahvu takes the accusative ending after želi in a café order.",
+        "Amira kuha kahvu keeps kuha correct and never grows into kuva.",
+        "Pije does the drinking action while piće names the drink itself."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Sort yesterday tomorrow and attitudes",
+      "body": "Sort yesterday sentences by naming the worker before the ending is chosen aloud. Emir je radio jučer and Ana je radila jučer tell the two workers apart in the story. Ono je radilo gives the leftover lo ending in a short drill sentence today. Mi smo radili together and Ana i Amira su radile together follow the named people here. A listener therefore hears who worked before the story reaches the coffee cups.\n\nPlace tomorrow beside yesterday without changing the infinitive after future helpers. Sutra ću raditi and sutra će Ana raditi keep raditi whole in both plans. Ćeš ćemo ćete and će complete the row for every person in the group. Past endings radio and radila stay behind in yesterday sentences at the table. Tomorrow talk therefore sounds calmer than past talk for many English speakers.\n\nSort want must need and can with one infinitive in the middle of each sentence. Hoću raditi moram raditi trebam raditi and mogu raditi show four attitudes. Ana hoće raditi wants work and Ana mora raditi must work before lunch tomorrow. Ana treba raditi needs work for a reason and Ana može raditi can work quietly. Trebam raditi keeps the safe infinitive pattern from the future chapter review. End the sorting game by retelling one yesterday and one tomorrow sentence together. Jučer je Ana radila and sutra će Ana raditi stand as a clean pair. Emir je radio yesterday and Emir će raditi tomorrow answer in the same rhythm. The group hears helper endings and infinitives changing places without confusion today. Every attitude and time word now sits in its proper spoken seat at the table.",
+      "bodyBs": "Razvrstajte rečenice za jučer imenovanjem radnika prije izbora nastavka naglas. Emir je radio jučer i Ana je radila jučer razlikuju dva radnika u priči. Ono je radilo daje preostali nastavak lo u kratkoj rečenici vježbe. Mi smo radili zajedno i Ana i Amira su radile zajedno zatim slijede imenovane ljude. Slušatelj zato čuje ko je radio prije nego priča stigne do šolja.\n\nStavite sutra pored jučer bez mijenjanja infinitiva iza budućih pomoćnika. Sutra ću raditi i sutra će Ana raditi drže raditi cijelim u oba plana. Ćeš ćemo ćete i će upotpunjuju red za svaku osobu u grupi. Prošli nastavci radio i radila ostaju iza u rečenicama za jučer. Govor o sutra zato zvuči mirnije od govora o prošlosti za mnoge govornike engleskog.\n\nRazvrstajte željeti morati trebati i moći s jednim infinitivom u sredini. Hoću raditi moram raditi trebam raditi i mogu raditi pokazuju četiri stava. Ana hoće raditi želi posao i Ana mora raditi mora raditi prije ručka sutra. Ana treba raditi treba posao iz razloga i Ana može raditi može tiho raditi. Trebam raditi drži siguran obrazac infinitiva u pregledu. Završite igru razvrstavanja prepričavanjem jedne rečenice za jučer i jedne za sutra. Jučer je Ana radila i sutra će Ana raditi stoje kao čist par. Emir je radio jučer i Emir će raditi sutra odgovaraju u istom ritmu u razgovoru. Grupa čuje pomoćnike nastavke i infinitive kako mijenjaju mjesta bez zabune. Svaka riječ za stav i vrijeme sada sjedi u svom pravom govornom mjestu.",
+      "tips": [
+        "Radio and radila split yesterday workers while raditi stays whole tomorrow.",
+        "Ću ćeš će ćemo ćete će carry every person toward tomorrow plans.",
+        "Hoću moram trebam and mogu sort attitudes before raditi stays unchanged."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Introduce guests and send them kindly home",
+      "body": "Introduce the guests at the door with name frames that lean correctly after openings. Ja se zovem Ana works because ja gives se a first chunk in that line. Se zovem Ana fails because se stands alone without a chunk before it there. Kako se zoveš asks a name politely with se leaning after kako in the question. Ana želi Emira and Želim kahvu show accusative objects beside those name frames.\n\nAsk the coffee question with da li želiš kahvu before anyone sits down today. Da stands first and li leans second in that complete spoken question frame. Želim kahvu molim answers without li because a statement needs no question word. Jučer sam radio and sutra ću raditi lean sam and ću after time chunks. Every little word in the scene therefore finds a firm opening chunk first.\n\nSend guests home with commands that match their social place in the room today. Dajte mi kahvu molim belongs with polite requests to a host in a café. Daj mi kahvu molim te belongs with familiar requests at home among close people. Idite kući pješke sends guests kindly after lunch while idi kući stays familiar. Amira kuha kahvu in the present as the last cups steam on the table today. Close the handbook evening by naming every pattern once more in spoken sentences. Ja se zovem Ana and ona se zove Amira open the final introduction round. Emir je radio jučer and sutra će Ana raditi close work stories for the table. Želim kahvu molim and dajte mi kahvu molim leave orders polite and complete. Mrvica sleeps through the farewell while neighbours keep every ending straight tonight.",
+      "bodyBs": "Upoznajte goste kod vrata okvirima s imenom koji se pravilno naslanjaju iza otvaranja. Ja se zovem Ana radi jer ja daje se prvi dio. Se zovem Ana ne radi jer se stoji samo bez dijela prije sebe. Kako se zoveš ljubazno pita za ime sa se koje se naslanja iza kako. Ana želi Emira i Želim kahvu pokazuju akuzativne objekte.\n\nPitajte pitanje o kahvi s da li želiš kahvu prije nego iko sjedne. Da stoji prvo a li se naslanja drugo u tom potpunom govornom upitnom okviru. Želim kahvu molim odgovara bez li jer izjavi ne treba upitna riječ. Jučer sam radio i sutra ću raditi naslanjaju sam i ću iza vremenskih dijelova. Svaka mala riječ u sceni zato prvo pronalazi čvrst otvarajući dio prije sebe.\n\nIspratite goste kući naredbama koje odgovaraju njihovom društvenom mjestu. Dajte mi kahvu molim pripada ljubaznim zahtjevima domaćinu u kafiću. Daj mi kahvu molim te pripada poznatim zahtjevima kod kuće među bliskim ljudima. Idite kući pješke ljubazno šalje goste poslije ručka dok idi kući ostaje poznato. Amira kuha kahvu u sadašnjem vremenu dok zadnje šolje pare na stolu. Zatvorite večer priručnika imenovanjem svakog obrasca još jednom. Ja se zovem Ana i ona se zove Amira otvaraju zadnji krug upoznavanja. Emir je radio jučer i sutra će Ana raditi zatvaraju radne priče za cijeli sto. Želim kahvu molim i dajte mi kahvu molim ostavljaju narudžbe ljubaznim i potpunim. Mrvica spava kroz oproštaj dok komšije večeras drže svaki nastavak ravnim.",
+      "tips": [
+        "Ja se zovem Ana gives se a first chunk that Se zovem Ana lacks.",
+        "Da li želiš kahvu keeps li second while Želim kahvu needs no li.",
+        "Dajte sends polite requests and idite sends guests home kindly today."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "The final café evening with every pattern",
+    "setting": "A warm Sarajevo café in the early evening with Ana Emir and Amira gathered around a wooden table. The friends review the handbook in spoken lines while Mrvica sleeps beside the window. Coffee orders introductions yesterday stories and tomorrow plans all arrive in correct Bosnian tonight. Cups booklets and a small guest list wait beside the window for the final evening review.",
+    "imageId": "conversation-giannini-cafe-panoramio-jpg",
+    "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "To je kahva.",
-        "english": "That is coffee in the she pile. Last letter a did the filing."
+        "bosnian": "Dobar dan svima i dobrodošli u moj mali kafić večeras.",
+        "english": "Good evening everyone and welcome to my small café tonight here."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee. Same she-word. The u marks the want-it job."
+        "bosnian": "Ja se zovem Ana i želim kahvu molim u vašem kafiću.",
+        "english": "I am called Ana and I want coffee please in your café today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "To je most.",
-        "english": "That is a bridge in the he pile. A consonant did the filing."
+        "bosnian": "Ja sam Emir i jučer sam radio na pijaci cijelo jutro.",
+        "english": "I am Emir and yesterday I worked at the market all morning."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Želim most.",
-        "english": "I want a bridge. He-pile things often keep the list form in the want-it job."
+        "speaker": "Ana",
+        "bosnian": "Jučer sam radila u prodavnici i pila vodu poslije posla.",
+        "english": "Yesterday I worked in the shop and drank water after work."
       },
       {
         "speaker": "Amira",
-        "bosnian": "To je moja kahva.",
-        "english": "That is my coffee in the name-it job. Moja matches she-pile kahva."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim moju kahvu.",
-        "english": "I want my coffee. Moju rides with kahvu in the want-it job."
+        "bosnian": "Ja kuham kahvu gostima svako jutro u ovom kafiću ovdje.",
+        "english": "I cook coffee for guests every morning in this café here today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Pio sam pivo.",
-        "english": "I drank beer. Sam sits in second place. The past ending matches Emir."
+        "bosnian": "Sutra ću raditi na pijaci i ići kući pješke poslije ručka.",
+        "english": "Tomorrow I will work at the market and go home on foot after lunch."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja sam pila pivo.",
-        "english": "I drank beer. Sam is still second. The doing-word ending matches Ana."
+        "bosnian": "Sutra ću govoriti s gostima polako u prodavnici ovdje.",
+        "english": "Tomorrow I will speak with guests slowly in the shop here today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Ja ću doći.",
-        "english": "I will come. Ću parks in second place after Ja."
+        "bosnian": "Da li želite kahvu u ovom malom kafiću večeras ovdje.",
+        "english": "Do you want coffee in this small café this evening here today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim kahvu molim i hvala vam na toploj dobrodošlici danas.",
+        "english": "I want coffee please and thank you for the warm welcome today."
       },
       {
         "speaker": "Ana",
+        "bosnian": "Kako se zoveš i odakle dolaziš u Sarajevo večeras ovdje.",
+        "english": "What is your name and where do you come from in Sarajevo tonight."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Idite kući pješke poslije večere i vidimo se sutra ujutro.",
+        "english": "Go home on foot after dinner and we will see each other tomorrow morning."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mrvica je spavala cijeli dan.",
+        "english": "Mrvica slept all day."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ana želi vidjeti Emira sutra na pijaci rano ujutro.",
+        "english": "Ana wants to see Emir tomorrow at the market early in the morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dajte mi kahvu molim vas prije odlaska kući pješke večeras.",
+        "english": "Give me coffee please before going home on foot this evening here."
+      }
+    ]
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know well.",
+    "lines": [
+      {
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
+      },
+      {
         "bosnian": "Ja se zovem Ana.",
-        "english": "My name is Ana. Se sits in second place. Se zovem would fail."
+        "english": "I am called Ana."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Zovem se Emir.",
-        "english": "My name is Emir. Zovem takes first place, so Ja can stay home."
+        "bosnian": "Ana je radila jučer.",
+        "english": "Ana worked yesterday."
       },
       {
-        "speaker": "Amira",
-        "bosnian": "Nema kahve.",
-        "english": "There is no coffee. Kahve is the of-and-none job on the same she-word."
+        "bosnian": "Sutra ću raditi.",
+        "english": "Tomorrow I will work."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "kahva. Which pile?",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 1,
-        "explanation": "Last letter a puts coffee in the she pile."
-      },
-      {
-        "id": "t2",
-        "prompt": "Ana wants coffee. Which form?",
-        "options": [
-          "kahva",
-          "kahvu",
-          "kahve"
-        ],
-        "correctIndex": 1,
-        "explanation": "Want-it job on a she-word. A becomes u."
-      },
-      {
-        "id": "t3",
-        "prompt": "Someone says Želim kahva. Which shelf broke?",
-        "options": [
-          "Piles",
-          "Jobs",
-          "Little words"
-        ],
-        "correctIndex": 1,
-        "explanation": "They left coffee in the name-it form. The pile was already she."
-      },
-      {
-        "id": "t4",
-        "prompt": "Pick the matching pair for want-it coffee.",
-        "options": [
-          "Moja kahva",
-          "Moju kahvu",
-          "Moj kahvu"
-        ],
-        "correctIndex": 1,
-        "explanation": "Matching copies both the she pile and the want-it job."
-      },
-      {
-        "id": "t5",
-        "prompt": "Se zovem Ana. Which shelf broke?",
-        "options": [
-          "Piles",
-          "Doing-words",
-          "Little words in second place"
-        ],
-        "correctIndex": 2,
-        "explanation": "Se tried to open the sentence. Ja se zovem or Zovem se fixes it."
-      },
-      {
-        "id": "t6",
-        "prompt": "Pio sam pivo. Where does sam sit?",
-        "options": [
-          "First place",
-          "Second place",
-          "Only after pivo"
-        ],
-        "correctIndex": 1,
-        "explanation": "Pio is first. Sam is the past helper in second place."
-      },
-      {
-        "id": "t7",
-        "prompt": "Why is kahvu still she?",
-        "options": [
-          "Because wanting makes drinks female",
-          "Because the u is a job mark on the same she-word",
-          "Because leftover words take u"
-        ],
-        "correctIndex": 1,
-        "explanation": "Pile and job are different shelves. Kahva and kahvu stay she."
-      },
-      {
-        "id": "t8",
-        "prompt": "most in the want-it job is often which form?",
-        "options": [
-          "most",
-          "mostu",
-          "mosta as the only want-it form"
-        ],
-        "correctIndex": 0,
-        "explanation": "He-pile things often keep the list form in the want-it job."
-      },
-      {
-        "id": "t9",
-        "prompt": "Which line parks ću correctly?",
-        "options": [
-          "Ću doći.",
-          "Ja ću doći.",
-          "Doći ja ću ću."
-        ],
-        "correctIndex": 1,
-        "explanation": "Ja is first. Ću is second. Ću cannot lead."
-      },
-      {
-        "id": "t10",
-        "prompt": "You are mid-meal and eating bread. Which twin?",
-        "options": [
-          "Jedem hljeb.",
-          "Pojedem hljeb.",
-          "Pojesti hljeb."
-        ],
-        "correctIndex": 0,
-        "explanation": "Open jesti for action in progress. Pojesti is the sealed finish-it twin from Chapter 9."
-      }
-    ]
-  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the mistake to the repair",
+      "prompt": "Match each flawed learner line to the correct Bosnian repair for it today.",
+      "items": [
+        {
+          "left": "Želim kahva molim",
+          "right": "Želim kahvu molim u kafiću"
+        },
+        {
+          "left": "Se zovem Ana danas",
+          "right": "Ja se zovem Ana danas ovdje"
+        },
+        {
+          "left": "Ana je radio jučer",
+          "right": "Ana je radila jučer ovdje"
+        },
+        {
+          "left": "Emir kuva kahvu ujutro",
+          "right": "Emir kuha kahvu ujutro ovdje"
+        },
+        {
+          "left": "Sutra radio ću raditi",
+          "right": "Sutra ću raditi u kafiću"
+        },
+        {
+          "left": "Kahva pije Emir danas",
+          "right": "Emir pije kahvu poslije posla"
+        },
+        {
+          "left": "Li želiš kahvu danas",
+          "right": "Da li želiš kahvu danas ovdje"
+        },
+        {
+          "left": "Ana je pio kahvu jučer",
+          "right": "Ana je pila kahvu jučer poslije posla"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the pattern to its sentence",
+      "prompt": "Match each handbook pattern to the spoken sentence that shows it correctly today.",
+      "items": [
+        {
+          "left": "Accusative kahvu",
+          "right": "Želim kahvu molim u kafiću danas"
+        },
+        {
+          "left": "Verb pije",
+          "right": "Emir pije vodu poslije posla danas"
+        },
+        {
+          "left": "Noun piće",
+          "right": "Piće stoji na stolu u kafiću"
+        },
+        {
+          "left": "Past radila",
+          "right": "Ana je radila jučer u prodavnici"
+        },
+        {
+          "left": "Future ću raditi",
+          "right": "Sutra ću raditi u kafiću ujutro"
+        },
+        {
+          "left": "Name frame se",
+          "right": "Ja se zovem Ana u Sarajevu"
+        },
+        {
+          "left": "Polite dajte",
+          "right": "Dajte mi kahvu molim vas ovdje"
+        },
+        {
+          "left": "Question da li",
+          "right": "Da li želiš kahvu poslije ručka"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write I want coffee please in the small café.",
+      "hint": "Kahvu after želi",
+      "answer": "Želim kahvu molim u malom kafiću"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write Amira cooks coffee for guests every morning.",
+      "hint": "Kuha never kuva here",
+      "answer": "Amira kuha kahvu gostima svako jutro"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write Emir drinks water after work today.",
+      "hint": "Pije is the verb",
+      "answer": "Emir pije vodu poslije posla danas"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write the drink stands on the table in café.",
+      "hint": "Piće is the noun",
+      "answer": "Piće stoji na stolu u kafiću"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write Ana wants to see Emir at the market.",
+      "hint": "Third person želi",
+      "answer": "Ana želi vidjeti Emira na pijaci"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write Emir worked at the market yesterday morning.",
+      "hint": "Radio carries Emir",
+      "answer": "Emir je radio na pijaci jučer ujutro"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write Ana worked in the shop yesterday after lunch.",
+      "hint": "Radila carries Ana",
+      "answer": "Ana je radila u prodavnici jučer poslije ručka"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write tomorrow I will work in the café all morning.",
+      "hint": "Ću plus raditi",
+      "answer": "Sutra ću raditi u kafiću cijelo jutro"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write tomorrow Ana will work in the café all morning.",
+      "hint": "Će plus raditi",
+      "answer": "Sutra će Ana raditi u kafiću cijelo jutro"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I am called Ana and I live in Sarajevo.",
+      "hint": "Ja stands before se",
+      "answer": "Ja se zovem Ana i živim u Sarajevu"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write what is your name and where do you come from today.",
+      "hint": "Kako stands before se",
+      "answer": "Kako se zoveš i odakle dolaziš danas"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write do you want coffee after lunch here today.",
+      "hint": "Da li frame carries li",
+      "answer": "Da li želiš kahvu poslije ručka ovdje danas"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write give me coffee please at home familiarly.",
+      "hint": "Daj carries familiar speech",
+      "answer": "Daj mi kahvu molim te kod kuće"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write give me coffee please in the café politely.",
+      "hint": "Dajte carries polite speech",
+      "answer": "Dajte mi kahvu molim vas u kafiću"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write Ana wants to work tomorrow morning in the shop.",
+      "hint": "Hoće carries she wants",
+      "answer": "Ana hoće raditi sutra ujutro u prodavnici"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write Ana must work before lunch tomorrow morning.",
+      "hint": "Mora plus raditi",
+      "answer": "Ana mora raditi prije ručka sutra ujutro"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write Ana needs to work in the shop tomorrow morning.",
+      "hint": "Treba plus raditi",
+      "answer": "Ana treba raditi u prodavnici sutra ujutro"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write Ana can speak slowly with guests here today.",
+      "hint": "Može plus govoriti",
+      "answer": "Ana može govoriti polako s gostima ovdje danas"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "One ending carries the coffee job",
+      "imageId": "funfact-una-river-bihac-jpg",
+      "body": "One small ending carries the wanting job for kahva in café sentences every day. Kahva names coffee itself while kahvu shows coffee as the wanted thing after želi. Želim kahvu molim therefore sounds complete before any English help arrives at the table. Learners who hear that u ending start ordering with confidence on the first morning. The lesson returns at every café visit because coffee talk never really stops here.\n\nAmira kuha kahvu adds the cooking verb beside that wanted thing in each order. Kuha stays correct while kuva stays outside standard Bosnian café speech in this book. Emir pije vodu then separates the drinking action from piće the drink noun on the table. Three small word shapes therefore guard one ordinary coffee order from several mistakes. Reviewing them together makes the final table feel calm and competent tonight.",
+      "bodyBs": "Jedan mali nastavak nosi posao želje za kahva u rečenicama u kafiću svaki dan. Kahva imenuje samu kahvu dok kahvu pokazuje kahvu kao željenu stvar iza želi. Želim kahvu molim zato zvuči potpuno prije dolaska ikakve engleske pomoći za stolom. Učenici koji čuju taj nastavak u počinju naručivati samouvjereno već prvog jutra. Lekcija se vraća pri svakoj posjeti kafiću jer razgovor o kahvi nikad zaista ne prestaje.\n\nAmira kuha kahvu dodaje glagol kuhanja pored te željene stvari u svakoj narudžbi. Kuha ostaje tačno dok kuva ostaje izvan standardnog bosanskog govora u kafiću u ovoj knjizi. Emir pije vodu zatim razdvaja radnju pijenja od piće imenice za piće na stolu. Tri mala oblika riječi zato štite jednu običnu narudžbu kahve od nekoliko grešaka. Pregledavanje svih zajedno čini zadnji sto mirnim i sposobnim večeras u kafiću ovdje."
+    },
+    {
+      "title": "Helpers travel before every tomorrow verb",
+      "imageId": "detail-bosnian-coffee-dezva-2-118608691-jpeg",
+      "body": "Future helpers travel directly before the infinitive in every tomorrow sentence learned. Sutra ću raditi puts ću before raditi and sutra će Ana raditi puts će there. The infinitive never grows a past ending la or lo after those little helpers. Learners therefore hear tomorrow as a calm row rather than as a new verb shape. That calm row returns in market plans workshop mornings and evening café talk.\n\nWant must need and can travel before the same infinitive in attitude sentences. Hoću raditi moram raditi trebam raditi and mogu raditi differ only by helper. Ana can therefore want must need or be able to work without changing raditi. Trebam raditi keeps the safe pattern because this handbook teaches trebati only there. Attitudes become easy to sort once the infinitive stops changing under them.",
+      "bodyBs": "Budući pomoćnici putuju direktno prije infinitiva u svakoj rečenici za sutra u govoru ljudi. Sutra ću raditi stavlja ću prije raditi i sutra će Ana raditi stavlja će. Infinitiv nikad ne dobija prošli nastavak la ili lo iza tih malih pomoćnika u rečenicama. Učenici zato čuju sutra kao miran red a ne kao novi glagolski oblik. Taj mirni red vraća se u planovima za pijacu radioničkim jutrima i večernjim razgovorima.\n\nŽeljeti morati trebati i moći putuju prije istog infinitiva u rečenicama o stavu. Hoću raditi moram raditi trebam raditi i mogu raditi razlikuju se samo po pomoćniku. Ana zato može željeti morati trebati ili moći raditi bez promjene infinitiva raditi. Trebam raditi drži siguran obrazac jer ovaj priručnik uči trebati samo uz infinitiv. Stavove postaje lako razvrstati čim infinitiv prestane mijenjati se ispod njih u govoru."
+    },
+    {
+      "title": "Leaning words open with a firm chunk",
+      "imageId": "hero-sarajevo-city-panorama-jpg",
+      "body": "Leaning words open with a firm chunk in names past stories and future plans. Ja se zovem Ana leans se after ja and kako se zoveš leans se after kako. Jučer sam radio leans sam after jučer while sutra ću raditi leans ću after sutra. Place phrases can open the chunk too in u kafiću je Ana radila jučer yesterday. One placement habit therefore repairs mistakes across the whole handbook at once here.\n\nŽelim kahvu proves that some spoken sentences need no leaning word at all. Želi carries the wanting job and kahvu carries the wanted thing in that order. Learners should not force se sam or li into a complete statement like that. Da li želiš kahvu adds li only when the same order becomes a question. Restraint and placement together make final café conversation sound natural tonight.",
+      "bodyBs": "Riječi koje se naslanjaju otvaraju se čvrstim dijelom u imenima prošlim pričama i planovima. Ja se zovem Ana naslanja se iza ja i kako se zoveš naslanja se iza kako. Jučer sam radio naslanja sam iza jučer dok sutra ću raditi naslanja ću iza sutra. Izrazi za mjesto također mogu otvoriti dio u rečenici jučer je Ana radila. Jedna navika smještanja zato popravlja greške kroz cijeli priručnik odjednom.\n\nŽelim kahvu dokazuje da nekim govornim rečenicama uopće ne treba riječ koja se naslanja. Želi nosi posao želje i kahvu nosi željenu stvar u tom redoslijedu u govoru. Učenici ne trebaju siliti se sam ili li u potpunu izjavu poput te u razgovoru. Da li želiš kahvu dodaje li samo kada isti redoslijed postane pitanje. Suzdržanost i smještanje zajedno čine zadnji razgovor u kafiću prirodnim večeras ovdje."
+    },
+    {
+      "title": "Polite shapes keep guests comfortable",
+      "imageId": "conversation-giannini-cafe-panoramio-jpg",
+      "body": "Polite verb shapes keep guests comfortable in cafés workshops and neighbourly homes. Dajte mi kahvu molim sounds welcoming when a guest speaks at a busy counter. Daj mi kahvu molim te sounds familiar at home among people who know each other. Idite kući pješke sends guests kindly after lunch without a push toward the door. Idi kući keeps the same homeward meaning in familiar speech at night today.\n\nLearners therefore choose people before endings in every command they say aloud. The social shape can matter as much as the watering or coffee being requested there. Amira kuha kahvu in the present while guests use dajte forms at her counter. That contrast shows present work and polite asking sharing one calm café room. Final review therefore ends with social warmth rather than with tests alone tonight.",
+      "bodyBs": "Ljubazni glagolski oblici drže goste ugodnim u kafićima radionicama i komšijskim kućama. Dajte mi kahvu molim zvuči gostoprimljivo kada gost govori kod zauzetog šanka. Daj mi kahvu molim te zvuči poznato kod kuće među ljudima koji se poznaju. Idite kući pješke ljubazno šalje goste poslije ručka bez guranja prema vratima u govoru. Idi kući drži isto značenje odlaska kući u poznatom govoru noću danas u kući ovdje.\n\nUčenici zato biraju ljude prije nastavaka u svakoj naredbi koju izgovaraju naglas danas. Društveni oblik može biti važan koliko i voda ili kahva koja se traži ondje u govoru. Amira kuha kahvu u sadašnjem vremenu dok gosti koriste oblike dajte kod njenog šanka. Taj kontrast pokazuje sadašnji posao i ljubazno traženje kako dijele jednu mirnu prostoriju. Zadnji pregled zato završava društvenom toplinom a ne samo testovima večeras ovdje danas."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 13 quiz. Mixed review without a new system",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "Jesti vs pojesti. Which line finishes the food?",
+        "question": "Which café order is correct in spoken Bosnian",
         "options": [
-          "Pojedi hljeb.",
-          "Jedem hljeb.",
-          "To je hljeb.",
-          "Želim hljeb."
+          "Želim kahva molim u kafiću danas",
+          "Želim kahvu molim u kafiću danas",
+          "Želim kahvu molim kahva u kafiću",
+          "Želim kahve molim u kafiću danas"
         ],
-        "correctIndex": 0,
-        "explanation": "Pojedi is the sealed command. Jedem is open and in progress. Aspect lives on the doing-words shelf."
+        "correctIndex": 1,
+        "explanation": "Želim takes kahvu as the wanted thing and molim politely closes the café order.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "Želim kahvu mixes which two shelves?",
+        "question": "What job does kahvu carry after želi",
         "options": [
-          "Only past tense",
-          "Piles and the want-it job",
-          "Only second place",
-          "Only leftover matching"
+          "A locative place job here",
+          "An accusative wanted thing job",
+          "A genitive of topic job",
+          "A vocative calling job"
         ],
         "correctIndex": 1,
-        "explanation": "Kahva is she. Kahvu is the want-it form on that same she-word."
+        "explanation": "Kahvu is accusative after želi and it never carries a locative label in this handbook.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "Why does Moja kahvu fail?",
+        "question": "Choose Amira cooks coffee every morning correctly",
         "options": [
-          "Coffee switched piles",
-          "Se needed to open the line",
-          "Matching missed the want-it job",
-          "Most is leftover"
+          "Amira kuva kahvu svako jutro ovdje",
+          "Amira kuha kahvu svako jutro ovdje",
+          "Amira kuhala kahvu svako jutro ovdje",
+          "Amira će kuha kahvu svako jutro ovdje"
         ],
-        "correctIndex": 2,
-        "explanation": "Moju kahvu copies both pile and job. Moja kahva is the name-it pair."
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu is present tense and kuha is the correct Bosnian verb form.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Why does Se zovem Ana fail?",
+        "question": "What does Emir pije vodu show about pije",
         "options": [
-          "Ana is a he-word",
-          "Zovem is only for Emir",
-          "Past tense is required",
-          "Se cannot take first place"
+          "Pije is a noun for a drink",
+          "Pije is the drinking verb here",
+          "Pije is the wanted kahva form",
+          "Pije is a future helper word"
         ],
-        "correctIndex": 3,
-        "explanation": "Little words sit in second place. Ja se zovem and Zovem se both work."
+        "correctIndex": 1,
+        "explanation": "Pije is the verb for drinking and Emir pije vodu shows that action today.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Pio sam pivo shows which shelves together?",
+        "question": "What is piće in a café sentence",
         "options": [
-          "Doing-words plus second place",
-          "Only piles",
-          "Only the with-it job",
-          "Only adjective matching"
+          "The conjugated drinking verb",
+          "A noun meaning a drink",
+          "A future helper for tomorrow",
+          "A past ending for Ana"
         ],
-        "correctIndex": 0,
-        "explanation": "Past marking lives on the doing-word side. Sam still parks in second place."
+        "correctIndex": 1,
+        "explanation": "Piće is a noun meaning a drink and it stands on the table in the example sentence.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "tata ends in a. Which pile?",
+        "question": "Which model avoids first person wanting a person drill",
         "options": [
-          "she (ona)",
-          "leftover (ono)",
-          "he (on)",
-          "No pile. Kinship words skip filing."
+          "Ana želi Emira na pijaci danas",
+          "Ana želi kahva na pijaci danas ovdje",
+          "Želim kahva molim u kafiću danas",
+          "Vidim kahvu na stolu u kafiću"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana želi Emira uses third person želi safely and keeps Emira as the seen object.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Choose Ana worked yesterday after lunch correctly",
+        "options": [
+          "Ana je radio jučer poslije ručka ovdje",
+          "Ana je radila jučer poslije ručka ovdje",
+          "Ana sam radila jučer poslije ručka ovdje",
+          "Ana jučer radila je poslije ručka ovdje"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana takes radila after je because the female past ending belongs with her name.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Choose Emir and Ana worked together yesterday",
+        "options": [
+          "Emir i Ana su radile jučer zajedno ovdje",
+          "Emir i Ana su radili jučer zajedno ovdje",
+          "Emir i Ana je radili jučer zajedno ovdje",
+          "Emir i Ana smo radili jučer zajedno ovdje"
+        ],
+        "correctIndex": 1,
+        "explanation": "A mixed group takes radili with su and that ending covers both workers together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What ending belongs with ono in a past drill",
+        "options": [
+          "La as in radila yesterday",
+          "Lo as in radilo yesterday",
+          "O as in radio yesterday",
+          "Li as in radili yesterday"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ono takes lo so ono je radilo shows the leftover ending clearly in drills.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Choose tomorrow I will work all morning in café",
+        "options": [
+          "Jučer ću raditi cijelo jutro u kafiću",
+          "Sutra ću raditi cijelo jutro u kafiću",
+          "Sutra sam raditi cijelo jutro u kafiću",
+          "Sutra ću radio cijelo jutro u kafiću"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sutra takes ću before raditi and the infinitive stays whole tomorrow morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Choose tomorrow Ana will work in the café",
+        "options": [
+          "Sutra će Ana raditi u kafiću ujutro",
+          "Sutra je Ana radila u kafiću ujutro",
+          "Sutra Ana je raditi u kafiću ujutro",
+          "Jučer će Ana raditi u kafiću ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sutra će Ana raditi keeps će before raditi for Ana tomorrow morning in café.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What stays unchanged after ću in tomorrow sentences",
+        "options": [
+          "The ending la for Ana",
+          "The ending lo for ono",
+          "The infinitive raditi whole",
+          "The time word jučer"
         ],
         "correctIndex": 2,
-        "explanation": "Tata is the Chapter 1 pest named again in today’s pests. Dad stays he even though the list word ends in a."
+        "explanation": "Raditi stays whole after ću and no past ending grows on it tomorrow.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "What does Ana hoće raditi mean tomorrow morning",
+        "options": [
+          "Ana must work tomorrow without choice",
+          "Ana wants to work tomorrow morning",
+          "Ana can work tomorrow quietly",
+          "Ana worked yesterday in shop"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hoće expresses wanting and raditi names the wanted work tomorrow morning for Ana.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "What does Ana mora raditi mean before lunch",
+        "options": [
+          "Ana wants work before lunch today",
+          "Ana must work before lunch tomorrow",
+          "Ana drinks coffee before lunch today",
+          "Ana worked yesterday before lunch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mora expresses must and the duty stands before raditi before lunch tomorrow.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which trebati sentence uses only the safe infinitive pattern",
+        "options": [
+          "Ana treba kahvu u kafiću danas",
+          "Ana treba raditi u prodavnici sutra",
+          "Ana treba Emira u prodavnici sutra",
+          "Ana treba u prodavnici sutra ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trebati appears only before raditi in the safe infinitive pattern taught in this handbook.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What does Ana može raditi express at a table",
+        "options": [
+          "A duty before lunch tomorrow",
+          "A need for bread today",
+          "An ability to work quietly",
+          "A finished morning yesterday"
+        ],
+        "correctIndex": 2,
+        "explanation": "Može expresses can and raditi stays unchanged after it in that café sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Choose I am called Ana in Sarajevo correctly",
+        "options": [
+          "Se zovem Ana u Sarajevu danas",
+          "Ja se zovem Ana u Sarajevu danas",
+          "Zovem se ja Ana u Sarajevu danas",
+          "Ana se zovem ja u Sarajevu danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja is the first chunk and se leans second in ja se zovem Ana for listeners.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Why does Se zovem Ana fail at a café door",
+        "options": [
+          "Se needs kahva after it there",
+          "Se needs a first chunk before it",
+          "Zovem needs sutra before it",
+          "Ana needs li after se"
+        ],
+        "correctIndex": 1,
+        "explanation": "Se has no chunk before it in that broken line and listeners hear the missing opening.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Choose what is your name today correctly",
+        "options": [
+          "Se kako zoveš danas ovdje u kafiću",
+          "Kako se zoveš danas ovdje u kafiću",
+          "Zoveš se kako danas ovdje u kafiću",
+          "Li kako se zoveš danas ovdje u kafiću"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kako stands first and se leans second in kako se zoveš for a polite name question.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "Choose do you want coffee after lunch today",
+        "options": [
+          "Li da želiš kahvu poslije ručka danas",
+          "Da li želiš kahvu poslije ručka danas",
+          "Želiš da li kahvu poslije ručka danas",
+          "Kahvu da li želiš poslije ručka danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Da li frames the question with li second before želiš kahvu after lunch today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Which polite café request fits a guest at the counter",
+        "options": [
+          "Daj mi kahvu molim te kod kuće",
+          "Dajte mi kahvu molim vas u kafiću",
+          "Daj mi kahva molim vas u kafiću",
+          "Dajte mi kahva molim te u kafiću"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dajte is polite for a guest and kahvu is the accusative coffee requested there.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Which familiar home request fits close family today",
+        "options": [
+          "Dajte mi kahvu molim vas u kafiću",
+          "Daj mi kahvu molim te kod kuće",
+          "Idite kući pješke poslije ručka danas",
+          "Dođite ovamo molim vas danas ovdje"
+        ],
+        "correctIndex": 1,
+        "explanation": "Daj fits familiar home speech and molim te softens the request among close people.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "In the dialogue who cooks coffee for guests every morning",
+        "options": [
+          "Ana cooks coffee for guests every morning",
+          "Emir cooks coffee for guests every morning",
+          "Amira cooks coffee for guests every morning",
+          "Mrvica cooks coffee for guests every morning"
+        ],
+        "correctIndex": 2,
+        "explanation": "Amira says she cooks coffee for guests every morning in her small café today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "In the dialogue who worked at the market yesterday morning",
+        "options": [
+          "Ana worked at the market yesterday morning",
+          "Emir worked at the market yesterday morning",
+          "Amira worked at the market yesterday morning",
+          "Mrvica worked at the market yesterday morning"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir says he worked at the market all morning yesterday before the final evening.",
+        "skill": "dialogue"
       }
     ]
   },
-  "next": {
-    "body": "You now have the whole map in one place, from piles and jobs through matching, doing-words, and little words in second place. There is no Chapter 14 in this handbook. Go back to coffee, the bridge, and Ana when a line feels wrong, and name the shelf before you guess."
-  },
+  "speakTargets": [
+    1,
+    3,
+    10
+  ],
   "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "most",
-    "afterNerd": "kuca"
+    "hero": "hero-sarajevo-city-panorama-jpg",
+    "afterPattern": "detail-bosnian-coffee-dezva-2-118608691-jpeg",
+    "afterNerd": "funfact-una-river-bihac-jpg"
   },
   "images": [
     {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+      "id": "hero-sarajevo-city-panorama-jpg",
+      "alt": "Sarajevo spreads below the evening table while Želim kahvu and sutra ću raditi gather every pattern together.",
+      "localPath": "/images/grammar/ch-13-hero-sarajevo-city-panorama-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Sarajevo_City_Panorama.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_City_Panorama.JPG",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sarajevo City Panorama.JPG",
+      "grammarCaption": "Sarajevo spreads below the evening table while Želim kahvu and sutra ću raditi gather every pattern together."
+    },
+    {
+      "id": "conversation-giannini-cafe-panoramio-jpg",
+      "alt": "A cafe table in Bosnia hosts the final evening review where Želim kahvu and ja se zovem Ana gather safely.",
+      "localPath": "/images/grammar/ch-13-conversation-giannini-cafe-panoramio-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Giannini_Cafe_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGiannini_Cafe_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "credit": "Giannini Cafe - panoramio.jpg",
+      "grammarCaption": "A cafe table in Bosnia hosts the final evening review where Želim kahvu and ja se zovem Ana gather safely."
+    },
+    {
+      "id": "detail-bosnian-coffee-dezva-2-118608691-jpeg",
+      "alt": "A copper dzezva and small cup hold the kahvu ending after želi in one complete order.",
+      "localPath": "/images/grammar/ch-13-detail-bosnian-coffee-dezva-2-118608691-jpeg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bosnian_Coffee_D%C5%BEezva_2_%28118608691%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_Coffee_D%C5%BEezva_2_%28118608691%29.jpeg",
       "author": "İhsan Işık",
       "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Želim kahvu still carries the she pile and the want-it job on the same coffee from Chapter 1 and Chapter 2."
+      "credit": "Bosnian Coffee Džezva 2 (118608691).jpeg",
+      "grammarCaption": "A copper dzezva and small cup hold the kahvu ending after želi in one complete order."
     },
     {
-      "id": "most",
-      "alt": "Polygon painting of the old stone bridge crossing the Neretva in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
+      "id": "funfact-una-river-bihac-jpg",
+      "alt": "The Una river near Bihać widens the final map while dajte mi kahvu molim keeps polite requests gentle.",
+      "localPath": "/images/grammar/ch-13-funfact-una-river-bihac-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Una_River_Bihac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AUna_River_Bihac.jpg",
       "author": "Julian Nyča",
       "license": "CC BY-SA 3.0",
-      "credit": "Old Bridge, Konjic",
-      "grammarCaption": "Most stays in the he pile, and Želim most often keeps the list form in the want-it job."
-    },
-    {
-      "id": "kuca",
-      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "author": "Pudelek (Marcin Szala)",
-      "license": "CC BY-SA 3.0",
-      "credit": "Počitelj panorama",
-      "grammarCaption": "Kuća becomes kuću in the want-it job, the same she-pile move the review keeps asking you to name."
+      "credit": "Una River Bihac.jpg",
+      "grammarCaption": "The Una river near Bihać widens the final map while dajte mi kahvu molim keeps polite requests gentle."
     }
   ],
   "imagesNeeded": false,
-  "imageBriefs": [
-    "G.13a coffee set, G.13b Konjic bridge, and G.13c Počitelj reuse the same Book 1 credits already on grammar chapters 0 and 1. A single map poster of the five shelves would help print later, but nothing new is required on disk."
-  ]
+  "imageBriefs": [],
+  "next": {
+    "body": "This grammar handbook ends here and real Bosnian conversation continues beyond its final page. Keep ordering kahvu retelling yesterday planning tomorrow and introducing yourself in whole spoken lines. Chapter numbers stop in this book while cafés markets workshops and neighbours keep speaking every day.",
+    "chapter": null
+  }
 }

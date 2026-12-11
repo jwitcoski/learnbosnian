@@ -1,5 +1,6 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
+import type { QuizQuestion } from "../../types/chapter";
 import type {
   GrammarChapter,
   GrammarImage,
@@ -20,6 +21,8 @@ import {
   SPEAK_ATTEMPTS_PER_LESSON,
 } from "../../hooks/useReviewDeck";
 import SpeakPractice from "../lesson/SpeakPractice";
+import PuzzleGame from "../lesson/PuzzleGame";
+import PracticeList from "../lesson/PracticeList";
 import {
   ChoiceButton,
   ChoiceRow,
@@ -27,6 +30,7 @@ import {
   DayNav,
   DayNavLink,
   Dialogue,
+  GoalList,
   GrammarCaption,
   GrammarTable,
   HeroBand,
@@ -42,7 +46,7 @@ import {
 } from "../lesson/styles";
 
 function pickGrammarSpeakTargets(chapter: GrammarChapter): number[] {
-  const lines = chapter.look?.items || [];
+  const lines = chapter.conversation?.lines || chapter.look?.items || [];
   const listed = (chapter.speakTargets || []).filter(
     (i) => Number.isInteger(i) && i >= 0 && i < lines.length
   );
@@ -77,6 +81,17 @@ function SlotBody({ text }: { text: string }) {
   );
 }
 
+/** Bosnian twin block rendered under its English original. */
+function BosnianTwin({ text }: { text?: string }) {
+  if (!text) return null;
+  return (
+    <div lang="bs">
+      <h3>Na bosanskom</h3>
+      <SlotBody text={text} />
+    </div>
+  );
+}
+
 function GrammarImageFigure({
   chapter,
   image,
@@ -84,12 +99,13 @@ function GrammarImageFigure({
   chapter: GrammarChapter;
   image: GrammarImage;
 }) {
-  if (!image?.localPath) return null;
+  const src = image?.localPath || image?.sourceUrl;
+  if (!src) return null;
   const ref = grammarImageRefFor(chapter, image.id);
   return (
     <LessonFigure>
       <div className="frame">
-        <img src={image.localPath} alt={image.alt || image.id} />
+        <img src={src} alt={image.alt || image.credit || image.id} />
       </div>
       {image.grammarCaption ? (
         <GrammarCaption>{image.grammarCaption}</GrammarCaption>
@@ -115,6 +131,7 @@ function TalkSlot({
     <Panel>
       <h2>{slot.heading}</h2>
       <SlotBody text={slot.body} />
+      <BosnianTwin text={slot.bodyBs} />
       {slot.table ? (
         <GrammarTable>
           <thead>
@@ -201,9 +218,16 @@ function TryList({ items }: { items: GrammarTryItem[] }) {
   );
 }
 
-function QuickCheck({ chapter }: { chapter: GrammarChapter }) {
-  const questions = chapter.quiz.questions || [];
-  const pass = chapter.quiz.passPercent || 70;
+function QuickCheck({
+  title,
+  questions,
+  passPercent,
+}: {
+  title: string;
+  questions: QuizQuestion[];
+  passPercent?: number;
+}) {
+  const pass = passPercent || 70;
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [result, setResult] = useState<{
     percent: number;
@@ -214,8 +238,8 @@ function QuickCheck({ chapter }: { chapter: GrammarChapter }) {
   if (!questions.length) return null;
 
   return (
-    <Panel id="check">
-      <h2>{chapter.quiz.title}</h2>
+    <Panel id={`check-${title.replace(/\s+/g, "-").toLowerCase()}`}>
+      <h2>{title}</h2>
       {questions.map((q, qi) => (
         <div key={q.id} style={{ marginBottom: "1.35rem" }}>
           <p style={{ fontWeight: 600, marginBottom: "0.4rem" }}>
@@ -298,6 +322,7 @@ export default function GrammarShell({ chapter }: Props) {
     [chapter]
   );
   const vocab = chapter.vocabulary || [];
+  const knownLine = chapter.knownLine;
   const speakTargets = useMemo(
     () => pickGrammarSpeakTargets(chapter),
     [chapter]
@@ -324,6 +349,349 @@ export default function GrammarShell({ chapter }: Props) {
     if (index < 0) return;
     playClip(grammarDialogueClipId(chapter.chapter, index), { loop, rate });
   };
+
+  if (chapter.beats?.length) {
+    const video = (chapter.resources || []).find((item) => item.url);
+    const goals = chapter.learningGoals;
+    return (
+      <LessonPage>
+        <p>
+          <Link to="/learn/grammar">← Grammar</Link>
+        </p>
+        <HeroBand>
+          <div className="hero-copy">
+            <div className="meta">
+              Chapter {chapter.chapter} · ~{chapter.estimatedMinutes || 40} min
+            </div>
+            <h1>{chapter.title}</h1>
+            <p className="meta">
+              {chapter.titleEn}. {chapter.theme}
+            </p>
+          </div>
+        </HeroBand>
+        {chapter.beats.map((beat, index) => {
+          const image = findImage(chapter, beat.imageId);
+          if (beat.kind === "goals" && goals) {
+            return (
+              <Panel key={index} id="goals">
+                <h2>Lesson goals</h2>
+                <h3>Vocabulary</h3>
+                <GoalList>
+                  {goals.vocabulary.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </GoalList>
+                <h3>Grammar</h3>
+                <GoalList>
+                  {goals.grammar.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </GoalList>
+                <h3>Culture</h3>
+                <GoalList>
+                  {goals.culture.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </GoalList>
+              </Panel>
+            );
+          }
+          if (beat.kind === "video") {
+            return (
+              <Panel key={index} id="video">
+                <SectionDivider />
+                <h2>Watch the companion video</h2>
+                <p style={{ color: "var(--color-muted)", marginTop: 0 }}>
+                  Watch when you can, then come back for the words and practice
+                  on this page.
+                </p>
+                {video ? (
+                  <p>
+                    <a href={video.url} target="_blank" rel="noreferrer">
+                      {video.label}
+                    </a>
+                    {video.note ? `. ${video.note}` : ""}
+                  </p>
+                ) : (
+                  <p>The companion video is not posted yet.</p>
+                )}
+              </Panel>
+            );
+          }
+          if (beat.kind === "light") {
+            return (
+              <Panel key={index}>
+                <SectionDivider />
+                <h2>{beat.title}</h2>
+                {(beat.body || "").split(/\n\n+/).filter(Boolean).map((para) => (
+                  <p key={para.slice(0, 24)}>{para}</p>
+                ))}
+                <BosnianTwin text={beat.bodyBs} />
+                {image ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
+              </Panel>
+            );
+          }
+          if (beat.kind === "vocab") {
+            return (
+              <Panel key={index} id="vocab">
+                <SectionDivider />
+                <h2>Lesson vocabulary</h2>
+                <p style={{ color: "var(--color-muted)", marginTop: 0 }}>
+                  Tap a word to hear it.
+                </p>
+                <VocabGrid>
+                  {vocab.map((v) => {
+                    const clipId = grammarVocabClipId(chapter.chapter, v.bosnian);
+                    const isPlaying = playingId === clipId;
+                    const isMissing = Boolean(missing[clipId]);
+                    return (
+                      <VocabCard
+                        key={v.bosnian}
+                        type="button"
+                        onClick={() => {
+                          if (!isMissing) playClip(clipId, { loop, rate });
+                        }}
+                        data-playing={isPlaying ? "true" : "false"}
+                        data-missing={isMissing ? "true" : "false"}
+                        aria-label={`Play pronunciation for ${v.bosnian}`}
+                      >
+                        <div className="bs">{v.bosnian}</div>
+                        <div className="en">{v.english}</div>
+                        <div className="listen">
+                          {isPlaying ? "Playing…" : isMissing ? "Audio soon" : "Tap to hear"}
+                        </div>
+                      </VocabCard>
+                    );
+                  })}
+                </VocabGrid>
+                {image ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
+              </Panel>
+            );
+          }
+          if (beat.kind === "grammar") {
+            return (
+              <Panel key={index} id="grammar">
+                <SectionDivider />
+                <h2>Grammar</h2>
+                {(chapter.grammar || []).map((g) => (
+                  <div key={g.title} style={{ marginBottom: "1.25rem" }}>
+                    {g.title ? <h3>{g.title}</h3> : null}
+                    {g.explanation.split(/\n\n+/).map((para) => (
+                      <p key={para.slice(0, 24)}>{para}</p>
+                    ))}
+                    <BosnianTwin text={g.explanationBs} />
+                    {g.examples ? (
+                      <GoalList>
+                        {g.examples.map((ex) => (
+                          <li key={ex.bosnian}>
+                            <strong>{ex.bosnian}</strong> {ex.english}
+                          </li>
+                        ))}
+                      </GoalList>
+                    ) : null}
+                  </div>
+                ))}
+              </Panel>
+            );
+          }
+          if (beat.kind === "sayAgain" && chapter.sayAgain?.lines?.length) {
+            return (
+              <Panel key={index} id="say-again">
+                <SectionDivider />
+                <h2>{chapter.sayAgain.title || "Say again"}</h2>
+                {chapter.sayAgain.intro ? <p>{chapter.sayAgain.intro}</p> : null}
+                <GoalList>
+                  {chapter.sayAgain.lines.map((line) => (
+                    <li key={line.bosnian}>
+                      <strong>{line.bosnian}</strong> {line.english}
+                    </li>
+                  ))}
+                </GoalList>
+              </Panel>
+            );
+          }
+          if (beat.kind === "lesson") {
+            const block = (chapter.lessonBlocks || []).find(
+              (item) => item.id === beat.blockId
+            );
+            if (!block) return null;
+            return (
+              <Panel key={index} id={`lesson-${block.id}`}>
+                <SectionDivider />
+                <h2>{block.title}</h2>
+                {block.body.split(/\n\n+/).map((para) => (
+                  <p key={para.slice(0, 24)}>{para}</p>
+                ))}
+                <BosnianTwin text={block.bodyBs} />
+                {block.tips?.length ? (
+                  <GoalList>
+                    {block.tips.map((tip) => (
+                      <li key={tip}>{tip}</li>
+                    ))}
+                  </GoalList>
+                ) : null}
+              </Panel>
+            );
+          }
+          if (beat.kind === "sectionQuiz") {
+            const quiz = (chapter.sectionQuizzes || []).find(
+              (item) => item.id === beat.quizId
+            );
+            if (!quiz) return null;
+            return (
+              <div key={index}>
+                <SectionDivider />
+                <QuickCheck title={quiz.title} questions={quiz.questions} />
+              </div>
+            );
+          }
+          if (beat.kind === "conversation" && chapter.conversation?.lines?.length) {
+            return (
+              <Panel key={index} id="conversation">
+                <SectionDivider />
+                <h2>{chapter.conversation.title}</h2>
+                <p style={{ color: "var(--color-muted)" }}>
+                  {chapter.conversation.setting}
+                </p>
+                <Dialogue>
+                  {chapter.conversation.lines.map((item, i) => (
+                    <Line key={`${item.speaker}-${i}`} $speaker={item.speaker}>
+                      <div className="speaker">{item.speaker}</div>
+                      <div className="bs">{item.bosnian}</div>
+                      <div className="en">{item.english}</div>
+                    </Line>
+                  ))}
+                </Dialogue>
+              </Panel>
+            );
+          }
+          if (beat.kind === "practice" && chapter.practice?.length) {
+            return (
+              <Panel key={index} id="practice">
+                <SectionDivider />
+                <h2>Practice</h2>
+                <PracticeList items={chapter.practice} />
+              </Panel>
+            );
+          }
+          if (beat.kind === "funFacts" && chapter.funFacts?.length) {
+            return (
+              <Panel key={index} id="fun-facts">
+                <SectionDivider />
+                <h2>Fun facts</h2>
+                {chapter.funFacts.map((fact) => (
+                  <div key={fact.title}>
+                    <h3>{fact.title}</h3>
+                    {fact.body.split(/\n\n+/).map((para) => (
+                      <p key={para.slice(0, 24)}>{para}</p>
+                    ))}
+                    <BosnianTwin text={fact.bodyBs} />
+                  </div>
+                ))}
+              </Panel>
+            );
+          }
+          if (beat.kind === "picture" && image) {
+            return (
+              <Panel key={index}>
+                <SectionDivider />
+                <h2>{beat.title || "Picture"}</h2>
+                {(beat.body || "").split(/\n\n+/).filter(Boolean).map((para) => (
+                  <p key={para.slice(0, 24)}>{para}</p>
+                ))}
+                <GrammarImageFigure chapter={chapter} image={image} />
+              </Panel>
+            );
+          }
+          if (beat.kind === "game" && chapter.puzzles?.[0]) {
+            return (
+              <Panel key={index} id="game">
+                <SectionDivider />
+                <h2>Practice game</h2>
+                <PuzzleGame puzzle={chapter.puzzles[0]} />
+              </Panel>
+            );
+          }
+          if (beat.kind === "review" && chapter.quickReview) {
+            return (
+              <Panel key={index} id="review">
+                <SectionDivider />
+                <h2>{chapter.quickReview.title}</h2>
+                {chapter.quickReview.body.split(/\n\n+/).map((para) => (
+                  <p key={para.slice(0, 24)}>{para}</p>
+                ))}
+              </Panel>
+            );
+          }
+          if (beat.kind === "resources") {
+            const links = chapter.resources || [];
+            return (
+              <Panel key={index} id="resources">
+                <SectionDivider />
+                <h2>More resources</h2>
+                {links.length ? (
+                  <GoalList>
+                    {links.map((item) => (
+                      <li key={item.label}>
+                        {item.url ? (
+                          <a href={item.url} target="_blank" rel="noreferrer">
+                            {item.label}
+                          </a>
+                        ) : (
+                          item.label
+                        )}
+                        {item.note ? `. ${item.note}` : ""}
+                      </li>
+                    ))}
+                  </GoalList>
+                ) : (
+                  <p>More resources are not posted yet.</p>
+                )}
+              </Panel>
+            );
+          }
+          if (beat.kind === "quiz") {
+            return (
+              <div key={index}>
+                <SectionDivider />
+                <QuickCheck
+                  title={chapter.quiz.title || "Lesson quiz"}
+                  questions={chapter.quiz.questions || []}
+                  passPercent={chapter.quiz.passPercent}
+                />
+              </div>
+            );
+          }
+          return null;
+        })}
+        <SectionDivider />
+        <Panel>
+          <h2>Next</h2>
+          <p>{chapter.next.body}</p>
+        </Panel>
+        <DayNav>
+          {prevOpen && prev ? (
+            <DayNavLink to={`/learn/grammar/${prev.chapter}`}>
+              ← Chapter {prev.chapter}
+            </DayNavLink>
+          ) : (
+            <Link to="/learn/grammar">← All chapters</Link>
+          )}
+          {nextOpen && nextDraft ? (
+            <DayNavLink $primary to={`/learn/grammar/${nextDraft.chapter}`}>
+              Chapter {nextDraft.chapter} →
+            </DayNavLink>
+          ) : (
+            <span className="soon">Next chapter is not up yet</span>
+          )}
+        </DayNav>
+      </LessonPage>
+    );
+  }
 
   return (
     <LessonPage>
@@ -360,58 +728,254 @@ export default function GrammarShell({ chapter }: Props) {
         </>
       )}
 
-      <TalkSlot slot={chapter.whyHere} />
-      <SectionDivider />
-      <TalkSlot slot={chapter.englishLies} />
-      <SectionDivider />
-      <TalkSlot slot={chapter.knownLine}>
-        {chapter.knownLine.bosnian ? (
-          <SpokenLine
-            speaker={chapter.knownLine.speaker || "Ana"}
-            bosnian={chapter.knownLine.bosnian}
-            english={chapter.knownLine.english || ""}
-            clipId={grammarDialogueClipId(
-              chapter.chapter,
-              Math.max(
-                0,
-                spokenLines.findIndex(
-                  (line) =>
-                    line.bosnian.trim().toLowerCase() ===
-                    chapter.knownLine.bosnian?.trim().toLowerCase()
-                )
-              )
-            )}
-            playingId={playingId}
-            missing={missing}
-            onPlay={() => playSpoken(chapter.knownLine.bosnian || "")}
-          />
-        ) : null}
-      </TalkSlot>
-      <SectionDivider />
-      <TalkSlot slot={chapter.pattern}>
-        {afterPattern ? (
-          <GrammarImageFigure chapter={chapter} image={afterPattern} />
-        ) : null}
-      </TalkSlot>
-      {chapter.howYouGuess ? (
+      {chapter.learningGoals ? (
+        <Panel id="goals">
+          <h2>Chapter goals</h2>
+          <h3>Vocabulary</h3>
+          <GoalList>
+            {chapter.learningGoals.vocabulary.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </GoalList>
+          <h3>Grammar</h3>
+          <GoalList>
+            {chapter.learningGoals.grammar.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </GoalList>
+          <h3>Culture</h3>
+          <GoalList>
+            {chapter.learningGoals.culture.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </GoalList>
+        </Panel>
+      ) : null}
+
+      {chapter.culture ? (
+        <>
+          <SectionDivider />
+          <Panel id="culture">
+            <h2>{chapter.culture.title}</h2>
+            <p>{chapter.culture.body}</p>
+          </Panel>
+        </>
+      ) : null}
+
+      {chapter.grammar?.length ? (
+        <>
+          <SectionDivider />
+          <Panel id="grammar">
+            <h2>Grammar</h2>
+            {chapter.grammar.map((g) => (
+              <div key={g.title} style={{ marginBottom: "1.25rem" }}>
+                <h3>{g.title}</h3>
+                <p>{g.explanation}</p>
+                {g.examples ? (
+                  <GoalList>
+                    {g.examples.map((ex) => (
+                      <li key={ex.bosnian}>
+                        <strong>{ex.bosnian}</strong> {ex.english}
+                      </li>
+                    ))}
+                  </GoalList>
+                ) : null}
+              </div>
+            ))}
+          </Panel>
+        </>
+      ) : null}
+
+      {chapter.sayAgain?.lines?.length ? (
+        <>
+          <SectionDivider />
+          <Panel id="say-again">
+            <h2>{chapter.sayAgain.title || "Say again"}</h2>
+            {chapter.sayAgain.intro ? (
+              <p style={{ color: "var(--color-muted)", marginTop: 0 }}>
+                {chapter.sayAgain.intro}
+              </p>
+            ) : null}
+            <GoalList>
+              {chapter.sayAgain.lines.map((line) => (
+                <li key={line.bosnian}>
+                  <strong>{line.bosnian}</strong> {line.english}
+                </li>
+              ))}
+            </GoalList>
+          </Panel>
+        </>
+      ) : null}
+
+      {(chapter.lessonBlocks || []).map((block, idx) => (
+        <Panel key={block.id} id={`chapter-${block.id}`}>
+          <SectionDivider />
+          <h2>{block.title}</h2>
+          <p>{block.body}</p>
+          {block.tips ? (
+            <GoalList>
+              {block.tips.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </GoalList>
+          ) : null}
+          {idx === 0 && chapter.puzzles?.[0] ? (
+            <>
+              <SectionDivider />
+              <PuzzleGame puzzle={chapter.puzzles[0]} />
+            </>
+          ) : null}
+        </Panel>
+      ))}
+
+      {chapter.conversation?.lines?.length ? (
+        <>
+          <SectionDivider />
+          <Panel id="conversation">
+            <h2>{chapter.conversation.title}</h2>
+            <p style={{ color: "var(--color-muted)" }}>
+              {chapter.conversation.setting}
+            </p>
+            <Dialogue>
+              {chapter.conversation.lines.map((item, i) => {
+                const clipId = grammarDialogueClipId(chapter.chapter, i);
+                return (
+                  <SpokenLine
+                    key={`${item.speaker}-${item.bosnian}-${i}`}
+                    speaker={item.speaker}
+                    bosnian={item.bosnian}
+                    english={item.english}
+                    clipId={clipId}
+                    playingId={playingId}
+                    missing={missing}
+                    onPlay={() => playClip(clipId, { loop, rate })}
+                  >
+                    {speakTargets.includes(i) ? (
+                      <SpeakPractice
+                        day={chapter.chapter}
+                        lineIndex={i}
+                        bosnian={item.bosnian}
+                        english={item.english}
+                        vocabulary={vocab.map((word) => word.bosnian)}
+                        attemptsLeft={attemptsLeft}
+                        onAiAttempt={() =>
+                          setAttemptsUsed(incrementSpeakAttempts(attemptKey))
+                        }
+                      />
+                    ) : null}
+                  </SpokenLine>
+                );
+              })}
+            </Dialogue>
+          </Panel>
+        </>
+      ) : null}
+
+      {chapter.practice?.length ? (
+        <>
+          <SectionDivider />
+          <Panel id="practice">
+            <h2>Practice</h2>
+            <PracticeList items={chapter.practice} />
+          </Panel>
+        </>
+      ) : null}
+
+      {chapter.funFacts?.length ? (
+        <>
+          <SectionDivider />
+          <Panel id="fun-facts">
+            <h2>Fun facts</h2>
+            {chapter.funFacts.map((f) => (
+              <div key={f.title} style={{ marginBottom: "1rem" }}>
+                <h3>{f.title}</h3>
+                <p>{f.body}</p>
+              </div>
+            ))}
+          </Panel>
+        </>
+      ) : null}
+
+      {chapter.puzzles?.[1] ? (
+        <>
+          <SectionDivider />
+          <Panel id="game">
+            <h2>Practice game</h2>
+            <PuzzleGame puzzle={chapter.puzzles[1]} />
+          </Panel>
+        </>
+      ) : null}
+
+      {!chapter.lessonBlocks?.length && chapter.whyHere ? (
+        <TalkSlot slot={chapter.whyHere} />
+      ) : null}
+      {!chapter.lessonBlocks?.length && chapter.englishLies ? (
+        <>
+          <SectionDivider />
+          <TalkSlot slot={chapter.englishLies} />
+        </>
+      ) : null}
+      {!chapter.lessonBlocks?.length && knownLine ? (
+        <>
+          <SectionDivider />
+          <TalkSlot slot={knownLine}>
+            {knownLine.bosnian ? (
+              <SpokenLine
+                speaker={knownLine.speaker || "Ana"}
+                bosnian={knownLine.bosnian}
+                english={knownLine.english || ""}
+                clipId={grammarDialogueClipId(
+                  chapter.chapter,
+                  Math.max(
+                    0,
+                    spokenLines.findIndex(
+                      (line) =>
+                        line.bosnian.trim().toLowerCase() ===
+                        (knownLine?.bosnian || "").trim().toLowerCase()
+                    )
+                  )
+                )}
+                playingId={playingId}
+                missing={missing}
+                onPlay={() => playSpoken(knownLine?.bosnian || "")}
+              />
+            ) : null}
+          </TalkSlot>
+        </>
+      ) : null}
+      {!chapter.lessonBlocks?.length && chapter.pattern ? (
+        <>
+          <SectionDivider />
+          <TalkSlot slot={chapter.pattern}>
+            {afterPattern ? (
+              <GrammarImageFigure chapter={chapter} image={afterPattern} />
+            ) : null}
+          </TalkSlot>
+        </>
+      ) : null}
+      {!chapter.lessonBlocks?.length && chapter.howYouGuess ? (
         <>
           <SectionDivider />
           <TalkSlot slot={chapter.howYouGuess} />
         </>
       ) : null}
-      {chapter.trick ? (
+      {!chapter.lessonBlocks?.length && chapter.trick ? (
         <>
           <SectionDivider />
           <TalkSlot slot={chapter.trick} />
         </>
       ) : null}
-      <SectionDivider />
-      <NerdBox>
-        <h2>{chapter.nerd.heading}</h2>
-        <SlotBody text={chapter.nerd.body} />
-      </NerdBox>
-      {afterNerd ? (
-        <GrammarImageFigure chapter={chapter} image={afterNerd} />
+      {!chapter.lessonBlocks?.length && chapter.nerd ? (
+        <>
+          <SectionDivider />
+          <NerdBox>
+            <h2>{chapter.nerd.heading}</h2>
+            <SlotBody text={chapter.nerd.body} />
+          </NerdBox>
+          {afterNerd ? (
+            <GrammarImageFigure chapter={chapter} image={afterNerd} />
+          ) : null}
+        </>
       ) : null}
 
       {vocab.length ? (
@@ -458,7 +1022,7 @@ export default function GrammarShell({ chapter }: Props) {
         </>
       ) : null}
 
-      {chapter.look?.items?.length ? (
+      {!chapter.conversation?.lines?.length && chapter.look?.items?.length ? (
         <>
           <SectionDivider />
           <Panel>
@@ -528,7 +1092,7 @@ export default function GrammarShell({ chapter }: Props) {
         </>
       ) : null}
 
-      {chapter.try?.items?.length ? (
+      {!chapter.practice?.length && chapter.try?.items?.length ? (
         <>
           <SectionDivider />
           <Panel>
@@ -539,7 +1103,11 @@ export default function GrammarShell({ chapter }: Props) {
       ) : null}
 
       <SectionDivider />
-      <QuickCheck chapter={chapter} />
+      <QuickCheck
+        title={chapter.quiz.title}
+        questions={chapter.quiz.questions || []}
+        passPercent={chapter.quiz.passPercent}
+      />
 
       <SectionDivider />
       <Panel>

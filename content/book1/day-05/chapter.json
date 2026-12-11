@@ -184,7 +184,7 @@
   "culture": {
     "title": "Finding Mostar on a real map",
     "body": "Bosnia and Herzegovina stretches from green hills to the Neretva valley. Sarajevo sits in a mountain bowl. Mostar lies farther south and is famous for Stari Most, the Old Bridge over the cold Neretva. Emir does not spoil the ending of Book 1. Today Ana only finds Mostar on the map, asks Gdje je Mostar?, and hears the answer Tamo. The trip can wait. The map habit starts now.",
-    "imageId": "bih-map"
+    "imageId": "stari-most-divers"
   },
   "lessonBlocks": [
     {
@@ -251,7 +251,7 @@
         "english": "Today we drink coffee at my place!"
       }
     ],
-    "imageId": "mostar-stroll"
+    "imageId": "stari-most-divers"
   },
   "puzzles": [
     {
@@ -608,56 +608,6 @@
   ],
   "images": [
     {
-      "id": "bih-map",
-      "alt": "Polygon painting of a colorful map of Bosnia and Herzegovina with Sarajevo and Mostar marked",
-      "localPath": "/images/book1/day-05-bih-map.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnia_and_Herzegovina_location_map.svg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_location_map.svg",
-      "author": "NordNordWest",
-      "license": "CC BY-SA 3.0",
-      "credit": "Map of Bosnia and Herzegovina"
-    },
-    {
-      "id": "stari-most-tease",
-      "alt": "Polygon painting of Stari Most arching over the Neretva in Mostar",
-      "localPath": "/images/book1/day-05-stari-most.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg/1280px-Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "author": "Djani Behram",
-      "license": "CC BY-SA 4.0",
-      "credit": "Stari Most, Mostar"
-    },
-    {
-      "id": "neretva-valley",
-      "alt": "Polygon painting of Mostar rooftops and the Neretva valley looking toward the Old Bridge",
-      "localPath": "/images/book1/day-05-mostar-valley.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mostar_Old_Town_Panorama_2007.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
-      "author": "Ramirez",
-      "license": "CC BY-SA 4.0",
-      "credit": "Mostar Old Town panorama"
-    },
-    {
-      "id": "civic-mostar-gov",
-      "alt": "Mostar skyline used for the civic note on stalled local elections",
-      "localPath": "/images/book1/day-05-civic-mostar.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mostar_Old_Town_Panorama_2007.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
-      "author": "Ramirez",
-      "license": "CC BY-SA 4.0",
-      "credit": "Mostar Old Town panorama"
-    },
-    {
-      "id": "mostar-stroll",
-      "alt": "Tourists walk through Mostar's old town streets",
-      "localPath": "/images/book1/day-05-mostar-stroll.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Old_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOld_town%2C_Mostar_%2815%29_%2829225114223%29.jpg",
-      "author": "Richard Mortel from Riyadh, Saudi Arabia",
-      "license": "CC BY 2.0",
-      "credit": "Mostar old town"
-    },
-    {
       "id": "stari-most-divers",
       "alt": "Divers and onlookers gather near Stari Most in Mostar",
       "localPath": "/images/book1/day-05-stari-most-divers.png",
@@ -666,6 +616,16 @@
       "author": "Adam Jones Adam63",
       "license": "CC BY-SA 3.0",
       "credit": "Stari Most, Mostar"
+    },
+    {
+      "id": "funfact-bosnia-pocitelj-02-jpg",
+      "alt": "Polygon painting of the stone fortress tower of Počitelj rising above green hills in Herzegovina.",
+      "localPath": "/images/book1/day-05-funfact-bosnia-pocitelj-02-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bosnia_-_Pocitelj_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnia_-_Pocitelj_-_02.jpg",
+      "author": "Adam Jones Adam63",
+      "license": "CC BY-SA 3.0",
+      "credit": "Bosnia - Pocitelj - 02.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -673,7 +633,7 @@
   "civicContext": {
     "title": "Mostar went twelve years without local elections",
     "body": "Mostar is a map lesson and a civic warning at the same time. Disputes over ethnically engineered election rules left the city without local elections from 2008 to 2020. Ordinary municipal democracy froze while courts and politicians fought over power-sharing formulas. Asking where Mostar is on the map also means remembering that postwar rules can stop a city from voting for more than a decade.",
-    "imageId": "civic-mostar-gov",
+    "imageId": "stari-most-divers",
     "learnMore": {
       "label": "Wikipedia. Mostar",
       "url": "https://en.wikipedia.org/wiki/Mostar"

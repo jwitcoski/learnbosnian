@@ -1,0 +1,1086 @@
+{
+  "day": 2,
+  "book": 3,
+  "title": "Uredno pismo",
+  "titleEn": "A tidy letter",
+  "theme": "Formal letters that land well",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 3 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana drafts a formal letter to the municipality and Amira corrects the tone.",
+  "learningGoals": {
+    "vocabulary": [
+      "Name pismo, općina, datum, adresa, predmet, zahtjev, potpis, and koverta for a complete office letter",
+      "Open a letter with Poštovani gospodine or Poštovana gospođo and begin with a clear purpose sentence",
+      "Close a letter with S poštovanjem and add Unaprijed Vam hvala before the signature line today"
+    ],
+    "grammar": [
+      "Place mjesto and datum at the top and keep Vi, Vas, and Vam capitalised throughout the letter",
+      "Make one polite request per paragraph with Molim Vas da mi and a formal imperative verb",
+      "Match gospodine with Poštovani and gospođo with Poštovana during the respectful opening of letters"
+    ],
+    "culture": [
+      "See formal letters as patient cooperation with an office rather than pressure upon a busy clerk",
+      "Understand why tidy handwriting calm wording and a clean envelope help an office answer kindly",
+      "Appreciate paper mail as a living habit in Bosnian offices beside telephones and email messages"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "pismo",
+      "english": "letter",
+      "pronunciation": "PEE-smo",
+      "partOfSpeech": "noun",
+      "example": "Ana piše pismo općini danas ujutro u kafiću."
+    },
+    {
+      "bosnian": "općina",
+      "english": "municipality",
+      "pronunciation": "op-CHEE-na",
+      "partOfSpeech": "noun",
+      "example": "Općina prima pisma svako jutro u svom uredu."
+    },
+    {
+      "bosnian": "poštovani",
+      "english": "respected (formal greeting word)",
+      "pronunciation": "posh-TOH-va-nee",
+      "partOfSpeech": "adjective",
+      "example": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro."
+    },
+    {
+      "bosnian": "gospodine",
+      "english": "sir (vocative address)",
+      "pronunciation": "gos-poh-DEE-neh",
+      "partOfSpeech": "noun",
+      "example": "Poštovani gospodine, molim Vas za pomoć danas ovdje."
+    },
+    {
+      "bosnian": "gospođo",
+      "english": "madam (vocative address)",
+      "pronunciation": "gos-POH-jo",
+      "partOfSpeech": "noun",
+      "example": "Poštovana gospođo, molim Vas za pomoć danas ovdje."
+    },
+    {
+      "bosnian": "datum",
+      "english": "date",
+      "pronunciation": "DAH-toom",
+      "partOfSpeech": "noun",
+      "example": "Datum pišem na vrh pisma svaki put ovdje."
+    },
+    {
+      "bosnian": "adresa",
+      "english": "address",
+      "pronunciation": "ah-DREH-sa",
+      "partOfSpeech": "noun",
+      "example": "Vaša adresa stoji na vrhu pisma danas ovdje."
+    },
+    {
+      "bosnian": "predmet",
+      "english": "subject (of a letter)",
+      "pronunciation": "PRED-met",
+      "partOfSpeech": "noun",
+      "example": "Predmet govori o Vašem zahtjevu danas ujutro ovdje."
+    },
+    {
+      "bosnian": "zahtjev",
+      "english": "request / application",
+      "pronunciation": "ZAH-tyev",
+      "partOfSpeech": "noun",
+      "example": "Zahtjev traži Vaš potpis i Vašu adresu danas."
+    },
+    {
+      "bosnian": "molim Vas",
+      "english": "please (formal)",
+      "pronunciation": "MOH-leem vahss",
+      "partOfSpeech": "phrase",
+      "example": "Molim Vas da mi pošaljete dokument danas ovdje."
+    },
+    {
+      "bosnian": "pošaljite",
+      "english": "send (formal imperative)",
+      "pronunciation": "poh-SHAH-lee-teh",
+      "partOfSpeech": "verb",
+      "example": "Pošaljite mi dokument poštom sutra ujutro rano ovamo."
+    },
+    {
+      "bosnian": "izdajte",
+      "english": "issue (formal imperative)",
+      "pronunciation": "EEZ-dai-teh",
+      "partOfSpeech": "verb",
+      "example": "Izdajte mi potvrdu o adresi stanovanja danas ovdje."
+    },
+    {
+      "bosnian": "potpis",
+      "english": "signature",
+      "pronunciation": "POT-pees",
+      "partOfSpeech": "noun",
+      "example": "Moj potpis stoji ispod Vaše adrese na pismu."
+    },
+    {
+      "bosnian": "koverta",
+      "english": "envelope",
+      "pronunciation": "KOH-ver-ta",
+      "partOfSpeech": "noun",
+      "example": "Koverta nosi Vašu adresu i moj potpis danas."
+    },
+    {
+      "bosnian": "s poštovanjem",
+      "english": "with respect (closing)",
+      "pronunciation": "sah posh-toh-VAHN-yem",
+      "partOfSpeech": "phrase",
+      "example": "Pismo završava sa S poštovanjem i potpisom danas."
+    },
+    {
+      "bosnian": "unaprijed hvala",
+      "english": "thanks in advance",
+      "pronunciation": "oo-nah-PREE-ed hvah-lah",
+      "partOfSpeech": "phrase",
+      "example": "Unaprijed Vam hvala na pomoći danas ujutro ovdje."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Open with place, date, and respectful address",
+      "explanation": "A tidy Bosnian letter begins at the top with place and date in calm clear words for office readers. Write the town name first and add the date in words during careful practice on paper today. Ana writes Sarajevo with the date in a full sentence because numbers alone feel hurried in formal writing. The opening greeting follows with Poštovani gospodine or Poštovana gospođo and a comma after the address.\n\nMatch the greeting word to the person because Poštovani belongs with gospodine in masculine address forms. Match Poštovana with gospođo when your reader is a woman in an official role today. Begin the body with a purpose sentence such as Pišem Vam ovo pismo about your request clearly. Tell the office why you write in the first sentences before any detail reaches the page slowly.\n\nKeep Vi, Vas, and Vam capitalised from the first greeting until the signature at the bottom. Read the opening aloud once and point to each capital letter with one finger during practice. Amira checks Ana opening line and smiles because respect stands visible before the request begins here. Circle the date greeting and capital pronouns during one slow final reading aloud today.",
+      "explanationBs": "Uredno bosansko pismo počinje na vrhu s mjestom i datumom u mirnim jasnim riječima za čitaoce u uredu. Prvo pišite ime grada i dodajte datum riječima tokom pažljive vježbe na papiru danas ovdje. Ana piše Sarajevo s datumom u punoj rečenici jer brojevi sami djeluju užurbano u službenom pisanju. Pozdrav otvaranja slijedi s Poštovani gospodine ili Poštovana gospođo i zarezom poslije obraćanja ovdje.\n\nUskladite riječ pozdrava s osobom jer Poštovani pripada uz gospodine u muškim oblicima obraćanja danas. Uskladite Poštovana uz gospođo kad je vaš čitalac žena u službenoj ulozi danas ovdje. Počnite tijelo rečenicom svrhe kao Pišem Vam ovo pismo o vašem zahtjevu jasno ovdje. Recite uredu zašto pišete u prvim rečenicama prije nego detalj stigne na papir polako ovdje.\n\nDržite Vi, Vas i Vam velikim slovima od prvog pozdrava do potpisa na dnu pisma danas. Pročitajte otvaranje naglas jednom i pokažite svako veliko slovo jednim prstom tokom vježbe ovdje. Amira provjerava Anino otvaranje i smiješi se jer poštovanje stoji vidljivo prije zahtjeva ovdje. Zaokružite datum pozdrav i velike zamjenice tokom jednog sporog završnog čitanja naglas danas ovdje.",
+      "examples": [
+        {
+          "bosnian": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+          "english": "Respected sir, I am writing this letter to you this morning."
+        },
+        {
+          "bosnian": "Poštovana gospođo, pišem Vam ovo pismo danas ujutro.",
+          "english": "Respected madam, I am writing this letter to you this morning."
+        },
+        {
+          "bosnian": "Danas je desetog decembra u Sarajevu ovdje.",
+          "english": "Today is the tenth of December here in Sarajevo."
+        },
+        {
+          "bosnian": "Datum i mjesto stoje na vrhu mog pisma danas.",
+          "english": "The date and place stand at the top of my letter today."
+        },
+        {
+          "bosnian": "Vaša adresa stoji na vrhu pisma danas ovdje.",
+          "english": "Your address stands at the top of the letter here today."
+        }
+      ]
+    },
+    {
+      "title": "Make one polite request at a time",
+      "explanation": "A formal letter works best when one paragraph carries one clear request for the office reader. State the request with Molim Vas da mi and a formal verb in the polite Vi form today. Ask the office to send a document with pošaljite when paper must travel by post to your home. Ask the office to issue a confirmation with izdajte when a stamp and signature prove your address.\n\nKeep each request inside its own short paragraph so a busy clerk finds the task without hunting. Add Unaprijed Vam hvala after the request because gratitude belongs near the favour you ask today. Avoid hurry and pressure during the body because patience often earns a kinder answer from an office. Name the document plainly and give your address calmly so the reader never guesses during reading.\n\nRead the request paragraph aloud and check that Vi forms carry capital letters throughout the lines. Amira removes one extra request from Ana draft because offices answer single tasks more willingly today. Ana keeps the letter short tidy and polite before she folds the page into the clean envelope soon. End the request paragraph with thanks because gratitude near an ask sounds calm on paper today.",
+      "explanationBs": "Službeno pismo radi najbolje kad jedan pasus nosi jedan jasan zahtjev za čitaoca u uredu danas. Iznesite zahtjev s Molim Vas da mi i službenim glagolom u pristojnom Vi obliku danas ovdje. Zamolite ured da pošalje dokument s pošaljite kad papir mora putovati poštom do vašeg doma ovdje. Zamolite ured da izda potvrdu s izdajte kad pečat i potpis dokazuju vašu adresu stanovanja danas.\n\nDržite svaki zahtjev unutar vlastitog kratkog pasusa da zauzeti službenik nađe zadatak bez traženja ovdje. Dodajte Unaprijed Vam hvala poslije zahtjeva jer zahvalnost pripada uz uslugu koju tražite danas ovdje. Izbjegavajte žurbu i pritisak tokom tijela jer strpljenje često dobija ljubazniji odgovor iz ureda danas. Imenujte dokument jasno i dajte adresu mirno da čitalac nikad ne pogađa tokom čitanja ovdje.\n\nPročitajte pasus zahtjeva naglas i provjerite da Vi oblici nose velika slova kroz redove pisma. Amira uklanja jedan dodatni zahtjev iz Anine skice jer uredi radije odgovaraju na jedan zadatak danas. Ana drži pismo kratkim urednim i pristojnim prije savijanja stranice u čistu kovertu uskoro ovdje. Završite pasus zahtjeva zahvalnošću jer zahvalnost blizu molbe zvuči mirno na papiru danas ovdje.",
+      "examples": [
+        {
+          "bosnian": "Molim Vas da mi pošaljete dokument poštom danas ovdje.",
+          "english": "Please send me the document by post here today."
+        },
+        {
+          "bosnian": "Molim Vas da mi izdate potvrdu o adresi danas.",
+          "english": "Please issue me a confirmation of address today."
+        },
+        {
+          "bosnian": "Pošaljite mi dokument sutra ujutro poštom ovamo rano.",
+          "english": "Send me the document tomorrow morning early by post here."
+        },
+        {
+          "bosnian": "Unaprijed Vam hvala na pomoći u uredu danas ovdje.",
+          "english": "Thanks in advance for your help in the office here today."
+        },
+        {
+          "bosnian": "Zahtjev traži Vaš potpis i Vašu adresu danas ovdje.",
+          "english": "The request needs your signature and your address here today."
+        }
+      ]
+    },
+    {
+      "title": "Close tidy and sign clearly",
+      "explanation": "The closing of a Bosnian letter carries S poštovanjem on its own calm line before the name. Leave a small blank space below the closing for your handwritten signature on the paper today. Write your full name in clear printed letters beneath the signature for a busy office reader. Fold the letter neatly and place the page inside a clean envelope without hurry or creases.\n\nWrite the office address on the envelope with Vaša adresa in careful capital friendly letters today. Check that Vi and Vam keep capital letters during the last paragraphs before the closing line. Read the whole letter once aloud because ears catch repeated words that tired eyes often miss completely. Amira watches Ana sign below S poštovanjem and nods toward the envelope on the café table.\n\nPost the letter during working hours when a counter clerk can answer one short question kindly. Keep a copy at home with the date written clearly for any later visit to the office. Ana closes the envelope slowly and carries the tidy letter toward the post box after kahva today. Smooth every crease before folding because tidy paper shows respect before a single word is read today.",
+      "explanationBs": "Zatvaranje bosanskog pisma nosi S poštovanjem u vlastitom mirnom redu prije imena na papiru danas. Ostavite mali prazan prostor ispod zatvaranja za svoj rukom pisani potpis na papiru danas ovdje. Pišite puno ime jasnim štampanim slovima ispod potpisa za zauzetog čitaoca u uredu danas ovdje. Savijte pismo uredno i stavite stranicu u čistu kovertu bez žurbe i bez nabora ovdje danas.\n\nPišite adresu ureda na kovertu s Vaša adresa pažljivim velikim prijateljskim slovima danas ovdje. Provjerite da Vi i Vam nose velika slova tokom posljednjih pasusa prije reda zatvaranja danas. Pročitajte cijelo pismo jednom naglas jer uši uhvate ponovljene riječi koje umorne oči često propuste. Amira gleda Anu kako se potpisuje ispod S poštovanjem i klima prema koverti na stolu kafića.\n\nPošaljite pismo tokom radnog vremena kad službenik na šalteru može ljubazno odgovoriti na jedno kratko pitanje. Držite kopiju kod kuće s jasno napisanim datumom za svaku kasniju posjetu uredu danas ovdje. Ana zatvara kovertu polako i nosi uredno pismo prema poštanskom sandučiću poslije kahve danas. Poravnajte svaki nabor prije savijanja jer uredan papir pokazuje poštovanje prije ijedne pročitane riječi danas.",
+      "examples": [
+        {
+          "bosnian": "Pismo završava sa S poštovanjem i mojim potpisom danas.",
+          "english": "The letter ends with respect and my signature today."
+        },
+        {
+          "bosnian": "Moj potpis stoji ispod zatvaranja na papiru danas ovdje.",
+          "english": "My signature stands below the closing on the paper here today."
+        },
+        {
+          "bosnian": "Koverta nosi Vašu adresu i moje ime danas ovdje.",
+          "english": "The envelope carries your address and my name here today."
+        },
+        {
+          "bosnian": "Ana zatvara kovertu polako i odlazi na poštu danas.",
+          "english": "Ana closes the envelope slowly and goes to the post office today."
+        },
+        {
+          "bosnian": "Unaprijed Vam hvala na pažnji i pomoći danas ovdje.",
+          "english": "Thanks in advance for your attention and help here today."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Paper letters in Bosnian offices",
+    "body": "Formal paper still matters in Bosnian offices because a signed letter creates a clear record for both sides. Ana writes to the municipality about an address confirmation and learns patience from the tidy page before her. A municipal clerk reads hundreds of requests during one busy week and welcomes short polite writing without pressure. Clear capital pronouns and one request per paragraph help that clerk answer Ana kindly and quickly today.\n\nHandwriting and folding carry meaning in this paper world beyond the words alone on the page. A creased sheet or a crowded envelope can make a simple request look hurried to a tired reader. Ana smooths the paper with one palm and writes her name slowly beneath the closing line with respect. Amira reminds her that offices remember tone long after the content of a request has been filed away.\n\nPaper patience also teaches the writer because a letter cannot be rushed with three impatient taps on glass. Ana waits days for an answer and uses the waiting time to practise greetings at the café counter. That rhythm suits Bosnian daily life where neighbours answer doors slowly and offices answer letters during working hours. A tidy letter therefore becomes cooperation on paper rather than pressure delivered through a screen today.\n\nAna keeps a copy in her notebook with the date circled twice in blue ink for later reference. She shows the copy to Emir during kahva and explains each capital pronoun with quiet pride today. The municipality answer will arrive by post and Ana will read every formal line aloud at home. Until that morning she practises patience with Amira and trusts the calm power of tidy formal writing. Ana folds her copy into the notebook and carries office patience back toward the café counter today.",
+    "bodyBs": "Službeni papir i dalje je važan u bosanskim uredima jer potpisano pismo stvara jasan zapis za obje strane. Ana piše općini o potvrdi adrese i uči strpljenje od uredne stranice pred sobom danas ovdje. Općinski službenik čita stotine zahtjeva tokom jedne užurbane sedmice i pozdravlja kratko pristojno pisanje bez pritiska. Jasne velike zamjenice i jedan zahtjev po pasusu pomažu tom službeniku da danas ljubazno i brzo odgovori Ani.\n\nRukopis i savijanje nose značenje u ovom papirnom svijetu izvan samih riječi na stranici danas ovdje. Zgužvan list ili prenatrpana koverta mogu jednostavan zahtjev učiniti užurbanim umornom čitaocu na papiru. Ana poravnava papir jednim dlanom i piše svoje ime polako ispod reda zatvaranja s poštovanjem danas. Amira je podsjeća da uredi pamte ton dugo poslije arhiviranja sadržaja zahtjeva u fasciklu.\n\nPapirno strpljenje također uči pisca jer pismo se ne može požuriti s tri nestrpljiva tapkanja po staklu. Ana čeka dane na odgovor i koristi vrijeme čekanja za vježbu pozdrava na šalteru kafića danas ovdje. Taj ritam odgovara bosanskom svakodnevnom životu gdje komšije polako otvaraju vrata i uredi odgovaraju tokom radnog vremena. Uredno pismo stoga postaje saradnja na papiru umjesto pritiska isporučenog kroz ekran danas ovdje.\n\nAna drži kopiju u bilježnicu s datumom zaokruženim dvaput plavom tintom za kasnije korištenje danas ovdje. Ona pokazuje kopiju Emiru uz kahvu i objašnjava svaku veliku zamjenicu mirnim ponosom danas ovdje. Ana savija kopiju u bilježnicu i nosi uredsko strpljenje natrag prema šalteru kafića danas ovdje.",
+    "imageId": "hero-pennaecalamaio-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Build a letter from top to signature",
+      "body": "Ana spreads one clean sheet on the café table and builds her letter in calm visible layers. The top carries place and date while the greeting carries respect in the first written words today. The body carries one request in short paragraphs and the closing carries S poštovanjem before her name. Each layer has a job because a busy office reader needs order before detail in every letter.\n\nWrite the town and date in words at the top so the page feels deliberate rather than hurried. Open with Poštovani gospodine or Poštovana gospođo and follow the address with a comma today. State your purpose in the first body sentence with Pišem Vam ovo pismo about your office request. Keep Vi, Vas, and Vam capitalised through every paragraph until the closing line before your signature.\n\nAsk for one thing per paragraph with Molim Vas da mi and a calm formal verb inside. Send requests use pošaljite for documents that travel by post and izdajte for stamped confirmations. Add Unaprijed Vam hvala near the request because gratitude softens distance on paper for every reader. Close with S poštovanjem, leave room for your potpis, and write your name clearly beneath. Read the layers aloud in order and pause between each job during morning practice at home. Point to capital pronouns with one finger while a partner listens for informal endings hiding inside. Keep the draft beside the envelope because tidy letters begin long before paper enters any envelope. Amira checks each layer once more and nods toward the signature space at the bottom today. Layers protect a nervous writer because each small job feels manageable during one quiet café sitting.",
+      "bodyBs": "Ana širi jedan čist list na sto kafića i gradi svoje pismo u mirnim vidljivim slojevima danas. Vrh nosi mjesto i datum dok pozdrav nosi poštovanje u prvim pisanim riječima danas ovdje. Tijelo nosi jedan zahtjev u kratkim pasusima i zatvaranje nosi S poštovanjem prije njenog imena danas. Svaki sloj ima zadatak jer zauzeti čitalac u uredu treba red prije detalja u svakom pismu ovdje.\n\nPišite grad i datum riječima na vrhu da stranica djeluje namjerno umjesto užurbano danas ovdje. Otvorite s Poštovani gospodine ili Poštovana gospođo i slijedite obraćanje zarezom danas ovdje. Iznesite svrhu u prvoj rečenici tijela s Pišem Vam ovo pismo o vašem zahtjevu uredu danas. Držite Vi, Vas i Vam velikim slovima kroz svaki pasus do reda zatvaranja prije potpisa.\n\nTražite jednu stvar po pasusu s Molim Vas da mi i mirnim službenim glagolom unutar rečenice danas. Zahtjevi za slanje koriste pošaljite za dokumente koji putuju poštom i izdajte za pečatne potvrde ovdje. Dodajte Unaprijed Vam hvala blizu zahtjeva jer zahvalnost omekšava distancu na papiru svakom čitaocu danas. Zatvorite sa S poštovanjem, ostavite prostor za potpis i pišite ime jasno ispod njega danas. Pročitajte slojeve naglas redom i napravite pauzu između svakog zadatka tokom jutarnje vježbe kod kuće. Pokažite velike zamjenice jednim prstom dok partner sluša neformalne nastavke skrivene unutar redova pisma. Držite skicu pored koverte jer uredna pisma počinju davno prije nego papir uđe u kovertu danas.",
+      "tips": [
+        "Build the letter in layers from date and greeting down to closing and signature today.",
+        "Keep one request inside one paragraph so an office reader finds every task without hunting.",
+        "Check capital Vi forms during the final reading because paper respect must stay visible."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Amira corrects the tone",
+      "body": "Ana reads her first draft aloud and hears ti forms hiding inside a letter for an office clerk. She had written a friendly café greeting where a formal address belongs on the page today. Amira circles the informal words with a pencil and replaces them with Vi forms in capital letters. The draft becomes calmer with every correction because distance on paper needs respectful distance between strangers.\n\nAmira removes a second request from the same paragraph because one task per paragraph reads more clearly. She keeps the address confirmation request and moves the extra question into a later letter for another day. Ana rewrites the request with Molim Vas da mi pošaljete and adds Unaprijed Vam hvala below. The paragraph now asks once politely and thanks the reader before any answer arrives from the office.\n\nEmir brings a clean envelope and watches Ana write Vaša adresa with careful tall letters today. Amira folds the finished page along old creases and smiles at the tidy rectangle on the table. Ana signs below S poštovanjem while Emir holds the envelope open with both hands for her. Three friends turn one nervous draft into a calm letter that an office can answer kindly soon. Amira reads the corrected draft once more and circles one capital Vam near the closing line today. Ana copies the clean version onto fresh paper without rushing any word during the quiet afternoon sitting. Emir stamps the envelope corner carefully and hands Ana the finished letter with both hands today. Friends laugh when Mrvica inspects the envelope and settles beside the stamp as chief postal supervisor. The corrected tone now sounds calm enough for any municipal desk during a busy working morning.",
+      "bodyBs": "Ana čita svoju prvu skicu naglas i čuje ti oblike skrivene u pismu za službenika u uredu danas. Napisala je prijateljski pozdrav kafića gdje službeno obraćanje pripada na stranicu danas ovdje za čitaoca. Amira zaokružuje neformalne riječi olovkom i zamjenjuje ih s Vi oblicima velikim slovima danas ovdje. Skica postaje mirnija sa svakom ispravkom jer distanca na papiru treba pristojnu distancu među nepoznatim ljudima.\n\nAmira uklanja drugi zahtjev iz istog pasusa jer jedan zadatak po pasusu čita se jasnije danas ovdje. Ona zadržava zahtjev za potvrdu adrese i pomiče dodatno pitanje u kasnije pismo za drugi dan. Ana prepisuje zahtjev s Molim Vas da mi pošaljete i dodaje Unaprijed Vam hvala ispod toga. Pasus sada pristojno traži jednom i zahvaljuje čitaocu prije ikakvog odgovora iz ureda danas ovdje.\n\nEmir donosi čistu kovertu i gleda Anu kako piše Vaša adresa pažljivim visokim slovima danas ovdje. Amira savija gotovu stranicu duž starih nabora i smiješi se urednom pravougaoniku na stolu kafića. Ana se potpisuje ispod S poštovanjem dok Emir drži kovertu otvorenom objema rukama za nju danas. Amira čita ispravljenu skicu još jednom i zaokružuje veliko Vam blizu reda zatvaranja danas ovdje. Ana prepisuje čistu verziju na svjež papir bez žurbe ijedne riječi tokom mirnog poslijepodnevnog sjedenja. Emir pažljivo stavlja marku na ugao koverte i pruža Ani gotovo pismo objema rukama danas ovdje.",
+      "tips": [
+        "Read a draft aloud because ears catch informal ti forms hiding inside formal office letters.",
+        "Let one paragraph carry one request so a busy clerk answers with willing attention today.",
+        "Thank the reader inside the letter because gratitude on paper softens formal distance kindly."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. The letter leaves the café table",
+      "body": "Ana carries the sealed envelope through morning streets while Mrvica watches from the café window today. She passes neighbours with dobar dan and ti forms because street friendship needs warmer music than office paper. The post box stands near the corner where Emir buys newspapers and Amira buys stamps each week. Ana holds the letter with both hands and reads Vaša adresa once more before she posts it.\n\nA clerk at the counter nods toward the slot and watches Ana push the envelope inside slowly. Her heart beats faster during the small sound because paper promises travel beyond her control today. Amira waits outside with kahva in a paper cup and asks whether the letter felt calm. Ana laughs and says the café table taught her more office patience than any rule sheet could.\n\nAt home she writes the posting date beside her copy and circles it twice in blue ink tonight. Tomorrow she will practise Vi forms at the counter while kahva cools beside her notebook pages. The municipality answer may take days and Ana accepts the waiting as part of tidy formal writing. A letter that leaves calmly teaches the writer patience long before any office answer arrives here. Neighbours ask about the letter during hallway talk and Ana explains stamps dates and patient waiting today. Amira carries kahva to the window table while Ana writes the posting date into her notebook tonight. Emir promises to watch for the municipal reply during his morning walk past the tidy post box corner. Mrvica sleeps beside the copy at home and guards the date from every curious household visitor tonight. Tomorrow morning brings café greetings again and Ana greets every new guest with fresh Vi confidence.",
+      "bodyBs": "Ana nosi zatvorenu kovertu kroz jutarnje ulice dok Mrvica gleda kroz prozor kafića danas ovdje. Ona prolazi pored komšija s dobar dan i ti oblicima jer uličko prijateljstvo treba topliju muziku od službenog papira. Poštanski sandučić stoji kod ugla gdje Emir kupuje novine i Amira kupuje marke svake sedmice ovdje. Ana drži pismo objema rukama i čita Vaša adresa još jednom prije ubacivanja u sandučić danas.\n\nSlužbenik na šalteru klima prema otvoru i gleda Anu kako polako gura kovertu unutra danas ovdje. Njeno srce kuca brže tokom malog zvuka jer papir obećava putovanje izvan njene kontrole danas ovdje. Amira čeka napolju s kahvom u papirnoj šolji i pita je li pismo djelovalo mirno danas ovdje. Ana se smije i kaže da je sto kafića naučio više uredskog strpljenja od svake tabele pravila.\n\nKod kuće piše datum slanja pored svoje kopije i zaokružuje ga dvaput plavom tintom večeras ovdje. Sutra će vježbati Vi oblike na šalteru dok se kahva hladi pored stranica njene bilježnice danas. Odgovor općine može potrajati dane i Ana prihvata čekanje kao dio urednog službenog pisanja ovdje. Komšije pitaju o pismu tokom razgovora u hodniku i Ana objašnjava marke datume i strpljivo čekanje danas. Amira nosi kahvu do stola kod prozora dok Ana piše datum slanja u bilježnicu večeras ovdje. Emir obećava paziti na općinski odgovor tokom jutarnje šetnje pored urednog ugla sa sandučićem danas.",
+      "tips": [
+        "Carry a finished letter calmly because hurried hands can crease respect out of paper quickly.",
+        "Write the posting date beside your copy so later office visits begin from clear facts today.",
+        "Accept waiting days as part of formal writing while you practise greetings at the café counter."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Amira fixes the tone",
+    "setting": "A quiet corner table in the Sarajevo café with Ana draft letter, a pencil, a clean envelope, and three cups of kahva going cool. Amira sits beside Ana as editor and friend, Emir holds envelopes and stamps nearby, and Mrvica supervises the handwriting from the next chair. The street outside stays busy while the letter slowly becomes calm and tidy on the wooden table.",
+    "imageId": "conversation-mostar-street-in-the-old-town-45296246321-jpg",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Ana, čitaj mi svoje pismo naglas ovdje danas.",
+        "english": "Ana, read me your letter aloud here today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+        "english": "Respected sir, I am writing this letter to you this morning."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Dobro počinješ. Ti pišeš datum na vrh pisma uvijek.",
+        "english": "You begin well. You always write the date at the top of the letter."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pišem datum i mjesto u Sarajevu danas ovdje.",
+        "english": "I write the date and place in Sarajevo here today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Sada reci svoj zahtjev jednom rečenicom mirno ovdje.",
+        "english": "Now say your request in one calm sentence here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Molim Vas da mi pošaljete potvrdu o adresi danas.",
+        "english": "Please send me a confirmation of address today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Odlično. Ti dodaješ hvala unaprijed na kraju rečenice.",
+        "english": "Excellent. You add thanks in advance at the end of the sentence."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Unaprijed Vam hvala na pomoći u uredu danas.",
+        "english": "Thanks in advance for your help in the office today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja nosim čistu kovertu i ja pišem Vašu adresu.",
+        "english": "I carry a clean envelope and I write your address."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala ti, Emire. Ti držiš kovertu za mene ovdje.",
+        "english": "Thank you, Emir. You hold the envelope for me here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Potpiši pismo ispod zatvaranja sa S poštovanjem ovdje.",
+        "english": "Sign the letter below the closing with respect here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "S poštovanjem, Ana. Ja zatvaram kovertu danas polako.",
+        "english": "With respect, Ana. I close the envelope slowly today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Uredno i pristojno. Ti šalješ pismo pošti sutra ujutro.",
+        "english": "Tidy and polite. You send the letter by post tomorrow morning."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the letter part",
+      "prompt": "Match each Bosnian letter word to the job it does in a tidy formal letter.",
+      "items": [
+        {
+          "left": "datum",
+          "right": "date at the top of the page"
+        },
+        {
+          "left": "adresa",
+          "right": "address of reader or office"
+        },
+        {
+          "left": "predmet",
+          "right": "subject line of the request"
+        },
+        {
+          "left": "zahtjev",
+          "right": "the request paragraph itself"
+        },
+        {
+          "left": "potpis",
+          "right": "signature below the closing"
+        },
+        {
+          "left": "koverta",
+          "right": "envelope carrying the letter"
+        },
+        {
+          "left": "Poštovani gospodine",
+          "right": "respectful opening for a man"
+        },
+        {
+          "left": "S poštovanjem",
+          "right": "respectful closing before name"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the formal phrase",
+      "prompt": "Match each formal Bosnian letter phrase to the English move it makes for a reader.",
+      "items": [
+        {
+          "left": "Molim Vas da mi pošaljete",
+          "right": "please send me (formal request)"
+        },
+        {
+          "left": "Molim Vas da mi izdate",
+          "right": "please issue me (formal request)"
+        },
+        {
+          "left": "Pošaljite mi dokument",
+          "right": "send me the document (formal)"
+        },
+        {
+          "left": "Izdajte mi potvrdu",
+          "right": "issue me a confirmation (formal)"
+        },
+        {
+          "left": "Unaprijed Vam hvala",
+          "right": "thanks in advance (formal)"
+        },
+        {
+          "left": "Pišem Vam ovo pismo",
+          "right": "I am writing you this letter"
+        },
+        {
+          "left": "Vidim Vas u kafiću",
+          "right": "I see you in the café (formal)"
+        },
+        {
+          "left": "Hvala Vam na pomoći",
+          "right": "thank you for your help (formal)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type letter in Bosnian.",
+      "hint": "Starts with pi",
+      "answer": "pismo"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type municipality in Bosnian with č.",
+      "hint": "Ends with ina",
+      "answer": "općina"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type date in Bosnian.",
+      "hint": "Starts with da",
+      "answer": "datum"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type address in Bosnian.",
+      "hint": "Starts with a",
+      "answer": "adresa"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type subject of a letter in Bosnian.",
+      "hint": "Starts with pred",
+      "answer": "predmet"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type request or application in Bosnian with j.",
+      "hint": "Ends with jev",
+      "answer": "zahtjev"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type signature in Bosnian.",
+      "hint": "Starts with pot",
+      "answer": "potpis"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type envelope in Bosnian.",
+      "hint": "Starts with kov",
+      "answer": "koverta"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type sir in the vocative form after Poštovani.",
+      "hint": "Ends with dine",
+      "answer": "gospodine"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type madam in the vocative form after Poštovana.",
+      "hint": "Contains đ and ends with o",
+      "answer": "gospođo"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type send in the formal imperative form.",
+      "hint": "Ends with lite",
+      "answer": "pošaljite"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type issue in the formal imperative form.",
+      "hint": "Starts with iz",
+      "answer": "izdajte"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write please in the formal form with capital Vas.",
+      "hint": "Two words with Molim first",
+      "answer": "Molim Vas"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the closing with respect in two words.",
+      "hint": "S plus poštovanjem",
+      "answer": "S poštovanjem"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write thanks in advance in two words.",
+      "hint": "First word means in advance",
+      "answer": "unaprijed hvala"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type respected for a man in the greeting form.",
+      "hint": "Ends with tovani",
+      "answer": "Poštovani"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type respected for a woman in the greeting form.",
+      "hint": "Ends with tovana",
+      "answer": "Poštovana"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the full polite request for send me a document today.",
+      "hint": "Molim Vas da mi pošaljete starts it",
+      "answer": "Molim Vas da mi pošaljete dokument danas"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Paper still opens office doors",
+      "body": "A signed paper letter still travels into Bosnian offices during ordinary working weeks in towns and cities. Clerks file each tidy page with a date and a stamp before any answer leaves the building. Ana learns that paper patience works beside telephones because records protect both writer and reader during later visits. A clean envelope with capital pronouns tells the office that the writer chose respect before asking help. Clerks stamp incoming letters during morning rounds and stack answered pages beside tall filing cabinets today. Ana imagines her letter waiting politely inside a folder until a kind reader opens it during work. That imagined reader helps Ana keep capital pronouns perfect during quiet writing practice at the café table. Office patience grows easier when a writer pictures real hands reading each calm line during busy mornings.",
+      "bodyBs": "Potpisano papirno pismo i dalje putuje u bosanske urede tokom običnih radnih sedmica u gradovima i mjestima. Službenici arhiviraju svaku urednu stranicu s datumom i pečatom prije nego ikakav odgovor napusti zgradu danas. Ana uči da papirno strpljenje radi pored telefona jer zapisi čuvaju i pisca i čitaoca tokom kasnijih posjeta. Čista koverta s velikim zamjenicama govori uredu da je pisac izabrao poštovanje prije traženja pomoći danas. Ana zamišlja svoje pismo kako pristojno čeka unutar fascikle dok ga ljubazan čitalac ne otvori na poslu. Strpljenje u uredu raste lakše kad pisac zamišlja prave ruke kako čitaju svaki miran red tokom jutra."
+    },
+    {
+      "title": "One request holds one paragraph",
+      "body": "Office readers scan pages quickly during busy mornings when several letters wait beside stamps and coffee cups. Ana paragraph with one request lets a clerk find the task before the second sentence ends today. Amira teaches that short paragraphs respect tired eyes and speed careful answers from crowded desks each week. A letter with calm spacing therefore says cooperation before any formal words reach the reader at all. Short paragraphs also help a nervous writer because each small block feels finishable during one sitting today. Ana counts request blocks on one finger and stops before the letter grows long during café practice. Amira calls the tidy shape a small staircase because readers climb one step at a time today. Clerks with full desks thank writers whose pages climb stairs instead of walls during busy weeks.",
+      "bodyBs": "Čitaoci u uredima brzo skeniraju stranice tokom užurbanih jutara kad nekoliko pisama čeka pored pečata i šolja kahve. Anin pasus s jednim zahtjevom pušta službeniku da nađe zadatak prije završetka druge rečenice danas ovdje. Amira uči da kratki pasusi poštuju umorne oči i ubrzavaju pažljive odgovore s prenatrpanih stolova svake sedmice. Pismo s mirnim razmakom stoga govori saradnju prije nego ikakve službene riječi stignu do čitaoca danas. Kratki pasusi također pomažu nervoznom piscu jer svaki mali blok djeluje završivo tokom jednog sjedenja danas. Službenici s punim stolovima zahvaljuju piscima čije stranice idu stepenicama umjesto zidovima tokom užurbanih sedmica."
+    },
+    {
+      "title": "Streets carry letters to post boxes",
+      "body": "Sarajevo streets carry neighbours through morning errands past bakeries bookshops and small post boxes on corners. Ana walks her sealed envelope past those windows with dobar dan for friends and Vi concerns for offices. The short walk turns a nervous draft into a posted promise during one ordinary café morning. Letters in this city travel on foot beside bread newspapers and friendly hallway conversations every day. Post boxes stand on quiet corners where neighbours pause during morning walks with bread and newspapers today. Ana checks the slot direction twice before pushing paper inside because careful hands protect distant promises today. Emir buys stamps during newspaper errands and keeps spare envelopes inside his jacket pocket each week. Those small errands weave letters into neighbourhood life beside shopping greetings and hallway conversations every day.",
+      "bodyBs": "Sarajevske ulice nose komšije kroz jutarnje obaveze pored pekara knjižara i malih poštanskih sandučića na uglovima. Ana nosi zatvorenu kovertu pored tih izloga s dobar dan za prijatelje i Vi brigom za urede danas. Kratka šetnja pretvara nervoznu skicu u poslano obećanje tokom jednog običnog jutra u kafiću danas ovdje. Pisma u ovom gradu putuju pješice pored hljeba novina i prijateljskih razgovora u hodnicima svaki dan ovdje. Poštanski sandučići stoje na mirnim uglovima gdje komšije zastaju tokom jutarnjih šetnji s hljebom i novinama. Ana dvaput provjerava smjer otvora prije guranja papira unutra jer pažljive ruke čuvaju daleka obećanja danas.",
+      "imageId": "funfact-mehmed-paa-sokolovi-bridge-viegrad-jpg"
+    },
+    {
+      "title": "Mrvica sits on important paper",
+      "body": "Mrvica is fictional and yet her habit of sitting on important paper matches real cats in Sarajevo homes. She settles on notebooks envelopes and folded drafts with total confidence during quiet writing mornings at home. Ana moves the cat gently and smooths the page again before she signs below the respectful closing. Readers smile because animals interrupt every serious office routine with warm accidental comedy during the week. Cats claim warm paper during winter mornings in Sarajevo homes where radiators hum beneath quiet writing desks today. Mrvica chooses the envelope corner because fresh ink smells interesting during calm letter practice at home today. Ana rewards the interruption with water and a windowsill cushion before returning to the signature line today. Friendly animals remind writers that office patience also fits a household where paper shares space with pets.",
+      "bodyBs": "Mrvica je izmišljena i ipak njena navika sjedenja na važnom papiru odgovara pravim mačkama u sarajevskim domovima. Ona se smješta na bilježnice koverte i savijene skice s potpunim samopouzdanjem tokom mirnih pisanih jutara kod kuće. Ana nježno pomiče mačku i ponovo poravnava stranicu prije potpisa ispod zatvaranja s poštovanjem danas ovdje. Čitaoci se smiješe jer životinje prekidaju svaku ozbiljnu uredsku rutinu toplom slučajnom komedijom tokom sedmice. Mačke zauzimaju topao papir tokom zimskih jutara u sarajevskim domovima gdje radijatori bruje ispod tihih stolova. Ana nagrađuje prekid vodom i jastukom na prozoru prije povratka na red potpisa danas kod kuće ovdje."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Uredno pismo"
+    },
+    {
+      "label": "Next. Lesson 3. Molim vas polako",
+      "url": "/learn/lesson/3",
+      "note": "Softening requests and asking for repetition"
+    },
+    {
+      "label": "Book 3 curriculum",
+      "url": "/learn",
+      "note": "See all Book 3 lessons"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 2 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which word means letter in Bosnian?",
+        "options": [
+          "koverta",
+          "pismo",
+          "potpis",
+          "zahtjev"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pismo is a letter that travels inside an envelope to an office. Koverta names the envelope that carries the folded page.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which opening fits a man in a formal letter?",
+        "options": [
+          "Poštovana gospodine",
+          "Poštovani gospođo",
+          "Poštovani gospodine",
+          "Zdravo gospodin"
+        ],
+        "correctIndex": 2,
+        "explanation": "Poštovani gospodine matches masculine address with the vocative form gospodine. Poštovana gospođo matches feminine address for a woman reader.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Which opening fits a woman in a formal letter?",
+        "options": [
+          "Poštovana gospođo",
+          "Poštovani gospođo",
+          "Poštovana gospodine",
+          "Dobar dan gospođa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poštovana gospođo matches feminine address with the vocative form gospođo here. The adjective and the title change together in polite writing.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What stands at the top of a tidy letter?",
+        "options": [
+          "Place and date in words",
+          "A coffee order for staff",
+          "A joke for the reader",
+          "A second signature line"
+        ],
+        "correctIndex": 0,
+        "explanation": "Place and date stand at the top so the office can file the letter. Ana writes them calmly before the greeting line begins.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence begins a letter purpose clearly?",
+        "options": [
+          "Pišem Vam ovo pismo o adresi danas.",
+          "Pijem kahvu ovdje danas ujutro.",
+          "Vidim sunce kroz prozor danas.",
+          "Čitam novine za stolom ovdje."
+        ],
+        "correctIndex": 0,
+        "explanation": "Pišem Vam ovo pismo tells the reader why the letter exists today. Purpose sentences open the body before any supporting detail arrives.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "Which formal request asks an office to send a document?",
+        "options": [
+          "Molim Vas da mi izdate dokument.",
+          "Molim Vas da mi pošaljete dokument.",
+          "Ti želiš dokument danas ovdje.",
+          "Vi znate dokument dobro."
+        ],
+        "correctIndex": 1,
+        "explanation": "Molim Vas da mi pošaljete dokument asks politely for sending by post. Izdajte asks an office to issue a stamped confirmation instead.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "What does izdajte ask an office to do?",
+        "options": [
+          "Fold the envelope twice",
+          "Issue a document or confirmation",
+          "Close the office early",
+          "Answer in English only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Izdajte is the formal imperative for issuing a document or confirmation. Pošaljite asks the office to send paper through the post.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "Which closing belongs before the signature in a formal letter?",
+        "options": [
+          "Doviđenja svima",
+          "S poštovanjem",
+          "Zdravo Amira",
+          "Hvala ti Emire"
+        ],
+        "correctIndex": 1,
+        "explanation": "S poštovanjem closes a formal letter on its own calm line. The signature follows below with a small blank space between.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Why does Amira remove a second request from one paragraph?",
+        "options": [
+          "Because offices dislike paper",
+          "Because one task reads more clearly",
+          "Because cats read paragraphs",
+          "Because clerks never answer letters"
+        ],
+        "correctIndex": 1,
+        "explanation": "One request per paragraph helps a busy clerk find the task quickly. Extra questions travel safely inside a later letter instead.",
+        "skill": "culture"
+      },
+      {
+        "id": "q10",
+        "question": "What does Unaprijed Vam hvala do inside a letter?",
+        "options": [
+          "It orders kahva for staff",
+          "It thanks the reader in advance",
+          "It closes the envelope",
+          "It replaces the signature"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unaprijed Vam hvala thanks the office reader before any favour returns. Gratitude near the request softens formal distance on paper.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q11",
+        "question": "Ana reads her draft aloud. What does she hear?",
+        "options": [
+          "Perfect formal tone everywhere",
+          "Informal ti forms inside office writing",
+          "A song from the street",
+          "Mrvica correcting pronouns"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana hears friendly ti forms hiding inside writing for an office clerk. Amira replaces them with capital Vi forms for respect.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q12",
+        "question": "Which word names the envelope in Bosnian?",
+        "options": [
+          "pismo",
+          "koverta",
+          "potpis",
+          "datum"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koverta is the envelope that carries the folded letter to town. Pismo names the written page inside that clean paper cover.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Why keep Vi and Vam capitalised through a letter?",
+        "options": [
+          "Because paper fears small letters",
+          "Because formal respect stays visible",
+          "Because clerks read backwards",
+          "Because cats prefer capitals"
+        ],
+        "correctIndex": 1,
+        "explanation": "Capital Vi forms keep respect visible for the office reader throughout. Small letters would turn polite writing into casual notes quickly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "What does predmet do at the top of a letter?",
+        "options": [
+          "It names the subject briefly",
+          "It orders stamps for envelopes",
+          "It signs the writer name",
+          "It closes the office door"
+        ],
+        "correctIndex": 0,
+        "explanation": "Predmet names the subject so a clerk can route the letter quickly. Ana writes it before the request paragraph begins today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Where does the signature belong in a tidy letter?",
+        "options": [
+          "Above the date line",
+          "Below S poštovanjem",
+          "Inside the envelope flap",
+          "Across the greeting line"
+        ],
+        "correctIndex": 1,
+        "explanation": "The signature stands below the closing with a small blank space above. Ana writes her full name beneath for the office reader.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Emir writes Vašu adresu on the envelope. Why capital?",
+        "options": [
+          "Because envelopes demand capitals",
+          "Because formal writing capitalises Vaš forms",
+          "Because Emir loves tall letters",
+          "Because addresses grow larger outside"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vašu carries a capital because formal writing respects the reader on paper. The envelope shows that respect before the letter opens.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "What does a tidy letter teach the writer most?",
+        "options": [
+          "Patience while waiting for answers",
+          "Speed during café conversations",
+          "Silence toward office clerks",
+          "Hurry with paper and stamps"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paper waiting teaches patience because answers travel slowly through office routines. Ana practises greetings at the café during the waiting days.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "Which sentence thanks a reader formally inside a letter?",
+        "options": [
+          "Hvala ti na pomoći danas.",
+          "Hvala Vam na pomoći danas.",
+          "Ti si ljubazan danas ovdje.",
+          "Vi znate ovaj ured dobro."
+        ],
+        "correctIndex": 1,
+        "explanation": "Hvala Vam thanks a formal reader with capital Vam on paper here. Hvala ti belongs to a friend during spoken café thanks.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Ana keeps a copy at home. Why?",
+        "options": [
+          "Because cats collect paper",
+          "Because later visits need clear facts",
+          "Because offices lose every letter",
+          "Because notebooks need weight"
+        ],
+        "correctIndex": 1,
+        "explanation": "A dated copy helps Ana answer questions during any later office visit. She circles the posting date beside the copy tonight.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "Which phrase asks for sending by post?",
+        "options": [
+          "izdajte mi potvrdu",
+          "pošaljite mi dokument",
+          "potpiši pismo ovdje",
+          "zatvori kovertu polako"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pošaljite mi dokument asks politely for paper sent through the post. Izdajte asks for a document issued with stamp and signature.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "What does općina mean in the letter story?",
+        "options": [
+          "Municipality office in town",
+          "Post box on a corner",
+          "Coffee cup on a table",
+          "Street cat by a window"
+        ],
+        "correctIndex": 0,
+        "explanation": "Općina is the municipality that receives Ana tidy formal letter today. The office answers during working hours with a dated reply.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Which request paragraph would a clerk answer most easily?",
+        "options": [
+          "Three requests in one breath",
+          "One clear request per paragraph",
+          "No greeting before the ask",
+          "Small letters throughout quickly"
+        ],
+        "correctIndex": 1,
+        "explanation": "One clear request per paragraph guides a busy clerk without hunting. Calm spacing and capital pronouns help the answer arrive kindly.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Amira says Potpiši pismo ispod zatvaranja. Which form is Potpiši?",
+        "options": [
+          "Formal imperative for a guest",
+          "Informal imperative for Ana friend",
+          "Past tense for yesterday letter",
+          "Future tense for tomorrow post"
+        ],
+        "correctIndex": 1,
+        "explanation": "Potpiši is informal ti imperative because Amira speaks with friend Ana here. Formal writing would use potpišite toward an office reader.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "Mrvica sits on the draft during writing. What happens next?",
+        "options": [
+          "Ana signs through the cat",
+          "Ana moves the cat and smooths paper",
+          "The cat folds the envelope",
+          "The letter posts itself quietly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana moves Mrvica gently and smooths the page before signing below. Cats interrupt serious routines with warm comedy during writing mornings.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "pismo",
+      "english": "letter",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "općina",
+      "english": "municipality",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "poštovani",
+      "english": "respected (formal greeting word)",
+      "partOfSpeech": "adjective",
+      "day": 2
+    },
+    {
+      "bosnian": "gospodine",
+      "english": "sir (vocative address)",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "gospođo",
+      "english": "madam (vocative address)",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "datum",
+      "english": "date",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "adresa",
+      "english": "address",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "predmet",
+      "english": "subject (of a letter)",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "zahtjev",
+      "english": "request / application",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "molim Vas",
+      "english": "please (formal)",
+      "partOfSpeech": "phrase",
+      "day": 2
+    },
+    {
+      "bosnian": "pošaljite",
+      "english": "send (formal imperative)",
+      "partOfSpeech": "verb",
+      "day": 2
+    },
+    {
+      "bosnian": "izdajte",
+      "english": "issue (formal imperative)",
+      "partOfSpeech": "verb",
+      "day": 2
+    },
+    {
+      "bosnian": "potpis",
+      "english": "signature",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "koverta",
+      "english": "envelope",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "s poštovanjem",
+      "english": "with respect (closing)",
+      "partOfSpeech": "phrase",
+      "day": 2
+    },
+    {
+      "bosnian": "unaprijed hvala",
+      "english": "thanks in advance",
+      "partOfSpeech": "phrase",
+      "day": 2
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-pennaecalamaio-jpg",
+      "alt": "Kilim palette polygon painting of a fountain pen and inkwell beside a blank sheet of paper.",
+      "localPath": "/images/book3/day-02-hero-pennaecalamaio-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pennaecalamaio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APennaecalamaio.jpg",
+      "author": "66colpi",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pen and inkwell"
+    },
+    {
+      "id": "conversation-mostar-street-in-the-old-town-45296246321-jpg",
+      "alt": "Kilim palette polygon painting of a cobbled street in the old town of Mostar, Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-02-conversation-mostar-street-in-the-old-town-45296246321-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mostar%2C_Street_in_the_Old_Town_%2845296246321%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMostar%2C_Street_in_the_Old_Town_%2845296246321%29.jpg",
+      "author": "Jocelyn Erskine-Kellie from London, UK",
+      "license": "CC BY 2.0",
+      "credit": "Mostar old town street"
+    },
+    {
+      "id": "detail-blagaj-tekke-the-spring-of-the-buna-river-bosnia",
+      "alt": "Kilim palette polygon painting of the Blagaj Tekija beside the Buna river spring in Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-02-detail-blagaj-tekke-the-spring-of-the-buna-river-bosnia.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Blagaj_Tekke%2C_the_spring_of_the_Buna_river%2C_Bosnia_and_Herzegovina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABlagaj_Tekke%2C_the_spring_of_the_Buna_river%2C_Bosnia_and_Herzegovina_02.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Blagaj Tekija"
+    },
+    {
+      "id": "funfact-mehmed-paa-sokolovi-bridge-viegrad-jpg",
+      "alt": "Kilim palette polygon painting of the Mehmed Pasa Sokolovic Bridge over the Drina river at Visegrad, Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-02-funfact-mehmed-paa-sokolovi-bridge-viegrad-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mehmed_Pa%C5%A1a_Sokolovi%C4%87_Bridge%2C_Vi%C5%A1egrad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMehmed_Pa%C5%A1a_Sokolovi%C4%87_Bridge%2C_Vi%C5%A1egrad.JPG",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "credit": "Mehmed Pasa Sokolovic Bridge, Visegrad"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "section": 1,
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know.",
+    "lines": [
+      {
+        "bosnian": "Želim jabuku, molim.",
+        "english": "I want an apple, please."
+      },
+      {
+        "bosnian": "Koliko košta?",
+        "english": "How much does it cost?"
+      },
+      {
+        "bosnian": "Hvala!",
+        "english": "Thank you!"
+      },
+      {
+        "bosnian": "Volim burek.",
+        "english": "I love burek."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Write a full formal opening with Poštovani gospodine and one purpose sentence today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write one paragraph request with Molim Vas da mi pošaljete and capital Vi forms throughout.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Read a finished letter aloud and point to S poštovanjem and your signature below it.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every capital Vam and Vas without reading English first.",
+      "kind": "listen"
+    }
+  ]
+}

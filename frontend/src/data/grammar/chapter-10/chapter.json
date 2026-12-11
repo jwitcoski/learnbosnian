@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T14:57:28Z",
   "reviewerNotes": "Mold polish re-applied after concurrent Bosnian-editor overwrite. Past-only spouse voice; no machine metaphor; no Mostar/burek/hljeb word-set leaks; no Chapter 9 aspect reteach; -lo taught on pivo; light Chapter 12 helper tease stays in next/nerd. Bosnian retained/checked: sam/si/je/smo, bio/bila/bilo, radio/radila, pio/pila, išao/išla; Emir je bio / Ana je bila clitic order. Still draft pending human publish decision. Residual native spot-check after Fact Checker mold repairs (2026-09-09T14:53:05Z): re-checked cases, conjugations, glosses, Latin/diacritics, and quiz/try keys; focus on Ch9 Popijem present-as-future, Ch5 vocatives, Ch13 shelf balance, and Ch11 trebati (recommend only, no silent rewrite). Soft-gap pass 2026-09-09T14:57:28Z: replaced meta q1 with Ja sam bio second-place check (named in pattern, now drilled).",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn how Bosnian builds the past with a little helper plus a gendered piece of the doing-word. English says I worked and she worked with the same worked. Bosnian says Radio sam if Emir worked and Radila sam if Ana worked. The helper is sam, si, or je for one person, and the other piece takes -o, -la, or -lo to match who did it. This chapter is only that past."
@@ -144,6 +144,48 @@
       "pronunciation": "PEE-vo",
       "partOfSpeech": "noun",
       "example": "Pivo je bilo ovdje."
+    },
+    {
+      "bosnian": "Sarajevu",
+      "english": "I was in Sarajevo",
+      "partOfSpeech": "phrase",
+      "example": "Bio sam u Sarajevu."
+    },
+    {
+      "bosnian": "moru",
+      "english": "I was at the sea",
+      "partOfSpeech": "phrase",
+      "example": "Bila sam na moru."
+    },
+    {
+      "bosnian": "danas",
+      "english": "I worked today",
+      "partOfSpeech": "phrase",
+      "example": "Radio sam danas."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I drank coffee",
+      "partOfSpeech": "phrase",
+      "example": "Pio sam kahvu."
+    },
+    {
+      "bosnian": "ovdje",
+      "english": "The beer was here",
+      "partOfSpeech": "phrase",
+      "example": "Pivo je bilo ovdje."
+    },
+    {
+      "bosnian": "kući",
+      "english": "I went home",
+      "partOfSpeech": "phrase",
+      "example": "Išla sam kući."
+    },
+    {
+      "bosnian": "most",
+      "english": "I went to the bridge",
+      "partOfSpeech": "phrase",
+      "example": "Išao sam na most."
     }
   ],
   "speakTargets": [
@@ -345,7 +387,8 @@
           "Ja bio sam u Sarajevu."
         ],
         "correctIndex": 0,
-        "explanation": "Bio sam and Ja sam bio both work. Sam stays in second place. Sam bio cannot open the line."
+        "explanation": "Bio sam and Ja sam bio both work. Sam stays in second place. Sam bio cannot open the line.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -357,7 +400,8 @@
           "raditi with no helper"
         ],
         "correctIndex": 1,
-        "explanation": "She speaker takes -la."
+        "explanation": "She speaker takes -la.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -369,7 +413,8 @@
           "Pio kahvu without sam."
         ],
         "correctIndex": 2,
-        "explanation": "He piece pio plus sam."
+        "explanation": "He piece pio plus sam.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -381,7 +426,8 @@
           "Because je matches ona and bila matches Ana"
         ],
         "correctIndex": 3,
-        "explanation": "Helper je plus she piece bila."
+        "explanation": "Helper je plus she piece bila.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -393,7 +439,8 @@
           "the bridge"
         ],
         "correctIndex": 0,
-        "explanation": "Gender on the past piece follows who did the action."
+        "explanation": "Gender on the past piece follows who did the action.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -405,7 +452,34 @@
           "Seven jobs on one chart"
         ],
         "correctIndex": 2,
-        "explanation": "Chapter 11 bundles the future helper, commands, and everyday modals."
+        "explanation": "Chapter 11 bundles the future helper, commands, and everyday modals.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "Why does Ana say Pila sam kahvu with -la?",
+        "options": [
+          "Because coffee is she",
+          "Because Ana is she",
+          "Because past always needs -la",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "The gendered piece matches who did it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "What is missing in Radio without a helper for I worked?",
+        "options": [
+          "Nothing",
+          "The helper sam",
+          "A leftover noun ending",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Everyday past wants sam, si, or je.",
+        "skill": "grammar"
       }
     ]
   },
@@ -456,5 +530,290 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "G.10a-c refs are not in attributions yet. Reused Mostar stroll, coffee set, and Počitelj with original credits. A clear Emir-versus-Ana portrait pair would sharpen bio versus bila later."
+  ],
+  "storyBeat": "Ana works through past with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "Past tense uses sam plus -o, -la, or -lo, so gender shows up on the doing-word.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. Build the everyday past in two parts. First pick the helper that matches who. Ja takes sam, ti takes si, and on or ona takes je.",
+      "examples": [
+        {
+          "bosnian": "Bio sam u Sarajevu.",
+          "english": "I was in Sarajevo."
+        },
+        {
+          "bosnian": "Bila sam na moru.",
+          "english": "I was at the sea."
+        },
+        {
+          "bosnian": "Radio sam danas.",
+          "english": "I worked today."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because the past ending on the doing-word usually ignores whether the speaker is a man or a woman. I cooked and she cooked share cooked. Bosnian hangs gender on the past form itself.",
+      "examples": [
+        {
+          "bosnian": "Radila sam danas.",
+          "english": "I worked today."
+        },
+        {
+          "bosnian": "Pio sam kahvu.",
+          "english": "I drank coffee."
+        },
+        {
+          "bosnian": "Pila sam kahvu.",
+          "english": "I drank coffee."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to hear -la and decide the whole sentence flipped into the she pile for every noun. The -la marks who did the action, usually the person. Kahvu can still sit in its want-it form beside that past.",
+      "examples": [
+        {
+          "bosnian": "Pila sam pivo.",
+          "english": "I drank beer."
+        },
+        {
+          "bosnian": "Pivo je bilo ovdje.",
+          "english": "The beer was here."
+        },
+        {
+          "bosnian": "Išla sam kući.",
+          "english": "I went home."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Past",
+    "body": "Today you learn how Bosnian builds the past with a little helper plus a gendered piece of the doing-word. English says I worked and she worked with the same worked. Book 1 already taught you Ana, Emir, and the short word sam in lines like Ovdje sam. Today that helper joins the past. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "mostar"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Bio sam u Sarajevu.",
+        "english": "I was in Sarajevo."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Past",
+      "body": "Today you learn how Bosnian builds the past with a little helper plus a gendered piece of the doing-word. English says I worked and she worked with the same worked. Build the everyday past in two parts. First pick the helper that matches who. Ja takes sam, ti takes si, and on or ona takes je. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already taught you Ana, Emir, and the short word sam in lines like Ovdje sam. Today that helper joins the past. The trap is to hear -la and decide the whole sentence flipped into the she pile for every noun. The -la marks who did the action, usually the person. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Past at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kahva",
+    "lines": [
+      {
+        "speaker": "Emir",
+        "bosnian": "Bio sam u Sarajevu.",
+        "english": "I was in Sarajevo. He piece bio plus sam."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Bila sam na moru.",
+        "english": "I was at the sea. She piece bila plus sam."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Radio sam danas.",
+        "english": "I worked today. Radio matches Emir."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Radila sam danas.",
+        "english": "I worked today. Radila matches Ana."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pio sam kahvu.",
+        "english": "I drank coffee. He piece on piti."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pila sam kahvu.",
+        "english": "I drank coffee. She piece on piti."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Pila sam pivo.",
+        "english": "I drank beer. Amira takes -la."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Pivo je bilo ovdje.",
+        "english": "The beer was here. Leftover subject takes -lo."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "ja",
+          "right": "bila / radila"
+        },
+        {
+          "left": "ti",
+          "right": "bila / radila"
+        },
+        {
+          "left": "on / ona",
+          "right": "bila / radila"
+        },
+        {
+          "left": "mi",
+          "right": "bile / radile"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "Bio sam u Sarajevu.",
+          "right": "I was in Sarajevo"
+        },
+        {
+          "left": "Bila sam na moru.",
+          "right": "I was at the sea"
+        },
+        {
+          "left": "Radio sam danas.",
+          "right": "I worked today"
+        },
+        {
+          "left": "Radila sam danas.",
+          "right": "I worked today"
+        },
+        {
+          "left": "Pio sam kahvu.",
+          "right": "I drank coffee"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "Emir. I was in Sarajevo.",
+      "hint": "He piece bio plus sam.",
+      "answer": "Bio sam u Sarajevu."
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "Ana. I was at the sea.",
+      "hint": "She piece bila plus sam.",
+      "answer": "Bila sam na moru."
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Ana. I worked today.",
+      "hint": "Match Ana with -la.",
+      "answer": "Radila sam danas."
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Emir. I drank coffee.",
+      "hint": "He piece pio.",
+      "answer": "Pio sam kahvu."
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "Amira. I drank beer.",
+      "hint": "She piece pila.",
+      "answer": "Pila sam pivo."
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "Ana was here. Which line?",
+      "hint": "Helper je with bila for ona.",
+      "answer": "Ana je bila ovdje."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "Why does Ana say Pila sam kahvu with -la?",
+      "hint": "The gendered piece matches who did it.",
+      "answer": "Because Ana is she"
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "What is missing in Radio without a helper for I worked?",
+      "hint": "Everyday past wants sam, si, or je.",
+      "answer": "The helper sam"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. It had richer past forms than yours, but it did not keep a clean he-worked versus she-worked split on the verb the way Bosnian does. Later English locked past on time words and endings like -ed. You speak that later version. Bosnian past is an old combo.",
+      "imageId": "kuca"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because the past ending on the doing-word usually ignores whether the speaker is a man or a woman. I cooked and she cooked share cooked. Bosnian hangs gender on the past form itself. Bio is he was."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }
