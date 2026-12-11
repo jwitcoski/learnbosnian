@@ -1,0 +1,1094 @@
+{
+  "day": 24,
+  "book": 3,
+  "title": "Da sam znala",
+  "titleEn": "If I had known",
+  "theme": "Hypotheticals, regrets, and better plans",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 3 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "The café replays a rained-out weekend with better hypothetical plans.",
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Da sam znala"
+    },
+    {
+      "label": "Next. Lesson 25. Rekao je da",
+      "url": "/learn/lesson/25",
+      "note": "He said that"
+    },
+    {
+      "label": "Book 3 curriculum",
+      "url": "/learn",
+      "note": "See all Book 3 lessons"
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-rainy-day",
+      "alt": "Kilim palette polygon painting of a wet city avenue seen through a rainy window with trees, buildings and cars.",
+      "localPath": "/images/book3/day-24-hero-rainy-day.png",
+      "sourceUrl": "https://live.staticflickr.com/3914/14760723898_8c2be27145_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/8414198@N04/14760723898",
+      "author": "akk_rus",
+      "license": "CC BY 2.0",
+      "credit": "Rainy day"
+    },
+    {
+      "id": "conversation-rainy-morning-at-the-cozy-corner",
+      "alt": "Kilim palette polygon painting of a woman seated alone at a cafe table behind a steamed rainy window.",
+      "localPath": "/images/book3/day-24-conversation-rainy-morning-at-the-cozy-corner.png",
+      "sourceUrl": "https://live.staticflickr.com/70/154303840_b46de0c9c7_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/44124401501@N01/154303840",
+      "author": "sylvar",
+      "license": "CC BY 2.0",
+      "credit": "Rainy morning at the Cozy Corner"
+    },
+    {
+      "id": "detail-i-wish-it-would-rain-down",
+      "alt": "Kilim palette polygon painting of colorful umbrellas suspended over a street between buildings.",
+      "localPath": "/images/book3/day-24-detail-i-wish-it-would-rain-down.png",
+      "sourceUrl": "https://live.staticflickr.com/7328/27430318754_3c830e80d7_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/23307937@N04/27430318754",
+      "author": "frankieleon",
+      "license": "CC BY 2.0",
+      "credit": "I wish it would rain down"
+    },
+    {
+      "id": "funfact-a-cup-and-window",
+      "alt": "Kilim palette polygon painting of a pale cup on a windowsill with a blurred city street beyond the glass.",
+      "localPath": "/images/book3/day-24-funfact-a-cup-and-window.png",
+      "sourceUrl": "https://live.staticflickr.com/6/9307841_5c12a8f7aa.jpg",
+      "pageUrl": "https://www.flickr.com/photos/25079729@N00/9307841",
+      "author": "masaka",
+      "license": "CC BY 2.0",
+      "credit": "A cup and window"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "section": 4,
+  "learningGoals": {
+    "vocabulary": [
+      "Name kiša kišobran vikend and plan words while replaying a rained out weekend at a café table today",
+      "Say kasniti ostati otići and kupiti verbs inside hypothetical sentences about a better weekend plan today",
+      "Use da sam znala bi sam otišla and bismo kupili phrases when strangers replay missed chances kindly"
+    ],
+    "grammar": [
+      "Build would sentences with bi sam bi si bi je bismo biste and bi before participle endings today",
+      "Replay past weekends with Da sam znala clauses and regret lines using što nisam ponijela phrases today",
+      "Give advice with Trebali biste ponijeti and Bolje bi bilo da ostanete frames for rainy weekend plans"
+    ],
+    "culture": [
+      "See hypothetical weekend replay as friendly café storytelling after rain interrupts walking and travel plans today",
+      "Understand regret language as social repair because neighbours soften missed chances with humour and better plans",
+      "Appreciate café windows cups and umbrellas as shelter symbols during wet weekends in Bosnian towns today"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "kiša",
+      "english": "rain",
+      "pronunciation": "KEE-shah",
+      "partOfSpeech": "noun",
+      "example": "Kiša pada cijeli dan po krovovima starog grada danas."
+    },
+    {
+      "bosnian": "kišobran",
+      "english": "umbrella",
+      "pronunciation": "kee-SHOH-brahn",
+      "partOfSpeech": "noun",
+      "example": "Ana nosi kišobran u torbi tokom kišnog vikenda danas."
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "pronunciation": "VEE-kend",
+      "partOfSpeech": "noun",
+      "example": "Naš vikend počinje planom za šetnju uz rijeku."
+    },
+    {
+      "bosnian": "plan",
+      "english": "plan",
+      "pronunciation": "plahn",
+      "partOfSpeech": "noun",
+      "example": "Plan za vikend zavisi od vremena u gradu."
+    },
+    {
+      "bosnian": "kasniti",
+      "english": "to be late",
+      "pronunciation": "KAS-nee-tee",
+      "partOfSpeech": "verb",
+      "example": "Mi kasnimo na voz tokom jake kiše u gradu."
+    },
+    {
+      "bosnian": "ostati",
+      "english": "to stay",
+      "pronunciation": "O-stah-tee",
+      "partOfSpeech": "verb",
+      "example": "Moramo ostati kod kuće tokom jake kiše danas."
+    },
+    {
+      "bosnian": "otići",
+      "english": "to go / leave",
+      "pronunciation": "oh-TEE-chee",
+      "partOfSpeech": "verb",
+      "example": "Želimo otići na izlet ako vrijeme bude lijepo."
+    },
+    {
+      "bosnian": "doći",
+      "english": "to come / arrive",
+      "pronunciation": "DOH-chee",
+      "partOfSpeech": "verb",
+      "example": "Gosti dolaze u kafić poslije kiše navečer danas."
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "pronunciation": "KOO-pee-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir kupuje karte za voz za sutrašnji izlet."
+    },
+    {
+      "bosnian": "ponijeti",
+      "english": "to bring along",
+      "pronunciation": "poh-NEE-yeh-tee",
+      "partOfSpeech": "verb",
+      "example": "Ponesi kišobran prije izlaska iz kafića danas u gradu."
+    },
+    {
+      "bosnian": "žao mi je",
+      "english": "I regret",
+      "pronunciation": "zhah-oh mee yeh",
+      "partOfSpeech": "phrase",
+      "example": "Žao mi je što nisam ponijela kišobran danas."
+    },
+    {
+      "bosnian": "da sam znala",
+      "english": "if I had known (f)",
+      "pronunciation": "dah sahm ZNAH-lah",
+      "partOfSpeech": "phrase",
+      "example": "Da sam znala za kišu, bi sam otišla ranije."
+    },
+    {
+      "bosnian": "bi sam otišla",
+      "english": "I would have gone (f)",
+      "pronunciation": "bee sahm OH-teesh-lah",
+      "partOfSpeech": "phrase",
+      "example": "Ja bi sam otišla ranije da sam znala za kišu."
+    },
+    {
+      "bosnian": "bismo kupili",
+      "english": "we would buy (m/pl)",
+      "pronunciation": "BEE-smo KOO-pee-lee",
+      "partOfSpeech": "phrase",
+      "example": "Mi bismo kupili karte da vrijeme bude lijepo."
+    },
+    {
+      "bosnian": "trebali biste",
+      "english": "you should (pl/formal)",
+      "pronunciation": "TREH-bah-lee BEE-ste",
+      "partOfSpeech": "phrase",
+      "example": "Trebali biste ponijeti kišobran tokom kiše danas u gradu."
+    },
+    {
+      "bosnian": "bolje bi bilo",
+      "english": "it would be better",
+      "pronunciation": "BOH-lyeh bee BEE-loh",
+      "partOfSpeech": "phrase",
+      "example": "Bolje bi bilo da ostanete kod kuće danas."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Bi plus sam builds a would sentence",
+      "explanation": "Conditional sentences in Bosnian begin with bi plus a helper from the sam family in second position today. Ja bi sam radio shows a masculine speaker while Ja bi sam radila shows a feminine speaker clearly. The participle ending carries gender because radio and radila sound different to listeners during café stories. Helpers tell the person while endings tell whether the speaker is masculine or feminine in speech.\n\nTi bi si radila addresses a woman with si inside the cluster during friendly hypothetical talk today. On bi je došao shows a masculine visitor because došao ends with the masculine o sound clearly. Mi bismo kupili and Vi biste otišli carry plural meanings without extra helpers in the sentence. Oni bi ostali uses bi alone for plural subjects during weekend replay conversations at tables.\n\nWord order stays calm when the bi cluster sits in second position after the first phrase today. Ana says Ja bi sam otišla ranije because ja occupies first position before the cluster arrives. Listeners then hear person from sam si je bismo or biste before the participle closes the thought. A steady cluster therefore lets speakers replay choices without confusing who would act in scenes.",
+      "explanationBs": "Kondicionalne rečenice u bosanskom počinju s bi i pomoćnim oblikom iz porodice sam na drugom mjestu. Oblik ja bi sam radio pokazuje muškog govornika dok oblik ja bi sam radila jasno pokazuje govornicu tokom priča. Participijelni završetak nosi rod jer radio i radila različito zvuče slušaocima tokom priča. Pomoćni oblici govore osobu dok završeci govore je li govornik muškog ili ženskog roda u govoru.\n\nOblik ti bi si radila obraća se ženi jer se si nalazi unutar grupe tokom razgovora. Oblik on bi je došao pokazuje muškog posjetioca jer došao završava jasnim muškim zvukom o u govoru. Oblici mi bismo kupili i vi biste otišli nose množinska značenja bez dodatnih pomoćnih oblika u rečenici. Oblik oni bi ostali koristi samostalno bi za subjekte u množini tokom razgovora o ponavljanju vikenda.\n\nRedoslijed riječi ostaje miran kad grupa s bi stoji na drugom mjestu poslije prve fraze u rečenici. Ana kaže ja bi sam otišla ranije jer ja zauzima prvo mjesto prije dolaska grupe u rečenici. Slušaoci zatim osobu čuju iz oblika sam si je bismo ili biste prije nego prošli glagolski oblik ponovno zatvori misao u govoru. Postojana grupa stoga pušta govornicima ponavljati izbore bez zbunjivanja ko bi djelovao u scenama.",
+      "examples": [
+        {
+          "bosnian": "„Ja bi sam radio u kafiću cijeli dan.“",
+          "english": "I would work in the cafe all day (masculine speaker)."
+        },
+        {
+          "bosnian": "„Ja bi sam radila u kafiću cijeli dan.“",
+          "english": "I would work in the cafe all day (feminine speaker)."
+        },
+        {
+          "bosnian": "„Ti bi si radila u maloj prodavnici danas.“",
+          "english": "You would work in the small shop today (feminine)."
+        },
+        {
+          "bosnian": "„On bi je došao večeras u kafić s prijateljima.“",
+          "english": "He would come to the cafe tonight with friends."
+        },
+        {
+          "bosnian": "„Mi bismo kupili karte za voz sutra ujutro.“",
+          "english": "We would buy train tickets tomorrow morning."
+        },
+        {
+          "bosnian": "„Vi biste otišli na izlet sutra ujutro rano.“",
+          "english": "You would go on a trip tomorrow morning early."
+        }
+      ]
+    },
+    {
+      "title": "Da sam znala replays a different weekend",
+      "explanation": "Hypothetical past sentences replay weekends because da sam znala imagines knowledge that arrived too late. Ana says Da sam znala za kišu bi sam otišla ranije because her feet still remember wet streets. The da clause uses sam plus a participle just like Book 2 past sentences during earlier café stories. Main clauses then carry bi sam or bismo because imagined actions never happened during the real weekend.\n\nRegret sentences soften blame because žao mi je što nisam ponijela names one missed object honestly. Ana regrets the forgotten umbrella because sleeves and notebooks suffered during the rainy Saturday walk. Present hypotheticals also work because Kiša bi padala cijeli dan imagines weather instead of real rain. Speakers can therefore compare real weekends with imagined ones without arguing about facts at tables.\n\nPlural subjects use bismo and bi alone because groups replay shared choices during café retellings today. Da smo krenuli ranije bismo stigli na vrijeme imagines a group that left houses earlier together. Oni bi ostali kod kuće imagines neighbours who chose dry rooms instead of wet market streets. Hypothetical replay thus turns disappointment into shared storytelling before better plans appear on maps.",
+      "explanationBs": "Hipotetske prošle rečenice ponavljaju vikende jer izraz da sam znala zamišlja znanje koje je stiglo prekasno tokom priča. Ana kaže da sam znala za kišu bi sam otišla ranije jer njene noge pamte mokre ulice. Zavisna rečenica s da koristi sam i particip baš kao rečenice iz druge knjige tokom ranijih priča. Glavne rečenice zatim nose oblike bi sam ili bismo jer zamišljene radnje tokom vikenda nikada se nisu dogodile.\n\nRečenice žaljenja omekšavaju krivnju jer izraz žao mi je što nisam ponijela pošteno imenuje jedan propušteni predmet tokom razgovora. Ana žali zbog zaboravljenog kišobrana jer su rukavi i bilježnica patili tokom kišne subotnje šetnje. Sadašnje hipotetske rečenice također rade jer izraz kiša bi padala cijeli dan zamišlja vrijeme umjesto stvarne kiše u govoru. Govornici stoga mogu uspoređivati stvarne vikende sa zamišljenim bez raspravljanja o činjenicama.\n\nSubjekti u množini koriste oblike bismo i samostalno bi jer grupe tokom pripovijedanja u kafiću ponavljaju izbore. Izraz da smo krenuli ranije bismo stigli na vrijeme zamišlja grupu koja je zajedno ranije napustila kuće. Oblik oni bi ostali kod kuće zamišlja komšije koji su umjesto mokrih pijacičnih ulica izabrali suhe sobe. Hipotetsko ponavljanje tako razočaranje pretvara u zajedničko pripovijedanje prije boljih planova na kartama.",
+      "examples": [
+        {
+          "bosnian": "„Da sam znala za kišu, bi sam otišla ranije.“",
+          "english": "If I had known about the rain, I would have left earlier (feminine)."
+        },
+        {
+          "bosnian": "„Da smo krenuli ranije, bismo stigli na vrijeme.“",
+          "english": "If we had left earlier, we would have arrived on time."
+        },
+        {
+          "bosnian": "„Žao mi je što nisam ponijela kišobran danas.“",
+          "english": "I regret that I did not bring an umbrella today (feminine)."
+        },
+        {
+          "bosnian": "„Kiša bi padala cijeli dan da smo ostali kod kuće.“",
+          "english": "Rain would fall all day if we stayed at home."
+        },
+        {
+          "bosnian": "„Oni bi ostali kod kuće tokom jake kiše danas.“",
+          "english": "They would stay at home during heavy rain today."
+        },
+        {
+          "bosnian": "„Kupili bismo karte da vrijeme bude lijepo sutra.“",
+          "english": "We would buy tickets if the weather is fine tomorrow."
+        }
+      ]
+    },
+    {
+      "title": "Advice with trebali biste and bolje bi bilo",
+      "explanation": "Advice language helps café friends plan dry weekends after hypothetical replay ends with laughter today. Trebali biste ponijeti gives formal advice because biste addresses guests politely during rainy planning talks. Ana uses that frame for umbrellas because forgotten kišobrani ruined photographs on the wet Saturday walk. Polite advice therefore sounds like care instead of criticism during friendly weekend planning sessions.\n\nBolje bi bilo da ostanete offers a gentler alternative because da plus present forms a calm wish clause. Amira suggests staying home because notebooks and guests prefer dry rooms during heavy autumn rain. Bolje je da krenete rano ujutro gives a simpler proven alternative for clearer weekend mornings ahead. Možete ponijeti kišobran i toplu jaknu adds practical objects without conditional weight during advice moments.\n\nAdvice closes replay stories because friends leave tables with usable plans for future weekends today. Ana writes Trebate provjeriti vrijeme into the notebook because weather checks prevent repeated wet disappointments. Emir promises earlier departures because hypothetical lessons now guide real walking routes with guests. Friendly advice thus turns a ruined weekend into shared preparation before the next sunny visit.",
+      "explanationBs": "Jezik savjeta pomaže prijateljima u kafiću planirati suhe vikende poslije hipotetskog ponavljanja sa smijehom. Izraz trebali biste ponijeti daje formalni savjet jer taj oblik tokom kišnih razgovora o planiranju pristojno obraća se gostima. Ana taj okvir koristi za kišobrane jer su zaboravljeni kišobrani tokom mokre subotnje šetnje pokvarili fotografije. Pristojan savjet stoga tokom prijateljskih sesija planiranja vikenda zvuči kao briga umjesto kritike danas.\n\nIzraz bolje bi bilo da ostanete nudi nježniju alternativu jer da i sadašnje vrijeme tvore mirnu željnu rečenicu danas u govoru za stolom. Amira predlaže ostanak kod kuće jer bilježnice i gosti tokom jake jesenske kiše radije biraju suhe sobe danas. Izraz bolje je da krenete rano ujutro daje jednostavniju provjerenu alternativu za jasnija vikend jutra koja dolaze danas. Izraz možete ponijeti kišobran i toplu jaknu dodaje praktične predmete bez kondicionalne težine tokom trenutaka savjeta danas.\n\nSavjet zatvara priče ponavljanja jer prijatelji od stolova odlaze s korisnim planovima za buduće vikende danas. Ana u bilježnicu piše trebate provjeriti vrijeme jer provjere vremena sprječavaju ponovljena mokra razočaranja danas. Emir obećava ranije polaske jer hipotetske lekcije sada vode stvarne pješačke rute s gostima danas. Prijateljski savjet tako uništeni vikend pretvara u zajedničku pripremu prije sljedeće sunčane posjete danas.",
+      "examples": [
+        {
+          "bosnian": "„Trebali biste ponijeti kišobran tokom kiše danas u gradu.“",
+          "english": "You should bring an umbrella during the rain in the city today."
+        },
+        {
+          "bosnian": "„Bolje bi bilo da ostanete kod kuće danas.“",
+          "english": "It would be better for you to stay at home today."
+        },
+        {
+          "bosnian": "„Bolje je da krenete rano ujutro sutra.“",
+          "english": "It is better for you to leave early in the morning tomorrow."
+        },
+        {
+          "bosnian": "„Možete ponijeti kišobran i toplu jaknu danas.“",
+          "english": "You can bring an umbrella and a warm jacket today."
+        },
+        {
+          "bosnian": "„Trebate provjeriti vrijeme prije izlaska iz kuće.“",
+          "english": "You should check the weather before leaving the house."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Replaying a rainy weekend kindly",
+    "body": "Rained out weekends become café stories because disappointed walkers gather under dry roofs with notebooks and kahva. Ana friends replay Saturday rain with hypothetical sentences instead of arguing about forecasts and forgotten umbrellas. Da sam znala turns blame into shared imagination because everyone can redesign one wet walk together. Such replay therefore repairs mood during wet afternoons in Bosnian towns and villages alike.\n\nWeather shapes weekend planning across Bosnia and Herzegovina because river walks markets and bridges depend on dry streets. Families check forecasts before mountain trips because cloud cover changes paths and clothing during spring weekends. A ruined market walk therefore teaches forecast habits faster than lectures during friendly café conversations. Ana writes weather checks into notebooks because memory of wet shoes improves future planning greatly.\n\nCafé windows also frame rainy weekends because cups umbrellas and wet coats gather beside steamed glass. Neighbours watch avenues shine while hypothetical plans replace cancelled walks around the old town today. Amira serves dry cushions and warm drinks because shelter stories deserve comfort during replay sessions. Window light thus turns disappointment into theatre for friends who stayed dry and listened together.\n\nLearners who master conditional replay gain a powerful storytelling tool for real friendships across languages today. A sentence such as Ja bi sam otišla ranije lets speakers admit mistakes without losing humour. Ana leaves the café with a better Sunday plan because hypotheticals converted rain into preparation. Ana copies the best hypothetical sentences into her notebook because future rainy weekends will need gentle replay language. Neighbours applaud such replay because humour returns faster than forecasts during wet café afternoons together. Amira promises dry cushions next Saturday because shelter and imagination together make better weekend stories here.",
+    "bodyBs": "Uništeni kišni vikendi postaju priče u kafićima jer razočarani šetači s bilježnicama i kahvom okupljaju se ispod suhih krovova. Anini prijatelji subotnju kišu ponavljaju hipotetskim rečenicama umjesto raspravljanja o prognozama i zaboravljenim kišobranima. Izraz da sam znala krivnju pretvara u zajedničku maštu jer svatko može zajedno redizajnirati jednu mokru šetnju. Takvo ponavljanje stoga tokom mokrih poslijepodneva u bosanskim gradovima i selima popravlja raspoloženje.\n\nVrijeme oblikuje planiranje vikenda širom Bosne i Hercegovine jer šetnje uz rijeku pijaci i mostovi zavise od suhih ulica. Porodice prije planinskih izleta provjeravaju prognoze jer tokom proljetnih vikenda oblačost mijenja staze i odjeću u kafiću. Uništena šetnja pijacom stoga tokom prijateljskih razgovora u kafiću brže poučava navikama prognoze nego predavanja. Ana u bilježnice piše provjere vremena jer sjećanje na mokre cipele danas uvelike poboljšava buduće planiranje ovdje za stolom u kafiću.\n\nProzori kafića također uokviruju kišne vikende jer se šoljice kišobrani i mokri kaputi okupljaju pored zamagljenog stakla danas. Komšije posmatraju kako avenije sjaje dok hipotetski planovi danas zamjenjuju otkazane šetnje starim gradom ovdje za stolom u kafiću za stolom. Amira služi suhe jastuke i tople napitke jer priče o zaklonu tokom sesija ponavljanja zaslužuju udobnost danas. Svjetlost prozora tako razočaranje pretvara u pozorište za prijatelje koji su ostali suhi i zajedno slušali danas.\n\nUčenici koji savladaju kondicionalno ponavljanje stiču moćan pripovjedački alat za stvarna prijateljstva u jezicima danas. Rečenica kao ja bi sam otišla ranije pušta govornicima priznati greške bez gubitka humora danas u govoru u kafiću. Ana iz kafića odlazi s boljim nedjeljnim planom jer su hipotetske rečenice kišu pretvorile u pripremu danas.",
+    "imageId": "hero-rainy-day"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Build would sentences with bi",
+      "body": "Ana opens a fresh notebook page and writes the bi cluster beside sam si je bismo and biste today. She practises Ja bi sam radila aloud because feminine endings must sound natural before guests arrive. Emir answers with Ja bi sam radio because his masculine sentence needs the shorter o ending today. Two voices therefore teach gender endings faster than silent grammar tables at café tables.\n\nAmira joins with Ti bi si radila because addressing Ana directly keeps the practice friendly and personal. She adds On bi je došao for a visiting friend because the host expects a late arrival tonight. Guests hear person changes clearly because sam si and je arrive before every participle ending today. Cluster rhythm thus becomes a small song that café friends can repeat during rainy afternoons.\n\nPlural practice follows because weekend groups use mi bismo and vi biste during shared planning talks. Ana says Mi bismo kupili karte while Emir answers Vi biste otišli with a smile today. Oni bi ostali waits on the margin because third person plural needs bi alone during retellings. A complete paradigm therefore sits ready before the café replays the ruined Saturday walk together.\n\nMrvica supervises the paradigm page from a warm chair because fictional cats enjoy orderly grammar drills. Amira underlines every participle ending because listeners must hear o la and li sounds clearly today. The notebook opens toward the rainy window because imagined weekends need wet streets outside glass. Ana taps the notebook margin twice because steady rhythm helps clusters arrive in second position reliably. Emir repeats the plural forms slowly because group answers carry extra endings during retellings today.",
+      "bodyBs": "Ana otvara novu stranicu bilježnice i grupu s bi piše pored oblika sam si je bismo i biste danas. Ona naglas vježba ja bi sam radila jer ženski završeci prije dolaska gostiju moraju zvučati prirodno danas. Emir odgovara oblikom ja bi sam radio jer njegovoj muškoj rečenici danas treba kraći završetak o u govoru za stolom. Dva glasa stoga rodne završetke poučavaju brže nego tihe gramatičke tabele za stolovima u kafiću danas.\n\nAmira se pridružuje oblikom ti bi si radila jer direktno obraćanje Ani vježbu drži prijateljskom i ličnom danas. Ona dodaje on bi je došao za prijatelja u posjeti jer voditelj večeras očekuje kasni dolazak danas. Gosti jasno čuju promjene osobe jer oblici sam si i je stižu prije svakog participijelnog završetka danas u govoru za stolom. Ritam grupe tako postaje mala pjesma koju prijatelji u kafiću tokom kišnih poslijepodneva mogu ponavljati danas.\n\nVježba množine slijedi jer vikend grupe tokom zajedničkih razgovora o planiranju koriste oblike mi bismo i vi biste danas. Ana kaže mi bismo kupili karte dok Emir s osmijehom odgovara vi biste otišli danas. Oblik oni bi ostali čeka na margini jer trećoj osobi množine tokom pripovijedanja treba samostalno bi danas. Potpuna paradigma stoga stoji spremna prije nego kafić zajedno ponovi uništenu subotnju šetnju danas.",
+      "tips": [
+        "Keep the bi cluster in second position because listeners hear person before the participle ends today.",
+        "Match participle endings to speakers because radio radila and kupili carry gender and number clearly.",
+        "Practise plural bismo and biste aloud because weekend groups replay shared choices with those forms."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Replay Saturday with da sam znala",
+      "body": "Rain still taps the café window while Ana opens the ruined weekend page in her notebook today. Da sam znala za kišu bi sam otišla ranije begins the replay because knowledge arrived after shoes got wet. Emir joins with Da smo krenuli ranije because his group also left houses too late that Saturday. Shared hypotheticals therefore turn individual blame into a group story with laughter around the table.\n\nŽao mi je što nisam ponijela kišobran adds honest regret because Ana notebook pages still smell damp today. Amira imagines Kiša bi padala cijeli dan because her market walk would have drowned anyway that morning. Present hypotheticals mix with past regrets because café replay needs both weather and choices today. Mixed timelines thus let friends redesign one weekend from several imaginary angles at once.\n\nOni bi ostali kod kuće imagines neighbours who watched rain from dry windows during the whole downpour. Kupili bismo karte da vrijeme bude lijepo imagines tickets bought for a sunny alternative route instead. Each imagined sentence receives a nod because the table enjoys rebuilding Saturday with better choices. Hypothetical sentences therefore become a gentle game after real disappointment fades into storytelling.\n\nMrvica listens beside the steamed window because fictional cats prefer dry hypotheticals during wet weekends. Amira copies the strongest sentence into the margin because notebook phrases help future rainy retellings. The group laughs at wet Saturday pictures because shared imagination finally feels warmer than blame. Ana underlines ranije in every replay sentence because earlier departures solve most imagined Saturday problems. Amira draws a small umbrella beside the regret line because pictured objects help young listeners follow.",
+      "bodyBs": "Kiša još kuca po prozoru kafića dok Ana danas u bilježnici otvara stranicu uništenog vikenda ovdje za stolom u kafiću za stolom. Izraz da sam znala za kišu bi sam otišla ranije počinje ponavljanje jer znanje je stiglo poslije mokrih cipela danas. Emir se pridružuje izrazom da smo krenuli ranije jer je i njegova grupa te subote prekasno napustila kuće danas. Zajedničke hipotetske rečenice stoga pojedinačnu krivnju pretvaraju u grupnu priču sa smijehom oko stola danas.\n\nIzraz žao mi je što nisam ponijela kišobran dodaje pošteno žaljenje jer stranice Anine bilježnice danas još mirišu na vlagu ovdje za stolom u kafiću. Amira zamišlja kiša bi padala cijeli dan jer bi njena šetnja pijacom tog jutra ionako propala danas u kafiću. Sadašnje hipotetske rečenice miješaju se s prošlim žaljenjima jer ponavljanje u kafiću danas treba i vrijeme i izbore ovdje za stolom u kafiću. Miješane vremenske linije tako prijateljima puštaju redizajnirati jedan vikend iz nekoliko zamišljenih uglova odjednom danas.\n\nOblik oni bi ostali kod kuće zamišlja komšije koji su tokom cijelog pljuska kišu posmatrali iz suhih prozora danas u kafiću. Oblik kupili bismo karte da vrijeme bude lijepo zamišlja karte kupljene za sunčanu alternativnu rutu umjesto toga danas. Svaka zamišljena rečenica prima klimanje jer sto subotu uživa ponovo graditi s boljim izborima danas. Hipotetske rečenice stoga postaju nježna igra poslije blijedog stvarnog razočaranja u pripovijedanje danas.",
+      "tips": [
+        "Open replay with Da sam znala because late knowledge sounds honest during friendly weekend retellings today.",
+        "Add one regret with što nisam ponijela because a named missed object softens blame around tables.",
+        "Mix present hypotheticals with past ones because weather and choices both need imaginary redesign today."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Advice turns rain into a better plan",
+      "body": "Amira turns the notebook page toward guests and writes advice lines under the replayed Saturday story today. Trebali biste ponijeti kišobran addresses visitors formally because polite advice protects pride during planning talks. Ana adds Bolje bi bilo da ostanete because dry rooms beat wet photographs during heavy rain today. Formal frames thus let friends suggest shelter without sounding commanding at café tables.\n\nBolje je da krenete rano ujutro offers a simpler alternative because clear mornings reward early walking groups. Možete ponijeti kišobran i toplu jaknu lists practical objects without conditional complexity during advice moments. Emir writes Trebate provjeriti vrijeme into his guide notebook because forecasts now guide his departures. Practical lists therefore convert hypothetical lessons into habits before the next wet weekend arrives.\n\nThe group plans a river walk for next Sunday with umbrellas packed and departures set earlier carefully. Ana copies Da sam znala into the margin because future rain warnings deserve respect in notebooks. Neighbours applaud the plan because shared advice feels warmer than blaming forecasts after disappointment. Rainy window light softens while cups empty and friends leave with dry hypotheticals and real umbrellas.\n\nMrvica walks home under Ana jacket because fictional cats prefer shelter stories during wet evenings. Amira locks the café door and smiles at umbrellas dripping beside chairs in the corner. Tomorrow forecasts wait on phones while tonight hypotheticals rest safely inside notebook pages at last. Ana thanks the guests for dry advice because umbrellas and early starts now feel like shared promises. Emir folds the tour map carefully because tomorrow routes deserve the lessons learned from hypothetical replay.",
+      "bodyBs": "Amira stranicu bilježnice okreće prema gostima i ispod ponovljene subotnje priče danas piše redove savjeta ovdje za stolom u kafiću. Izraz trebali biste ponijeti formalno se obraća posjetiocima jer pristojan savjet tokom razgovora o planiranju štiti ponos danas. Ana dodaje bolje bi bilo da ostanete jer suhe sobe tokom jake kiše danas nadmašuju mokre fotografije ovdje za stolom u kafiću za stolom. Formalni okviri stoga prijateljima puštaju predložiti zaklon bez zvučanja zapovjednički za stolovima u kafiću danas.\n\nIzraz bolje je da krenete rano ujutro nudi jednostavniju alternativu jer jasna jutra nagrađuju rane pješačke grupe danas u kafiću. Izraz možete ponijeti kišobran i toplu jaknu tokom trenutaka savjeta nabraja praktične predmete bez kondicionalne složenosti danas. Emir u vodičku bilježnicu piše trebate provjeriti vrijeme jer prognoze sada vode njegove polaske danas u kafiću za stolom. Praktične liste stoga hipotetske lekcije pretvaraju u navike prije dolaska sljedećeg mokrog vikenda danas.\n\nGrupa za sljedeću nedjelju planira šetnju uz rijeku sa spakovanim kišobranima i pažljivo ranije postavljenim polascima danas. Ana izraz da sam znala prepisuje u marginu jer buduća upozorenja na kišu u bilježnicama zaslužuju poštovanje danas. Komšije planu plješću jer zajednički savjet djeluje toplije nego krivljenje prognoza poslije razočaranja danas. Svjetlost kišnog prozora omekšava dok se šoljice prazne i prijatelji odlaze sa suhim hipotetskim rečenicama i stvarnim kišobranima danas.",
+      "tips": [
+        "Give formal advice with Trebali biste ponijeti because polite guests accept umbrella reminders kindly today.",
+        "Offer Bolje bi bilo da ostanete because shelter wishes sound gentle during heavy café rain talks.",
+        "Mix simple Bolje je da frames because proven present advice balances conditional weekend replay talk."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Replaying the ruined weekend together",
+    "setting": "A rainy café window in Sarajevo frames Ana notebook Emir tour notes and Amira pencil during Saturday replay today. Wet umbrellas drip beside chairs while cups steam and neighbours lean in to hear hypothetical retellings. Mrvica sits on a dry windowsill cushion and supervises the weekend replay like a silent weather referee. Ana turns notebook pages toward guests while rain shines outside and better plans appear under advice lines.",
+    "imageId": "conversation-rainy-morning-at-the-cozy-corner",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Kiša je pokvarila naš vikend u subotu i nedjelju.",
+        "english": "Rain ruined our weekend on Saturday and Sunday together."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Da sam znala za kišu, bi sam otišla ranije.",
+        "english": "If I had known about the rain I would have left earlier."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da smo krenuli ranije, bismo stigli na vrijeme.",
+        "english": "If we had left earlier we would have arrived on time."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Žao mi je što nisam ponijela kišobran danas.",
+        "english": "I regret that I did not bring an umbrella today at all."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Kiša bi padala cijeli dan da smo ostali kod kuće.",
+        "english": "Rain would fall all day if we stayed at home today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mi bismo kupili karte za voz da vrijeme bude lijepo.",
+        "english": "We would buy train tickets if the weather is fine tomorrow."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Trebali biste ponijeti kišobran tokom kiše danas u gradu.",
+        "english": "You should bring an umbrella during the rain in the city today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Bolje bi bilo da ostanete kod kuće danas.",
+        "english": "It would be better for you to stay at home today here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja bi sam radio kod kuće da kiša pada danas.",
+        "english": "I would work at home if rain falls today here now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti bi si radila s nama da kiša pada sutra.",
+        "english": "You would work with us if rain falls tomorrow morning."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "On bi je došao večeras da voz stiže na vrijeme.",
+        "english": "He would come tonight if the train arrives on time today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Oni bi ostali kod kuće tokom jake kiše danas.",
+        "english": "They would stay at home during heavy rain today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sljedeći vikend planiramo izlet uz rijeku i sunce.",
+        "english": "Next weekend we plan a trip along the river in sun."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the rainy weekend word",
+      "prompt": "Match each Bosnian weekend word to the English meaning it carries during the replay.",
+      "items": [
+        {
+          "left": "kiša",
+          "right": "rain all day"
+        },
+        {
+          "left": "kišobran",
+          "right": "forgotten umbrella"
+        },
+        {
+          "left": "vikend",
+          "right": "Saturday and Sunday"
+        },
+        {
+          "left": "plan",
+          "right": "weekend plan"
+        },
+        {
+          "left": "kasniti",
+          "right": "to be late"
+        },
+        {
+          "left": "ostati",
+          "right": "to stay home"
+        },
+        {
+          "left": "otići",
+          "right": "to leave earlier"
+        },
+        {
+          "left": "ponijeti",
+          "right": "to bring along"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the conditional move",
+      "prompt": "Match each Bosnian conditional phrase to the English move it makes during replay talk.",
+      "items": [
+        {
+          "left": "Da sam znala",
+          "right": "if I had known f"
+        },
+        {
+          "left": "bi sam otišla",
+          "right": "I would have gone f"
+        },
+        {
+          "left": "bi si radila",
+          "right": "you would work f"
+        },
+        {
+          "left": "bi je došao",
+          "right": "he would come m"
+        },
+        {
+          "left": "bismo kupili",
+          "right": "we would buy"
+        },
+        {
+          "left": "biste otišli",
+          "right": "you would go"
+        },
+        {
+          "left": "trebali biste",
+          "right": "you should bring"
+        },
+        {
+          "left": "bolje bi bilo",
+          "right": "it would be better"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type rain in Bosnian with š.",
+      "hint": "Starts with ki",
+      "answer": "kiša"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type umbrella in Bosnian.",
+      "hint": "Long word starting with kišo",
+      "answer": "kišobran"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type weekend in Bosnian.",
+      "hint": "Starts with vik",
+      "answer": "vikend"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type plan in Bosnian.",
+      "hint": "Four letters starting with pl",
+      "answer": "plan"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type to be late in Bosnian.",
+      "hint": "Infinitive starting with kasn",
+      "answer": "kasniti"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type to stay in Bosnian.",
+      "hint": "Infinitive starting with os",
+      "answer": "ostati"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type to go or leave in Bosnian.",
+      "hint": "Infinitive starting with oti",
+      "answer": "otići"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type to come in Bosnian.",
+      "hint": "Infinitive starting with do",
+      "answer": "doći"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type to buy in Bosnian.",
+      "hint": "Infinitive starting with ku",
+      "answer": "kupiti"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type to bring along in Bosnian.",
+      "hint": "Infinitive starting with ponije",
+      "answer": "ponijeti"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write I regret in Bosnian.",
+      "hint": "Žao plus mi plus je",
+      "answer": "žao mi je"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write if I had known feminine in Bosnian.",
+      "hint": "Da sam plus znala",
+      "answer": "da sam znala"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write I would have gone feminine in Bosnian.",
+      "hint": "Bi sam plus otišla",
+      "answer": "bi sam otišla"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write we would buy in Bosnian.",
+      "hint": "Bismo plus kupili",
+      "answer": "bismo kupili"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write you should in Bosnian.",
+      "hint": "Trebali plus biste",
+      "answer": "trebali biste"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write it would be better in Bosnian.",
+      "hint": "Bolje plus bi plus bilo",
+      "answer": "bolje bi bilo"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the rain would fall line opening.",
+      "hint": "Kiša bi starts it",
+      "answer": "Kiša bi padala"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the you should bring line opening.",
+      "hint": "Trebali biste starts it",
+      "answer": "Trebali biste ponijeti"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Rain rewrites weekend plans",
+      "body": "Rain rewrites weekend plans across Bosnia because markets bridges and river paths depend on dry ground. Families check forecasts before Saturday trips because cloud cover changes clothing and walking routes quickly. Ana ruined market walk taught her friends to pack umbrellas before leaving houses during spring weekends. Wet shoes therefore become teachers during friendly café conversations about future weekend planning habits.\n\nNeighbours share forecast screenshots during group chats because one wet Saturday teaches everyone the same lesson. Emir now checks valley clouds before guiding guests toward exposed bridge viewpoints during mornings. Such shared weather habits thus protect notebooks cameras and tired walkers during Bosnian weekends. Ana photographs the wet avenue from the café because window pictures preserve rainy weekend memories honestly. Future walkers benefit from those photographs because visible wet streets teach realistic weekend planning habits.",
+      "bodyBs": "Kiša prepisuje planove vikenda širom Bosne jer pijaci mostovi i staze uz rijeku zavise od suhog tla danas. Porodice prije subotnjih izleta provjeravaju prognoze jer oblačost tokom proljetnih vikenda brzo mijenja odjeću i pješačke rute danas. Anina uništena šetnja pijacom naučila je njene prijatelje spakovati kišobrane prije napuštanja kuća tokom proljetnih vikenda danas. Mokre cipele stoga tokom prijateljskih razgovora u kafiću o budućim navikama planiranja vikenda postaju učiteljice danas.\n\nKomšije tokom grupnih razgovora dijele snimke ekrana prognoza jer jedna mokra subota sve poučava istoj lekciji danas. Emir sada prije vođenja gostiju prema izloženim vidikovcima mostova tokom jutara provjerava dolinske oblake danas u kafiću. Takve zajedničke navike o vremenu stoga tokom bosanskih vikenda štite bilježnice kamere i umorne šetače danas."
+    },
+    {
+      "title": "Umbrellas become weekend essentials",
+      "body": "Umbrellas become weekend essentials because Bosnian spring weather changes between sunshine showers and sudden downpours. Ana forgot hers beside the café door and her notebook pages suffered during the Saturday market walk. Friends now pack compact umbrellas beside water bottles because dry pages matter during travel diary weekends. A small forgotten object therefore teaches whole groups about preparation during wet season trips.\n\nColourful umbrellas also decorate festival streets because celebrations continue under hanging canopies during summer rain. Emir photographs those streets for guests because bright colours soften grey skies during guided walks. Ana sketches one umbrella canopy because pattern and shelter belong inside travel notebooks together. Ana packs a spare umbrella for guests because forgotten umbrellas appear in almost every rainy weekend story. Emir keeps a dry notebook inside his jacket because travel writing survives sudden showers better that way.",
+      "bodyBs": "Kišobrani postaju neophodnosti vikenda jer bosansko proljetno vrijeme između sunca pljuskova i iznenadnih oluja brzo se mijenja danas. Ana je svoj zaboravila pored vrata kafića i njene stranice bilježnice patile su tokom subotnje šetnje pijacom danas. Prijatelji sada pored boca vode pakuju kompaktne kišobrane jer suhe stranice tokom vikenda s dnevnikom putovanja važe danas. Mali zaboravljeni predmet stoga cijele grupe tokom putovanja u kišnoj sezoni poučava o pripremi danas.\n\nŠareni kišobrani također ukrašavaju festivalske ulice jer proslave tokom ljetne kiše nastavljaju ispod visećih nadstrešnica danas. Emir te ulice fotografiše za goste jer jarke boje tokom vođenih šetnji omekšavaju sivo nebo danas u kafiću. Ana skicira jednu nadstrešnicu kišobrana jer uzorak i zaklon zajedno pripadaju unutar putnih bilježnica danas."
+    },
+    {
+      "title": "Cups wait beside rainy windows",
+      "body": "Cups wait beside rainy windows because café shelter comforts walkers during sudden weekend downpours in town. Ana cup rests on a dark sill while wet avenues shine beyond steamed glass during replay talks. Such window seats teach friends to slow plans because weather outside writes the afternoon schedule. A pale cup therefore becomes a symbol of patience during Bosnian rainy weekend conversations together.\n\nWindow condensation also frames neighbours watching umbrellas pass because dry indoor seats invite storytelling time. Amira wipes one glass circle for children because clear views help young listeners imagine wet streets. Ana sketches the cup silhouette because travel diaries deserve shelter pictures beside waterfall pages today. Ana writes the cup address beside her sketch because café windows anchor rainy weekend diary entries beautifully. Amira moves the cup to afternoon light because readers enjoy tracing silhouettes during rainy replay talks.",
+      "bodyBs": "Šoljice čekaju pored kišnih prozora jer zaklon kafića tokom iznenadnih vikend pljuskova u gradu tješi šetače danas. Anina šoljica počiva na tamnoj dasci dok mokre avenije tokom razgovora o ponavljanju sjaje iza zamagljenog stakla danas. Takva sjedala pored prozora prijatelje poučavaju usporiti planove jer vrijeme vani piše poslijepodnevni raspored danas. Blijeda šoljica stoga tokom zajedničkih razgovora o kišnim vikendima na bosanskom postaje simbol strpljenja danas.\n\nKondenzacija na prozoru također uokviruje komšije koji posmatraju prolazak kišobrana jer suha unutrašnja sjedala pozivaju vrijeme pripovijedanja danas. Amira djeci briše jedan krug na staklu jer jasni pogledi pomažu mladim slušaocima zamisliti mokre ulice danas u kafiću. Ana skicira siluetu šoljice jer putni dnevnici danas pored stranica vodopada zaslužuju slike zaklona ovdje za stolom u kafiću za stolom.",
+      "imageId": "funfact-a-cup-and-window"
+    },
+    {
+      "title": "Mrvica chooses dry hypotheticals",
+      "body": "Mrvica is a fictional cat and her dry seat preference copies real cats during rainy household weekends. She avoids wet windowsills during downpours because folded paws prefer radiators cushions and warm blankets. Readers smile because animals choose shelter instincts while humans replay ruined plans with sentences. Ana writes the cat beside rainy window sketches during weekend practice with Amira at tables.\n\nReal cats often watch rain from dry indoor perches because droplets fascinate without wetting fur outdoors. Ana moves cups gently around paws because careful hands protect notebooks and napping supervisors. Amira draws tiny umbrella shapes beside story drafts because laughter helps writers remember advice. A fictional cat therefore guards Bosnian weekend notebooks as kindly as café windows guard cups. Ana leaves a dry cushion free during rainy talks because Mrvica expects her usual supervisor seat beside windows.",
+      "bodyBs": "Mrvica je izmišljena mačka i njena preferencija suhog sjedala kopira prave mačke tokom kišnih kućnih vikenda danas. Ona tokom pljuskova izbjegava mokre prozorske daske jer savijene šape radije biraju radijatore jastuke i tople ćebadi danas. Čitaoci se smiješe jer životinje biraju instinkte zaklona dok ljudi uništene planove rečenicama ponavljaju danas. Ana mačku piše pored skica kišnih prozora tokom vikend vježbe s Amirom za stolovima danas.\n\nStvarne mačke često kišu posmatraju s suhih unutrašnjih mjesta jer kapi fascinuju bez močenja krzna vani danas. Ana pažljivo pomiče šoljice oko šapa jer pažljive ruke čuvaju i bilježnice i nadzornike koji drijemaju danas. Amira pored nacrta priča crta male oblike kišobrana jer smijeh piscima pomaže zapamtiti savjet danas. Izmišljena mačka stoga bilježnice vikenda na bosanskom čuva ljubazno kao što prozori kafića čuvaju šoljice danas."
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 24 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which sentence uses bi sam correctly?",
+        "options": [
+          "Ja bi sam radila u kafiću danas.",
+          "Ja sam bi radila u kafiću.",
+          "Bi ja sam radila u kafiću.",
+          "Ja radila bi sam u kafiću."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja bi sam radila keeps the cluster in second position today. The feminine participle radila matches the speaker clearly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q2",
+        "question": "Which word means rain in Bosnian?",
+        "options": [
+          "kiša",
+          "vikend",
+          "plan",
+          "sunce"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kiša is rain during the ruined weekend today. Ana replay begins because kiša fell all Saturday long.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Which participle agrees with Ana?",
+        "options": [
+          "radila",
+          "radio",
+          "kupili",
+          "došao"
+        ],
+        "correctIndex": 0,
+        "explanation": "Radila is feminine singular and agrees with Ana today. Radio and došao carry masculine o endings instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does Da sam znala imagine?",
+        "options": [
+          "Knowledge arriving too late",
+          "A future sunny plan",
+          "A present dry room",
+          "A closed café door"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da sam znala imagines knowledge that arrived too late today. Ana would have left earlier with that knowledge.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which word means umbrella in Bosnian?",
+        "options": [
+          "kišobran",
+          "vikend",
+          "plan",
+          "kiša"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kišobran is the forgotten umbrella from Saturday today. Ana regret names that object honestly at the table.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "Which plural conditional buys tickets?",
+        "options": [
+          "Mi bismo kupili karte",
+          "Mi bi sam kupili karte",
+          "Mi biste kupio karte",
+          "Mi sam bismo kupile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi bismo kupili uses bismo with plural kupili today. The group imagines tickets for a sunny alternative.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "What does Žao mi je što nisam ponijela do?",
+        "options": [
+          "It names a missed object regretfully",
+          "It orders a new umbrella",
+          "It closes the café window",
+          "It forecasts dry weather"
+        ],
+        "correctIndex": 0,
+        "explanation": "Žao mi je što nisam ponijela names the missed umbrella honestly. Regret softens blame during weekend replay talks.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q8",
+        "question": "Which form addresses guests formally with biste?",
+        "options": [
+          "Vi biste otišli na izlet",
+          "Ti bi si otišla na izlet",
+          "On bi je otišao danas",
+          "Mi bismo otišli jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi biste otišli addresses guests formally with biste today. Masculine plural otišli matches the guest group.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Which word means weekend in Bosnian?",
+        "options": [
+          "vikend",
+          "kiša",
+          "plan",
+          "odmor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vikend covers Saturday and Sunday during replay today. Rain ruined their vikend walks and market plans.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "Kiša bi padala uses which pattern?",
+        "options": [
+          "Bi plus feminine participle padala",
+          "Sam plus present pada",
+          "Bismo plus infinitive padati",
+          "Biste plus noun kiša"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kiša bi padala uses bi with feminine padala today. The subject kiša controls the feminine ending clearly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which advice addresses guests politely?",
+        "options": [
+          "Trebali biste ponijeti kišobran",
+          "Trebao bi ponijeti kišobran",
+          "Ti trebaš ponijeti kišobran",
+          "On treba ponijeti kišobran"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trebali biste ponijeti addresses guests formally today. Polite advice protects pride during rainy planning talks.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q12",
+        "question": "On bi je došao... which ending is correct?",
+        "options": [
+          "Masculine došao with o",
+          "Feminine došla with la",
+          "Plural došli with li",
+          "Neuter došlo with lo here"
+        ],
+        "correctIndex": 0,
+        "explanation": "On bi je došao uses masculine došao today. Feminine subjects would take došla with la instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Which word means plan in Bosnian?",
+        "options": [
+          "plan",
+          "vikend",
+          "vrijeme",
+          "odmor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plan is the weekend arrangement for walks and trips. Ana plan depended on weather in town today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Bolje bi bilo da ostanete... what follows da?",
+        "options": [
+          "Present ostanete for guests",
+          "Infinitive ostati only",
+          "Future ćete ostati",
+          "Past ostali ste jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bolje bi bilo da ostanete uses present ostanete today. The da clause offers a gentle shelter wish politely.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Da smo krenuli ranije... what comes next?",
+        "options": [
+          "Bismo stigli na vrijeme",
+          "Bi sam stigla sama",
+          "Biste stigao jučer",
+          "Je stigao večeras"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da smo krenuli ranije bismo stigli uses plural bismo today. Krenuli and stigli both carry masculine plural li endings.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which verb means to bring along?",
+        "options": [
+          "ponijeti",
+          "ostati",
+          "kasniti",
+          "kupiti"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ponijeti means to bring along objects such as umbrellas. Ana forgot to ponijeti hers on Saturday morning.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "Oni bi ostali uses which helper?",
+        "options": [
+          "Bi alone for plural they",
+          "Bi sam for I here",
+          "Bi je for he",
+          "Biste for you all"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oni bi ostali uses bi alone for plural they today. The participle ostali carries masculine plural li ending.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Why replay a ruined weekend kindly?",
+        "options": [
+          "Shared imagination repairs mood together",
+          "Rain stops immediately now",
+          "Cafés refund all kahva",
+          "Maps redraw themselves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kind replay repairs mood because shared redesign replaces blame. Friends laugh while imagining drier choices together.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Kupili bismo karte... where is the cluster?",
+        "options": [
+          "After the opening participle",
+          "At the very end",
+          "Before kiša always",
+          "Inside the da clause"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kupili bismo places bismo second after the participle today. Clitic position stays early during conditional sentences.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "Which simpler advice avoids conditional weight?",
+        "options": [
+          "Bolje je da krenete rano ujutro",
+          "Bolje bi bilo da krenete",
+          "Trebali biste krenuti sutra",
+          "Da sam znala krenuti"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bolje je da krenete rano uses the proven present frame today. Simple advice balances conditional replay talk nicely.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Which word means to be late?",
+        "options": [
+          "kasniti",
+          "ostati",
+          "doći",
+          "kupiti"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kasniti means to be late for trains or walks today. Their group kasnimo problem began on Saturday morning.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "Mrvica prefers dry windowsills. What is true?",
+        "options": [
+          "Real cats also choose shelter during rain",
+          "Cats forecast weekend weather",
+          "Cats pack small umbrellas",
+          "Cats replay Saturdays aloud"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mrvica prefers dry shelter like real cats during rain. Her cushion choice gives readers warm comedy today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Ti bi si radila... who is addressed?",
+        "options": [
+          "A feminine you with si",
+          "A masculine I here",
+          "A plural group today",
+          "A distant he tonight"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti bi si radila addresses a feminine you with si today. The cluster bi si sits before feminine radila clearly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "Which phrase means it would be better?",
+        "options": [
+          "bolje bi bilo",
+          "bolje je danas",
+          "trebali biste sutra",
+          "da sam znala jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bolje bi bilo means it would be better today. Amira uses it to suggest staying home during rain.",
+        "skill": "vocabulary"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "kiša",
+      "english": "rain",
+      "partOfSpeech": "noun",
+      "day": 24
+    },
+    {
+      "bosnian": "kišobran",
+      "english": "umbrella",
+      "partOfSpeech": "noun",
+      "day": 24
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "partOfSpeech": "noun",
+      "day": 24
+    },
+    {
+      "bosnian": "plan",
+      "english": "plan",
+      "partOfSpeech": "noun",
+      "day": 24
+    },
+    {
+      "bosnian": "kasniti",
+      "english": "to be late",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "ostati",
+      "english": "to stay",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "otići",
+      "english": "to go / leave",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "doći",
+      "english": "to come / arrive",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "ponijeti",
+      "english": "to bring along",
+      "partOfSpeech": "verb",
+      "day": 24
+    },
+    {
+      "bosnian": "žao mi je",
+      "english": "I regret",
+      "partOfSpeech": "phrase",
+      "day": 24
+    },
+    {
+      "bosnian": "da sam znala",
+      "english": "if I had known (f)",
+      "partOfSpeech": "phrase",
+      "day": 24
+    },
+    {
+      "bosnian": "bi sam otišla",
+      "english": "I would have gone (f)",
+      "partOfSpeech": "phrase",
+      "day": 24
+    },
+    {
+      "bosnian": "bismo kupili",
+      "english": "we would buy (m/pl)",
+      "partOfSpeech": "phrase",
+      "day": 24
+    },
+    {
+      "bosnian": "trebali biste",
+      "english": "you should (pl/formal)",
+      "partOfSpeech": "phrase",
+      "day": 24
+    },
+    {
+      "bosnian": "bolje bi bilo",
+      "english": "it would be better",
+      "partOfSpeech": "phrase",
+      "day": 24
+    }
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know.",
+    "lines": [
+      {
+        "bosnian": "Molim vas.",
+        "english": "Please."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      },
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Replay a missed chance with Da sam znala and bi sam otišla sentences in feminine and masculine forms.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write advice lines with Trebali biste ponijeti and Bolje bi bilo da ostanete during rainy plans.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to a weekend replay once and catch every bi cluster before each participle ending.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Plan next weekend aloud with bismo kupili and trebate provjeriti vrijeme sentences today.",
+      "kind": "speak"
+    }
+  ]
+}

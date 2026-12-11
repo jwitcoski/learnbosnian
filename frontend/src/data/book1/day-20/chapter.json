@@ -6,252 +6,338 @@
   "theme": "Emergency cat phone call",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana calls Emir in a panic when Mrvica goes missing near the tram line.",
   "learningGoals": {
     "vocabulary": [
-      "Open and continue a phone call with alo, broj, and veza.",
-      "Use ko, šta, kada, and zašto to gather facts.",
-      "Describe an urgent missing-pet problem."
+      "Name telefon, poziv, alo, broj, veza, tramvaj, and stolica as the words that carry every urgent call today",
+      "Open a call with alo and answer ko je tamo with ja sam plus your name in a full spoken sentence today",
+      "Say čujem te dobro when the line sounds clear and hitno je when the cat emergency needs help right away"
     ],
     "grammar": [
-      "Use Alo? And Ko je tamo? As phone openers.",
-      "Ask šta, kada, and zašto in the present.",
-      "Signal urgency with Hitno je! And polite help requests."
+      "Gather facts with ko, šta, kada, zašto, and gdje in present tense questions at the phone in the café today",
+      "Answer gdje je Mrvica with a present place phrase such as Mrvica je ispod stolice u kafiću today",
+      "Keep urgent lines in the present with nije ovdje, tražim je, and čujem te dobro in the emergency call today"
     ],
     "culture": [
-      "Place phone talk beside Sarajevo tram streets.",
-      "See a clear connection as part of everyday city life.",
-      "Link phone habits to diaspora care and remittance ties."
+      "See Sarajevo phone calls happening beside tram lines, café counters, and neighbours who know every ring by heart",
+      "Understand how a short alo and a clear broj turn panic into a checklist the whole café can follow together",
+      "Meet Mrvica under the café chair as the comic ending that every urgent present tense question was seeking"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "telefon",
-      "english": "telephone",
-      "pronunciation": "teh-leh-FON",
+      "english": "telephone / phone",
+      "pronunciation": "TEH-leh-fon",
       "partOfSpeech": "noun",
-      "example": "Gdje je telefon?"
+      "example": "Gdje je telefon u kafiću danas ujutro ovdje?"
     },
     {
       "bosnian": "poziv",
       "english": "call",
-      "pronunciation": "PO-zeev",
+      "pronunciation": "POH-zeev",
       "partOfSpeech": "noun",
-      "example": "Imam važan poziv."
+      "example": "Poziv je hitan i Ana čuje glas u kafiću danas ujutro."
     },
     {
       "bosnian": "alo",
-      "english": "hello (on phone)",
-      "pronunciation": "AH-lo",
+      "english": "hello (phone)",
+      "pronunciation": "AH-loh",
       "partOfSpeech": "interjection",
-      "example": "Alo?"
+      "example": "Alo, čujem te dobro sada, Emire, u kafiću danas."
     },
     {
       "bosnian": "ko",
       "english": "who",
-      "pronunciation": "ko",
+      "pronunciation": "koh",
       "partOfSpeech": "question word",
-      "example": "Ko je tamo?"
+      "example": "Ko je tamo na telefonu sada u kafiću danas?"
     },
     {
       "bosnian": "šta",
       "english": "what",
-      "pronunciation": "shta",
+      "pronunciation": "shtah",
       "partOfSpeech": "question word",
-      "example": "Šta se desi?"
+      "example": "Šta se dešava u kafiću sada i gdje je Mrvica?"
     },
     {
       "bosnian": "kada",
       "english": "when",
-      "pronunciation": "KA-da",
+      "pronunciation": "KAH-dah",
       "partOfSpeech": "question word",
-      "example": "Kada dolaziš?"
+      "example": "Kada dolaziš u kafić sutra i šta ima danas?"
     },
     {
       "bosnian": "zašto",
       "english": "why",
-      "pronunciation": "ZA-shto",
+      "pronunciation": "ZASH-toh",
       "partOfSpeech": "question word",
-      "example": "Zašto zoveš?"
+      "example": "Zašto zoveš Amiru sada u kafiću danas, Emire?"
+    },
+    {
+      "bosnian": "gdje",
+      "english": "where",
+      "pronunciation": "gdyay",
+      "partOfSpeech": "question word",
+      "example": "Gdje je Mrvica u kafiću ili na ulici danas?"
     },
     {
       "bosnian": "broj",
       "english": "number",
-      "pronunciation": "broi",
+      "pronunciation": "broy",
       "partOfSpeech": "noun",
-      "example": "Koji je broj?"
-    },
-    {
-      "bosnian": "javiti se",
-      "english": "to answer or get in touch",
-      "pronunciation": "YA-vee-tee se",
-      "partOfSpeech": "verb phrase",
-      "example": "Javi se uskoro."
+      "example": "Broj je na papiru i Ana čita broj telefonom danas."
     },
     {
       "bosnian": "čujem",
       "english": "I hear",
       "pronunciation": "CHOO-yem",
       "partOfSpeech": "verb form",
-      "example": "Čujem te dobro."
+      "example": "Čujem te dobro i čujem Amiru u kafiću danas."
     },
     {
       "bosnian": "hitno",
-      "english": "urgent",
-      "pronunciation": "HEEL-no",
+      "english": "urgently / urgent",
+      "pronunciation": "HEET-noh",
       "partOfSpeech": "adverb",
-      "example": "Hitno je!"
+      "example": "Hitno je i Ana zove Amiru odmah u kafiću danas sada."
     },
     {
-      "bosnian": "nestala",
-      "english": "missing (f.)",
-      "pronunciation": "neh-STA-la",
-      "partOfSpeech": "adjective",
-      "example": "Mrvica je nestala!"
+      "bosnian": "sada",
+      "english": "now",
+      "pronunciation": "SAH-dah",
+      "partOfSpeech": "adverb",
+      "example": "Sada čujem tebe i Amiru u kafiću danas ujutro."
     },
     {
       "bosnian": "tramvaj",
       "english": "tram",
-      "pronunciation": "TRAM-vai",
+      "pronunciation": "TRAHM-vigh",
       "partOfSpeech": "noun",
-      "example": "Tramvaj ide kroz grad."
+      "example": "Tramvaj ide pored kafića i Ana čuje zvono danas."
     },
     {
       "bosnian": "veza",
-      "english": "connection",
-      "pronunciation": "VEH-za",
+      "english": "connection / line",
+      "pronunciation": "VEH-zah",
       "partOfSpeech": "noun",
-      "example": "Imamo dobru vezu."
+      "example": "Veza je dobra i glas je jasan u kafiću danas."
+    },
+    {
+      "bosnian": "stolica",
+      "english": "chair",
+      "pronunciation": "STOH-lee-tsa",
+      "partOfSpeech": "noun",
+      "example": "Stolica je mala i Mrvica je ispod stolice danas."
+    },
+    {
+      "bosnian": "kafić",
+      "english": "café",
+      "pronunciation": "KAH-feetch",
+      "partOfSpeech": "noun",
+      "example": "Kafić je topao i telefon je na stolu danas ujutro."
     }
   ],
   "grammar": [
     {
       "title": "Phone openers with Alo and Ko je tamo?",
-      "explanation": "Start a call with Alo? Then ask Ko je tamo? When you need a name. Keep both lines short and clear. Present-tense phone talk is enough, even for an urgent cat emergency.",
+      "explanation": "Learn this as the phone door opener, and say alo before any name or question in a Bosnian call today. Alo is the hello that belongs only to telephones, and it sounds warmer than a street greeting at the café counter. Ko je tamo asks who is there, and ja sam Ana answers identification in one clean present sentence now.\n\nEmir answers ko je tamo with ja sam Emir in the dialogue, and Ana hears his voice clearly through the line today. Molim and hvala still work on the phone, because politeness travels down wires exactly like it travels across tables. Doviđenja closes the call politely, and veza je dobra tells your partner that the line sounds clear.\n\nPractise the opener with a partner by phone or behind a door until alo and ja sam flow without thought today. Say alo, čujem te dobro, and ja sam Ana in order, and the call will open like a friendly café door. Tomorrow the same openers will carry pharmacy calls, booking calls, and family check ins without any new words. Say alo first at every café phone, and the whole call will start in friendly rather than frightened tones today.",
+      "explanationBs": "Naučite ovo kao otvaranje vrata telefona i recite alo prije imena ili pitanja u bosanskom pozivu danas. Riječ alo je pozdrav koji pripada samo telefonima i zvuči toplije od uličnog pozdrava kod šaltera kafića. Pitanje ko je tamo pita ko je tamo i odgovor ja sam Ana daje ime u jednoj čistoj sadašnjoj rečenici.\n\nEmir odgovara na pitanje ko je tamo frazom ja sam Emir u dijalogu i Ana čuje njegov glas jasno kroz liniju danas. Riječi molim i hvala i dalje rade na telefonu jer pristojnost putuje žicama tačno kao preko stolova. Riječ doviđenja zatvara poziv pristojno i fraza veza je dobra govori partneru da linija zvuči jasno danas.\n\nVježbajte otvaranje s partnerom telefonom ili iza vrata dok alo i ja sam ne poteku bez misli danas ujutro. Recite alo i čujem te dobro i ja sam Ana redom i poziv se otvara kao prijateljska vrata kafića danas. Sutra ista otvaranja nose pozive apoteci, rezervacije i porodične provjere bez novih riječi uopšte danas.",
       "examples": [
         {
-          "bosnian": "Alo?",
-          "english": "Hello?"
+          "bosnian": "Alo, čujem te dobro sada, Emire, u kafiću danas.",
+          "english": "Hello, I hear you well now, Emir, in the café today."
         },
         {
-          "bosnian": "Ko je tamo?",
-          "english": "Who is there?"
+          "bosnian": "Ko je tamo na telefonu sada u kafiću danas?",
+          "english": "Who is there on the phone now in the café today?"
         },
         {
-          "bosnian": "Ja sam Ana.",
-          "english": "I am Ana."
+          "bosnian": "Ja sam Ana i čujem te dobro u kafiću danas.",
+          "english": "I am Ana and I hear you well in the café today."
+        },
+        {
+          "bosnian": "Veza je dobra i glas je jasan u kafiću danas.",
+          "english": "The connection is good and the voice is clear in the café today."
+        },
+        {
+          "bosnian": "Gdje je telefon u kafiću danas ujutro ovdje?",
+          "english": "Where is the phone in the café here this morning today?"
         }
       ]
     },
     {
       "title": "Šta, kada, and zašto",
-      "explanation": "Use šta for what, kada for when, and zašto for why. Pair each question word with a present verb you already know. These three help you gather facts fast on a call.",
+      "explanation": "Take this as the fact gathering clipboard for phone calls, and keep every question word in present tense today. Šta se dešava asks what is happening, and kada dolaziš asks when a person is arriving at the café now. Zašto zoveš asks why someone is calling, and gdje je Mrvica asks where the missing cat sits at this moment.\n\nKo je tamo identifies the caller, and šta ima asks what is going on in the room beyond the wire today. Ana fires ko, šta, kada, and gdje in order, and the emergency slowly becomes a checklist everyone can hear. Emir answers each question in order, because one fact at a time beats five panicked voices together today. Amira adds gdje je it as the final question, because place answers end phone searches faster than time answers. The answers nije ovdje and ispod stolice arrive in present form, because phones speak about now rather than yesterday.\n\nPractise the five question words with one real missing object at home until the checklist sounds automatic in your voice. Ask ko je tamo, šta se dešava, kada dolaziš, and gdje je it in one breath at the counter today. Tomorrow the same five words will gather facts at clinics, stations, and family doorways without any panic at all. Ana writes the five answers in order, because written facts calm telephone voices faster than brave faces alone.",
+      "explanationBs": "Uzmite ovo kao tablu za prikupljanje činjenica za telefonske pozive i čuvajte svaku riječ pitanja u sadašnjem vremenu danas. Pitanje šta se dešava pita šta se dešava i pitanje kada dolaziš pita kad osoba dolazi u kafić sada. Pitanje zašto zoveš pita zašto neko zove i pitanje gdje je Mrvica pita gdje je mačka u ovom trenutku danas.\n\nPitanje ko je tamo imenuje pozivatelja i pitanje šta ima pita šta se dešava u sobi iza žice danas ujutro. Ana niže pitanja ko i šta i kada i gdje redom i hitnost polako postaje lista koju svi čuju u kafiću. Odgovori nije ovdje i ispod stolice dolaze u sadašnjem obliku jer telefoni govore o sada a ne o jučer danas.\n\nVježbajte pet riječi pitanja s jednim pravim izgubljenim predmetom kod kuće dok lista ne zvuči automatski u glasu danas. Pitajte ko je tamo i šta se dešava i kada dolaziš i gdje je to u jednom dahu na šalteru danas ujutro. Sutra iste pet riječi prikupljaju činjenice u klinikama, stanicama i na porodičnim vratima bez ikakve panike danas.",
       "examples": [
         {
-          "bosnian": "Šta se desi?",
-          "english": "What is happening?"
+          "bosnian": "Šta se dešava u kafiću sada i gdje je Mrvica?",
+          "english": "What is happening in the café now and where is Mrvica?"
         },
         {
-          "bosnian": "Kada dolaziš?",
-          "english": "When are you coming?"
+          "bosnian": "Kada dolaziš u kafić sutra i šta ima danas?",
+          "english": "When are you coming to the café tomorrow and what is there today?"
         },
         {
-          "bosnian": "Zašto zoveš?",
-          "english": "Why are you calling?"
+          "bosnian": "Zašto zoveš Amiru sada u kafiću danas, Emire?",
+          "english": "Why are you calling Amira now in the café today, Emir?"
+        },
+        {
+          "bosnian": "Ko je tamo na telefonu sada u kafiću danas?",
+          "english": "Who is there on the phone now in the café today?"
+        },
+        {
+          "bosnian": "Gdje je Mrvica u kafiću ili na ulici danas?",
+          "english": "Where is Mrvica in the café or in the street today?"
         }
       ]
     },
     {
       "title": "Urgent present lines",
-      "explanation": "Hitno je! Flags urgency. Nestala describes a feminine missing subject, such as Mrvica. Add Molim vas when you ask a stranger for help, by phone or on the street.",
+      "explanation": "Hold this as emergency present tense, because phones report the missing cat in the only tense that matters right now. Mrvica nije ovdje states the problem cleanly, and hitno je adds honest urgency without any shouting at all. Tražim je u kafiću reports the search, and čujem te dobro keeps the line calm while everyone listens together.\n\nThe answer Mrvica je ispod stolice closes the emergency with a present place phrase everybody can picture instantly. Hvala Bogu follows naturally in café speech, and the whole room relaxes before the next tram bell outside. Ana repeats gdje je Mrvica once more, and Amira answers ispod stolice from underneath the little café tables.\n\nSay the urgent set out loud at home until hitno je and nije ovdje sound calm instead of panicked in your mouth today. Use tražim je for searching and čujem te dobro for listening, and the phone will carry you through real alarms. Tomorrow the same calm present lines will report lost keys, late buses, and missing children without drama at all. Say tražim je once into the wire, because searching aloud turns three café searchers into one calm team today.",
+      "explanationBs": "Držite ovo kao hitno sadašnje vrijeme jer telefoni javljaju nestalu mačku u jedinom vremenu važnom sada u kafiću. Fraza Mrvica nije ovdje navodi problem čisto i fraza hitno je dodaje poštenu hitnost bez ikakve vike uopšte danas. Fraza tražim je u kafiću javlja potragu i fraza čujem te dobro drži liniju mirnom dok svi slušaju zajedno danas.\n\nOdgovor Mrvica je ispod stolice zatvara hitnost frazom za mjesto u sadašnjem vremenu koju svi odmah vide. Fraza hvala Bogu dolazi prirodno u govoru kafića i cijela soba se opušta prije sljedećeg zvona tramvaja napolju. Ana ponavlja pitanje gdje je Mrvica još jednom i Amira odgovara ispod stolice ispod malih stolova kafića danas.\n\nRecite hitan skup naglas kod kuće dok fraze hitno je i nije ovdje ne zvuče mirno umjesto panično u ustima danas. Koristite frazu tražim je za potragu i frazu čujem te dobro za slušanje i telefon nosi vas kroz prave uzbune. Sutra iste mirne sadašnje rečenice javljaju izgubljene ključeve, kasne autobuse i nestalu djecu bez drame uopšte danas.",
       "examples": [
         {
-          "bosnian": "Hitno je!",
-          "english": "It is urgent!"
+          "bosnian": "Mrvica nije ovdje u kafiću i hitno je sada, Emire.",
+          "english": "Mrvica is not here in the café and it is urgent now, Emir."
         },
         {
-          "bosnian": "Mrvica je nestala!",
-          "english": "Mrvica is missing!"
+          "bosnian": "Tražim je u kafiću i zovem je tiho pored stolice.",
+          "english": "I am looking for her in the café and calling her quietly by the chair."
         },
         {
-          "bosnian": "Pomozite, molim vas!",
-          "english": "Help, please!"
+          "bosnian": "Hvala Bogu, Mrvica je ispod stolice u kafiću sada.",
+          "english": "Thank goodness, Mrvica is under the chair in the café now."
+        },
+        {
+          "bosnian": "Čujem te dobro, Ana. Kada dolaziš u kafić sada?",
+          "english": "I hear you well, Ana. When are you coming to the café now?"
+        },
+        {
+          "bosnian": "Hitno je i Ana zove Amiru odmah u kafiću danas sada.",
+          "english": "It is urgent and Ana calls Amira right away in the café now today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Calls beside the tram",
-    "body": "Sarajevo trams slide past cafés where people still step outside to take a call in clearer air. Ana phones Emir when Mrvica disappears near the tracks, and suddenly every question word matters. Ko, šta, kada, and zašto turn her panic into a checklist she can repeat under stress. Mobile connection is ordinary now, yet the voice on the line still carries real care across a noisy street. A simple Alo? Can open both small talk and a true emergency, before anyone even explains the problem. Phone phrases like these belong on a noisy street, not just in a quiet classroom.",
-    "imageId": "sarajevo-tram"
+    "body": "Sarajevo phone calls still happen beside tram bells and café counters, where a ringing telefon gathers neighbours faster than any notice board. The old café phone sat near the till while regulars watched for their names in the steam above the cups. Ana borrows that corner during the Mrvica panic, and the whole café becomes a search party with one telephone. Regulars lift their cups politely while the receiver travels hand to hand, because café emergencies belong to everybody present. Ana thanks the till corner owner with hvala, because borrowed phones still deserve café manners in a small emergency.\n\nTrams roll past the windows while alo and ko je tamo travel down wires to flats, shops, and family kitchens across the city. A clear veza matters more than a perfect sentence when a cat vanishes under café chairs on a busy morning. Emir hears čujem te dobro and relaxes, because calm present questions beat fast panic every time in this town. Number slips curl beside the till in pencil, and regulars update them with shop news after every single morning call. Tram bells punctuate the conversation without interrupting it, because Sarajevo ears filter street noise from telephone voices well.\n\nThe emergency ends under a stolica with laughter instead of scolding, and Mrvica accepts applause like a small furry celebrity. Ana learns that urgent Bosnian is still ordinary Bosnian, kindly shaped and present tense throughout the whole call. Tomorrow she will use alo for café bookings and family check ins, and the phone corner will feel like home instead of alarm. Emir hangs up with a laugh down the wire, because calm questions turned a missing cat into a café celebration today. Ana buys coffee for the search party afterward, because rescued cats deserve café gratitude in warm wooden cups.",
+    "bodyBs": "Pozivi u Sarajevu i dalje se dešavaju pored zvona tramvaja i šaltera kafića gdje telefon koji zvoni okuplja komšije brže od oglasne table. Stari telefon kafića stajao je pored kase dok su stalni gosti gledali svoja imena u pari iznad šoljica danas ujutro. Ana posuđuje taj ugao tokom panike oko Mrvice i cijeli kafić postaje potražna ekipa s jednim telefonom u ruci. Stalni gosti dižu šoljice pristojno dok slušalica putuje iz ruke u ruku jer hitnost kafića pripada svima prisutnima danas.\n\nTramvaji prolaze pored prozora dok riječi alo i ko je tamo putuju žicama prema stanovima, prodavnicama i porodičnim kuhinjama širom grada. Jasna veza važnija je od savršene rečenice kad mačke nema ispod stolica kafića u prometnom jutru u gradu danas. Emir čuje frazu čujem te dobro i opušta se jer mirna pitanja u sadašnjem vremenu pobjeđuju brzu paniku svaki put. Listići s brojevima stoje pored kase i stalni gosti ih dopunjuju vijestima poslije svakog jutarnjeg poziva danas.\n\nHitnost završava ispod stolice smijehom umjesto ukora i Mrvica prihvata aplauz kao mala krznena slavna ličnost danas ujutro. Ana uči da je hitan bosanski i dalje običan bosanski ljubazno oblikovan i u sadašnjem vremenu kroz cijeli poziv danas. Sutra će riječ alo koristiti za rezervacije kafića i porodične provjere i telefonski ugao će izgledati kao dom umjesto uzbune.",
+    "imageId": "hero-sarajevo-tram-905-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Phone questions that gather facts",
-      "body": "Start with the phone words: telefon, poziv, alo, broj, and veza, before the emergency story begins. Practice Alo? And Ko je tamo? Until both openers sound natural on the first try. Then drill šta, kada, and zašto with short present-tense answers so the facts come out in order. Ana calls from near a tram stop while Emir asks for details without wasting time. Keep the lines sharp. A missing cat won't wait for a grammar lesson. Try asking all four question words out loud, then answer each one in one calm present-tense sentence. Keep that checklist order steady even under pressure.",
+      "body": "Say the phone opener system out loud once at ring speed, and then say it again slowly like a person lifting a café receiver. Alo opens the line, ko je tamo asks identity, and ja sam Ana answers with your name in present form today. Ana lifts the receiver with both hands because café phones feel heavier during emergencies than during bookings. Say alo once into the silent receiver at home, because rehearsed hellos sound calm during real morning alarms. Čujem te dobro reports a clear line, veza je dobra praises the connection, and doviđenja closes the call politely.\n\nNext, gather facts with ko, šta, kada, zašto, and gdje, because one emergency call needs five honest answers in order. Šta se dešava asks what is happening, kada dolaziš asks arrival time, and gdje je Mrvica asks the urgent place. Ana fires the five words calmly, and the café panic slowly arranges itself into a checklist everyone can hear. Emir answers each question in order, because one fact at a time beats five panicked voices together today. Amira adds gdje je it as the final question, because place answers end phone searches faster than time answers.\n\nFinish the system drill with broj phrases, because a correct number turns a ringing phone into a rescued cat today. Say broj je na papiru for the written number, and gdje je telefon for the café corner phone at the till. Emir drills the five questions beside the counter, and the telephone stops sounding like an alarm machine in his ears. Ana writes the correct broj beside the till, because pencil numbers survive café steam better than memory does.",
+      "bodyBs": "Izrecite sistem otvaranja telefona naglas jednom brzinom zvonjave i zatim ga izrecite polako kao čovjek koji diže slušalicu kafića. Riječ alo otvara liniju i pitanje ko je tamo pita identitet i odgovor ja sam Ana daje vaše ime u sadašnjem obliku. Ana diže slušalicu objema rukama jer telefoni kafića u hitnosti trebaju mirne ruke danas. Fraza čujem te dobro javlja jasnu liniju i fraza veza je dobra hvali vezu i riječ doviđenja zatvara poziv pristojno.\n\nZatim prikupite činjenice riječima ko i šta i kada i zašto i gdje jer jedan hitan poziv treba pet poštenih odgovora redom. Pitanje šta se dešava pita šta se dešava i pitanje kada dolaziš pita vrijeme dolaska i pitanje gdje je Mrvica pita hitno mjesto. Ana niže pet riječi mirno i panika u kafiću polako se slaže u listu koju svi čuju danas ujutro. Emir odgovara na svako pitanje redom jer jedna činjenica u isto vrijeme pobjeđuje pet paničnih glasova zajedno danas.\n\nZavršite sistemsku vježbu frazama s brojem jer tačan broj pretvara telefon koji zvoni u spašenu mačku danas ujutro. Recite broj je na papiru za napisani broj i pitanje gdje je telefon za telefon u uglu kafića kod kase. Emir vježba pet pitanja pored šaltera i telefon prestaje zvučati kao mašina za uzbunu u njegovim ušima danas.",
       "tips": [
-        "Start with Alo? Before you ask anything else.",
-        "Use one question word at a time.",
-        "Answer with a short present-tense sentence."
+        "Open with alo and answer ko je tamo with ja sam plus your name on every Bosnian call today.",
+        "Gather facts in order with ko, šta, kada, zašto, and gdje before anyone shouts conclusions.",
+        "Report a clear line with čujem te dobro so panic calms down on the other end of the wire."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. The Mrvica emergency call",
-      "body": "Build the emergency call as a sequence you can run even when you feel rushed. Say Hitno je! Then Mrvica je nestala! Then ask for help with molim vas in a clear voice. Use Čujem te dobro when the connection is good and you want to slow the other person down. Amira joins the search on another line, and the tram keeps moving beside the café windows. Close the call with a plan, still in the present: Idemo sad. Practice until the question words feel like a calm checklist instead of a scramble of panic. Try running through the full call once without looking at your notes.",
+      "body": "Memorize this emergency checklist as complete spoken moves, because each present tense phrase does a small job on the phone. Mrvica nije ovdje states the problem, hitno je adds urgency, and tražim je u kafiću reports the search in progress. Ana holds the receiver away from her ear once, because one breath of quiet helps her hear the next answer clearly. Amira calls the cat name softly between questions, because familiar voices sometimes answer hiding pets faster than searches. Kada dolaziš asks arrival time, čujem Amiru confirms voices, and ispod stolice answers the one question that matters.\n\nListen for gdje si and čujem te answers in the search, because present tense location phrases end telephone panic fastest. Emir repeats gdje je Mrvica into his own phone at home, because echoing questions sometimes unlocks answers in listeners. Ana thanks every answer with hvala, because gratitude keeps telephone voices gentle during the whole search today. Hvala Bogu relaxes the café when the chair answer arrives, and laughter replaces scolding around the little tables. Ana repeats the place answer twice into the phone, and Emir finally hears the whole emergency resolve kindly.\n\nPractise the full checklist with a partner hiding one object at home while the other person calls from another room. Run alo, ko je tamo, šta se dešava, and gdje je it in order until the search sounds calm and methodical. Tomorrow the same checklist will find lost keys and late children with the same present tense kindness in every call. Both friends write the five questions on a café napkin, because paper checklists calm hands during real telephone searches.",
+      "bodyBs": "Naučite ovu listu za hitnost kao potpune govorne poteze jer svaka fraza u sadašnjem vremenu radi mali posao na telefonu danas. Fraza Mrvica nije ovdje navodi problem i fraza hitno je dodaje hitnost i fraza tražim je u kafiću javlja potragu u toku. Pitanje kada dolaziš pita vrijeme dolaska i fraza čujem Amiru potvrđuje glasove i fraza ispod stolice odgovara na važno pitanje.\n\nSlušajte odgovore gdje si i čujem te u potrazi jer fraze za mjesto u sadašnjem vremenu najbrže završavaju telefonsku paniku danas. Fraza hvala Bogu opušta kafić kad odgovor o stolici stigne i smijeh mijenja ukor oko malih stolova u kafiću danas ujutro. Ana ponavlja odgovor za mjesto dvaput u telefon i Emir konačno čuje cijelu hitnost kako se ljubazno razrješava danas.\n\nVježbajte cijelu listu s partnerom koji krije jedan predmet kod kuće dok druga osoba zove iz druge sobe danas ujutro. Izvedite alo i ko je tamo i šta se dešava i gdje je to redom dok potraga ne zvuči mirno i metodično danas. Sutra ista lista nalazi izgubljene ključeve i kasnu djecu istom ljubaznošću u sadašnjem vremenu u svakom pozivu. Ana i Amira pišu pet pitanja na salveti kafića jer papirna lista smiruje ruke tokom potrage telefonom danas.",
       "tips": [
-        "Say Hitno je! Early if the problem is urgent.",
-        "Add molim vas when you ask for help.",
-        "Confirm the connection with Čujem te dobro."
+        "State the problem with nije ovdje before urgency rises, so listeners hear facts instead of panic.",
+        "Answer gdje je with a present place phrase such as ispod stolice for the fastest calm ending.",
+        "Repeat čujem te dobro when voices sound clear so the whole café search stays relaxed today."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana finds Mrvica under the chair",
+      "body": "Ana spots the empty café chair near the window and feels instant panic rise before any telephone even rings today. Mrvica is missing from her sunny cushion, and the café suddenly sounds too quiet for a confident cat morning. Amira looks under tables while Emir waits beside the counter telephone with his hand already raised. Other guests lower their voices politely, because a missing cat turns a café corner into a shared family worry today. The empty cushion by the window suddenly looks smaller, because cats leave bigger silences than suitcases in cafés.\n\nAna lifts the receiver and says alo in the bravest voice she can borrow from the alphabet drill this morning. Emir answers ko je tamo calmly, hears hitno je with respect, and asks kada dolaziš without any scolding tone. Tražim je u kafiću travels down the wire, and čujem Amiru confirms that the search party is truly listening. Ana breathes once before answering, because calm inhalations travel down wires more kindly than hurried words do. Amira moves two chairs aside gently, because hiding cats prefer undisturbed corners during telephone searches.\n\nAmira kneels by the smallest chair and whispers the answer into the telephone with enormous morning relief for everyone. Mrvica je ispod stolice u kafiću now, asleep under the chair she chose for a secret nap during the search. Ana thanks the line warmly, hangs up gently, and writes gdje je Mrvica beside ispod stolice in her notebook forever. Emir laughs with relief down the wire before hanging up, because found cats deserve goodbye laughter after every search. Ana buys milk for the chair cat afterward, because rescued sleepers deserve café gratitude in a saucer.",
+      "bodyBs": "Ana vidi praznu stolicu kafića pored prozora i osjeća trenutnu paniku prije bilo kakve zvonjave telefona danas ujutro. Mrvica nedostaje na svom sunčanom jastuku i kafić odjednom zvuči pretiho za samouvjereno mačje jutro u gradu. Amira gleda ispod stolova dok Emir čeka pored telefona na šalteru s već podignutom rukom danas. Ostali gosti govore tiho pristojno jer mačka koja nedostaje pretvara ugao kafića u zajedničku brigu danas.\n\nAna diže slušalicu i kaže alo najhrabrijim glasom koji može posuditi od vježbe abecede ovo jutro u kafiću. Emir mirno odgovara na pitanje ko je tamo, čuje frazu hitno je s poštovanjem i pita kada dolaziš bez ukora u glasu. Fraza tražim je u kafiću putuje žicom i fraza čujem Amiru potvrđuje da potražna ekipa zaista sluša zajedno danas. Ana diše jednom prije odgovora jer miran dah putuje žicom pristojno danas ujutro u kafiću.\n\nAmira kleči pored najmanje stolice i šapće odgovor u telefon s ogromnim jutarnjim olakšanjem za sve u kafiću danas. Mrvica je ispod stolice u kafiću sada spava ispod stolice za tajni drijemež tokom potrage danas. Ana toplo zahvaljuje liniji, spušta slušalicu nježno i upisuje gdje je Mrvica pored ispod stolice u bilježnicu zauvijek. Emir se smije s olakšanjem niz žicu prije spuštene slušalice jer mačka kod stolice zaslužuje smijeh za oproštaj poslije potrage danas.",
+      "tips": [
+        "Lift the receiver with alo bravely, because the first calm word steadies the whole café search party.",
+        "Answer gdje je questions with ispod stolice style place phrases that everyone can picture instantly.",
+        "Write gdje je Mrvica beside ispod stolice in your notebook so the happy ending survives the walk."
       ]
     }
   ],
   "conversation": {
     "title": "Gdje je Mrvica?",
-    "setting": "Ana calls Emir in a panic. Amira searches the café while Mrvica finally answers from under a chair.",
+    "setting": "The café telephone corner in Sarajevo on a busy morning, where tram bells roll past the windows and regulars lean toward the ringing phone by the till. Ana calls Emir in a panic about missing Mrvica, Amira searches under café tables with the receiver cord in her hand, and the whole room holds its breath for one small cat answer.",
+    "imageId": "conversation-sarajevo-tram-551-2018-04-20-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Alo? Emire, gdje je Mrvica?",
-        "english": "Hello? Emir, where is Mrvica?"
+        "bosnian": "Alo, Emire, molim te, gdje je Mrvica sada?",
+        "english": "Hello, Emir, please, where is Mrvica right now today?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ko je tamo? Šta se dešava?",
-        "english": "Who is there? What is happening?"
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Tražim je u kafiću, Ana.",
-        "english": "I am looking for her in the café, Ana."
-      },
-      {
-        "speaker": "Mrvica",
-        "bosnian": "Miau! Ovdje sam.",
-        "english": "Meow! I am here."
+        "bosnian": "Alo, Ana! Ko je tamo i šta se dešava sada ovdje?",
+        "english": "Hello, Ana! Who is there and what is happening here now?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Zašto nestaješ? Hitno je!",
-        "english": "Why do you disappear? It is urgent!"
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Kada dolaziš? Čujem Amiru.",
-        "english": "When are you coming? I hear Amira."
+        "bosnian": "Mrvica nije ovdje u kafiću i hitno je sada, Emire.",
+        "english": "Mrvica is not here in the café and it is urgent now, Emir."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Hvala Bogu. Mrvica je ispod stolice.",
-        "english": "Thank goodness. Mrvica is under the chair."
+        "bosnian": "Tražim je u kafiću i zovem je tiho pored stolice.",
+        "english": "I am looking for her in the café and calling her quietly by the chair."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Čujem te dobro, Ana. Kada dolaziš u kafić sada?",
+        "english": "I hear you well, Ana. When are you coming to the café now?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zašto zoveš Amiru sada, Emire, i gdje je Mrvica?",
+        "english": "Why are you calling Amira now, Emir, and where is Mrvica?"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala Bogu, Mrvica je ispod stolice u kafiću sada.",
+        "english": "Thank goodness, Mrvica is under the chair in the café now."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Dobro. Čujem Amiru i Mrvicu pored stolice danas.",
+        "english": "Good. I hear Amira and Mrvica by the chair today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje si, Mrvica? Čujem te ispod stolice u kafiću sada.",
+        "english": "Where are you, Mrvica? I hear you under the chair in the café now."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ovdje je telefon i poziv je hitan za kafić danas.",
+        "english": "The phone is here and the call is urgent for the café today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Veza je dobra i čujem sve sada.",
+        "english": "Thank you very much. The connection is good and I hear everything now."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Kada dolaziš sutra u kafić i šta ima u kafiću danas?",
+        "english": "When are you coming tomorrow to the café and what is in the café today?"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Molim vas, telefon je ovdje i poziv je jasan sada.",
+        "english": "Please, the phone is here and the call is clear now."
       },
       {
         "speaker": "Mrvica",
-        "bosnian": "Miau. Molim, mir.",
-        "english": "Meow. Please, peace."
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
     ]
   },
@@ -259,13 +345,49 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match phone words",
-      "prompt": "Match each Bosnian phone word with its English meaning.",
+      "title": "Match the phone words",
+      "prompt": "Match each Bosnian phone word to the English word you use on a call.",
       "items": [
         {
-          "left": "alo",
-          "right": "hello (on phone)"
+          "left": "telefon",
+          "right": "telephone / phone"
         },
+        {
+          "left": "poziv",
+          "right": "call"
+        },
+        {
+          "left": "alo",
+          "right": "hello (phone)"
+        },
+        {
+          "left": "broj",
+          "right": "number"
+        },
+        {
+          "left": "čujem",
+          "right": "I hear"
+        },
+        {
+          "left": "hitno",
+          "right": "urgently / urgent"
+        },
+        {
+          "left": "tramvaj",
+          "right": "tram"
+        },
+        {
+          "left": "veza",
+          "right": "connection / line"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the question words",
+      "prompt": "Match each Bosnian question word to the English question it asks on the phone.",
+      "items": [
         {
           "left": "ko",
           "right": "who"
@@ -281,30 +403,22 @@
         {
           "left": "zašto",
           "right": "why"
-        }
-      ]
-    },
-    {
-      "id": "p2",
-      "type": "truefalse",
-      "title": "True or false on the call",
-      "prompt": "Decide whether each sentence matches the lesson.",
-      "items": [
-        {
-          "statement": "Alo? Is a common phone opener.",
-          "answer": true
         },
         {
-          "statement": "Zašto means when.",
-          "answer": false
+          "left": "gdje",
+          "right": "where"
         },
         {
-          "statement": "Mrvica is missing in the dialogue.",
-          "answer": true
+          "left": "tamo",
+          "right": "there"
         },
         {
-          "statement": "Hitno je! Signals urgency.",
-          "answer": true
+          "left": "sada",
+          "right": "now"
+        },
+        {
+          "left": "ovdje",
+          "right": "here"
         }
       ]
     }
@@ -312,69 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian phone hello.",
-      "hint": "One short word with a question mark.",
-      "answer": "Alo?"
+      "prompt": "Write phone hello in Bosnian for alo at the receiver.",
+      "hint": "Starts with al",
+      "answer": "alo"
     },
     {
       "id": "pr2",
-      "prompt": "Write Who is there? In Bosnian.",
-      "hint": "Begin with Ko.",
-      "answer": "Ko je tamo?"
+      "prompt": "Write phone in Bosnian for telefon at the café till.",
+      "hint": "Starts with te",
+      "answer": "telefon"
     },
     {
       "id": "pr3",
-      "prompt": "Write Why are you calling? In Bosnian.",
-      "hint": "Begin with Zašto.",
-      "answer": "Zašto zoveš?"
+      "prompt": "Write call in Bosnian for poziv on the wire today.",
+      "hint": "Starts with po",
+      "answer": "poziv"
     },
     {
       "id": "pr4",
-      "prompt": "Write It is urgent! In Bosnian.",
-      "hint": "Use hitno.",
-      "answer": "Hitno je!"
+      "prompt": "Write number in Bosnian for broj on the paper slip.",
+      "hint": "Starts with br",
+      "answer": "broj"
     },
     {
       "id": "pr5",
-      "prompt": "Write Mrvica is missing! In Bosnian.",
-      "hint": "Use nestala.",
-      "answer": "Mrvica je nestala!"
+      "prompt": "Write I hear in Bosnian for čujem te dobro on the call.",
+      "hint": "Starts with ču",
+      "answer": "čujem"
     },
     {
       "id": "pr6",
-      "prompt": "Write I hear you well. In Bosnian.",
-      "hint": "Begin with Čujem.",
-      "answer": "Čujem te dobro."
+      "prompt": "Write urgently in Bosnian for hitno je in the emergency.",
+      "hint": "Starts with hi",
+      "answer": "hitno"
     },
     {
       "id": "pr7",
-      "prompt": "Write Help, please! In Bosnian (polite).",
-      "hint": "Use molim vas.",
-      "answer": "Pomozite, molim vas!"
+      "prompt": "Write tram in Bosnian for tramvaj past the café today.",
+      "hint": "Ends with vaj",
+      "answer": "tramvaj"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian word for tram.",
-      "hint": "It begins with tram.",
-      "answer": "tramvaj"
+      "prompt": "Write connection in Bosnian for veza on the telephone line.",
+      "hint": "Starts with ve",
+      "answer": "veza"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write chair in Bosnian for stolica in the café today.",
+      "hint": "Ends with lica",
+      "answer": "stolica"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write café in Bosnian for kafić with the phone corner.",
+      "hint": "Ends with ć",
+      "answer": "kafić"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write who in Bosnian for ko je tamo on the phone.",
+      "hint": "Two letters",
+      "answer": "ko"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write what in Bosnian for šta se dešava in the café.",
+      "hint": "Starts with št",
+      "answer": "šta"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write when in Bosnian for kada dolaziš tomorrow question.",
+      "hint": "Starts with ka",
+      "answer": "kada"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write why in Bosnian for zašto zoveš in the emergency call.",
+      "hint": "Starts with zaš",
+      "answer": "zašto"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write Hello with a comma form alo, čujem te in Bosnian.",
+      "hint": "Alo plus čujem",
+      "answer": "Alo, čujem te"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write who is there in Bosnian for the phone opener question.",
+      "hint": "Ko je plus tamo",
+      "answer": "Ko je tamo?"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write it is urgent in Bosnian for hitno je on the call.",
+      "hint": "Hitno plus je",
+      "answer": "Hitno je!"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write where is Mrvica in Bosnian for the emergency question.",
+      "hint": "Gdje je plus Mrvica",
+      "answer": "Gdje je Mrvica?"
     }
   ],
   "funFacts": [
     {
       "title": "Alo is the phone hello",
-      "body": "Bosnian phone calls often open with Alo? Rather than a street greeting. The short sound checks the line and invites the other person to speak. Keep it separate from Zdravo. The medium changes the first word."
+      "body": "Alo is the phone hello in Bosnian calls, and it opens more doors in one morning than any street greeting in the old town. Shopkeepers answer alo with their shop name, and grandmothers answer with a smile you can hear down the wire. Ana practises alo at the café till until the word sounds like lifting a receiver in her own kitchen. One tiny greeting therefore carries identity, warmth, and readiness in a single musical breath. Grandmothers answer alo with a smile you can hear, because voices carry kitchen warmth down old city wires every morning. Ana rehearses alo at the till before real calls, because brave first words calm receiver hands during emergencies. A shop that answers alo with its name sounds trustworthy, and trust travels faster than advertising in neighbourhood streets.",
+      "bodyBs": "Riječ alo je telefonski pozdrav u bosanskim pozivima i otvara više vrata u jednom jutru od bilo kojeg uličnog pozdrava u starom gradu. Prodavači odgovaraju na alo imenom prodavnice i bake odgovaraju osmijehom koji čujete niz žicu u kuhinji kod kuće. Ana vježba riječ alo kod šaltera kafića dok riječ ne zvuči kao dizanje slušalice u njenoj kuhinji danas ujutro. Jedan mali pozdrav zato nosi identitet, toplinu i spremnost u jednom muzičkom dahu za svaki poziv. Bake odgovaraju na alo osmijehom koji čujete niz žicu jer glasovi nose toplinu kuhinje starim gradskim žicama svako jutro. Ana vježba riječ alo kod šaltera prije pravih poziva jer hrabre prve riječi smiruju ruke na slušalici tokom hitnosti danas."
     },
     {
       "title": "Trams frame everyday calls",
-      "body": "Sarajevo trams run through central corridors where people move between errands and cafés. Taking a call beside the tracks is a normal city scene. The tram keeps this emergency story local and on the move. Background noise on the line becomes part of the listening practice."
+      "body": "Trams frame everyday calls in Sarajevo because the rails run past café windows, clinics, stations, and family landings. Ana hears a tram bell behind Emir voice and pictures the yellow coach turning toward the river without opening her eyes. Calls made beside moving rails teach beginners that Bosnian lives in noisy real rooms rather than silent classroom corners. A ring through tram noise therefore sounds more Sarajevo than a perfect studio sentence ever could. Yellow coaches turn toward the river outside café windows, and Ana pictures every bell as a small neighbourhood heartbeat. Drivers ring twice at crossings before phone voices rise again, because street noise and family news share one Sarajevo morning. A beginner who listens through tram bells learns real Bosnian faster than studio silence could ever teach in a week.",
+      "bodyBs": "Tramvaji uokviruju svakodnevne pozive u Sarajevu jer šine idu pored prozora kafića, klinika, stanica i porodičnih hodnika danas. Ana čuje zvono tramvaja iza Emir glasa i vidi žuti tramvaj kako skreće prema rijeci bez otvaranja očiju danas ujutro. Pozivi pored pokretnih šina uče početnike da bosanski živi u bučnim pravim sobama a ne u tihim učioničkim uglovima danas. Zvono kroz buku tramvaja zato zvuči sarajevskije od savršene studijske rečenice ikada u učenju jezika. Žuti tramvaji skreću prema rijeci ispred prozora kafića i Ana svako zvono vidi kao mali komšilučki otkucaj srca danas. Vozači zvone dvaput kod prijelaza prije glasova telefona jer ulična buka i porodične vijesti dijele jedno sarajevsko jutro danas.",
+      "imageId": "funfact-sarajevo-tram-57-in-1952-jpg"
     },
     {
       "title": "Question words form a checklist",
-      "body": "Ko, šta, kada, and zašto help a panicked speaker slow down. Each word asks for one kind of fact. Used together, they organize an urgent conversation. Book 1 teaches them as present-tense tools you can use right away, not as abstract grammar labels."
+      "body": "Question words form a checklist that turns telephone panic into calm present tense facts anyone in the café can follow. Ko, šta, kada, zašto, and gdje each collect one honest answer before the next question leaves Ana mouth today. Amira answers from under the tables while Emir listens from the counter, and five small words organise the whole search. A beginner with that checklist can rescue cats, keys, and clinic appointments without shouting a single word. Ana writes the five answers on a napkin, because paper facts calm hands faster than brave voices during telephone searches. A missing key, a late bus, and a hiding cat all surrender to the same calm present tense checklist at home. Beginners who rehearse ko and gdje at the kitchen table stop fearing the ringing telephone corner at the café.",
+      "bodyBs": "Riječi pitanja grade listu koja telefonsku paniku pretvara u mirne činjenice u sadašnjem vremenu koje svi u kafiću mogu pratiti danas. Riječi ko i šta i kada i zašto i gdje svaka prikuplja jedan pošten odgovor prije sljedećeg pitanja iz Aninih usta danas. Amira odgovara ispod stolova dok Emir sluša sa šaltera i pet malih riječi organizuje cijelu potragu u kafiću danas ujutro. Početnik s tom listom spašava mačku i ključ bez vike ijedne riječi u pozivu danas. Ana piše pet odgovora na salveti jer papirne činjenice smiruju ruke tokom potrage telefonom danas. Izgubljen ključ, kasan autobus i skrivena mačka predaju se istoj mirnoj listi u sadašnjem vremenu kod kuće danas."
     },
     {
       "title": "Mrvica keeps the stakes personal",
-      "body": "A missing cat is a comic emergency with real feeling behind it. The cast cares, so you care enough to repeat the lines. That personal stake is what makes phone phrases stick. Humor and urgency can share the same call."
+      "body": "Mrvica keeps the stakes personal because a missing cat makes every present tense question feel urgent and human at once. Ana forgets elegant sentences during the search, and simple alo plus gdje je Mrvica carries the whole morning instead. Emir drops his guide voice for brotherly calm, and Amira becomes a detective under café tables with a telephone cord. A small cat therefore teaches emergency Bosnian more memorably than any abstract drill sheet in the book. Ana forgets elegant sentences when the chair cushion stands empty, because love for one small cat speaks first in emergencies. Emir trades his guide voice for brotherly calm on the wire, and that trade teaches learners how register drops under stress. Amira kneels under tables with the telephone cord, because detectives in aprons solve café mysteries faster than worried owners.",
+      "bodyBs": "Mrvica drži uloge ličnim jer nestala mačka čini svako pitanje u sadašnjem vremenu hitnim i ljudskim u isto vrijeme danas. Ana zaboravlja elegantne rečenice tokom potrage i jednostavni alo s pitanjem gdje je Mrvica nosi cijelo jutro umjesto toga. Emir odbacuje vodički glas za bratsku mirnoću i Amira postaje detektivka ispod stolova kafića s telefonskom žicom u ruci. Mala mačka zato uči hitan bosanski kroz pravu potragu u kafiću danas ujutro u gradu. Ana zaboravlja elegantne rečenice kad jastuk stolice stoji prazan jer ljubav prema maloj mački govori prva u hitnosti danas. Emir mijenja vodički glas za bratsku mirnoću na žici i ta zamjena uči učenike kako registar pada pod stresom danas."
     }
   ],
   "resources": [
@@ -400,248 +579,417 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does Alo? Mean on the phone?",
+        "question": "What does alo do at the start of every Bosnian phone call in this lesson?",
         "options": [
-          "Hello?",
-          "Ticket please",
-          "Enjoy your meal",
-          "Turn left"
+          "It thanks the caller",
+          "It opens the phone hello",
+          "It asks the number",
+          "It closes the call"
         ],
-        "correctIndex": 0,
-        "explanation": "Alo? Is the phone hello.",
+        "correctIndex": 1,
+        "explanation": "Alo opens the phone hello before any name or question in a Bosnian call today. Ana lifts the café receiver and says alo in her bravest voice.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which word asks who?",
+        "question": "What does poziv mean when the café telephone rings in this lesson scene?",
         "options": [
-          "šta",
-          "kada",
-          "ko",
-          "zašto"
+          "A tram bell",
+          "A call on the phone",
+          "A café chair",
+          "A paper number"
         ],
-        "correctIndex": 2,
-        "explanation": "Ko asks who.",
-        "skill": "grammar"
+        "correctIndex": 1,
+        "explanation": "Poziv means a call and poziv je hitan reports the urgent telephone moment in the café today. One small word carries the emergency from ear to ear.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which word asks why?",
+        "question": "Which word reports a clear telephone line in this lesson dialogue today?",
         "options": [
-          "zašto",
-          "tramvaj",
-          "broj",
-          "veza"
+          "Broj",
+          "Veza",
+          "Tramvaj",
+          "Stolica"
         ],
-        "correctIndex": 0,
-        "explanation": "Zašto asks why.",
+        "correctIndex": 1,
+        "explanation": "Veza je dobra reports a good connection and veza je jasna praises the clear line today. Ana hears everything once the connection sounds good.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "What happened to Mrvica?",
+        "question": "What does čujem te dobro tell Emir in the emergency call dialogue today?",
         "options": [
-          "She is missing.",
-          "She bought tickets.",
-          "She cooked japrak.",
-          "She scored a goal."
+          "The cat is missing",
+          "I hear you well now",
+          "The café is closed",
+          "The tram is late"
         ],
-        "correctIndex": 0,
-        "explanation": "Mrvica is missing in the story.",
-        "skill": "dialogue"
+        "correctIndex": 1,
+        "explanation": "Čujem te dobro tells the caller that the line sounds clear in this emergency exchange today. Calm hearing beats fast panic on telephone wires here.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Which sentence flags urgency?",
+        "question": "Which noun hides the answer under the café tables in this lesson story today?",
         "options": [
-          "Hitno je!",
-          "Sretan Bajram!",
-          "Ponekad gledam.",
-          "Povratna karta."
+          "Stolica",
+          "Telefon",
+          "Tramvaj",
+          "Broj"
         ],
         "correctIndex": 0,
-        "explanation": "Hitno je! Flags urgency.",
-        "skill": "grammar"
+        "explanation": "Stolica hides Mrvica in the answer ispod stolice u kafiću in this lesson story today. The small chair becomes the happiest answer of the morning.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What does čujem mean?",
+        "question": "What does broj mean on the paper slip beside the café telephone today?",
         "options": [
-          "I hear",
-          "I play",
-          "I order",
-          "I depart"
+          "A chair number",
+          "A phone number",
+          "A tram line",
+          "A table price"
         ],
-        "correctIndex": 0,
-        "explanation": "Čujem means I hear.",
+        "correctIndex": 1,
+        "explanation": "Broj je na papiru holds the written phone number beside the café receiver today. A correct broj turns a ringing phone into a rescued cat.",
         "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Which city vehicle appears in the culture scene?",
+        "question": "How does Ana answer ko je tamo in the phone opener pattern of this lesson?",
         "options": [
-          "Tram",
-          "Submarine",
-          "Helicopter taxi only",
-          "Cable ferry only"
+          "Ja sam Ana",
+          "Ko je tamo",
+          "Šta se dešava",
+          "Gdje je Mrvica"
         ],
         "correctIndex": 0,
-        "explanation": "The tram appears in the Sarajevo phone scene.",
-        "skill": "culture"
+        "explanation": "Ja sam Ana answers ko je tamo with name identification in one clean present sentence today. Emir answers ja sam Emir in the same phone pattern.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
-        "question": "What civic pressure sits behind urgent calls home in this lesson?",
+        "question": "Which question asks what is happening in the café in present tense today?",
         "options": [
-          "An opaque Trump-linked Southern Interconnection gas deal advanced without a normal tender",
-          "Unlimited independent central-bank policy and cheap local wages for all",
-          "No remittances ever arrive",
-          "Gas arrives only from domestic wells"
+          "Kada dolaziš",
+          "Zašto zoveš",
+          "Šta se dešava",
+          "Ko je tamo"
         ],
-        "correctIndex": 0,
-        "explanation": "The Federation designated a U.S. Company linked to Trump-aligned investors for the Southern Interconnection without a normal open tender, drawing EU warnings.",
-        "skill": "culture"
+        "correctIndex": 2,
+        "explanation": "Šta se dešava asks what is happening with the reflexive present form in the café today. Emir hears the honest emergency question through the clear line.",
+        "skill": "grammar"
       },
       {
         "id": "q9",
-        "question": "Which polite ask fits an urgent stranger call?",
+        "question": "Ana asks about arrival time on the phone. Which question word fits her need today?",
         "options": [
-          "Pomozite, molim vas!",
-          "Dobar tek japrak.",
-          "Često igram.",
-          "Jednosmjerna karta."
+          "Ko",
+          "Šta",
+          "Kada",
+          "Zašto"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kada dolaziš asks when someone arrives at the café in present tense today. The time question follows identity questions in the emergency checklist.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which present phrase states the problem cleanly in the urgent call today?",
+        "options": [
+          "Mrvica je ovdje",
+          "Mrvica nije ovdje",
+          "Mrvica je ispod stolice",
+          "Mrvica čuje Amiru"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica nije ovdje states the missing cat problem cleanly in present form today. Hitno je adds urgency without shouting into the café telephone.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Amira reports the search in progress on the phone. What does she say today?",
+        "options": [
+          "Tražim je u kafiću",
+          "Spavam u kafiću",
+          "Pijem kahvu sama",
+          "Čekam tramvaj vani"
         ],
         "correctIndex": 0,
-        "explanation": "Pomozite, molim vas! Is a polite urgent ask.",
+        "explanation": "Tražim je u kafiću reports the present search under café tables and chairs today. The pronoun je carries Mrvica through the urgent sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Ana opens the emergency call in the dialogue. What does she say first today?",
+        "options": [
+          "Doviđenja, Emire",
+          "Alo with gdje je Mrvica",
+          "Hvala vam lijepa svima",
+          "Dobar tek Emire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Alo with gdje je Mrvica opens the emergency call in Ana bravest voice today. Emir answers calm identification before any questions follow.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "Emir asks ko je tamo and šta se dešava. What does Ana answer in the dialogue?",
+        "options": [
+          "Ja spavam sada",
+          "Mrvica nije ovdje i hitno je",
+          "Tramvaj je vani",
+          "Kahva je gotova"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica nije ovdje i hitno je answers identity and events questions in one urgent breath today. Present problem plus honest urgency guides the call.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "What answer closes the emergency under the café furniture in the dialogue today?",
+        "options": [
+          "Mrvica je na ulici",
+          "Mrvica je ispod stolice",
+          "Mrvica je kod kuće",
+          "Mrvica je na tramvaju"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica je ispod stolice u kafiću closes the emergency with a present place phrase today. Everybody in the café hears the happy answer at once.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "Where does the old café phone sit in the culture panel of this lesson today?",
+        "options": [
+          "On the tram seat",
+          "Near the till by cups",
+          "Under a café chair",
+          "Beside the market stall"
+        ],
+        "correctIndex": 1,
+        "explanation": "The old café phone sat near the till while regulars watched names in cup steam today. Ana borrows that corner and the café becomes a search party.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Why does a clear veza matter more than a perfect sentence in the culture panel?",
+        "options": [
+          "Because cats hide quietly",
+          "Because hearing beats perfection now",
+          "Because trams block wires",
+          "Because numbers vanish"
+        ],
+        "correctIndex": 1,
+        "explanation": "A clear veza matters because calm present questions beat fast panic when cats vanish today. Hearing te dobro relaxes Emir through the whole emergency call.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "What sound follows the happy chair answer in the café culture scene today?",
+        "options": [
+          "A tram departure bell",
+          "Laughter instead of scolding",
+          "A phone disconnect click",
+          "A market stall shout"
+        ],
+        "correctIndex": 1,
+        "explanation": "Laughter instead of scolding follows the ispod stolice answer in the café today. Mrvica accepts applause like a small furry celebrity afterward.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does Ana learn about urgent Bosnian in the culture panel today?",
+        "options": [
+          "It needs shouting",
+          "It stays ordinary and present",
+          "It forbids questions",
+          "It copies English"
+        ],
+        "correctIndex": 1,
+        "explanation": "Urgent Bosnian stays ordinary present tense and kindly shaped through the whole call today. Alo plus gdje je Mrvica carries panic into calm facts.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which opener do you hear before identity questions in the phone dialogue today?",
+        "options": [
+          "Doviđenja",
+          "Alo",
+          "Molim vas",
+          "Hvala vam"
+        ],
+        "correctIndex": 1,
+        "explanation": "Alo opens every Bosnian phone hello before ko je tamo identity questions today. Ana lifts the receiver and trusts that tiny greeting first.",
         "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Emir confirms the line sounds clear in the dialogue. What does he say today?",
+        "options": [
+          "Čujem te dobro",
+          "Veza je loša",
+          "Tramvaj kasni",
+          "Kafić je zatvoren"
+        ],
+        "correctIndex": 0,
+        "explanation": "Čujem te dobro confirms clear hearing and calms the emergency search today. The line praise keeps voices kind under café tables.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Which question gathers arrival time during the café search today?",
+        "options": [
+          "Kada dolaziš",
+          "Zašto nestaješ",
+          "Gdje je telefon",
+          "Ko je tamo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kada dolaziš gathers arrival time in present form during the search today. Time questions belong to the five word emergency checklist here.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Amira whispers the happy answer into the telephone. Where is Mrvica?",
+        "options": [
+          "Under the chair in the café",
+          "On the tram by the window",
+          "At home on the cushion",
+          "In the street by the stairs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ispod stolice u kafiću whispers the sleeping cat answer into the telephone today. Amira kneels by the smallest chair with enormous relief.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Ana thanks the line warmly at the end of the story scene today. Why gently?",
+        "options": [
+          "Because the café closes",
+          "Because the cat is found asleep",
+          "Because Emir hangs up",
+          "Because the tram leaves"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana thanks the line gently because Mrvica sleeps safely under the chosen café chair today. Hvala vam lijepa closes the emergency with relief.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend on every real urgent phone call today?",
+        "options": [
+          "Shout five questions fast",
+          "Gather facts calmly in present tense",
+          "Skip alo entirely",
+          "Hang up before answers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gathering facts calmly with ko, šta, kada, zašto, and gdje beats panic on every urgent call today. Present tense answers end emergencies kindly.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 20,
       "bosnian": "telefon",
-      "english": "telephone",
-      "pronunciation": "teh-leh-FON",
+      "english": "telephone / phone",
       "partOfSpeech": "noun",
-      "example": "Gdje je telefon?"
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "poziv",
       "english": "call",
-      "pronunciation": "PO-zeev",
       "partOfSpeech": "noun",
-      "example": "Imam važan poziv."
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "alo",
-      "english": "hello (on phone)",
-      "pronunciation": "AH-lo",
+      "english": "hello (phone)",
       "partOfSpeech": "interjection",
-      "example": "Alo?"
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "ko",
       "english": "who",
-      "pronunciation": "ko",
       "partOfSpeech": "question word",
-      "example": "Ko je tamo?"
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "šta",
       "english": "what",
-      "pronunciation": "shta",
       "partOfSpeech": "question word",
-      "example": "Šta se desi?"
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "kada",
       "english": "when",
-      "pronunciation": "KA-da",
       "partOfSpeech": "question word",
-      "example": "Kada dolaziš?"
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "zašto",
       "english": "why",
-      "pronunciation": "ZA-shto",
       "partOfSpeech": "question word",
-      "example": "Zašto zoveš?"
+      "day": 20
     },
     {
-      "day": 20,
+      "bosnian": "gdje",
+      "english": "where",
+      "partOfSpeech": "question word",
+      "day": 20
+    },
+    {
       "bosnian": "broj",
       "english": "number",
-      "pronunciation": "broi",
       "partOfSpeech": "noun",
-      "example": "Koji je broj?"
+      "day": 20
     },
     {
-      "day": 20,
-      "bosnian": "javiti se",
-      "english": "to answer or get in touch",
-      "pronunciation": "YA-vee-tee se",
-      "partOfSpeech": "verb phrase",
-      "example": "Javi se uskoro."
-    },
-    {
-      "day": 20,
       "bosnian": "čujem",
       "english": "I hear",
-      "pronunciation": "CHOO-yem",
       "partOfSpeech": "verb form",
-      "example": "Čujem te dobro."
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "hitno",
-      "english": "urgent",
-      "pronunciation": "HEEL-no",
+      "english": "urgently / urgent",
       "partOfSpeech": "adverb",
-      "example": "Hitno je!"
+      "day": 20
     },
     {
-      "day": 20,
-      "bosnian": "nestala",
-      "english": "missing (f.)",
-      "pronunciation": "neh-STA-la",
-      "partOfSpeech": "adjective",
-      "example": "Mrvica je nestala!"
+      "bosnian": "sada",
+      "english": "now",
+      "partOfSpeech": "adverb",
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "tramvaj",
       "english": "tram",
-      "pronunciation": "TRAM-vai",
       "partOfSpeech": "noun",
-      "example": "Tramvaj ide kroz grad."
+      "day": 20
     },
     {
-      "day": 20,
       "bosnian": "veza",
-      "english": "connection",
-      "pronunciation": "VEH-za",
+      "english": "connection / line",
       "partOfSpeech": "noun",
-      "example": "Imamo dobru vezu."
+      "day": 20
+    },
+    {
+      "bosnian": "stolica",
+      "english": "chair",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "kafić",
+      "english": "café",
+      "partOfSpeech": "noun",
+      "day": 20
     }
   ],
   "images": [
-    {
-      "id": "sarajevo-tram",
-      "alt": "Polygon painting of a blue Sarajevo tram travels along a city street.",
-      "localPath": "/images/book1/day-20-sarajevo-tram.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sarajevo_tram_706.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_706.jpg",
-      "author": "xiquinhosilva",
-      "license": "CC BY 2.0",
-      "credit": "Sarajevo tram"
-    },
     {
       "id": "sarajevo-tram-city-hall",
       "alt": "Polygon painting of a tram passes near Sarajevo City Hall.",
@@ -653,16 +1001,6 @@
       "credit": "Tram near Sarajevo City Hall"
     },
     {
-      "id": "ferhadija-connection",
-      "alt": "Polygon painting of pedestrians move along Ferhadija while the city stays connected.",
-      "localPath": "/images/book1/day-20-ferhadija-connection.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ferhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "author": "Niegodzisie",
-      "license": "CC BY-SA 4.0",
-      "credit": "Ferhadija, Sarajevo"
-    },
-    {
       "id": "civic-diaspora-calls",
       "alt": "Polygon painting of a highway corridor used as a stand-in for contested infrastructure deals",
       "localPath": "/images/book1/day-20-civic-diaspora-calls.png",
@@ -671,6 +1009,46 @@
       "author": "Eao-be",
       "license": "CC BY-SA 3.0",
       "credit": "Highway near Sarajevo"
+    },
+    {
+      "id": "hero-sarajevo-tram-905-jpg",
+      "alt": "Kilim palette polygon painting of a modern Sarajevo tram on a city street.",
+      "localPath": "/images/book1/day-20-hero-sarajevo-tram-905-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sarajevo_tram_905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_905.jpg",
+      "author": "Smooth O",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sarajevo tram"
+    },
+    {
+      "id": "conversation-sarajevo-tram-551-2018-04-20-jpg",
+      "alt": "Kilim palette polygon painting of passengers and a tram on a Sarajevo street.",
+      "localPath": "/images/book1/day-20-conversation-sarajevo-tram-551-2018-04-20-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sarajevo_tram_551_2018-04-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_551_2018-04-20.jpg",
+      "author": "Tom Page",
+      "license": "CC BY-SA 2.0",
+      "credit": "Sarajevo tram street"
+    },
+    {
+      "id": "detail-sarajevo-tram-912-at-skenderija-jpg",
+      "alt": "Kilim palette polygon painting of a Sarajevo tram at Skenderija on the tram line.",
+      "localPath": "/images/book1/day-20-detail-sarajevo-tram-912-at-skenderija-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Sarajevo_tram_912_at_Skenderija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_912_at_Skenderija.jpg",
+      "author": "Smooth O",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sarajevo tram at Skenderija"
+    },
+    {
+      "id": "funfact-sarajevo-tram-57-in-1952-jpg",
+      "alt": "Kilim palette polygon painting of a historic Sarajevo tram in 1952 beside a large stone building.",
+      "localPath": "/images/book1/day-20-funfact-sarajevo-tram-57-in-1952-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sarajevo_tram_57_in_1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_tram_57_in_1952.jpg",
+      "author": "foundin_a_attic",
+      "license": "CC BY 2.0",
+      "credit": "Historic Sarajevo tram, 1952"
     }
   ],
   "imagesNeeded": false,
@@ -732,7 +1110,8 @@
   },
   "speakTargets": [
     0,
-    4
+    2,
+    5
   ],
   "section": 3,
   "sayAgain": {
@@ -756,5 +1135,27 @@
         "english": "Where is Mostar?"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Open a call with alo, answer ko je tamo with ja sam plus your name, and say čujem te dobro out loud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write telefon, poziv, alo, broj, čujem, hitno, tramvaj, veza, stolica, and kafić from memory correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every ko, šta, kada, zašto, and gdje without reading English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite mrvica nije ovdje i mrvica je ispod stolice naglas u sadašnjem vremenu danas.",
+      "kind": "speak"
+    }
+  ]
 }

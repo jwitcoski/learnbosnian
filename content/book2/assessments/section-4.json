@@ -1,0 +1,282 @@
+{
+  "id": "book2-section-4",
+  "book": 2,
+  "kind": "section",
+  "section": 4,
+  "coversDays": [22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "title": "Section 4 test",
+  "titleEn": "Section 4 test · Work and a year later",
+  "intro": "Lessons 22 to 30. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1", "part": "match", "question": "šalter",
+      "options": ["office", "classroom", "counter", "queue"],
+      "correctIndex": 2,
+      "explanation": "Šalter means counter in the workplace lesson vocabulary. Ana radi za šalterom describes her place at work.",
+      "skill": "vocabulary", "remediationDay": 22
+    },
+    {
+      "id": "q2", "part": "match", "question": "učionica",
+      "options": ["classroom", "library", "office", "school"],
+      "correctIndex": 0,
+      "explanation": "Učionica means classroom in the language school lesson. Škola jezika is the whole school that lessons happen in.",
+      "skill": "vocabulary", "remediationDay": 23
+    },
+    {
+      "id": "q3", "part": "match", "question": "formular",
+      "options": ["certificate", "signature", "office", "form"],
+      "correctIndex": 3,
+      "explanation": "Formular means form at the municipality office counter. Ana čita formular pažljivo while she waits in the queue.",
+      "skill": "vocabulary", "remediationDay": 24
+    },
+    {
+      "id": "q4", "part": "match", "question": "uvjerenje",
+      "options": ["prescription", "certificate", "examination", "referral"],
+      "correctIndex": 1,
+      "explanation": "Uvjerenje means certificate in the clinic lesson vocabulary. Ana je dobila uvjerenje od ljekara after her examination.",
+      "skill": "vocabulary", "remediationDay": 25
+    },
+    {
+      "id": "q5", "part": "gap", "question": "Ana je radila za šalterom jučer i donijela je kahvu ____.",
+      "options": ["goste", "gosta", "gostu", "gostom"],
+      "correctIndex": 2,
+      "explanation": "Donijela je kahvu gostu uses the dative form for the guest. Gosta would name the guest as a direct object instead.",
+      "skill": "grammar", "remediationDay": 22
+    },
+    {
+      "id": "q6", "part": "gap", "question": "Možete li ____ rečenicu, molim vas, polako danas ovdje?",
+      "options": ["ponavlja", "ponoviti", "ponovio", "ponovite"],
+      "correctIndex": 1,
+      "explanation": "Možete li ponoviti uses the infinitive for repeating the sentence. The lesson uses that exact polite request in class.",
+      "skill": "grammar", "remediationDay": 23
+    },
+    {
+      "id": "q7", "part": "gap", "question": "Ana je dala dokument ____ u općini danas ovdje.",
+      "options": ["službeniku", "službenika", "službenikom", "službenik"],
+      "correctIndex": 0,
+      "explanation": "Dala dokument službeniku uses the dative form for the recipient. Službenika would name him as the direct object instead.",
+      "skill": "grammar", "remediationDay": 24
+    },
+    {
+      "id": "q8", "part": "gap", "question": "Imala sam temperaturu ____ ujutro kod kuće cijeli dan.",
+      "options": ["danas", "sutra", "sljedeće sedmice", "jučer"],
+      "correctIndex": 3,
+      "explanation": "Imala sam temperaturu jučer pairs the past form with yesterday. Imam temperaturu danas uses the present form for today.",
+      "skill": "grammar", "remediationDay": 25
+    },
+    {
+      "id": "q9", "part": "talk", "question": "Amira: Možeš li donijeti kahvu gostu, molim te pažljivo danas ovdje? Ana: _____",
+      "options": ["Radila sam za šalterom jučer i pomagala sam Amiri ovdje.", "Donijela sam kahvu gostu i kolač na tanjiru poslije toga.", "Gost je platio račun na šalteru i rekao hvala lijepa danas.", "Sutra ću raditi za šalterom i donositi kahvu gostima opet."],
+      "correctIndex": 1,
+      "explanation": "Ana reports that she brought the kahva to the guest. Her answer follows Amira asking her to do that task.",
+      "skill": "dialogue", "remediationDay": 22
+    },
+    {
+      "id": "q10", "part": "talk", "question": "Ana: Možete li ponoviti pitanje, molim vas, polako danas ovdje? Profesor: _____",
+      "options": ["Ana čita knjige i piše u svesku svako jutro ovdje.", "Vaš nivo je dobar za našu grupu početnika ovdje danas.", "Dobrodošli sutra ujutro u učionicu, Ana, u devet sati ovdje.", "Naravno, ponavljam pitanje polako za vas danas ovdje rado."],
+      "correctIndex": 3,
+      "explanation": "The professor happily repeats the question slowly for Ana. Naravno shows polite agreement before he repeats it again.",
+      "skill": "dialogue", "remediationDay": 23
+    },
+    {
+      "id": "q11", "part": "talk", "question": "Službenik: Dobar dan, Ana, koji dokument trebate danas ovdje kod šaltera? Ana: _____",
+      "options": ["Trebam potvrdu za školu i donijela sam dokument danas ovdje.", "Potvrda je spremna za vas sutra ujutro ovdje u kancelariji.", "Sutra ću doći u općinu ponovo i uzeti potvrdu ovdje.", "Ana čeka u redu i čita formular pažljivo danas ovdje."],
+      "correctIndex": 0,
+      "explanation": "Ana names the certificate she needs for school. She also says she brought a document with her today.",
+      "skill": "dialogue", "remediationDay": 24
+    },
+    {
+      "id": "q12", "part": "talk", "question": "Emir: Da li si kupila lijek u apoteci poslije klinike danas popodne? Ana: _____",
+      "options": ["Ljekar je pregledao mene danas i napisao je uvjerenje za školu.", "Imala sam temperaturu jučer ujutro i glava me boljela cijeli dan.", "Kupila sam lijek u apoteci i platila sam recept na šalteru danas.", "Stavila sam recept u torbu s uvjerenjem i ponijela sam ga kući."],
+      "correctIndex": 2,
+      "explanation": "Ana confirms the medicine purchase and paying the prescription. Her answer matches Emir asking about the pharmacy visit.",
+      "skill": "dialogue", "remediationDay": 25
+    },
+    {
+      "id": "q13", "part": "match", "question": "kaucija",
+      "options": ["rent", "contract", "deposit", "key"],
+      "correctIndex": 2,
+      "explanation": "Kaucija means deposit for the flat in the lesson vocabulary. Ana je platila kauciju za stan at the landlord.",
+      "skill": "vocabulary", "remediationDay": 26
+    },
+    {
+      "id": "q14", "part": "match", "question": "poziv",
+      "options": ["call", "invitation", "visit", "screen"],
+      "correctIndex": 0,
+      "explanation": "Poziv means call in the diaspora family lesson vocabulary. Video pozivom names calling family abroad by video instead.",
+      "skill": "vocabulary", "remediationDay": 27
+    },
+    {
+      "id": "q15", "part": "match", "question": "ulaznica",
+      "options": ["film", "premiere", "stage", "entry ticket"],
+      "correctIndex": 3,
+      "explanation": "Ulaznica means entry ticket in the festival lesson vocabulary. Ana je kupila ulaznicu za film at the cinema.",
+      "skill": "vocabulary", "remediationDay": 28
+    },
+    {
+      "id": "q16", "part": "match", "question": "poštar",
+      "options": ["post office", "postman", "letter", "envelope"],
+      "correctIndex": 1,
+      "explanation": "Poštar means postman in the letter lesson vocabulary set. Poštar je donio pismo Ani kod vrata zgrade.",
+      "skill": "vocabulary", "remediationDay": 29
+    },
+    {
+      "id": "q17", "part": "match", "question": "proslava",
+      "options": ["year", "future", "celebration", "memory"],
+      "correctIndex": 2,
+      "explanation": "Proslava means celebration in the year later lesson vocabulary. Proslava godine begins that evening in the café together.",
+      "skill": "culture", "remediationDay": 30
+    },
+    {
+      "id": "q18", "part": "match", "question": "recept",
+      "options": ["prescription", "medicine", "certificate", "pharmacy"],
+      "correctIndex": 0,
+      "explanation": "Recept means prescription in the clinic and pharmacy lesson. Ana je pokazala recept farmaceutu na šalteru apoteke.",
+      "skill": "vocabulary", "remediationDay": 25
+    },
+    {
+      "id": "q19", "part": "match", "question": "ekran",
+      "options": ["phone", "picture", "call", "screen"],
+      "correctIndex": 3,
+      "explanation": "Ekran means screen in the diaspora video call lesson. Ana vidi porodicu na ekranu telefona kod kuće tiho.",
+      "skill": "vocabulary", "remediationDay": 27
+    },
+    {
+      "id": "q20", "part": "match", "question": "ključ",
+      "options": ["door", "key", "stairs", "balcony"],
+      "correctIndex": 1,
+      "explanation": "Ključ means key in the flat lesson vocabulary set. Stanodavac je dao Ani ključ od stana kod vrata.",
+      "skill": "vocabulary", "remediationDay": 26
+    },
+    {
+      "id": "q21", "part": "gap", "question": "Ana je kupila lijek u ____ poslije klinike danas popodne.",
+      "options": ["apoteka", "apoteku", "apoteci", "apotekom"],
+      "correctIndex": 2,
+      "explanation": "U apoteci uses the locative form for buying inside the pharmacy. Apoteku would name the pharmacy as a direct object instead.",
+      "skill": "grammar", "remediationDay": 25
+    },
+    {
+      "id": "q22", "part": "gap", "question": "Stan ima dvije ____ i veliku kuhinju danas.",
+      "options": ["soba", "sobe", "sobu", "sobom"],
+      "correctIndex": 1,
+      "explanation": "Dvije sobe is the lesson form for the flat description. Stan ima dvije sobe i veliku kuhinju describes it today.",
+      "skill": "grammar", "remediationDay": 26
+    },
+    {
+      "id": "q23", "part": "gap", "question": "Sutra ću platiti ____ za stan kod stanodavca ovdje.",
+      "options": ["kaucija", "kaucije", "kauciji", "kauciju"],
+      "correctIndex": 3,
+      "explanation": "Platiti kauciju uses the object form after platiti for the deposit. Sutra ću platiti kauciju za stan is the lesson sentence.",
+      "skill": "grammar", "remediationDay": 26
+    },
+    {
+      "id": "q24", "part": "gap", "question": "Ana vidi porodicu na ____ telefona danas ujutro kod kuće tiho.",
+      "options": ["ekranu", "ekran", "ekrana", "ekranom"],
+      "correctIndex": 0,
+      "explanation": "Na ekranu telefona uses the locative form after na for seeing. Ekran alone would not complete the place phrase here.",
+      "skill": "grammar", "remediationDay": 27
+    },
+    {
+      "id": "q25", "part": "gap", "question": "Sljedećeg ljeta Ana će ____ avionom u posjetu porodici.",
+      "options": ["putuje", "putovala", "putovati", "putovao"],
+      "correctIndex": 2,
+      "explanation": "Ana će putovati uses the infinitive after će for next summer. Avionom names the plane journey to family abroad there.",
+      "skill": "grammar", "remediationDay": 27
+    },
+    {
+      "id": "q26", "part": "gap", "question": "Film mi se ____ jučer navečer u kinu kod trga.",
+      "options": ["sviđa", "svidio", "svidjeti", "sviđam"],
+      "correctIndex": 1,
+      "explanation": "Film mi se svidio uses the past form for liking yesterday. Sviđa mi se would describe liking it in the present instead.",
+      "skill": "grammar", "remediationDay": 28
+    },
+    {
+      "id": "q27", "part": "gap", "question": "Ana je ____ pismo od škole danas ujutro kod vrata zgrade.",
+      "options": ["primio", "primili", "primiti", "primila"],
+      "correctIndex": 3,
+      "explanation": "Ana je primila uses the feminine past form for Ana receiving. Primila sam pismo od škole matches her earlier letter story.",
+      "skill": "grammar", "remediationDay": 29
+    },
+    {
+      "id": "q28", "part": "gap", "question": "Prvo sam stigla u Sarajevo prije godinu dana. ____ sam putovala u Travnik i Mostar s Emirom pažljivo.",
+      "options": ["Onda", "Sutra", "Sljedećeg ljeta", "Na kraju"],
+      "correctIndex": 0,
+      "explanation": "Onda sam putovala continues the story chain after arriving first. Prvo and onda order the year story in sequence.",
+      "skill": "grammar", "remediationDay": 30
+    },
+    {
+      "id": "q29", "part": "talk", "question": "Emir: Mrvica je imala pregled kod veterinara jučer ujutro u ambulanti. Ana: _____",
+      "options": ["Ljekar je pregledao mene danas i napisao je uvjerenje za školu.", "Mrvicin papir je u istoj torbi s mojim uvjerenjem iz klinike danas.", "Kupila sam lijek u apoteci i platila sam recept na šalteru danas.", "Ana je dobila uvjerenje od ljekara u klinici danas ujutro."],
+      "correctIndex": 1,
+      "explanation": "Ana answers about Mrvica paper in the same bag. The vet visit and clinic certificate share one bag here.",
+      "skill": "dialogue", "remediationDay": 25
+    },
+    {
+      "id": "q30", "part": "talk", "question": "Amira: Da li ćeš platiti kauciju sutra ako popravi vrata stana? Ana: _____",
+      "options": ["Ana je gledala stan jučer ujutro s Emirom u centru grada.", "Sutra ćemo gledati drugi stan s balkonom i liftom u zgradi.", "Platit ću kauciju sutra ako stanodavac popravi vrata prije useljenja.", "Ako je drugi stan tiši uzet ću njega umjesto prvog stana."],
+      "correctIndex": 2,
+      "explanation": "Ana promises the deposit tomorrow if the landlord repairs the doors. Her future answer matches Amira asking about paying tomorrow.",
+      "skill": "dialogue", "remediationDay": 26
+    },
+    {
+      "id": "q31", "part": "talk", "question": "Emir: Da li me čuješ dobro na telefonu danas ujutro iz Sarajeva? Ana: _____",
+      "options": ["Čujem te dobro danas i vidim te na ekranu telefona jasno.", "Jučer sam zvala porodicu i pričala sam o klinici i stanu.", "Sutra šaljem fotografije porodici e-poštom i pišem pismo navečer.", "Putovat ću avionom sljedećeg ljeta i posjetit ću porodicu tamo."],
+      "correctIndex": 0,
+      "explanation": "Ana confirms she hears and sees Emir clearly on screen. Her present answer matches his question about hearing well today.",
+      "skill": "dialogue", "remediationDay": 27
+    },
+    {
+      "id": "q32", "part": "talk", "question": "Emir: Da li ti se svidio film o Sarajevu jučer navečer u kinu? Ana: _____",
+      "options": ["Kupila sam ulaznicu za film jučer ujutro u kinu pažljivo.", "Gledat ću koncert sutra navečer i piti ću čaj u kafiću poslije.", "Sutra ću kupiti ulaznice za premijeru ujutro rano u kinu.", "Film mi se svidio jučer i glumac je pozdravio publiku poslije."],
+      "correctIndex": 3,
+      "explanation": "Ana says the film pleased her yesterday evening at the cinema. Film mi se svidio answers Emir asking about liking it.",
+      "skill": "dialogue", "remediationDay": 28
+    },
+    {
+      "id": "q33", "part": "talk", "question": "Emir: Da li si otvorila kovertu danas ujutro za stolom u kafiću? Ana: _____",
+      "options": ["Pismo od škole stiglo je danas ujutro kod vrata zgrade.", "Otvorila sam kovertu i pročitala sam odgovor škole naglas.", "Napisala sam odgovor jučer i potpisala sam ga na dnu pisma.", "Poslat ću odgovor sutra u pošti i zadržati ću kopiju kući."],
+      "correctIndex": 1,
+      "explanation": "Ana confirms opening the envelope and reading the school answer aloud. Her past answer matches Emir asking this morning today.",
+      "skill": "dialogue", "remediationDay": 29
+    },
+    {
+      "id": "q34", "part": "talk", "question": "Amira: Da li je Mrvica pobjegla kroz vrata kuhinje jednog jutra? Ana: _____",
+      "options": ["Razbila sam šoljicu i rekla sam oprostite mi molim vas.", "Prvo sam stigla u Sarajevo prije godinu dana s torbom knjiga.", "Pobjegla je kroz vrata kuhinje i ja sam je tražila cijelo jutro.", "Putovala sam u Travnik i Mostar i pričala sam vam priče puta."],
+      "correctIndex": 2,
+      "explanation": "Ana confirms Mrvica escaped through the kitchen door one morning. She searched for the cat all morning afterward here.",
+      "skill": "dialogue", "remediationDay": 30
+    },
+    {
+      "id": "q35", "part": "talk", "question": "Emir: Sljedećeg ljeta letjet ćeš porodici u inostranstvu avionom? Ana: _____",
+      "options": ["Letjet ću porodici sljedećeg ljeta i pričat ću im priču godine.", "Počet ću nastavu sutra i učit ću riječi s Emirom svako jutro.", "Jučer sam gledala stan a sutra ću potpisati ugovor za stan.", "Ako je ljeto toplo dočekat će te porodica na aerodromu tamo."],
+      "correctIndex": 0,
+      "explanation": "Ana promises flying to family next summer by plane. Letjet ću porodici answers Emir asking about next summer travel.",
+      "skill": "dialogue", "remediationDay": 30
+    },
+    {
+      "id": "q36", "part": "talk", "question": "Ana čuje profesora u učionici: Vaš nivo je dobar za našu grupu početnika ovdje danas. Ana odgovara: _____",
+      "options": ["Možete li ponoviti pitanje, molim vas, polako danas ovdje?", "Sada razumijem i mogu odgovoriti profesoru pažljivo danas ovdje.", "Dobrodošli sutra ujutro u učionicu, Ana, u devet sati ovdje.", "Hvala vam, želim učiti u biblioteci i vježbati izgovor svaki dan ovdje."],
+      "correctIndex": 3,
+      "explanation": "Ana thanks the professor and names her daily study plan. She wants to learn in the library and practise pronunciation.",
+      "skill": "listening", "remediationDay": 23
+    }
+  ]
+}

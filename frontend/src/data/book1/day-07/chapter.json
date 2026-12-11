@@ -6,22 +6,24 @@
   "theme": "Review of Lessons 1 to 6, plus postcards from across Bosnia and Herzegovina",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Copy cleaned (no em dashes, no Week title). Civic section added. Ready for human review.",
-  "estimatedMinutes": 50,
+  "reviewerNotes": "Copy cleaned (no em dashes, no Week title). Civic section added. Ready for human review. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 120,
   "storyBeat": "Ana captions what she learned in Lessons 1 to 6. Emir then slides in postcards from Jajce, Blagaj, and Počitelj so the review opens more of the country.",
   "learningGoals": {
     "vocabulary": [
       "Recycle greetings, biti, numbers, café talk, family, places, and time from Lessons 1 to 6",
-      "Use light diary words such as sedmica, foto, and priča"
+      "Use diary words sedmica, foto, and priča to caption the first week",
+      "Say zdravo, hvala, kahva, porodica, mačka, mapa, and Mostar without notes"
     ],
     "grammar": [
-      "Remember sam, si, je and moj, moja",
-      "Remember Gdje je…? And Koliko je sati?",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Remember sam, si, je and moj, moja in fast introduction lines at the table",
+      "Remember Gdje je and Koliko je sati as the two great question frames",
+      "Keep numbers, café orders, and clock answers together in one toolkit"
     ],
     "culture": [
-      "Use photo captions as a memory tool",
-      "Add new places beyond the usual tourist pair, including Jajce, Blagaj on the Buna, and Počitelj"
+      "Use photo captions as a memory tool for the whole first week of Bosnian",
+      "Add Jajce, Blagaj on the Buna, and Počitelj beyond the usual postcard pair",
+      "Carry the café home base feeling into a wider map of the country"
     ]
   },
   "vocabulary": [
@@ -30,76 +32,119 @@
       "english": "week",
       "pronunciation": "SED-mee-tsa",
       "partOfSpeech": "noun",
-      "example": "Sedmica je gotova."
+      "example": "Sedmica je gotova i Ana gleda foto kod Amire danas."
     },
     {
       "bosnian": "foto",
       "english": "photo (short / casual)",
       "pronunciation": "FO-to",
       "partOfSpeech": "noun",
-      "example": "Jedna foto. Sebilj."
+      "example": "Jedna foto je kod Amire i Ana gleda foto danas."
     },
     {
       "bosnian": "priča",
       "english": "story",
       "pronunciation": "PREE-cha",
       "partOfSpeech": "noun",
-      "example": "To je moja priča."
+      "example": "Ana kaže To je moja priča za stolom kod Amire danas."
     },
     {
       "bosnian": "zdravo",
       "english": "hi / hello",
       "pronunciation": "ZDRAH-vo",
       "partOfSpeech": "interjection",
-      "example": "Zdravo, Emire!"
+      "example": "Ana kaže zdravo ljudima u Baščaršiji svako jutro."
     },
     {
       "bosnian": "hvala",
       "english": "thank you",
       "pronunciation": "HVAH-lah",
       "partOfSpeech": "interjection",
-      "example": "Hvala, Amira!"
+      "example": "Ana kaže hvala Amiri kod stola svako jutro."
     },
     {
       "bosnian": "kahva",
       "english": "coffee",
       "pronunciation": "KAH-vah",
       "partOfSpeech": "noun",
-      "example": "Kahvu, molim."
+      "example": "Amira kuha kahvu i Ana pije kahvu kod Amire."
     },
     {
       "bosnian": "porodica",
       "english": "family",
       "pronunciation": "po-RO-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Mala porodica."
+      "example": "Mi smo mala porodica kod Amire u Sarajevu danas."
     },
     {
       "bosnian": "mačka",
       "english": "cat",
       "pronunciation": "MACH-kah",
       "partOfSpeech": "noun",
-      "example": "Mrvica je mačka."
+      "example": "Mrvica je mačka i ona gleda lokum kod Amire danas."
     },
     {
       "bosnian": "mapa",
       "english": "map",
       "pronunciation": "MAH-pah",
       "partOfSpeech": "noun",
-      "example": "Gdje je mapa?"
+      "example": "Gdje je mapa na stolu kod Amire u Sarajevu danas?"
     },
     {
       "bosnian": "Mostar",
       "english": "Mostar",
       "pronunciation": "MOS-tar",
       "partOfSpeech": "proper noun",
-      "example": "Mostar je tamo."
+      "example": "Gdje je Mostar? Mostar je tamo na jugu zemlje."
+    },
+    {
+      "bosnian": "dobar dan",
+      "english": "good day",
+      "pronunciation": "DO-bar dan",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže dobar dan ljudima u Sarajevu svako jutro."
+    },
+    {
+      "bosnian": "molim",
+      "english": "please",
+      "pronunciation": "MO-leem",
+      "partOfSpeech": "interjection",
+      "example": "Emir kaže molim u maloj prodavnici u Sarajevu."
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "pronunciation": "do-vee-JEN-yah",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže doviđenja kod Sebilja u Sarajevu danas."
+    },
+    {
+      "bosnian": "prijatelj",
+      "english": "friend (male)",
+      "pronunciation": "pree-YAH-telj",
+      "partOfSpeech": "noun",
+      "example": "Emir je moj prijatelj i on je vodič u Sarajevu."
+    },
+    {
+      "bosnian": "danas",
+      "english": "today",
+      "pronunciation": "DAH-nas",
+      "partOfSpeech": "adverb",
+      "example": "Danas je petak i Ana je kod Amire u Sarajevu."
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "pronunciation": "SOO-trah",
+      "partOfSpeech": "adverb",
+      "example": "Sutra je subota i Ana ide kod Amire na kahvu."
     }
   ],
   "grammar": [
     {
       "title": "Remember. Biti and possessives",
-      "explanation": "So far the core lines are Ja sam Ana, Ti si Emir, and On je or Ona je. Pair those with possessives. Say Moj prijatelj. Say Moja prijateljica.",
+      "explanation": "Learn this as a fast toolkit you can say without notes at the café table. The core lines from the first week run Ja sam Ana, Ti si Emir, and On je or Ona je today. Pair those biti shapes with possessives for the people around the table. Say Moj prijatelj for Emir beside the tray with kahva steam rising. Say Moja prijateljica for Amira behind the counter with the džezva in her hand. Say Moja mačka for Mrvica on the warm chair back beside Ana cup.\n\nSpeed comes first in this review round at Amira café table today. Emir times Ana for two minutes while the toolkit lines run without pauses. Misses are fine during the timed round because laughter keeps the table friendly. Circle three weak words afterward and write each one once with correct letters. Ana circles četiri, mačka, and vodič for one careful rewrite at the table. The rewrite fixes the spelling without turning the review into a test at all.\n\nSay the toolkit lines in a new order with pointing at the café table today. Point at yourself and say Ja sam Ana with kahva in your other hand. Point at Emir and say Ti si Emir with a guide smile across the tray. Point at Amira and say Ona je moja prijateljica behind the copper tray. Point at Mrvica and say Ona je moja mačka now with the whole table laughing. Biti plus possessives in one round is the review win for Lesson 2 and Lesson 4.",
+      "explanationBs": "Učite ovo kao brz alat koji danas možete reći bez bilješki za stolom. Osnovne rečenice idu Ja sam Ana, Ti si Emir i On je ili Ona je. Uparite te oblike biti s posvojnim riječima za ljude oko stola. Recite Moj prijatelj za Emira pored tacne s parom kahve koja raste. Recite Moja prijateljica za Amiru iza pulta s džezvom. Recite Moja mačka za Mrvicu na toplom naslonu stolice.\n\nBrzina dolazi prvo u ovoj rundi ponavljanja za stolom kod Amire. Emir broji dvije minute za Anu dok rečenice alata teku bez pauza. Greške su u redu tokom mjerene runde jer smijeh drži sto prijateljskim. Zaokružite tri slabe riječi poslije i napišite svaku s tačnim slovima. Ana zaokružuje četiri, mačka i vodič za jedno pisanje. Pisanje popravlja pravopis bez pretvaranja ponavljanja u ispit.\n\nRecite rečenice alata novim redom uz pokazivanje za stolom. Pokažite na sebe i recite Ja sam Ana s kahvom u drugoj ruci. Pokažite na Emira i recite Ti si Emir osmijehom preko tacne. Pokažite na Amiru i recite Ona je moja prijateljica iza tacne. Pokažite na Mrvicu i recite Ona je moja mačka sada uz smijeh stola. Biti uz posvojne riječi u jednoj rundi je pobjeda ponavljanja.",
       "examples": [
         {
           "bosnian": "Ja sam Ana. Ti si Emir.",
@@ -111,13 +156,22 @@
         },
         {
           "bosnian": "Moja mačka: Mrvica!",
-          "english": "My cat. Mrvica!"
+          "english": "My cat: Mrvica!"
+        },
+        {
+          "bosnian": "Amira je moja prijateljica.",
+          "english": "Amira is my friend."
+        },
+        {
+          "bosnian": "On je moj brat.",
+          "english": "He is my brother."
         }
       ]
     },
     {
       "title": "Remember. Where and when",
-      "explanation": "For place, keep Gdje je…?, Ovdje, Tamo, U Sarajevu, and Kod Amire ready. For time, keep Koliko je sati?, danas, sutra, and a weekday ready. Put them in one diary line. Say Danas sam kod Amire.",
+      "explanation": "Treat the where and when questions as two master keys for the whole week. For place, keep Gdje je, Ovdje, Tamo, U Sarajevu, and Kod Amire ready at the table. For time, keep Koliko je sati, danas, sutra, and a weekday ready in the same breath. Put place and time together in one diary line for today at Amira café. Say Danas sam kod Amire for today I am at Amira place with kahva steam nearby. The combined line answers where and when before anyone asks a second question.\n\nAsk Gdje je Mostar and answer Tamo na jugu with a finger pointing south today. Ask Koliko je sati and answer Pet je sati popodne at the café table aloud. Ask Gdje je mapa and answer Ovdje na stolu beside the copper tray today. Emir mixes the questions in a fast round while Ana keeps up without notes. The two question frames carry half of daily life in a new city for a beginner. Place plus time plus name is almost a full first conversation in Sarajevo.\n\nCaption the diary with one where line and one when line for every photo today. Write a Sebilj foto caption with Zdravo and Kod Sebilja in the same notebook line. Write a kahva foto caption with Danas sam kod Amire and the date word beside it. Write a map foto caption with Gdje je Mostar and Tamo na jugu under the drawing. Captions turn the week into a story you can reread on the bus tomorrow morning.",
+      "explanationBs": "Uzmite pitanja gdje i kada kao dva glavna ključa za cijelu sedmicu. Za mjesto držite Gdje je, Ovdje, Tamo, U Sarajevu i Kod Amire spremno. Za vrijeme držite Koliko je sati, danas, sutra i dan sedmice spremno. Stavite mjesto i vrijeme zajedno u jednu rečenicu dnevnika. Recite Danas sam kod Amire za danas sam kod Amire s parom kahve. Složena rečenica odgovara gdje i kada prije bilo kakvog drugog pitanja.\n\nPitajte Gdje je Mostar i odgovorite Tamo na jugu prstom prema jugu. Pitajte Koliko je sati i odgovorite Pet je sati popodne za stolom naglas. Pitajte Gdje je mapa i odgovorite Ovdje na stolu pored tacne. Emir kaže pitanja brzo u rundi dok Ana drži korak bez bilješki. Dva okvira pitanja nose polovicu svakodnevnog života za početnika. Mjesto uz vrijeme uz ime je skoro cijeli prvi razgovor u Sarajevu.\n\nPotpišite dnevnik jednom rečenicom gdje i jednom rečenicom kada za svaku fotografiju. Pišite potpis foto Sebilja sa Zdravo i Kod Sebilja. Pišite potpis foto kahve s Danas sam kod Amire i riječju datuma pored nje. Pišite potpis foto karte s Gdje je Mostar i Tamo na jugu ispod crteža. Potpisi pretvaraju sedmicu u priču koju možete čitati sutra ujutro u autobusu.",
       "examples": [
         {
           "bosnian": "Gdje je Mostar? Tamo.",
@@ -129,69 +183,151 @@
         },
         {
           "bosnian": "Danas sam kod Amire.",
-          "english": "Today I am at Amira’s."
+          "english": "Today I am at Amira."
+        },
+        {
+          "bosnian": "Ovdje smo kod Amire.",
+          "english": "We are here at Amira."
+        },
+        {
+          "bosnian": "Sutra u deset sati kod Amire.",
+          "english": "Tomorrow at ten at Amira."
+        }
+      ]
+    },
+    {
+      "title": "Remember. Numbers and café toolkit",
+      "explanation": "Store the numbers and café lines as one toolkit for counters across the country. Count jedan to dvadeset once at speed and then slow down for the weak numbers. Order with Kahvu molim and Dva fildžana molim in one breath at the counter today. Ask Koliko košta for the price and Koliko je sati for the clock in the same round. Amira answers both questions with a smile while Mrvica watches the lokum plate nearby.\n\nMix the café toolkit with greetings from Lesson 1 in a fast table round today. Say Zdravo at the door and Dobar dan at the counter in the same visit line. Say Jednu kahvu molim for the order and Hvala when the tray lands at the table. Say Doviđenja at the door when the café break ends for the day in Sarajevo. Polite words bookend every number and every order in a Bosnian café day.\n\nFinish the review by running the whole toolkit in a single timed minute today. Ana greets, names herself, orders kahva, asks the price, and checks the time. Emir adds Gdje je Mostar and Ana answers Tamo na jugu without pausing first. Amira claps once for the clean round and brings a fresh lokum plate to the table. The toolkit now lives in her mouth ready for Lesson 8 burek and the food chapter.",
+      "explanationBs": "Spremite brojeve i rečenice kafića kao jedan alat za pultove širom zemlje danas. Brojite jedan do dvadeset jednom brzo i zatim usporite za slabe brojeve danas. Naručite rečenicama Kahvu, molim i Dva fildžana, molim u jednom dahu danas. Pitajte Koliko košta za cijenu i Koliko je sati za sat u istoj rundi. Amira odgovara na oba pitanja s osmijehom dok Mrvica gleda tanjir lokuma.\n\nPomiješajte alat kafića s pozdravima iz prve lekcije u brzoj rundi za stolom danas. Recite Zdravo na vratima i Dobar dan za pultom u istoj posjeti kafiću danas. Recite Jednu kahvu, molim za narudžbu i Hvala kada tacna sleti na sto danas. Recite Doviđenja na vratima kada pauza u kafiću završava za dan u Sarajevu. Ljubazne riječi uokviruju svaki broj i svaku narudžbu u danu kafića u Bosni.\n\nZavršite ponavljanje cijelim alatom u jednoj mjerenoj minuti za stolom danas. Ana pozdravlja i imenuje sebe i naručuje kahvu i pita cijenu i gleda sat. Emir dodaje Gdje je Mostar i Ana odgovara Tamo na jugu bez pauze prvo. Amira plješće jednom za čistu rundu i donosi svjež tanjir lokuma na sto. Alat sada živi u njenim ustima spreman za lekciju osmu i poglavlje hrane.",
+      "examples": [
+        {
+          "bosnian": "Kahvu, molim.",
+          "english": "Coffee, please."
+        },
+        {
+          "bosnian": "Koliko košta kahva?",
+          "english": "How much does coffee cost?"
+        },
+        {
+          "bosnian": "Dva fildžana, molim.",
+          "english": "Two cups, please."
+        },
+        {
+          "bosnian": "Pet je sati popodne.",
+          "english": "It is five in the afternoon."
+        },
+        {
+          "bosnian": "Zdravo! Dobar dan!",
+          "english": "Hello! Good day!"
         }
       ]
     }
   ],
   "culture": {
     "title": "A diary, then postcards from farther out",
-    "body": "Ana can caption Sebilj and kahva now. Emir refuses to let the review shrink Bosnia and Herzegovina to two postcard cities. He adds three images from across the country. The Pliva waterfall at Jajce, where a river falls through the town. The Blagaj tekija under a cliff at the Buna spring. And Počitelj’s stone houses stacked above the Neretva valley. Review the language first. Then aim your next sutra at a wider map. The café is home base. The classroom is the whole country.",
-    "imageId": "jajce-pliva"
+    "body": "Ana can caption Sebilj and kahva now in Bosnian words from the first week. Emir refuses to let the review shrink Bosnia and Herzegovina to two postcard cities. He adds three images from across the country on the café table today. The Pliva waterfall at Jajce, where a river falls through the town in a wide curtain. The Blagaj tekija under a cliff at the Buna spring in the green south of Herzegovina. Each card earns a Bosnian caption from the toolkit kindly built during the first week daily.\n\nPočitelj stone houses stack above the Neretva valley with a fortress watching from the hill. Each postcard carries a place word Ana can already say with je in a short line. Jajce is ovdje on a postcard and tamo in her future travel dreams for the summer. Review the language first with greetings, numbers, family, places, and time from the table. Then aim your next sutra at a wider map than the Sarajevo café window shows today. The diary grows wider than Baščaršija while the coffee stays warm on the table today daily now kindly.\n\nThe café is home base and the classroom is the whole country in this review lesson. Amira closes the diary round with lokum and a fresh tray on the wooden table. Mrvica sits on the postcard stack as if Jajce and Blagaj belonged to her windowsill. Ana writes sedmica je gotova under the last foto caption with a proud tired smile. Tomorrow Lesson 8 brings burek and a new food chapter to the same beloved table. Ana closes the notebook on a map that now reaches from Jajce to Neum in her mind today together here.",
+    "imageId": "hero-bih-pliva-waterfall-1-jpg",
+    "bodyBs": "Ana sada može potpisati Sebilj i kahvu bosanskim riječima iz prve sedmice učenja. Emir odbija pustiti da ponavljanje smanji Bosnu i Hercegovinu na dva grada s razglednica. On dodaje tri slike iz cijele zemlje na sto u kafiću danas popodne. Vodopad Plive u Jajcu gdje rijeka pada kroz grad u širokoj zavjesi danas. Tekija u Blagaju ispod litice kod izvora Bune u zelenom jugu Hercegovine.\n\nKamene kuće Počitelja slažu se iznad doline Neretve s tvrđavom koja gleda s brda. Svaka razglednica nosi riječ mjesta koju Ana već može reći s je u kratkoj rečenici. Jajce je ovdje na razglednici i tamo u njenim budućim snovima putovanja za ljeto. Prvo ponovite jezik s pozdravima, brojevima, porodicom, mjestima i vremenom za stolom. Zatim ciljajte svoje sljedeće sutra na širu kartu od prozora kafića u Sarajevu danas.\n\nKafić je dom baza i učionica je cijela zemlja u ovoj lekciji ponavljanja danas. Amira zatvara rundu dnevnika lokumom i svježom tacnom na drvenom stolu u kafiću. Mrvica sjedi na hrpi razglednica kao da Jajce i Blagaj pripadaju njenom prozoru. Ana piše sedmica je gotova ispod zadnjeg potpisa foto sa ponosnim umornim osmijehom. Sutra lekcija osma donosi burek i novo poglavlje hrane na isti voljeni sto danas."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Recycle the toolkit",
-      "body": "This review moves fast, without notes. Say Zdravo! Say Ja sam… Say Drago mi je. Say Kahvu, molim. Ask Koliko? Say Moj brat. Say Moja sestra. Ask Gdje je mapa? Answer Ovdje. Answer Tamo. Ask Koliko je sati? Say Danas. Say Sutra. Emir times Ana for two minutes. Misses are fine. Laugh, repeat, and move on. Circle three weak words and write them once with the correct letters.",
+      "body": "This review moves fast without notes at Amira café table today in the afternoon. Say Zdravo and then Dobar dan in the same breath at the door today. Say Ja sam Ana and Zovem se Ana for the name part of the toolkit round. Say Drago mi je when Emir gives his name across the copper tray at the table. Say Kahvu molim for the order and Hvala when the tray lands with steam rising. Ana laughs when the cat steals her place in the round and everyone starts the toolkit again together now.\n\nContinue the round with numbers and possessives in one fast café breath today. Ask Koliko for the price and answer with a number from the chant aloud. Say Moj brat and Moja sestra for family lines from the notebook tree drawing. Say Moja mačka Mrvica with a smile when the cat claims the warm chair beside you. Emir times Ana for two minutes while the café watches the review game with interest.\n\nAsk Gdje je mapa and answer Ovdje with your hand flat on the paper sheet today. Ask Gdje je Mostar and answer Tamo with a finger pointing south on the map. Ask Koliko je sati and answer Pet je sati popodne at the window table aloud. Say Danas je petak and Sutra je subota to close the time part of the round. Misses are fine during the timed round because laughter keeps the pace friendly daily here. Emir slows the clock for the weak words and Ana rewrites them once with a smile today here.",
+      "bodyBs": "Ovo ponavljanje ide brzo bez bilješki za stolom kod Amire danas popodne. Recite Zdravo i zatim Dobar dan u istom dahu na vratima u kafiću danas. Recite Ja sam Ana i Zovem se Ana za dio imena u rundi alata danas. Recite Drago mi je kada Emir kaže svoje ime preko bakrene tacne za stolom. Recite Kahvu, molim za narudžbu i Hvala kada tacna sleti s parom koja raste.\n\nNastavite rundu brojevima i posvojnim riječima u jednom brzom dahu kafića danas. Pitajte Koliko za cijenu i odgovorite brojem iz pjevanja naglas za stolom. Recite Moj brat i Moja sestra za rečenice porodice s crteža stabla u bilježnici. Recite Moja mačka Mrvica s osmijehom kada mačka zauzme toplu stolicu pored vas. Emir mjeri Ani dvije minute dok kafić gleda igru ponavljanja s interesom danas.\n\nPitajte Gdje je mapa i odgovorite Ovdje rukom ravno na papirnom listu danas. Pitajte Gdje je Mostar i odgovorite Tamo prstom prema jugu na karti danas. Pitajte Koliko je sati i odgovorite Pet je sati popodne za stolom naglas danas. Recite Danas je petak i Sutra je subota za kraj dijela vremena u rundi. Greške su u redu tokom mjerene runde jer smijeh drži tempo prijateljskim.",
       "tips": [
-        "Speed first, then one careful rewrite.",
-        "Revisit č ć š ž đ from Lesson 1 if your spelling slips."
+        "Speed first in the timed round and then one careful rewrite for weak words.",
+        "Revisit č, ć, š, ž, and đ from Lesson 1 when spelling slips today.",
+        "Circle three weak words and write each one once with correct letters."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Photo diary captions",
-      "body": "Caption six lines for skills from Lessons 1 to 6. Then add three place lines Emir teaches as teases. Write Jajce, vodopad. Write Blagaj, Buna. Write Počitelj, stari grad. Glue them with Gdje je…? And Tamo. Share the diary at the table. Amira closes the lesson with Hvala, and sutra! Lesson 8 will bring burek and more of the map.",
+      "body": "Caption six lines for the skills from Lessons 1 to 6 at the café table today. Write a greeting caption for the Sebilj foto with Zdravo and Kod Sebilja inside. Each caption earns a small drawing beside the words in the notebook margin today daily now. Write an introduction caption with Ja sam Ana and Drago mi je under the fountain drawing. Write a café caption with Jednu kahvu molim and Dva lokuma beside the tray drawing. Write a family caption with Moja porodica and Moja mačka under the table drawing.\n\nAdd a place caption with Gdje je Mostar and Tamo na jugu under the map drawing. Add a time caption with Koliko je sati and Danas je petak beside the clock drawing. Emir slides three new place postcards into the stack beside the diary notebook today. Write Jajce vodopad for the waterfall town in the far centre of the country map. Write Blagaj Buna for the spring tekija under the cliff in green Herzegovina south.\n\nWrite Počitelj stari grad for the stone fortress village above the Neretva valley today. Glue the new place captions to the diary with Gdje je and Tamo in every line. Share the diary at the table while Amira pours a fresh round of kahva for everyone. Amira closes the lesson with Hvala and sutra over the postcard stack at the café. Lesson 8 will bring burek and more of the map to this same table tomorrow here today together. Amira reads the captions aloud and the table applauds the finished diary week together now here.",
+      "bodyBs": "Potpišite šest rečenica za vještine iz lekcija jedan do šest za stolom danas. Pišite potpis pozdrava za foto Sebilja sa Zdravo i Kod Sebilja unutra danas. Pišite potpis upoznavanja s Ja sam Ana i Drago mi je ispod crteža česme danas. Pišite potpis kafića s Jednu kahvu, molim i Dva lokuma pored crteža tacne danas. Pišite potpis porodice s Moja porodica i Moja mačka ispod crteža stola danas.\n\nDodajte potpis mjesta s Gdje je Mostar i Tamo na jugu ispod crteža karte danas. Dodajte potpis vremena s Koliko je sati i Danas je petak pored crteža sata danas. Emir ima tri nove razglednice mjesta u ruci pored bilježnice dnevnika danas. Pišite Jajce vodopad za grad vodopada u dalekoj sredini karte zemlje danas. Pišite Blagaj Buna za tekiju kod izvora ispod litice u zelenoj Hercegovini.\n\nPišite Počitelj stari grad za kameno selo tvrđave iznad doline Neretve danas. Dodajte nove potpise mjesta uz dnevnik rečenicama Gdje je i Tamo u svakoj rečenici. Podijelite dnevnik za stolom dok Amira sipa svježu rundu kahve za sve danas. Amira zatvara lekciju riječima Hvala i sutra preko hrpe razglednica u kafiću. Lekcija osma donosi burek i još karte na isti sto sutra ujutro u kafiću.",
       "tips": [
-        "Lines from Lessons 1 to 6 come first, then three new place names.",
-        "Reuse Gdje je…? And Tamo for the postcard stack."
+        "Lessons 1 to 6 captions come first before the three new place postcards.",
+        "Reuse Gdje je and Tamo for the whole postcard stack at the table.",
+        "Write vodopad, Buna, and stari grad beside the new place drawings."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Postcards widen the map",
+      "body": "Emir spreads the three new postcards across the table like a tiny paper country. Jajce waterfall shines beside the diary while Blagaj spring waits under the cliff picture. Počitelj stone houses climb the card hill above the Neretva valley in the south. Ana points at each place and practices Gdje je with Tamo in a slow guide voice. Amira refills the cups while the paper country travels across the wooden table surface. Ana points with her fingertip and practices the guide voice she heard at the fountain.\n\nThe postcards widen the review from a café week into a whole country story today. Ana captions Jajce with vodopad and Blagaj with Buna in her notebook margin today. She adds Počitelj stari grad under the fortress hill drawing with a happy smile. Emir asks Gdje je each place and Ana answers with ovdje on paper and tamo in dreams. Mrvica sits on Jajce corner as if the waterfall belonged to her windowsill territory. The cards teach her that Bosnia is bigger than a café window in Sarajevo today.\n\nBy the end of the break the diary holds seven days in captions and drawings together. Ana reads the toolkit aloud once more from greeting to clock without looking at notes. Amira brings lokum for the finished week and Emir folds the postcards into her bag. The café family raises fildžans to sedmica je gotova around the wooden table today. Tomorrow Lesson 8 opens the food chapter with burek on this same beloved table. Mrvica sleeps on the diary cover while the family raises the last cups together.",
+      "bodyBs": "Emir širi tri nove razglednice preko stola kao malu papirnu zemlju na stolu. Vodopad u Jajcu sija pored dnevnika dok izvor u Blagaju čeka ispod slike litice. Kamene kuće Počitelja penju se brdom razglednice iznad doline Neretve na jugu. Ana pokazuje na svako mjesto i vježba Gdje je s Tamo sporim vodičkim glasom. Amira dopunjava fildžane dok papirna zemlja putuje preko drvene površine stola.\n\nRazglednice šire ponavljanje od sedmice kafića u priču cijele zemlje za stolom danas. Ana piše Jajce s vodopad i Blagaj s Buna u rubu bilježnice danas. Ona dodaje Počitelj stari grad ispod crteža brda tvrđave sa sretnim osmijehom. Emir kaže Gdje je za svako mjesto i Ana kaže ovdje na papiru i tamo u snovima. Mrvica sjedi na uglu Jajca kao da vodopad pripada njenoj teritoriji prozora.\n\nNa kraju pauze dnevnik drži sedam dana u potpisima i crtežima zajedno danas. Ana čita alat naglas još jednom od pozdrava do sata bez gledanja u bilješke. Amira ima lokum za gotovu sedmicu i razglednice idu u torbu Ane danas. Porodica kafića podiže fildžane za sedmica je gotova oko drvenog stola danas. Sutra lekcija osma otvara poglavlje hrane s burekom na istom voljenom stolu.",
+      "tips": [
+        "Spread Jajce, Blagaj, and Počitelj across the table like a paper country.",
+        "Caption each new place with Gdje je and Tamo in a slow guide voice.",
+        "Fold the postcards into her bag for the food chapter tomorrow."
       ]
     }
   ],
   "conversation": {
     "title": "Foto priča i razglednice",
-    "setting": "Amira’s café. Ana’s phone sits beside Emir’s postcards of Jajce, Blagaj, and Počitelj.",
+    "setting": "A wooden table at Amira café covered with Ana phone fotos, notebook captions, and Emir postcards of the wider country. Ana sits with her diary open to the first week drawings while Emir spreads the new place cards across the table surface. Amira brings a fresh tray with lokum pieces and watches the review lesson turn into a paper journey across Bosnia. Mrvica claims the corner of the postcard stack and supervises every caption with sleepy café boss authority today.",
+    "imageId": "conversation-bosnia-pocitelj-05-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Ovo je moja sedmica. Foto: kahva kod Amire!",
-        "english": "This is my week. Photo. Coffee at Amira’s!"
+        "bosnian": "Ovo je moja sedmica! Foto kahve kod Amire danas.",
+        "english": "This is my week! A photo of coffee at Amira today now."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Bravo. A ovo? Jajce, vodopad!",
-        "english": "Bravo. And this? Jajce, a waterfall!"
+        "bosnian": "Bravo, Ana! A ovo? Jajce vodopad na razglednici!",
+        "english": "Bravo, Ana! And this? Jajce waterfall on a postcard now!"
       },
       {
         "speaker": "Amira",
-        "bosnian": "I Blagaj? Tekija na Buni.",
-        "english": "And Blagaj? The tekke on the Buna."
+        "bosnian": "I Blagaj? Tekija na Buni ispod litice danas.",
+        "english": "And Blagaj? The tekija on the Buna under the cliff today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Blagaj… Počitelj?",
-        "english": "Blagaj… Počitelj?"
+        "bosnian": "Blagaj i Počitelj? Gdje je Počitelj na karti?",
+        "english": "Blagaj and Počitelj? Where is Počitelj on the map today?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Da! Počitelj, stari grad.",
-        "english": "Yes! Počitelj, an old town."
+        "bosnian": "Da! Počitelj je stari grad iznad Neretve danas.",
+        "english": "Yes! Počitelj is an old town above the Neretva today now."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Bravo, Ana. Sedmica je gotova!",
-        "english": "Bravo, Ana. The week is done!"
+        "bosnian": "Bravo, Ana! Sedmica je gotova za danas ovdje.",
+        "english": "Bravo, Ana! The week is finished for today right here now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam! Ja sam Ana i učim bosanski jezik.",
+        "english": "Thank you both! I am Ana and I am learning Bosnian language."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Drago mi je, Ana! Ti si moja prijateljica danas.",
+        "english": "Nice to meet you, Ana! You are my friend today right here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Koliko je sati? Pet je sati popodne danas ovdje.",
+        "english": "What time is it? It is five in the afternoon today here now."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Danas je petak popodne i sutra je subota ujutro.",
+        "english": "Today is Friday afternoon and tomorrow is Saturday morning now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje je Mostar? Mostar je tamo na jugu zemlje.",
+        "english": "Where is Mostar? Mostar is over there in the south country."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idemo sutra u deset sati kod Amire na kahvu.",
+        "english": "We go tomorrow at ten at Amira place for coffee together."
       },
       {
         "speaker": "Mrvica",
@@ -200,18 +336,17 @@
       },
       {
         "speaker": "Amira",
-        "bosnian": "I Mrvica kaže bravo!",
-        "english": "And Mrvica says bravo!"
+        "bosnian": "I Mrvica kaže bravo za sedmicu danas ovdje!",
+        "english": "And Mrvica says bravo for the week today right here now!"
       }
-    ],
-    "imageId": "pocitelj-climb"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Lessons 1 to 6 rapid match",
-      "prompt": "Match Bosnian from Lessons 1 to 6 to English.",
+      "prompt": "Match Bosnian words from Lessons 1 to 6 to English for a fast final round.",
       "items": [
         {
           "left": "zdravo",
@@ -232,6 +367,18 @@
         {
           "left": "sutra",
           "right": "tomorrow"
+        },
+        {
+          "left": "prijatelj",
+          "right": "friend"
+        },
+        {
+          "left": "danas",
+          "right": "today"
+        },
+        {
+          "left": "mapa",
+          "right": "map"
         }
       ]
     },
@@ -239,26 +386,38 @@
       "id": "p2",
       "type": "truefalse",
       "title": "Lessons 1 to 6 true or false",
-      "prompt": "Mark each statement true or false.",
+      "prompt": "Mark each statement true or false for the first week toolkit words.",
       "items": [
         {
-          "statement": "‘Ja sam Ana’ uses the verb biti.",
+          "statement": "Ja sam Ana uses the verb biti in Lesson 2 patterns.",
           "answer": true
         },
         {
-          "statement": "‘Moja brat’ is correct agreement.",
+          "statement": "Moja brat is correct agreement for my brother.",
           "answer": false
         },
         {
-          "statement": "‘Gdje je Mostar?’ asks where Mostar is.",
+          "statement": "Gdje je Mostar asks where Mostar is on the map.",
           "answer": true
         },
         {
-          "statement": "‘Danas’ means tomorrow.",
+          "statement": "Danas means tomorrow in the day pair words.",
           "answer": false
         },
         {
-          "statement": "Mrvica is a mačka at Amira’s café.",
+          "statement": "Mrvica is a mačka at Amira café table.",
+          "answer": true
+        },
+        {
+          "statement": "Koliko košta asks the price of kahva at the counter.",
+          "answer": true
+        },
+        {
+          "statement": "Pet je sati popodne means five in the morning.",
+          "answer": false
+        },
+        {
+          "statement": "Kahvu molim orders coffee politely at the café.",
           "answer": true
         }
       ]
@@ -267,70 +426,137 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write “hello” as taught in Lessons 1 to 6 (zdravo).",
-      "hint": "zd-…",
+      "prompt": "Write hello as taught in Lessons 1 to 6.",
+      "hint": "Starts with zd",
       "answer": "zdravo"
     },
     {
       "id": "pr2",
-      "prompt": "Type. I am Ana.",
-      "hint": "Ja sam…",
+      "prompt": "Type I am Ana in a full line.",
+      "hint": "Ja sam plus Ana",
       "answer": "Ja sam Ana"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian café word for coffee.",
-      "hint": "With h",
+      "prompt": "Write the Bosnian café word for coffee with h.",
+      "hint": "Letter h inside",
       "answer": "kahva"
     },
     {
       "id": "pr4",
-      "prompt": "Write ‘my sister’ (moja + sestra).",
-      "hint": "Feminine possessive",
+      "prompt": "Write my sister in Bosnian with the feminine possessive.",
+      "hint": "Moja plus sestra",
       "answer": "Moja sestra"
     },
     {
       "id": "pr5",
-      "prompt": "Type. Where is Mostar? (include ?)",
-      "hint": "Gdje je…?",
+      "prompt": "Type where is Mostar with the question mark.",
+      "hint": "Gdje je plus Mostar",
       "answer": "Gdje je Mostar?"
     },
     {
       "id": "pr6",
-      "prompt": "Write ‘here’ in Bosnian.",
-      "hint": "ov-…",
+      "prompt": "Write here in Bosnian.",
+      "hint": "Starts with ov",
       "answer": "ovdje"
     },
     {
       "id": "pr7",
-      "prompt": "Type the time question (include ?).",
-      "hint": "Koliko je…?",
+      "prompt": "Type the time question with the question mark.",
+      "hint": "Koliko je plus sati",
       "answer": "Koliko je sati?"
     },
     {
       "id": "pr8",
-      "prompt": "Write the word for week (sedmica).",
-      "hint": "sed-…",
+      "prompt": "Write the word for week in Bosnian.",
+      "hint": "Starts with sed",
       "answer": "sedmica"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write four in Bosnian with special letter č.",
+      "hint": "Include č at the start",
+      "answer": "četiri"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write cat in Bosnian with special letter č.",
+      "hint": "Include č in the middle",
+      "answer": "mačka"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type Emir is my friend in a full line.",
+      "hint": "Emir je moj plus prijatelj",
+      "answer": "Emir je moj prijatelj"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type today is Friday in a full line.",
+      "hint": "Danas je plus petak",
+      "answer": "Danas je petak"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type tomorrow is Saturday in a full line.",
+      "hint": "Sutra je plus subota",
+      "answer": "Sutra je subota"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write please in Bosnian.",
+      "hint": "Starts with mo",
+      "answer": "molim"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write today in Bosnian.",
+      "hint": "Starts with da",
+      "answer": "danas"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type coffee please with the kahvu form.",
+      "hint": "Kahvu plus molim",
+      "answer": "Kahvu, molim"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write Wednesday in Bosnian.",
+      "hint": "Starts with sri",
+      "answer": "srijeda"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type it is five o'clock in Bosnian.",
+      "hint": "Pet je plus sati",
+      "answer": "Pet je sati"
     }
   ],
   "funFacts": [
     {
       "title": "Jajce, town on a waterfall",
-      "body": "Jajce puts a waterfall inside ordinary town life. The Pliva River drops beside the old town in a rare urban cascade. The same place was also a medieval royal seat of the Bosnian kingdom. A review postcard from Jajce keeps both nature and history on Ana’s map."
+      "imageId": null,
+      "body": "Jajce puts a waterfall inside ordinary town life in central Bosnia today. The Pliva River drops beside the old town in a rare urban cascade through the streets. The same place was also a medieval royal seat of the Bosnian kingdom in old centuries. A review postcard from Jajce keeps both nature and history on Ana map at the table. Emir slides the waterfall card beside the diary while Amira pours fresh kahva for everyone. Ana writes vodopad beside Jajce in her notebook margin with a happy underline today. The waterfall town teaches Ana that a review map grows with every new postcard on the table. Emir promises a real visit to the falling water when the book journey reaches central Bosnia. Ana traces the falling water on the card with one fingertip today.",
+      "bodyBs": "Jajce stavlja vodopad u obični gradski život u srednjoj Bosni danas. Rijeka Pliva ide pored starog grada u širokom vodopadu kroz ulice danas. Isto mjesto je također bilo srednjovjekovno kraljevsko sjedište bosanskog kraljevstva. Razglednica iz Jajca drži i prirodu i historiju na karti Ane za stolom u kafiću. Emir ima karticu vodopada pored dnevnika dok Amira sipa svježu kahvu za sve danas. Grad vodopada uči Anu da karta ponavljanja raste sa svakom razglednicom na stolu. Ana gleda padajuću vodu na kartici prstom polako za stolom u kafiću danas ovdje sada."
     },
     {
       "title": "Blagaj and the Buna spring",
-      "body": "Blagaj is built around one of the region’s strongest karst springs. A Dervish tekija sits under a cliff where the Buna River bursts from the rock. The scene ties water, stone, and spiritual history into one view. Emir adds it to the review so Bosnia and Herzegovina never shrinks to two tourist cities."
+      "imageId": null,
+      "body": "Blagaj is built around one of the region strongest karst springs in Herzegovina today. A Dervish tekija sits under a cliff where the Buna River bursts from the rock face. The scene ties water, stone, and spiritual history into one view from the card table. Emir adds it to the review so Bosnia and Herzegovina never shrinks to two tourist cities. Ana writes Buna beside Blagaj and points at the cliff picture with her fingertip today. The spring card cools the café table with green south country air in imagination. Ana traces the cliff edge on the card with her fingertip and whispers Buna spring in Bosnian. The tekija picture joins Jajce on the diary stack as a second green journey promise today. The cliff spring cools every review table in the café today.",
+      "bodyBs": "Blagaj je građen oko jednog od najjačih kraških izvora u regiji u Hercegovini danas. Derviška tekija je ispod litice gdje rijeka Buna dolazi iz stijene u planini danas. Prizor veže vodu, kamen i duhovnu historiju u jedan pogled sa stola za karte. Emir dodaje tekiju ponavljanju tako da zemlja nikada ne postane dva turistička grada. Ana piše Bunu pored Blagaja i pokazuje na sliku litice prstom danas u kafiću. Ana prati ivicu litice na kartici prstom i kaže Buna izvor tiho na bosanskom. Izvor ispod litice je hladan za stolom u kafiću danas ovdje."
     },
     {
       "title": "Počitelj’s stone stack",
-      "body": "Počitelj climbs a Herzegovina hillside in stacked stone houses. A fortress silhouette watches over the old settlement. The town sits above the Neretva corridor as a preserved Ottoman-era place. One more postcard like this keeps Section 1 review geographically honest.",
-      "imageId": "mostar-market"
+      "imageId": "mostar-market",
+      "body": "Počitelj climbs a Herzegovina hillside in stacked stone houses above the Neretva valley. A fortress silhouette watches over the old settlement from the green hilltop today. The town sits above the Neretva corridor as a preserved Ottoman-era place in the south. One more postcard like this keeps Section 1 review geographically honest at the table. Emir points at the fortress card while Ana writes stari grad under the stone houses drawing. The stacked village teaches Ana that south means more than one bridge town in Herzegovina. Ana counts the stone terraces on the card with her fingertip from the valley to the fortress. Emir laughs because Počitelj makes every southward finger point feel earned in the lesson. Ana imagines climbing the stone steps to the fortress in bright summer light.",
+      "bodyBs": "Počitelj je na hercegovačkom brdu sa složenim kamenim kućama iznad doline Neretve. Silueta tvrđave gleda stari grad s vrha zelenog brda danas u popodnevnom svjetlu. Grad sjedi iznad koridora Neretve kao očuvano mjesto iz osmanskog doba na jugu. Još jedna razglednica poput ove drži ponavljanje prve sekcije geografski poštenim. Emir pokazuje na karticu tvrđave dok Ana piše stari grad ispod crteža kamenih kuća. Ana broji kamene terase na kartici prstom od doline do tvrđave danas. Ana gleda kamene stepenice na kartici i kaže polako stari grad naglas danas ovdje sada."
     },
     {
       "title": "Banja Luka on the mental map",
-      "body": "Banja Luka belongs on Ana’s mental map of the country. Farther north, the city spreads along the Vrbas with the Kastel fortress. Reviews should keep adding real towns beyond the usual postcard pair. That habit stops Bosnia and Herzegovina from shrinking to Sarajevo and Mostar alone."
+      "imageId": null,
+      "body": "Banja Luka belongs on Ana mental map of the country beyond the Sarajevo café table. Farther north, the city spreads along the Vrbas with the Kastel fortress by the river. Reviews should keep adding real towns beyond the usual postcard pair in every week. That habit stops Bosnia and Herzegovina from shrinking to Sarajevo and Mostar alone today. Emir mentions the northern city while the diary stack grows across the wooden table surface. Ana writes Banja Luka beside Vrbas in her notebook as a future northward dream today. The northern city reminds the review that Bosnia and Herzegovina stretches far beyond two famous bridges. Emir folds the Banja Luka thought into the diary stack beside Jajce and Blagaj cards. Ana adds sjever to her map words beside jug from the Mostar lesson today.",
+      "bodyBs": "Banja Luka je na mentalnoj karti Ane o zemlji izvan stola u kafiću u Sarajevu. Dalje na sjeveru grad se širi uz Vrbas s tvrđavom Kastel pored rijeke danas. Ponavljanja trebaju dodavati prave gradove izvan uobičajenog para razglednica svake sedmice. Ta navika sprječava da zemlja postane samo Sarajevo i Mostar danas za stolom. Emir spominje sjeverni grad dok hrpa dnevnika raste preko drvene površine stola. Sjeverni grad podsjeća ponavljanje da zemlja ide daleko izvan dva poznata mosta. Ana dodaje sjever riječima karte pored juga iz lekcije o Mostaru ovdje danas."
     }
   ],
   "resources": [
@@ -356,7 +582,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "‘Zdravo’ means…",
+        "skill": "vocabulary",
+        "question": "Zdravo means which greeting in English?",
         "options": [
           "Goodbye",
           "Hello",
@@ -364,12 +591,12 @@
           "Coffee"
         ],
         "correctIndex": 1,
-        "explanation": "Zdravo = hi / hello (Lesson 1).",
-        "skill": "vocabulary"
+        "explanation": "Zdravo means hello in the informal greeting set from Lesson 1. Ana says zdravo at the fountain and at the café door today."
       },
       {
         "id": "q2",
-        "question": "Which forms are ‘I am / you are / he is’?",
+        "skill": "grammar",
+        "question": "Which forms are I am, you are, and he is?",
         "options": [
           "sam / si / je",
           "moj / moja / tvoj",
@@ -377,12 +604,12 @@
           "danas / sutra / petak"
         ],
         "correctIndex": 0,
-        "explanation": "Biti in. Sam, si, je (Lesson 2).",
-        "skill": "dialogue"
+        "explanation": "Sam, si, and je are the biti forms for I am, you are, and he is. Drill ja sam, ti si, and on je in one breath."
       },
       {
         "id": "q3",
-        "question": "‘Kahvu, molim’ is how you…",
+        "skill": "dialogue",
+        "question": "Kahvu, molim is how you do what at Amira?",
         "options": [
           "Ask the time",
           "Order coffee politely",
@@ -390,12 +617,12 @@
           "Name your sister"
         ],
         "correctIndex": 1,
-        "explanation": "Café order line from Lesson 3.",
-        "skill": "vocabulary"
+        "explanation": "Kahvu molim orders coffee politely at the café counter in Lesson 3. Add molim and a smile toward Amira behind the tray."
       },
       {
         "id": "q4",
-        "question": "Choose the correct phrase:",
+        "skill": "grammar",
+        "question": "Choose the correct phrase for my sister.",
         "options": [
           "moj sestra",
           "moja sestra",
@@ -403,12 +630,12 @@
           "tvoj majka"
         ],
         "correctIndex": 1,
-        "explanation": "Sestra is feminine → moja sestra (Lesson 4).",
-        "skill": "grammar"
+        "explanation": "Moja sestra matches feminine sestra with moja in Lesson 4. Let the noun ending choose between moj and moja."
       },
       {
         "id": "q5",
-        "question": "Mrvica is…",
+        "skill": "culture",
+        "question": "Mrvica is a what at Amira café in the story?",
         "options": [
           "A river",
           "A mačka",
@@ -416,12 +643,12 @@
           "A bridge only"
         ],
         "correctIndex": 1,
-        "explanation": "Mrvica je mačka. The café cat.",
-        "skill": "culture"
+        "explanation": "Mrvica je mačka means the café cat in the family lesson. She sits on chair backs and watches lokum at the table."
       },
       {
         "id": "q6",
-        "question": "‘Ovdje’ means…",
+        "skill": "vocabulary",
+        "question": "Ovdje means which location word in English?",
         "options": [
           "There",
           "Here",
@@ -429,12 +656,12 @@
           "Thursday"
         ],
         "correctIndex": 1,
-        "explanation": "Ovdje = here. Tamo = there (Lesson 5).",
-        "skill": "vocabulary"
+        "explanation": "Ovdje means here near your hand and tamo means there far away. Point flat for ovdje and south for tamo on the map."
       },
       {
         "id": "q7",
-        "question": "How do you ask where Mostar is?",
+        "skill": "dialogue",
+        "question": "How do you ask where Mostar is in Bosnian?",
         "options": [
           "Koliko je Mostar?",
           "Gdje je Mostar?",
@@ -442,12 +669,12 @@
           "Mostar molim?"
         ],
         "correctIndex": 1,
-        "explanation": "Gdje je Mostar? (Lesson 5).",
-        "skill": "culture"
+        "explanation": "Gdje je Mostar asks where Mostar is with gdje plus je. Answer Tamo na jugu with a finger pointing south."
       },
       {
         "id": "q8",
-        "question": "‘Sutra’ means…",
+        "skill": "vocabulary",
+        "question": "Sutra means which day word in English?",
         "options": [
           "Today",
           "Tomorrow",
@@ -455,12 +682,12 @@
           "Evening"
         ],
         "correctIndex": 1,
-        "explanation": "Sutra = tomorrow (Lesson 6).",
-        "skill": "vocabulary"
+        "explanation": "Sutra means tomorrow beside danas for today in the day pair. Sutra je subota plans the river morning tomorrow."
       },
       {
         "id": "q9",
-        "question": "‘Koliko je sati?’ asks…",
+        "skill": "dialogue",
+        "question": "Koliko je sati asks which daily question?",
         "options": [
           "How much does it cost?",
           "What time is it?",
@@ -468,34 +695,202 @@
           "Who is Emir?"
         ],
         "correctIndex": 1,
-        "explanation": "Time question from Lesson 6. Koliko košta? Asked price back in Lesson 3.",
-        "skill": "dialogue"
+        "explanation": "Koliko je sati asks what time it is in Lesson 6 clock talk. Koliko košta asked the price back in Lesson 3 café talk."
       },
       {
         "id": "q10",
-        "question": "Jajce is famous for…",
+        "skill": "culture",
+        "question": "Jajce is famous for which town waterfall?",
         "options": [
           "A desert",
           "A waterfall in the town (Pliva)",
-          "Bosnia’s only airport",
+          "Bosnia only airport",
           "A type of coffee cup"
         ],
         "correctIndex": 1,
-        "explanation": "Jajce’s Pliva waterfall falls beside the old town. A postcard beyond Sarajevo/Mostar.",
-        "skill": "culture"
+        "explanation": "Jajce Pliva waterfall falls beside the old town in central Bosnia. The postcard widens the review beyond Sarajevo and Mostar."
       },
       {
-        "id": "q-listen-7",
+        "id": "q11",
         "skill": "listening",
         "question": "Best first move with a new Bosnian audio clip?",
         "options": [
           "Read the full English transcript first",
-          "Listen once for gist, then check a few anchors",
+          "Listen once for gist then check a few anchors",
           "Ignore audio and only study the quiz",
           "Translate every word before pressing play"
         ],
         "correctIndex": 1,
-        "explanation": "Gist first. Then hunt for a few known words. That is A1 listening."
+        "explanation": "Listen once for gist and then hunt for a few known anchors in speech. Familiar toolkit words are your first wins at A1."
+      },
+      {
+        "id": "q12",
+        "skill": "vocabulary",
+        "question": "Dobar dan is the polite greeting for which hours?",
+        "options": [
+          "midnight only",
+          "daytime with strangers",
+          "never in cafés",
+          "only in writing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar dan greets people politely in daytime hours from Lesson 1. Ana says dobar dan at the café counter and fountain."
+      },
+      {
+        "id": "q13",
+        "skill": "grammar",
+        "question": "Emir je moj prijatelj uses which possessive group?",
+        "options": [
+          "feminine moja",
+          "masculine moj",
+          "your tvoja",
+          "no possessive"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je moj prijatelj matches masculine prijatelj with moj. Claim Emir with moj beside the café tray today."
+      },
+      {
+        "id": "q14",
+        "skill": "vocabulary",
+        "question": "Četiri and šest need which letters typed correctly?",
+        "options": [
+          "plain English letters only",
+          "special letters č and š",
+          "numbers only",
+          "no letters at all"
+        ],
+        "correctIndex": 1,
+        "explanation": "Četiri needs č and šest needs š in the number chant spelling. Type special letters every time in practice answers."
+      },
+      {
+        "id": "q15",
+        "skill": "culture",
+        "question": "Blagaj tekija sits under a cliff at which spring?",
+        "options": [
+          "Una river spring",
+          "Buna river spring",
+          "Vrbas river spring",
+          "Neretva bridge spring"
+        ],
+        "correctIndex": 1,
+        "explanation": "Blagaj tekija sits at the Buna spring under a high cliff in Herzegovina. Ana writes Buna beside the spring postcard today."
+      },
+      {
+        "id": "q16",
+        "skill": "dialogue",
+        "question": "Ana wants one coffee at the counter. Best line?",
+        "options": [
+          "Doviđenja, kahva",
+          "Jednu kahvu, molim.",
+          "Koliko je sati kahva?",
+          "Ja sam kahva danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jednu kahvu molim orders one coffee politely at the counter. Kahvu is the ordering form you hear at every café."
+      },
+      {
+        "id": "q17",
+        "skill": "vocabulary",
+        "question": "Danas je petak popodne joins which time pieces?",
+        "options": [
+          "place and price",
+          "today, Friday, afternoon",
+          "question and answer",
+          "name and origin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Danas je petak popodne joins today, Friday, and afternoon in one line. The full day line works at the café table today."
+      },
+      {
+        "id": "q18",
+        "skill": "grammar",
+        "question": "Mi smo kod Amire u Sarajevu uses which pattern?",
+        "options": [
+          "koliko plus price",
+          "mi smo plus kod plus a person",
+          "gdje plus a place",
+          "zovem se plus a name"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mi smo kod Amire u Sarajevu places the group with kod plus Amire. Kod plus a person opens homes and cafés daily."
+      },
+      {
+        "id": "q19",
+        "skill": "culture",
+        "question": "Počitelj stari grad stands above which valley?",
+        "options": [
+          "Una valley",
+          "Neretva valley",
+          "Vrbas valley",
+          "Miljacka valley"
+        ],
+        "correctIndex": 1,
+        "explanation": "Počitelj stari grad stands above the Neretva valley in Herzegovina hills. The fortress card widens the review map southward today."
+      },
+      {
+        "id": "q20",
+        "skill": "vocabulary",
+        "question": "Sedmica je gotova means the week is what?",
+        "options": [
+          "finished",
+          "starting",
+          "tomorrow",
+          "yesterday"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sedmica je gotova means the week is finished in the diary caption. Ana writes it under the last foto of the week."
+      },
+      {
+        "id": "q21",
+        "skill": "dialogue",
+        "question": "Choose the fastest correct café toolkit round.",
+        "options": [
+          "Goodbye, price, map",
+          "Greeting, order, price, time",
+          "River, bridge, cat, napkin",
+          "Name, city, clock, sleep"
+        ],
+        "correctIndex": 1,
+        "explanation": "Greeting, order, price, and time is the fast café toolkit round. Zdravo, Kahvu molim, Koliko košta, Koliko je sati."
+      },
+      {
+        "id": "q22",
+        "skill": "grammar",
+        "question": "Ona je moja prijateljica matches Amira because prijateljica is?",
+        "options": [
+          "masculine",
+          "feminine",
+          "a place",
+          "a number"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ona je moja prijateljica matches feminine prijateljica with moja. Point at Amira behind the counter to practice the line."
+      },
+      {
+        "id": "q23",
+        "skill": "vocabulary",
+        "question": "Kći needs which special letter in the family word?",
+        "options": [
+          "č",
+          "ć",
+          "š",
+          "ž"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kći carries the special letter ć in the daughter word. Type kći with ć every time in family practice answers."
+      },
+      {
+        "id": "q24",
+        "skill": "culture",
+        "question": "Banja Luka on the mental map sits along which river?",
+        "options": [
+          "Neretva",
+          "Vrbas",
+          "Una",
+          "Buna"
+        ],
+        "correctIndex": 1,
+        "explanation": "Banja Luka spreads along the Vrbas with Kastel fortress by the river. The northern city keeps the map bigger than two postcards."
       }
     ]
   },
@@ -508,7 +903,7 @@
     },
     {
       "bosnian": "foto",
-      "english": "photo",
+      "english": "photo (short / casual)",
       "partOfSpeech": "noun",
       "day": 7
     },
@@ -520,7 +915,7 @@
     },
     {
       "bosnian": "zdravo",
-      "english": "hello",
+      "english": "hi / hello",
       "partOfSpeech": "interjection",
       "day": 7
     },
@@ -559,6 +954,42 @@
       "english": "Mostar",
       "partOfSpeech": "proper noun",
       "day": 7
+    },
+    {
+      "bosnian": "dobar dan",
+      "english": "good day",
+      "partOfSpeech": "interjection",
+      "day": 7
+    },
+    {
+      "bosnian": "molim",
+      "english": "please",
+      "partOfSpeech": "interjection",
+      "day": 7
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "partOfSpeech": "interjection",
+      "day": 7
+    },
+    {
+      "bosnian": "prijatelj",
+      "english": "friend (male)",
+      "partOfSpeech": "noun",
+      "day": 7
+    },
+    {
+      "bosnian": "danas",
+      "english": "today",
+      "partOfSpeech": "adverb",
+      "day": 7
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "partOfSpeech": "adverb",
+      "day": 7
     }
   ],
   "images": [
@@ -581,16 +1012,6 @@
       "author": "Yakamooda",
       "license": "CC BY-SA 4.0",
       "credit": "Tekija Blagaj at the Buna spring"
-    },
-    {
-      "id": "pocitelj",
-      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "author": "Pudelek (Marcin Szala)",
-      "license": "CC BY-SA 3.0",
-      "credit": "Počitelj panorama"
     },
     {
       "id": "civic-schools",
@@ -621,6 +1042,46 @@
       "author": "Richard Mortel from Riyadh, Saudi Arabia",
       "license": "CC BY 2.0",
       "credit": "Old-town market street"
+    },
+    {
+      "id": "hero-bih-pliva-waterfall-1-jpg",
+      "alt": "Polygon painting of the Pliva waterfall falling through the old town of Jajce.",
+      "localPath": "/images/book1/day-07-hero-bih-pliva-waterfall-1-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/BiH_Pliva_waterfall_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABiH_Pliva_waterfall_1.jpg",
+      "author": "Whitepixels",
+      "license": "CC0",
+      "credit": "BiH Pliva waterfall 1.jpg"
+    },
+    {
+      "id": "detail-blagaj-tekke-the-spring-of-the-buna-river-bosnia",
+      "alt": "Polygon painting of the Dervish tekija at the Buna river spring in Blagaj under a cliff.",
+      "localPath": "/images/book1/day-07-detail-blagaj-tekke-the-spring-of-the-buna-river-bosnia.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Blagaj_Tekke%2C_the_spring_of_the_Buna_river%2C_Bosnia_and_Herzegovina_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABlagaj_Tekke%2C_the_spring_of_the_Buna_river%2C_Bosnia_and_Herzegovina_01.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Blagaj Tekke, the spring of the Buna river, Bosnia and Herzegovina 01.jpg"
+    },
+    {
+      "id": "funfact-banjalucka-tvrdjava-kastel-04-jpg",
+      "alt": "Polygon painting of Kastel fortress by the Vrbas river in Banja Luka.",
+      "localPath": "/images/book1/day-07-funfact-banjalucka-tvrdjava-kastel-04-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Banjalucka_tvrdjava_Kastel_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABanjalucka_tvrdjava_Kastel_04.jpg",
+      "author": "Zmajoliki",
+      "license": "CC BY-SA 4.0",
+      "credit": "Banjalucka tvrdjava Kastel 04.jpg"
+    },
+    {
+      "id": "conversation-bosnia-pocitelj-05-jpg",
+      "alt": "Polygon painting of the fortress tower of Počitelj rising above green hills in Herzegovina.",
+      "localPath": "/images/book1/day-07-conversation-bosnia-pocitelj-05-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bosnia_-_Pocitelj_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnia_-_Pocitelj_-_05.jpg",
+      "author": "Adam Jones Adam63",
+      "license": "CC BY-SA 3.0",
+      "credit": "Bosnia - Pocitelj - 05.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -683,33 +1144,29 @@
   },
   "speakTargets": [
     0,
-    3
+    3,
+    6
   ],
   "canDoChecks": [
     {
       "id": "cd1",
       "kind": "speak",
-      "prompt": "Greet someone with zdravo or dobar dan aloud."
+      "prompt": "Greet with zdravo or dobar dan and introduce yourself with Ja sam plus your name aloud."
     },
     {
       "id": "cd2",
-      "kind": "speak",
-      "prompt": "Say Ja sam… and your name."
+      "kind": "listen",
+      "prompt": "Understand kahvu molim in a slow line without reading English first in the clip."
     },
     {
       "id": "cd3",
-      "kind": "listen",
-      "prompt": "Understand kahvu, molim in a slow line without reading English first."
+      "kind": "speak",
+      "prompt": "Ask Gdje je plus a place and Koliko je sati in one fast café round today."
     },
     {
       "id": "cd4",
-      "kind": "speak",
-      "prompt": "Ask Gdje je… about a place on a map."
-    },
-    {
-      "id": "cd5",
       "kind": "write",
-      "prompt": "Type three Section 1 words with correct čćšžđ."
+      "prompt": "Type three Section 1 words with correct č, ć, š, ž, and đ letters in your answers."
     }
   ],
   "section": 1,
@@ -723,7 +1180,7 @@
       },
       {
         "bosnian": "Pet je sati.",
-        "english": "It is five o’clock."
+        "english": "It is five o'clock."
       },
       {
         "bosnian": "Danas je petak.",

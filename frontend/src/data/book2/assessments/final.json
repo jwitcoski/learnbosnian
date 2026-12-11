@@ -1,0 +1,365 @@
+{
+  "id": "book2-final",
+  "book": 2,
+  "kind": "final",
+  "coversDays": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "title": "Book 2 final test",
+  "titleEn": "Book 2 final test",
+  "intro": "The whole book. This test has 48 questions in three parts of 16 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Words from all four sections. Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the survival sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1", "part": "match", "question": "jučer",
+      "options": ["tomorrow", "yesterday", "last week", "before"],
+      "correctIndex": 1,
+      "explanation": "Jučer means yesterday in the first past tense lesson. Prošle sedmice means last week in the same word set.",
+      "skill": "vocabulary", "remediationDay": 1
+    },
+    {
+      "id": "q2", "part": "match", "question": "sutra",
+      "options": ["yesterday", "today", "next week", "tomorrow"],
+      "correctIndex": 3,
+      "explanation": "Sutra means tomorrow in the future tense lesson vocabulary. Sutra ću ići u Mostar autobusom opens that lesson story.",
+      "skill": "vocabulary", "remediationDay": 8
+    },
+    {
+      "id": "q3", "part": "match", "question": "bez šećera",
+      "options": ["without sugar", "with sugar", "with a little sugar", "sugar on the table"],
+      "correctIndex": 0,
+      "explanation": "Bez šećera means without sugar in the café order lesson. Ana naručuje kahvu bez šećera every morning there.",
+      "skill": "vocabulary", "remediationDay": 16
+    },
+    {
+      "id": "q4", "part": "match", "question": "pošta",
+      "options": ["letter", "envelope", "post office", "postman"],
+      "correctIndex": 2,
+      "explanation": "Pošta means post office in the letter lesson vocabulary. Ana je otišla u poštu s pismom u torbi pažljivo.",
+      "skill": "vocabulary", "remediationDay": 29
+    },
+    {
+      "id": "q5", "part": "gap", "question": "Ana je ____ jučer u kafiću cijelo jutro sama.",
+      "options": ["radio", "radili", "radila", "radile"],
+      "correctIndex": 2,
+      "explanation": "Ana je radila uses the feminine past form for Ana yesterday. Radio belongs to a masculine subject in the sentence.",
+      "skill": "grammar", "remediationDay": 1
+    },
+    {
+      "id": "q6", "part": "gap", "question": "Sutra ću ____ u Mostar autobusom rano ujutro sama.",
+      "options": ["ići", "ide", "išla", "idem"],
+      "correctIndex": 0,
+      "explanation": "Sutra ću ići uses the infinitive after ću for tomorrow. Išla belongs to the past journey that already happened.",
+      "skill": "grammar", "remediationDay": 8
+    },
+    {
+      "id": "q7", "part": "gap", "question": "Ana je donijela dokumente ____ u kafić danas ujutro rano.",
+      "options": ["Amira", "Amiru", "Amirom", "Amiri"],
+      "correctIndex": 3,
+      "explanation": "Dokumente Amiri uses the dative form for the recipient Amira. Amiru would name Amira as a direct object instead.",
+      "skill": "grammar", "remediationDay": 15
+    },
+    {
+      "id": "q8", "part": "gap", "question": "Gost je ____ račun na šalteru i rekao hvala lijepa danas.",
+      "options": ["platila", "platio", "platiti", "platim"],
+      "correctIndex": 1,
+      "explanation": "Gost je platio račun uses the masculine past form for paying. Platila belongs to a feminine subject in the sentence.",
+      "skill": "grammar", "remediationDay": 22
+    },
+    {
+      "id": "q9", "part": "talk", "question": "Emir: Šta si radila jučer, Ana? Ana: _____",
+      "options": ["Ja sam radila jučer u maloj prodavnici cijelo jutro ovdje.", "Ti si radio jučer u Baščaršiji cijelo jutro ovdje.", "Mi smo radili jučer u kafiću cijelo jutro zajedno.", "Sutra ću raditi ujutro u malom kafiću ovdje."],
+      "correctIndex": 0,
+      "explanation": "Ana answers with her own past work yesterday morning. Ja sam radila matches Emir asking what she did yesterday.",
+      "skill": "dialogue", "remediationDay": 1
+    },
+    {
+      "id": "q10", "part": "talk", "question": "Emir: Da li ćemo sutra putovati u Mostar autobusom rano ujutro, Ana? Ana: _____",
+      "options": ["Mi smo išli u Travnik jučer rano ujutro zajedno.", "Sutra ću ići na pijacu rano ujutro prije putovanja.", "Sutra ćemo putovati u Mostar rano ujutro zajedno.", "Sljedeće sedmice ćemo putovati u Mostar zajedno rano."],
+      "correctIndex": 2,
+      "explanation": "Ana confirms the tomorrow group trip to Mostar by bus. Sutra ćemo putovati answers Emir asking about tomorrow morning.",
+      "skill": "dialogue", "remediationDay": 8
+    },
+    {
+      "id": "q11", "part": "talk", "question": "Ana: Gdje si stajao jučer, Emire, ispod vodopada ili gore? Emir: _____",
+      "options": ["Vodopad je visok danas i voda je zelena ovdje.", "Stajao sam na mostu u Jajcu i gledao sam rijeku Plivu jučer ovdje.", "Ana je stajala na mostu i gledala rijeku Plivu.", "Sutra ćemo šetati trgom i gledati Plivu zajedno ovdje."],
+      "correctIndex": 1,
+      "explanation": "Emir answers where he stood yesterday in Jajce. He stood on the bridge and watched the Pliva river there.",
+      "skill": "dialogue", "remediationDay": 19
+    },
+    {
+      "id": "q12", "part": "talk", "question": "Amira: Da li si razbila šoljicu i ispričala si se pristojno tada? Ana: _____",
+      "options": ["Pobjegla je kroz vrata kuhinje i ja sam je tražila cijelo jutro.", "Putovala sam u Travnik i Mostar i pričala sam vam priče puta.", "Počet ću nastavu sutra i učit ću riječi s Emirom svako jutro.", "Razbila sam šoljicu i rekla sam oprostite mi molim vas."],
+      "correctIndex": 3,
+      "explanation": "Ana confirms breaking the small cup and apologising politely. Her past answer matches Amira asking about that morning.",
+      "skill": "dialogue", "remediationDay": 30
+    },
+    {
+      "id": "q13", "part": "match", "question": "pobjegla",
+      "options": ["went out", "opened", "waited", "escaped"],
+      "correctIndex": 3,
+      "explanation": "Pobjegla means escaped in the feminine singular past form. Mrvica je pobjegla kroz kuhinjska vrata tells that story.",
+      "skill": "vocabulary", "remediationDay": 4
+    },
+    {
+      "id": "q14", "part": "match", "question": "pojesti",
+      "options": ["to eat in progress", "to eat up", "to drink up", "to buy"],
+      "correctIndex": 1,
+      "explanation": "Pojesti means to eat up and finish the food completely. Jesti names eating that is still in progress instead.",
+      "skill": "vocabulary", "remediationDay": 11
+    },
+    {
+      "id": "q15", "part": "match", "question": "hladnije",
+      "options": ["colder", "warmer", "more southern", "quieter"],
+      "correctIndex": 0,
+      "explanation": "Hladnije means colder in the comparative weather lesson vocabulary. Sarajevo je hladnije zimi od Trebinja states that comparison.",
+      "skill": "vocabulary", "remediationDay": 18
+    },
+    {
+      "id": "q16", "part": "match", "question": "pečat",
+      "options": ["signature", "form", "stamp", "certificate"],
+      "correctIndex": 2,
+      "explanation": "Pečat means stamp in the municipality lesson vocabulary set. Službenik stavlja pečat na dokument for Ana there.",
+      "skill": "vocabulary", "remediationDay": 24
+    },
+    {
+      "id": "q17", "part": "match", "question": "pijaca",
+      "options": ["shop", "market", "station", "square"],
+      "correctIndex": 1,
+      "explanation": "Pijaca means market in the shopping lesson vocabulary set. Ana je kupila povrće na pijaci jučer ujutro sama.",
+      "skill": "vocabulary", "remediationDay": 3
+    },
+    {
+      "id": "q18", "part": "match", "question": "dogovor",
+      "options": ["promise", "schedule", "board", "agreement"],
+      "correctIndex": 3,
+      "explanation": "Dogovor means agreement in the promises lesson vocabulary set. Obećanje means promise in that same lesson instead.",
+      "skill": "vocabulary", "remediationDay": 13
+    },
+    {
+      "id": "q19", "part": "match", "question": "sol",
+      "options": ["sugar", "lake", "salt", "sand"],
+      "correctIndex": 2,
+      "explanation": "Sol means salt in the Tuzla lesson vocabulary set. Tuzla is a city of salt in Bosnia today.",
+      "skill": "culture", "remediationDay": 20
+    },
+    {
+      "id": "q20", "part": "match", "question": "premijera",
+      "options": ["premiere", "film", "concert", "stage"],
+      "correctIndex": 0,
+      "explanation": "Premijera means premiere in the festival lesson vocabulary set. Premijera filma begins tomorrow evening at the cinema.",
+      "skill": "vocabulary", "remediationDay": 28
+    },
+    {
+      "id": "q21", "part": "match", "question": "greška",
+      "options": ["apology", "mistake", "problem", "lesson"],
+      "correctIndex": 1,
+      "explanation": "Greška means mistake in the apologies lesson vocabulary set. Ana je napravila grešku u kafiću danas ujutro.",
+      "skill": "vocabulary", "remediationDay": 6
+    },
+    {
+      "id": "q22", "part": "match", "question": "kišobran",
+      "options": ["sun", "rain", "jacket", "umbrella"],
+      "correctIndex": 3,
+      "explanation": "Kišobran means umbrella in the weather lesson vocabulary set. Kiša means rain and falls in that same lesson.",
+      "skill": "vocabulary", "remediationDay": 10
+    },
+    {
+      "id": "q23", "part": "match", "question": "pogled",
+      "options": ["street", "bridge", "view", "square"],
+      "correctIndex": 2,
+      "explanation": "Pogled means view in the Jajce lesson vocabulary set. Pogled na vodopad s mosta is beautiful there today.",
+      "skill": "vocabulary", "remediationDay": 19
+    },
+    {
+      "id": "q24", "part": "match", "question": "sjećanje",
+      "options": ["story", "memory", "year", "future"],
+      "correctIndex": 1,
+      "explanation": "Sjećanje means memory in the year later lesson vocabulary. Sjećanje na prvu sedmicu stays dear to Ana today.",
+      "skill": "vocabulary", "remediationDay": 30
+    },
+    {
+      "id": "q25", "part": "gap", "question": "Ana je ____ u Travnik autobusom jučer rano ujutro.",
+      "options": ["išao", "išli", "išla", "ići"],
+      "correctIndex": 2,
+      "explanation": "Ana je išla uses the feminine past form for going yesterday. Išao belongs to a masculine subject in the sentence.",
+      "skill": "grammar", "remediationDay": 2
+    },
+    {
+      "id": "q26", "part": "gap", "question": "Sutra ćemo ____ ručak zajedno u kuhinji kod Amire.",
+      "options": ["kuha", "kuhala", "kuham", "kuhati"],
+      "correctIndex": 3,
+      "explanation": "Sutra ćemo kuhati uses the infinitive after ćemo for tomorrow. Kuhala belongs to a past cooking sentence instead.",
+      "skill": "grammar", "remediationDay": 9
+    },
+    {
+      "id": "q27", "part": "gap", "question": "Ana pije kahvu ____ šećerom u kafiću danas ujutro.",
+      "options": ["s", "sa", "bez", "kod"],
+      "correctIndex": 1,
+      "explanation": "Sa šećerom is the lesson form with sugar in the drink. The short form s appears in s Emirom instead.",
+      "skill": "grammar", "remediationDay": 17
+    },
+    {
+      "id": "q28", "part": "gap", "question": "Ljekar je ____ Anu u klinici danas ujutro vrlo pažljivo ovdje.",
+      "options": ["pregledao", "pregledala", "pregledati", "pregleda"],
+      "correctIndex": 0,
+      "explanation": "Ljekar je pregledao Anu uses the masculine past form for examining. Pregledala belongs to a feminine subject in the sentence.",
+      "skill": "grammar", "remediationDay": 25
+    },
+    {
+      "id": "q29", "part": "gap", "question": "Amira je pomagala ____ u kuhinji jučer cijelo jutro.",
+      "options": ["baka", "baku", "baki", "bakom"],
+      "correctIndex": 2,
+      "explanation": "Pomagala baki uses the dative form for the person helped. Baku would name grandma as a direct object instead.",
+      "skill": "grammar", "remediationDay": 5
+    },
+    {
+      "id": "q30", "part": "gap", "question": "Moći ću ____ na izlet u subotu ujutro rano.",
+      "options": ["dolazi", "doći", "došla", "dolazim"],
+      "correctIndex": 1,
+      "explanation": "Moći ću doći uses the infinitive after ću for Saturday. Došla belongs to a past arrival sentence instead here.",
+      "skill": "grammar", "remediationDay": 12
+    },
+    {
+      "id": "q31", "part": "gap", "question": "Čaša ____ stoji na stolu u kafiću danas ujutro ovdje.",
+      "options": ["mlijeko", "mlijeku", "mlijekom", "mlijeka"],
+      "correctIndex": 3,
+      "explanation": "Čaša mlijeka uses the genitive form after čaša in the lesson. The glass of milk stands on the table today.",
+      "skill": "grammar", "remediationDay": 16
+    },
+    {
+      "id": "q32", "part": "gap", "question": "Sutra ćemo ____ ugovor za stan ujutro rano ovdje.",
+      "options": ["potpisati", "potpisala", "potpisuje", "potpisujem"],
+      "correctIndex": 0,
+      "explanation": "Sutra ćemo potpisati uses the infinitive after ćemo for tomorrow. Potpisala belongs to a past signing sentence instead.",
+      "skill": "grammar", "remediationDay": 26
+    },
+    {
+      "id": "q33", "part": "gap", "question": "Mrvica se sakrila ispod stola u kafiću danas ujutro. ____ toga smo je tražili cijelo jutro zajedno.",
+      "options": ["Prije", "Poslije", "Sutra", "Jučer"],
+      "correctIndex": 1,
+      "explanation": "Poslije toga smo je tražili continues the story after hiding. The search happened after Mrvica hid under the table.",
+      "skill": "grammar", "remediationDay": 4
+    },
+    {
+      "id": "q34", "part": "gap", "question": "Ana je ____ cijeli hljeb i onda je kahvu popila ujutro.",
+      "options": ["jela", "jede", "pojela", "pojesti"],
+      "correctIndex": 2,
+      "explanation": "Pojela cijeli hljeb pairs with popila to show both finished completely. Jela names eating in progress without that finished endpoint.",
+      "skill": "grammar", "remediationDay": 11
+    },
+    {
+      "id": "q35", "part": "gap", "question": "Trebinje je dalje na jugu od ____ danas ovdje u priči.",
+      "options": ["Sarajevo", "Sarajevu", "Sarajevom", "Sarajeva"],
+      "correctIndex": 3,
+      "explanation": "Od Sarajeva uses the genitive form after od in comparisons. Trebinje je dalje na jugu od Sarajeva is the lesson sentence.",
+      "skill": "grammar", "remediationDay": 18
+    },
+    {
+      "id": "q36", "part": "gap", "question": "Ana će ____ školi sutra ujutro pismom kod stola ovdje.",
+      "options": ["odgovorila", "odgovoriti", "odgovara", "odgovaram"],
+      "correctIndex": 1,
+      "explanation": "Ana će odgovoriti uses the infinitive after će for tomorrow morning. Odgovorila belongs to a past reply sentence instead.",
+      "skill": "grammar", "remediationDay": 29
+    },
+    {
+      "id": "q37", "part": "talk", "question": "Emir: Šta je Ana kupila na pijaci jučer ujutro? Amira: _____",
+      "options": ["Emir je kupio hljeb za Amiru jučer ujutro u pekari.", "Ana je platila deset maraka prodavaču na pijaci jučer.", "Ana je kupila povrće na pijaci jučer ujutro sama.", "Amira je kupila zrelo voće na pijaci jučer ujutro."],
+      "correctIndex": 2,
+      "explanation": "Amira answers that Ana bought vegetables at the market yesterday. Her past answer matches Emir asking about that purchase.",
+      "skill": "dialogue", "remediationDay": 3
+    },
+    {
+      "id": "q38", "part": "talk", "question": "Emir: Kada ćeš doći u kafić sutra ujutro, Ana? Ana: _____",
+      "options": ["Doći ću u kafić sutra ujutro rano na dogovor s tobom ovdje.", "Ana je obećala Emiru da će doći u kafić sutra ujutro rano.", "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.", "Gdje ćeš učiti bosanski sutra ujutro s Emirom u kafiću ovdje?"],
+      "correctIndex": 0,
+      "explanation": "Ana promises coming tomorrow morning to the café meeting. Doći ću answers Emir asking when she will come tomorrow.",
+      "skill": "dialogue", "remediationDay": 13
+    },
+    {
+      "id": "q39", "part": "talk", "question": "Emir: Da li si došao iz Tuzle danas? Prijatelj: _____",
+      "options": ["Ja sam iz Sarajeva i radim kao vodič ovdje.", "Došao sam iz Tuzle i stigao sam u Sarajevo danas ujutro.", "Prijatelj putuje iz Tuzle u Sarajevo autobusom svake sedmice.", "Sutra putujem prema Tuzli i vraćam se kući autobusom."],
+      "correctIndex": 1,
+      "explanation": "The friend confirms coming from Tuzla and arriving today. Došao sam iz Tuzle answers Emir asking that directly.",
+      "skill": "dialogue", "remediationDay": 20
+    },
+    {
+      "id": "q40", "part": "talk", "question": "Ana čuje rođaka na video pozivu: Vidim te na ekranu telefona danas ujutro kod kuće tiho. Ana odgovara rođaku: _____",
+      "options": ["Jučer sam zvala porodicu i pričala sam o klinici i stanu.", "Sutra šaljem fotografije porodici e-poštom i pišem pismo navečer.", "Putovat ću avionom sljedećeg ljeta i posjetit ću porodicu tamo.", "Čujem te dobro danas i vidim te na ekranu telefona jasno."],
+      "correctIndex": 3,
+      "explanation": "Ana answers that she hears and sees her relative clearly. Čujem te dobro matches the video call she has just heard.",
+      "skill": "listening", "remediationDay": 27
+    },
+    {
+      "id": "q41", "part": "talk", "question": "Amira: Šta se dogodilo, Ana? Ana: _____",
+      "options": ["Ana je razbila šoljicu na stolu u kafiću danas.", "Emir je pomogao Ani počistiti sto poslije ručka danas.", "Žao mi je što sam razbila šoljicu danas ujutro.", "Nema problema Ana u kafiću danas ujutro ovdje."],
+      "correctIndex": 2,
+      "explanation": "Ana apologises for breaking the small cup this morning. Žao mi je što sam razbila answers Amira asking what happened.",
+      "skill": "dialogue", "remediationDay": 6
+    },
+    {
+      "id": "q42", "part": "talk", "question": "Ana: Ako pada kiša sutra šta ćemo raditi? Emir: _____",
+      "options": ["Ako pada kiša sutra ostat ćemo u kafiću kod Amire.", "Sutra će biti sunčano i ići ćemo na piknik zajedno.", "Ako je hladno sutra uzet ćemo jakne za šetnju.", "Danas je oblačno i vjetar puše ovdje u gradu."],
+      "correctIndex": 0,
+      "explanation": "Emir keeps the indoor plan for tomorrow if rain falls. Ostat ćemo u kafiću answers Ana asking about rainy weather.",
+      "skill": "dialogue", "remediationDay": 10
+    },
+    {
+      "id": "q43", "part": "talk", "question": "Amira sluša Anu u kafiću: Prvo sam putovala u Travnik i stigla sam autobusom ujutro. Amira pita: Koga si upoznala poslije putovanja u Travnik? Ana: _____",
+      "options": ["Stajala sam na mostu i vidjela sam vodopad jučer ovdje.", "Poslije sam putovala prema Tuzli i upoznala sam prijatelja iz Tuzle.", "Poslala sam razglednice iz Jajca i vratila sam se kući.", "Sutra ćemo opet putovati prema Uni i gledati slapove zajedno."],
+      "correctIndex": 1,
+      "explanation": "Ana continues her journey story after Travnik toward Tuzla. She met the friend from Tuzla on that later journey.",
+      "skill": "listening", "remediationDay": 21
+    },
+    {
+      "id": "q44", "part": "talk", "question": "Ana: Možete li objasniti ovu riječ, molim vas, studentima danas ovdje? Profesor: _____",
+      "options": ["Ana razumije profesora i ponavlja riječi za njim danas ovdje.", "Vaš nivo je dobar za našu grupu početnika ovdje danas.", "Dobrodošli sutra ujutro u učionicu, Ana, u devet sati ovdje.", "Naravno, objašnjavam riječ polako studentima danas ovdje."],
+      "correctIndex": 3,
+      "explanation": "The professor agrees to explain the word slowly to students. Naravno shows polite agreement before he explains it now.",
+      "skill": "dialogue", "remediationDay": 23
+    },
+    {
+      "id": "q45", "part": "talk", "question": "Emir: Šta si vidjela u Travniku, Ana? Ana: _____",
+      "options": ["Ana je pokazala fotografiju iz starog grada danas ovdje.", "Sjećanje na Travnik ostalo je u Aninoj bilježnici danas.", "Vidjela sam staru tvrđavu i uske ulice u Travniku.", "Na kraju smo našli Mrvicu ispod stola u kafiću zajedno."],
+      "correctIndex": 2,
+      "explanation": "Ana answers that she saw the old fortress and narrow streets. Vidjela sam staru tvrđavu matches Emir asking about Travnik.",
+      "skill": "dialogue", "remediationDay": 7
+    },
+    {
+      "id": "q46", "part": "talk", "question": "Amira: Šta će Emir sutra napisati Ani? Ana: _____",
+      "options": ["Emir će napisati pismo Ani olovkom u kafiću sutra ujutro opet.", "Ana piše bilježnicu olovkom kod kuće svako jutro rano ujutro.", "Emir je donio dokument Ani i pomogao joj oko formulara danas.", "Ana će početi nastavu jezika ujutro rano u školi ovdje."],
+      "correctIndex": 0,
+      "explanation": "Ana answers with the future writing plan for Emir tomorrow. Emir će napisati pismo Ani matches Amira asking about tomorrow.",
+      "skill": "dialogue", "remediationDay": 14
+    },
+    {
+      "id": "q47", "part": "talk", "question": "Ana čuje Emira u kafiću: Ja ću poslati pismo Ani poštom danas poslije podne opet. Amira pita Anu: Šta će Emir poslati Ani? Ana: _____",
+      "options": ["Ana je donijela dokumente Amiri u kafić danas ujutro rano.", "Emir će poslati pismo Ani poštom danas poslije podne opet.", "Dokument čeka kod Emira u kući danas poslije podne opet.", "Koverta s pismom čeka Anu na stolu u kafiću danas ujutro."],
+      "correctIndex": 1,
+      "explanation": "Ana repeats what she heard Emir say about the letter. Emir će poslati pismo Ani reports his plan accurately here.",
+      "skill": "listening", "remediationDay": 15
+    },
+    {
+      "id": "q48", "part": "talk", "question": "Emir: Da li si onda putovala u Travnik i Mostar s nama? Ana: _____",
+      "options": ["Počet ću nastavu sutra i učit ću riječi s Emirom svako jutro.", "Letjet ću porodici sljedećeg ljeta i pričat ću im priču godine.", "Putovala sam u Travnik i Mostar i pričala sam vam priče puta.", "Razbila sam šoljicu i rekla sam oprostite mi molim vas."],
+      "correctIndex": 2,
+      "explanation": "Ana confirms travelling to Travnik and Mostar with them then. Putovala sam u Travnik i Mostar answers Emir directly here.",
+      "skill": "dialogue", "remediationDay": 30
+    }
+  ]
+}

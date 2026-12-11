@@ -5,783 +5,954 @@
   "titleEn": "Adjectives and possessives",
   "theme": "Moja kahva becomes moju kahvu when matching my rides with pile and job.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Fresh pedagogy polish after Fact Checker. Locked vocab: citation heads moj and lijep; declined forms in examples/pattern. Bosnian matching forms retained (moja/moju/moj/moje, lijepa/lijepu, kuća/kuću). Status draft; reviewedAt null. Pending human publish decision. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 60,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. English keeps my still in every job, while Bosnian dresses my again for coffee, a bridge, or beer. Chapters 1 through 5 filed the piles and the jobs. This chapter is only the matching ride on the same small word set."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because my coffee stays my coffee in every job. You say this is my coffee and I want my coffee with the same my. Bosnian matching words copy the pile first, so coffee takes a she form of my, a bridge takes a he form, and beer takes a leftover form. Then those matching words copy the job too, so name-it moja kahva becomes want-it moju kahvu on the same she-word. Schools call these matching words pridjevi, which means adjectives, and the my set is the possessive kind. You can keep saying matching words and still be right."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s line Volim moju sobu, which means I love my room. The room is a she-word in the want-it job, so my became moju to ride with it. Today you put that same ride on coffee, the house, the bridge, and beer. Moja kahva names the drink with she-matching my. Moju kahvu wants that same drink, and my moves again with the job.",
-    "speaker": "Ana",
-    "bosnian": "Volim moju sobu!",
-    "english": "I love my room!"
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "You pick the matching form from the pile of the thing-word, then dress it for the job. She-pile coffee takes moja in the name-it job and moju in the want-it job, so moja kahva and moju kahvu stay in the she club together. He-pile bridge usually takes moj, and that moj often stays still in the want-it job on a thing, so moj most looks the same when you name it or want it. Leftover-pile beer takes moje, and moje pivo usually stays still in that same want-it job. Descriptive matching words follow the same ride, so lijepa kahva becomes lijepu kahvu when Ana wants the nice coffee. Learn the my set on coffee first. Then notice most and pivo often keep one matching shape.",
-    "table": {
-      "headers": [
-        "Pile",
-        "Name-it my",
-        "Want-it my"
-      ],
-      "rows": [
-        [
-          "she (ona)",
-          "moja kahva",
-          "moju kahvu"
-        ],
-        [
-          "he thing (on)",
-          "moj most",
-          "moj most"
-        ],
-        [
-          "leftover (ono)",
-          "moje pivo",
-          "moje pivo"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two pests will trip you today, and both come from freezing my in English shape. The first pest is saying Želim moja kahva, which leaves my and coffee stuck in the name-it forms instead of moju kahvu. The second pest is saying moj kahva or moje kahva, which grabs the wrong pile because coffee is she. Book 1 already showed you the pile ride on people when Ana said Emir je moj prijatelj and Emir answered Ana je moja prijateljica. Copy the pile you already filed instead of inventing a fresh my for every noun."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to hear moju and decide my somehow became a he word. It did not. Moja and moju are the same she-matching my on the same she-word coffee. The a marks the name-it job. The u marks the want-it job. The other trap is to move moj most into a fake moju most because coffee moved. He things and leftover words often keep one matching shape in that job, just as most and pivo often kept still in Chapter 2.",
-    "table": {
-      "headers": [
-        "English",
-        "Bosnian",
-        "What matched"
-      ],
-      "rows": [
-        [
-          "That is my coffee.",
-          "To je moja kahva.",
-          "she pile, name-it"
-        ],
-        [
-          "I want my coffee.",
-          "Želim moju kahvu.",
-          "she pile, want-it"
-        ],
-        [
-          "That is my bridge.",
-          "To je moj most.",
-          "he pile"
-        ],
-        [
-          "That is my beer.",
-          "To je moje pivo.",
-          "leftover pile"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester made matching words copy the pile and the job of the thing-word. A good man and a good woman did not keep one frozen good the way modern English does. That copying wore off in later English. You speak the later version, where my and nice stay still beside coffee.\n\nBosnian never fired the matching ride. Moja kahva and moju kahvu are leftover copies of pile and job, the same family of work as the endings on kahva itself. Schools may call the ride agreement, which means the endings have to match. Today you only need the plain fact that my has to dress with coffee, not sit in English pajamas beside it."
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana orders a good coffee with sugar, helps Emir describe his tea and her book, and learns that describing words must dress in the same pile and job coat as the noun they ride beside.",
+  "learningGoals": {
+    "vocabulary": [
+      "Say dobra kahva and dobru kahvu for good coffee named and good coffee wanted at the café table",
+      "Say moj čaj and moja kahva for my tea and my coffee when each drink belongs to the speaker",
+      "Use lijepa kuća and malu džezvu while describing a house on a hill and a small pot for coffee"
+    ],
+    "grammar": [
+      "Match a describing word to pile and job in dobra kahva against dobru kahvu and dobar čaj",
+      "Match my your his and her to the noun in moja kahva moju kahvu tvoja knjiga and njen čaj",
+      "Tell a good tea apart from the good tea in dobar čaj against dobri čaj at the same table"
+    ],
+    "culture": [
+      "See copper shops and café orders as places where size and quality words change clothing constantly",
+      "Hear neighbours praise a house, a pot, and a cup with describing words matched to each noun",
+      "Carry one matching habit from the café table into shops, streets, and home visits with friends"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "moj",
-      "english": "my",
-      "pronunciation": "moy",
-      "partOfSpeech": "possessive",
-      "example": "To je moja kahva."
-    },
-    {
-      "bosnian": "lijep",
-      "english": "nice",
-      "pronunciation": "lyep",
-      "partOfSpeech": "adjective",
-      "example": "To je lijepa kuća."
-    },
-    {
-      "bosnian": "kahva",
-      "english": "coffee",
-      "pronunciation": "KAH-hvah",
-      "partOfSpeech": "noun",
-      "example": "Želim moju kahvu."
-    },
-    {
-      "bosnian": "most",
-      "english": "bridge",
-      "pronunciation": "most",
-      "partOfSpeech": "noun",
-      "example": "To je moj most."
-    },
-    {
-      "bosnian": "pivo",
-      "english": "beer",
-      "pronunciation": "PEE-vo",
-      "partOfSpeech": "noun",
-      "example": "To je moje pivo."
-    },
-    {
-      "bosnian": "kuća",
-      "english": "house",
-      "pronunciation": "KOO-cha",
-      "partOfSpeech": "noun",
-      "example": "Želim moju kuću."
-    },
-    {
-      "bosnian": "kahvu",
-      "english": "I want my coffee",
+      "bosnian": "moja kahva",
+      "english": "my coffee (named)",
+      "pronunciation": "MOY-yah KAH-vah",
       "partOfSpeech": "phrase",
-      "example": "Želim moju kahvu."
+      "example": "Moja kahva je vruća na stolu u kafiću danas."
     },
     {
-      "bosnian": "kuću",
-      "english": "I want my house",
+      "bosnian": "moju kahvu",
+      "english": "my coffee (wanted)",
+      "pronunciation": "MOY-yoo KAH-voo",
       "partOfSpeech": "phrase",
-      "example": "Želim moju kuću."
+      "example": "Emir želi moju kahvu sa šećerom u kafiću ujutro."
     },
     {
-      "bosnian": "prijatelj",
-      "english": "Emir is my friend",
+      "bosnian": "moj čaj",
+      "english": "my tea",
+      "pronunciation": "moy chye",
       "partOfSpeech": "phrase",
-      "example": "Emir je moj prijatelj."
+      "example": "Moj čaj je vruć na stolu u malom kafiću danas."
     },
     {
-      "bosnian": "prijateljica",
-      "english": "Ana is my friend",
+      "bosnian": "dobra kahva",
+      "english": "good coffee (named)",
+      "pronunciation": "DOH-brah KAH-vah",
       "partOfSpeech": "phrase",
-      "example": "Ana je moja prijateljica."
+      "example": "Dobra kahva miriše lijepo na stolu u kafiću ujutro."
+    },
+    {
+      "bosnian": "dobru kahvu",
+      "english": "good coffee (wanted)",
+      "pronunciation": "DOH-broo KAH-voo",
+      "partOfSpeech": "phrase",
+      "example": "Ana želi dobru kahvu sa šećerom u kafiću ujutro."
+    },
+    {
+      "bosnian": "dobar čaj",
+      "english": "good tea / a good tea",
+      "pronunciation": "DOH-bar chye",
+      "partOfSpeech": "phrase",
+      "example": "Dobar čaj je vruć na stolu u malom kafiću danas."
+    },
+    {
+      "bosnian": "dobro mlijeko",
+      "english": "good milk",
+      "pronunciation": "DOH-broh mlee-YEH-koh",
+      "partOfSpeech": "phrase",
+      "example": "Dobro mlijeko je u čaši na stolu kod kuće ujutro."
+    },
+    {
+      "bosnian": "lijepa kuća",
+      "english": "beautiful house (named)",
+      "pronunciation": "LEE-yeh-pah KOO-chah",
+      "partOfSpeech": "phrase",
+      "example": "Lijepa kuća stoji na brdu iznad stare ulice grada."
+    },
+    {
+      "bosnian": "lijepu kuću",
+      "english": "beautiful house (seen)",
+      "pronunciation": "LEE-yeh-poo KOO-choo",
+      "partOfSpeech": "phrase",
+      "example": "Ana vidi lijepu kuću na brdu iznad stare ulice."
+    },
+    {
+      "bosnian": "tvoja knjiga",
+      "english": "your book (named)",
+      "pronunciation": "TVOY-yah KNYEE-gah",
+      "partOfSpeech": "phrase",
+      "example": "Tvoja knjiga je na stolu u maloj sobi kod kuće."
+    },
+    {
+      "bosnian": "tvoju knjigu",
+      "english": "your book (read)",
+      "pronunciation": "TVOY-yoo KNYEE-goo",
+      "partOfSpeech": "phrase",
+      "example": "Ana čita tvoju knjigu na stolu kod kuće danas."
+    },
+    {
+      "bosnian": "mala džezva",
+      "english": "small coffee pot (named)",
+      "pronunciation": "MAH-lah JEZ-vah",
+      "partOfSpeech": "phrase",
+      "example": "Mala džezva je na stolu pored vruće kahve ujutro."
+    },
+    {
+      "bosnian": "malu džezvu",
+      "english": "small coffee pot (into)",
+      "pronunciation": "MAH-loo JEZ-voo",
+      "partOfSpeech": "phrase",
+      "example": "Amira stavlja kahvu u malu džezvu na stolu ujutro."
+    },
+    {
+      "bosnian": "njegova kahva",
+      "english": "his coffee",
+      "pronunciation": "NYEH-goh-vah KAH-vah",
+      "partOfSpeech": "phrase",
+      "example": "Njegova kahva je vruća na stolu u kafiću danas."
+    },
+    {
+      "bosnian": "njen čaj",
+      "english": "her tea",
+      "pronunciation": "nyen chye",
+      "partOfSpeech": "phrase",
+      "example": "Njen čaj je vruć na stolu u malom kafiću danas."
+    },
+    {
+      "bosnian": "naša kuća",
+      "english": "our house",
+      "pronunciation": "NAH-shah KOO-chah",
+      "partOfSpeech": "phrase",
+      "example": "Naša kuća stoji na brdu iznad stare ulice grada."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
-  ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
-      {
-        "speaker": "Amira",
-        "bosnian": "To je moja kahva.",
-        "english": "That is my coffee. She-pile coffee takes moja in the name-it job."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim moju kahvu.",
-        "english": "I want my coffee. Same she-matching my, now in the want-it job."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je moj most.",
-        "english": "That is my bridge. He-pile bridge takes moj."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Želim moj most.",
-        "english": "I want my bridge. He-thing matching often stays still in this job."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "To je moje pivo.",
-        "english": "That is my beer. Leftover-pile beer takes moje."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Želim moje pivo.",
-        "english": "I want my beer. Leftover matching often stays still here too."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "To je moja kuća.",
-        "english": "That is my house. Same she ride as moja kahva."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim moju kuću.",
-        "english": "I want my house. Moja became moju with the want-it job."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "To je lijepa kahva.",
-        "english": "That is nice coffee. A descriptive matching word copies the she pile too."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim lijepu kahvu.",
-        "english": "I want nice coffee. Lijepa became lijepu on the same ride as moju."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Emir je moj prijatelj.",
-        "english": "Emir is my friend. Book 1 already used this he-pile match on a person."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Ana je moja prijateljica.",
-        "english": "Ana is my friend. She-pile person takes moja, not moj."
-      }
-    ]
-  },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "Amira names her coffee. Which my?",
-        "options": [
-          "moj kahva",
-          "moja kahva",
-          "moje kahva"
-        ],
-        "correctIndex": 1,
-        "explanation": "She-matching my in the name-it job is moja."
-      },
-      {
-        "id": "t2",
-        "prompt": "Ana wants her coffee. Which my?",
-        "options": [
-          "moja kahva",
-          "moju kahvu",
-          "moj kahvu"
-        ],
-        "correctIndex": 1,
-        "explanation": "Want-it she-matching my is moju with kahvu."
-      },
-      {
-        "id": "t3",
-        "prompt": "Emir names his bridge. Which my?",
-        "options": [
-          "moj most",
-          "moja most",
-          "moje most"
-        ],
-        "correctIndex": 0,
-        "explanation": "He-pile matching takes moj."
-      },
-      {
-        "id": "t4",
-        "prompt": "Emir names his beer. Which my?",
-        "options": [
-          "moj pivo",
-          "moja pivo",
-          "moje pivo"
-        ],
-        "correctIndex": 2,
-        "explanation": "Leftover matching takes moje."
-      },
-      {
-        "id": "t5",
-        "prompt": "Ana wants her house. Which my?",
-        "options": [
-          "moja kuća",
-          "moju kuću",
-          "moj kuću"
-        ],
-        "correctIndex": 1,
-        "explanation": "Want-it she-matching my is moju with kuću."
-      },
-      {
-        "id": "t6",
-        "prompt": "Someone says Želim moja kahva. What went wrong?",
-        "options": [
-          "Coffee switched piles.",
-          "Both my and coffee stayed name-it.",
-          "Beer rules were used on coffee."
-        ],
-        "correctIndex": 1,
-        "explanation": "Both moja and kahva stayed name-it. Wanting needs moju kahvu."
-      },
-      {
-        "id": "t7",
-        "prompt": "Ana wants nice coffee. Which form of nice?",
-        "options": [
-          "lijepa kahva",
-          "lijepu kahvu",
-          "lijepo kahvu"
-        ],
-        "correctIndex": 1,
-        "explanation": "Lijepa becomes lijepu in the want-it job."
-      },
-      {
-        "id": "t8",
-        "prompt": "Emir is my friend. Which my?",
-        "options": [
-          "moj",
-          "moja",
-          "moje"
-        ],
-        "correctIndex": 0,
-        "explanation": "Emir is he-pile. Book 1 already said Emir je moj prijatelj."
-      },
-      {
-        "id": "t9",
-        "prompt": "Moju still matches which pile?",
-        "options": [
-          "he (on)",
-          "she (ona)",
-          "leftover (ono)"
-        ],
-        "correctIndex": 1,
-        "explanation": "The u is a job mark on she-matching my. The pile stayed she."
-      },
-      {
-        "id": "t10",
-        "prompt": "Why does moj most often look unchanged when you want the bridge?",
-        "options": [
-          "Because bridges are leftover",
-          "Because he-thing matching often stays still in this job",
-          "Because my never matches bridges"
-        ],
-        "correctIndex": 1,
-        "explanation": "She forms move. Many he things and leftover words keep one matching shape here."
-      }
-    ]
-  },
-  "quiz": {
-    "title": "Quick check",
-    "passPercent": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "question": "Ana is my friend. Which matching my?",
-        "options": [
-          "moj prijateljica",
-          "moja prijateljica",
-          "moje prijateljica",
-          "moju prijateljica"
-        ],
-        "correctIndex": 1,
-        "explanation": "Ana is she. Book 1 already used Ana je moja prijateljica. Copy the she pile.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q2",
-        "question": "To je moja kahva uses which ride?",
-        "options": [
-          "She pile, name-it",
-          "He pile, want-it",
-          "Leftover pile, none-of-it",
-          "No matching at all"
-        ],
-        "correctIndex": 0,
-        "explanation": "Coffee is she. Naming it keeps moja.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q3",
-        "question": "Želim moju kahvu. Why not moja?",
-        "options": [
-          "Coffee switched to the he pile",
-          "The want-it job moved she-matching my to moju",
-          "My becomes moju for politeness",
-          "Kahvu needs leftover my"
-        ],
-        "correctIndex": 1,
-        "explanation": "It is the same she my word. The job changed, so the matching ending changed.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q4",
-        "question": "Which form names my beer?",
-        "options": [
-          "moj pivo",
-          "moja pivo",
-          "moje pivo",
-          "moju pivo"
-        ],
-        "correctIndex": 2,
-        "explanation": "Pivo is leftover. Matching my is moje.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q5",
-        "question": "Why is moj kahva wrong?",
-        "options": [
-          "Because my never means coffee",
-          "Because coffee is she, so my should be moja",
-          "Because kahva needs a leftover ending first",
-          "Because moj is the leftover matching form"
-        ],
-        "correctIndex": 1,
-        "explanation": "That is the wrong pile. Chapter 1 filed kahva as she.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q6",
-        "question": "What comes next after matching words like my?",
-        "options": [
-          "A full seven-job chart tomorrow",
-          "Full pronouns versus short ones, like mene versus me",
-          "Aspect only",
-          "A culture postcard chapter"
-        ],
-        "correctIndex": 1,
-        "explanation": "Chapter 7 is mene versus me, and why a preposition needs the long one.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t7",
-        "question": "Ana wants nice coffee. Which form of nice?",
-        "options": [
-          "lijepa kahva",
-          "lijepu kahvu",
-          "lijepo kahvu",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "Lijepa becomes lijepu in the want-it job.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t8",
-        "question": "Emir is my friend. Which my?",
-        "options": [
-          "moj",
-          "moja",
-          "moje",
-          "None of these"
-        ],
-        "correctIndex": 0,
-        "explanation": "Emir is he-pile. Book 1 already said Emir je moj prijatelj.",
-        "skill": "grammar"
-      }
-    ]
-  },
-  "next": {
-    "body": "You now know why moja kahva becomes moju kahvu, and why moj most and moje pivo often keep one shape in that same job. Matching words ride with the pile and the job. Chapter 7 is mene versus me, and why kod mene needs the long form. You still will not get a seven-job chart.",
-    "chapter": 7
-  },
-  "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "kuca",
-    "afterNerd": "most"
-  },
-  "images": [
-    {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Moja kahva names the coffee with she-matching my, and moju kahvu wants that same drink."
-    },
-    {
-      "id": "kuca",
-      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "author": "Pudelek (Marcin Szala)",
-      "license": "CC BY-SA 3.0",
-      "credit": "Počitelj panorama",
-      "grammarCaption": "Moja kuća and moju kuću take the same she-matching ride you just saw on coffee."
-    },
-    {
-      "id": "most",
-      "alt": "Polygon painting of the old stone bridge crossing the Neretva in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
-      "author": "Julian Nyča",
-      "license": "CC BY-SA 3.0",
-      "credit": "Old Bridge, Konjic",
-      "grammarCaption": "Moj most shows the he match, and that matching shape often stays still when you want the bridge."
-    }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "G.6a coffee set, G.6b Počitelj houses, G.6c Konjic bridge. Reused Book 1 paths with existing credits. A dedicated moje pivo glass would sharpen the leftover row later."
-  ],
-  "storyBeat": "Ana works through adjectives and possessives with Emir and Amira over coffee.",
-  "learningGoals": {
-    "vocabulary": [
-      "Reuse the same café words from Book 1 on today’s system.",
-      "Hear and say the sample lines in this chapter."
-    ],
-    "grammar": [
-      "Moja kahva becomes moju kahvu when matching my rides with pile and job.",
-      "Keep one system on the table. Do not open the next chapter early."
-    ],
-    "culture": [
-      "See the pattern in a real café or street line, not on a blank chart."
-    ]
-  },
   "grammar": [
     {
-      "title": "Today’s pattern",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. You pick the matching form from the pile of the thing-word, then dress it for the job. She-pile coffee takes moja in the name-it job and moju in the want-it job, so moja kahva and moju kahvu stay in the she club together. He-pile bridge usually takes moj, and that moj often stays still in the want-it job on a thing, so moj most looks the same when you name it or want it.",
+      "title": "The describing word wears the noun coat",
+      "explanation": "English describes a noun and then leaves the describing word completely still while the noun changes around it. Bosnian asks the describing word to change with the noun, so the pair always matches in pile and in job. Dobra kahva names good coffee in the plain job, and a speaker wants dobru kahvu in the want it job after a verb. The noun ending moves from a to u, and the describing word moves from a to u beside it in the same breath.\n\nHe words show a different plain shape without showing any laziness in the system at all. Dobar čaj names good tea with a bare consonant ending, and dobro mlijeko names good milk with o for the leftover pile. Lijepa kuća and lijepu kuću repeat the she pattern with a fresh noun, because kuća follows kahva through every job. Mala džezva and malu džezvu do the same work for a small pot that Amira uses every morning in her kitchen.\n\nLearn the pair as one chunk the mouth says together, because splitting the chunk invites English habits into Bosnian sentences. Say dobra kahva when coffee is simply named on the table, and say dobru kahvu when somebody wants that coffee. The describing word is not decoration glued onto a finished sentence, because Bosnian grammar requires it to ride in the same coat as its noun.",
+      "explanationBs": "Engleski opisuje imenicu i zatim ostavlja opisnu riječ potpuno mirnom dok se imenica mijenja oko nje u rečenici. Bosanski traži da se opisna riječ mijenja s imenicom, pa par uvijek odgovara skupini i poslu u govoru. Dobra kahva imenuje kahvu u običnom poslu, a govornik želi dobru kahvu u poslu želje iza glagola. Završetak imenice ide od a prema u, a opisna riječ ide od a prema u pored nje u istom dahu govora.\n\nRiječi iz skupine on pokazuju drugačiji običan oblik bez ikakve lijenosti u sistemu uopće u govoru. Dobar čaj imenuje dobar čaj s golim suglasničkim završetkom, a dobro mlijeko imenuje dobro mlijeko s o za skupinu ostatak. Lijepa kuća i lijepu kuću ponavljaju obrazac skupine ona sa svježom imenicom, jer kuća slijedi kahvu kroz svaki posao. Mala džezva i malu džezvu rade isti posao za mali lonac koji Amira koristi svako jutro u svojoj kuhinji.\n\nNaučite par kao jednu frazu koju usta izgovaraju zajedno, jer dijeljenje fraze poziva engleske navike ovdje. Recite dobra kahva kad se kahva jednostavno imenuje za stolom i recite dobru kahvu kad neko želi tu kahvu u kafiću. Opisna riječ nije ukras, jer gramatika traži isti kaput za obje riječi u paru.",
       "examples": [
         {
-          "bosnian": "To je moja kahva.",
-          "english": "That is my coffee."
+          "bosnian": "Dobra kahva je vruća na stolu u kafiću.",
+          "english": "Good coffee is hot on the table in the café."
         },
         {
-          "bosnian": "Želim moju kahvu.",
-          "english": "I want my coffee."
+          "bosnian": "Ana želi dobru kahvu sa šećerom ujutro.",
+          "english": "Ana wants good coffee with sugar in the morning."
         },
         {
-          "bosnian": "To je moj most.",
-          "english": "That is my bridge."
+          "bosnian": "Dobar čaj je vruć na stolu u kafiću.",
+          "english": "Good tea is hot on the table in the café."
+        },
+        {
+          "bosnian": "Lijepu kuću Ana vidi na brdu iznad ulice.",
+          "english": "Ana sees the beautiful house on the hill above the street."
+        },
+        {
+          "bosnian": "Amira kuha kahvu u malu džezvu ujutro.",
+          "english": "Amira cooks coffee in a small pot in the morning."
         }
       ]
     },
     {
-      "title": "The English habit",
-      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because my coffee stays my coffee in every job. You say this is my coffee and I want my coffee with the same my. Bosnian matching words copy the pile first, so coffee takes a she form of my, a bridge takes a he form, and beer takes a leftover form.",
+      "title": "My and your ride with the noun too",
+      "explanation": "Possessive words such as my and your behave like describing words in Bosnian, because they answer to the pile and job of the noun. Moja kahva names my coffee in the plain job, and a speaker wants moju kahvu in the want it job after a verb. Moj čaj names my tea for a he word, while tvoja knjiga and tvoju knjigu repeat the she pattern for your book.\n\nNjegova kahva means his coffee with a she noun, and njen čaj means her tea with a he noun at the same table. Notice that his and her do not decide the ending, because the noun being owned decides the ending in every case. Naša kuća means our house, and vaša kahva would mean your plural coffee in the same matching pattern for a larger group.\n\nSay the owner word and the noun as one spoken chunk during practice at the table or in the shop. Ana says moja kahva je vruća when her own cup is simply being named in conversation. Emir says želi moju kahvu only about somebody else cup, because a speaker does not want herself or himself with that wording. The matching habit protects learners from the most common English shaped mistake in early Bosnian speech.",
+      "explanationBs": "Prisvojne riječi kao moja i tvoja ponašaju se kao opisne riječi u bosanskom, jer odgovaraju skupini i poslu imenice pored sebe. Moja kahva imenuje kahvu u običnom poslu, a govornik želi moju kahvu u poslu želje iza glagola. Moj čaj imenuje moj čaj za riječ iz skupine on, dok tvoja knjiga i tvoju knjigu ponavljaju obrazac skupine ona za tvoju knjigu.\n\nNjegova kahva znači njegovu kahvu s imenicom iz skupine ona, a njen čaj znači njen čaj s imenicom iz skupine on za istim stolom. Primijetite da njegov i njen ne odlučuju završetak, jer imenica koja se posjeduje odlučuje završetak u svakom slučaju pred ljudima. Naša kuća znači našu kuću, a vaša kahva bi značila vašu kahvu u istom obrascu podudaranja za veću grupu ljudi.\n\nRecite riječ vlasnika i imenicu kao jednu govornu frazu tokom vježbe za stolom ili u prodavnici u razgovoru. Ana kaže moja kahva je vruća kad se njena vlastita šalica jednostavno imenuje u razgovoru s prijateljima. Emir kaže želi moju kahvu samo o šalici drugog čovjeka, jer govornik ne želi sam sebe s tim oblikom u rečenici. Navika podudaranja čuva učenike od najčešće greške oblikovane engleskim u ranom bosanskom govoru.",
       "examples": [
         {
-          "bosnian": "Želim moj most.",
-          "english": "I want my bridge."
+          "bosnian": "Moja kahva je vruća na stolu u kafiću.",
+          "english": "My coffee is hot on the table in the café."
         },
         {
-          "bosnian": "To je moje pivo.",
-          "english": "That is my beer."
+          "bosnian": "Emir želi moju kahvu sa šećerom ujutro.",
+          "english": "Emir wants my coffee with sugar in the morning."
         },
         {
-          "bosnian": "Želim moje pivo.",
-          "english": "I want my beer."
+          "bosnian": "Tvoja knjiga je na stolu kod kuće danas.",
+          "english": "Your book is on the table at home today."
+        },
+        {
+          "bosnian": "Ana čita tvoju knjigu na stolu kod kuće.",
+          "english": "Ana reads your book on the table at home."
+        },
+        {
+          "bosnian": "Njegova kahva i njen čaj stoje na stolu.",
+          "english": "His coffee and her tea stand on the table."
         }
       ]
     },
     {
-      "title": "The bit that tricks you",
-      "explanation": "Treat this as a ready chunk you can say today. The trap is to hear moju and decide my somehow became a he word. It did not. Moja and moju are the same she-matching my on the same she-word coffee.",
+      "title": "A good tea and the good tea",
+      "explanation": "This chapter teaches only the plain and want it shapes that the café table needs every day, because learners meet those jobs before any other. Dobar čaj can introduce a good tea as one item among many cups on a tray in a busy café. Dobri čaj points at the specific good tea that everybody at the table already knows about in conversation.\n\nShe words hide that difference in the plain and want it jobs, because dobra kahva and dobru kahvu serve for both a good coffee and the good coffee. The mouth often signals the specific cup with pointing and context, so learners should listen for dobri before a he noun in shop speech. Dobri prijatelji names the specific good friends in the plural, while dobre kahve names good coffees as a general plural on a menu.\n\nPlural matching continues the same habit, because dobrih-like endings belong to later chapters and this one stays with speech you can check today. S dobrim prijateljima shows the with phrase from the last chapter wearing a matching describing word in the instrumental plural. Keep the definite lesson small and practical, because one sure pair at the table beats a full chart memorised without a cup in hand.",
+      "explanationBs": "Ovo poglavlje uči samo obične oblike i oblike želje koji su stolu u kafiću potrebni svaki dan, jer učenici susreću te poslove prije svakog drugog posla. Dobar čaj može predstaviti dobar čaj kao jedan predmet među mnogim šalicama na tacni u zaposlenom kafiću. Dobri čaj pokazuje na određeni dobar čaj o kojem svi za stolom već znaju u razgovoru s prijateljima.\n\nRiječi iz skupine ona kriju tu razliku u običnom poslu i poslu želje, jer dobra kahva i dobru kahvu služe i za dobru kahvu i za određenu dobru kahvu. Usta često označavaju određenu šalicu pokazivanjem i kontekstom, pa učenici trebaju slušati za dobri ispred imenice iz skupine on u govoru prodavnice. Dobri prijatelji imenuju određene dobre prijatelje u množini, dok dobre kahve imenuju dobre kahve kao opću množinu na jelovniku u kafiću.\n\nPodudaranje u množini nastavlja istu naviku, jer završeci poput dobrih pripadaju kasnijim poglavljima i ovo ostaje uz govor koji možete provjeriti danas. S dobrim prijateljima pokazuje frazu zajedništva iz prošlog poglavlja s odgovarajućom opisnom riječi u instrumentalnoj množini za stolom. Čuvajte lekciju o određenosti malom i praktičnom, jer jedan siguran par za stolom pobjeđuje punu tabelu napamet naučenu bez šalice u ruci.",
       "examples": [
         {
-          "bosnian": "To je moja kuća.",
-          "english": "That is my house."
+          "bosnian": "Dobar čaj stiže na sto u malom kafiću.",
+          "english": "A good tea arrives on the table in the small café."
         },
         {
-          "bosnian": "Želim moju kuću.",
-          "english": "I want my house."
+          "bosnian": "Dobri čaj je već na stolu pored moje knjige.",
+          "english": "The good tea is already on the table beside my book."
         },
         {
-          "bosnian": "To je lijepa kahva.",
-          "english": "That is nice coffee."
+          "bosnian": "Dobri prijatelji sjede s nama za velikim stolom.",
+          "english": "The good friends sit with us at the big table."
+        },
+        {
+          "bosnian": "Dobre kahve mirišu lijepo na stolu u kafiću ujutro.",
+          "english": "Good coffees smell lovely on the table in the café in the morning."
+        },
+        {
+          "bosnian": "Ana sjedi s dobrim prijateljima u kafiću danas.",
+          "english": "Ana sits with good friends in the café today."
         }
       ]
     }
   ],
   "culture": {
-    "title": "Adjectives and possessives",
-    "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. Book 1 already gave you Ana’s line Volim moju sobu, which means I love my room. The room is a she-word in the want-it job, so my became moju to ride with it. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
-    "imageId": "kahva"
+    "title": "Describing cups in copper shops and cafés",
+    "body": "Sarajevo copper shops display coffee pots in rows of shining sizes, and every size invites a describing word before a customer even touches metal. A shopper asks for a mala džezva for one cup at home or a larger pot for a family table with several guests. The describing word changes shape as soon as the pot moves into a sentence about wanting, carrying, or giving it to somebody.\n\nCafé orders carry the same matching habit into spoken Bosnian at the counter every morning of the week. Ana želi dobru kahvu sa šećerom needs the u ending on both words, because kahvu already wears the want it coat after želi. A learner who keeps dobra in that sentence sounds as if English grammar had quietly borrowed the Bosnian words for a moment. Amira kuha kahvu at home and describes the pot on her stove as malu džezvu when she puts coffee into it for guests.\n\nHouses attract the same praise vocabulary on hills above the old streets of the city during evening walks. Neighbours call a well kept place lijepa kuća when it is simply being admired from the street below. Ana vidi lijepu kuću agrees in the want it coat whenever a specific house is seen across the valley in clear light. Describing people uses the identical habit, because dobri prijatelji at a table sounds as matched as dobra kahva on a tray.\n\nPossessives travel through all of those scenes without any ceremony at shop counters or kitchen tables. Njegova kahva marks a cup belonging to the man beside Ana, and njen čaj marks a cup belonging to the woman across the table. Naša kuća on the hill belongs to a family whose door Ana may visit after the café scene ends. Matching words turn shopping and visiting into grammar practice that never feels like a lesson announced aloud.",
+    "bodyBs": "Prodavnice bakra u Sarajevu izlažu lončiće za kahvu u redovima blistavih veličina i svaka veličina poziva opisnu riječ prije dodira metala. Kupac traži malu džezvu za jednu šalicu kod kuće ili veći lonac za porodični sto s nekoliko gostiju u kući.\n\nNarudžbe u kafiću nose istu naviku podudaranja u govorni bosanski kod šaltera svako jutro sedmice u gradu. Rečenica Ana želi dobru kahvu sa šećerom treba završetak u na obje riječi, jer kahvu već nosi kaput želje iza glagola želi u rečenici. Učenik koji zadrži dobra u toj rečenici zvuči kao da je engleska gramatika tiho posudila bosanske riječi na trenutak. Amira kuha kahvu kod kuće i opisuje lonac na svojoj peći kao malu džezvu kad stavlja kahvu u njega za goste.\n\nKuće privlače isti rječnik hvale na brdima iznad starih ulica grada tokom večernjih šetnji s prijateljima. Komšije kažu lijepa kuća kad se dive tom mjestu s ulice ispod brda. Ana vidi lijepu kuću slaže se u kaputu želje kad god se određena kuća vidi preko doline u jasnom svjetlu dana. Opisivanje ljudi koristi istu naviku za stolom u kafiću.\n\nPrisvojne riječi putuju kroz sve te scene bez ceremonije kod šaltera ili za stolovima. Njegova kahva označava šalicu koja pripada čovjeku pored Ane i njen čaj označava šalicu koja pripada ženi preko stola u kafiću. Naša kuća na brdu pripada porodici čija vrata Ana može posjetiti nakon scene u kafiću s prijateljima. Riječi podudaranja pretvaraju kupovinu i posjete u vježbu gramatike koja nikad ne zvuči kao lekcija najavljena naglas za stolom.",
+    "imageId": "hero-original-turkish-coffee-in-bosnia-herzegovina-jp"
   },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Four lines you already own. Say them before Chapter A.",
+    "intro": "Warm up with four spoken lines from the café table and the street.",
     "lines": [
       {
-        "bosnian": "Volim moju sobu!",
-        "english": "I love my room!"
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "bosnian": "Hvala.",
-        "english": "Thank you."
+        "bosnian": "Zdravo, Emire!",
+        "english": "Hello, Emir!"
       },
       {
-        "bosnian": "Molim.",
-        "english": "Please. Or you are welcome."
+        "bosnian": "S kahvom sjedim ovdje.",
+        "english": "I am sitting here with coffee."
       },
       {
-        "bosnian": "To je kahva.",
-        "english": "That is coffee."
+        "bosnian": "Ana pije kahvu ujutro.",
+        "english": "Ana drinks coffee in the morning."
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Chapter A. Adjectives and possessives",
-      "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. You pick the matching form from the pile of the thing-word, then dress it for the job. She-pile coffee takes moja in the name-it job and moju in the want-it job, so moja kahva and moju kahvu stay in the she club together. He-pile bridge usually takes moj, and that moj often stays still in the want-it job on a thing, so moj most looks the same when you name it or want it. Keep the same coffee, house, bridge, and beer you already know.",
+      "title": "Chapter A. Match pile first, then job",
+      "body": "Begin with the pile habit from the early chapters, because the describing word cannot choose its coat until the noun pile is known. Kahva and kuća belong to the she pile, so describing words for those nouns begin with a in the plain job. Čaj belongs to the he pile, so moj čaj and dobar čaj wear no final vowel in that same plain job. Mlijeko belongs to the leftover pile, so dobro mlijeko carries o before the noun in an ordinary kitchen sentence.\n\nAdd the job habit next, because the same she noun changes both words together in the want it job. Dobra kahva becomes dobru kahvu after verbs such as želi and pije in a café order at the counter. Lijepa kuća becomes lijepu kuću whenever Ana vidi or Emir gleda names that house as the seen thing. He and leftover piles look lazier in the want it job, because dobar čaj and dobro mlijeko keep their plain shapes after a verb.\n\nPossessives join the same two habits, because owner words answer to the owned noun rather than to the owner. Moja kahva and moju kahvu belong to one speaker, while tvoja knjiga and tvoju knjigu belong to one listener across the table. Njegova kahva can sit beside njen čaj without any clash, because kahva pulls a endings and čaj pulls bare endings. Drill one pile at a time with one job at a time, because the mouth learns matching faster than memory learns charts. Say the pair aloud beside a visible noun first, because the eye anchors the ending before speed arrives.",
+      "bodyBs": "Počnite s navikom skupine iz ranih poglavlja, jer opisna riječ ne može izabrati svoj kaput dok se skupina imenice ne zna u govoru. Kahva i kuća pripadaju skupini ona, pa opisne riječi za te imenice počinju s a u običnom poslu u rečenici. Čaj pripada skupini on, pa moj čaj i dobar čaj nose bez završnog samoglasnika u tom istom običnom poslu. Mlijeko pripada skupini ostatak, pa dobro mlijeko nosi o ispred imenice u običnoj rečenici u kuhinji kod kuće.\n\nDodajte zatim naviku posla, jer ista imenica iz skupine ona mijenja obje riječi zajedno u poslu želje u rečenici. Dobra kahva postaje dobru kahvu iza glagola kao želi i pije u narudžbi u kafiću kod šaltera pred ljudima. Lijepa kuća postaje lijepu kuću kad god Ana vidi ili Emir gleda imenuje tu kuću kao viđenu stvar u rečenici. Skupine on i ostatak izgledaju lijenije u poslu želje, jer dobar čaj i dobro mlijeko zadržavaju svoje obične oblike iza glagola u rečenici.\n\nPrisvojne riječi pridružuju se istim navikama, jer riječi vlasnika odgovaraju posjedovanoj imenici, a ne vlasniku u rečenici. Moja kahva i moju kahvu pripadaju jednom govorniku, dok tvoja knjiga i tvoju knjigu pripadaju jednom slušatelju preko stola u razgovoru. Njegova kahva može stajati pored njen čaj bez ikakvog sukoba, jer kahva povlači završetke a, a čaj povlači gole završetke u govoru. Vježbajte jednu skupinu odjednom s jednim poslom odjednom, jer usta uče podudaranje brže nego pamćenje uči tabele. Izrecite par naglas pored vidljive imenice za stolom.",
       "tips": [
-        "Name the pile or job in English first.",
-        "Say the whole café line. Do not hunt for a mega-chart.",
-        "If a word is a pest, memorize that word today."
+        "Name the pile before you choose the describing ending for any noun at the table.",
+        "Change both words together when the job changes, because dobra kahva becomes dobru kahvu.",
+        "Let the owned noun decide the owner ending, because kahva pulls a while čaj stays bare."
       ]
     },
     {
       "id": "b",
-      "title": "Chapter B. Use it with Ana and Emir",
-      "body": "Book 1 already gave you Ana’s line Volim moju sobu, which means I love my room. The room is a she-word in the want-it job, so my became moju to ride with it. The trap is to hear moju and decide my somehow became a he word. It did not. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "title": "Chapter B. Order and describe at the counter",
+      "body": "Practise the café counter as a guided scene, because ordering gives the want it job a real person and a real cup to carry. Ana says želim dobru kahvu sa šećerom, and both describing word and noun wear u after the verb in that order. Emir answers with moj čaj je vruć about his own cup, because a plain job sentence names the drink without wanting it. Amira sets malu džezvu on the counter for a customer who has asked for a small pot to take home today.\n\nDescribe the table objects next, because naming jobs train the eye to match before the mouth needs speed. Dobra kahva miriše lijepo gives the plain coat, while dobru kahvu želi Ana gives the want it coat with the subject after the object. Tvoja knjiga leži na stolu gives the plain coat for your book, and čitam tvoju knjigu gives the want it coat in a first person reading sentence. Point at each object while you speak, because pointing ties the matching habit to a visible noun in the room.\n\nFinish by mixing owners at one table, because mixed cups reveal whether the mouth follows the noun or the owner. Njegova kahva stoji pored njen čaj on the same tray, and neither cup changes coat because of the neighbouring cup. Naša kuća on the hill can be described in the same breath with lijepa kuća growing from a different speaker. Say the whole mixed set aloud twice, because speed arrives only after accuracy feels comfortable in the mouth. Repeat the counter order once more at home, because the mouth keeps what the morning rehearsed together.",
+      "bodyBs": "Vježbajte šalter u kafiću kao vođenu scenu, jer naručivanje daje poslu želje pravu osobu i pravu šalicu za nošenje. Ana kaže želim dobru kahvu sa šećerom i obje riječi nose u iza glagola u toj narudžbi kod šaltera u kafiću. Emir odgovara rečenicom moj čaj je vruć o svojoj vlastitoj šalici, jer rečenica običnog posla imenuje piće bez želje za njim. Amira stavlja malu džezvu na šalter za kupca koji je tražio mali lonac da odnese kući danas.\n\nOpisujte zatim predmete na stolu, jer imenovanje poslova trenira oko da se podudara prije nego usta trebaju brzinu u govoru. Dobra kahva miriše lijepo daje obični kaput, dok dobru kahvu želi Ana daje kaput želje sa subjektom iza objekta u rečenici. Tvoja knjiga leži na stolu daje obični kaput za tvoju knjigu i čitam tvoju knjigu daje kaput želje u rečenici čitanja prvog lica. Pokazujte na svaki predmet dok govorite, jer pokazivanje veže naviku podudaranja za vidljivu imenicu u sobi pred vama.\n\nZavršite miješanjem vlasnika za jednim stolom, jer miješane šalice otkrivaju slijede li usta imenicu ili vlasnika u govoru. Njegova kahva stoji pored njen čaj na istoj tacni i nijedna šalica ne mijenja kaput zbog susjedne šalice na stolu. Naša kuća na brdu može se opisati u istom dahu s lijepa kuća rastući od drugog govornika u razgovoru. Recite cijeli miješani skup naglas dvaput, jer brzina dolazi tek nakon što tačnost postane udobna u ustima učenika. Ponovite narudžbu kod kuće naglas jednom, jer usta pamte jutarnju probu.",
       "tips": [
-        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
-        "Gloss a new Bosnian word the first time it appears.",
-        "Stop when the system for this chapter is done."
+        "Order with dobru kahvu after želi, because the verb pulls both words into the u coat.",
+        "Point at the cup and the book while matching, because sight fixes the habit faster.",
+        "Mix his coffee beside her tea aloud, because neighbours must not change each other coats."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. A small pot and a house on the hill",
+      "body": "Ana visits a copper shop with Amira in the afternoon, because a small pot for home coffee has become the errand of the day. The shopkeeper shows mala džezva for one cup and a larger pot for family mornings with several guests at the table. Ana asks for malu džezvu in the want it coat, because she wants that specific small pot carried home in a bag. Amira kuha kahvu at home becomes the picture guiding the purchase before any money leaves the counter.\n\nLater the two women climb toward the house of a colleague on the hill, described by neighbours simply as lijepa kuća above the street. Ana vidi lijepu kuću from the lower stone steps and writes the matched pair in her notebook beside the shop receipt. Emir arrives with tvoja knjiga under his arm and reads her note aloud with a smile at the matching habit. The notebook page now holds pot, house, book, coffee, and tea in matched pairs that all obey one rule.\n\nEvening tea at the house proves the lesson in a home key rather than a shop key for the whole day. Njen čaj steams beside moja kahva on a wooden tray, and nobody at the table comments on matching endings at all. Dobri prijatelji around that tray make the definite plural feel ordinary, because good friends are specific people rather than a menu word. Ana closes the notebook after saying dobru kahvu once more, because the chunk must ride home in her mouth as well as on paper. The walk home carries the same matched chunks past familiar doors and shop windows in the evening light.",
+      "bodyBs": "Ana posjećuje prodavnicu bakra s Amirom poslije podne, jer je mali lonac za kahvu kod kuće postao zadatak toga dana u gradu. Prodavač pokazuje malu džezvu za jednu šalicu i veći lonac za porodična jutra s nekoliko gostiju za stolom u kući. Ana traži malu džezvu u kaputu želje, jer želi taj određeni mali lonac odnesen kući u torbi s tržnice. Amira kuha kahvu kod kuće postaje slika koja vodi kupovinu prije nego novac napusti šalter u prodavnici.\n\nKasnije dvije žene penju se prema kući koleginice na brdu, koju komšije jednostavno opisuju kao lijepu kuću iznad ulice u gradu. Ana vidi lijepu kuću s donjih kamenih stepenica i piše podudareni par u bilježnicu pored računa iz prodavnice u ruci. Emir dolazi s tvojom knjigom ispod ruke i čita njenu bilješku naglas s osmijehom na naviku podudaranja za stolom. Stranica bilježnice sada drži lonac, kuću, knjigu, kahvu i čaj u podudarenim parovima koji svi slušaju jedno pravilo.\n\nVečernji čaj u kući dokazuje lekciju u kućnom ključu, a ne u ključu prodavnice za cijeli dan s prijateljima. Njen čaj para se pored moja kahva na drvenoj tacni i niko za stolom uopće ne komentariše završetke podudaranja u razgovoru. Dobri prijatelji oko te tacne čine određenu množinu običnom, jer dobri prijatelji jesu određeni ljudi, a ne riječ s jelovnika u kafiću. Ana zatvara bilježnicu nakon što još jednom kaže dobru kahvu, jer fraza mora jahati kući u njenim ustima, kao i na papiru. Put kući nosi iste fraze pored poznatih vrata u večeri.",
+      "tips": [
+        "Ask for malu džezvu in the want it coat, because wanting a specific pot changes both words.",
+        "Write lijepa kuća beside lijepu kuću, because seeing a house changes the pair together.",
+        "Close the day with dobru kahvu aloud, because the mouth must carry the chunk home."
       ]
     }
   ],
   "conversation": {
-    "title": "Adjectives and possessives at the café",
-    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
-    "imageId": "kuca",
+    "title": "Good coffee, my tea, your book",
+    "setting": "A café table and then a copper shop counter in the Sarajevo old town during one bright morning and afternoon. Ana orders coffee with sugar, Emir guards his tea and a book belonging to his friend, Amira cooks coffee in a small pot, and Mrvica supervises a house on the hill from a sunny wall. Describing words and owner words change coats around every noun while the friends talk, buy a pot, and carry their matched phrases home in the evening light.",
     "lines": [
       {
-        "speaker": "Amira",
-        "bosnian": "To je moja kahva.",
-        "english": "That is my coffee. She-pile coffee takes moja in the name-it job."
-      },
-      {
         "speaker": "Ana",
-        "bosnian": "Želim moju kahvu.",
-        "english": "I want my coffee. Same she-matching my, now in the want-it job."
+        "bosnian": "Želim dobru kahvu sa šećerom, molim, u malom kafiću.",
+        "english": "I want good coffee with sugar, please, in the small café."
       },
       {
         "speaker": "Emir",
-        "bosnian": "To je moj most.",
-        "english": "That is my bridge. He-pile bridge takes moj."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Želim moj most.",
-        "english": "I want my bridge. He-thing matching often stays still in this job."
+        "bosnian": "Moj čaj je vruć i dobra kahva miriše lijepo ovdje.",
+        "english": "My tea is hot and good coffee smells lovely here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "To je moje pivo.",
-        "english": "That is my beer. Leftover-pile beer takes moje."
+        "bosnian": "Dobra kahva stiže odmah, a tvoja knjiga ostaje na stolu.",
+        "english": "Good coffee arrives right away, and your book stays on the table."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Čitam tvoju knjigu na stolu kod kuće danas.",
+        "english": "Thank you, Amira! I am reading your book on the table at home today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Želim moje pivo.",
-        "english": "I want my beer. Leftover matching often stays still here too."
+        "bosnian": "Pijem moj čaj i gledam lijepu kuću na brdu iznad ulice.",
+        "english": "I drink my tea and look at the beautiful house on the hill above the street."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Kuham kahvu u malu džezvu za goste u kuhinji.",
+        "english": "I cook coffee in a small pot for guests in the kitchen."
       },
       {
         "speaker": "Ana",
-        "bosnian": "To je moja kuća.",
-        "english": "That is my house. Same she ride as moja kahva."
+        "bosnian": "Mala džezva je dobra za jednu šalicu kod kuće ujutro.",
+        "english": "A small pot is good for one cup at home in the morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Tvoja knjiga leži na stolu pored mog čaja u kafiću.",
+        "english": "Your book lies on the table beside my tea in the café."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Njen čaj para se pored njegova kahva na drvenoj tacni.",
+        "english": "Her tea steams beside his coffee on a wooden tray."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Želim moju kuću.",
-        "english": "I want my house. Moja became moju with the want-it job."
+        "bosnian": "Naša kuća na brdu vidi lijepu ulicu ispod sebe danas.",
+        "english": "Our house on the hill sees a beautiful street below it today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Dobri prijatelji sjede s nama i piju dobru kahvu polako.",
+        "english": "Good friends sit with us and drink good coffee slowly."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Spremam dobru kahvu i svoju knjigu za put kući večeras.",
+        "english": "I am packing good coffee and my book for the way home tonight."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Donosim malu džezvu na sto i kuham kahvu za sve goste.",
+        "english": "I am bringing a small pot to the table and cooking coffee for all the guests."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-coffee-being-enjoyed-in-a-cafe-with-a-woman-hold"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "title": "Match the matched pair",
+      "prompt": "Match each Bosnian chunk to the English meaning it carries at the table.",
       "items": [
         {
-          "left": "she (ona)",
-          "right": "moju kahvu"
+          "left": "dobra kahva",
+          "right": "good coffee, simply named"
         },
         {
-          "left": "he thing (on)",
-          "right": "moj most"
+          "left": "dobru kahvu",
+          "right": "good coffee, wanted after a verb"
         },
         {
-          "left": "leftover (ono)",
-          "right": "moje pivo"
+          "left": "moj čaj",
+          "right": "my tea, simply named"
+        },
+        {
+          "left": "moja kahva",
+          "right": "my coffee, simply named"
+        },
+        {
+          "left": "moju kahvu",
+          "right": "my coffee, wanted after a verb"
+        },
+        {
+          "left": "tvoja knjiga",
+          "right": "your book, simply named"
+        },
+        {
+          "left": "tvoju knjigu",
+          "right": "your book, read or carried"
+        },
+        {
+          "left": "dobro mlijeko",
+          "right": "good milk in the leftover pile"
         }
       ]
     },
     {
       "id": "p2",
       "type": "match",
-      "title": "Match the café line",
-      "prompt": "Match the Bosnian line to English.",
+      "title": "Match owner to matched noun",
+      "prompt": "Match each owner phrase to the cup or thing it belongs to in the scene.",
       "items": [
         {
-          "left": "To je moja kahva.",
-          "right": "That is my coffee"
+          "left": "njegova kahva",
+          "right": "his coffee on the tray"
         },
         {
-          "left": "Želim moju kahvu.",
-          "right": "I want my coffee"
+          "left": "njen čaj",
+          "right": "her tea on the tray"
         },
         {
-          "left": "To je moj most.",
-          "right": "That is my bridge"
+          "left": "naša kuća",
+          "right": "our house on the hill"
         },
         {
-          "left": "Želim moj most.",
-          "right": "I want my bridge"
+          "left": "lijepa kuća",
+          "right": "beautiful house simply named"
         },
         {
-          "left": "To je moje pivo.",
-          "right": "That is my beer"
+          "left": "lijepu kuću",
+          "right": "beautiful house seen across the valley"
+        },
+        {
+          "left": "mala džezva",
+          "right": "small pot simply named"
+        },
+        {
+          "left": "malu džezvu",
+          "right": "small pot put into with coffee"
+        },
+        {
+          "left": "dobri čaj",
+          "right": "the good tea everybody knows"
         }
       ]
     }
   ],
   "practice": [
     {
-      "id": "pr-t1",
-      "prompt": "Amira names her coffee. Which my?",
-      "hint": "She-matching my in the name-it job is moja.",
+      "id": "pr1",
+      "prompt": "Type good coffee simply named in the plain job.",
+      "hint": "Dobra plus kahva",
+      "answer": "dobra kahva"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type good coffee wanted after Želim in the café order.",
+      "hint": "Both words take u",
+      "answer": "dobru kahvu"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type my tea for the speaker own hot cup.",
+      "hint": "Moj plus čaj",
+      "answer": "moj čaj"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type my coffee simply named beside the speaker.",
+      "hint": "Moja plus kahva",
       "answer": "moja kahva"
     },
     {
-      "id": "pr-t2",
-      "prompt": "Ana wants her coffee. Which my?",
-      "hint": "Want-it she-matching my is moju with kahvu.",
+      "id": "pr5",
+      "prompt": "Type my coffee wanted by somebody else at the table.",
+      "hint": "Moja becomes moju",
       "answer": "moju kahvu"
     },
     {
-      "id": "pr-t3",
-      "prompt": "Emir names his bridge. Which my?",
-      "hint": "He-pile matching takes moj.",
-      "answer": "moj most"
+      "id": "pr6",
+      "prompt": "Type your book simply named for the listener book.",
+      "hint": "Tvoja plus knjiga",
+      "answer": "tvoja knjiga"
     },
     {
-      "id": "pr-t4",
-      "prompt": "Emir names his beer. Which my?",
-      "hint": "Leftover matching takes moje.",
-      "answer": "moje pivo"
+      "id": "pr7",
+      "prompt": "Type your book read by Ana on the table at home.",
+      "hint": "Both words take u",
+      "answer": "tvoju knjigu"
     },
     {
-      "id": "pr-t5",
-      "prompt": "Ana wants her house. Which my?",
-      "hint": "Want-it she-matching my is moju with kuću.",
-      "answer": "moju kuću"
+      "id": "pr8",
+      "prompt": "Type good milk for the leftover pile in the kitchen.",
+      "hint": "Dobro plus mlijeko",
+      "answer": "dobro mlijeko"
     },
     {
-      "id": "pr-t6",
-      "prompt": "Someone says Želim moja kahva. What went wrong?",
-      "hint": "Both moja and kahva stayed name-it. Wanting needs moju kahvu.",
-      "answer": "Both my and coffee stayed name-it."
+      "id": "pr9",
+      "prompt": "Type beautiful house simply named on the hill.",
+      "hint": "Lijepa plus kuća",
+      "answer": "lijepa kuća"
     },
     {
-      "id": "pr-t7",
-      "prompt": "Ana wants nice coffee. Which form of nice?",
-      "hint": "Lijepa becomes lijepu in the want-it job.",
-      "answer": "lijepu kahvu"
+      "id": "pr10",
+      "prompt": "Type beautiful house seen by Ana above the street.",
+      "hint": "Both words take u",
+      "answer": "lijepu kuću"
     },
     {
-      "id": "pr-t8",
-      "prompt": "Emir is my friend. Which my?",
-      "hint": "Emir is he-pile. Book 1 already said Emir je moj prijatelj.",
-      "answer": "moj"
+      "id": "pr11",
+      "prompt": "Type small pot simply named for the shop shelf.",
+      "hint": "Mala plus džezva",
+      "answer": "mala džezva"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type small pot into which Amira puts coffee for guests.",
+      "hint": "Both words take u",
+      "answer": "malu džezvu"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type his coffee for the man cup on the tray.",
+      "hint": "Njegova plus kahva",
+      "answer": "njegova kahva"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type her tea for the woman cup on the tray.",
+      "hint": "Njen plus čaj",
+      "answer": "njen čaj"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type our house for the family house on the hill.",
+      "hint": "Naša plus kuća",
+      "answer": "naša kuća"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type a good tea for one item among many cups.",
+      "hint": "Bare ending dobar",
+      "answer": "dobar čaj"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type the good tea everybody at the table already knows.",
+      "hint": "Dobri with i",
+      "answer": "dobri čaj"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type good friends plural for specific people at the big table.",
+      "hint": "Dobri plus prijatelji",
+      "answer": "dobri prijatelji"
     }
   ],
   "funFacts": [
     {
-      "title": "Why it is like this",
-      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester made matching words copy the pile and the job of the thing-word. A good man and a good woman did not keep one frozen good the way modern English does. That copying wore off in later English. You speak the later version, where my and nice stay still beside coffee.",
-      "imageId": "most"
+      "title": "Copper sizes invite adjectives",
+      "body": "A row of copper pots in a Sarajevo shop window feels like a grammar lesson arranged by size and shine. Mala džezva names the smallest pot for a single morning cup at a quiet kitchen table. A larger word follows when a family pot must serve several guests without a second trip to the stove. Customers point, ask, and hear the describing word change shape inside the wanting sentence. Ana asks for malu džezvu and the shopkeeper wraps the matched pair before the bag. Size words travel with nouns everywhere in Bosnian daily speech. The pot remembers its coat long after leaving the shelf. Shopkeepers expect the question in matched form and answer with the same habit at once. A good memorised chunk saves the customer from hunting through a mental chart at the counter.",
+      "bodyBs": "Red bakrenih lonaca u izlogu prodavnice u Sarajevu osjeća se kao lekcija gramatike posložena po veličini i sjaju. Mala džezva imenuje najmanji lonac za jednu jutarnju šalicu za tihim kuhinjskim stolom kod kuće. Veća riječ slijedi kad porodični lonac mora služiti nekoliko gostiju bez drugog odlaska do peći. Kupci pokazuju, pitaju i čuju kako opisna riječ mijenja oblik unutar rečenice želje u prodavnici. Ana traži malu džezvu i prodavač umotava podudareni par prije torbe u ruci. Prodavači očekuju pitanje u podudarenom obliku i odgovaraju istom navikom odmah na šalteru. Dobro zapamćena fraza štedi kupca od traženja kroz mentalnu tabelu kod šaltera u prodavnici.",
+      "imageId": "funfact-sarajevo-markale-jpg"
     },
     {
-      "title": "English keeps the word still",
-      "body": "English lies because my coffee stays my coffee in every job. You say this is my coffee and I want my coffee with the same my. Bosnian matching words copy the pile first, so coffee takes a she form of my, a bridge takes a he form, and beer takes a leftover form. Then those matching words copy the job too, so name-it moja kahva becomes want-it moju kahvu on the same she-word."
+      "title": "Her tea beside his coffee",
+      "body": "Mixed cups on one wooden tray show why owner words in Bosnian follow the noun instead of the owner. Njegova kahva belongs to a man, yet kahva pulls the a ending onto the owner word in speech. Njen čaj belongs to a woman, yet čaj keeps the bare ending from a he noun pattern. Neighbouring cups do not lend endings to each other across a crowded tray. English speakers expect his and her to control the whole phrase at the table. Bosnian quietly reverses that expectation for every learner. The noun being owned always decides the coat worn by both words. Artists painting the window display usually leave the grammar lesson completely untouched by their work. Neighbours walking home repeat the praise in matched form without noticing the drill at all.",
+      "bodyBs": "Miješane šalice na jednoj drvenoj tacni pokazuju zašto prisvojne riječi u bosanskom slijede imenicu umjesto vlasnika u govoru danas. Njegova kahva pripada čovjeku, ali kahva povlači završetak a na riječ vlasnika u rečenici za stolom. Njen čaj pripada ženi, ali čaj zadržava goli završetak iz obrasca imenice iz skupine on u govoru danas. Susjedne šalice ne posuđuju završetke jedna drugoj preko prepune tacne u kafiću jutros. Umjetnici koji slikaju izlog obično ostavljaju lekciju gramatike netaknutu svojim radom na prozoru. Komšije koje idu kući ponavljaju pohvalu u podudarenom obliku bez primjećivanja vježbe uopće."
     },
     {
-      "title": "Same café words",
-      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+      "title": "Houses praised from below",
+      "body": "Evening walkers praise houses on Sarajevo hills with the simplest describing vocabulary in the language. Lijepa kuća names a beautiful house admired from a stone street far below the garden wall. Ana vidi lijepu kuću changes both words whenever that house becomes the seen thing in a sentence. The same house can be praised, seen, visited, and described again before the walk ends. Neighbours add owner words when the family living inside becomes part of the conversation. Naša kuća sounds possessive and proud in the same breath. Matching coats keep praise and address in perfect step together every night. The evening light makes every praised facade look warmer to slow walkers below the hill tonight. Families inside such houses hear their address praised in matched pairs every summer evening together.",
+      "bodyBs": "Večernji šetači hvale kuće na sarajevskim brdima s najjednostavnijim rječnikom opisivanja u jeziku za ljude u šetnji. Lijepa kuća imenuje lijepu kuću kojoj se divi s kamene ulice daleko ispod vrtnog zida u gradu. Ana vidi lijepu kuću mijenja obje riječi kad god ta kuća postane viđena stvar u rečenici pred ljudima. Ista kuća može se pohvaliti, vidjeti, posjetiti i ponovno opisati prije kraja šetnje s prijateljima. Večernje svjetlo čini svaku pohvaljenu fasadu toplijom sporim šetačima ispod brda u gradu. Porodice unutar takvih kuća čuju pohvalu svoje adrese u podudarenim parovima svake ljetne večeri."
+    },
+    {
+      "title": "The definite tea on the tray",
+      "body": "Dobri čaj points at one specific cup that everybody at a café table already recognises without discussion. Dobar čaj introduces a good tea as a new item arriving on a tray among many other cups. She nouns hide the difference in the forms taught here, because dobra kahva serves both jobs in speech. Learners hear the definite signal most clearly before he nouns in busy shop conversation. Pointing often does the same work as the ending at a crowded counter. Ana learns to listen for dobri before čaj at the counter. One sure pair beats a memorised chart without coffee. Counter staff hear the definite signal in hundreds of quick orders during one busy morning shift. Pointing plus a matched chunk sounds polite even when the cafe crowd presses close behind you.",
+      "bodyBs": "Dobri čaj pokazuje na jednu određenu šalicu koju svi za stolom u kafiću već prepoznaju bez rasprave u razgovoru. Dobar čaj predstavlja dobar čaj kao novi predmet koji stiže na tacnu među mnogim drugim šalicama u kafiću. Imenice iz skupine ona kriju razliku u oblicima poučenim ovdje, jer dobra kahva služi oba posla u govoru pred ljudima. Učenici najjasnije čuju određeni znak ispred imenica iz skupine on u zaposlenom govoru prodavnice u gradu. Osoblje kod šaltera čuje određeni znak u stotinama brzih narudžbi tokom jednog zaposlenog jutra. Pokazivanje i podudaren cijeli izraz zvuče pristojno čak i kad gužva u kafiću pritisne iza vas."
+    }
+  ],
+  "quiz": {
+    "title": "Chapter 6 quiz. Adjectives and possessives",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does dobra kahva mean in the plain naming job at the table?",
+        "options": [
+          "Good coffee simply named",
+          "Good coffee wanted after a verb",
+          "His coffee on the wooden tray",
+          "Coffee inside the small pot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dobra kahva names good coffee in the plain job with a endings on both words of the chunk. The want it job would change both words together into dobru kahvu after a verb.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which order fits Ana wanting good coffee with sugar in the café?",
+        "options": [
+          "Želim dobra kahvu sa šećerom",
+          "Želim dobru kahva sa šećerom",
+          "Želim dobru kahvu sa šećerom",
+          "Želim kahvu dobra sa šećerom"
+        ],
+        "correctIndex": 2,
+        "explanation": "Želim pulls kahvu into the want it job, and dobru follows kahvu into the same u coat in that order. Both words must move together whenever the job changes in a sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Why does dobar čaj keep its bare ending in a naming sentence?",
+        "options": [
+          "Because čaj belongs to the she pile",
+          "Because he nouns wear bare endings there",
+          "Because sugar removes every vowel ending",
+          "Because the table forbids describing words"
+        ],
+        "correctIndex": 1,
+        "explanation": "Čaj belongs to the he pile, so describing words wear a bare consonant ending in the plain naming job. She nouns such as kahva instead carry a on both words of the matched pair.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does dobro mlijeko show about the leftover pile pair?",
+        "options": [
+          "Leftover nouns take o in plain naming",
+          "Leftover nouns take u after every verb",
+          "Leftover nouns never take describing words",
+          "Leftover nouns follow the he pile exactly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dobro mlijeko carries o because mlijeko belongs to the leftover pile in the plain naming job. The pair still matches pile together even though the ending differs from she and he pairs.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which pair correctly changes lijepa kuća into the seen house job?",
+        "options": [
+          "Lijepa kuću seen from below",
+          "Lijepu kuća seen from below",
+          "Lijepu kuću seen from below",
+          "Lijepa kuća seen from below always"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lijepu kuću changes both words into u because kuću carries the seen thing job after a verb such as vidi. A single changed word would leave the pair mismatched in pile and job together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What does moja kahva become when somebody else wants that coffee?",
+        "options": [
+          "Moja kahvu wanted by another person",
+          "Moju kahva wanted by another person",
+          "Moju kahvu wanted by another person",
+          "Moj kahvu wanted by another person"
+        ],
+        "correctIndex": 2,
+        "explanation": "Moja kahva becomes moju kahvu whenever the coffee moves into the want it job after a verb such as želi. Owner and noun change together because the owned noun decides the coat.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Why can Emir say želi moju kahvu about a cup belonging to Ana?",
+        "options": [
+          "Because moju follows kahvu job there",
+          "Because Emir speaks for Ana herself there",
+          "Because she names always take moj form",
+          "Because coffee removes owner words entirely"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moju follows kahvu into the want it job because the owned noun decides the ending on the owner word. Emir can therefore want a cup belonging to the speaker across the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence correctly names your book lying on the table?",
+        "options": [
+          "Tvoja knjiga leži na stolu kod kuće",
+          "Tvoju knjiga leži na stolu kod kuće",
+          "Tvoja knjigu leži na stolu kod kuće",
+          "Tvoje knjiga leži na stolu kod kuće"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tvoja knjiga keeps a endings on both words because the book is simply named in the plain job there. Reading that book would move the pair into tvoju knjigu after a verb.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Ana čita tvoju knjigu fits which job change from the plain pair?",
+        "options": [
+          "Plain naming into seen and read job",
+          "Calling a person across the street",
+          "Sitting with a friend at the table",
+          "Pouring coffee into the small pot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Knjigu becomes the read thing after čita, and tvoju follows it into the same u job in that sentence. The plain pair tvoja knjiga would mismatched after that verb.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "How can njegova kahva stand beside njen čaj without a clash?",
+        "options": [
+          "Because his and her decide both endings",
+          "Because each noun pulls its own ending",
+          "Because cups on trays share one ending",
+          "Because owners always outrank their nouns"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahva pulls a endings onto njegova while čaj keeps bare endings behind njen at the same table. The owned noun decides the coat even when the owners differ across the tray.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What does mala džezva become when Amira puts coffee into that pot?",
+        "options": [
+          "Mala džezva put into with coffee",
+          "Malu džezva put into with coffee",
+          "Malu džezvu put into with coffee",
+          "Mala džezvu put into with coffee"
+        ],
+        "correctIndex": 2,
+        "explanation": "Malu džezvu follows džezva into the direction job after u in a putting sentence at a kitchen table. Amira kuha kahvu stays the cooking picture guiding the choice of pot and coat.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which phrase best introduces a good tea arriving among many cups?",
+        "options": [
+          "Dobri čaj arriving among many cups",
+          "Dobar čaj arriving among many cups",
+          "Dobra čaj arriving among many cups",
+          "Dobre čaj arriving among many cups"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar čaj introduces a good tea as one new item among many cups arriving on a tray. Dobri čaj would point at the specific good tea already known to everybody at that table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Dobri čaj je već na stolu points at which cup in the scene?",
+        "options": [
+          "Any tea whatsoever in the city",
+          "The specific tea known at the table",
+          "Milk poured into a leftover glass",
+          "Coffee wanted by a stranger there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobri čaj points at the specific good tea that the table already knows from earlier conversation. The i ending on dobri carries that definite pointing job before a he noun there.",
+        "skill": "listening"
+      },
+      {
+        "id": "q14",
+        "question": "Which plural phrase names specific good friends at the big table?",
+        "options": [
+          "Dobar prijatelji at the big table",
+          "Dobre prijatelji at the big table",
+          "Dobri prijatelji at the big table",
+          "Dobra prijatelji at the big table"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dobri prijatelji matches describing and noun in the plural for specific people sitting at the table. The definite i signal appears before the plural noun in that matched chunk.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana sjedi s dobrim prijateljima shows which earlier job still working?",
+        "options": [
+          "Calling friends across a street loudly",
+          "With friends in the instrumental plural",
+          "Wanting coffee after the verb želi there",
+          "Naming a book on the table at home"
+        ],
+        "correctIndex": 1,
+        "explanation": "S dobrim prijateljima keeps the with job from the previous chapter while dobrim matches prijateljima in that plural coat. Matching describing words ride inside every case chunk once habits form.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which dialogue line best fits Amira serving the matched cups?",
+        "options": [
+          "Donosim dobra kahva Ani odmah sada",
+          "Donosim dobru kahvu Ani odmah sada",
+          "Donosim dobar kahvu Ani odmah sada",
+          "Donosim kahvu dobru Ani sa šećerom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira brings dobru kahvu to Ani because the drink is the given thing moving toward the receiver. Kahva in the want it coat happily accepts a describing word in the same coat.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q17",
+        "question": "Why does the chapter warn against splitting dobra and kahva in practice?",
+        "options": [
+          "Because splitting doubles the saying time",
+          "Because chunks protect matching from English",
+          "Because tables never allow single words there",
+          "Because nouns refuse describing company there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunks protect matching because the mouth memorises dobra kahva and dobru kahvu as spoken pairs for real scenes. Splitting invites English stillness habits into sentences that require movement together.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does naša kuća show that English our house hides completely?",
+        "options": [
+          "The house owner decides every ending there",
+          "The noun pile decides the owner ending there",
+          "Hills require plural owners in speech there",
+          "Streets dislike possessive words in phrases"
+        ],
+        "correctIndex": 1,
+        "explanation": "Naša follows kuća into the she pile coat because the owned noun decides the ending on the owner word. English our house keeps one still form while Bosnian dresses the pair together.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which hearing check catches a mismatched pair in café speech reliably?",
+        "options": [
+          "A ending on kahva beside u on dobru there",
+          "U endings agreeing on dobru kahvu together",
+          "Bare ending on čaj beside moj owner word",
+          "O ending on mlijeko beside dobro describing word"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dobru beside plain kahva sounds mismatched because the two words belong to different jobs in one chunk. Agreeing u endings on dobru kahvu sound matched to any trained café ear there.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Which sentence keeps pije as verb and piće as noun apart correctly?",
+        "options": [
+          "Ana piće dobru kahvu sa šećerom ujutro",
+          "Ana pije dobru kahvu and piće is a noun",
+          "Piće Ana dobru kahvu s prijateljem danas",
+          "Ana pije piće dobru kahvu ujutro danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije carries the drinking action as a verb while piće names a drink as a noun in the explanation. Ana pije dobru kahvu keeps those two jobs apart in one ordinary café sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Amira kuha kahvu guides which purchase in the story scene?",
+        "options": [
+          "A large family pot for many guests",
+          "A small pot for home coffee mornings",
+          "A book for reading at the café table",
+          "A house seen from the street below"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu in a mala džezva guides Ana toward a small pot for one cup at home each morning. The cooking verb kuha stays standard Bosnian in every teaching sentence of the scene.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "Which opening best fits Emir answering Ana café order politely?",
+        "options": [
+          "Moj čaj je vruć beside your dobru kahvu",
+          "Moja čaj je vruć beside dobra kahva",
+          "Moj čaj je vruća beside dobar kahva",
+          "Čaj moj je vruć beside kahvu dobra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moj čaj stays bare for the he noun while dobru kahvu carries u endings for the wanted coffee across the order. Matching each noun separately keeps the friendly answer grammatically clean there.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Why does the definite lesson stay small in this chapter on purpose?",
+        "options": [
+          "Because definite forms are forbidden in Bosnian",
+          "Because one sure pair beats a full chart there",
+          "Because tables dislike the letter i in speech",
+          "Because she nouns hide the difference entirely there"
+        ],
+        "correctIndex": 1,
+        "explanation": "One sure pair such as dobar čaj against dobri čaj teaches the pointing job without a memorised chart. Learners meet that pair at counters before any fuller paradigm becomes useful.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What habit closes the chapter scene at the evening tray?",
+        "options": [
+          "Guessing endings from English word order",
+          "Matching coats aloud until the habit sticks",
+          "Splitting every chunk into single words there",
+          "Calling every noun as if naming a person"
+        ],
+        "correctIndex": 1,
+        "explanation": "Saying dobru kahvu aloud once more at the tray closes the day with a mouth habit rather than a chart. Matching aloud until movement feels ordinary is the whole point of the chapter.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "next": {
+    "body": "Describing words and owner words now match their nouns in pile and job around every café table and shop counter. Chapter 7 turns to person words themselves, because mene after kod and short forms beside verbs carry the same matching habit into pronouns. Bring the notebook with matched pairs, and keep dobru kahvu open beside the new person words.",
+    "chapter": 7
+  },
+  "speakTargets": [
+    0,
+    1,
+    5
+  ],
+  "imageSlots": {
+    "hero": "hero-original-turkish-coffee-in-bosnia-herzegovina-jp",
+    "afterPattern": "detail-copper-cezve-jpg",
+    "afterNerd": "funfact-sarajevo-markale-jpg"
+  },
+  "images": [
+    {
+      "id": "hero-original-turkish-coffee-in-bosnia-herzegovina-jp",
+      "alt": "A Bosnian coffee cup shows dobra kahva dressed to match its noun in pile and job at the table.",
+      "localPath": "/images/grammar/ch-06-hero-original-turkish-coffee-in-bosnia-herzegovina-jp.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Original_Turkish_Coffee_in_Bosnia-Herzegovina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOriginal_Turkish_Coffee_in_Bosnia-Herzegovina.JPG",
+      "author": "Raffaello",
+      "license": "CC BY-SA 3.0",
+      "credit": "Bosnian coffee",
+      "grammarCaption": "A Bosnian coffee cup shows dobra kahva dressed to match its noun in pile and job at the table."
+    },
+    {
+      "id": "conversation-coffee-being-enjoyed-in-a-cafe-with-a-woman-hold",
+      "alt": "A woman holding a coffee cup in a cafe shows moja kahva and moj čaj matching their nouns on the tray.",
+      "localPath": "/images/grammar/ch-06-conversation-coffee-being-enjoyed-in-a-cafe-with-a-woman-hold.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Coffee_being_enjoyed_in_a_cafe_with_a_woman_holding_a_cup_and_saucer_in_her_hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACoffee_being_enjoyed_in_a_cafe_with_a_woman_holding_a_cup_and_saucer_in_her_hand.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "credit": "Coffee enjoyed in a cafe",
+      "grammarCaption": "A woman holding a coffee cup in a cafe shows moja kahva and moj čaj matching their nouns on the tray."
+    },
+    {
+      "id": "detail-copper-cezve-jpg",
+      "alt": "A copper cezve shows mala džezva becoming malu džezvu when a buyer wants one small pot for home coffee.",
+      "localPath": "/images/grammar/ch-06-detail-copper-cezve-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Copper_cezve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACopper_cezve.jpg",
+      "author": "Oksana Makarenko (UA-Lora)",
+      "license": "CC BY-SA 4.0",
+      "credit": "Copper cezve",
+      "grammarCaption": "A copper cezve shows mala džezva becoming malu džezvu when a buyer wants one small pot for home coffee."
+    },
+    {
+      "id": "funfact-sarajevo-markale-jpg",
+      "alt": "The Markale market hall in Sarajevo shows describing words changing coat with every good item on the stalls.",
+      "localPath": "/images/grammar/ch-06-funfact-sarajevo-markale-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sarajevo_Markale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Markale.JPG",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "Sarajevo Markale market",
+      "grammarCaption": "The Markale market hall in Sarajevo shows describing words changing coat with every good item on the stalls."
     }
   ]
 }

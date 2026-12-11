@@ -2,10 +2,41 @@
   "id": "final",
   "book": 1,
   "kind": "final",
-  "coversDays": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "coversDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
   "title": "Book 1 final test",
   "titleEn": "Book 1 final test",
-  "intro": "The whole book, still in three parts: match words, fill a gap, then finish a conversation. Pass with 70% or higher.",
+  "intro": "The whole book. This test has 48 questions in three parts of 16 and takes about twenty minutes. Pass with 70% or higher.",
   "passPercent": 70,
   "parts": [
     {
@@ -51,7 +82,7 @@
       "question": "lijevo",
       "options": ["right", "straight", "left", "behind"],
       "correctIndex": 2,
-      "explanation": "Lijevo is left. Desno is right.",
+      "explanation": "Lijevo is left and desno is right in directions.",
       "skill": "vocabulary",
       "remediationDay": 15
     },
@@ -81,7 +112,7 @@
       "question": "_____ je vrijeme?",
       "options": ["Kakvo", "Koliko", "Odakle", "Ko"],
       "correctIndex": 0,
-      "explanation": "Kakvo je vrijeme? asks about the weather.",
+      "explanation": "Kakvo je vrijeme asks about the weather outside today.",
       "skill": "grammar",
       "remediationDay": 11
     },
@@ -101,7 +132,7 @@
       "question": "Volim grad _____ učim bosanski.",
       "options": ["ali", "i", "iz", "kod"],
       "correctIndex": 1,
-      "explanation": "I joins two present-tense facts: I love the city and I am learning Bosnian.",
+      "explanation": "I links loving the city with learning Bosnian in one sentence.",
       "skill": "grammar",
       "remediationDay": 29
     },
@@ -109,12 +140,7 @@
       "id": "q9",
       "part": "talk",
       "question": "Emir: Kako se zoveš? Ana: _____.",
-      "options": [
-        "Zovem se Ana. Drago mi je.",
-        "Koliko košta Mostar?",
-        "Idi pravo na kiriju.",
-        "Boli me karta."
-      ],
+      "options": ["Zovem se Ana. Drago mi je.", "Koliko košta Mostar?", "Idi pravo na kiriju.", "Boli me karta."],
       "correctIndex": 0,
       "explanation": "Name question, name answer. Drago mi je is nice to meet you.",
       "skill": "dialogue",
@@ -124,12 +150,7 @@
       "id": "q10",
       "part": "talk",
       "question": "Amira: Izvoli. Ana: _____.",
-      "options": [
-        "Hvala. Koliko košta?",
-        "Šta radiš, Neretva?",
-        "Idi lijevo, molim apoteku.",
-        "Ja sam iz krevet."
-      ],
+      "options": ["Hvala. Koliko košta?", "Šta radiš, Neretva?", "Idi lijevo, molim apoteku.", "Ja sam iz krevet."],
       "correctIndex": 0,
       "explanation": "When something is handed over, say hvala, then ask the price if you still need it.",
       "skill": "dialogue",
@@ -139,12 +160,7 @@
       "id": "q11",
       "part": "talk",
       "question": "Waiter: Još nešto? Emir: _____.",
-      "options": [
-        "Ne, hvala. Račun, molim.",
-        "Zovem se račun.",
-        "Kakvo je karta?",
-        "Šetamo glavu."
-      ],
+      "options": ["Ne, hvala. Račun, molim.", "Zovem se račun.", "Kakvo je karta?", "Šetamo glavu."],
       "correctIndex": 0,
       "explanation": "Još nešto? asks if you want anything else. Račun, molim asks for the bill.",
       "skill": "dialogue",
@@ -154,16 +170,396 @@
       "id": "q12",
       "part": "talk",
       "question": "Amira: Živjeli! Svi: _____.",
-      "options": [
-        "Živjeli! Vidimo se.",
-        "Treba mi kirija, molim most.",
-        "Ja sam iz sati.",
-        "Idi pravo na torta."
-      ],
+      "options": ["Živjeli! Vidimo se.", "Treba mi kirija, molim most.", "Ja sam iz sati.", "Idi pravo na torta."],
       "correctIndex": 0,
       "explanation": "A toast gets a toast. Vidimo se is see you, a warm close to Book 1.",
       "skill": "dialogue",
       "remediationDay": 30
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "dobro jutro",
+      "options": ["good evening", "good morning", "good night", "goodbye"],
+      "correctIndex": 1,
+      "explanation": "Dobro jutro is the morning greeting you use when the day starts.",
+      "skill": "vocabulary",
+      "remediationDay": 1
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "fildžan",
+      "options": ["coffee pot", "tea glass", "small coffee cup", "coffee bean"],
+      "correctIndex": 2,
+      "explanation": "A fildžan is the small cup for kahva in Bosnian coffee culture.",
+      "skill": "culture",
+      "remediationDay": 3
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "moja majka",
+      "options": ["my father", "my mother", "your sister", "his brother"],
+      "correctIndex": 1,
+      "explanation": "Moja majka means my mother with the feminine form moja here.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "sirnica",
+      "options": ["meat pastry", "bread", "cheese pastry", "spinach pastry"],
+      "correctIndex": 2,
+      "explanation": "Sirnica is the cheese pastry that stands beside burek at shops.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "prozor",
+      "options": ["door", "window", "bed", "table"],
+      "correctIndex": 1,
+      "explanation": "Prozor means window and you look outside through it each day.",
+      "skill": "vocabulary",
+      "remediationDay": 10
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "kiša",
+      "options": ["sun", "rain", "snow", "wind"],
+      "correctIndex": 1,
+      "explanation": "Kiša means rain and pada kiša means rain is falling now.",
+      "skill": "vocabulary",
+      "remediationDay": 11
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "govoriš",
+      "options": ["I speak", "he speaks", "we speak", "you speak"],
+      "correctIndex": 3,
+      "explanation": "Govoriš is the you speak form used with ti as subject.",
+      "skill": "vocabulary",
+      "remediationDay": 13
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "jelovnik",
+      "options": ["bill", "menu", "order", "waiter"],
+      "correctIndex": 1,
+      "explanation": "Jelovnik is the menu that lists food in a restaurant for guests.",
+      "skill": "vocabulary",
+      "remediationDay": 17
+    },
+    {
+      "id": "q21",
+      "part": "match",
+      "question": "često",
+      "options": ["sometimes", "always", "often", "rarely"],
+      "correctIndex": 2,
+      "explanation": "Često means often and it describes how often a habit happens.",
+      "skill": "vocabulary",
+      "remediationDay": 18
+    },
+    {
+      "id": "q22",
+      "part": "match",
+      "question": "vidim",
+      "options": ["I walk", "I work", "I send", "I see"],
+      "correctIndex": 3,
+      "explanation": "Vidim means I see a place or person in front of me.",
+      "skill": "vocabulary",
+      "remediationDay": 22
+    },
+    {
+      "id": "q23",
+      "part": "match",
+      "question": "lijek",
+      "options": ["help", "doctor", "medicine", "pharmacy"],
+      "correctIndex": 2,
+      "explanation": "Lijek means medicine and a doctor points you to the pharmacy.",
+      "skill": "vocabulary",
+      "remediationDay": 25
+    },
+    {
+      "id": "q24",
+      "part": "match",
+      "question": "razglednica",
+      "options": ["letter", "envelope", "stamp", "postcard"],
+      "correctIndex": 3,
+      "explanation": "Razglednica means postcard and you send it with a stamp on it.",
+      "skill": "vocabulary",
+      "remediationDay": 29
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Ti _____ iz Sarajeva.",
+      "options": ["sam", "si", "je", "smo"],
+      "correctIndex": 1,
+      "explanation": "Ti si matches the you are form with the subject ti here.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Mapa je na _____.",
+      "options": ["stolu", "stol", "stola", "stolom"],
+      "correctIndex": 0,
+      "explanation": "Na stolu answers where the map is with the location form after na.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Danas je petak, a sutra je _____.",
+      "options": ["nedjelja", "subota", "ponedjeljak", "srijeda"],
+      "correctIndex": 1,
+      "explanation": "The day after Friday in the week is Saturday for Ana.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Volim burek, ne _____.",
+      "options": ["luk", "luka", "luku", "lukom"],
+      "correctIndex": 0,
+      "explanation": "Ne volim luk keeps luk as the object after volim here.",
+      "skill": "grammar",
+      "remediationDay": 8
+    },
+    {
+      "id": "q29",
+      "part": "gap",
+      "question": "Imam _____ u sobi.",
+      "options": ["kreveta", "krevetom", "krevetu", "krevet"],
+      "correctIndex": 3,
+      "explanation": "Imam krevet names the bed Ana has in her room today.",
+      "skill": "grammar",
+      "remediationDay": 10
+    },
+    {
+      "id": "q30",
+      "part": "gap",
+      "question": "Vrijeme je _____.",
+      "options": ["sunčan", "sunčano", "sunčana", "sunčani"],
+      "correctIndex": 1,
+      "explanation": "Vrijeme je sunčano uses the neuter weather form with vrijeme here.",
+      "skill": "grammar",
+      "remediationDay": 11
+    },
+    {
+      "id": "q31",
+      "part": "gap",
+      "question": "Hoćeš li _____ u park?",
+      "options": ["ideš", "idem", "ići", "idemo"],
+      "correctIndex": 2,
+      "explanation": "Hoćeš li ići asks about going with the infinitive after li here.",
+      "skill": "grammar",
+      "remediationDay": 12
+    },
+    {
+      "id": "q32",
+      "part": "gap",
+      "question": "Treba mi povratna _____.",
+      "options": ["karta", "kartu", "karte", "karti"],
+      "correctIndex": 0,
+      "explanation": "Treba mi povratna karta names the return ticket Ana needs for travel.",
+      "skill": "grammar",
+      "remediationDay": 16
+    },
+    {
+      "id": "q33",
+      "part": "gap",
+      "question": "Konobar, hoću _____.",
+      "options": ["japraka", "japrak", "japraku", "japrakom"],
+      "correctIndex": 1,
+      "explanation": "Hoću japrak uses the object form after hoću at the restaurant.",
+      "skill": "grammar",
+      "remediationDay": 17
+    },
+    {
+      "id": "q34",
+      "part": "gap",
+      "question": "Često _____ utakmicu.",
+      "options": ["gledaš", "gleda", "gledam", "gledate"],
+      "correctIndex": 2,
+      "explanation": "Često gledam matches the I form with the habitual adverb često here.",
+      "skill": "grammar",
+      "remediationDay": 18
+    },
+    {
+      "id": "q35",
+      "part": "gap",
+      "question": "Boli me _____.",
+      "options": ["glavu", "glavi", "glava", "glave"],
+      "correctIndex": 2,
+      "explanation": "Boli me glava names the head as the subject that hurts Ana.",
+      "skill": "grammar",
+      "remediationDay": 25
+    },
+    {
+      "id": "q36",
+      "part": "gap",
+      "question": "Šaljem _____.",
+      "options": ["razglednica", "razglednicu", "razglednice", "razglednici"],
+      "correctIndex": 1,
+      "explanation": "Šaljem razglednicu uses the object form after šaljem for the postcard.",
+      "skill": "grammar",
+      "remediationDay": 29
+    },
+    {
+      "id": "q37",
+      "part": "talk",
+      "question": "Emir: Dobro jutro, Ana! Ana: _____",
+      "options": ["Doviđenja, Emire!", "Dobro jutro, Emire!", "Koliko je sati?", "Gdje je mapa?"],
+      "correctIndex": 1,
+      "explanation": "Ana returns the morning greeting to Emir when they meet for the day.",
+      "skill": "dialogue",
+      "remediationDay": 1
+    },
+    {
+      "id": "q38",
+      "part": "talk",
+      "question": "Emir: Odakle si, Ana? Ana: _____",
+      "options": ["Ja sam iz Amerike.", "Ja sam iz Sarajeva.", "Danas je subota.", "Jednu kahvu, molim."],
+      "correctIndex": 0,
+      "explanation": "Ana answers from America because that is where her family lives now.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q39",
+      "part": "talk",
+      "question": "Ana: Jednu kahvu, molim. Amira: _____",
+      "options": ["Doviđenja, Ana. Idem kući.", "Gdje je kahva?", "Izvoli. Koliko lokuma?", "Danas je subota."],
+      "correctIndex": 2,
+      "explanation": "Amira hands over the coffee and asks Ana about lokum next.",
+      "skill": "dialogue",
+      "remediationDay": 3
+    },
+    {
+      "id": "q40",
+      "part": "talk",
+      "question": "Emir: Tvoja majka je u Americi? Ana: _____",
+      "options": [
+        "Da, moja majka je u Americi.",
+        "Ne, moj otac je u Americi.",
+        "Da, moj brat je u Americi.",
+        "Moja majka je u Sarajevu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ana confirms her mother lives in America in this family talk.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q41",
+      "part": "talk",
+      "question": "Emir: Koliko je sati, Ana? Ana: _____. Popodne je.",
+      "options": ["Danas je petak.", "Tri je sati.", "Gdje je sat?", "Dobro jutro, Emir."],
+      "correctIndex": 1,
+      "explanation": "Tri je sati answers the time question in the afternoon scene here.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q42",
+      "part": "talk",
+      "question": "Emir: Jesi li gladna, Ana? Ana: _____",
+      "options": ["Pada kiša danas.", "Ne, ne volim burek.", "Imam krevet u sobi.", "Da, gladna sam. Želim burek."],
+      "correctIndex": 3,
+      "explanation": "Ana says she is hungry and wants burek for food today.",
+      "skill": "dialogue",
+      "remediationDay": 8
+    },
+    {
+      "id": "q43",
+      "part": "talk",
+      "question": "Ana: Koliko košta jabuka? Prodavač: _____",
+      "options": [
+        "Jabuka je jeftina danas.",
+        "Vrijeme je oblačno danas.",
+        "Soba je mala danas.",
+        "Idem u park danas."
+      ],
+      "correctIndex": 0,
+      "explanation": "The seller tells Ana the apple is cheap at the market today.",
+      "skill": "dialogue",
+      "remediationDay": 9
+    },
+    {
+      "id": "q44",
+      "part": "talk",
+      "question": "Ana: Kakvo je vrijeme? Emir: Sunčano je. Ana: _____",
+      "options": ["Treba mi karta.", "Hajde da idemo u park.", "Imam krevet u sobi.", "Govorim bosanski danas."],
+      "correctIndex": 1,
+      "explanation": "Sunny weather fits the park invitation that Ana suggests to Emir now.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q45",
+      "part": "talk",
+      "question": "Ana: Gdje je stanica? Emir: _____",
+      "options": ["Dobar tek, Ana!", "Treba mi karta.", "Stanica je blizu. Idi pravo.", "Igram fudbal često."],
+      "correctIndex": 2,
+      "explanation": "Emir tells Ana the station is near and to go straight there.",
+      "skill": "dialogue",
+      "remediationDay": 16
+    },
+    {
+      "id": "q46",
+      "part": "talk",
+      "question": "Amira: Sretan Božić, Ana! Ana: _____",
+      "options": [
+        "Hvala! Treba mi autobus.",
+        "Hvala! Sretan Božić, Amira!",
+        "Hvala! Račun, molim.",
+        "Hvala! Idem pravo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana returns the Christmas greeting warmly to Amira at the holiday.",
+      "skill": "dialogue",
+      "remediationDay": 19
+    },
+    {
+      "id": "q47",
+      "part": "talk",
+      "question": "Ana: Boli me stomak. Doktor: _____",
+      "options": [
+        "Treba ti torta iz apoteke.",
+        "Treba ti karta iz autobusa.",
+        "Treba ti lijek iz apoteke.",
+        "Treba ti pismo iz pošte."
+      ],
+      "correctIndex": 2,
+      "explanation": "The doctor says Ana needs medicine from the pharmacy for pain.",
+      "skill": "dialogue",
+      "remediationDay": 25
+    },
+    {
+      "id": "q48",
+      "part": "talk",
+      "question": "Emir: Konačno smo u Mostaru. Ana: _____",
+      "options": [
+        "Šaljem pismo iz pošte.",
+        "Boli me glava danas.",
+        "Stari most je lijep. Vidim Neretvu.",
+        "Kirija je visoka danas."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana admires Stari most and sees the Neretva river below it.",
+      "skill": "dialogue",
+      "remediationDay": 28
     }
   ]
 }

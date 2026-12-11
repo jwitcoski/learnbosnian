@@ -57,6 +57,31 @@ export default chapters;
   console.log("Regenerated book1/chapters.ts");
 }
 
+for (const bookName of ["book2", "book3"]) {
+  const bookDir = path.join(dest, bookName);
+  if (!fs.existsSync(bookDir)) continue;
+  const days = fs
+    .readdirSync(bookDir)
+    .filter((d) => d.startsWith("day-"))
+    .sort();
+  const imports = days
+    .map((d) => {
+      const n = d.replace("day-", "");
+      return `import day${n} from "./${d}/chapter.json";`;
+    })
+    .join("\n");
+  const arr = days.map((d) => `day${d.replace("day-", "")}`).join(", ");
+  const index = `${imports}
+import type { Chapter } from "../../types/chapter";
+
+const chapters: Chapter[] = [${arr}] as Chapter[];
+
+export default chapters;
+`;
+  fs.writeFileSync(path.join(bookDir, "chapters.ts"), index);
+  console.log(`Regenerated ${bookName}/chapters.ts`);
+}
+
 const grammarFrom = path.join(src, "grammar");
 const grammarTo = path.join(dest, "grammar");
 if (fs.existsSync(grammarFrom)) {

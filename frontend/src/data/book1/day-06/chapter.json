@@ -6,23 +6,24 @@
   "theme": "Clocks and daily rhythm across Bosnia and Herzegovina",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Revised for BiH geographic diversity (Travnik, Una/Bihać, Neum) and accurate Travnik sahat-kula art. Ready for human review.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Revised for BiH geographic diversity (Travnik, Una/Bihać, Neum) and accurate Travnik sahat-kula art. Ready for human review. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Emir teaches Ana the time, then shows that Bosnia’s rhythm is bigger than one city. Travnik’s sahat-kula, Una mornings near Bihać, and weekend dreams of Neum.",
   "learningGoals": {
     "vocabulary": [
-      "Ask the clock question Koliko je sati?",
-      "Name jutro, podne, popodne, and večer",
+      "Ask the clock question Koliko je sati and answer with a known hour",
+      "Name jutro, podne, popodne, and večer parts of the day in Bosnian",
       "Use danas, sutra, and the weekdays from ponedjeljak to nedjelja"
     ],
     "grammar": [
-      "Ask and answer the hour with sat and sati",
-      "Use danas and sutra for today and tomorrow",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Answer the hour with sat and sati in the chunks you hear today",
+      "Pair danas and sutra with a weekday for today and tomorrow plans",
+      "Reuse numbers from Lesson 3 inside every time answer at the café"
     ],
     "culture": [
-      "See sahat-kule clock towers in towns across Bosnia and Herzegovina rather than only Sarajevo",
-      "Visit Travnik under Vlašić, the Una near Bihać, and Neum on the Adriatic"
+      "See sahat-kula clock towers in towns across Bosnia and Herzegovina today",
+      "Visit Travnik under Vlašić in the story of the daily rhythm lesson",
+      "Feel morning on the Una near Bihać and evening plans for Neum coast"
     ]
   },
   "vocabulary": [
@@ -31,118 +32,119 @@
       "english": "hour / clock (singular)",
       "pronunciation": "saht",
       "partOfSpeech": "noun",
-      "example": "Jedan je sat."
+      "example": "Jedan je sat i Ana čeka kod Amire svako jutro."
     },
     {
       "bosnian": "sati",
       "english": "hours (plural form in time answers)",
       "pronunciation": "SAH-tee",
       "partOfSpeech": "noun",
-      "example": "Pet je sati."
+      "example": "Pet je sati i Ana pije kahvu kod Amire danas."
     },
     {
       "bosnian": "jutro",
       "english": "morning",
       "pronunciation": "YOO-tro",
       "partOfSpeech": "noun",
-      "example": "Dobro jutro!"
+      "example": "Dobro jutro, Amira! Ana kaže dobro jutro danas."
     },
     {
       "bosnian": "podne",
       "english": "noon / midday",
       "pronunciation": "POD-neh",
       "partOfSpeech": "noun",
-      "example": "U podne je vruće."
+      "example": "U podne je vruće u Sarajevu danas kod Amire."
     },
     {
       "bosnian": "popodne",
       "english": "afternoon",
       "pronunciation": "po-POD-neh",
       "partOfSpeech": "noun",
-      "example": "Vidimo se popodne."
+      "example": "Vidimo se popodne kod Amire u Sarajevu danas."
     },
     {
       "bosnian": "večer",
       "english": "evening",
       "pronunciation": "VEH-cher",
       "partOfSpeech": "noun",
-      "example": "Dobra večer!"
+      "example": "Dobra večer, Amira! Ana kaže dobra večer danas."
     },
     {
       "bosnian": "danas",
       "english": "today",
       "pronunciation": "DAH-nas",
       "partOfSpeech": "adverb",
-      "example": "Danas je petak."
+      "example": "Danas je petak i Ana je kod Amire u Sarajevu."
     },
     {
       "bosnian": "sutra",
       "english": "tomorrow",
       "pronunciation": "SOO-trah",
       "partOfSpeech": "adverb",
-      "example": "Sutra je subota."
+      "example": "Sutra je subota i Ana ide kod Amire na kahvu."
     },
     {
       "bosnian": "ponedjeljak",
       "english": "Monday",
       "pronunciation": "po-NED-yel-yak",
       "partOfSpeech": "noun",
-      "example": "Danas je ponedjeljak."
+      "example": "Danas je ponedjeljak i Ana uči bosanski jezik."
     },
     {
       "bosnian": "utorak",
       "english": "Tuesday",
       "pronunciation": "OO-to-rak",
       "partOfSpeech": "noun",
-      "example": "Sutra je utorak."
+      "example": "Sutra je utorak i Ana ide kod Amire na kahvu."
     },
     {
       "bosnian": "srijeda",
       "english": "Wednesday",
       "pronunciation": "SREE-yeh-dah",
       "partOfSpeech": "noun",
-      "example": "U srijedu. Kahva."
+      "example": "Danas je srijeda i Ana pije kahvu kod Amire."
     },
     {
       "bosnian": "četvrtak",
       "english": "Thursday",
       "pronunciation": "CHET-vr-tak",
       "partOfSpeech": "noun",
-      "example": "Četvrtak je danas."
+      "example": "Četvrtak je danas i Ana čeka kod Amire na kahvu."
     },
     {
       "bosnian": "petak",
       "english": "Friday",
       "pronunciation": "PEH-tak",
       "partOfSpeech": "noun",
-      "example": "Petak!"
+      "example": "Petak je danas i Ana ide kod Amire na kahvu."
     },
     {
       "bosnian": "subota",
       "english": "Saturday",
       "pronunciation": "SOO-bo-tah",
       "partOfSpeech": "noun",
-      "example": "Subota je dobra."
+      "example": "Subota je sutra i Ana ide na rijeku s Emirom."
     },
     {
       "bosnian": "nedjelja",
       "english": "Sunday",
       "pronunciation": "NED-yel-yah",
       "partOfSpeech": "noun",
-      "example": "Nedjelja. Spor dan."
+      "example": "Nedjelja je spor dan i Ana pije kahvu kod Amire."
     },
     {
       "bosnian": "kasno",
       "english": "late",
       "pronunciation": "KAS-no",
       "partOfSpeech": "adverb",
-      "example": "Kasno je."
+      "example": "Kasno je i Ana ide kod Amire na kahvu danas."
     }
   ],
   "grammar": [
     {
       "title": "Koliko je sati?",
-      "explanation": "Ask the time with Koliko je sati? Answer with a number from Lesson 3 plus sat or sati. Say Jedan je sat for one o’clock. For two through four you will often hear sati.",
+      "explanation": "Learn this as a ready question you can say in every town in the country. Koliko je sati asks what time it is in one friendly café line today. Answer with a number from Lesson 3 plus sat or sati in the chunks below. Say Jedan je sat for one o'clock in the singular answer line. Say Pet je sati for five o'clock in the afternoon at Amira café table. Say Osam je sati for eight o'clock when the morning kahva begins at the counter.\n\nUse U plus the hour for at the hour in plan lines at the table today. Say U osam sati kod Amire for at eight at Amira place in the morning. Say U dvanaest sati for at noon when the sun stands over the old bazaar. Emir flips a postcard of Travnik sahat-kula while Ana practices the answers aloud. The same question works in Travnik, Bihać, Una mornings, and Neum evenings alike. Clock words travel across the whole country without changing shape at all.\n\nDrill the question and three answers in one breath at the café table today. Ask Koliko je sati and answer Pet je sati popodne with a smile at Amira. Ask again and answer Deset je sati sutra u jutro for the morning plan tomorrow. Ana still says Kasno je when she arrives late for kahva at the counter. Late words plus hour answers keep a city day running on time in Sarajevo.",
+      "explanationBs": "Učite ovo kao gotovo pitanje koje možete reći u svakom gradu u zemlji. Pitanje Koliko je sati pita koliko je sati u jednoj prijateljskoj rečenici. Odgovorite brojem iz treće lekcije uz sat ili sati u komadima. Recite Jedan je sat za jedan sat u odgovoru u jednini. Recite Pet je sati za pet sati popodne za stolom kod Amire danas. Recite Osam je sati za osam sati kada jutarnja kahva počinje.\n\nKoristite u uz sat za izraz u koliko sati u planovima za stolom. Recite U osam sati kod Amire za u osam kod Amire. Recite U dvanaest sati za u podne kada sunce stoji iznad čaršije. Emir ima razglednicu sahat-kule iz Travnika dok Ana vježba odgovore. Isto pitanje radi u Travniku, Bihaću, ujutro na Uni i večeri u Neumu. Riječi sata putuju cijelom zemljom bez promjene oblika uopšte.\n\nVježbajte pitanje i tri odgovora u jednom dahu za stolom. Pitajte Koliko je sati i odgovorite Pet je sati popodne s osmijehom Amiri. Pitajte ponovo i odgovorite Deset je sati sutra ujutro za sutrašnji plan. Ana i dalje kaže Kasno je kada je kasno za kahvu za pultom. Riječi kašnjenja uz odgovore sata drže gradski dan na vrijeme u Sarajevu.",
       "examples": [
         {
           "bosnian": "Koliko je sati?",
@@ -150,17 +152,30 @@
         },
         {
           "bosnian": "Jedan je sat.",
-          "english": "It is one o’clock."
+          "english": "It is one o'clock."
         },
         {
-          "bosnian": "Osam je sati. / U osam sati.",
-          "english": "It is eight. / At eight o’clock."
+          "bosnian": "Osam je sati.",
+          "english": "It is eight o'clock."
+        },
+        {
+          "bosnian": "U osam sati kod Amire.",
+          "english": "At eight o'clock at Amira."
+        },
+        {
+          "bosnian": "U dvanaest sati.",
+          "english": "At twelve o'clock."
+        },
+        {
+          "bosnian": "Pet je sati popodne.",
+          "english": "It is five in the afternoon."
         }
       ]
     },
     {
       "title": "Danas and sutra",
-      "explanation": "Danas means today. Sutra means tomorrow. Pair them with a weekday. Say Danas je petak. Say Sutra je subota. You can also place plans with Sutra u deset sati.",
+      "explanation": "Hold this pair as a spoken pattern for today and tomorrow plans. Danas means today and sutra means tomorrow in short Bosnian time words. Pair each word with a weekday for a complete day line at the table. Say Danas je petak for today is Friday at Amira café with kahva steam rising. Say Sutra je subota for tomorrow is Saturday and the river plan feels closer. You can also place plans with Sutra u deset sati kod Amire in one line.\n\nMark the parts of day with jutro, podne, popodne, and večer in your answers. Say Dobro jutro in the morning and Dobra večer in the evening at the café door. Say Vidimo se popodne kod Amire for see you in the afternoon at the café today. Emir sketches a wider week on a napkin with Una and Neum dreams for the weekend. The napkin week shows danas here and sutra somewhere beautiful on the map.\n\nBuild one full plan line with day, hour, and place before you leave the café. Say Sutra u deset sati kod Amire for tomorrow at ten at Amira place with kahva. Say Danas je petak popodne for today is Friday afternoon at the counter today. Ana writes the plan in her notebook under the family tree drawing from yesterday. Tomorrow words plus hour words turn a loose hope into a real morning appointment.",
+      "explanationBs": "Držite ovaj par kao govorni obrazac za planove danas i sutra u kafiću. Riječ danas znači danas i riječ sutra znači sutra u kratkim riječima vremena. Uparite svaku riječ s danom sedmice za potpunu rečenicu dana za stolom. Recite Danas je petak za danas je petak kod Amire. Recite Sutra je subota za sutra je subota i plan rijeke zvuči bliže danas. Možete također smjestiti planove rečenicom Sutra u deset sati kod Amire.\n\nOznačite dijelove dana riječima jutro, podne, popodne i večer u odgovorima. Recite Dobro jutro ujutro i Dobra večer navečer na vratima kafića danas. Recite Vidimo se popodne kod Amire za vidimo se popodne u kafiću danas. Emir piše širu sedmicu na salveti sa snovima Une i Neuma za vikend. Sedmica na salveti pokazuje danas ovdje i sutra negdje lijepo na karti zemlje.\n\nGradite jednu potpunu rečenicu plana s danom, satom i mjestom danas. Recite Sutra u deset sati kod Amire za sutra u deset kod Amire s kahvom. Recite Danas je petak popodne za danas je petak popodne za pultom danas. Ana piše plan u bilježnicu ispod crteža porodice od jučer za stolom. Riječi sutra uz riječi sata pretvaraju labavu nadu u pravi jutarnji sastanak.",
       "examples": [
         {
           "bosnian": "Danas je petak.",
@@ -172,87 +187,151 @@
         },
         {
           "bosnian": "Sutra u deset sati.",
-          "english": "Tomorrow at ten o’clock."
+          "english": "Tomorrow at ten o'clock."
+        },
+        {
+          "bosnian": "Vidimo se popodne.",
+          "english": "See you in the afternoon."
+        },
+        {
+          "bosnian": "Danas je petak popodne.",
+          "english": "Today is Friday afternoon."
         }
       ]
     },
     {
       "title": "Weekdays. Chant the week",
-      "explanation": "Learn the seven days as a list. The words are ponedjeljak, utorak, srijeda, četvrtak, petak, subota, and nedjelja. Watch the special letters in srijeda and četvrtak.",
+      "explanation": "Say the whole week together as a chant with your fingers on the table. Skip long explanations for now and learn the seven day names as music today. The week runs ponedjeljak, utorak, srijeda in the first proud half of the chant. The week continues četvrtak, petak in the middle of the working road home. The week finishes subota, nedjelja at the weekend shore of the chant line.\n\nWatch the special letters ride inside two weekday names in the chant today. Srijeda carries the letter j sound in the middle of the Wednesday word. Četvrtak carries č at the start of the Thursday word in the chant. Type both words with their special letters every time in practice answers here. Ana taps the table seven times for the seven days and giggles at her own rhythm.\n\nChant the week twice while Emir points at a napkin calendar at the table. Point at danas today and name the weekday under his finger without pausing first. Point at tomorrow and name sutra weekday with U plus the hour word ready. Close with the weekend pair subota and nedjelja for Una and Neum dreams. The chant becomes a calendar you carry in your mouth all over Bosnia and Herzegovina.",
+      "explanationBs": "Recite cijelu sedmicu zajedno kao pjevanje prstima na stolu u kafiću danas. Preskočite duga objašnjenja za sada i učite sedam imena dana kao muziku. Sedmica teče ponedjeljak, utorak, srijeda u prvoj ponosnoj polovini pjevanja. Sedmica se nastavlja četvrtak, petak u sredini radnog puta kući u pjevanju. Sedmica završava subota, nedjelja na vikend obali linije pjevanja danas.\n\nGledajte posebna slova kako jašu unutar dva imena dana sedmice u pjevanju. Riječ srijeda nosi zvuk slova j u sredini riječi za srijedu u pjevanju. Riječ četvrtak nosi slovo č na početku riječi za četvrtak u pjevanju. Pišite obje riječi s posebnim slovima svaki put u odgovorima vježbe ovdje. Ana broji sto sedam puta za sedam dana i smije se svom ritmu danas.\n\nPjevajte sedmicu dvaput dok Emir pokazuje na kalendar od salvete za stolom. Pokažite na riječ danas i imenujte dan sedmice ispod njegovog prsta bez pauze. Pokažite na sutra i imenujte sutrašnji dan sedmice uz u i sat spreman. Zatvorite vikend parom subota i nedjelja za snove Une i Neuma u priči. Pjevanje postaje kalendar koji nosite u ustima širom Bosne i Hercegovine.",
       "examples": [
         {
           "bosnian": "ponedjeljak, utorak, srijeda",
-          "english": "Mon, Tue, Wed"
+          "english": "Monday, Tuesday, Wednesday"
         },
         {
           "bosnian": "četvrtak, petak",
-          "english": "Thu, Fri"
+          "english": "Thursday, Friday"
         },
         {
           "bosnian": "subota, nedjelja",
-          "english": "Sat, Sun"
+          "english": "Saturday, Sunday"
+        },
+        {
+          "bosnian": "Danas je ponedjeljak.",
+          "english": "Today is Monday."
+        },
+        {
+          "bosnian": "Sutra je utorak.",
+          "english": "Tomorrow is Tuesday."
         }
       ]
     }
   ],
   "culture": {
     "title": "Time across Bosnia. Travnik’s sahat-kula",
-    "body": "Ottoman Bosnia left sahat-kule (clock towers) in many towns rather than just Sarajevo. Emir’s photo today is Travnik. A stone sahat-kula under the cliffs of Mount Vlašić, once a seat of Ottoman viziers. Sarajevo’s tower by Gazi Husrev-beg’s mosque was famous for lunar prayer time. Travnik keeps a different skyline under the mountain. Day rhythm changes with place too. There is misty jutro on the Una near Bihać, bright inland popodne, and večer plans for Neum on Bosnia’s short Adriatic coast. Learning to ask Koliko je sati also means learning where in the country that hour belongs.",
-    "imageId": "travnik-sahat"
+    "body": "Ottoman Bosnia left sahat-kule, clock towers, in many towns rather than just Sarajevo alone in the green centre of the country. Emir's photo today is Travnik, a stone sahat-kula under the cliffs of Mount Vlašić. Travnik was once a seat of Ottoman viziers in central Bosnia with a proud skyline. Sarajevo's tower by Gazi Husrev-beg mosque was famous for lunar prayer time in old days. Travnik keeps a different skyline under the mountain for Ana to discover on paper today. The tower clock once told a whole town when to pray, trade, and drink kahva together all day.\n\nDay rhythm changes with place too across the whole country in this lesson. There is misty jutro on the Una near Bihać in the green northwest of Bosnia. There is bright inland popodne in Sarajevo when kahva steam fills Amira café window. There are večer plans for Neum on Bosnia's short Adriatic coast in weekend dreams. Learning to ask Koliko je sati also means learning where in the country that hour belongs. Each town keeps the hour in its own soft accent of stone, river mist, and sea light today together always in every town.\n\nAna practices the clock question under a Travnik postcard on the café table today. Emir flips the postcard while Ana answers with Lesson 3 numbers in Bosnian aloud. The tower in the picture turns a drill into a journey across central Bosnia in minutes. Tomorrow the review lesson captions the whole first week with postcards on the table. Time words plus place names make the country feel bigger than one café in Sarajevo. Ana answers under the postcard as if Travnik itself were listening kindly at the table today.",
+    "imageId": "travnik-sahat",
+    "bodyBs": "Osmanska Bosna je ostavila sahat-kule, kule sa satom, u mnogim gradovima a ne samo u Sarajevu. Emirina fotografija danas je Travnik, kamena sahat-kula ispod litica planine Vlašić. Travnik je grad vezira u srednjoj Bosni s ponosnom siluetom danas. Sarajevska kula pored džamije Gazi Husrev-bega je poznata po lunarnom vremenu molitve. Travnik čuva drugačiju siluetu ispod planine za Anu da je otkrije na papiru danas.\n\nRitam dana se također mijenja s mjestom širom cijele zemlje u ovoj lekciji. Postoji maglovito jutro na Uni kod Bihaća u zelenom sjeverozapadu Bosne i Hercegovine. Postoji svijetlo unutrašnje popodne u Sarajevu kada para kahve raste iza prozora. Postoje večernji planovi za Neum na kratkoj obali Jadrana u vikend snovima. Učenje pitanja Koliko je sati također znači učenje gdje u zemlji taj sat pripada. Svaki grad ima sat u svom kamenu pored rijeke i mora danas.\n\nAna vježba pitanje sata ispod razglednice Travnika na stolu u kafiću danas. Emir okreće razglednicu dok Ana odgovara brojevima iz treće lekcije naglas na bosanskom. Kula na slici pretvara vježbu u putovanje kroz srednju Bosnu u minutima danas. Sutra lekcija ponavljanja potpisuje cijelu prvu sedmicu razglednicama na stolu. Riječi vremena uz imena mjesta čine zemlju većom od jednog kafića u Sarajevu."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Ask the time",
-      "body": "Drill Koliko je sati? Then answer with Lesson 3 numbers. Say Pet je sati. Say Osam je sati. Say Deset je sati. Say Jedan je sat. Add a place line such as U osam sati kod Amire and U dvanaest sati for podne. Emir flips a postcard of Travnik’s sahat-kula while Ana practices. The same question works in every Bosnian town. Ana still says Kasno je! When she is late for kahva.",
+      "body": "Drill Koliko je sati at the café table until the question feels automatic today. Then answer with Lesson 3 numbers in front of Amira and the copper tray. Say Pet je sati for five o'clock in the afternoon light at the window table. Say Osam je sati for eight o'clock when the café opens for morning kahva today. Say Deset je sati for ten o'clock in the plan line for tomorrow morning at Amira. Say Jedan je sat for one o'clock with the singular answer shape in the middle.\n\nAdd a place line to the hour for plans that sound like real city life today. Say U osam sati kod Amire for at eight at Amira place tomorrow morning. Say U dvanaest sati for at noon when the sun stands over Baščaršija square. Emir flips a postcard of Travnik sahat-kula while Ana practices the answers aloud. The same question works in every Bosnian town from Travnik to Neum on the coast. Ana still says Kasno je when she is late for kahva at the counter in the morning.\n\nPractice the hour answers with the parts of day attached in every line today. Say Pet je sati popodne for five in the afternoon at the café table today. Say Osam je sati ujutro for eight in the morning at the counter tomorrow. Point at the window light and name jutro, podne, popodne, and večer in order. Mrvica naps through the morning answers and wakes for the afternoon kahva tray arrival. Amira brings the tray at five and the whole table smells the afternoon kahva together.",
+      "bodyBs": "Vježbajte Koliko je sati za stolom u kafiću dok pitanje ne postane automatsko danas. Zatim odgovorite brojevima iz treće lekcije ispred Amire i bakrene tacne. Recite Pet je sati za pet sati popodne na svjetlu prozora za stolom danas. Recite Osam je sati za osam sati kada se kafić otvara za jutarnju kahvu danas. Recite Deset je sati za deset sati u planu za sutra ujutro kod Amire. Recite Jedan je sat za jedan sat s oblikom odgovora u jednini u sredini.\n\nDodajte rečenicu mjesta satu za planove koji zvuče kao pravi gradski život danas. Recite U osam sati kod Amire za u osam kod Amire sutra ujutro u gradu. Recite U dvanaest sati za u podne kada sunce stoji iznad trga Baščaršije. Emir ima razglednicu sahat-kule iz Travnika dok Ana vježba odgovore naglas. Isto pitanje radi u svakom bosanskom gradu od Travnika do Neuma na obali. Ana i dalje kaže Kasno je kada je kasno za kahvu za pultom ujutro danas.\n\nVježbajte odgovore sata s dijelovima dana pričvršćenim u svakoj rečenici danas. Recite Pet je sati popodne za pet popodne za stolom u kafiću danas popodne. Recite Osam je sati ujutro za osam ujutro za pultom sutra ujutro u gradu. Pokažite na svjetlo prozora i imenujte jutro, podne, popodne i večer redom. Mrvica je na prozoru kroz jutarnje odgovore i gleda tacnu popodne danas.",
       "tips": [
-        "Ask with Koliko je sati?",
-        "Reuse numbers one through twelve from Lesson 3."
+        "Ask Koliko je sati and answer with numbers you already own from Lesson 3.",
+        "Say Jedan je sat for one and sati shapes for the other hour answers today.",
+        "Add U plus the hour for at the hour plans at Amira place tomorrow."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Days and the week’s plan",
-      "body": "Chant the weekdays twice. Then build real lines. Say Danas je petak. Say Sutra je subota. Mark the parts of day with jutro, podne, popodne, and večer. Emir sketches a wider week on a napkin and teases subota by the Una and nedjelja dreams of Neum. For now they stay in Sarajevo, but sutra always points somewhere on the map of Bosnia and Herzegovina. End with one plan. Say Sutra u deset sati, kod Amire!",
+      "body": "Chant the weekdays twice at the café table with fingers tapping the wooden surface. Then build real day lines with danas and sutra in front of a weekday name. Say Danas je petak for today is Friday with kahva steam beside the notebook. Say Sutra je subota for tomorrow is Saturday and the river plan wakes up. Mark the parts of day with jutro, podne, popodne, and večer in greetings today. She taps subota twice for the river and nedjelja once for the sea dream daily.\n\nEmir sketches a wider week on a napkin with place dreams for the weekend days. He writes subota by the Una for a Saturday morning near Bihać in the northwest. He writes nedjelja dreams of Neum for a Sunday evening on the Adriatic coast. For now they stay in Sarajevo, but sutra always points somewhere on the map. Ana writes the napkin week into her notebook under the family tree drawing. Ana copies subota beside Una and nedjelja beside Neum in her notebook margin.\n\nEnd with one plan that joins day, hour, and place in a single clean line. Say Sutra u deset sati kod Amire for tomorrow at ten at Amira place with kahva. Say Danas je petak popodne for today is Friday afternoon at the counter today. Emir nods at the plan and Amira promises lokum for the morning tray tomorrow. The week plan turns clock words into a real appointment in Sarajevo city life. Amira brings lokum for the morning tray and the plan feels official in the café today together.",
+      "bodyBs": "Pjevajte dane sedmice dvaput za stolom u kafiću prstima na drvenoj površini stola. Zatim gradite prave rečenice dana s danas i sutra ispred imena dana sedmice. Recite Danas je petak za danas je petak s parom kahve pored bilježnice danas. Recite Sutra je subota za sutra je subota i plan rijeke se budi danas. Označite dijelove dana riječima jutro, podne, popodne i večer u pozdravima danas.\n\nEmir crta širu sedmicu na salveti sa snovima mjesta za dane vikenda u priči. On piše subota pored Une za subotnje jutro kod Bihaća na sjeverozapadu zemlje. On piše nedjelja snove Neuma za nedjeljnu večer na obali Jadrana u priči. Za sada ostaju u Sarajevu ali sutra uvijek pokazuje negdje na karti zemlje. Ana piše sedmicu sa salvete u bilježnicu ispod crteža porodice na strani.\n\nZavršite jednim planom koji spaja dan, sat i mjesto u jednoj čistoj rečenici. Recite Sutra u deset sati kod Amire za sutra u deset kod Amire s kahvom. Recite Danas je petak popodne za danas je petak popodne za pultom danas. Emir kaže Bravo za plan i Amira kaže lokum ide na jutarnju tacnu sutra. Plan sedmice pretvara riječi sata u pravi sastanak u gradskom životu Sarajeva.",
       "tips": [
-        "Pair danas or sutra with a weekday.",
-        "Četvrtak and srijeda need careful letters."
+        "Pair danas or sutra with a weekday name in every full day line.",
+        "Type četvrtak and srijeda with special letters correct every time today.",
+        "End with one plan joining day, hour, and place in a single line."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A week across the country",
+      "body": "Emir slides a napkin calendar across the table and taps danas with his finger. Ana names the weekday today and earns a lokum piece from Amira copper tray. He taps sutra next and Ana builds the plan line with hour and place together. The cat watches the napkin week with interest because weekends smell like river trips. Amira refills the cups and laughs at the serious geography of the napkin. The napkin calendar settles under the copper tray like a tiny paper week plan today.\n\nThe napkin week grows a second row for the wider country beyond Sarajevo walls. Emir writes Travnik under the clock tower hour and Una under the Saturday morning. He writes Neum under the Sunday evening dream by the Adriatic sea in the south. Ana copies the rows into her notebook with tiny drawings beside every place name. Time words start pointing at real towns instead of only café tables in the city. Ana draws a small tower beside Travnik and a wave beside Neum in the margin today.\n\nBy the end of the break Ana can run a whole week in Bosnian without notes. She says Danas je petak popodne and Sutra u deset sati kod Amire with confidence. She chants ponedjeljak to nedjelja and lands on subota beside the river drawing. Amira promises the morning tray for the plan and Mrvica claims the napkin corner. Tomorrow the review lesson captions the week with postcards from across the country. Emir folds the napkin calendar into her notebook as a reward for the finished week today together.",
+      "bodyBs": "Emir ima kalendar od salvete na stolu i pokazuje danas prstom na salveti. Ana imenuje današnji dan sedmice i zaslužuje komad lokuma s bakrene tacne. On pokazuje sutra sljedeće i Ana gradi rečenicu plana sa satom i mjestom zajedno. Mačka gleda sedmicu na salveti s interesom jer vikend znači rijeka za mačku. Amira dopunjava fildžane i smije se ozbiljnoj geografiji salvete za stolom u kafiću danas.\n\nSedmica na salveti raste drugi red za širu zemlju izvan zidova Sarajeva danas. Emir piše Travnik ispod sata kule i Unu ispod subotnjeg jutra u priči. On piše Neum ispod nedjeljnog sna večeri pored Jadranskog mora na jugu zemlje. Ana piše redove u bilježnicu malim crtežima pored svakog imena mjesta. Riječi vremena počinju pokazivati prave gradove umjesto samo stolova u kafiću danas ovdje.\n\nNa kraju pauze Ana može reći cijelu sedmicu na bosanskom bez bilješki danas. Ona kaže Danas je petak popodne i Sutra u deset sati kod Amire samopouzdano. Ona pjeva ponedjeljak do nedjelja i slijeće na subota pored crteža rijeke. Amira obećava jutarnju tacnu za plan i Mrvica zauzima ugao salvete na stolu. Sutra lekcija ponavljanja potpisuje sedmicu razglednicama iz cijele zemlje danas ovdje.",
+      "tips": [
+        "Draw the napkin week with Travnik, Una, and Neum under the day names.",
+        "Name danas and sutra weekdays aloud without looking at the napkin.",
+        "Carry the whole week chant into the review lesson tomorrow with postcards."
       ]
     }
   ],
   "conversation": {
     "title": "Koliko je sati, Emire?",
-    "setting": "Outside Amira’s, late afternoon. Ana checks her phone. Emir shows a postcard of Travnik’s clock tower under Vlašić.",
+    "setting": "Outside Amira café in the late afternoon, with soft light on the street and kahva steam at the window table. Ana checks her phone for the minute while Emir shows a postcard of the Travnik clock tower under Vlašić mountain. Amira joins them at the table with a napkin calendar and a fresh tray of lokum pieces for the time lesson. Mrvica naps on the warm windowsill and wakes only when somebody says subota near the Una river dream.",
+    "imageId": "travnik-streets",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Emire, koliko je sati?",
-        "english": "Emir, what time is it?"
+        "bosnian": "Emire, koliko je sati kod Amire danas popodne?",
+        "english": "Emir, what time is it at Amira this afternoon today now?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Pet je sati. Popodne.",
-        "english": "It is five o’clock. Afternoon."
+        "bosnian": "Pet je sati popodne, Ana, za stolom u kafiću.",
+        "english": "It is five in the afternoon, Ana, at the café table now."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Dobar dan! Danas je petak.",
-        "english": "Good day! Today is Friday."
+        "bosnian": "Dobar dan! Danas je petak popodne ovdje u kafiću.",
+        "english": "Good afternoon! Today is Friday afternoon right here in the café."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Sutra je subota?",
-        "english": "Tomorrow is Saturday?"
+        "bosnian": "Hvala! Sutra je subota kod Amire u Sarajevu?",
+        "english": "Thank you! Tomorrow is Saturday at Amira in Sarajevo?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Da. Sutra u deset sati ovdje.",
-        "english": "Yes. Tomorrow at ten o’clock here."
+        "bosnian": "Da! Sutra u deset sati ovdje kod Amire ujutro.",
+        "english": "Yes! Tomorrow at ten here at Amira in the morning time."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Jutro za kahvu. Subota za rijeku!",
-        "english": "Morning for coffee. Saturday for the river!"
+        "bosnian": "Jutro za kahvu ovdje! Subota za rijeku sutra!",
+        "english": "Morning for coffee here! Saturday for the river tomorrow!"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Koliko je sati sutra ujutro za kahvu kod Amire?",
+        "english": "What time is it tomorrow morning for coffee at Amira?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Deset je sati sutra ujutro, Ana, za stolom ovdje.",
+        "english": "It is ten tomorrow morning, Ana, at the table right here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dobro jutro sutra! Vidimo se popodne danas ovdje.",
+        "english": "Good morning tomorrow! See you this afternoon right here now."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Dobra večer večeras! Kasno je za još kahvu danas.",
+        "english": "Good evening tonight! It is late for more coffee today now."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Kasno je, Ana, ali sutra je subota za rijeku.",
+        "english": "It is late, Ana, but tomorrow is Saturday for the river."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam! Ja učim koliko je sati na bosanskom.",
+        "english": "Thank you both! I am learning what time it is in Bosnian."
       },
       {
         "speaker": "Mrvica",
@@ -261,26 +340,33 @@
       },
       {
         "speaker": "Ana",
-        "bosnian": "Zdravo, Mrvica!",
-        "english": "Hello, Mrvica!"
+        "bosnian": "Zdravo, Mrvica! Ti si na prozoru kod Amire danas.",
+        "english": "Hello, Mrvica! You are on the windowsill at Amira today now."
       }
-    ],
-    "imageId": "travnik-streets"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the days",
-      "prompt": "Match each Bosnian weekday to English.",
+      "prompt": "Match each Bosnian weekday to its English day name for fast recall.",
       "items": [
         {
           "left": "ponedjeljak",
           "right": "Monday"
         },
         {
+          "left": "utorak",
+          "right": "Tuesday"
+        },
+        {
           "left": "srijeda",
           "right": "Wednesday"
+        },
+        {
+          "left": "četvrtak",
+          "right": "Thursday"
         },
         {
           "left": "petak",
@@ -293,6 +379,10 @@
         {
           "left": "nedjelja",
           "right": "Sunday"
+        },
+        {
+          "left": "kasno",
+          "right": "late"
         }
       ]
     },
@@ -300,7 +390,7 @@
       "id": "p2",
       "type": "match",
       "title": "Match time words",
-      "prompt": "Match Bosnian to English.",
+      "prompt": "Match each Bosnian time word to its English meaning at the café.",
       "items": [
         {
           "left": "danas",
@@ -319,8 +409,20 @@
           "right": "evening"
         },
         {
-          "left": "kasno",
-          "right": "late"
+          "left": "podne",
+          "right": "noon"
+        },
+        {
+          "left": "popodne",
+          "right": "afternoon"
+        },
+        {
+          "left": "sat",
+          "right": "hour / clock"
+        },
+        {
+          "left": "sati",
+          "right": "o'clock (hours)"
         }
       ]
     }
@@ -328,70 +430,137 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Type the question. What time is it? (include ?)",
-      "hint": "Koliko je…?",
+      "prompt": "Type the question what time is it with the question mark.",
+      "hint": "Koliko je plus sati",
       "answer": "Koliko je sati?"
     },
     {
       "id": "pr2",
-      "prompt": "Write ‘today’ in Bosnian.",
-      "hint": "da-…",
+      "prompt": "Write today in Bosnian.",
+      "hint": "Starts with da",
       "answer": "danas"
     },
     {
       "id": "pr3",
-      "prompt": "Write ‘tomorrow’ in Bosnian.",
-      "hint": "su-…",
+      "prompt": "Write tomorrow in Bosnian.",
+      "hint": "Starts with su",
       "answer": "sutra"
     },
     {
       "id": "pr4",
       "prompt": "Write Friday in Bosnian.",
-      "hint": "pe-…",
+      "hint": "Starts with pe",
       "answer": "petak"
     },
     {
       "id": "pr5",
-      "prompt": "Write Thursday in Bosnian (needs č).",
-      "hint": "include the special letter for č",
+      "prompt": "Write Thursday in Bosnian with the special letter č.",
+      "hint": "Include č at the start",
       "answer": "četvrtak"
     },
     {
       "id": "pr6",
       "prompt": "Write Wednesday in Bosnian.",
-      "hint": "sri-…",
+      "hint": "Starts with sri",
       "answer": "srijeda"
     },
     {
       "id": "pr7",
-      "prompt": "Type. Today is Friday.",
-      "hint": "Danas je…",
+      "prompt": "Type today is Friday in a full line.",
+      "hint": "Danas je plus petak",
       "answer": "Danas je petak"
     },
     {
       "id": "pr8",
-      "prompt": "Write ‘evening’ in Bosnian (needs č).",
-      "hint": "ve-…",
+      "prompt": "Write evening in Bosnian with the special letter č.",
+      "hint": "Include č in the middle",
       "answer": "večer"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type it is five o'clock in Bosnian.",
+      "hint": "Pet je plus sati",
+      "answer": "Pet je sati"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write Monday in Bosnian.",
+      "hint": "Long word starting with po",
+      "answer": "ponedjeljak"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write Tuesday in Bosnian.",
+      "hint": "Starts with u",
+      "answer": "utorak"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write Saturday in Bosnian.",
+      "hint": "Starts with su like sutra",
+      "answer": "subota"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write Sunday in Bosnian.",
+      "hint": "Starts with ne",
+      "answer": "nedjelja"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write morning in Bosnian.",
+      "hint": "Starts with ju",
+      "answer": "jutro"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write afternoon in Bosnian.",
+      "hint": "popo plus dne ending",
+      "answer": "popodne"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type tomorrow is Saturday in a full line.",
+      "hint": "Sutra je plus subota",
+      "answer": "Sutra je subota"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write noon in Bosnian.",
+      "hint": "Starts with po like popodne",
+      "answer": "podne"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type tomorrow at ten o'clock in Bosnian.",
+      "hint": "Sutra u deset plus sati",
+      "answer": "Sutra u deset sati"
     }
   ],
   "funFacts": [
     {
       "title": "Travnik and Vlašić",
-      "body": "Travnik has its own central-Bosnia weight on the map. It was a major Ottoman administrative centre under Mount Vlašić. Its sahat-kula still marks the town’s skyline. When you practice clock time, remember that Bosnian history is not only a Sarajevo footnote."
+      "imageId": null,
+      "body": "Travnik has its own central-Bosnia weight on the map of Bosnia and Herzegovina today. It was a major Ottoman administrative centre under Mount Vlašić in old centuries. Its sahat-kula still marks the town skyline above the streets and houses below. When you practice clock time, remember that Bosnian history is not only a Sarajevo footnote. Emir shows the tower postcard while Ana answers Pet je sati at the café table. The mountain behind the tower gives the lesson a green central-Bosnia horizon. Ana copies Travnik and Vlašić into her notebook beside the clock tower drawing today. The postcard travels home in her bag as a reminder that time lives in stone towers. Ana keeps the postcard beside her notebook tree as a Travnik stone reminder for the review lesson tomorrow.",
+      "bodyBs": "Travnik ima vlastitu težinu srednje Bosne na karti Bosne i Hercegovine danas. Travnik je veliki osmanski grad ispod planine Vlašić u starim pričama danas. Njegova sahat-kula i dalje obilježava siluetu grada iznad ulica i kuća ispod. Kada vježbate vrijeme sata, zapamtite da bosanska historija nije samo fusnota Sarajeva. Emir pokazuje razglednicu kule dok Ana odgovara Pet je sati za stolom u kafiću. Ana piše Travnik i Vlašić u bilježnicu pored crteža kule sa satom danas. Ana čuva razglednicu pored stabla u bilježnici kao podsjetnik ovdje za sutra u Sarajevu danas."
     },
     {
       "title": "Many sahat-kule",
-      "body": "Clock towers appear in towns across Bosnia and Herzegovina. Sarajevo and Travnik are only two of the places that kept a sahat-kula. Sarajevo’s tower is often remembered for once tracking lunar prayer time. That detail roots the question Koliko je sati in local history rather than only in a classroom drill."
+      "imageId": null,
+      "body": "Clock towers appear in towns across Bosnia and Herzegovina beyond two famous postcards. Sarajevo and Travnik are only two of the places that kept a sahat-kula standing today. Sarajevo tower is often remembered for once tracking lunar prayer time in old months. That detail roots the question Koliko je sati in local history rather than only in a classroom drill. Ana hears the tower story while the café clock ticks beside the džezva on the counter. Time in Bosnia carries stone, prayer, and kahva in a single daily rhythm. Every tower teaches Ana that Koliko je sati is a history question as much as a clock question. She answers the café clock while imagining stone towers ticking over distant town squares. Travnik tower joins Sarajevo tower in Ana notebook today.",
+      "bodyBs": "Kule sa satom pojavljuju se u gradovima širom Bosne i Hercegovine izvan dvije poznate razglednice. Sarajevo i Travnik su samo dva mjesta koja su sačuvala sahat-kulu danas. Ljudi često kažu staru priču o kuli u Sarajevu i lunarnom vremenu molitve danas. Taj detalj ukorjenjuje pitanje Koliko je sati u lokalnu historiju a ne samo u vježbu. Ana sluša priču o kuli dok sat u kafiću ide pored džezve za pultom danas. Svaka kula uči Anu da je pitanje sata i pitanje historije zajedno. Ana ima kulu u Travniku pored kule u Sarajevu u bilježnici danas."
     },
     {
       "title": "Una mornings near Bihać",
-      "body": "In the northwest, the Una River runs clear past Bihać. Locals talk about jutro on the river with real affection. The feeling matches the love Sarajevo keeps for a slow kahva. Different place, same habit of starting the day gently."
+      "imageId": null,
+      "body": "In the northwest, the Una River runs clear past Bihać toward the green border hills. Locals talk about jutro on the river with real affection in the morning light. The feeling matches the love Sarajevo keeps for a slow kahva at a small table nearby. Different place, same habit of starting the day gently by water or by steam. Emir writes Una beside subota on the napkin week for the Saturday dream plan. Ana pictures misty morning water while she drinks afternoon kahva in Sarajevo. The Una dream gives subota a colour and a sound beyond the Sarajevo café table today. Emir promises misty water and green banks when the weekend plan finally leaves the napkin. Ana writes Una and Bihać beside subota in green pencil strokes in her notebook.",
+      "bodyBs": "Na sjeverozapadu rijeka Una teče čisto pored Bihaća prema zelenim brdima granice. Lokalni ljudi govore o jutru na rijeci sa pravom naklonošću u jutarnjem svjetlu. Osjećaj odgovara ljubavi koju Sarajevo čuva za sporu kahvu za malim stolom u blizini. Drugo mjesto ista navika počinjanja dana nježno pored vode ili pored pare. Emir piše Unu pored subota na sedmici od salvete za subotnji san u priči. San Une daje suboti boju i zvuk izvan stola u kafiću u Sarajevu danas. Ana piše Unu i Bihać pored subota zelenim slovima u bilježnici danas."
     },
     {
       "title": "Neum touches the sea",
-      "body": "Bosnia and Herzegovina has a short Adriatic coastline at Neum. A plan for sutra can mean salt air rather than only mountain towns. That matters when you practice danas and sutra as real calendar words. Time phrases feel more alive when they can point to an actual coast.",
-      "imageId": "neum-beach"
+      "imageId": "neum-beach",
+      "body": "Bosnia and Herzegovina has a short Adriatic coastline at Neum in the far south today. A plan for sutra can mean salt air rather than only mountain towns in the week. That matters when you practice danas and sutra as real calendar words at the table. Time phrases feel more alive when they can point to an actual coast in the south. Emir writes Neum beside nedjelja on the napkin for a Sunday evening sea dream. Ana looks at the map corner and imagines evening waves after the café lesson ends. The sea dream gives nedjelja a salt smell that mountain mornings never carry in the city. Amira laughs and says the café cat stays home while the humans chase the Neum sunset. The short coast carries a long dream for the whole week.",
+      "bodyBs": "Bosna i Hercegovina ima kratku obalu Jadrana u Neumu na dalekom jugu danas. Plan za sutra može značiti slani zrak a ne samo planinske gradove u sedmici. To je važno kada vježbate danas i sutra kao prave riječi kalendara za stolom. Riječi vremena zvuče življe kada mogu pokazati na pravu obalu na jugu zemlje. Emir piše Neum pored nedjelja na salveti za nedjeljni san mora u priči. San mora daje nedjelji miris soli koji planinska jutra nikada ne nose u gradu. Kratka obala ima dug san za cijelu sedmicu u priči danas ovdje."
     }
   ],
   "resources": [
@@ -417,7 +586,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "‘Koliko je sati?’ asks…",
+        "skill": "dialogue",
+        "question": "Koliko je sati asks which clock question?",
         "options": [
           "Where is Mostar?",
           "What time is it?",
@@ -425,12 +595,12 @@
           "How much coffee?"
         ],
         "correctIndex": 1,
-        "explanation": "Koliko je sati? = What time is it?",
-        "skill": "culture"
+        "explanation": "Koliko je sati asks what time it is in one ready café question. Answer with a Lesson 3 number plus sat or sati today."
       },
       {
         "id": "q2",
-        "question": "What does ‘danas’ mean?",
+        "skill": "vocabulary",
+        "question": "Danas means which day word in English?",
         "options": [
           "Yesterday",
           "Today",
@@ -438,12 +608,12 @@
           "Evening"
         ],
         "correctIndex": 1,
-        "explanation": "Danas = today. Sutra = tomorrow.",
-        "skill": "dialogue"
+        "explanation": "Danas means today and sutra means tomorrow in the day pair. Say Danas je petak for today is Friday at the café."
       },
       {
         "id": "q3",
-        "question": "‘Sutra’ means…",
+        "skill": "vocabulary",
+        "question": "Sutra means which day word in English?",
         "options": [
           "Today",
           "Tomorrow",
@@ -451,12 +621,12 @@
           "Noon"
         ],
         "correctIndex": 1,
-        "explanation": "Sutra = tomorrow.",
-        "skill": "vocabulary"
+        "explanation": "Sutra means tomorrow beside danas for today in the pair. Say Sutra je subota for tomorrow is Saturday at Amira."
       },
       {
         "id": "q4",
-        "question": "Which day is ‘petak’?",
+        "skill": "vocabulary",
+        "question": "Petak is which weekday in English?",
         "options": [
           "Monday",
           "Wednesday",
@@ -464,12 +634,12 @@
           "Sunday"
         ],
         "correctIndex": 2,
-        "explanation": "Petak = Friday.",
-        "skill": "vocabulary"
+        "explanation": "Petak means Friday in the weekday chant from this lesson. Danas je petak popodne is a full true café line."
       },
       {
         "id": "q5",
-        "question": "‘Jutro’ is…",
+        "skill": "culture",
+        "question": "Jutro is which part of the day in Bosnian?",
         "options": [
           "Evening",
           "Morning",
@@ -477,12 +647,12 @@
           "A cat"
         ],
         "correctIndex": 1,
-        "explanation": "Jutro = morning.",
-        "skill": "culture"
+        "explanation": "Jutro means morning and Dobro jutro greets the early café hours. Ana says dobro jutro when the first kahva brews."
       },
       {
         "id": "q6",
-        "question": "Which word means Thursday?",
+        "skill": "vocabulary",
+        "question": "Which word means Thursday with special letter č?",
         "options": [
           "utorak",
           "četvrtak",
@@ -490,12 +660,12 @@
           "nedjelja"
         ],
         "correctIndex": 1,
-        "explanation": "Četvrtak = Thursday.",
-        "skill": "vocabulary"
+        "explanation": "Četvrtak means Thursday with č at the start of the word. Type četvrtak with the special letter in every practice answer."
       },
       {
         "id": "q7",
-        "question": "‘Kasno’ means…",
+        "skill": "vocabulary",
+        "question": "Kasno means which English word for time?",
         "options": [
           "Early",
           "Late",
@@ -503,12 +673,12 @@
           "Family"
         ],
         "correctIndex": 1,
-        "explanation": "Kasno = late.",
-        "skill": "vocabulary"
+        "explanation": "Kasno means late when Ana arrives after the kahva plan starts. Kasno je is her honest line at the café counter today."
       },
       {
         "id": "q8",
-        "question": "Travnik’s sahat-kula sits under which mountain?",
+        "skill": "culture",
+        "question": "Travnik sahat-kula sits under which mountain?",
         "options": [
           "Trebević",
           "Vlašić",
@@ -516,34 +686,228 @@
           "Igman"
         ],
         "correctIndex": 1,
-        "explanation": "Travnik’s clock tower stands with Mount Vlašić behind it, central Bosnia rather than Sarajevo.",
-        "skill": "vocabulary"
+        "explanation": "Travnik clock tower stands with Mount Vlašić behind it in central Bosnia. The postcard makes the time lesson travel beyond Sarajevo."
       },
       {
         "id": "q9",
-        "question": "‘Danas je petak’ means…",
+        "skill": "dialogue",
+        "question": "Danas je petak means which day line in English?",
         "options": [
           "Tomorrow is Friday",
           "Today is Friday",
           "Today is Saturday",
-          "It is five o’clock"
+          "It is five o'clock"
         ],
         "correctIndex": 1,
-        "explanation": "Danas = today. Petak = Friday.",
-        "skill": "dialogue"
+        "explanation": "Danas je petak means today is Friday with danas for today. Petak is Friday in the weekday chant at the café table."
+      },
+      {
+        "id": "q10",
+        "skill": "vocabulary",
+        "question": "Jedan je sat is the answer for which hour?",
+        "options": [
+          "one o'clock",
+          "five o'clock",
+          "eight o'clock",
+          "ten o'clock"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jedan je sat means it is one o'clock in the singular answer shape. Other hours use sati in the chunks you learn today."
+      },
+      {
+        "id": "q11",
+        "skill": "grammar",
+        "question": "Pet je sati popodne joins hour with which part of day?",
+        "options": [
+          "morning",
+          "afternoon",
+          "noon",
+          "evening"
+        ],
+        "correctIndex": 1,
+        "explanation": "Popodne means afternoon after the hour answer in the line. Pet je sati popodne means five in the afternoon at the table."
+      },
+      {
+        "id": "q12",
+        "skill": "dialogue",
+        "question": "Choose the correct plan line for tomorrow at ten.",
+        "options": [
+          "Danas u deset sati",
+          "Sutra u deset sati kod Amire",
+          "Kasno je sutra danas",
+          "Petak je sutra deset"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sutra u deset sati kod Amire joins day, hour, and place in one line. It is the complete plan shape from this lesson."
+      },
+      {
+        "id": "q13",
+        "skill": "vocabulary",
+        "question": "Srijeda is which weekday with letter j inside?",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctIndex": 1,
+        "explanation": "Srijeda means Wednesday with the j sound inside the word. Chant ponedjeljak, utorak, srijeda in the first half."
+      },
+      {
+        "id": "q14",
+        "skill": "culture",
+        "question": "Una mornings near Bihać belong to which compass area?",
+        "options": [
+          "south coast",
+          "green northwest",
+          "mountain bowl center",
+          "border desert"
+        ],
+        "correctIndex": 1,
+        "explanation": "Una mornings near Bihać belong to the green northwest of the country. Emir writes Una beside subota for the Saturday dream."
+      },
+      {
+        "id": "q15",
+        "skill": "grammar",
+        "question": "U dvanaest sati gives which time chunk?",
+        "options": [
+          "at noon",
+          "at night",
+          "at evening",
+          "at morning"
+        ],
+        "correctIndex": 0,
+        "explanation": "U dvanaest sati means at twelve for noon in the plan shape. U plus the hour word works for every at the hour line."
+      },
+      {
+        "id": "q16",
+        "skill": "dialogue",
+        "question": "Amira says Jutro za kahvu. Subota za rijeku. She means?",
+        "options": [
+          "Coffee morning, river Saturday",
+          "Evening coffee, bridge Sunday",
+          "Noon tea, mountain Monday",
+          "Late night, cat Friday"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira means morning for coffee and Saturday for the river in her plan. Jutro and subota carry the weekend rhythm at the table."
+      },
+      {
+        "id": "q17",
+        "skill": "vocabulary",
+        "question": "Nedjelja is which weekday at the weekend end?",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nedjelja means Sunday at the end of the weekday chant. Emir writes Neum beside nedjelja for a sea evening dream."
+      },
+      {
+        "id": "q18",
+        "skill": "culture",
+        "question": "Neum gives Bosnia and Herzegovina which rare geography?",
+        "options": [
+          "a desert",
+          "a short Adriatic coastline",
+          "a tall waterfall",
+          "a frozen lake"
+        ],
+        "correctIndex": 1,
+        "explanation": "Neum gives the country a short Adriatic coastline in the far south. Sutra plans can point to salt air by the sea there."
+      },
+      {
+        "id": "q19",
+        "skill": "grammar",
+        "question": "Vidimo se popodne uses which afternoon word?",
+        "options": [
+          "jutro",
+          "podne",
+          "popodne",
+          "večer"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vidimo se popodne means see you in the afternoon at Amira place. Popodne sits between noon and evening in the day set."
+      },
+      {
+        "id": "q20",
+        "skill": "listening",
+        "question": "Best first move with a clip teaching sati i minuti?",
+        "options": [
+          "Translate minutes first",
+          "Listen for Koliko je sati and number anchors",
+          "Ignore the clock words",
+          "Read the transcript aloud first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Listen for Koliko je sati and familiar numbers during the first play. The question shape is your anchor in real time speech."
+      },
+      {
+        "id": "q21",
+        "skill": "vocabulary",
+        "question": "Ponedjeljak starts the week as which English day?",
+        "options": [
+          "Tuesday",
+          "Monday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ponedjeljak means Monday at the start of the weekday chant. Danas je ponedjeljak opens the working week in Bosnian."
+      },
+      {
+        "id": "q22",
+        "skill": "dialogue",
+        "question": "Ana is late for kahva. Honest line at the counter?",
+        "options": [
+          "Dobro jutro rano",
+          "Kasno je, izvinite",
+          "Jedan je sat odmah",
+          "Sutra je danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kasno je honestly says it is late at the café counter today. Add no confusion and Ana arrives on coffee time tomorrow."
+      },
+      {
+        "id": "q23",
+        "skill": "culture",
+        "question": "Many sahat-kule stand in which places besides Sarajevo?",
+        "options": [
+          "only airports",
+          "towns across the country like Travnik",
+          "only beaches",
+          "only villages"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sahat-kule stand in towns across the country like Travnik with Vlašić behind. Clock towers root time words in local history."
+      },
+      {
+        "id": "q24",
+        "skill": "grammar",
+        "question": "Danas je petak popodne correctly joins which pieces?",
+        "options": [
+          "day word plus hour only",
+          "today plus weekday plus afternoon",
+          "place plus price",
+          "question plus answer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Danas je petak popodne joins today, Friday, and afternoon in one line. The full day line sounds like real café talk today."
       }
     ]
   },
   "dictionaryEntries": [
     {
       "bosnian": "sat",
-      "english": "hour / clock",
+      "english": "hour / clock (singular)",
       "partOfSpeech": "noun",
       "day": 6
     },
     {
       "bosnian": "sati",
-      "english": "hours",
+      "english": "hours (plural form in time answers)",
       "partOfSpeech": "noun",
       "day": 6
     },
@@ -555,7 +919,7 @@
     },
     {
       "bosnian": "podne",
-      "english": "noon",
+      "english": "noon / midday",
       "partOfSpeech": "noun",
       "day": 6
     },
@@ -692,6 +1056,16 @@
       "author": "Bdx",
       "license": "CC0",
       "credit": "Neum beach"
+    },
+    {
+      "id": "detail-bosanska-otoka-bosnia-and-herzegovina-jpg",
+      "alt": "Polygon painting of the wide Una river calm water at Bosanska Otoka in northwest Bosnia.",
+      "localPath": "/images/book1/day-06-detail-bosanska-otoka-bosnia-and-herzegovina-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Bosanska_Otoka%2C_Bosnia_and_Herzegovina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosanska_Otoka%2C_Bosnia_and_Herzegovina.jpg",
+      "author": "Ridiculopathy",
+      "license": "CC0",
+      "credit": "Bosanska Otoka, Bosnia and Herzegovina.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -754,7 +1128,7 @@
   "speakTargets": [
     0,
     3,
-    7
+    6
   ],
   "section": 1,
   "sayAgain": {
@@ -771,12 +1145,34 @@
       },
       {
         "bosnian": "Mostar je tamo.",
-        "english": "Mostar is there."
+        "english": "Mostar is over there."
       },
       {
         "bosnian": "Kod Amire.",
-        "english": "At Amira’s."
+        "english": "At Amira."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Ask Koliko je sati and answer Pet je sati popodne at a café table voice."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Chant ponedjeljak to nedjelja aloud without pausing between the weekday names."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear Sutra u deset sati in a slow line and repeat the full plan back aloud."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type četvrtak, srijeda, and večer with every special letter correct today."
+    }
+  ]
 }

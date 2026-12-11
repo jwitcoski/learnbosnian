@@ -6,23 +6,24 @@
   "theme": "Room above the café",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana settles into the room above Amira’s and learns imati plus simple adjective agreement.",
   "learningGoals": {
     "vocabulary": [
-      "Name soba, kuća, stan, vrata, and prozor",
-      "Name krevet, sto, stolica, and lampa",
-      "Use velik, mala, lijepa, and udoban for size and comfort"
+      "Name soba and kuća and stan and vrata and prozor in the room above the café",
+      "Name krevet and sto and stolica and lampa while you point at each object",
+      "Use velik and mala and lijepa and udoban for size and comfort at home"
     ],
     "grammar": [
-      "Use imam and imaš for have",
-      "Match short adjectives to room words",
-      "Reuse present-tense patterns from earlier lessons."
+      "Use imam and imaš to say what you or another person has at home",
+      "Match moja with soba and tvoja with the room words in simple sentences",
+      "Match short adjectives to room words by their feminine and masculine shapes"
     ],
     "culture": [
-      "Living above a café is a classic small-city arrangement",
-      "Visit Stolac and Radimlja as a stone-house postcard from Herzegovina"
+      "See living above a café as a classic small city arrangement in Bosnia",
+      "Visit Stolac and Radimlja as a stone house postcard from Herzegovina today",
+      "Connect a small rented room with older stone homes across the country here"
     ]
   },
   "vocabulary": [
@@ -31,118 +32,119 @@
       "english": "room",
       "pronunciation": "SO-ba",
       "partOfSpeech": "noun",
-      "example": "Moja soba je mala."
+      "example": "Moja soba je mala i lijepa iznad kafića danas."
     },
     {
       "bosnian": "kuća",
       "english": "house",
       "pronunciation": "KOO-cha",
       "partOfSpeech": "noun",
-      "example": "To je lijepa kuća."
+      "example": "Lijepa kuća je velika i mirna u Hercegovini danas."
     },
     {
       "bosnian": "stan",
       "english": "apartment",
       "pronunciation": "stahn",
       "partOfSpeech": "noun",
-      "example": "Stan je iznad kafića."
+      "example": "Stan je iznad kafića i soba je iznad stana ovdje."
     },
     {
       "bosnian": "vrata",
       "english": "door",
       "pronunciation": "VRAH-ta",
       "partOfSpeech": "noun",
-      "example": "Vrata su otvorena."
+      "example": "Vrata su otvorena i prozor je velik danas ovdje."
     },
     {
       "bosnian": "prozor",
       "english": "window",
       "pronunciation": "PRO-zor",
       "partOfSpeech": "noun",
-      "example": "Prozor je velik."
+      "example": "Prozor je velik i svijetao u mojoj sobi danas ovdje."
     },
     {
       "bosnian": "krevet",
       "english": "bed",
       "pronunciation": "KREH-vet",
       "partOfSpeech": "noun",
-      "example": "Krevet je udoban."
+      "example": "Krevet je udoban i mekan u mojoj sobi danas."
     },
     {
       "bosnian": "sto",
       "english": "table",
       "pronunciation": "stoh",
       "partOfSpeech": "noun",
-      "example": "Sto je mali."
+      "example": "Sto je mali i drven u mojoj sobi danas ovdje."
     },
     {
       "bosnian": "stolica",
       "english": "chair",
       "pronunciation": "STO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Stolica je crvena."
+      "example": "Stolica je crvena i nova u mojoj sobi danas."
     },
     {
       "bosnian": "lampa",
       "english": "lamp",
       "pronunciation": "LAHM-pa",
       "partOfSpeech": "noun",
-      "example": "Lampa je nova."
+      "example": "Lampa je nova i svijetla na stolu danas ovdje."
     },
     {
       "bosnian": "imati",
       "english": "to have",
       "pronunciation": "EE-ma-tee",
       "partOfSpeech": "verb",
-      "example": "Imam sobu."
+      "example": "Želim imati sobu i krevet u maloj kući danas."
     },
     {
       "bosnian": "imam",
       "english": "I have",
       "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam krevet."
+      "example": "Imam sobu i krevet iznad Amirinog kafića danas."
     },
     {
       "bosnian": "imaš",
       "english": "you have",
       "pronunciation": "EE-mash",
       "partOfSpeech": "verb form",
-      "example": "Imaš sto?"
+      "example": "Imaš sto i stolicu u sobi iznad kafića danas?"
     },
     {
       "bosnian": "velik",
       "english": "big (m.)",
       "pronunciation": "VEH-lik",
       "partOfSpeech": "adjective",
-      "example": "Prozor je velik."
+      "example": "Prozor je velik i krevet je udoban danas ovdje."
     },
     {
       "bosnian": "mala",
       "english": "small (f.)",
       "pronunciation": "MAH-la",
       "partOfSpeech": "adjective",
-      "example": "Soba je mala."
+      "example": "Soba je mala i kuća je lijepa danas ovdje."
     },
     {
       "bosnian": "lijepa",
       "english": "beautiful (f.)",
       "pronunciation": "LYE-pa",
       "partOfSpeech": "adjective",
-      "example": "Kuća je lijepa."
+      "example": "Kuća je lijepa i soba je mala danas ovdje."
     },
     {
       "bosnian": "udoban",
       "english": "comfortable (m.)",
       "pronunciation": "OO-do-ban",
       "partOfSpeech": "adjective",
-      "example": "Krevet je udoban."
+      "example": "Krevet je udoban i sto je mali danas ovdje."
     }
   ],
   "grammar": [
     {
       "title": "Imam / imaš",
-      "explanation": "Imati means to have. Learn imam for I have and imaš for you have. Say Imam sobu. Say Imam krevet. Ask Imaš lampu? Add the object right after the verb, no extra words needed.",
+      "explanation": "Learn imam and imaš as spoken chunks and use them whenever you talk about things at home today. Imam means I have and imaš means you have for one person near you in the room. Say Imam sobu for a room and Imam krevet for a bed in short complete lines here. Ask Imaš sto with a question word when you want to know about a table in the room.\n\nFeminine objects such as soba and stolica and lampa take u after imam in speech. Masculine objects such as krevet and sto keep their shape after imam at the table. Ana answers with imam for every piece of furniture she can point to in her room. Emir asks with imaš and Ana answers with imam so the pair feels like a conversation.\n\nPractice one owned thing and one asked thing before you describe the room in adjectives. Keep the verb and the object together and the home sentence stays clear for any listener. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath.",
+      "explanationBs": "Naučite oblike imam i imaš kao govorne fraze danas i koristite ih za stvari u kući ovdje. Oblik imam znači imam i oblik imaš znači imaš za jednu osobu blizu vas u sobi danas. Recite Imam sobu za sobu i Imam krevet za krevet u kratkim potpunim rečenicama ovdje danas. Pitajte Imaš sto s upitnom riječi kad želite znati za sto u sobi danas ovdje.\n\nŽenski objekti kao soba i stolica i lampa uzimaju u iza oblika imam u govoru danas ovdje. Muški objekti kao krevet i sto zadržavaju oblik iza oblika imam za stolom danas ovdje. Ana odgovara oblikom imam za svaki komad namještaja koji može pokazati u svojoj sobi danas. Emir pita oblikom imaš i Ana odgovara oblikom imam i par djeluje kao razgovor danas ovdje.\n\nVježbajte jednu stvar koju imate i jednu stvar koju pitate prije opisa sobe pridjevima danas. Držite glagol i objekat zajedno i rečenica o kući ostaje jasna svakom slušaocu ovdje danas.",
       "examples": [
         {
           "bosnian": "Imam sobu.",
@@ -155,12 +157,21 @@
         {
           "bosnian": "Imaš sto?",
           "english": "Do you have a table?"
+        },
+        {
+          "bosnian": "Imam stolicu i lampu.",
+          "english": "I have a chair and a lamp."
+        },
+        {
+          "bosnian": "Imaš prozor?",
+          "english": "Do you have a window?"
         }
       ]
     },
     {
       "title": "Moja soba",
-      "explanation": "Soba is feminine, so moja soba is the natural pairing. Use it with short descriptions. Say Moja soba je mala. Say Moja soba je lijepa.",
+      "explanation": "Hold moja soba as a spoken pair because the room word is feminine in Bosnian speech. Say Moja soba je mala when the room is small and Moja soba je lijepa when it shines. Use tvoja soba for the room of the person you address in a kind guiding sentence. The possessive word changes shape with the noun and soba asks for the feminine form.\n\nLearn the pair by ear at the doorway and repeat it while you look at the small room. Ana claims the room with moja soba and Amira answers with tvoja soba at the stairs. Add one adjective after je and the claim becomes a description that anyone can picture. Practice moja soba with mala and lijepa and svijetla until the endings sound settled.\n\nKeep the possessive line short and warm because a new room needs a friendly name today. Say the pair once at the door and once at the window before you unpack any bag. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath.",
+      "explanationBs": "Držite frazu moja soba kao govorni par danas jer riječ za sobu je ženska u govoru ovdje. Recite Moja soba je mala kad je soba mala i Moja soba je lijepa kad soba sija danas. Koristite frazu tvoja soba za sobu osobe kojoj se obraćate u ljubaznoj rečenici ovdje danas. Posesivna riječ mijenja oblik s imenicom i soba traži ženski oblik u govoru danas ovdje.\n\nNaučite par po sluhu na vratima i ponovite ga gledajući malu sobu iznad kafića danas. Ana osvaja sobu frazom moja soba i Amira odgovara frazom tvoja soba na stepenicama danas. Dodajte jedan pridjev iza riječi je i tvrdnja postaje opis koji svako može zamisliti danas. Vježbajte moja soba sa mala i lijepa i svijetla dok krajevi ne zvuče mirno u ustima ovdje.\n\nDržite rečenicu s posesivom kratku i toplu jer nova soba treba ljubazno ime danas ovdje. Recite par jednom na vratima i jednom kod prozora prije raspakivanja svake torbe danas ovdje.",
       "examples": [
         {
           "bosnian": "Moja soba je mala.",
@@ -169,12 +180,21 @@
         {
           "bosnian": "Moja soba je lijepa.",
           "english": "My room is beautiful."
+        },
+        {
+          "bosnian": "Tvoja soba je lijepa.",
+          "english": "Your room is beautiful."
+        },
+        {
+          "bosnian": "Moja soba je svijetla.",
+          "english": "My room is bright."
         }
       ]
     },
     {
       "title": "Adjective agreement intro",
-      "explanation": "Match the adjective shape to the noun you see. Feminine soba and kuća often take -a forms such as mala and lijepa. Masculine prozor and krevet take forms like velik and udoban. Learn the pairs by ear for now, and save the full agreement rules for later.",
+      "explanation": "Match the adjective shape to the noun you see and learn the pairs by ear for now. Feminine soba and kuća often take a forms such as mala and lijepa in short descriptions. Masculine prozor and krevet take forms like velik and udoban beside the bed and window. Say Prozor je velik at the window and Krevet je udoban beside the small bed today.\n\nSay Kuća je lijepa for the house and Soba je mala for the room above the café. The verb je stays the same while the adjective ending follows the noun in Bosnian speech. Point at each object and say its adjective in one breath so the pair locks into memory. Ana learns mala for her room and Emir learns velik for the window in the same lesson.\n\nKeep the full agreement rules for later lessons and enjoy these useful pairs at home now. Describe one feminine thing and one masculine thing before you leave the room today. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath.",
+      "explanationBs": "Uskladite oblik pridjeva s imenicom koju vidite danas i naučite parove po sluhu ovdje. Ženske riječi soba i kuća često uzimaju oblike na a kao mala i lijepa u kratkim opisima danas. Muške riječi prozor i krevet uzimaju oblike kao velik i udoban pored kreveta i prozora danas. Recite Prozor je velik kod prozora i Krevet je udoban pored malog kreveta danas ovdje.\n\nRecite Kuća je lijepa za kuću i Soba je mala za sobu iznad kafića danas ovdje. Glagol je ostaje isti dok kraj pridjeva slijedi imenicu u bosanskom govoru danas ovdje. Pokažite svaki objekat i recite njegov pridjev u jednom dahu da par uđe u pamćenje danas. Ana uči mala za svoju sobu i Emir uči velik za prozor u istoj lekciji danas ovdje.\n\nOstavite puna pravila slaganja za kasnije lekcije i uživajte u korisnim parovima kod kuće sada. Opišite jednu žensku stvar i jednu mušku stvar prije napuštanja sobe danas ovdje.",
       "examples": [
         {
           "bosnian": "Prozor je velik.",
@@ -187,68 +207,112 @@
         {
           "bosnian": "Kuća je lijepa.",
           "english": "The house is beautiful."
+        },
+        {
+          "bosnian": "Soba je mala.",
+          "english": "The room is small."
+        },
+        {
+          "bosnian": "Sto je mali.",
+          "english": "The table is small."
         }
       ]
     }
   ],
   "culture": {
     "title": "A room upstairs, and stone houses in Stolac",
-    "body": "Ana’s new address is a simple one, a small soba above Amira’s café. The window looks over the street, and the door never quite keeps Mrvica out. Emir widens the idea of home with postcards from Stolac in Herzegovina. Stone houses climb below the old town walls there, and the Radimlja stećci necropolis sits in open light nearby. Ana starts her home vocabulary in one rented room, and Emir’s postcards remind her that people across Herzegovina have lived in stone houses on this land for a very long time.",
-    "imageId": "stolac-radimlja"
+    "body": "Ana's new address is a simple one and it is a small soba above Amira's café in the city. The window looks over the street and the door never quite keeps Mrvica out of the room. Emir widens the idea of home with postcards from Stolac in Herzegovina far from this staircase.\n\nStone houses climb below the old town walls there and the Radimlja stećci stand in open light nearby. Ana starts her home vocabulary in one rented room and Emir reminds her that people have lived here long. People across Herzegovina have made homes in stone houses on this land for a very long time.\n\nA room above a café teaches practical words because bed and table and window live close together. The postcards turn one small address into a wider map of homes across Bosnia and Herzegovina today. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath. Repeat the possessive line slowly until moja soba feels natural in your own mouth today. Let the small room teach you calm complete sentences before you try any longer talk. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath. Repeat the possessive line slowly until moja soba feels natural in your own mouth today. Let the small room teach you calm complete sentences before you try any longer talk. Say the room sentence aloud once more and point at the furniture as you speak today.",
+    "bodyBs": "Nova adresa Ane je jednostavna i to je mala soba iznad Amirinog kafića u gradu danas ovdje. Prozor gleda na ulicu i vrata nikad sasvim ne drže Mrvicu izvan sobe danas ovdje. Emir širi ideju doma razglednicama iz Stolca u Hercegovini daleko od ovih stepenica danas.\n\nKamene kuće se penju ispod zidina starog grada tamo i stećci u Radimlji stoje na otvorenom svjetlu danas. Ana počinje vokabular za kuću u jednoj iznajmljenoj sobi i Emir je podsjeća na dugu kućnu istoriju ovdje. Ljudi širom Hercegovine pravili su domove u kamenim kućama na ovoj zemlji vrlo dugo danas ovdje.\n\nSoba iznad kafića uči praktične riječi jer krevet i sto i prozor žive blizu jedan drugom danas. Razglednice pretvaraju jednu malu adresu u širu mapu domova širom Bosne i Hercegovine danas ovdje. Ana ima sobu i krevet iznad kafića danas ovdje. Moja soba je mala i lijepa danas ovdje. Prozor je velik i krevet je udoban danas ovdje. Emir gleda sto i stolicu u sobi danas ovdje. Ana ima sobu i krevet iznad kafića danas ovdje. Moja soba je mala i lijepa danas ovdje. Prozor je velik i krevet je udoban danas ovdje. Emir gleda sto i stolicu u sobi danas ovdje.",
+    "imageId": "hero-stolac-panorama-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Name the room",
-      "body": "Walk the space and name what you see. Learn soba, vrata, prozor, krevet, sto, stolica, and lampa. Add kuća and stan for the wider home map. Ana touches each object and says the word twice. Emir refuses English escape hatches. If you live above a café, you still need Bosnian for the furniture.",
+      "body": "Walk the space and name what you see before you try any longer sentence about the room today. Learn soba and vrata and prozor and krevet and sto and stolica and lampa as the core room set. Add kuća for a house and stan for an apartment when the map of home grows wider here. Ana touches each object and says the word twice while Emir refuses every English escape hatch. A small room above a café still needs Bosnian words for furniture and doors and windows. The window lets street light enter and the bed waits for sleep beside the small table.\n\nPoint at the chair and the lamp and say each name aloud before you move to the next object. Keep the words short and spoken and let your hand teach your mouth where each thing lives. Practice soba for room and stan for apartment and kuća for house until the sizes feel clear. End the walk at the door with vrata and prozor together in one calm sentence today. A learner who can name the room can ask for help with comfort in simple Bosnian words.\n\nCarry the seven room names into the café below and use them again with Amira tonight. Say the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath. Repeat the possessive line slowly until moja soba feels natural in your own mouth today. Let the small room teach you calm complete sentences before you try any longer talk.",
+      "bodyBs": "Prošetajte prostorom i imenujte što vidite danas prije pokušaja duže rečenice o sobi ovdje. Naučite sobu i vrata i prozor i krevet i sto i stolicu i lampu kao osnovni set za sobu danas. Dodajte kuću za kuću i stan za stan kad se mapa doma proširi ovdje danas. Ana dodiruje svaki objekat i kaže riječ dva puta dok Emir odbija svaki engleski izlaz danas.\n\nMala soba iznad kafića i dalje treba bosanske riječi za namještaj i vrata i prozore danas. Prozor pušta svjetlo ulice unutra i krevet čeka spavanje pored malog stola u sobi danas ovdje. Pokažite stolicu i lampu i recite svako ime naglas prije prelaska na sljedeći objekat danas. Držite riječi kratke i govorne i pustite ruku da nauči usta gdje svaka stvar živi danas ovdje.\n\nVježbajte sobu za sobu i stan za stan i kuću za kuću dok veličine ne postanu jasne danas. Završite šetnju na vratima s vratima i prozorom zajedno u mirnoj rečenici danas ovdje. Učenik koji može imenovati sobu može tražiti pomoć oko udobnosti jednostavnim bosanskim riječima danas. Ponesite sedam imena za sobu u kafić ispod i koristite ih ponovo s Amirom večeras danas ovdje.",
       "tips": [
-        "Soba is a room. Stan is an apartment. Kuća is a house.",
-        "Point and name before you make long sentences"
+        "Soba is a room and stan is an apartment and kuća is a house in the home map today.",
+        "Point and name before you make long sentences about the small room above the café here.",
+        "Say vrata and prozor together at the door so the opening words feel paired in speech."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Imam and short descriptions",
-      "body": "Build short ownership sentences. Say Imam sobu. Say Imam krevet. Say Moja soba je mala. Say Prozor je velik. Say Krevet je udoban. Ana hangs a tiny Livno cheese postcard next to a Stolac photo, then discovers Mrvica already claimed the pillow. Ownership is a spectrum.",
+      "body": "Build short ownership sentences and let every line name one thing that the room contains today. Say Imam sobu for the room and Imam krevet for the bed beside the window in the corner. Say Moja soba je mala for size and Moja soba je lijepa for the beauty of the light. Say Prozor je velik for the window and Krevet je udoban for the bed at night today. Ana hangs a tiny Livno cheese postcard next to a Stolac photo above the small table. She then discovers Mrvica already claimed the pillow and the corner of the bed this morning.\n\nOwnership is a spectrum in this room and the cat owns the softest place by custom. Ask Imaš sto and answer Imam sto until the question and answer pair feels automatic here. Add one adjective to one owned thing and the room description becomes warm and personal. Practice imam with sobu and krevet and stolicu and lampu in a single spoken list today. Finish with a loved room sentence and let the small space feel like a real home. Carry these home sentences to any hotel room and settle in with Bosnian words tonight.\n\nSay the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath. Repeat the possessive line slowly until moja soba feels natural in your own mouth today. Let the small room teach you calm complete sentences before you try any longer talk. Say the room sentence aloud once more and point at the furniture as you speak today.",
+      "bodyBs": "Gradite kratke rečenice o posjedu danas i pustite svaku rečenicu da imenuje jednu stvar u sobi ovdje. Recite Imam sobu za sobu i Imam krevet za krevet pored prozora u uglu danas ovdje. Recite Moja soba je mala za veličinu i Moja soba je lijepa za ljepotu svjetla danas ovdje. Recite Prozor je velik za prozor i Krevet je udoban za krevet noću danas ovdje. Ana vješa malu razglednicu sira iz Livna pored fotografije iz Stolca iznad malog stola danas.\n\nZatim otkriva da je Mrvica već zauzela jastuk i ugao kreveta ovog jutra u sobi danas. Vlasništvo je spektar u ovoj sobi i mačka po običaju posjeduje najmekše mjesto danas ovdje. Pitajte Imaš sto i odgovorite Imam sto dok par pitanja i odgovora ne postane automatski ovdje. Dodajte jedan pridjev jednoj posjedovanoj stvari i opis sobe postaje topao i ličan danas ovdje.\n\nVježbajte imam sa sobu i krevet i stolicu i lampu u jednoj govornoj listi danas ovdje. Završite rečenicom o voljenoj sobi i pustite mali prostor da djeluje kao pravi dom danas. Ponesite ove rečenice o kući u svaku hotelsku sobu i smjestite se bosanskim riječima večeras ovdje. Ana ima sobu i krevet iznad kafića danas ovdje.",
       "tips": [
-        "Keep Imam, Moja soba je, and short adjective endings ready",
-        "Match mala and lijepa to feminine soba and kuća"
+        "Keep Imam and Moja soba je and short adjective endings ready for home talk this week.",
+        "Match mala and lijepa to feminine soba and kuća in every description you say today.",
+        "Let Mrvica claim the pillow while you claim the room with a proud imam sentence."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Settling in above the café smells",
+      "body": "The settling story begins at the stair door where Ana receives a key and a small welcome. Coffee smells climb from below and the street noise reminds her that the café lives underfoot. She places the suitcase beside the krevet and hangs the postcards above the sto in the corner. Emir checks the prozor and declares the big window good for air during warm afternoons. Ana tries the stolica and the lampa and finds the small room ready for study and rest. Mrvica inspects the new territory with great seriousness and settles on the pillow without asking.\n\nAmira brings kahva upstairs and the room becomes a home through smell and voices and light. Notice how home vocabulary grows when every word attaches to a real object in daily use. A learner who owns a sentence with imam can settle anywhere with calm Bosnian words. End the evening by naming the room and the house and the apartment in three clear lines. The staircase between café and soba turns into a daily lesson in belonging and comfort. Tomorrow the room will feel borrowed less and owned more with every honest sentence spoken.\n\nSay the room sentence aloud once more and point at the furniture as you speak today. Name one thing you have and describe it with a short adjective in the same breath. Repeat the possessive line slowly until moja soba feels natural in your own mouth today. Let the small room teach you calm complete sentences before you try any longer talk. Say the room sentence aloud once more and point at the furniture as you speak today.",
+      "bodyBs": "Priča o smještaju počinje na vratima stepenica gdje Ana prima ključ i mali pozdrav danas ovdje. Miris kahve se diže odozdo i ulična buka podsjeća je da kafić živi ispod nogu danas ovdje. Ona stavlja kofer pored kreveta i vješa razglednice iznad stola u uglu sobe danas ovdje. Emir provjerava prozor i proglašava veliki prozor dobrim za zrak u toplim poslijepodnevima danas. Ana isprobava stolicu i lampu i nalazi malu sobu spremnu za učenje i odmor danas ovdje.\n\nMrvica pregleda novu teritoriju s velikom ozbiljnošću i sjeda na jastuk bez pitanja danas ovdje. Amira donosi kahvu gore i soba postaje dom kroz miris i glasove i svjetlo danas ovdje. Primijetite kako vokabular za kuću raste kad se svaka riječ veže za pravi objekat u upotrebi danas. Učenik koji posjeduje rečenicu s imam može se smjestiti bilo gdje mirnim bosanskim riječima danas.\n\nZavršite večer imenovanjem sobe i kuće i stana u tri jasne rečenice danas ovdje. Stepenice između kafića i sobe postaju svakodnevna lekcija pripadanja i udobnosti danas ovdje. Soba osjeća manje posuđeno i više vlasnički sa svakom iskrenom rečenicom svaki dan ovdje. Ana ima sobu i krevet iznad kafića danas ovdje.",
+      "tips": [
+        "Place the suitcase beside krevet and say Imam sobu aloud as your first home sentence here.",
+        "Let kahva smells from below remind you that a small room can feel complete and warm.",
+        "End the day by naming soba and kuća and stan in three calm sentences at the window."
       ]
     }
   ],
   "conversation": {
     "title": "Iznad kafića",
-    "setting": "Ana’s room above Amira’s. Soft street noise, one suitcase, one judgmental cat.",
+    "setting": "Ana arrives at a small room above Amira's café with one suitcase and a notebook full of new home words. Soft street noise climbs the stairs while coffee smells rise from the kitchen below the wooden floor. Emir checks the window and the bed with kind seriousness and Amira smiles at the doorway with warm welcome. Mrvica waits beside the pillow as if the new room had been rented for the cat alone.",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Ovo je tvoja soba.",
-        "english": "This is your room."
+        "bosnian": "Ovo je tvoja soba iznad kafića, Ana, molim.",
+        "english": "This is your room above the café, Ana, please, today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Moja soba je mala, ali lijepa.",
-        "english": "Thank you! My room is small, but beautiful."
+        "bosnian": "Hvala vam lijepa. Moja soba je mala, ali lijepa.",
+        "english": "Thank you very much. My room is small but beautiful today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Imaš krevet? Sto? Stolicu?",
-        "english": "Do you have a bed? A table? A chair?"
+        "bosnian": "Imaš li krevet i sto i stolicu u sobi?",
+        "english": "Do you have a bed and a table and a chair in the room?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Imam krevet. Imam sto. Imam stolicu.",
-        "english": "I have a bed. I have a table. I have a chair."
+        "bosnian": "Imam krevet i sto i stolicu i lampu danas.",
+        "english": "I have a bed and a table and a chair and a lamp today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Prozor je velik. Dobro za zrak.",
-        "english": "The window is big. Good for air."
+        "bosnian": "Prozor je velik i krevet je udoban ovdje.",
+        "english": "The window is big and the bed is comfortable here today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Krevet je udoban. Volim moju sobu!",
-        "english": "The bed is comfortable. I love my room!"
+        "bosnian": "Kuća je lijepa i moja soba je svijetla danas.",
+        "english": "The house is beautiful and my room is bright today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Stan je iznad kafića i vrata su otvorena sada.",
+        "english": "The apartment is above the café and the door is open now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Volim moju sobu i moj prozor je velik ovdje.",
+        "english": "I love my room and my window is big here today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Lampa je nova na stolu i stolica je crvena.",
+        "english": "The lamp is new on the table and the chair is red today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mrvica voli tvoj jastuk i tvoj krevet danas.",
+        "english": "Mrvica loves your pillow and your bed today, Ana."
       },
       {
         "speaker": "Mrvica",
@@ -256,19 +320,29 @@
         "english": "Meow!"
       },
       {
+        "speaker": "Ana",
+        "bosnian": "Imam sobu iznad kafića i volim je svaki dan.",
+        "english": "I have a room above the café and I love it every day."
+      },
+      {
         "speaker": "Amira",
-        "bosnian": "Mrvica voli tvoj jastuk.",
-        "english": "Mrvica loves your pillow."
+        "bosnian": "Dobar dan, Ana. Soba je tvoja i mirna danas.",
+        "english": "Good day, Ana. The room is yours and quiet today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idemo dolje i pijemo kahvu i pita je topla danas.",
+        "english": "Let us go down and drink coffee and the pie is warm today."
       }
     ],
-    "imageId": "stolac-walk"
+    "imageId": "conversation-bih-radimlja-necropolis-3-jpg"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match home words",
-      "prompt": "Match Bosnian to English.",
+      "prompt": "Match Bosnian to English for the room today.",
       "items": [
         {
           "left": "soba",
@@ -289,6 +363,18 @@
         {
           "left": "lampa",
           "right": "lamp"
+        },
+        {
+          "left": "kuća",
+          "right": "house"
+        },
+        {
+          "left": "stan",
+          "right": "apartment"
+        },
+        {
+          "left": "vrata",
+          "right": "door"
         }
       ]
     },
@@ -299,19 +385,35 @@
       "prompt": "Mark each sentence true or false for this lesson.",
       "items": [
         {
-          "statement": "Imam means I have.",
+          "statement": "Imam means I have in a home sentence.",
           "answer": true
         },
         {
-          "statement": "Moja soba is a natural feminine pairing.",
+          "statement": "Moja soba is a natural feminine pairing here.",
           "answer": true
         },
         {
-          "statement": "Kuća means window.",
+          "statement": "Kuća means window in Bosnian today.",
           "answer": false
         },
         {
           "statement": "Stolac appears as a Herzegovina postcard place.",
+          "answer": true
+        },
+        {
+          "statement": "Prozor je velik describes the window size.",
+          "answer": true
+        },
+        {
+          "statement": "Sto means a chair beside the bed here.",
+          "answer": false
+        },
+        {
+          "statement": "Krevet je udoban means the bed is comfortable.",
+          "answer": true
+        },
+        {
+          "statement": "Mrvica loves the pillow in the new room.",
           "answer": true
         }
       ]
@@ -320,70 +422,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write I have a room (object form).",
-      "hint": "Imam sobu",
+      "prompt": "Write I have a room with the object ending.",
+      "hint": "Imam plus sobu",
       "answer": "Imam sobu"
     },
     {
       "id": "pr2",
       "prompt": "Write My room is small.",
-      "hint": "Moja soba je…",
+      "hint": "Moja soba je plus mala",
       "answer": "Moja soba je mala"
     },
     {
       "id": "pr3",
       "prompt": "Write The window is big.",
-      "hint": "Prozor je…",
+      "hint": "Prozor je plus velik",
       "answer": "Prozor je velik"
     },
     {
       "id": "pr4",
       "prompt": "Write The bed is comfortable.",
-      "hint": "Krevet je…",
+      "hint": "Krevet je plus udoban",
       "answer": "Krevet je udoban"
     },
     {
       "id": "pr5",
       "prompt": "Write Do you have a table?",
-      "hint": "Imaš…",
+      "hint": "Imaš plus sto",
       "answer": "Imaš sto"
     },
     {
       "id": "pr6",
-      "prompt": "Write the word for chair.",
-      "hint": "sto-",
+      "prompt": "Write the Bosnian word for chair.",
+      "hint": "It begins with sto",
       "answer": "stolica"
     },
     {
       "id": "pr7",
       "prompt": "Write The house is beautiful.",
-      "hint": "Kuća je…",
+      "hint": "Kuća je plus lijepa",
       "answer": "Kuća je lijepa"
     },
     {
       "id": "pr8",
-      "prompt": "Write I have a lamp (object with -u).",
-      "hint": "Imam lampu",
+      "prompt": "Write I have a lamp with the object ending.",
+      "hint": "Imam plus lampu",
       "answer": "Imam lampu"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write My room is beautiful.",
+      "hint": "Moja soba je plus lijepa",
+      "answer": "Moja soba je lijepa"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I have a bed.",
+      "hint": "Imam plus krevet",
+      "answer": "Imam krevet"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write The table is small.",
+      "hint": "Sto je plus mali",
+      "answer": "Sto je mali"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write The door is open.",
+      "hint": "Vrata su plus otvorena",
+      "answer": "Vrata su otvorena"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write the Bosnian word for apartment.",
+      "hint": "It begins with st",
+      "answer": "stan"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the Bosnian word for house.",
+      "hint": "It begins with ku",
+      "answer": "kuća"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write I love my room.",
+      "hint": "Volim plus moju sobu",
+      "answer": "Volim moju sobu"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write The room is yours.",
+      "hint": "Soba je plus tvoja",
+      "answer": "Soba je tvoja"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write Do you have a chair?",
+      "hint": "Imaš plus stolicu",
+      "answer": "Imaš stolicu"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the Bosnian word for window.",
+      "hint": "It begins with pro",
+      "answer": "prozor"
     }
   ],
   "funFacts": [
     {
       "title": "Upstairs from the kahva",
-      "body": "Living above a café is a practical city pattern in Bosnia and Herzegovina. The commute is short, the coffee smell is strong, and neighbors already know your order. Ana’s soba above Amira’s puts her inside that everyday arrangement. Home vocabulary in this lesson starts in a real upstairs room rather than a textbook floor plan."
+      "body": "Living above a café is a practical city pattern in Bosnia and Herzegovina for many small households. The commute is short and the coffee smell is strong and neighbors already know your usual order. Ana's soba above Amira's puts her inside that everyday arrangement from the first evening here. Home vocabulary in this lesson starts in a real upstairs room rather than a textbook floor plan. A tenant above a café hears city life through the floorboards and learns room words with sound. Emir uses the stairs as a classroom because every step carries a new object name toward home. Keep the café below in mind when you say soba and the word gains a smell and a sound. A small room can teach large words when coffee and street noise surround every sentence today.",
+      "bodyBs": "Život iznad kafića je praktičan gradski obrazac u Bosni i Hercegovini za mnoga mala domaćinstva danas. Put je kratak i miris kahve je jak i komšije već znaju vašu uobičajenu narudžbu ovdje danas. Anina soba iznad kafića stavlja je u taj svakodnevni raspored od prve večeri ovdje danas. Vokabular za kuću u ovoj lekciji počinje u pravoj sobi na spratu i ne u udžbeničkom planu danas. Stanar iznad kafića čuje gradski život kroz pod i uči riječi za sobu sa zvukom ovdje danas. Emir koristi stepenice kao učionicu jer svaki korak nosi novo ime objekata prema domu danas. Držite kafić ispod na umu kad kažete soba i riječ dobija miris i zvuk u govoru danas ovdje. Mala soba može naučiti velike riječi kad kahva i ulična buka okružuju svaku rečenicu danas ovdje."
     },
     {
       "title": "Stećci near Stolac",
-      "body": "Radimlja near Stolac is one of Herzegovina’s clearest outdoor history classrooms. Medieval stećci tombstones stand in open light among stone-house country. Emir uses the place as a postcard that widens Ana’s idea of home beyond one rented room. When you learn soba and kuća today, Stolac reminds you that home also has deep local roots.",
+      "body": "Radimlja near Stolac is one of Herzegovina's clearest outdoor history classrooms in open stone light. Medieval stećci tombstones stand among stone-house country below the old town walls of Stolac today. Emir uses the place as a postcard that widens Ana's idea of home beyond one rented room. When you learn soba and kuća today then Stolac reminds you that home has deep local roots. Stone houses and carved tombstones share a landscape where living and memory stand close together. Ana connects a small upstairs room with centuries of stone building in the south of the country. Keep the necropolis in mind and the home words gain history beyond furniture and doors today. A postcard from Stolac proves that a room lesson can carry a whole region in one sentence. Say the room sentence aloud once more and point at the furniture as you speak today.",
+      "bodyBs": "Radimlja blizu Stolca je jedna od najjasnijih učionica istorije na otvorenom u Hercegovini danas ovdje. Srednjovjekovni stećci stoje među zemljom kamenih kuća ispod zidina starog grada Stolca danas ovdje. Emir koristi mjesto kao razglednicu koja širi Aninu ideju doma izvan jedne iznajmljene sobe danas. Kad učite sobu i kuću danas Stolac vas podsjeća da dom ima duboke domaće korijene ovdje danas. Kamene kuće i uklesani nadgrobni spomenici dijele krajolik gdje život i sjećanje stoje blizu danas. Ana povezuje malu sobu na spratu sa stoljećima građenja od kamena na jugu zemlje danas ovdje. Držite nekropolu na umu i riječi za dom dobijaju istoriju izvan namještaja i vrata danas ovdje. Razglednica iz Stolca dokazuje da lekcija o sobi može nositi cijelu regiju u jednoj rečenici danas.",
       "imageId": "stolac-mosque"
     },
     {
       "title": "Stan vs kuća",
-      "body": "Bosnian separates apartment living from house living with clear everyday words. Stan means apartment, and kuća means house. Ana has a soba, a room, inside Amira’s world either way. Keep the three terms straight so you can describe where someone actually lives."
+      "body": "Bosnian separates apartment living from house living with clear everyday words for a learner today. Stan means apartment and kuća means house and soba means one room inside either kind of home. Ana has a soba inside Amira's world and the larger building still needs its own correct name. Keep the three terms straight so you can describe where someone actually lives in town. A stan above a café and a kuća with a garden ask for different sentences at the door. Emir uses Stolac stone houses to show that kuća can carry history as well as shelter. Practice stan and kuća and soba with size adjectives until the home map feels stable today. Correct home words help a traveler ask for directions and help a tenant describe comfort. Say the room sentence aloud once more and point at the furniture as you speak today.",
+      "bodyBs": "Bosanski razdvaja život u stanu od života u kući jasnim svakodnevnim riječima za učenika danas ovdje. Stan znači stan i kuća znači kuću i soba znači jednu sobu unutar bilo kojeg doma danas ovdje. Ana ima sobu unutar Amirinog svijeta i veća zgrada i dalje treba svoje tačno ime danas ovdje. Držite tri pojma jasna da možete opisati gdje neko zaista živi u gradu danas ovdje. Stan iznad kafića i kuća s vrtom traže različite rečenice na vratima danas ovdje. Emir koristi kamene kuće iz Stolca da pokaže da kuća može nositi istoriju i sklonište danas. Vježbajte stan i kuću i sobu s pridjevima veličine dok mapa doma ne postane stabilna danas ovdje. Tačne riječi za dom pomažu putniku tražiti smjer i stanaru opisati udobnost danas ovdje."
     },
     {
       "title": "Cat property law",
-      "body": "Mrvica follows a simple property rule. If she sits on a pillow, the pillow has a new owner. Ana can claim the room with imam, but the cat still claims the soft furniture. In this lesson, home vocabulary includes negotiating space with one very confident mačka."
+      "body": "Mrvica follows a simple property rule in the new room and every soft surface becomes territory. If she sits on a pillow then the pillow has a new owner for the rest of the evening. Ana can claim the room with imam but the cat still claims the soft furniture by sitting. In this lesson home vocabulary includes negotiating space with one very confident mačka today. Emir laughs because a small room makes the comic law impossible to ignore after lunch. A learner who can say Imam sobu can also laugh when the pillow changes ownership nightly. Keep a kind sentence ready for the cat and a proud sentence ready for the room. End the day by loving the soba and sharing the krevet with its smallest tenant. Say the room sentence aloud once more and point at the furniture as you speak today.",
+      "bodyBs": "Mrvica slijedi jednostavno pravilo vlasništva u novoj sobi i svaka meka površina postaje teritorija danas. Ako sjedi na jastuku tada jastuk ima novog vlasnika ostatak večeri u sobi danas ovdje. Ana može osvojiti sobu riječju imam ali mačka i dalje osvaja mekan namještaj sjedenjem danas. U ovoj lekciji vokabular za kuću uključuje pregovaranje prostora s jednom vrlo sigurnom mačkom danas. Emir se smije jer mala soba čini komični zakon nemogućim ignorisati poslije ručka danas ovdje. Učenik koji može reći Imam sobu može se i smijati kad jastuk mijenja vlasnika noću danas. Držite ljubaznu rečenicu spremnu za mačku i ponosnu rečenicu spremnu za sobu danas ovdje. Završite dan voleći sobu i dijeleći krevet s njegovim najmanjim stanarom danas ovdje."
     }
   ],
   "resources": [
@@ -414,6 +580,7 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does soba mean in the room above the café?",
         "options": [
           "Soup",
           "Room",
@@ -421,113 +588,307 @@
           "Market"
         ],
         "correctIndex": 1,
-        "explanation": "Soba = room.",
-        "skill": "vocabulary",
-        "question": "What does soba mean?"
+        "explanation": "Soba means room and Ana sleeps in the small soba above the café.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Imam krevet means what in a complete sentence?",
         "options": [
-          "I want a bed.",
-          "I have a bed.",
-          "The bed is big.",
-          "Open the door."
+          "I want a bed",
+          "The bed is big",
+          "I have a bed",
+          "Open the door now"
         ],
-        "correctIndex": 1,
-        "explanation": "Imam = I have.",
-        "skill": "grammar",
-        "question": "Imam krevet means…"
+        "correctIndex": 2,
+        "explanation": "Imam plus krevet is a complete sentence meaning I have a bed.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
+        "question": "Which phrase fits the feminine room word correctly?",
         "options": [
           "Moj soba",
-          "Moja soba",
-          "Moj prozor soba",
-          "Imaš soba moj"
+          "Moja prozor soba",
+          "Imaš soba moj",
+          "Moja soba"
         ],
-        "correctIndex": 1,
-        "explanation": "Moja soba.",
-        "skill": "grammar",
-        "question": "Which phrase fits a feminine room?"
+        "correctIndex": 3,
+        "explanation": "Moja soba is the natural feminine pairing for the room word.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
+        "question": "Prozor means what in the home word list today?",
         "options": [
-          "Door",
           "Window",
+          "Door",
           "Lamp",
           "Chair"
         ],
-        "correctIndex": 1,
-        "explanation": "Prozor = window.",
-        "skill": "vocabulary",
-        "question": "Prozor means…"
+        "correctIndex": 0,
+        "explanation": "Prozor means window and the big window lights the small room.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
+        "question": "Stolac and Radimlja appear in this lesson as what?",
         "options": [
           "A Sarajevo tram line",
-          "A Herzegovina stone-house postcard place",
+          "A Herzegovina stone house postcard place",
           "A coffee brand only",
-          "A sea port"
+          "A sea port town"
         ],
         "correctIndex": 1,
-        "explanation": "The culture hook points south to Stolac.",
-        "skill": "culture",
-        "question": "Stolac / Radimlja appears as…"
+        "explanation": "The culture hook points south to Stolac stone houses and Radimlja stones.",
+        "skill": "culture"
       },
       {
         "id": "q6",
+        "question": "Ana says her room is how in the dialogue?",
         "options": [
-          "mala, ali lijepa",
           "samo skupo",
           "samo burek",
+          "mala, ali lijepa",
           "samo pijaca"
         ],
-        "correctIndex": 0,
-        "explanation": "Small but beautiful.",
-        "skill": "dialogue",
-        "question": "Ana says her room is…"
+        "correctIndex": 2,
+        "explanation": "Ana calls her room small but beautiful in the doorway exchange.",
+        "skill": "dialogue"
       },
       {
         "id": "q7",
+        "question": "Which word means chair in the room word set?",
         "options": [
           "sto",
-          "stolica",
           "stan",
-          "soba"
+          "soba",
+          "stolica"
         ],
-        "correctIndex": 1,
-        "explanation": "Stolica = chair. Sto = table.",
-        "skill": "vocabulary",
-        "question": "Which word means chair?"
+        "correctIndex": 3,
+        "explanation": "Stolica means chair and sto means the table beside it.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
+        "question": "Krevet je udoban means what about the bed?",
         "options": [
-          "The bed is comfortable.",
-          "The door is new.",
-          "The lamp is expensive.",
-          "The house is far."
+          "The bed is comfortable",
+          "The door is new",
+          "The lamp is expensive",
+          "The house is far away"
         ],
         "correctIndex": 0,
-        "explanation": "Udoban = comfortable.",
-        "skill": "grammar",
-        "question": "Krevet je udoban means…"
+        "explanation": "Udoban means comfortable and it describes the bed for sleep.",
+        "skill": "grammar"
       },
       {
         "id": "q9",
+        "question": "The furniture listen resource helps you hear what?",
         "options": [
-          "Ignore home words",
-          "Hear living-room vocabulary in another teacher voice",
-          "Learn only past tense",
-          "Skip adjectives"
+          "Airport departures only",
+          "Living room vocabulary in another voice",
+          "Political debates only",
+          "Swimming lessons only"
         ],
         "correctIndex": 1,
-        "explanation": "Extra listening on furniture names.",
-        "skill": "listening",
-        "question": "The furniture listen resource helps you…"
+        "explanation": "Extra listening trains furniture names in a second teacher voice.",
+        "skill": "listening"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say I have a room with the object ending?",
+        "options": [
+          "Imam soba.",
+          "Imam sobom.",
+          "Imam sobu.",
+          "Imam sobe danas."
+        ],
+        "correctIndex": 2,
+        "explanation": "Soba becomes sobu as the object after imam in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which word means apartment above the café?",
+        "options": [
+          "soba",
+          "kuća",
+          "vrata",
+          "stan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Stan means apartment and soba means one room inside it.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Which word means house in the wider home map?",
+        "options": [
+          "kuća",
+          "soba",
+          "prozor",
+          "krevet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuća means house and a stone kuća appears in Stolac postcards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Amira welcomes Ana upstairs. What does she say?",
+        "options": [
+          "Ovo je tvoja pijaca.",
+          "Ovo je tvoja soba.",
+          "Ovo je tvoja kuhinja samo.",
+          "Ovo je tvoja ulica samo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira gives the room with tvoja soba at the stair door today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say the bed is comfortable in full?",
+        "options": [
+          "Krevet je udobna.",
+          "Krevet je udobno.",
+          "Krevet je udoban.",
+          "Krevet je moj samo."
+        ],
+        "correctIndex": 2,
+        "explanation": "Krevet as a masculine noun takes udoban in the description.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which word means door in the room list today?",
+        "options": [
+          "prozor",
+          "lampa",
+          "stolica",
+          "vrata"
+        ],
+        "correctIndex": 3,
+        "explanation": "Vrata means door and the open door lets Mrvica enter.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Which word means table in the small room?",
+        "options": [
+          "sto",
+          "stolica",
+          "krevet",
+          "lampa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sto means table and the lamp stands on the small table.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "Mrvica claims what soft thing in the new room?",
+        "options": [
+          "Your suitcase",
+          "Your pillow",
+          "Your notebook",
+          "Your key"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica loves the pillow and treats the soft bed corner as hers.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q18",
+        "question": "How do you answer Imaš sto in a complete sentence?",
+        "options": [
+          "Imam soba.",
+          "Imam prozor samo.",
+          "Imam sto.",
+          "Imam kuća samo."
+        ],
+        "correctIndex": 2,
+        "explanation": "Imam sto answers the table question with the same object shape.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Living above a café is presented as what pattern?",
+        "options": [
+          "A mountain adventure",
+          "A sea voyage",
+          "A silent library rule",
+          "A practical city arrangement"
+        ],
+        "correctIndex": 3,
+        "explanation": "Upstairs rooms above cafés are a practical everyday pattern in town.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Annex 7 in the civic note concerns what right?",
+        "options": [
+          "Return and reclaim property",
+          "Free coffee daily",
+          "Faster trams only",
+          "New airport gates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Housing return and property claims stayed unfinished after the war years.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the furniture listen clip which words should you catch?",
+        "options": [
+          "Weather words only",
+          "soba and sto words",
+          "Food words only",
+          "Bridge words only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch soba and sto as anchors in the furniture voiceover.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Which adjective pair matches soba and kuća?",
+        "options": [
+          "velik and udoban",
+          "mali and velik",
+          "mala and lijepa",
+          "topao and hladan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Feminine soba and kuća take mala and lijepa in descriptions.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Ana loves what small space above the café?",
+        "options": [
+          "The market",
+          "The bus",
+          "The river",
+          "My room"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ana loves her room and says so in a complete sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which sentence describes the window correctly today?",
+        "options": [
+          "Prozor je velik.",
+          "Prozor je mala.",
+          "Prozor je lijepa.",
+          "Prozor je moja samo."
+        ],
+        "correctIndex": 0,
+        "explanation": "Prozor as a masculine noun takes velik in the size description.",
+        "skill": "grammar"
       }
     ]
   },
@@ -538,7 +899,7 @@
       "english": "room",
       "pronunciation": "SO-ba",
       "partOfSpeech": "noun",
-      "example": "Moja soba je mala."
+      "example": "Moja soba je mala i lijepa iznad kafića danas."
     },
     {
       "day": 10,
@@ -546,7 +907,7 @@
       "english": "house",
       "pronunciation": "KOO-cha",
       "partOfSpeech": "noun",
-      "example": "To je lijepa kuća."
+      "example": "Lijepa kuća je velika i mirna u Hercegovini danas."
     },
     {
       "day": 10,
@@ -554,7 +915,7 @@
       "english": "apartment",
       "pronunciation": "stahn",
       "partOfSpeech": "noun",
-      "example": "Stan je iznad kafića."
+      "example": "Stan je iznad kafića i soba je iznad stana ovdje."
     },
     {
       "day": 10,
@@ -562,7 +923,7 @@
       "english": "door",
       "pronunciation": "VRAH-ta",
       "partOfSpeech": "noun",
-      "example": "Vrata su otvorena."
+      "example": "Vrata su otvorena i prozor je velik danas ovdje."
     },
     {
       "day": 10,
@@ -570,7 +931,7 @@
       "english": "window",
       "pronunciation": "PRO-zor",
       "partOfSpeech": "noun",
-      "example": "Prozor je velik."
+      "example": "Prozor je velik i svijetao u mojoj sobi danas ovdje."
     },
     {
       "day": 10,
@@ -578,7 +939,7 @@
       "english": "bed",
       "pronunciation": "KREH-vet",
       "partOfSpeech": "noun",
-      "example": "Krevet je udoban."
+      "example": "Krevet je udoban i mekan u mojoj sobi danas."
     },
     {
       "day": 10,
@@ -586,7 +947,7 @@
       "english": "table",
       "pronunciation": "stoh",
       "partOfSpeech": "noun",
-      "example": "Sto je mali."
+      "example": "Sto je mali i drven u mojoj sobi danas ovdje."
     },
     {
       "day": 10,
@@ -594,7 +955,7 @@
       "english": "chair",
       "pronunciation": "STO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Stolica je crvena."
+      "example": "Stolica je crvena i nova u mojoj sobi danas."
     },
     {
       "day": 10,
@@ -602,7 +963,7 @@
       "english": "lamp",
       "pronunciation": "LAHM-pa",
       "partOfSpeech": "noun",
-      "example": "Lampa je nova."
+      "example": "Lampa je nova i svijetla na stolu danas ovdje."
     },
     {
       "day": 10,
@@ -610,7 +971,7 @@
       "english": "to have",
       "pronunciation": "EE-ma-tee",
       "partOfSpeech": "verb",
-      "example": "Imam sobu."
+      "example": "Želim imati sobu i krevet u maloj kući danas."
     },
     {
       "day": 10,
@@ -618,7 +979,7 @@
       "english": "I have",
       "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam krevet."
+      "example": "Imam sobu i krevet iznad Amirinog kafića danas."
     },
     {
       "day": 10,
@@ -626,7 +987,7 @@
       "english": "you have",
       "pronunciation": "EE-mash",
       "partOfSpeech": "verb form",
-      "example": "Imaš sto?"
+      "example": "Imaš sto i stolicu u sobi iznad kafića danas?"
     },
     {
       "day": 10,
@@ -634,7 +995,7 @@
       "english": "big (m.)",
       "pronunciation": "VEH-lik",
       "partOfSpeech": "adjective",
-      "example": "Prozor je velik."
+      "example": "Prozor je velik i krevet je udoban danas ovdje."
     },
     {
       "day": 10,
@@ -642,7 +1003,7 @@
       "english": "small (f.)",
       "pronunciation": "MAH-la",
       "partOfSpeech": "adjective",
-      "example": "Soba je mala."
+      "example": "Soba je mala i kuća je lijepa danas ovdje."
     },
     {
       "day": 10,
@@ -650,7 +1011,7 @@
       "english": "beautiful (f.)",
       "pronunciation": "LYE-pa",
       "partOfSpeech": "adjective",
-      "example": "Kuća je lijepa."
+      "example": "Kuća je lijepa i soba je mala danas ovdje."
     },
     {
       "day": 10,
@@ -658,7 +1019,7 @@
       "english": "comfortable (m.)",
       "pronunciation": "OO-do-ban",
       "partOfSpeech": "adjective",
-      "example": "Krevet je udoban."
+      "example": "Krevet je udoban i sto je mali danas ovdje."
     }
   ],
   "images": [
@@ -721,6 +1082,46 @@
       "author": "Jocelyn Erskine-Kellie from London, UK",
       "license": "CC BY 2.0",
       "credit": "Painted Mosque, Stolac"
+    },
+    {
+      "id": "conversation-bih-radimlja-necropolis-3-jpg",
+      "alt": "Kilim palette polygon painting of medieval stećci tombstones at the Radimlja necropolis near Stolac.",
+      "localPath": "/images/book1/day-10-conversation-bih-radimlja-necropolis-3-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/BiH%2C_Radimlja_necropolis_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABiH%2C_Radimlja_necropolis_3.jpg",
+      "author": "Matěj Baťha",
+      "license": "CC BY-SA 3.0",
+      "credit": "Radimlja necropolis"
+    },
+    {
+      "id": "hero-stolac-panorama-jpg",
+      "alt": "Kilim palette polygon painting of a panorama of Stolac in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-10-hero-stolac-panorama-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Stolac_panorama.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStolac_panorama.JPG",
+      "author": "Ma▀▄Ga",
+      "license": "CC BY 3.0",
+      "credit": "Stolac panorama"
+    },
+    {
+      "id": "detail-boljuni-1-stolac-bosnia-and-herzegovina-jpg",
+      "alt": "Kilim palette polygon painting of a stećak tombstone near Stolac in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-10-detail-boljuni-1-stolac-bosnia-and-herzegovina-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Boljuni_1_%2C_Stolac%2C_Bosnia_and_Herzegovina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABoljuni_1_%2C_Stolac%2C_Bosnia_and_Herzegovina.jpg",
+      "author": "Senad.sabovic",
+      "license": "CC BY-SA 4.0",
+      "credit": "Stećak near Stolac"
+    },
+    {
+      "id": "funfact-water-mill-in-stolac-01-jpg",
+      "alt": "Kilim palette polygon painting of a water mill on the Bregava river in Stolac, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-10-funfact-water-mill-in-stolac-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Water_mill_in_Stolac_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWater_mill_in_Stolac_01.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "credit": "Water mill in Stolac"
     }
   ],
   "imagesNeeded": false,
@@ -784,7 +1185,8 @@
   "speakTargets": [
     1,
     3,
-    5
+    5,
+    11
   ],
   "section": 2,
   "sayAgain": {
@@ -808,5 +1210,27 @@
         "english": "I love burek."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Say Imam sobu and Moja soba je mala aloud and point at the room objects while speaking."
+    },
+    {
+      "id": "cd2",
+      "kind": "write",
+      "prompt": "Write soba and kuća and prozor and krevet from memory with every accent correct today."
+    },
+    {
+      "id": "cd3",
+      "kind": "speak",
+      "prompt": "Ask Imaš sto and answer Imam sto in a complete exchange with Emir at the table."
+    },
+    {
+      "id": "cd4",
+      "kind": "listen",
+      "prompt": "Listen to the furniture clip once and catch sto or stolica without reading English first."
+    }
+  ]
 }

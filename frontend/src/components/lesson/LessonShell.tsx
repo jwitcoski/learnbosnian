@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Chapter, ChapterImage } from "../../types/chapter";
-import { getChapter, canViewChapter } from "../../data/loadChapters";
+import { getChapter, getBookChapter, canViewChapter } from "../../data/loadChapters";
 import { imageRefFor } from "../../lib/imageRef";
 import { useClipAudio } from "../../hooks/useClipAudio";
 import {
@@ -141,8 +141,36 @@ export default function LessonShell({ chapter }: Props) {
     ? images.find((i) => i.id === conversationImageId)
     : undefined;
 
-  const prev = getChapter(chapter.day - 1);
-  const next = getChapter(chapter.day + 1);
+  const book = chapter.book || 1;
+  const lessonHref = (day: number) =>
+    book > 1 ? `/learn/book/${book}/lesson/${day}` : `/learn/lesson/${day}`;
+  const bookHref = book > 1 ? `/learn/book/${book}` : "/learn/book/1";
+  const sectionTestHref = (section: number) =>
+    book > 1
+      ? `/learn/book/${book}/test/section/${section}`
+      : `/test/section/${section}`;
+  const finalTestHref =
+    book > 1 ? `/learn/book/${book}/test/final` : "/test/final";
+  const speakKey: number | string =
+    book > 1 ? `${book}-${chapter.day}` : chapter.day;
+  const resourceHref = (url: string) => {
+    if (book === 1) return url;
+    const lessonMatch = url.match(/^\/learn\/lesson\/(\d+)((?:#.*)?)$/);
+    if (lessonMatch) {
+      return `/learn/book/${book}/lesson/${lessonMatch[1]}${lessonMatch[2]}`;
+    }
+    if (url === "/learn") return `/learn/book/${book}`;
+    return url;
+  };
+
+  const prev =
+    book > 1
+      ? getBookChapter(book, chapter.day - 1)
+      : getChapter(chapter.day - 1);
+  const next =
+    book > 1
+      ? getBookChapter(book, chapter.day + 1)
+      : getChapter(chapter.day + 1);
   const prevOpen = prev ? canViewChapter(prev) : false;
   const nextOpen = next ? canViewChapter(next) : false;
   const {
@@ -154,10 +182,9 @@ export default function LessonShell({ chapter }: Props) {
     setPlaybackRate,
     setLooping,
   } = useClipAudio();
-  const book = chapter.book || 1;
 
   const [attemptsUsed, setAttemptsUsed] = useState(() =>
-    getSpeakAttempts(chapter.day)
+    getSpeakAttempts(speakKey)
   );
   const speakTargets = useMemo(() => pickSpeakTargets(chapter), [chapter]);
   const attemptsLeft = Math.max(0, SPEAK_ATTEMPTS_PER_LESSON - attemptsUsed);
@@ -476,7 +503,7 @@ export default function LessonShell({ chapter }: Props) {
                       vocabulary={chapter.vocabulary.map((v) => v.bosnian)}
                       attemptsLeft={attemptsLeft}
                       onAiAttempt={() =>
-                        setAttemptsUsed(incrementSpeakAttempts(chapter.day))
+                        setAttemptsUsed(incrementSpeakAttempts(speakKey))
                       }
                     />
                   )}
@@ -588,7 +615,7 @@ export default function LessonShell({ chapter }: Props) {
           <GoalList>
             {chapter.resources.map((r) => (
               <li key={r.url}>
-                <a href={r.url} target="_blank" rel="noreferrer">
+                <a href={resourceHref(r.url)} target="_blank" rel="noreferrer">
                   {r.label}
                 </a>
                 {r.note ? `. ${r.note}` : ""}
@@ -601,12 +628,14 @@ export default function LessonShell({ chapter }: Props) {
       <Panel id="quiz">
         <SectionDivider />
         <h2>Lesson quiz</h2>
-        <p>
-          Or open the full-page quiz:{" "}
-          <Link to={`/quiz/lesson/${chapter.day}`}>
-            Lesson {chapter.day} quiz
-          </Link>
-        </p>
+        {book === 1 && (
+          <p>
+            Or open the full-page quiz:{" "}
+            <Link to={`/quiz/lesson/${chapter.day}`}>
+              Lesson {chapter.day} quiz
+            </Link>
+          </p>
+        )}
         <SectionQuiz chapter={chapter} embedded />
       </Panel>
 
@@ -620,13 +649,17 @@ export default function LessonShell({ chapter }: Props) {
           {chapter.day === 30 ? (
             <>
               <p>
-                Finish Section 4 with its section test, then take the Book 1
-                final covering Lessons 1 to 30.
+                Finish Section 4 with its section test, then take the Book{" "}
+                {book} final covering Lessons 1 to 30.
               </p>
               <p>
-                <Link to="/test/section/4">Open Section 4 test</Link>
+                <Link to={sectionTestHref(4)}>Open Section 4 test</Link>
                 {" · "}
-                <Link to="/test/final">Open Book 1 final test</Link>
+                <Link to={finalTestHref}>
+                  {book > 1
+                    ? `Open Book ${book} final test`
+                    : "Open Book 1 final test"}
+                </Link>
               </p>
             </>
           ) : (
@@ -636,7 +669,7 @@ export default function LessonShell({ chapter }: Props) {
                 covering the lessons in this section.
               </p>
               <p>
-                <Link to={`/test/section/${chapter.section}`}>
+                <Link to={sectionTestHref(chapter.section)}>
                   Open Section {chapter.section} test
                 </Link>
               </p>
@@ -651,18 +684,18 @@ export default function LessonShell({ chapter }: Props) {
         <DayNav>
           {prev ? (
             prevOpen ? (
-              <DayNavLink to={`/learn/lesson/${prev.day}`}>
+              <DayNavLink to={lessonHref(prev.day)}>
                 ← Lesson {prev.day}: {prev.title}
               </DayNavLink>
             ) : (
               <span className="soon">← Lesson {prev.day} · soon</span>
             )
           ) : (
-            <Link to="/learn/book/1">← All lessons</Link>
+            <Link to={bookHref}>← All lessons</Link>
           )}
           {next ? (
             nextOpen ? (
-              <DayNavLink $primary to={`/learn/lesson/${next.day}`}>
+              <DayNavLink $primary to={lessonHref(next.day)}>
                 Lesson {next.day}: {next.title} →
               </DayNavLink>
             ) : (
@@ -671,7 +704,7 @@ export default function LessonShell({ chapter }: Props) {
               </span>
             )
           ) : (
-            <Link to="/learn/book/1">Curriculum →</Link>
+            <Link to={bookHref}>Curriculum →</Link>
           )}
         </DayNav>
       </Panel>

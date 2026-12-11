@@ -5,792 +5,954 @@
   "titleEn": "Full pronouns vs short ones",
   "theme": "Mene versus me shows the long form after a little word like kod.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Fresh pedagogy polish after Fact Checker. Little-word language standardized; look gloss fragment expanded; pattern opener softened. Bosnian pronoun forms retained (mene/me, tebe/te, njega/je, kod mene, za mene). Status draft; reviewedAt null. Pending human publish decision. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 60,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn why Bosnian has a long me and a short me, and why a little word like kod forces the long one. English already splits I and me. Bosnian splits me again into mene and me. Book 1 already gave you Amira saying kahvu kod mene. That long form after kod is the whole point today."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because it only keeps one me after I. You say she sees me and coffee at my place without a second outfit for me. Bosnian keeps a full form and a short form for the same job. The short form leans on the doing-word, like me in Vidi me. The full form stands on its own, like mene when you need stress or when a little word such as kod sits in front. Schools call these words zamjenice, which means pronouns. You can keep saying long me and short me and still be right."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Amira’s line Danas pijemo kahvu kod mene, which means today we drink coffee at my place. Kod is a little word that sits in front of the person. After that little word Bosnian needs the long form mene, not the short me. Today you contrast that line with short me after a doing-word, and you keep the same coffee on the table.",
-    "speaker": "Amira",
-    "bosnian": "Danas pijemo kahvu kod mene!",
-    "english": "Today we drink coffee at my place!"
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "You use short me when it can lean on the doing-word, and long mene when it must stand alone or follow a little word in front. Vidi me means see me, and the short form rides behind the doing-word. Kod mene means at my place, and the long form follows kod. The same split shows up on you as te versus tebe, and on him as ga versus njega. Ja versus mene or me is only a light pointer back to name-it versus want-it, not a second case lesson. Learn ja, mene, and me first on the coffee lines, then copy the same long-versus-short habit onto ti.",
-    "table": {
-      "headers": [
-        "Job",
-        "Long form",
-        "Short form"
-      ],
-      "rows": [
-        [
-          "I do it",
-          "ja",
-          "(none today)"
-        ],
-        [
-          "It hits me",
-          "mene",
-          "me"
-        ],
-        [
-          "It hits you",
-          "tebe",
-          "te"
-        ],
-        [
-          "After a little word",
-          "kod mene",
-          "not kod me"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Two pests will trip you today. The first pest is saying kod me, which tries to hang the short form after a little word that needs the long one. The second pest is saying Vidi mene every time, which is not always wrong for stress, but it sounds heavy when short me is the everyday lean. Book 1 also gave you Boli me glava for a short me that leans on the doing-word. Keep kod mene for the little-word line, and keep me for the lean."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to treat mene and me as two different people. They are the same me in two outfits. The other trap is to borrow English at me and say na me or kod me. After a little word in front, Bosnian wants the long outfit. Short me has nowhere sturdy to lean if the only neighbor is kod or za. That is why Amira says kod mene when the coffee is at her place.",
-    "table": {
-      "headers": [
-        "English idea",
-        "Bosnian",
-        "Why"
-      ],
-      "rows": [
-        [
-          "See me.",
-          "Vidi me.",
-          "short form leans on the doing-word"
-        ],
-        [
-          "At my place.",
-          "kod mene",
-          "little word in front needs long form"
-        ],
-        [
-          "For me.",
-          "za mene",
-          "same long form after za"
-        ],
-        [
-          "It hurts me.",
-          "Boli me.",
-          "short form leans again"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester already split I and me for the job in the sentence. You still own that split. Later English mostly stopped making a second, lighter me that could lean on the doing-word.\n\nBosnian kept both a full form and a lean form. The short ones are little words that prefer second place in the sentence, which Chapter 12 will unpack. Today you only need the coffee-table rule. If a little word is already sitting in front, grab mene. If the doing-word can carry the lean, me is enough."
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana arranges visits at the homes of Emir and Amira, learns why mene stands after kod while me leans beside a verb, and uses full forms whenever the person word must carry stress in the sentence.",
+  "learningGoals": {
+    "vocabulary": [
+      "Say kod mene and kod tebe for visits to my place and your place after the café scene",
+      "Say kod njega and kod nje for visits to his place and her place with a book in hand",
+      "Use mene tebe njega and nju when a full person word stands after a little word or carries stress"
+    ],
+    "grammar": [
+      "Choose the long form mene tebe njega and nju after little words such as kod in visit sentences",
+      "Choose the short forms me te ga and je when the person word leans beside a verb in the middle",
+      "Keep mi beside a verb against meni for stress in Amira mi daje against Amira daje meni kahvu"
+    ],
+    "culture": [
+      "See kod with a person name as the normal doorstep language of visiting a home in the old town",
+      "Hear hospitality at a doorway as the scene where full person words naturally appear in speech",
+      "Carry the long against short choice from doorsteps into café tables and street meetings with friends"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "ja",
-      "english": "I",
-      "pronunciation": "yah",
-      "partOfSpeech": "pronoun",
-      "example": "Ja želim kahvu."
+      "bosnian": "kod mene",
+      "english": "at my place / to my place",
+      "pronunciation": "kod MEH-neh",
+      "partOfSpeech": "phrase",
+      "example": "Ana dolazi kod mene poslije podne s knjigom u ruci."
+    },
+    {
+      "bosnian": "kod tebe",
+      "english": "at your place / to your place",
+      "pronunciation": "kod TEH-beh",
+      "partOfSpeech": "phrase",
+      "example": "Emir dolazi kod tebe poslije podne s kahvom u ruci."
+    },
+    {
+      "bosnian": "kod njega",
+      "english": "at his place / to his place",
+      "pronunciation": "kod NYEH-gah",
+      "partOfSpeech": "phrase",
+      "example": "Ana ide kod njega poslije podne s knjigom u torbi."
+    },
+    {
+      "bosnian": "kod nje",
+      "english": "at her place / to her place",
+      "pronunciation": "kod nyeh",
+      "partOfSpeech": "phrase",
+      "example": "Emir ide kod nje poslije podne s knjigom u ruci."
     },
     {
       "bosnian": "mene",
-      "english": "me (long form)",
+      "english": "me (full form)",
       "pronunciation": "MEH-neh",
       "partOfSpeech": "pronoun",
-      "example": "Kahva je kod mene."
+      "example": "Ana čeka mene kod Sebilja poslije podne danas opet."
+    },
+    {
+      "bosnian": "tebe",
+      "english": "you (full form)",
+      "pronunciation": "TEH-beh",
+      "partOfSpeech": "pronoun",
+      "example": "Emir čeka tebe kod Sebilja poslije podne danas opet."
+    },
+    {
+      "bosnian": "njega",
+      "english": "him (full form)",
+      "pronunciation": "NYEH-gah",
+      "partOfSpeech": "pronoun",
+      "example": "Amira vidi njega kod Sebilja poslije podne danas opet."
+    },
+    {
+      "bosnian": "nju",
+      "english": "her (full form)",
+      "pronunciation": "nyoo",
+      "partOfSpeech": "pronoun",
+      "example": "Emir vidi nju kod Sebilja poslije podne danas opet."
     },
     {
       "bosnian": "me",
       "english": "me (short form)",
       "pronunciation": "meh",
       "partOfSpeech": "pronoun",
-      "example": "Vidi me."
-    },
-    {
-      "bosnian": "tebe",
-      "english": "you (long form)",
-      "pronunciation": "TEH-beh",
-      "partOfSpeech": "pronoun",
-      "example": "Kahva je za tebe."
+      "example": "Ana me vidi kod Sebilja poslije podne danas opet."
     },
     {
       "bosnian": "te",
       "english": "you (short form)",
       "pronunciation": "teh",
       "partOfSpeech": "pronoun",
-      "example": "Vidim te."
+      "example": "Emir te vidi kod Sebilja poslije podne danas opet."
     },
     {
-      "bosnian": "kod",
-      "english": "at / at the place of",
-      "pronunciation": "kod",
-      "partOfSpeech": "preposition",
-      "example": "Kahva je kod mene."
-    },
-    {
-      "bosnian": "glava",
-      "english": "My head hurts",
-      "partOfSpeech": "phrase",
-      "example": "Boli me glava."
-    },
-    {
-      "bosnian": "kahvu",
-      "english": "I want coffee",
-      "partOfSpeech": "phrase",
-      "example": "Ja želim kahvu."
-    },
-    {
-      "bosnian": "njega",
-      "english": "The beer is for him",
-      "partOfSpeech": "phrase",
-      "example": "Pivo je za njega."
+      "bosnian": "ga",
+      "english": "him (short form)",
+      "pronunciation": "gah",
+      "partOfSpeech": "pronoun",
+      "example": "Ana ga vidi kod Sebilja poslije podne danas opet."
     },
     {
       "bosnian": "je",
-      "english": "I see her",
+      "english": "her (short form)",
+      "pronunciation": "yeh",
+      "partOfSpeech": "pronoun",
+      "example": "Emir je vidi kod Sebilja poslije podne danas opet."
+    },
+    {
+      "bosnian": "mi",
+      "english": "to me (short dative)",
+      "pronunciation": "mee",
+      "partOfSpeech": "pronoun",
+      "example": "Amira mi daje kahvu sa šećerom u kafiću ujutro."
+    },
+    {
+      "bosnian": "meni",
+      "english": "to me (full dative)",
+      "pronunciation": "MEH-nee",
+      "partOfSpeech": "pronoun",
+      "example": "Amira daje meni kahvu sa šećerom u kafiću ujutro."
+    },
+    {
+      "bosnian": "s mnom",
+      "english": "with me",
+      "pronunciation": "s mnom",
       "partOfSpeech": "phrase",
-      "example": "Vidim je."
-    }
-  ],
-  "speakTargets": [
-    0,
-    1,
-    2
-  ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
-      {
-        "speaker": "Amira",
-        "bosnian": "Danas pijemo kahvu kod mene!",
-        "english": "Today we drink coffee at my place. Kod needs the long form mene."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Vidi me.",
-        "english": "See me. Short me leans on the doing-word."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Vidi mene.",
-        "english": "See me, with stress on me. Long form can stand alone."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Kahva je za mene.",
-        "english": "The coffee is for me. Za is a little word in front, so long mene."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Kahva je za tebe.",
-        "english": "The coffee is for you. Same long-form habit on tebe."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Vidim te.",
-        "english": "I see you. Short te leans on the doing-word."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Boli me glava.",
-        "english": "My head hurts. Book 1 short me leans on boli."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Ja želim kahvu.",
-        "english": "I want coffee. Ja is the name-it form doing the wanting."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Vidim tebe.",
-        "english": "I see you, with stress on you. Long tebe stands beside short te."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Emir je kod mene.",
-        "english": "Emir is at my place. Again the little word kod needs the long form mene."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Pivo je za njega.",
-        "english": "The beer is for him. Long form after za, same rule as mene."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Vidim je.",
-        "english": "I see her. Short form leans on the doing-word for Ana."
-      }
-    ]
-  },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "Coffee at my place. Which form after kod?",
-        "options": [
-          "me",
-          "mene",
-          "ja"
-        ],
-        "correctIndex": 1,
-        "explanation": "A little word in front needs the long form. Kod mene."
-      },
-      {
-        "id": "t2",
-        "prompt": "See me, everyday lean. Which form?",
-        "options": [
-          "mene",
-          "me",
-          "ja"
-        ],
-        "correctIndex": 1,
-        "explanation": "Short me leans on the doing-word. Vidi me."
-      },
-      {
-        "id": "t3",
-        "prompt": "The coffee is for me. Which form after za?",
-        "options": [
-          "me",
-          "mene",
-          "moja"
-        ],
-        "correctIndex": 1,
-        "explanation": "Za needs the long form. Za mene."
-      },
-      {
-        "id": "t4",
-        "prompt": "Someone says kod me. What went wrong?",
-        "options": [
-          "They needed ja",
-          "They used the short form after a little word",
-          "Coffee switched piles"
-        ],
-        "correctIndex": 1,
-        "explanation": "After kod you need mene."
-      },
-      {
-        "id": "t5",
-        "prompt": "I want coffee. Which form does the wanting?",
-        "options": [
-          "mene",
-          "me",
-          "ja"
-        ],
-        "correctIndex": 2,
-        "explanation": "Ja is the name-it form. Mene and me are the ones that get hit."
-      },
-      {
-        "id": "t6",
-        "prompt": "See you, everyday lean. Which form?",
-        "options": [
-          "tebe",
-          "te",
-          "ti"
-        ],
-        "correctIndex": 1,
-        "explanation": "Short te leans on the doing-word, same habit as me."
-      },
-      {
-        "id": "t7",
-        "prompt": "The coffee is for you. Which form after za?",
-        "options": [
-          "te",
-          "tebe",
-          "ti"
-        ],
-        "correctIndex": 1,
-        "explanation": "Little word in front needs the long form. Za tebe."
-      },
-      {
-        "id": "t8",
-        "prompt": "Boli me glava. Why me, not mene?",
-        "options": [
-          "Because heads are leftover",
-          "Because short me leans on boli",
-          "Because me means my"
-        ],
-        "correctIndex": 1,
-        "explanation": "The doing-word carries the lean. Long mene is for standing alone or following a little word."
-      },
-      {
-        "id": "t9",
-        "prompt": "Are mene and me different people?",
-        "options": [
-          "Yes",
-          "No. Same me in two outfits.",
-          "Yes. Mene is a different person from me."
-        ],
-        "correctIndex": 1,
-        "explanation": "This is long versus short for the same person."
-      },
-      {
-        "id": "t10",
-        "prompt": "Which line needs the long form?",
-        "options": [
-          "Vidi me.",
-          "Kod mene.",
-          "Boli me."
-        ],
-        "correctIndex": 1,
-        "explanation": "Kod is the little word in front. The other two lean on doing-words."
-      }
-    ]
-  },
-  "quiz": {
-    "title": "Quick check",
-    "passPercent": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "question": "The beer is for him. Which form after za?",
-        "options": [
-          "njega",
-          "ga",
-          "on",
-          "mu"
-        ],
-        "correctIndex": 0,
-        "explanation": "Za needs the long form. Za njega. Short ga leans on a doing-word like Vidim ga.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q2",
-        "question": "Danas pijemo kahvu kod mene. Why mene?",
-        "options": [
-          "Because coffee is she",
-          "Because kod needs the long form",
-          "Because mene means my coffee",
-          "Because short me is rude"
-        ],
-        "correctIndex": 1,
-        "explanation": "A little word in front leaves short me nowhere to lean.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q3",
-        "question": "Vidi me uses which outfit?",
-        "options": [
-          "Long form",
-          "Name-it ja",
-          "Short form leaning on the doing-word",
-          "Matching moja"
-        ],
-        "correctIndex": 2,
-        "explanation": "Short me rides behind vidi.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q4",
-        "question": "Which is wrong?",
-        "options": [
-          "kod mene",
-          "za mene",
-          "Vidi me",
-          "kod me"
-        ],
-        "correctIndex": 3,
-        "explanation": "Kod me is the pest. Use kod mene.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q5",
-        "question": "Ja želim kahvu. What is ja doing?",
-        "options": [
-          "Doing the wanting in the name-it form",
-          "Getting hit by the action",
-          "Standing after a little word",
-          "Matching the leftover pile"
-        ],
-        "correctIndex": 0,
-        "explanation": "Ja does the thing. Mene and me get hit.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q6",
-        "question": "What comes next after pronouns?",
-        "options": [
-          "Matching my to coffee again as the only topic",
-          "Another matching chapter only",
-          "Present tense for real on doing-words",
-          "A seven-job mega chart"
-        ],
-        "correctIndex": 2,
-        "explanation": "Part 3 starts with Chapter 8, present tense.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t7",
-        "question": "The coffee is for you. Which form after za?",
-        "options": [
-          "te",
-          "tebe",
-          "ti",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "Little word in front needs the long form. Za tebe.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t8",
-        "question": "Boli me glava. Why me, not mene?",
-        "options": [
-          "Because heads are leftover",
-          "Because short me leans on boli",
-          "Because me means my",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "The doing-word carries the lean. Long mene is for standing alone or following a little word.",
-        "skill": "grammar"
-      }
-    ]
-  },
-  "next": {
-    "body": "You now know why mene and me are the same me in two outfits, and why kod mene needs the long form. Short forms lean on the doing-word. Chapter 8 starts the doing-word map for real, the present tense behind the Book 1 chunks. You still will not get a seven-job chart.",
-    "chapter": 8
-  },
-  "imageSlots": {
-    "hero": "cafe",
-    "afterPattern": "kahva",
-    "afterNerd": "toast"
-  },
-  "images": [
-    {
-      "id": "cafe",
-      "alt": "Polygon painting of guests at courtyard tables in Morića Han, Sarajevo, matching the credited Commons photo",
-      "localPath": "/images/book1/day-04-cafe-family.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mori%C4%87a_Han_(1).JPG",
-      "author": "JoJan",
-      "license": "CC BY 3.0",
-      "credit": "Morića Han courtyard café, Sarajevo",
-      "grammarCaption": "Amira’s coffee at her place needs kod mene, the long form after the little word."
+      "example": "Ana sjedi s mnom za stolom u kafiću danas ujutro."
     },
     {
-      "id": "kahva",
-      "alt": "Polygon painting of Bosnian coffee with džezva and fildžan on a copper tray",
-      "localPath": "/images/book1/day-03-kahva.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "author": "Michał Huniewicz",
-      "license": "CC BY 2.0",
-      "credit": "Bosnian coffee",
-      "grammarCaption": "Za mene keeps the long form because za sits in front of me."
-    },
-    {
-      "id": "toast",
-      "alt": "Polygon painting based on the credited Commons photo. Friends toasting at the finale party.",
-      "localPath": "/images/book1/day-30-friends-toast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wedding_Glasses_%284005789482%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWedding_Glasses_%284005789482%29.jpg",
-      "author": "Rennett Stowe from USA",
-      "license": "CC BY 2.0",
-      "credit": "Friends toasting",
-      "grammarCaption": "Vidi me can use the short form because the doing-word carries the lean."
+      "bosnian": "s tobom",
+      "english": "with you",
+      "pronunciation": "s TOH-bom",
+      "partOfSpeech": "phrase",
+      "example": "Emir sjedi s tobom za stolom u kafiću danas ujutro."
     }
   ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "G.7a cafe courtyard, G.7b Bosnian coffee, G.7c friends toast. Reused Book 1 paths with existing credits. No new photo files required."
-  ],
-  "storyBeat": "Ana works through full pronouns vs short ones with Emir and Amira over coffee.",
-  "learningGoals": {
-    "vocabulary": [
-      "Reuse the same café words from Book 1 on today’s system.",
-      "Hear and say the sample lines in this chapter."
-    ],
-    "grammar": [
-      "Mene versus me shows the long form after a little word like kod.",
-      "Keep one system on the table. Do not open the next chapter early."
-    ],
-    "culture": [
-      "See the pattern in a real café or street line, not on a blank chart."
-    ]
-  },
   "grammar": [
     {
-      "title": "Today’s pattern",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. You use short me when it can lean on the doing-word, and long mene when it must stand alone or follow a little word in front. Vidi me means see me, and the short form rides behind the doing-word. Kod mene means at my place, and the long form follows kod.",
+      "title": "Long forms stand after little words",
+      "explanation": "English uses one still word for me in every job, so a learner expects one shape beside every verb and preposition. Bosnian keeps two wardrobes for each person word, and the long form appears after little words such as kod and s. Kod mene means at my place, and kod tebe means at your place in ordinary visit speech between friends. The little word kod pulls the long genitive shape mene or tebe directly behind it in the sentence.\n\nNames follow the same rule after kod in the earlier chapters, because kod Amire and kod Emira already showed that pattern at the café table. Ana dolazi kod mene uses the pronoun version of that doorstep pattern after the café scene ends. Emphasis never rescues the short form there, because kod me would sound broken to any Sarajevo ear at a doorway. S mnom and s tobom extend the same long form habit into the with phrases from the previous chapter.\n\nLearn the doorstep chunk whole, because kod mene and kod tebe arrive together in real visiting plans during a busy week. Emir ide kod nje and Ana ide kod njega complete the set for his place and her place in afternoon plans. Nas and vas mostly keep one shape in both wardrobes, so learners should notice them without fearing a second spelling. The long form after a little word is the safest first choice whenever doubt appears in a sentence.",
+      "explanationBs": "Engleski koristi jednu mirnu riječ za mene u svakom poslu, pa učenik očekuje jedan oblik pored svakog glagola i prijedloga u rečenici. Bosanski čuva dvije garderobe za svaku ličnu riječ, a dugi oblik pojavljuje se iza malih riječi kao kod i s u govoru. Kod mene znači kod mene, a kod tebe znači kod tebe u običnom govoru posjeta među prijateljima u gradu. Mala riječ kod povlači dugi genitivni oblik mene ili tebe neposredno iza sebe u rečenici.\n\nImena slijede isto pravilo, jer kod Amire i kod Emira pokazuju taj obrazac. Rečenica Ana dolazi kod mene koristi oblik zamjenice tog obrasca na pragu nakon scene u kafiću s prijateljima. Izostavljanje naglaska nikad ne spašava kratki oblik tamo, jer kod me bi zvučalo slomljeno svakom sarajevskom uhu na vratima kuće.\n\nNaučite frazu na pragu u cijelosti, jer kod mene i kod tebe stižu zajedno u stvarnim planovima posjeta tokom zaposlene sedmice. Emir ide kod nje i Ana ide kod njega dovršavaju skup za njegovo mjesto i njeno mjesto u poslijepodnevnim planovima. Nas i vas uglavnom zadržavaju jedan oblik u obje garderobe u govoru. Dugi oblik iza male riječi jeste najsigurniji prvi izbor kad god se sumnja pojavi u rečenici.",
       "examples": [
         {
-          "bosnian": "Danas pijemo kahvu kod mene!",
-          "english": "Today we drink coffee at my place."
+          "bosnian": "Ana dolazi kod mene poslije podne danas.",
+          "english": "Ana is coming to my place this afternoon today."
         },
         {
-          "bosnian": "Vidi me.",
-          "english": "See me."
+          "bosnian": "Emir ide kod nje s knjigom u ruci danas.",
+          "english": "Emir is going to her place with a book in his hand today."
         },
         {
-          "bosnian": "Vidi mene.",
-          "english": "See me, with stress on me."
+          "bosnian": "Ana sjedi s mnom za stolom u kafiću.",
+          "english": "Ana sits with me at the table in the café."
+        },
+        {
+          "bosnian": "Dolazim kod tebe s kahvom poslije podne danas.",
+          "english": "I am coming to your place with coffee this afternoon today."
+        },
+        {
+          "bosnian": "Emir i Ana dolaze kod nas na čaj večeras.",
+          "english": "Emir and Ana are coming to our place for tea tonight."
         }
       ]
     },
     {
-      "title": "The English habit",
-      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because it only keeps one me after I. You say she sees me and coffee at my place without a second outfit for me. Bosnian keeps a full form and a short form for the same job.",
+      "title": "Short forms lean beside the verb",
+      "explanation": "Short person forms such as me te ga and je lean in the middle of a sentence beside the verb that governs them. Ana me vidi places me directly after the subject Ana, because the short form hugs the verb phrase in ordinary speech. Emir te vidi and Ana ga vidi repeat that leaning habit for you and for him in street meeting sentences across town. Emir je vidi uses je for her, and the shape feels tiny beside the long form nju in a doorstep phrase.\n\nThe short forms are not careless versions of the long forms dropped by lazy speakers in a hurry. They are the normal wardrobe for a person word that sits inside the verb group without stress or contrast. A Bosnian speaker chooses me inside Ana me vidi kod Sebilja just as naturally as mene inside čeka mene at the fountain. Nas vas and ih lean in the same middle positions for us you plural and them in fuller sentences later.\n\nHear the leaning position before you try to build it from a chart, because the ear learns the music of short forms beside verbs. Say Ana me vidi and Emir te čeka slowly at first, and then let the sentence run at street speed in practice. The short form wardrobe will become the default inside verb groups, while long forms keep their doorstep and stress jobs.",
+      "explanationBs": "Kratki lični oblici kao me te ga i je naslanjaju se u sredini rečenice pored glagola. Rečenica Ana me vidi stavlja me neposredno iza subjekta Ana, jer kratki oblik grli glagolsku frazu u običnom govoru ljudi. Emir te vidi i Ana ga vidi ponavljaju tu naviku naslanjanja za tebe i za njega u rečenicama sastanka na ulici. Emir je vidi koristi je za nju i oblik djeluje sitan pored dugog oblika nju u frazi na pragu kuće.\n\nKratki oblici nisu nemarni oblici dugih oblika u govoru. Oni su normalna garderoba za ličnu riječ koja sjedi unutar glagolske grupe bez naglaska ili kontrasta u govoru. Bosanski govornik bira me unutar rečenice Ana me vidi kod Sebilja jednako prirodno kao mene unutar čeka mene kod česme. Nas vas i ih naslanjaju se u istim srednjim položajima u kasnijim lekcijama.\n\nČujte položaj naslanjanja prije nego pokušate graditi ga iz tabele, jer uho uči muziku kratkih oblika pored glagola u govoru. Recite polako Ana me vidi i Emir te čeka i zatim pustite rečenicu da ide brzinom ulice tokom vježbe s prijateljima. Garderoba kratkih oblika postat će zadana unutar glagolskih grupa, dok dugi oblici zadržavaju svoje poslove na pragu i pod naglaskom.",
       "examples": [
         {
-          "bosnian": "Kahva je za mene.",
-          "english": "The coffee is for me."
+          "bosnian": "Ana me vidi kod Sebilja poslije podne danas.",
+          "english": "Ana sees me by Sebilj this afternoon today."
         },
         {
-          "bosnian": "Kahva je za tebe.",
-          "english": "The coffee is for you."
+          "bosnian": "Emir te čeka kod Sebilja s kahvom u ruci.",
+          "english": "Emir is waiting for you by Sebilj with coffee in his hand."
         },
         {
-          "bosnian": "Vidim te.",
-          "english": "I see you."
+          "bosnian": "Ana ga vidi kod čaršije s knjigom u ruci.",
+          "english": "Ana sees him in the old town with a book in his hand."
+        },
+        {
+          "bosnian": "Emir je vidi kod Amire poslije podne danas.",
+          "english": "Emir sees her at Amira's place this afternoon today."
+        },
+        {
+          "bosnian": "Amira nas čeka kod kuće s čajem na tacni.",
+          "english": "Amira is waiting for us at home with tea on a tray."
         }
       ]
     },
     {
-      "title": "The bit that tricks you",
-      "explanation": "Treat this as a ready chunk you can say today. The trap is to treat mene and me as two different people. They are the same me in two outfits. The other trap is to borrow English at me and say na me or kod me.",
+      "title": "Full forms carry stress and stand alone",
+      "explanation": "Long forms also carry stress whenever a speaker contrasts one person against another in a lively exchange. Mene Ana čeka danas fronts mene for emphasis, and the rest of the sentence continues without that person word again. Pitaj mene, ne njega contrasts me against him with long forms doing all the pointing work in the reply. The short forms me and ga would sound too weak for that kind of public contrast at a table.\n\nAnswers built around a single person word likewise require the long wardrobe in careful spoken Bosnian. Koja čekaš ovdje takes mene as the complete answer about the person being waited for at the fountain. Dative pairs follow the same stress habit in smaller territory, because Amira mi daje kahvu leans mi beside the verb. Amira daje meni kahvu stretches meni after the verb when the receiver needs emphasis in the longer sentence.\n\nKeep both wardrobes available, because real speakers switch between leaning and standing forms inside one friendly conversation. Ana me vidi kod Sebilja can become Mene Ana vidi danas under emphasis without changing the underlying meeting at all. Learners who hear that switch in context stop fearing either form, because each wardrobe has a clear job in speech.",
+      "explanationBs": "Dugi oblici također nose naglasak kad god govornik suprotstavlja jednu osobu drugoj u živahnoj razmjeni riječi s prijateljima. Rečenica Mene Ana čeka danas ističe mene na početku i ostatak rečenice nastavlja bez te lične riječi ponovno u govoru. Pitaj mene, ne njega suprotstavlja mene njemu dugim oblicima koji rade sav posao pokazivanja u odgovoru za stolom. Kratki oblici me i ga zvučali bi preslabo za takav javni kontrast za stolom u kafiću pred ljudima.\n\nOdgovori oko jedne lične riječi također zahtijevaju dugu garderobu u govornom bosanskom. Koja, čekaš li ovdje uzima mene kao potpun odgovor o osobi koja se čeka kod česme na trgu u gradu. Dativni parovi slijede istu naviku, jer Amira mi daje kahvu naslanja mi pored glagola. Rečenica Amira daje meni kahvu razvlači meni iza glagola kad primalac treba naglasak u dužoj rečenici.\n\nČuvajte obje garderobe dostupnima, jer pravi govornici mijenjaju naslonjene i stojeće oblike unutar jednog prijateljskog razgovora za stolom. Ana me vidi kod Sebilja može postati Mene Ana vidi danas pod naglaskom bez ikakve promjene temeljnog sastanka u gradu. Učenici koji čuju to mijenjanje u kontekstu prestaju strahovati od bilo kojeg oblika, jer svaka garderoba ima jasan posao u govoru.",
       "examples": [
         {
-          "bosnian": "Boli me glava.",
-          "english": "My head hurts."
+          "bosnian": "Mene Ana čeka kod Sebilja poslije podne danas.",
+          "english": "Ana is waiting for me by Sebilj this afternoon today."
         },
         {
-          "bosnian": "Ja želim kahvu.",
-          "english": "I want coffee."
+          "bosnian": "Pitaj mene, ne njega, o vozu za Travnik danas.",
+          "english": "Ask me, not him, about the train to Travnik today."
         },
         {
-          "bosnian": "Vidim tebe.",
-          "english": "I see you, with stress on you."
+          "bosnian": "Amira mi daje kahvu sa šećerom ujutro.",
+          "english": "Amira gives me coffee with sugar in the morning."
+        },
+        {
+          "bosnian": "Amira daje meni kahvu sa šećerom ujutro.",
+          "english": "Amira gives coffee to me with sugar in the morning."
+        },
+        {
+          "bosnian": "Čeka mene, a ne tebe, kod Sebilja danas.",
+          "english": "She is waiting for me, not you, by Sebilj today."
         }
       ]
     }
   ],
   "culture": {
-    "title": "Full pronouns vs short ones",
-    "body": "Today you learn why Bosnian has a long me and a short me, and why a little word like kod forces the long one. English already splits I and me. Book 1 already gave you Amira’s line Danas pijemo kahvu kod mene, which means today we drink coffee at my place. Kod is a little word that sits in front of the person. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
-    "imageId": "cafe"
+    "title": "Doorsteps, visits, and the word kod",
+    "body": "Visiting a home in the Sarajevo old town begins at a doorway long before anybody sits down with a cup in hand. A guest arrives kod Amire or kod Emira in ordinary speech, and the host opens the door with coffee already cooking inside the kitchen. Neighbours call across narrow stone streets to arrange the hour, and the person word after kod carries the whole invitation.\n\nHospitality in these streets treats a visit as an appointment rather than an interruption to an otherwise guarded day. Amira kuha kahvu for a guest who has only just arrived kod nje with a book and a notebook under one arm. Mrvica claims the warm step beside the door and supervises greetings with professional indifference from her cushion. The doorway scene teaches pronouns without any chart, because kod mene and kod tebe name real thresholds in real plans.\n\nShort forms belong to the quicker movements inside houses and cafés, where people see, wait, and give without ceremony. Ana me vidi at the corner sounds as ordinary as a kettle beginning to sing on a small stove. Amira mi daje kahvu passes a cup across a kitchen table while a conversation continues about trains and books. Long forms return whenever a doorstep invitation or a contrasted answer needs a person word that can stand alone in speech.\n\nLearners who practise at real doorways with real neighbours absorb the wardrobe choice faster than any classroom drill. Ana writes kod mene and kod tebe beside a sketch of two doors in her notebook during the evening at home. Emir ide kod nje the next afternoon and brings the notebook page back to the café table for checking. The page turns doorstep language into a map that fits inside a pocket beside a house key.",
+    "bodyBs": "Posjeta kući u starom gradu Sarajeva počinje na vratima davno prije nego iko sjedne s šalicom u ruci za stolom kod kuće. Gost dolazi kod Amire ili kod Emira u običnom govoru i domaćin otvara vrata s kahvom koja se već kuha u kuhinji. Komšije zovu preko uskih ulica i lična riječ iza kod nosi pozivnicu.\n\nGostoprimstvo u ovim ulicama tretira posjetu kao sastanak, a ne prekidanju inače čuvanog dana kod kuće s gostima. Amira kuha kahvu za gosta koji je upravo stigao kod nje s knjigom i bilježnicom ispod jedne ruke u kući. topao prag pored vrata i nadgleda pozdrave s profesionalnom ravnodušnošću na pragu. Scena na vratima uči zamjenice bez ikakve tabele, jer kod mene i kod tebe imenuju stvarne pragove u stvarnim planovima.\n\nKratki oblici pripadaju bržim pokretima unutar kuća i kafića, gdje ljudi vide, čekaju i daju bez ceremonije za stolom. Rečenica Ana me vidi na uglu zvuči jednako obično kao kuhalo koje počinje pjevati na maloj peći u kuhinji. Amira mi daje kahvu pruža šalicu preko kuhinjskog stola dok razgovor nastavlja o vozovima i knjigama s gostima. Dugi oblici vraćaju se kad god pozivnica na pragu ili suprotstavljen odgovor treba ličnu riječ koja može stajati sama u govoru.\n\nUčenici koji vježbaju na pravim vratima s pravim komšijama upijaju izbor garderobe brže od bilo koje učioničke vježbe u školi. Ana piše kod mene i kod tebe pored skice dvoja vrata u bilježnicu tokom večeri kod kuće. Emir ide kod nje sljedeće poslijepodne i donosi stranicu bilježnice natrag za stol u kafiću radi provjere s prijateljima.",
+    "imageId": "hero-sarajevo-inat-kua-49104054186-jpg"
   },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Four lines you already own. Say them before Chapter A.",
+    "intro": "Warm up with four spoken lines from visits, cafés, and street meetings.",
     "lines": [
       {
-        "bosnian": "Danas pijemo kahvu kod mene!",
-        "english": "Today we drink coffee at my place!"
+        "bosnian": "Dolazim kod tebe danas.",
+        "english": "I am coming to your place today."
       },
       {
-        "bosnian": "Hvala.",
-        "english": "Thank you."
+        "bosnian": "Ana me čeka kod Sebilja.",
+        "english": "Ana is waiting for me by Sebilj."
       },
       {
-        "bosnian": "Molim.",
-        "english": "Please. Or you are welcome."
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "bosnian": "To je kahva.",
-        "english": "That is coffee."
+        "bosnian": "Zdravo, Emire!",
+        "english": "Hello, Emir!"
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Chapter A. Full pronouns vs short ones",
-      "body": "Today you learn why Bosnian has a long me and a short me, and why a little word like kod forces the long one. English already splits I and me. You use short me when it can lean on the doing-word, and long mene when it must stand alone or follow a little word in front. Vidi me means see me, and the short form rides behind the doing-word. Kod mene means at my place, and the long form follows kod. Keep the same coffee, house, bridge, and beer you already know.",
+      "title": "Chapter A. Long after kod, short beside verbs",
+      "body": "Start with the doorway pattern, because kod plus a person word is the chunk learners meet first in visiting speech. Kod mene and kod tebe stand after the verb dolazim in visit sentences, and the long forms mene and tebe follow kod without exception. Kod njega and kod nje complete the afternoon set, because Ana ide kod njega and Emir ide kod nje both name a home visit. S mnom and s tobom show the same long habit after s in phrases learned during the with chapter last time.\n\nMove inside the verb group next, because short forms me te ga and je lean there in ordinary meeting sentences. Ana me vidi kod Sebilja keeps me between the subject and the verb in the middle of the sentence. Emir te čeka kod Sebilja repeats that leaning music for you in a waiting sentence at the fountain. Ana ga vidi and Emir je vidi use ga for him and je for her beside the same seeing verb across town.\n\nStress changes the wardrobe whenever a speaker wants one person to stand out from the crowd in the exchange. Mene Ana čeka danas fronts the long form, and Pitaj mene, ne njega contrasts two people with long forms at a table. Dative mi leans in Amira mi daje kahvu, while full meni stretches after the verb in Amira daje meni kahvu. Drill doorway chunks first and leaning chunks second, because visits arrange the day before verbs carry the meeting inside it. Say the doorway chunk aloud at a real threshold first, because feet anchor memory better than paper alone.",
+      "bodyBs": "Počnite s obrascem na pragu, jer kod plus lična riječ jeste fraza koju učenici susreću prvu u govoru posjeta kod kuće. Kod mene i kod tebe stoje iza glagola dolazim u rečenicama posjete i dugi oblici mene i tebe slijede kod bez iznimke. Kod njega i kod nje dovršavaju poslijepodnevni skup, jer rečenice Ana ide kod njega i Emir ide kod nje obje imenuju posjetu kući. S mnom i s tobom pokazuju istu naviku dugog oblika iza s u frazama naučenim tokom poglavlja o zajedništvu prošli put.\n\nPrijeđite zatim unutar glagolske grupe, jer kratki oblici me te ga i je naslanjaju se tamo u običnim rečenicama sastanka na ulici. Rečenica Ana me vidi kod Sebilja drži me između subjekta i glagola u sredini rečenice na trgu. Emir te čeka kod Sebilja ponavlja tu muziku naslanjanja za tebe u rečenici čekanja kod česme u gradu. Ana ga vidi i Emir je vidi koriste ga za njega i je za nju pored istog glagola viđenja širom grada.\n\nNaglasak mijenja garderobu kad god govornik želi da jedna osoba istakne iz gomile u razmjeni riječi s prijateljima. Mene Ana čeka danas ističe dugi oblik na početku i Pitaj mene, ne njega suprotstavlja dvije osobe dugim oblicima za stolom u kafiću. Dativ mi naslanja se u rečenici Amira mi daje kahvu, a puni meni razvlači se iza glagola u rečenici Amira daje meni kahvu. Vježbajte prvo fraze na pragu, a zatim fraze naslanjanja, jer posjete uređuju dan prije nego glagoli nose sastanak unutar njega.",
       "tips": [
-        "Name the pile or job in English first.",
-        "Say the whole café line. Do not hunt for a mega-chart.",
-        "If a word is a pest, memorize that word today."
+        "Say kod mene whole at the door, because the long form belongs directly behind kod.",
+        "Lean me beside the verb in Ana me vidi, because short forms hug the verb group.",
+        "Front mene under stress in Mene Ana čeka, because contrast needs the long wardrobe."
       ]
     },
     {
       "id": "b",
-      "title": "Chapter B. Use it with Ana and Emir",
-      "body": "Book 1 already gave you Amira’s line Danas pijemo kahvu kod mene, which means today we drink coffee at my place. Kod is a little word that sits in front of the person. The trap is to treat mene and me as two different people. They are the same me in two outfits. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "title": "Chapter B. Arrange visits and meetings aloud",
+      "body": "Use visit arranging as the guided scene, because invitations force the long against short choice in every single sentence. Ana says dolazim kod tebe poslije podne to Emir, and tebe stands long behind kod in that invitation at the café table. Emir answers ideš kod mene s knjigom about Ana, because the first person long form mene follows kod toward his own home. Amira adds kod nje for her own place in the plan, and the three doorway chunks set the afternoon without confusion.\n\nMeetings at the fountain train the leaning wardrobe next, because seeing and waiting verbs carry short forms in the middle. Ana me vidi kod Sebilja greets the speaker with a leaning me between subject and verb in that sentence. Emir te čeka kod česme returns the same music for you while holding kahvu sa šećerom in one hand. Amira ga vidi across the square and Emir je vidi near the shop door complete the him and her leaning pair for the day.\n\nContrast closes the rehearsal whenever two people compete for the same meeting place in a friendly argument. Pitaj mene, ne njega sends the question to the speaker with long forms pointing at both men in the exchange. Čeka mene, a ne tebe, kod Sebilja settles the waiting dispute before anyone walks toward the fountain together. Say one doorway sentence, one leaning sentence, and one contrast sentence in rotation, because real afternoons mix all three wardrobes. Rotate the three sentence types aloud three times in a row, because real afternoons never announce which wardrobe comes next.",
+      "bodyBs": "Koristite uređivanje posjeta kao vođenu scenu, jer pozivnice prisiljavaju izbor dugog nasuprot kratkom u svakoj pojedinoj rečenici za stolom. Ana kaže Emiru dolazim kod tebe poslije podne i tebe stoji dugo iza kod u toj pozivnici za stolom u kafiću. Emir odgovara rečenicom ideš kod mene s knjigom o Ani, jer dugi oblik prvog lica mene slijedi kod prema njegovoj vlastitoj kući. Amira dodaje kod nje za svoje vlastito mjesto u planu i tri fraze na pragu postavljaju poslijepodne bez zabune među prijateljima.\n\nSastanci kod česme zatim treniraju garderobu naslanjanja, jer glagoli viđenja i čekanja nose kratke oblike u sredini rečenice. Rečenica Ana me vidi kod Sebilja pozdravlja govornika naslonjenim me između subjekta i glagola u toj rečenici na trgu. Emir te čeka kod česme vraća istu muziku za tebe držeći kahvu sa šećerom u jednoj ruci kod česme u gradu. Amira ga vidi preko trga i Emir je vidi kod vrata prodavnice dovršavaju naslonjeni par za njega i za nju za taj dan.\n\nKontrast zatvara probu kad god se dvije osobe natječu za isto mjesto sastanka u prijateljskoj raspravi za stolom. Pitaj mene, ne njega šalje pitanje govorniku dugim oblicima koji pokazuju na oba čovjeka u razmjeni riječi pred prijateljima. Čeka mene, a ne tebe, kod Sebilja rješava spor o čekanju prije nego iko hoda prema česmi zajedno s prijateljima. Recite jednu rečenicu na pragu, jednu rečenicu naslanjanja i jednu rečenicu kontrasta u rotaciji, jer prava poslijepodneva miješaju sve tri garderobe.",
       "tips": [
-        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
-        "Gloss a new Bosnian word the first time it appears.",
-        "Stop when the system for this chapter is done."
+        "Arrange the visit with kod tebe first, because invitations decide the long wardrobe all afternoon.",
+        "Meet at the fountain with Ana me vidi, because leaning forms carry quick street greetings.",
+        "Settle contrast with Pitaj mene, because pointed answers need forms that can stand alone."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Two doorways in one afternoon",
+      "body": "Ana spends one afternoon between two doorways, because Emir and Amira both expect her with coffee after the café scene. She arrives kod Emira first with tvoja knjiga returned in her bag, and Emir čeka je at his own door with čaj already poured. The leaning je beside čeka carries her name without stress, because the expected guest needs no contrast at that threshold. Ana does not say s tobom about herself at that threshold, because tobom belongs to the listener across the table.\n\nAt Amira home she arrives kod nje with malu džezvu for the kitchen, and Amira mi daje kahvu passes the first cup across the table. The leaning mi beside daje keeps the giving ordinary, while daje meni kahvu would point at Ana with special emphasis for a joke. Ana me vidi u kuhinji reports the hostess seeing her guest arrive, and the short me leans naturally between subject and verb. Both homes teach the same wardrobe switch inside one friendly afternoon of visits between old friends.\n\nEvening returns Ana to her own doorway with the notebook open beside a sketch of two front doors and a fountain. She writes kod mene kod tebe kod njega and kod nje in one column, because doorstep chunks belong together in memory. Beside that column she writes Ana me vidi and Mene Ana čeka as a leaning pair and a stressed pair for contrast. Tomorrow the present tense chapter will give those verbs full endings, and the pronoun wardrobes in this notebook will stay open beside them. The notebook closes only after both doorways have been visited in speech.",
+      "bodyBs": "Ana provodi jedno poslijepodne između dvoja vrata, jer i Emir i Amira očekuju je s kahvom nakon scene u kafiću ona prvo stiže kod Emira s tvojom knjigom vraćenom u torbi i Emir je čeka na svojim vlastitim vratima s čajem već natočenim u šalice. Naslonjeno je pored glagola čeka nosi njeno ime bez naglaska, jer očekivani gost ne treba kontrast na tom pragu kuće. Ana ne kaže s tobom o sebi na tom pragu, jer tobom pripada slušatelju preko stola u razgovoru.\n\nKod kuće Amire ona stiže kod nje s malom džezvom za kuhinju i Amira mi daje kahvu pruža prvu šalicu preko stola u kuhinji. Naslonjeno mi pored glagola daje drži davanje običnim, dok bi rečenica daje meni kahvu pokazivala na Anu posebnim naglaskom radi šale za stolom. Ana me vidi u kuhinji izvještava da domaćica vidi svog gosta kako dolazi i kratko me naslanja se prirodno između subjekta i glagola. Obje kuće uče isto mijenjanje garderobe unutar jednog prijateljskog poslijepodneva posjeta među starim prijateljima .\n\nVečer vraća Anna svojim vratima s otvorenom bilježnicom pored skice dvoja ulaznih vrata i jedne česme . Ona piše kod mene kod tebe kod njega i kod nje u jednu kolonu, jer fraze na pragu pripadaju zajedno u pamćenju učenika. Pored te kolone piše Ana me vidi i Mene Ana čeka kao naslonjeni par i istaknuti par za kontrast u govoru. Sutra će poglavlje o prezentu dati tim glagolima pune završetke i garderobe zamjenica u ovoj bilježnici ostat će otvorene pored njih.",
+      "tips": [
+        "Carry tvoja knjiga back kod Emira, because returning a book visits the long doorway form.",
+        "Accept Amira mi daje kahvu at the table, because leaning mi keeps giving ordinary.",
+        "Sketch two doors beside kod mene, because thresholds fix long forms in memory fastest."
       ]
     }
   ],
   "conversation": {
-    "title": "Full pronouns vs short ones at the café",
-    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
-    "imageId": "kahva",
+    "title": "Visits at two doorways",
+    "setting": "Two home doorways and a café table in the Sarajevo old town during one afternoon of visiting between friends. Ana returns a book at the home of Emir, carries a small coffee pot to the home of Amira, hears her name leaned beside verbs at the fountain, and writes doorway phrases in a notebook beside two sketched doors while Mrvica watches the threshold from a warm cushion on the step.",
     "lines": [
       {
-        "speaker": "Amira",
-        "bosnian": "Danas pijemo kahvu kod mene!",
-        "english": "Today we drink coffee at my place. Kod needs the long form mene."
-      },
-      {
         "speaker": "Ana",
-        "bosnian": "Vidi me.",
-        "english": "See me. Short me leans on the doing-word."
+        "bosnian": "Dolazim kod tebe poslije podne s tvojom knjigom u torbi.",
+        "english": "I am coming to your place this afternoon with your book in my bag."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Vidi mene.",
-        "english": "See me, with stress on me. Long form can stand alone."
+        "bosnian": "Ana me vidi kod Sebilja i dolazi kod mene danas.",
+        "english": "Ana sees me by Sebilj and is coming to my place today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Kahva je za mene.",
-        "english": "The coffee is for me. Za is a little word in front, so long mene."
+        "bosnian": "Emir ide kod nje poslije podne s knjigom u ruci.",
+        "english": "Emir is going to her place this afternoon with a book in his hand."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Kahva je za tebe.",
-        "english": "The coffee is for you. Same long-form habit on tebe."
+        "bosnian": "Amira mi daje kahvu u kuhinji kod nje poslije podne.",
+        "english": "Amira gives me coffee in the kitchen at her place this afternoon."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Vidim te.",
-        "english": "I see you. Short te leans on the doing-word."
+        "bosnian": "Čekam tebe kod Sebilja s kahvom u ruci danas opet.",
+        "english": "I am waiting for you by Sebilj with coffee in my hand again today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Boli me glava.",
-        "english": "My head hurts. Book 1 short me leans on boli."
+        "bosnian": "Ana ga vidi kod čaršije s knjigom u torbi danas.",
+        "english": "Ana sees him in the old town with a book in her bag today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja želim kahvu.",
-        "english": "I want coffee. Ja is the name-it form doing the wanting."
+        "bosnian": "Mene čeka Amira kod Sebilja poslije podne danas.",
+        "english": "Amira is waiting for me by Sebilj this afternoon today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sjedim s tobom za stolom i pijem kahvu sa šećerom polako.",
+        "english": "I sit with you at the table and drink coffee with sugar slowly."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pitajte mene o vozu za Travnik poslije ovog čaja.",
+        "english": "Ask me about the train to Travnik after this tea."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idem kod Amire s malom džezvom za kuhinju danas.",
+        "english": "I am going to Amira's place with a small pot for the kitchen today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Dajem tebi kahvu sa šećerom u maloj kuhinji ujutro.",
+        "english": "I give you coffee with sugar in the small kitchen in the morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Emir je vidi kod Amire s knjigom u ruci danas poslije.",
+        "english": "Emir sees her at Amira's place with a book in his hand later today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sjedim s tobom za stolom i pijem čaj sa šećerom polako.",
+        "english": "I sit with you at the table and drink tea with sugar slowly."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-morning-coffee-and-fresh-pastries-served-on-a-wo"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "title": "Match the doorway phrase",
+      "prompt": "Match each Bosnian doorway phrase to the English visit it arranges between homes.",
       "items": [
         {
-          "left": "I do it",
-          "right": "(none today)"
+          "left": "kod mene",
+          "right": "at my place, a visit home"
         },
         {
-          "left": "It hits me",
-          "right": "me"
+          "left": "kod tebe",
+          "right": "at your place, a visit home"
         },
         {
-          "left": "It hits you",
-          "right": "te"
+          "left": "kod njega",
+          "right": "at his place, a visit home"
         },
         {
-          "left": "After a little word",
-          "right": "not kod me"
+          "left": "kod nje",
+          "right": "at her place, a visit home"
+        },
+        {
+          "left": "kod Amire",
+          "right": "at Amira place by name"
+        },
+        {
+          "left": "kod Emira",
+          "right": "at Emir place by name"
+        },
+        {
+          "left": "kod nas",
+          "right": "at our place for tea"
+        },
+        {
+          "left": "s mnom",
+          "right": "with me at the table"
         }
       ]
     },
     {
       "id": "p2",
       "type": "match",
-      "title": "Match the café line",
-      "prompt": "Match the Bosnian line to English.",
+      "title": "Match leaning and long forms",
+      "prompt": "Match each Bosnian person form to the English person it carries in the sentence.",
       "items": [
         {
-          "left": "Danas pijemo kahvu kod mene!",
-          "right": "Today we drink coffee at my place"
+          "left": "me",
+          "right": "me leaning beside a verb"
         },
         {
-          "left": "Vidi me.",
-          "right": "See me"
+          "left": "te",
+          "right": "you leaning beside a verb"
         },
         {
-          "left": "Vidi mene.",
-          "right": "See me, with stress on me"
+          "left": "ga",
+          "right": "him leaning beside a verb"
         },
         {
-          "left": "Kahva je za mene.",
-          "right": "The coffee is for me"
+          "left": "je",
+          "right": "her leaning beside a verb"
         },
         {
-          "left": "Kahva je za tebe.",
-          "right": "The coffee is for you"
+          "left": "mene",
+          "right": "me in long stressed form"
+        },
+        {
+          "left": "tebe",
+          "right": "you in long stressed form"
+        },
+        {
+          "left": "njega",
+          "right": "him in long stressed form"
+        },
+        {
+          "left": "nju",
+          "right": "her in long stressed form"
         }
       ]
     }
   ],
   "practice": [
     {
-      "id": "pr-t1",
-      "prompt": "Coffee at my place. Which form after kod?",
-      "hint": "A little word in front needs the long form. Kod mene.",
+      "id": "pr1",
+      "prompt": "Type at my place for a visit to the speaker home.",
+      "hint": "Kod plus mene long",
+      "answer": "kod mene"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type at your place for a visit to the listener home.",
+      "hint": "Kod plus tebe long",
+      "answer": "kod tebe"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type at his place for a visit to the man home.",
+      "hint": "Kod plus njega long",
+      "answer": "kod njega"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type at her place for a visit to the woman home.",
+      "hint": "Kod plus nje long",
+      "answer": "kod nje"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type me in the long form for a stressed answer.",
+      "hint": "Five letters with e endings",
       "answer": "mene"
     },
     {
-      "id": "pr-t2",
-      "prompt": "See me, everyday lean. Which form?",
-      "hint": "Short me leans on the doing-word. Vidi me.",
-      "answer": "me"
-    },
-    {
-      "id": "pr-t3",
-      "prompt": "The coffee is for me. Which form after za?",
-      "hint": "Za needs the long form. Za mene.",
-      "answer": "mene"
-    },
-    {
-      "id": "pr-t4",
-      "prompt": "Someone says kod me. What went wrong?",
-      "hint": "After kod you need mene.",
-      "answer": "They used the short form after a little word"
-    },
-    {
-      "id": "pr-t5",
-      "prompt": "I want coffee. Which form does the wanting?",
-      "hint": "Ja is the name-it form. Mene and me are the ones that get hit.",
-      "answer": "ja"
-    },
-    {
-      "id": "pr-t6",
-      "prompt": "See you, everyday lean. Which form?",
-      "hint": "Short te leans on the doing-word, same habit as me.",
-      "answer": "te"
-    },
-    {
-      "id": "pr-t7",
-      "prompt": "The coffee is for you. Which form after za?",
-      "hint": "Little word in front needs the long form. Za tebe.",
+      "id": "pr6",
+      "prompt": "Type you in the long form for a stressed answer.",
+      "hint": "Tebe with b inside",
       "answer": "tebe"
     },
     {
-      "id": "pr-t8",
-      "prompt": "Boli me glava. Why me, not mene?",
-      "hint": "The doing-word carries the lean. Long mene is for standing alone or following a little word.",
-      "answer": "Because short me leans on boli"
+      "id": "pr7",
+      "prompt": "Type him in the long form for a stressed answer.",
+      "hint": "Njega with nj start",
+      "answer": "njega"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type her in the long form for a stressed answer.",
+      "hint": "Single syllable nju",
+      "answer": "nju"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type me leaning beside a verb in Ana me vidi.",
+      "hint": "Short form two letters",
+      "answer": "me"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type you leaning beside a verb in Emir te vidi.",
+      "hint": "Short form two letters",
+      "answer": "te"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type him leaning beside a verb in Ana ga vidi.",
+      "hint": "Short form ga",
+      "answer": "ga"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type her leaning beside a verb in Emir je vidi.",
+      "hint": "Short form je",
+      "answer": "je"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type to me leaning in Amira mi daje kahvu.",
+      "hint": "Short dative mi",
+      "answer": "mi"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type to me stressed in Amira daje meni kahvu.",
+      "hint": "Full dative meni",
+      "answer": "meni"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type with me for the speaker sitting at the table.",
+      "hint": "S plus mnom",
+      "answer": "s mnom"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type with you for the listener sitting at the table.",
+      "hint": "S plus tobom",
+      "answer": "s tobom"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type at Amira place with her name after kod.",
+      "hint": "Genitive Amire",
+      "answer": "kod Amire"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type at our place in the common doorway chunk.",
+      "hint": "Kod plus nas",
+      "answer": "kod nas"
     }
   ],
   "funFacts": [
     {
-      "title": "Why it is like this",
-      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester already split I and me for the job in the sentence. You still own that split. Later English mostly stopped making a second, lighter me that could lean on the doing-word. Bosnian kept both a full form and a lean form.",
-      "imageId": "toast"
+      "title": "Kod means at their door",
+      "body": "Sarajevo hosts open doors with coffee already cooking when a guest announces a visit in doorway language. Kod Amire names her home as a destination before any street address enters the conversation between friends. Kod mene does the same job for the speaker own threshold during afternoon planning at a cafe table. The long form mene follows kod because little words demand the full wardrobe in Bosnian speech. Guests arriving kod nje carry books and notebooks into kitchens where cups already wait. Mrvica on the step treats every arrival as ordinary theatre. Doorway words turn pronouns into hospitality that anyone can hear. Hosts answering the door already know which long form the guest will hear in the invitation that follows. A guest who hears kod mene at a doorway already feels expected before the cup arrives.",
+      "bodyBs": "Domaćini u Sarajevu otvaraju vrata s kahvom koja se već kuha kad gost najavi posjetu jezikom praga kuće. Kod Amire imenuje njen dom kao odredište prije nego bilo koja adresa uđe u razgovor među prijateljima. Kod mene radi isti posao za vlastiti prag govornika tokom poslijepodnevnog planiranja za stolom u kafiću s prijateljima. Dugi oblik mene slijedi kod jer male riječi zahtijevaju punu garderobu u bosanskom govoru kod kuće. Gosti koji dolaze kod nje nose knjige i bilježnice u kuhinje gdje šalice već čekaju na stolovima. Domaćini koji otvaraju vrata već znaju koji dugi oblik će gost čuti u pozivnici koja slijedi odmah.",
+      "imageId": "funfact-old-town-panoramio-jpg"
     },
     {
-      "title": "English keeps the word still",
-      "body": "English lies because it only keeps one me after I. You say she sees me and coffee at my place without a second outfit for me. Bosnian keeps a full form and a short form for the same job. The short form leans on the doing-word, like me in Vidi me."
+      "title": "Little words that lean",
+      "body": "Bosnian short forms lean against verbs the way cats lean against warm radiators in winter kitchens across town. Ana me vidi kod Sebilja keeps me tucked between subject and verb without any ceremony at the fountain. Emir te čeka returns the same leaning music for you in a waiting sentence by the stone basin. The wardrobe looks small only beside the stretched long forms standing at doorways and under stress. Speakers switch wardrobes inside one sentence whenever emphasis changes the weather of a conversation. Learners hear the switch fastest at fountains where meetings happen daily. Leaning forms make street Bosnian sound quick and intimate. A kettle singing on the stove usually covers the exact moment when the leaning form slips into a sentence. Short forms sound intimate because they slip past the elbow of a sentence without ceremony.",
+      "bodyBs": "Bosanski kratki oblici naslanjaju se na glagole onako kako se mačke naslanjaju na tople radijatore u zimskim kuhinjama širom grada. Rečenica Ana me vidi kod Sebilja drži me uvučenog između subjekta i glagola bez ikakve ceremonije kod česme. Emir te čeka vraća istu muziku naslanjanja za tebe u rečenici čekanja pored kamene česme na trgu. Garderoba izgleda mala samo pored razvučenih dugih oblika koji stoje na vratima i pod naglaskom u govoru. Kuhalo koje pjeva na peći obično pokriva tačan trenutak kad naslonjeni oblik uđe u rečenicu tokom razgovora. Uši slušatelja uhvate taj sitni oblik pored glagola prije svjesnog razmišljanja o pravilu."
     },
     {
-      "title": "Same café words",
-      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+      "title": "Stress stretches a pronoun",
+      "body": "A friendly argument about who waits at a fountain stretches person words into their long shapes for everyone to hear. Mene Ana čeka danas fronts me at the sentence head and leaves no doubt about the disputed meeting place. Pitaj mene, ne njega sends a question toward the speaker with both long forms pointing like fingers. Short forms would mumble that contrast into the verb group and lose the joke entirely for listeners. Amira mi daje kahvu stays quiet and ordinary beside daje meni kahvu with its pointed receiver. Stress in Bosnian therefore has a wardrobe as well as a volume. Hear the stretch and you know somebody is being singled out. Listeners at the table smile because the stretched pronoun turns a tiny dispute into a harmless shared joke.",
+      "bodyBs": "Prijateljska rasprava o tome ko čeka kod česme razvlači lične riječi u njihove duge oblike da svi čuju u razgovoru. Mene Ana čeka danas ističe mene na početku rečenice i ne ostavlja sumnju o spornom mjestu sastanka kod česme. Pitaj mene, ne njega šalje pitanje prema govorniku s oba duga oblika koja pokazuju kao prsti za stolom. Kratki oblici zamumlali bi taj kontrast u glagolsku grupu i izgubili bi šalu u potpunosti za slušatelje. Slušatelji za stolom se smiješe jer razvučena zamjenica pretvara sitan spor u bezazlenu zajedničku šalu. Govor na pragu nosi tu toplinu svake sedmice među komšijama."
+    },
+    {
+      "title": "Notebooks with sketched doors",
+      "body": "Ana sketches two front doors beside kod mene and kod tebe in her notebook during an evening at home alone. The drawing turns an abstract pronoun choice into thresholds that feet can actually cross during a Bosnian afternoon. Emir ide kod nje brings the sketch back to the cafe table the next day for a smiling check with friends. Mrvica stepping across the real threshold completes the lesson better than any printed paradigm could. Doorsteps teach long forms, fountains teach leaning forms, and arguments teach stressed forms. Three scenes carry the whole wardrobe without a single classroom chart. Pocket notebooks survive rain better than loose rules do. A sketch of two doors beside the fountain drawing makes the whole afternoon visible on one notebook page. A drawn threshold stays in the pocket notebook longer than any abstract pronoun chart.",
+      "bodyBs": "Ana skicira dvoja ulazna vrata pored kod mene i kod tebe u bilježnicu tokom večeri sama kod kuće u tihoj sobi. Crtež pretvara apstraktan izbor zamjenice u pragove koje noge zapravo mogu prijeći tokom bosanskog poslijepodneva s prijateljima. Emir ide kod nje donosi skicu natrag za stol u kafiću sljedeći dan radi nasmijane provjere s prijateljima za stolom. Mrvica koja prelazi pravi prag dovršava lekciju bolje od bilo koje štampane tabele u knjizi gramatike. Skica dvoja vrata pored crteža česme čini cijelo poslijepodne vidljivim na jednoj stranici bilježnice. Crtež praga ostaje u džepnoj bilježnici duže od apstraktne tabele zamjenica u knjizi."
+    }
+  ],
+  "quiz": {
+    "title": "Chapter 7 quiz. Full pronouns vs short ones",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does kod mene mean when Ana plans a visit after the café?",
+        "options": [
+          "With me inside the coffee cup",
+          "At my place for a home visit",
+          "To me as a drink after verbs",
+          "Me called across the street loudly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod mene names the speaker home as the destination of a visit in doorway language between friends. The long form mene follows kod because little words demand the full wardrobe in speech.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which form correctly follows kod in dolazim kod ___ poslije podne?",
+        "options": [
+          "Me leaning beside the verb",
+          "Mene long after the little word",
+          "Mi leaning beside the verb there",
+          "Moj describing the house word"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mene stands long directly behind kod in a visit sentence about arriving at the speaker place. The short me belongs beside a verb group inside the sentence instead of after a little word.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Why would kod me sound broken at a Sarajevo doorway?",
+        "options": [
+          "Because kod requires a name only there",
+          "Because kod pulls the long form behind it",
+          "Because short forms are forbidden in homes",
+          "Because me only follows verbs in poetry"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod pulls mene tebe njega or nje in long shapes directly behind it in ordinary doorway speech. A short form after kod breaks the chunk that every host and guest expects to hear.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does kod nje mean in Emir ide kod nje s knjigom?",
+        "options": [
+          "At her place with a book carried",
+          "With her inside the kitchen pot",
+          "Her called by name across stones",
+          "To her as coffee after a verb"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kod nje names her home as the destination while Emir carries a book toward that doorway in the afternoon. The genitive long form nje follows kod in the same doorway pattern as mene.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence keeps me leaning beside the verb in the middle?",
+        "options": [
+          "Ana čeka mene kod Sebilja danas opet",
+          "Ana me vidi kod Sebilja danas opet",
+          "Kod mene Ana vidi Sebilj danas opet",
+          "Mene vidi Ana kod Sebilja danas opet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana me vidi tucks me between subject and verb in the leaning position for an ordinary seeing sentence. The long mene belongs after little words or under stress rather than in that middle lean.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What does ga mean in Ana ga vidi kod čaršije danas?",
+        "options": [
+          "Her leaning beside the seeing verb",
+          "Him leaning beside the seeing verb",
+          "Me leaning beside the seeing verb",
+          "You leaning beside the seeing verb there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ga carries him in the short wardrobe beside vidi in a street seeing sentence during the afternoon. The long njega would stretch that person word after a little word or under contrast instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Which short form carries her in Emir je vidi kod Amire?",
+        "options": [
+          "Je leaning beside the seeing verb there",
+          "Joj leaning beside the giving verb there",
+          "Nju standing long after kod in visits",
+          "Nje standing long after kod in visits"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je carries her in the short wardrobe directly beside vidi in the middle of that seeing sentence. Nju and nje belong to long doorway and stressed positions rather than that leaning middle.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Why does Ana me vidi sound ordinary at the fountain in the afternoon?",
+        "options": [
+          "Because me leans naturally beside vidi there",
+          "Because Ana speaks louder than other people",
+          "Because fountains forbid long pronoun forms there",
+          "Because seeing verbs always front stress words there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Me leans beside vidi without stress because the meeting needs no contrast between people at the fountain. Ordinary street sentences keep person words tucked into the verb group in that position.",
+        "skill": "listening"
+      },
+      {
+        "id": "q9",
+        "question": "What job does mene do in Mene Ana čeka kod Sebilja danas?",
+        "options": [
+          "Leans quietly beside the waiting verb",
+          "Carries stress at the sentence front there",
+          "Follows kod toward a home visit there",
+          "Names coffee wanted after a verb there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mene fronts the sentence to carry stress about who exactly is being waited for by the fountain today. The long wardrobe stretches that person word so listeners cannot miss the contrast.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which reply correctly contrasts the speaker against another man?",
+        "options": [
+          "Pitaj me, ne ga, o vozu danas poslije",
+          "Pitaj mene, ne njega, o vozu danas poslije",
+          "Pitaj mi, ne mu, o vozu danas poslije čaja",
+          "Pitaj kod mene, ne kod njega, o vozu danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pitaj mene, ne njega contrasts two people with long forms doing all the pointing work in the reply. Short forms would mumble that public contrast into the verb group at the table.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q11",
+        "question": "How do Amira mi daje kahvu and Amira daje meni kahvu differ?",
+        "options": [
+          "First leans mi while second stresses meni",
+          "First stresses mi while second leans meni",
+          "Both sentences mean giving coffee to Ana there",
+          "Both sentences refuse coffee to the speaker there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi leans beside daje for ordinary giving while meni stretches after the verb for a pointed receiver. The dative pair follows the same stress habit as the accusative wardrobes in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What does s mnom mean in Ana sjedi s mnom za stolom?",
+        "options": [
+          "With me as a long form after s there",
+          "With me leaning beside the sitting verb",
+          "At my place after the little word kod",
+          "To me as coffee given across a table"
+        ],
+        "correctIndex": 0,
+        "explanation": "S mnom uses the long instrumental shape mnom directly after s in a sitting phrase from the with chapter. Little words such as s and kod both pull full person forms behind them in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Which dialogue line best arranges a visit to the listener home?",
+        "options": [
+          "Dolazim kod tebe poslije podne s knjigom",
+          "Dolazim kod ti poslije podne s knjigom",
+          "Dolazim tebe kod poslije podne s knjigom",
+          "Dolazim kod te poslije podne s knjigom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kod tebe places the long form directly behind kod in an invitation toward the listener home after the café. The short te would lean beside a verb instead of standing after that little word.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Why do kod Amire and kod mene belong in the same notebook column?",
+        "options": [
+          "Because both place names after kod there",
+          "Because both use short leaning forms there",
+          "Because both name drinks after verbs there",
+          "Because both forbid homesickness in phrases there"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kod Amire and kod mene share one doorway pattern with a person form standing long behind kod. Names and pronouns therefore belong together whenever learners sketch visiting plans.",
+        "skill": "culture"
+      },
+      {
+        "id": "q15",
+        "question": "Ana ga vidi and Emir je vidi complete which leaning pair?",
+        "options": [
+          "Me and you beside seeing verbs there",
+          "Him and her beside seeing verbs there",
+          "Us and them beside giving verbs there",
+          "Mine and yours beside describing nouns there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ga carries him and je carries her as the leaning pair beside the same seeing verb across town. Long forms njega and nju would stretch those person words under stress instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which hearing check catches the leaning wardrobe most reliably?",
+        "options": [
+          "Tiny me tucked between Ana and vidi there",
+          "Long mene standing directly after kod there",
+          "Stressed mene fronting a waiting sentence there",
+          "Full meni stretching after daje in giving there"
+        ],
+        "correctIndex": 0,
+        "explanation": "A tiny me tucked between Ana and vidi signals the leaning wardrobe inside an ordinary verb group. Long forms standing after kod or fronting a sentence belong to doorstep and stress jobs instead.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "Nas and vas mostly keep one shape in both wardrobes. Why learn them calmly?",
+        "options": [
+          "Because plural person words refuse leaning totally",
+          "Because one spelling serves both jobs there",
+          "Because homes forbid plural visitors in speech",
+          "Because fountains require stress on every plural there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nas and vas keep one spelling across leaning and long jobs in most ordinary sentences for learners. Noticing that calm pair prevents fear whenever plural guests arrive kod nas for tea.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does kod nas mean when Emir and Ana arrive for evening tea?",
+        "options": [
+          "With us inside the coffee pot there",
+          "At our place for tea in the evening",
+          "Us called across the street loudly there",
+          "To us as sugar stirred into drinks there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod nas names our home as the destination for evening tea after the afternoon visiting rounds end. The plural doorway chunk follows kod exactly like kod mene in singular visit speech.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Hospitality at the doorway teaches which wardrobe choice fastest?",
+        "options": [
+          "Short forms after kod at every threshold there",
+          "Long forms after kod at real home thresholds",
+          "Describing words instead of person words there",
+          "Calling forms instead of visiting phrases there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Real thresholds teach kod mene and kod tebe faster than charts because feet cross those doors in daily life. Hospitality scenes therefore anchor long forms behind kod in memory.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Which sentence keeps pije apart from piće noun correctly in this scene?",
+        "options": [
+          "Ana piće kahvu kod nje poslije podne danas",
+          "Ana pije kahvu and piće is a noun here",
+          "Piće Ana kahvu kod mene poslije podne danas",
+          "Ana pije piće kahvu kod tebe danas poslije"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije carries drinking action as a verb while piće names a drink as a noun in the explanation sentence. Ana pije kahvu kod nje keeps both jobs apart inside ordinary visiting speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Amira kuha kahvu at home guides which doorway arrival in the story?",
+        "options": [
+          "Ana arriving kod nje with a small pot",
+          "Emir arriving kod mene with a long book",
+          "Guests arriving kod nas without any tea",
+          "Mrvica arriving kod tebe without a cushion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira kuha kahvu inside her kitchen while Ana arrives kod nje carrying a small pot for that home. The standard verb kuha keeps the hospitality picture clear in every Bosnian teaching sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "Which greeting best fits Emir arriving at the fountain to meet Ana?",
+        "options": [
+          "Ana me vidi kod Sebilja from a distance there",
+          "Zdravo, Ana, čekam tebe kod Sebilja danas ovdje",
+          "Mene čekaš kod Sebilja from a distance there",
+          "Kod mene čekaš Sebilj from a distance there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir greets Ana by name and says čekam tebe with the long form for the waited person under friendly contrast. The leaning te would suit a quieter mid sentence report rather than that greeting.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Why does the chapter keep dative teaching to mi against meni only?",
+        "options": [
+          "Because dative forms are forbidden in Bosnian homes",
+          "Because one leaning pair beats a full chart there",
+          "Because giving verbs refuse receivers in sentences",
+          "Because tables dislike pointed receivers in speech"
+        ],
+        "correctIndex": 1,
+        "explanation": "One sure leaning pair such as mi against meni teaches the stress habit without a memorised paradigm chart. Learners meet that pair at kitchen tables before fuller dative forms become necessary.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What habit closes the two doorway afternoon in the notebook?",
+        "options": [
+          "Guessing wardrobes from English word order there",
+          "Sorting doorway leaning and stressed forms together",
+          "Splitting every chunk into single letters there",
+          "Calling every pronoun as if naming a person there"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sorting kod mene beside Ana me vidi and Mene Ana čeka closes the day with three clear wardrobe jobs. Learners carry that sorting habit into verb endings in the next chapter.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "next": {
+    "body": "Person words now switch wardrobes between doorsteps, verb groups, and stressed fronts without confusion at either home. Chapter 8 gives the doing words themselves full person endings, because želim želiš and želi show who acts at the end of the verb. Bring the notebook with pronoun pairs, and keep Ana me vidi open beside the new verb chart.",
+    "chapter": 8
+  },
+  "speakTargets": [
+    0,
+    1,
+    4
+  ],
+  "imageSlots": {
+    "hero": "hero-sarajevo-inat-kua-49104054186-jpg",
+    "afterPattern": "detail-historic-old-wooden-door-jpg",
+    "afterNerd": "funfact-old-town-panoramio-jpg"
+  },
+  "images": [
+    {
+      "id": "hero-sarajevo-inat-kua-49104054186-jpg",
+      "alt": "Inat kuća in Sarajevo shows kod Amire and kod mene naming real doorsteps on a visiting afternoon in the old town.",
+      "localPath": "/images/grammar/ch-07-hero-sarajevo-inat-kua-49104054186-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sarajevo_-_Inat_ku%C4%87a_%2849104054186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Inat_ku%C4%87a_%2849104054186%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Inat kuca, Sarajevo",
+      "grammarCaption": "Inat kuća in Sarajevo shows kod Amire and kod mene naming real doorsteps on a visiting afternoon in the old town."
+    },
+    {
+      "id": "conversation-morning-coffee-and-fresh-pastries-served-on-a-wo",
+      "alt": "A morning coffee table shows kod tebe and kod nje arranging visits between homes over cups with friends.",
+      "localPath": "/images/grammar/ch-07-conversation-morning-coffee-and-fresh-pastries-served-on-a-wo.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Morning_coffee_and_fresh_pastries_served_on_a_wooden_table_at_a_cozy_cafe_in_the_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMorning_coffee_and_fresh_pastries_served_on_a_wooden_table_at_a_cozy_cafe_in_the_city.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "credit": "Morning coffee and pastries, cafe",
+      "grammarCaption": "A morning coffee table shows kod tebe and kod nje arranging visits between homes over cups with friends."
+    },
+    {
+      "id": "detail-historic-old-wooden-door-jpg",
+      "alt": "An old wooden doorway shows the long form mene standing directly after kod in the phrase kod mene.",
+      "localPath": "/images/grammar/ch-07-detail-historic-old-wooden-door-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Historic_old_wooden_door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHistoric_old_wooden_door.jpg",
+      "author": "Fodomic8",
+      "license": "CC0",
+      "credit": "Historic old wooden door",
+      "grammarCaption": "An old wooden doorway shows the long form mene standing directly after kod in the phrase kod mene."
+    },
+    {
+      "id": "funfact-old-town-panoramio-jpg",
+      "alt": "An old town street in Mostar shows neighbours calling across the stones and arranging visits at home doorways.",
+      "localPath": "/images/grammar/ch-07-funfact-old-town-panoramio-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Old_Town_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Town_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "credit": "Old Town, Mostar",
+      "grammarCaption": "An old town street in Mostar shows neighbours calling across the stones and arranging visits at home doorways."
     }
   ]
 }

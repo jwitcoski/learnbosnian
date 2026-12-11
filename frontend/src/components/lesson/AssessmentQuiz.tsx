@@ -7,9 +7,20 @@ import { PrimaryButton } from "./styles";
 
 type Props = {
   assessment: Assessment;
+  book?: number;
 };
 
-export default function AssessmentQuiz({ assessment }: Props) {
+export default function AssessmentQuiz({ assessment, book: bookProp }: Props) {
+  const book = bookProp ?? assessment.book ?? 1;
+  const lessonHref = (day: number) =>
+    book > 1 ? `/learn/book/${book}/lesson/${day}` : `/learn/lesson/${day}`;
+  const bookHref = book > 1 ? `/learn/book/${book}` : "/learn/book/1";
+  const sectionTestHref = (section: number) =>
+    book > 1
+      ? `/learn/book/${book}/test/section/${section}`
+      : `/test/section/${section}`;
+  const finalTestHref =
+    book > 1 ? `/learn/book/${book}/test/final` : "/test/final";
   const questions = assessment.questions || [];
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [result, setResult] = useState<{
@@ -196,7 +207,9 @@ export default function AssessmentQuiz({ assessment }: Props) {
             {result.passed
               ? `. ${
                   assessment.kind === "final"
-                    ? "Book 1 final passed."
+                    ? book > 1
+                      ? `Book ${book} final passed.`
+                      : "Book 1 final passed."
                     : "Section test passed."
                 }`
               : `. Need ${assessment.passPercent}% to pass.`}
@@ -215,7 +228,7 @@ export default function AssessmentQuiz({ assessment }: Props) {
                 {result.missedDays.map((day) => (
                   <Link
                     key={day}
-                    to={`/learn/lesson/${day}`}
+                    to={lessonHref(day)}
                     style={{
                       display: "inline-block",
                       padding: "0.45rem 0.85rem",
@@ -234,11 +247,11 @@ export default function AssessmentQuiz({ assessment }: Props) {
           )}
           {result.passed && (
             <p>
-              <Link to="/learn/book/1">Back to curriculum</Link>
+              <Link to={bookHref}>Back to curriculum</Link>
               {assessment.kind === "section" && assessment.section && assessment.section < 4 ? (
                 <>
                   {" · "}
-                  <Link to={`/test/section/${assessment.section + 1}`}>
+                  <Link to={sectionTestHref(assessment.section + 1)}>
                     Next section test
                   </Link>
                 </>
@@ -246,7 +259,9 @@ export default function AssessmentQuiz({ assessment }: Props) {
               {assessment.kind === "section" && assessment.section === 4 ? (
                 <>
                   {" · "}
-                  <Link to="/test/final">Book 1 final test</Link>
+                  <Link to={finalTestHref}>
+                    {book > 1 ? `Book ${book} final test` : "Book 1 final test"}
+                  </Link>
                 </>
               ) : null}
             </p>

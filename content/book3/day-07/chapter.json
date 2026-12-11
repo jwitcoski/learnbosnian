@@ -1,0 +1,1086 @@
+{
+  "day": 7,
+  "book": 3,
+  "title": "Ponavljanje",
+  "titleEn": "Review",
+  "theme": "Register drills with the whole café",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 3 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 120,
+  "storyBeat": "Amira runs a register drill night with formal and informal guests",
+  "learningGoals": {
+    "vocabulary": [
+      "Choose ti or Vi correctly for friends guests and clerks during one lively café drill night",
+      "Recall molim Vas izvinite and oprostite softeners during fast register practice with Amira tonight",
+      "Use halo ovdje govori Ana and doviđenja closings during telephone drills at the café table"
+    ],
+    "grammar": [
+      "Switch between ti si znaš želiš and Vi ste znate želite without hesitation during drills",
+      "Open formally with Dobar dan gospodine gospođo and softeners during counter and café practice",
+      "Close calls with Hvala Vam na pomoći and ugodan dan Vama after spoken summaries today"
+    ],
+    "culture": [
+      "See register choice as everyday respect during Bosnian phone counter and café conversations everywhere",
+      "Understand why softeners protect dignity during offices queues and telephone calls in Bosnia today",
+      "Appreciate drill nights as friendly neighbourhood theatre during Bosnian café evenings together"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "ti",
+      "english": "you (informal, singular)",
+      "pronunciation": "tee",
+      "partOfSpeech": "pronoun",
+      "example": "Ti si moj prijatelj i ti sjediš pored mene danas."
+    },
+    {
+      "bosnian": "Vi",
+      "english": "you (formal, plural form)",
+      "pronunciation": "vee",
+      "partOfSpeech": "pronoun",
+      "example": "Vi ste dobrodošli u naš kafić i Vi sjedite ovdje."
+    },
+    {
+      "bosnian": "molim Vas",
+      "english": "please (formal)",
+      "pronunciation": "MOH-leem vahs",
+      "partOfSpeech": "phrase",
+      "example": "Molim Vas da mi pošaljete potvrdu o adresi danas."
+    },
+    {
+      "bosnian": "izvinite",
+      "english": "excuse me (formal)",
+      "pronunciation": "eez-VEE-nee-teh",
+      "partOfSpeech": "verb phrase",
+      "example": "Izvinite, molim Vas, gdje je šalter broj tri ovdje?"
+    },
+    {
+      "bosnian": "oprostite",
+      "english": "excuse / forgive (formal)",
+      "pronunciation": "oh-PROH-stee-teh",
+      "partOfSpeech": "verb phrase",
+      "example": "Oprostite mi, molim vas, razbila sam šoljicu danas ujutro."
+    },
+    {
+      "bosnian": "ponovite",
+      "english": "repeat (formal imperative)",
+      "pronunciation": "poh-NOH-vee-teh",
+      "partOfSpeech": "verb",
+      "example": "Molim Vas, ponovite posljednju rečenicu polako za mene."
+    },
+    {
+      "bosnian": "polako",
+      "english": "slowly",
+      "pronunciation": "POH-lah-koh",
+      "partOfSpeech": "adverb",
+      "example": "Govorite polako, molim Vas, nisam razumjela sve danas."
+    },
+    {
+      "bosnian": "hvala Vam",
+      "english": "thank you (formal)",
+      "pronunciation": "HVAH-lah vahm",
+      "partOfSpeech": "phrase",
+      "example": "Hvala Vam na pomoći tokom ovog telefonskog poziva danas."
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "pronunciation": "doh-vee-JEN-yah",
+      "partOfSpeech": "interjection",
+      "example": "Doviđenja i ugodan dan Vama od mene danas ovdje."
+    },
+    {
+      "bosnian": "ugodan dan",
+      "english": "pleasant day",
+      "pronunciation": "OO-goh-dahn dahn",
+      "partOfSpeech": "phrase",
+      "example": "Želim Vam ugodan dan i ugodno jutro sutra ovdje."
+    },
+    {
+      "bosnian": "gospodine",
+      "english": "sir (vocative)",
+      "pronunciation": "gos-POH-dee-neh",
+      "partOfSpeech": "noun",
+      "example": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro."
+    },
+    {
+      "bosnian": "gospođo",
+      "english": "madam (vocative)",
+      "pronunciation": "gos-POH-jo",
+      "partOfSpeech": "noun",
+      "example": "Naravno, gospođo. Zapisujte mirno i pitajte slobodno ovdje."
+    },
+    {
+      "bosnian": "poštovani",
+      "english": "respected (formal adj.)",
+      "pronunciation": "posh-TOH-vah-nee",
+      "partOfSpeech": "adjective",
+      "example": "Poštovani gospodine, šaljem Vam molbu danas s poštovanjem."
+    },
+    {
+      "bosnian": "s poštovanjem",
+      "english": "with respect (closing)",
+      "pronunciation": "s posh-TOH-vah-nyem",
+      "partOfSpeech": "phrase",
+      "example": "S poštovanjem, Ana. Ja zatvaram kovertu danas polako."
+    },
+    {
+      "bosnian": "halo",
+      "english": "hello (on the phone)",
+      "pronunciation": "HAH-loh",
+      "partOfSpeech": "interjection",
+      "example": "Halo, dobar dan, ovdje govori Ana iz Sarajeva."
+    },
+    {
+      "bosnian": "ovdje govori Ana",
+      "english": "Ana speaking (phone)",
+      "pronunciation": "OV-dyeh GOH-vo-ree AH-nah",
+      "partOfSpeech": "phrase",
+      "example": "Ovdje govori Ana iz malog kafića danas ovdje."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Choose ti or Vi before the first word lands",
+      "explanation": "Register choice begins before vocabulary because ti and Vi tell listeners how respectful the speaker intends to sound today. Ana chooses ti beside Amira and Emir because friendship carries informal verbs during café evenings together today. She switches to Vi ste znate and želite toward guests clerks and elders during formal exchanges everywhere today. Complete verb sets therefore protect learners from mixing ti endings with Vi pronouns during real conversations.\n\nPractise pronoun and verb pairs aloud because ears remember matched forms faster than written grammar rules alone today. Ti si znaš and želiš travel together toward friends during relaxed café storytelling and homework help today. Vi ste znate and želite travel together toward strangers officials and honoured guests during polite introductions today. Amira calls pairs across the table because rapid switching builds automatic register instincts in learners today.\n\nNotice possessives while switching because tvoj and Vaš change social distance inside one short sentence today. Ana says Ti znaš moj stol to Emir but Vaš kafić je topao to a formal guest today. Capital Vi Vas and Vama mark respect in letters and messages because written politeness must stay visible. Learners who master the switch therefore sound kind in both friendship and offices during busy days.",
+      "explanationBs": "Izbor registra počinje prije vokabulara jer ti i Vi slušaocima govore koliko pristojno govornik želi zvučati danas. Ana bira ti pored Amire i Emira jer prijateljstvo nosi neformalne glagole tokom večeri u kafiću zajedno danas. Ona prelazi na Vi ste znate i želite prema gostima službenicima i starijima tokom službenih razmjena svugdje danas. Potpuni skupovi glagola stoga čuvaju učenike od miješanja ti završetaka s Vi zamjenicama tokom stvarnih razgovora danas.\n\nVježbajte parove zamjenice i glagola naglas jer uši brže pamte uparene oblike od samih pisanih gramatičkih pravila danas. Ti si znaš i želiš putuju zajedno prema prijateljima tokom opuštenog pripovijedanja u kafiću i pomoći oko domaćeg zadatka danas. Vi ste znate i želite putuju zajedno prema strancima službenicima i poštovanim gostima tokom pristojnih predstavljanja danas. Amira zove parove preko stola jer brzo prebacivanje gradi automatske instinkte registra u učenicima danas za stolom.\n\nPrimijetite prisvojne oblike tokom prebacivanja jer tvoj i Vaš mijenjaju društvenu udaljenost unutar jedne kratke rečenice danas. Ana kaže Ti znaš moj stol Emiru ali Vaš kafić je topao formalnom gostu danas za stolom kafića. Veliko Vi Vas i Vama označavaju poštovanje u pismima i porukama jer pisana pristojnost mora ostati vidljiva danas. Učenici koji savladaju prebacivanje stoga zvuče ljubazno i u prijateljstvu i u uredima tokom užurbanih dana danas.",
+      "examples": [
+        {
+          "bosnian": "Ti si moj prijatelj i ti znaš ovaj kafić dobro.",
+          "english": "You are my friend and you know this café well."
+        },
+        {
+          "bosnian": "Vi ste dobrodošli u naš kafić i Vi sjedite ovdje.",
+          "english": "You are welcome in our café and you sit here."
+        },
+        {
+          "bosnian": "Ti želiš kahvu i ti sjediš pored mene danas.",
+          "english": "You want coffee and you sit beside me today."
+        },
+        {
+          "bosnian": "Vi želite čaj ili Vi želite kahvu danas?",
+          "english": "Do you want tea or do you want coffee today?"
+        },
+        {
+          "bosnian": "Vaš kafić je topao i lijep danas ovdje.",
+          "english": "Your café is warm and beautiful today here."
+        }
+      ]
+    },
+    {
+      "title": "Soften every formal opening with the right words",
+      "explanation": "Formal openings soften requests because softeners give strangers time to listen kindly during busy exchanges today. Ana opens counters and telephones with Dobar dan molim Vas and her own clear name during first sentences today. Izvinite interrupts gently when noise or speed hides meaning inside official answers at counters today. Oprostite mi asks for attention or forgiveness because polite interruptions protect dignity during crowded mornings.\n\nRespectful address words gospodine and gospođo lift openings toward elders officials and honoured guests today. Poštovani gospodine opens letters and calls because written respect must appear before any request begins today. Formal imperatives ponovite donesite and recite carry requests clearly because Vi commands sound courteous in offices. Ana combines Molim Vas with ponovite posljednju rečenicu polako during difficult listening moments today.\n\nSlow speed polako protects every softener because rushed polite words can still sound like orders during calls. Ana asks Govorite polako nisam razumjela sve because honest limits invite patient repetition from clerks today. Amira praises those softeners warmly because calm openings prevent expensive misunderstandings during paperwork mornings. Learners who soften first therefore hear answers more kindly during offices and telephone calls everywhere.",
+      "explanationBs": "Službena otvaranja ublažavaju zahtjeve jer omekšanja strancima daju vremena ljubazno slušati tokom užurbanih razmjena danas. Ana otvara šaltere i telefone s Dobar dan molim Vas i svojim jasnim imenom tokom prvih rečenica danas. Izvinite nježno prekida kad buka ili brzina sakriju značenje unutar službenih odgovora na šalterima danas. Oprostite mi pita za pažnju ili oproštaj jer pristojni prekidi čuvaju dostojanstvo tokom gužvnih jutara danas u dvorani.\n\nPoštovane riječi gospodine i gospođo podižu otvaranja prema starijima službenicima i poštovanim gostima danas. Poštovani gospodine otvara pisma i pozive jer pisano poštovanje mora se pojaviti prije ikakvog zahtjeva danas. Službeni imperativi ponovite donesite i recite jasno nose zahtjeve jer Vi naredbe zvuče pristojno u uredima danas. Ana Molim Vas kombinira s ponovite posljednju rečenicu polako tokom teških trenutaka slušanja danas za stolom.\n\nSpora brzina polako čuva svako omekšanje jer užurbane pristojne riječi ipak mogu zvučati kao naredbe tokom poziva danas. Ana pita Govorite polako nisam razumjela sve jer iskrena ograničenja pozivaju strpljivo ponavljanje od službenika danas. Amira toplo hvali ta omekšanja jer mirna otvaranja sprječavaju skupe nesporazume tokom jutara papira danas. Učenici koji prvo omekšavaju stoga ljubaznije čuju odgovore tokom ureda i telefonskih poziva svugdje danas.",
+      "examples": [
+        {
+          "bosnian": "Izvinite, molim Vas. Govorite polako, nisam razumjela sve.",
+          "english": "Excuse me, please. Speak slowly, I did not understand everything."
+        },
+        {
+          "bosnian": "Molim Vas, ponovite posljednju rečenicu polako za mene.",
+          "english": "Please repeat the last sentence slowly for me."
+        },
+        {
+          "bosnian": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+          "english": "Respected sir, I write you this letter today in the morning."
+        },
+        {
+          "bosnan": "Naravno, gospođo. Zapisujte mirno i pitajte slobodno ovdje.",
+          "english": "Of course, madam. Write calmly and ask freely here."
+        },
+        {
+          "bosnian": "Oprostite mi, molim Vas, nisam čula Vaš odgovor dobro.",
+          "english": "Excuse me, please, I did not hear your answer well."
+        }
+      ]
+    },
+    {
+      "title": "Close phones and visits with thanks that lingers",
+      "explanation": "Closings linger in memory because final words colour everything that happened during a polite conversation today. Ana therefore summarises datum cijena and ime before hanging up during telephone booking practice today. She thanks formal listeners with Hvala Vam na pomoći because gratitude must match the Vi register used earlier. Doviđenja i ugodan dan Vama then closes the call warmly without rushing the distant listener.\n\nTelephone openings need the same care because Halo and Ovdje govori Ana identify the speaker without faces today. Ana answers Dobar dan promptly and states sobu for dvije noći in juni during booking rehearsals today. Letters close differently with S poštovanjem because paper respect stays visible after the envelope seals shut today. Each channel therefore owns one tidy closing shape that learners can practise until it sounds automatic.\n\nAmira drills closings theatrically tonight because playful repetition builds calm confidence during real calls tomorrow. Emir plays receptionist generously while Ana repeats peti juni do sedmog juna with je li tako questions. Mrvica naps through drills because fictional cats refuse telephone duties during cosy evening rehearsals everywhere. Learners who close kindly therefore leave desks warmer than hurried callers during busy Bosnian mornings.",
+      "explanationBs": "Zatvaranja ostaju u pamćenju jer konačne riječi oboje sve što se dogodilo tokom pristojnog razgovora danas. Ana stoga sažima datum cijenu i ime prije spuštanja slušalice tokom vježbe telefonske rezervacije danas za stolom. Ona službenim slušaocima zahvaljuje s Hvala Vam na pomoći jer zahvalnost mora odgovarati Vi registru korištenom ranije danas. Doviđenja i ugodan dan Vama zatim toplo zatvara poziv bez žurenja dalekog slušaoca danas za linijom.\n\nTelefonska otvaranja trebaju istu pažnju jer Halo i Ovdje govori Ana identificiraju govornika bez lica danas za linijom. Ana odmah odgovara Dobar dan i iznosi sobu za dvije noći u junu tokom proba rezervacije danas za stolom. Pisma se zatvaraju drugačije sa S poštovanjem jer papirno poštovanje ostaje vidljivo poslije zatvaranja koverte danas. Svaki kanal stoga ima jedan uredan oblik zatvaranja koji učenici mogu vježbati dok ne zvuči automatski danas.\n\nAmira večeras drži zatvaranja pozorišno jer razigrano ponavljanje gradi mirno samopouzdanje tokom stvarnih poziva sutra danas. Emir velikodušno glumi recepcionara dok Ana ponavlja peti juni do sedmog juna s pitanjima je li tako danas. Mrvica drijema kroz vježbe jer izmišljene mačke odbijaju telefonske dužnosti tokom ugodnih večernjih proba svugdje danas. Učenici koji ljubazno zatvaraju stoga stolove ostavljaju toplijim od užurbanih pozivalaca tokom užurbanih bosanskih jutara danas.",
+      "examples": [
+        {
+          "bosnian": "Halo, dobar dan, ovdje govori Ana iz Sarajeva.",
+          "english": "Hello, good day, Ana speaking from Sarajevo today."
+        },
+        {
+          "bosnian": "Želim rezervisati sobu za dvije noći u junu.",
+          "english": "I want to book a room for two nights in June."
+        },
+        {
+          "bosnian": "Hvala Vam na pomoći tokom ovog telefonskog poziva danas.",
+          "english": "Thank you for your help during this telephone call today."
+        },
+        {
+          "bosnian": "Doviđenja i ugodan dan Vama od mene danas ovdje.",
+          "english": "Goodbye and a pleasant day to you from me here today."
+        },
+        {
+          "bosnian": "S poštovanjem, Ana. Ja zatvaram kovertu danas polako.",
+          "english": "With respect, Ana. I close the envelope slowly today."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Register is everyday respect in Bosnia",
+    "body": "Register choice in Bosnia and Herzegovina shapes greetings letters counters and telephone calls during ordinary weekdays today. A learner therefore hears ti warmth among friends and Vi respect toward strangers during the same café afternoon. Ana switches registers smoothly because neighbours elders and clerks each deserve their proper Bosnian sentence shape. Those switches protect dignity because respectful words tell listeners that their presence matters during conversation today. Neighbours elders clerks and guests each therefore deserve a Bosnian sentence shape matched to their place today. A learner who switches carefully therefore sounds trustworthy during greetings letters counters and telephone calls today.\n\nSofteners such as molim Vas izvinite and oprostite mi travel everywhere during Bosnian public life today. They open questions requests and apologies without forcing clerks or neighbours into defensive answers during mornings. A slow polako request therefore builds bridges across noisy halls counters and distant telephone lines everywhere. Amira drills those bridges playfully because practised softeners become automatic during real office visits. Visitors who soften requests therefore receive patient answers during queues because calm voices invite calm help today. Clerks neighbours and receptionists alike therefore remember gentle callers with warm gratitude during busy mornings.\n\nTelephone closings carry the same respect because final words linger after voices disappear down the line today. Hvala Vam na pomoći and ugodan dan Vama leave reception desks warmer than hurried goodbyes do. Learners who master register drills gain confidence in offices hotels clinics and family calls across the country. Amira drill night therefore turns café laughter into lasting Bosnian courtesy for every learner present today. Such evenings therefore teach courtesy teamwork and clear Bosnian sentences one tidy drill at a time. Amira leaves the café smiling because laughter and respect can share one wooden table during Bosnian evenings.",
+    "bodyBs": "Izbor registra u Bosni i Hercegovini oblikuje pozdrave pisma šaltere i telefonske pozive tokom običnih radnih dana danas ovdje. Učenik stoga čuje ti toplinu među prijateljima i Vi poštovanje prema strancima tokom istog poslijepodneva u kafiću danas ovdje. Ana glatko prebacuje registre jer komšije stariji i službenici svaki zaslužuju pravilan bosanski oblik rečenice danas ovdje. Ta prebacivanja čuvaju dostojanstvo jer pristojne riječi slušaocima govore da je njihova prisutnost važna tokom razgovora danas ovdje.\n\nOmekšanja kao molim Vas izvinite i oprostite mi putuju svugdje tokom bosanskog javnog života danas ovdje. Ona otvaraju pitanja zahtjeve i isprike bez tjeranja službenika ili komšija u odbrambene odgovore tokom jutara danas ovdje. Spor zahtjev polako stoga gradi mostove kroz bučne dvorane šaltere i daleke telefonske linije svugdje danas ovdje. Amira te mostove vježba razigrano jer uvježbana omekšanja postaju automatska tokom stvarnih posjeta uredu danas ovdje.\n\nTelefonska zatvaranja nose isto poštovanje jer konačne riječi ostaju poslije nestanka glasova niz liniju danas ovdje za stolom. Hvala Vam na pomoći i ugodan dan Vama recepcije ostavljaju toplijim od užurbanih rastanaka danas ovdje. Učenici koji savladaju vježbe registra stiču samopouzdanje u uredima hotelima klinikama i porodičnim pozivima širom zemlje danas ovdje. Aminina večer vježbe stoga smijeh u kafiću pretvara u trajnu bosansku pristojnost za svakog prisutnog učenika danas ovdje. Takve večeri stoga uče pristojnost timski rad i jasne bosanske rečenice jednu urednu vježbu odjednom danas ovdje.",
+    "imageId": "hero-coffee-and-friends-outside-5-brothers-key-west-f"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Amira opens drill night at the café",
+      "body": "Amira clears the corner table and writes ti and Vi in large letters across a fresh notebook page today. She invites Ana Emir and a visiting guest to practise register switching during one lively evening together. Kahva steam rises between notebooks because warm cups help nervous learners speak boldly during practice rounds today. Mrvica settles on the windowsill because fictional cats supervise café theatre during cosy Bosnian evenings everywhere.\n\nAmira opens with Dobro veče svima and explains that tonight nobody loses marks for loud laughter at the table. Ana answers Zdravo Amira Ti vodiš večer i ti znaš pravila dobro with friendly ti confidence today. The guest greets Ana formally because first meetings deserve Vi verbs during introductions in Bosnian homes. Amira praises both openings because matched pronouns and verbs already sound correct at the table today.\n\nRapid rounds follow with ti si znaš želiš called toward friends and Vi ste znate želite toward the guest. Emir laughs because his tongue swaps registers faster than his pencil records the pairs today. Ana writes tvoj beside Vaš because possessives reveal social distance inside short friendly sentences today. Amira rewards correct switches with sugar cubes because celebrated drills survive longer than corrected mistakes tonight. Neighbours at the next table smile kindly because café learning theatre feels welcoming during evening visits. Ana repeats her own name formally once because introduced guests remember confident openings during later calls. Mrvica ignores the applause entirely because fictional supervisors prefer silent window sunshine to human praise. The notebook page fills with paired verbs because written patterns support brave spoken switching tonight at home.",
+      "bodyBs": "Amira čisti ugao stola i velikim slovima piše ti i Vi preko svježe stranice bilježnice danas ovdje u kafiću. Ona poziva Anu Emira i gosta posjetioca da vježbaju prebacivanje registra tokom jedne živahne večeri zajedno danas ovdje. Para kahve raste između bilježnica jer tople šoljice nervoznim učenicima pomažu hrabro govoriti tokom krugova vježbe danas ovdje. Mrvica se smješta na prozorsku dasku jer izmišljene mačke nadziru pozorište u kafiću tokom ugodnih bosanskih večeri svugdje danas.\n\nAmira otvara s Dobro veče svima i objašnjava da večeras niko ne gubi bodove zbog glasnog smijeha za stolom danas ovdje. Ana odgovara Zdravo Amira Ti vodiš večer i ti znaš pravila dobro prijateljskim ti samopouzdanjem danas ovdje. Gost Anu pozdravlja službeno jer prvi sastanci zaslužuju Vi glagole tokom predstavljanja u bosanskim domovima danas ovdje. Amira hvali oba otvaranja jer uparene zamjenice i glagoli već zvuče tačno za stolom danas ovdje u kafiću.\n\nBrzi krugovi slijede s ti si znaš želiš zvanim prema prijateljima i Vi ste znate želite prema gostu danas ovdje. Emir se smije jer njegov jezik registre mijenja brže nego olovka bilježi parove danas ovdje za stolom kafića. Ana piše tvoj pored Vaš jer prisvojni oblici otkrivaju društvenu udaljenost unutar kratkih prijateljskih rečenica danas ovdje. Amira tačna prebacivanja nagrađuje kockama šećera jer slavljene vježbe traju duže od ispravljenih grešaka večeras ovdje. Mrvica potpuno ignoriše aplauz jer izmišljene nadzornice vole tiho sunce na prozoru više od ljudske hvale danas ovdje.",
+      "tips": [
+        "Pair every pronoun with its verb aloud because matched ti and Vi sets build automatic instincts tonight.",
+        "Write tvoj beside Vaš during drills because possessives reveal social distance inside short sentences today.",
+        "Reward fast correct switches warmly because celebrated practice survives longer than corrected mistakes tonight."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Softeners rescue fast and noisy talk",
+      "body": "Amira now plays a busy clerk and speaks quickly about documents deadlines and counter numbers today. Ana smiles and answers Izvinite molim Vas Govorite polako nisam razumjela sve with honest calm today. The table claps softly because that proven sentence rescues learners during noisy office mornings everywhere. Amira repeats the answer slowly and Ana writes rok termin and broj šaltera in tidy rows today.\n\nNext the guest plays an elder and Ana opens with Poštovani gospodine during a letter drill at the table. She adds molim Vas da pošaljete potvrdu because da requests sound courteous in formal Bosnian letters today. Amira praises gospodine gospođo and s poštovanjem because address words lift beginners toward respectful writing. Emir reads the letter aloud slowly because spoken respect must match written respect during practice rounds today.\n\nAna then apologises theatrically with Oprostite mi molim vas after pretending to spill kahva on the notebook. Everyone laughs kindly because formal apologies sound gentler when learners practise them before real accidents happen. Amira writes izvinite oprostite and molim Vas across the top margin for tomorrow homework today. Ana copies ponovite posljednju rečenicu polako under the apologies because repetition requests protect listening during calls. The guest thanks the table formally while Emir answers with ti warmth beside the sugar bowl today. Mrvica stretches beside warm cups because fictional cats enjoy rescued conversations during playful evening theatre everywhere. Amira closes the softener round with satisfied nods because gentle openings now feel automatic at the table. Ana underlines every softener twice with blue ink because written reminders strengthen brave speaking during tomorrow office visits.",
+      "bodyBs": "Amira sada glumi zauzetu službenicu i brzo govori o dokumentima rokovima i brojevima šaltera danas ovdje za stolom. Ana se smiješi i odgovara Izvinite molim Vas Govorite polako nisam razumjela sve iskrenim mirom danas ovdje u kafiću. Sto meko plješće jer ta dokazana rečenica učenike spašava tokom bučnih jutara u uredu svugdje danas ovdje. Amira polako ponavlja odgovor i Ana piše rok termin i broj šaltera u uredne redove danas ovdje u bilježnicu.\n\nZatim gost glumi stariju osobu i Ana otvara s Poštovani gospodine tokom vježbe pisma za stolom danas ovdje u kafiću. Ona dodaje molim Vas da pošaljete potvrdu jer zahtjevi s da zvuče pristojno u službenim bosanskim pismima danas ovdje. Amira hvali gospodine gospođo i s poštovanjem jer riječi obraćanja početnike podižu prema pristojnom pisanju danas ovdje za stolom. Emir naglas čita pismo sporo jer izgovoreno poštovanje mora odgovarati pisanom poštovanju tokom krugova vježbe danas ovdje.\n\nAna se zatim pozorišno ispričava s Oprostite mi molim vas poslije pretvaranja da je prolila kahvu po bilježnici danas ovdje. Svi se ljubazno smiju jer službene isprike zvuče nježnije kad učenici ih vježbaju prije pravih nezgoda danas ovdje. Amira piše izvinite oprostite i molim Vas preko gornje margine za sutrašnji domaći zadatak danas ovdje u bilježnicu. Ana prepisuje ponovite posljednju rečenicu polako ispod isprika jer zahtjevi za ponavljanjem slušanje čuvaju tokom poziva danas ovdje. Mrvica se proteže pored toplih šoljica jer izmišljene mačke uživaju u spašenim razgovorima tokom razigranog večernjeg pozorišta svugdje danas ovdje.",
+      "tips": [
+        "Answer fast clerks with Izvinite molim Vas because honest softeners invite slower official answers today.",
+        "Open letters with Poštovani gospodine because respectful address must precede requests in Bosnian writing.",
+        "Practise Oprostite mi theatrically tonight because rehearsed apologies sound calmer during real accidents tomorrow."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Telephone closings end the drill night",
+      "body": "Amira places an empty telephone sketch beside the notebook and announces the final closing round tonight today. Ana dials an imaginary hotel and opens Halo dobar dan Ovdje govori Ana iz Sarajeva with a bright voice today. Emir plays receptionist kindly and asks about soba datum dolaska and broj telefona during the practice call today. Ana spells ime slovo po slovo because voice spelling protects bookings during invisible telephone conversations everywhere.\n\nShe confirms peti juni do sedmog juna with je li tako and writes datum cijena rows neatly today. Emir answers Tačno tako while Amira checks Vama forms inside Hvala Vam na pomoći during the closing drill. Ana adds Doviđenja i ugodan dan Vama because warm farewells linger after telephone lines fall silent tonight. The guest applauds formally because matched Vi closings sound trustworthy during hotel and office calls everywhere.\n\nAmira closes drill night with praise for ti warmth Vi respect and patient softeners at the table today. She writes homework lines for tomorrow because automatic registers need one more evening of cheerful repetition at home. Emir folds newspapers slowly while Ana copies closing formulas inside the notebook cover today. Mrvica yawns beside the telephone sketch because fictional cats consider drill night a complete success tonight. Ana carries the notebook home carefully because written politeness now travels into offices and telephone calls tomorrow morning. Neighbours wave goodnight from the doorway because shared learning theatre ended with courtesy and warm laughter tonight. Amira dims the café lamp gently because rested learners remember gentle closings better than rushed corrections tomorrow. One tidy final summary therefore sends every drill guest home smiling into the quiet Sarajevo evening streets today.",
+      "bodyBs": "Amira pored bilježnice stavlja praznu skicu telefona i najavljuje završni krug zatvaranja večeras danas ovdje za stolom. Ana bira zamišljeni hotel i otvara Halo dobar dan Ovdje govori Ana iz Sarajeva vedrim glasom danas ovdje u kafiću. Emir ljubazno glumi recepcionara i pita o sobi datumu dolaska i broju telefona tokom vježbe poziva danas ovdje za linijom. Ana piše ime slovo po slovo jer glasovno pisanje rezervacije čuva tokom nevidljivih telefonskih razgovora svugdje danas ovdje.\n\nOna s je li tako potvrđuje peti juni do sedmog juna i uredno piše redove datum cijena danas ovdje u bilježnicu. Emir odgovara Tačno tako dok Amira provjerava oblike Vama unutar Hvala Vam na pomoći tokom vježbe zatvaranja danas ovdje. Ana dodaje Doviđenja i ugodan dan Vama jer topli rastanci ostaju poslije tišine telefonskih linija večeras ovdje. Gost formalno plješće jer upareni Vi zatvaranja zvuče pouzdano tokom poziva hotelima i uredima svugdje danas ovdje.\n\nAmira večer vježbe zatvara pohvalom ti topline Vi poštovanja i strpljivih omekšanja za stolom danas ovdje u kafiću. Ona piše linije domaćeg zadatka za sutra jer automatski registri trebaju još jednu večer radosnog ponavljanja kod kuće danas ovdje. Emir sporo savija novine dok Ana formule zatvaranja prepisuje unutar korica bilježnice danas ovdje za stolom. Mrvica zijeva pored skice telefona jer izmišljene mačke večer vježbe smatraju potpunim uspjehom večeras ovdje. Ana bilježnicu pažljivo nosi kući jer pisana pristojnost sada putuje u urede i telefonske pozive sutra ujutro ovdje.",
+      "tips": [
+        "Summarise datum cijena and ime before goodbye because spoken checks protect bookings during calls today.",
+        "Close with Hvala Vama formulas because gratitude must match the Vi register used during openings.",
+        "Copy closing formulas inside notebook covers because written reminders become automatic during real calls tomorrow."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Drill night at the corner table",
+    "setting": "A warm café corner in Sarajevo at evening with notebooks pencils kahva cups and a telephone sketch spread across the wooden table. Amira chairs the register drills while Ana and Emir practise ti warmth by habit and formal Vi toward the guest. A visiting guest in a neat jacket answers greetings and telephone closings with careful formal verbs tonight. Mrvica supervises from the windowsill and ignores every switch between friendship and respect during the drills.",
+    "imageId": "conversation-woman-talking-on-phone-and-showing-stress-in-a-c",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Dobro veče svima. Večeras vježbamo ti i Vi oblike zajedno ovdje.",
+        "english": "Good evening everyone. Tonight we practise ti and Vi forms together here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Amira! Ti vodiš večer i ti znaš pravila dobro.",
+        "english": "Hello, Amira! You lead the evening and you know the rules well."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Dobar dan. Ja sam novi gost u vašem kafiću danas.",
+        "english": "Good day. I am a new guest in your café today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Gospodine, sjedite ovdje. Vi ste gost kod nas danas.",
+        "english": "Sir, sit here. You are a guest with us today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Izvinite, molim Vas. Govorite polako, nisam razumjela sve.",
+        "english": "Excuse me, please. Speak slowly, I did not understand everything."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Naravno, gospođo. Ja govorim polako za Vas ovdje danas.",
+        "english": "Of course, madam. I speak slowly for you here today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zdravo, Ana! Ti kasniš danas i ti želiš kahvu odmah.",
+        "english": "Hello, Ana! You are late today and you want coffee right away."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala ti, Emire. Ti znaš moj stol i ti sjediš pored mene.",
+        "english": "Thanks Emir. You know my table and you sit beside me."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Sada vježbamo zatvaranje. Recite Hvala Vam i Doviđenja polako.",
+        "english": "Now we practise closing. Say thank you and goodbye slowly."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Hvala Vam na pomoći. Doviđenja i ugodan dan Vama.",
+        "english": "Thank you for your help. Goodbye and a pleasant day to you."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dobro. Sada govorim ti s Amirom i Vi s gostom ovdje.",
+        "english": "Good. Now I speak ti with Amira and Vi with the guest here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ti si hrabra danas. Ti govoriš s poštovanjem prema svima.",
+        "english": "You are brave today. You speak with respect toward everyone."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Bravo svima. Večer je gotova i Vi ste divni učenici danas.",
+        "english": "Bravo everyone. The evening is finished and you are wonderful pupils today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the register move",
+      "prompt": "Match each Bosnian register phrase to the English move it makes during drill night.",
+      "items": [
+        {
+          "left": "Ti si moj prijatelj",
+          "right": "you are my friend (ti)"
+        },
+        {
+          "left": "Vi ste dobrodošli",
+          "right": "you are welcome (Vi)"
+        },
+        {
+          "left": "Izvinite, molim Vas",
+          "right": "excuse me please (softener)"
+        },
+        {
+          "left": "Govorite polako",
+          "right": "speak slowly (formal)"
+        },
+        {
+          "left": "Ponovite posljednju rečenicu",
+          "right": "repeat the last sentence"
+        },
+        {
+          "left": "Hvala Vam na pomoći",
+          "right": "thank you for your help (Vi)"
+        },
+        {
+          "left": "Doviđenja i ugodan dan Vama",
+          "right": "goodbye and pleasant day to you"
+        },
+        {
+          "left": "S poštovanjem, Ana",
+          "right": "with respect, Ana (letter close)"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the politeness word",
+      "prompt": "Match each Bosnian politeness word to the English meaning it carries tonight.",
+      "items": [
+        {
+          "left": "ti",
+          "right": "you to a friend"
+        },
+        {
+          "left": "Vi",
+          "right": "you formal respect"
+        },
+        {
+          "left": "molim Vas",
+          "right": "please formal request"
+        },
+        {
+          "left": "izvinite",
+          "right": "excuse me interruption"
+        },
+        {
+          "left": "oprostite",
+          "right": "excuse me forgiveness"
+        },
+        {
+          "left": "gospodine",
+          "right": "sir respectful address"
+        },
+        {
+          "left": "gospođo",
+          "right": "madam respectful address"
+        },
+        {
+          "left": "poštovani",
+          "right": "respected formal opener"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type you to a friend ti in Bosnian.",
+      "hint": "Two letters to a friend",
+      "answer": "ti"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type you formal Vi in Bosnian.",
+      "hint": "Capital letters show respect",
+      "answer": "Vi"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type please formal molim Vas in Bosnian.",
+      "hint": "Molim plus Vas capital",
+      "answer": "molim Vas"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type excuse me izvinite in Bosnian.",
+      "hint": "Long word starting izvi",
+      "answer": "izvinite"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type excuse me oprostite in Bosnian.",
+      "hint": "Long word starting opro",
+      "answer": "oprostite"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type repeat ponovite in Bosnian.",
+      "hint": "Starts with ponov",
+      "answer": "ponovite"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type slowly polako in Bosnian.",
+      "hint": "Starts with pol",
+      "answer": "polako"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type thank you hvala Vam in Bosnian.",
+      "hint": "Hvala plus Vam capital",
+      "answer": "hvala Vam"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type goodbye doviđenja in Bosnian.",
+      "hint": "Starts with dovi and ends with denja",
+      "answer": "doviđenja"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type pleasant day ugodan dan in Bosnian.",
+      "hint": "Ugodan plus dan for pleasant day",
+      "answer": "ugodan dan"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type sir gospodine in Bosnian.",
+      "hint": "Long word ending nine",
+      "answer": "gospodine"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type madam gospođo in Bosnian.",
+      "hint": "Starts with gospo and ends with đo",
+      "answer": "gospođo"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type respected poštovani in Bosnian.",
+      "hint": "Starts with poš",
+      "answer": "poštovani"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type with respect s poštovanjem in Bosnian.",
+      "hint": "S plus poštovanjem closing",
+      "answer": "s poštovanjem"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type hello on phone halo in Bosnian.",
+      "hint": "Four letters on the phone",
+      "answer": "halo"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type Ana speaking opening ovdje govori Ana in Bosnian.",
+      "hint": "Three words opening a call",
+      "answer": "ovdje govori Ana"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write thank you for your help in the fixed closing phrase form.",
+      "hint": "Five words closing a call",
+      "answer": "Hvala Vam na pomoći"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write goodbye and pleasant day to you in the fixed closing phrase form.",
+      "hint": "Five words ending formally",
+      "answer": "Doviđenja i ugodan dan Vama"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Greetings open Bosnian doors quickly",
+      "body": "Greetings open doors quickly because dobar dan zdravo and dobro veče signal respect before any business begins today. Ana therefore greets neighbourhood clerks and café guests with matching registers during every busy weekday morning. A formal opening with gospodine or gospođo lifts strangers toward courteous answers during office visits everywhere. Amira drills openings theatrically because playful practice builds brave first sentences for nervous learners tonight. Neighbours remember warm greetings kindly because final impressions often colour whole errands during Bosnian mornings. One careful first sentence can therefore soften a crowded counter before documents even leave the folder today. Learners who greet properly gain patient answers during shops clinics and municipal halls across Bosnia. Such openings therefore deserve the slow cheerful rehearsal Ana gives them beside kahva cups tonight. Proper greetings therefore protect both dignity and paperwork during every official Bosnian errand today.",
+      "bodyBs": "Pozdravi brzo otvaraju vrata jer dobar dan zdravo i dobro veče signaliziraju poštovanje prije ikakvog posla danas ovdje. Ana stoga komšijske službenike i goste kafića pozdravlja uparenim registrima tokom svakog užurbanog jutra radnim danom danas ovdje. Službeno otvaranje s gospodine ili gospođo strance podiže prema pristojni odgovorima tokom posjeta uredu svugdje danas ovdje. Amira otvaranja vježba pozorišno jer razigrana vježba nervoznim učenicima gradi hrabre prve rečenice večeras ovdje. Komšije tople pozdrave ljubazno pamte jer konačni utisci često oboje cijele zadatke tokom bosanskih jutara danas ovdje. Jedna pažljiva prva rečenica stoga može omekšati gužvu na šalteru prije izlaska dokumenata iz fascikle danas ovdje."
+    },
+    {
+      "title": "Softeners save expensive misunderstandings",
+      "body": "Softeners save money because one slow repetition prevents wrong dates wasted journeys and repeated counter visits today. Ana therefore asks Molim Vas ponovite posljednju rečenicu polako during every confusing official answer in town. Clerks appreciate honest questions because clear confirmation protects registers from later corrections during busy mornings. Amira praises softeners warmly because dignity survives even when understanding arrives slowly at counters. A missed rok can cost travellers rooms tickets and family dinners during summer journeys across Bosnia. Spoken checks with je li tako therefore guard holidays conferences and clinic appointments across the country. Learners who soften first hear kindness inside hurried answers during noisy municipal halls everywhere today. Such gentle phrases therefore deserve notebook margins beside dates names and telephone numbers tonight. Slow politeness therefore protects wallets calendars and tempers during official Bosnian errands today.",
+      "bodyBs": "Omekšanja štede novac jer jedno sporo ponavljanje sprječava pogrešne datume uzaludna putovanja i ponovne posjete šalteru danas ovdje. Ana stoga pita Molim Vas ponovite posljednju rečenicu polako tokom svakog zbunjujućeg službenog odgovora u gradu danas ovdje. Službenici cijene iskrena pitanja jer jasna potvrda registre čuva od kasnijih ispravki tokom užurbanih jutara danas ovdje. Amira toplo hvali omekšanja jer dostojanstvo preživi čak i kad razumijevanje sporo stiže na šalterima danas ovdje. Propušten rok putnicima može koštati sobe karte i porodične večere tokom ljetnih putovanja Bosnom danas ovdje. Takve nježne fraze stoga zaslužuju margine bilježnice pored datuma imena i brojeva telefona večeras ovdje za stolom."
+    },
+    {
+      "title": "Old town evenings reward polite travellers",
+      "body": "Sarajevo old town evenings reward polite travellers because stone streets lanterns and café terraces invite unhurried walking today. Ana imagines strolling there after drill night ends beside notebooks kahva cups and a sleepy windowsill cat. Visitors cross small bridges slowly because river views photographs and bakery smells demand patient steps during golden afternoons. A formal greeting at a terrace therefore opens tables conversations and neighbourhood stories across the old town. Café owners remember courteous guests kindly because tidy thanks and farewells colour whole evenings warmly afterwards. Amira sketches lantern corners beside register rows because illustrated notebooks connect drills with imagined evening streets tonight. Slow travellers therefore carry Bosnian politeness from counters into markets bridges and riverside tables everywhere. One well practised closing can therefore send Ana happily toward old town lights after homework ends tonight. Evening streets therefore reward learners who submit paperwork and telephone calls with equal courtesy today.",
+      "bodyBs": "Sarajevske večeri u starom gradu nagrađuju pristojne putnike jer kamene ulice fenjeri i terase kafića pozivaju na neopterećeno hodanje danas ovdje. Ana zamišlja šetnju tamo poslije kraja večeri vježbe pored bilježnica šoljica kahve i uspavane mačke na prozorskoj dasci danas ovdje. Posjetioci male mostove prelaze sporo jer pogledi na rijeku fotografije i mirisi pekara traže strpljive korake tokom zlatnih poslijepodneva danas. Službeni pozdrav na terasi stoga otvara stolove razgovore i komšijske priče širom starog grada danas ovdje. Amira skicira uglove fenjera pored redova registra jer ilustrovane bilježnice vježbe povezuju sa zamišljenim večernjim ulicama večeras danas ovdje.",
+      "imageId": "funfact-street-food-festival-in-sarajevo-old-town-jpg"
+    },
+    {
+      "title": "Mrvica understands registers perfectly",
+      "body": "Mrvica is a fictional cat and her imagined register sense copies real household cats during evening lessons today. She ignores ti drills entirely while Ana switches bravely between friendship warmth and guest formality tonight. Readers laugh because animals understand tone perfectly while human learners still hunt for matched verb endings. Ana draws the cat beside Vi capital letters because written respect amuses her during evening homework reviews. Real cats choose warm windowsills during drill nights because lamps hum softly beneath folded sleeping bodies today. Amira moves notebooks gently around paws because careful hands protect both homework and napping supervisors tonight. Playful cats therefore guard Bosnian notebooks as kindly as teachers guard registers during evening lessons. Ana rewards the silent supervisor with window sunshine because every successful drill deserves one warm household pause. One sleepy cat glance can therefore balance a whole evening of earnest register homework at home tonight.",
+      "bodyBs": "Mrvica je izmišljena mačka i njen zamišljeni osjećaj za registar kopira prave kućne mačke tokom večernjih lekcija danas ovdje. Ona ti vježbe potpuno ignoriše dok Ana hrabro prebacuje između topline prijateljstva i službenosti prema gostu večeras ovdje. Čitaoci se smiju jer životinje ton savršeno razumiju dok ljudski učenici još tragaju za uparenim glagolskim završecima danas ovdje. Ana crta mačku pored velikih slova Vi jer pisano poštovanje je zabavlja tokom večernjih pregleda domaćeg zadatka danas ovdje. Stvarne mačke tople prozorske daske biraju tokom večeri vježbe jer lampe meko bruje ispod savijenih uspavanih tijela danas ovdje."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Ponavljanje"
+    },
+    {
+      "label": "Next. Lesson 8. Vijesti ujutro",
+      "url": "/learn/lesson/8",
+      "note": "Morning news vocabulary and headlines"
+    },
+    {
+      "label": "Book 3 curriculum",
+      "url": "/learn",
+      "note": "See all Book 3 lessons"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 7 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which pair matches ti correctly?",
+        "options": [
+          "ti si i ti znaš",
+          "ti ste i ti znate",
+          "Vi si i Vi znaš",
+          "ti si i Vi znate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti si with ti znaš keeps pronoun and verb inside one informal register today. Ana uses ti forms toward Emir and Amira during café drills.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q2",
+        "question": "Which pair matches Vi correctly?",
+        "options": [
+          "Vi ste i Vi znate",
+          "Vi si i Vi znaš",
+          "ti ste i ti znate",
+          "Vi ste i ti znaš"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi ste with Vi znate keeps formal pronoun and verb matched during polite talk today. Ana welcomes guests with those forms at the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "What does molim Vas do at an opening?",
+        "options": [
+          "Softens a formal request",
+          "Ends a telephone call",
+          "Names a hotel room",
+          "Calls the next number"
+        ],
+        "correctIndex": 0,
+        "explanation": "Molim Vas softens formal requests during openings at counters and desks today. Ana adds it before ponovite posljednju rečenicu polako.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "question": "Ana says Ti znaš moj stol to Emir. Why ti?",
+        "options": [
+          "He is her friend at the café",
+          "He is a formal guest",
+          "He is an office clerk",
+          "He arrived as a stranger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti znaš moj stol uses ti because Emir is a friend beside Ana today. Formal guests receive Vi ste forms during introductions instead.",
+        "skill": "culture"
+      },
+      {
+        "id": "q5",
+        "question": "Which softener asks politely for repetition?",
+        "options": [
+          "Molim Vas ponovite posljednju rečenicu polako",
+          "Ti govoriš brzo danas ovdje",
+          "On piše sporo ujutro ovdje",
+          "Vi čekate dugo ovdje danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Molim Vas ponovite posljednju rečenicu polako requests slow repetition during noisy exchanges today. Ana writes rok termin and broj after hearing again.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What does izvinite mean in a busy hall?",
+        "options": [
+          "Excuse me for interrupting",
+          "Thank you for the help",
+          "Goodbye until tomorrow",
+          "Welcome to our café"
+        ],
+        "correctIndex": 0,
+        "explanation": "Izvinite asks politely for attention when noise or speed hides meaning today. Ana follows it with Govorite polako nisam razumjela sve.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "Which word means please in the formal phrase molim Vas?",
+        "options": [
+          "molim",
+          "hvala",
+          "zdravo",
+          "doviđenja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Molim inside molim Vas carries the please of formal Bosnian requests today. Vas adds respectful capital form during office talk.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "The guest says Naravno gospođo. What did Ana hear?",
+        "options": [
+          "Of course madam respectfully",
+          "No thanks today sir",
+          "Come back tomorrow morning",
+          "Speak louder please now"
+        ],
+        "correctIndex": 0,
+        "explanation": "Naravno gospođo answers respectfully with vocative gospođo toward Ana today. The guest then speaks polako for Vas during drills.",
+        "skill": "listening"
+      },
+      {
+        "id": "q9",
+        "question": "Which possessive belongs with Vi forms?",
+        "options": [
+          "Vaš",
+          "tvoj",
+          "moj",
+          "njegov"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vaš belongs with Vi forms during formal introductions and letters today. Tvoj belongs with ti toward friends such as Emir.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Why drill switches theatrically at night?",
+        "options": [
+          "Play builds automatic register confidence",
+          "Cats dislike silent practice",
+          "Notebooks require evening theatre",
+          "Guests only visit at night"
+        ],
+        "correctIndex": 0,
+        "explanation": "Theatrical drills build automatic switching because laughter lowers fear during practice rounds today. Amira rewards correct switches warmly at the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q11",
+        "question": "What does oprostite mi ask for?",
+        "options": [
+          "Attention or forgiveness politely",
+          "A second coffee cup",
+          "The next agenda item",
+          "A quieter windowsill"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oprostite mi asks politely for attention or forgiveness during crowded exchanges today. Ana uses it instead of raising her voice in queues.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Which opening identifies Ana by phone?",
+        "options": [
+          "Halo dobar dan ovdje govori Ana",
+          "Ti si Ana ovdje danas",
+          "Vi ste Ana danas ovdje",
+          "On je Ana jučer ovdje"
+        ],
+        "correctIndex": 0,
+        "explanation": "Halo dobar dan ovdje govori Ana identifies the speaker without faces during calls today. Ana then states sobu for dvije noći in juni.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "Which closing thanks a formal listener?",
+        "options": [
+          "Hvala Vam na pomoći",
+          "Hvala ti na pomoći",
+          "Ti si brz danas ovdje",
+          "On je ljubazan ovdje"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hvala Vam na pomoći thanks formal listeners inside matched Vi closings today. Ana adds Doviđenja i ugodan dan Vama afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Which summary belongs before a phone goodbye?",
+        "options": [
+          "Datum cijena and ime repeated",
+          "New jokes for reception",
+          "Silence without any thanks",
+          "A second unrelated booking"
+        ],
+        "correctIndex": 0,
+        "explanation": "Repeating datum cijena and ime protects bookings before farewells travel down lines today. Ana asks je li tako during confirmation drills.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "What does s poštovanjem do in a letter?",
+        "options": [
+          "Closes with written respect",
+          "Opens the telephone call",
+          "Calls the next number",
+          "Stamps the document"
+        ],
+        "correctIndex": 0,
+        "explanation": "S poštovanjem closes letters with visible respect before the signature line today. Ana writes it before zatvaram kovertu danas polako.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Ana says Vaš kafić je topao. Why Vaš?",
+        "options": [
+          "The listener is a formal guest",
+          "The listener is Emir her friend",
+          "The listener is Amira beside her",
+          "The listener is Mrvica the cat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vaš kafić je topao uses formal Vaš toward a guest during introductions today. Ti friends hear moj and tvoj forms instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Which farewell wishes a pleasant day formally?",
+        "options": [
+          "Ugodan dan Vama danas",
+          "Ugodan dan ti danas",
+          "Dobar dan Vama sutra",
+          "Zdravo Vama ujutro ovdje"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ugodan dan Vama wishes formal listeners a pleasant day during closings today. Doviđenja before it finishes calls courteously everywhere.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q18",
+        "question": "Why speak polako during drills and calls?",
+        "options": [
+          "Slow words protect meaning and dignity",
+          "Slow words end conversations early",
+          "Slow words replace names dates",
+          "Slow words amuse the supervisor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polako protects meaning because softeners lose kindness when rushed during calls today. Ana asks Govorite polako during noisy counter answers.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Mrvica naps through drills. What does she teach?",
+        "options": [
+          "Animals follow tone over grammar",
+          "Cats correct Vi verb endings",
+          "Cats answer telephone drills",
+          "Cats lead friendly register rounds"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mrvica follows warm tone while learners hunt matched verb endings during drills today. Her naps give register practice gentle comedy.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Amira notebook proves what?",
+        "options": [
+          "Paired verbs stand written clearly",
+          "Kahva wrote the answers",
+          "Cats sorted the pronouns",
+          "Sugar cubes chose registers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Written ti and Vi pairs with matched verbs prove drill night worked at the table. Ana copies tvoj beside Vaš during homework.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Which sentence switches ti correctly to a friend?",
+        "options": [
+          "Ti govoriš s poštovanjem prema svima.",
+          "Vi govorite s poštovanjem prema svima.",
+          "On govori s poštovanjem prema svima.",
+          "Oni govore s poštovanjem prema svima."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti govoriš s poštovanjem prema svima keeps ti pronoun and verb matched friendside today. Emir praises Ana with that exact friendly sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "Why open with Poštovani gospodine in a letter?",
+        "options": [
+          "Written respect must precede requests",
+          "Envelopes dislike plain openings",
+          "Clerks answer only titled letters",
+          "Cats read formal letters first"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poštovani gospodine opens letters because visible respect precedes requests in Bosnian writing today. Ana adds molim Vas da pošaljete potvrdu afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Which habit makes softeners automatic?",
+        "options": [
+          "Cheerful repeated drill practice",
+          "Silent reading without speaking",
+          "Avoiding all formal guests",
+          "Rushing openings during queues"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheerful repeated drills make softeners automatic during real offices and calls tomorrow. Amira theatre practice builds calm confidence tonight.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "Which word means slowly in Bosnian?",
+        "options": [
+          "polako",
+          "brzo sasvim danas",
+          "glasno ovdje sada",
+          "tiho kod kuće večeras"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polako means slowly inside Govorite polako nisam razumjela sve today. Ana uses it during counters calls and drill nights everywhere.",
+        "skill": "vocabulary"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "ti",
+      "english": "you (informal, singular)",
+      "partOfSpeech": "pronoun",
+      "day": 7
+    },
+    {
+      "bosnian": "Vi",
+      "english": "you (formal, plural form)",
+      "partOfSpeech": "pronoun",
+      "day": 7
+    },
+    {
+      "bosnian": "molim Vas",
+      "english": "please (formal)",
+      "partOfSpeech": "phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "izvinite",
+      "english": "excuse me (formal)",
+      "partOfSpeech": "verb phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "oprostite",
+      "english": "excuse / forgive (formal)",
+      "partOfSpeech": "verb phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "ponovite",
+      "english": "repeat (formal imperative)",
+      "partOfSpeech": "verb",
+      "day": 7
+    },
+    {
+      "bosnian": "polako",
+      "english": "slowly",
+      "partOfSpeech": "adverb",
+      "day": 7
+    },
+    {
+      "bosnian": "hvala Vam",
+      "english": "thank you (formal)",
+      "partOfSpeech": "phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "partOfSpeech": "interjection",
+      "day": 7
+    },
+    {
+      "bosnian": "ugodan dan",
+      "english": "pleasant day",
+      "partOfSpeech": "phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "gospodine",
+      "english": "sir (vocative)",
+      "partOfSpeech": "noun",
+      "day": 7
+    },
+    {
+      "bosnian": "gospođo",
+      "english": "madam (vocative)",
+      "partOfSpeech": "noun",
+      "day": 7
+    },
+    {
+      "bosnian": "poštovani",
+      "english": "respected (formal adj.)",
+      "partOfSpeech": "adjective",
+      "day": 7
+    },
+    {
+      "bosnian": "s poštovanjem",
+      "english": "with respect (closing)",
+      "partOfSpeech": "phrase",
+      "day": 7
+    },
+    {
+      "bosnian": "halo",
+      "english": "hello (on the phone)",
+      "partOfSpeech": "interjection",
+      "day": 7
+    },
+    {
+      "bosnian": "ovdje govori Ana",
+      "english": "Ana speaking (phone)",
+      "partOfSpeech": "phrase",
+      "day": 7
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-coffee-and-friends-outside-5-brothers-key-west-f",
+      "alt": "Kilim palette polygon painting of friends with coffee outside a cafe in Key West, Florida.",
+      "localPath": "/images/book3/day-07-hero-coffee-and-friends-outside-5-brothers-key-west-f.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coffee_And_Friends_-_Outside_5_Brothers%2C_Key_West_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACoffee_And_Friends_-_Outside_5_Brothers%2C_Key_West_Florida.jpg",
+      "author": "Cayobo",
+      "license": "CC BY 2.0",
+      "credit": "Coffee And Friends - Outside 5 Brothers, Key West Florida.jpg"
+    },
+    {
+      "id": "conversation-woman-talking-on-phone-and-showing-stress-in-a-c",
+      "alt": "Kilim palette polygon painting of a woman talking on a phone at a cafe table during the day.",
+      "localPath": "/images/book3/day-07-conversation-woman-talking-on-phone-and-showing-stress-in-a-c.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Woman_talking_on_phone_and_showing_stress_in_a_cafe_during_the_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWoman_talking_on_phone_and_showing_stress_in_a_cafe_during_the_day.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "credit": "Woman talking on phone and showing stress in a cafe during the day.jpg"
+    },
+    {
+      "id": "detail-writing-in-a-notebook-with-a-feather-pen-while-e",
+      "alt": "Kilim palette polygon painting of a hand writing in a notebook with a feather pen beside coffee at a desk.",
+      "localPath": "/images/book3/day-07-detail-writing-in-a-notebook-with-a-feather-pen-while-e.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWriting_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "credit": "Writing in a notebook with a feather pen while enjoying coffee at a desk surrounded by flowers.jpg"
+    },
+    {
+      "id": "funfact-street-food-festival-in-sarajevo-old-town-jpg",
+      "alt": "Kilim palette polygon painting of a band performing on stage at the Sarajevo Street Food Festival in Sarajevo, Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-07-funfact-street-food-festival-in-sarajevo-old-town-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Street_Food_Festival_in_Sarajevo_Old_Town.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStreet_Food_Festival_in_Sarajevo_Old_Town.JPG",
+      "author": "Rudolph.A.furtado",
+      "license": "CC0",
+      "credit": "Street Food Festival in Sarajevo Old Town.JPG"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "section": 1,
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know.",
+    "lines": [
+      {
+        "bosnian": "Izvinite, molim Vas. Govorite polako, nisam razumjela sve.",
+        "english": "Excuse me, please. Speak slowly, I did not understand everything."
+      },
+      {
+        "bosnian": "Halo, dobar dan. Ovdje govori Ana iz Sarajeva danas.",
+        "english": "Hello, good day. Ana speaking from Sarajevo today here."
+      },
+      {
+        "bosnian": "Hvala Vam na pomoći. Doviđenja i ugodan dan Vama.",
+        "english": "Thank you for your help. Goodbye and a pleasant day to you."
+      },
+      {
+        "bosnian": "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+        "english": "Dear sir, I write you this letter today in the morning."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Switch ti si znaš želiš and Vi ste znate želite aloud with matched verbs during practice today.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Open formally with Dobar dan molim Vas and Izvinite Govorite polako during a practice call today.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Write Hvala Vam na pomoći and Doviđenja i ugodan dan Vama closings from a practice call today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every ti and Vi switch without reading English first.",
+      "kind": "listen"
+    }
+  ]
+}

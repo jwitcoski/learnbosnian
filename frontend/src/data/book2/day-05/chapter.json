@@ -1,0 +1,1081 @@
+{
+  "day": 5,
+  "book": 2,
+  "title": "Kod babe na selu",
+  "titleEn": "At grandma's in the village",
+  "theme": "A countryside weekend in the past tense",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Amira tells a village childhood story and Ana retells it back",
+  "section": 1,
+  "learningGoals": {
+    "vocabulary": [
+      "Name selo, baka, djed, bašta, and polje when Amira retells her village childhood summers",
+      "Use kuća and nedjelja to place Sunday bread baking inside a finished village weekend story",
+      "Say djetinjstvo and vikend when you retell a childhood visit that someone else first told you"
+    ],
+    "grammar": [
+      "Help with pomagala baki or pomagao djedu using dative people after the past helping verb",
+      "Cook with kuhala for women and kuhao for men while kahvu stays accusative after the verb",
+      "Retell another person childhood story by changing ja sam to ti si and keeping odrasla steady"
+    ],
+    "culture": [
+      "See baka kitchen as the heart of a village house where three generations eat together daily",
+      "Hear Sunday bread baking become a family ceremony inside Amira remembered village summers",
+      "Understand why Ana retelling proves listening inside Bosnian café storytelling after lunch"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "selo",
+      "english": "village",
+      "pronunciation": "SEH-loh",
+      "partOfSpeech": "noun",
+      "example": "Amira je odrasla na selu kod svoje babe davno."
+    },
+    {
+      "bosnian": "baka",
+      "english": "grandma",
+      "pronunciation": "BAH-kah",
+      "partOfSpeech": "noun",
+      "example": "Amira je išla kod babe na selo svako ljeto."
+    },
+    {
+      "bosnian": "djed",
+      "english": "grandpa",
+      "pronunciation": "dyed",
+      "partOfSpeech": "noun",
+      "example": "Djed je radio u bašti cijelo jutro na selu."
+    },
+    {
+      "bosnian": "bašta",
+      "english": "garden",
+      "pronunciation": "BASH-tah",
+      "partOfSpeech": "noun",
+      "example": "Baka je radila u bašti cijelo jutro na selu."
+    },
+    {
+      "bosnian": "kuća",
+      "english": "house",
+      "pronunciation": "KOO-chah",
+      "partOfSpeech": "noun",
+      "example": "Kuća moje babe je bila mala na selu davno."
+    },
+    {
+      "bosnian": "pomagati",
+      "english": "to help someone",
+      "pronunciation": "poh-MAH-gah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je pomagala baki u kuhinji jučer cijelo jutro."
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "pronunciation": "KOO-hah-tee",
+      "partOfSpeech": "verb",
+      "example": "Baka je kuhala ručak za Amiru jučer u kuhinji."
+    },
+    {
+      "bosnian": "pomagao",
+      "english": "helped, masculine singular",
+      "pronunciation": "poh-MAH-gow",
+      "partOfSpeech": "participle",
+      "example": "Emir je pomagao djedu u bašti jučer cijelo jutro."
+    },
+    {
+      "bosnian": "pomagala",
+      "english": "helped, feminine singular",
+      "pronunciation": "poh-mah-GAH-lah",
+      "partOfSpeech": "participle",
+      "example": "Amira je pomagala baki u kuhinji jučer cijelo jutro."
+    },
+    {
+      "bosnian": "kuhala",
+      "english": "cooked, feminine singular",
+      "pronunciation": "KOO-hah-lah",
+      "partOfSpeech": "participle",
+      "example": "Amira je kuhala kahvu za baku jučer ujutro rano."
+    },
+    {
+      "bosnian": "kuhao",
+      "english": "cooked, masculine singular",
+      "pronunciation": "KOO-how",
+      "partOfSpeech": "participle",
+      "example": "Emir je kuhao ručak za djeda jučer u kuhinji."
+    },
+    {
+      "bosnian": "odrasti",
+      "english": "to grow up",
+      "pronunciation": "OD-rah-stee",
+      "partOfSpeech": "verb",
+      "example": "Djevojčica je odrasla na selu kod babe i djeda."
+    },
+    {
+      "bosnian": "djetinjstvo",
+      "english": "childhood",
+      "pronunciation": "DYEH-teen-ystvo",
+      "partOfSpeech": "noun",
+      "example": "Amira je pričala o djetinjstvu na selu kod babe."
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "pronunciation": "VEE-kend",
+      "partOfSpeech": "noun",
+      "example": "Ana je išla na selo za vikend kod Amire."
+    },
+    {
+      "bosnian": "polje",
+      "english": "field",
+      "pronunciation": "POL-yeh",
+      "partOfSpeech": "noun",
+      "example": "Djed je hodao poljem cijelo jutro na selu sam."
+    },
+    {
+      "bosnian": "nedjelja",
+      "english": "Sunday",
+      "pronunciation": "NED-yel-yah",
+      "partOfSpeech": "noun",
+      "example": "Baka je pekla hljeb u nedjelju ujutro rano."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Pomagala baki and pomagao djedu",
+      "explanation": "Pomagati takes the person helped in the dative, and its past forms pomagao and pomagala follow that person. Ana je pomagala baki shows a woman helping grandma with baki in the dative after the verb. Emir je pomagao djedu shows a man helping grandpa with djedu in the dative after the verb. The kitchen and the bašta stay in the locative because the helping happened inside those places.\n\nAmira pomagala baki every morning in the kitchen when she was a girl at her grandma village house. Emir pomagao djedu in the garden when he visited the same kind of village house as a boy. The helper je sits in second place in both sentences while the helping verb carries the gender. A listener therefore hears who helped and who received help without any extra explanation needed.\n\nMi smo pomagali baki fits Ana and Emir together beside a village woman in a kitchen scene yesterday. One su pomagale baki fits Ana and Amira together beside the same woman in a women only scene. Picture the helper and the person helped before you choose pomagali or pomagale in plural sentences. Dative people baki and djedu stay steady while the helping forms change around them.",
+      "explanationBs": "Glagol pomagati uzima osobu kojoj se pomaže u dativu i njegovi oblici pomagao i pomagala prate pomagača. Oblik ana je pomagala baki pokazuje ženu koja pomaže baki s oblikom baki u dativu iza glagola u rečenici. Oblik emir je pomagao djedu pokazuje muškarca koji pomaže djedu s oblikom djedu u dativu iza glagola. Kuhinja i bašta ostaju u lokativu jer se pomaganje dogodilo unutar tih mjesta na selu toga dana.\n\nAmira je pomagala baki svako jutro u kuhinji kad je bila djevojčica u kući svoje babe na selu. Emir je pomagao djedu u bašti kad je kao dječak posjećivao istu vrstu kuće na selu davno. Pomoćni glagol je sjedi na drugom mjestu dok glagol pomaganja nosi rod. Slušalac zato čuje ko je pomagao i ko je primio pomoć bez ikakvog dodatnog objašnjenja u razgovoru.\n\nOblik mi smo pomagali baki odgovara Ani i Emiru zajedno pored žene na selu u kuhinjskoj sceni jučer. Oblik one su pomagale baki odgovara Ani i Amiri zajedno pored iste žene u sceni samo žena. Zamislite pomagača i osobu kojoj se pomaže prije nego birate pomagali ili pomagale u množini. Dativne osobe baki i djedu ostaju mirne dok se oblici pomaganja mijenjaju oko njih.",
+      "examples": [
+        {
+          "bosnian": "Ana je pomagala baki u kuhinji jučer cijelo jutro.",
+          "english": "Ana helped grandma in the kitchen yesterday all morning long."
+        },
+        {
+          "bosnian": "Emir je pomagao djedu u bašti jučer cijelo jutro.",
+          "english": "Emir helped grandpa in the garden yesterday all morning long."
+        },
+        {
+          "bosnian": "Amira je pomagala baki u kuhinji svako jutro davno.",
+          "english": "Amira helped grandma in the kitchen every morning long ago."
+        },
+        {
+          "bosnian": "Mi smo pomagali baki u kuhinji jučer cijelo jutro.",
+          "english": "We helped grandma in the kitchen yesterday all morning together."
+        },
+        {
+          "bosnian": "One su pomagale baki u kuhinji jučer cijelo jutro.",
+          "english": "They helped grandma in the kitchen yesterday all morning together."
+        }
+      ]
+    },
+    {
+      "title": "Kuhala for her and kuhao for him",
+      "explanation": "Kuhati becomes kuhala for a woman cooking and kuhao for a man cooking in finished kitchen scenes. Amira je kuhala kahvu za baku keeps kahvu accusative after kuhala and baku accusative after za. Emir je kuhao ručak za djeda keeps ručak accusative after kuhao and djeda accusative after za. The cooking verb changes with the cook, and the food and the person fed stay clear for listeners.\n\nBaka herself kuhala ručak za Amiru in the village kitchen when Amira was a small girl at her house. That feminine form kuhala belongs to grandma, to Amira, and to Ana in matching kitchen sentences. A masculine cook such as Emir or djed takes kuhao when the finished cooking is retold at the table. Present tense kuha is a different moment in time and does not belong inside yesterday retellings today.\n\nMi smo kuhali ručak fits Ana and Emir together after a shared village kitchen morning yesterday. One su kuhale kahvu fits Ana and Amira together after their own shared cooking in a women only scene. Keep the cook, the food, and the person for whom cooking happened inside one complete sentence. Kahvu after kuhala or kuhao stays kahvu in every correct order you will say at the table.",
+      "explanationBs": "Glagol kuhati postaje kuhala za ženu koja kuha i kuhao za muškarca koji kuha u kuhinji. Oblik amira je kuhala kahvu za baku drži kahvu u akuzativu iza glagola kuhala i baku u akuzativu iza prijedloga za. Oblik emir je kuhao ručak za djeda drži ručak u akuzativu iza glagola kuhao i djeda u akuzativu iza prijedloga za. Glagol kuhanja mijenja se s kuharom i hrana i osoba koja se hrani ostaju jasni slušaocima za stolom.\n\nSama baka je kuhala ručak za Amiru u kuhinji kad je Amira bila djevojčica u njenoj kući. Taj ženski oblik kuhala pripada baki, Amiri i Ani u odgovarajućim kuhinjskim rečenicama za sto. Muški kuhar poput Emira ili djeda uzima oblik kuhao kad se završeno kuhanje pripovijeda za stolom. Sadašnje vrijeme kuha je drugi trenutak i danas ne pripada unutar jučerašnjih pripovijedanja.\n\nOblik mi smo kuhali ručak odgovara Ani i Emiru zajedno poslije zajedničkog jutra u seoskoj kuhinji jučer. Oblik one su kuhale kahvu odgovara Ani i Amiri zajedno poslije njihovog kuhanja u sceni samo žena. Držite kuhara, hranu i osobu za koju se kuhalo unutar jedne potpune rečenice u govoru. Oblik kahvu iza kuhala ili kuhao ostaje kahvu u svakom redu za stolom.",
+      "examples": [
+        {
+          "bosnian": "Amira je kuhala kahvu za baku jučer ujutro rano.",
+          "english": "Amira cooked coffee for grandma yesterday morning very early."
+        },
+        {
+          "bosnian": "Emir je kuhao ručak za djeda jučer u kuhinji.",
+          "english": "Emir cooked lunch for grandpa yesterday in the kitchen."
+        },
+        {
+          "bosnian": "Baka je kuhala ručak za Amiru jučer u kuhinji.",
+          "english": "Grandma cooked lunch for Amira yesterday in the kitchen."
+        },
+        {
+          "bosnian": "Mi smo kuhali ručak za djeda jučer u kuhinji.",
+          "english": "We cooked lunch for grandpa yesterday in the kitchen."
+        },
+        {
+          "bosnian": "One su kuhale kahvu za baku jučer ujutro zajedno.",
+          "english": "They cooked coffee for grandma yesterday morning together."
+        }
+      ]
+    },
+    {
+      "title": "Telling a childhood story back",
+      "explanation": "Amira tells a village childhood story and Ana retells it back with the subjects changing places carefully. Amira begins ja sam odrasla na selu because she is speaking about her own finished childhood summers. Ana retells ti si odrasla na selu because she is speaking about Amira from the outside listening chair. The same long verb odrasla follows both speakers while sam and si change with the speaking person.\n\nAmira je pričala o djetinjstvu na selu shows the first storytelling with o plus the locative djetinjstvu. Ana je slušala tvoju priču o djetinjstvu pažljivo shows the retelling with slušala for the listening woman. Emir je slušao istu priču pažljivo when he heard the childhood story from his chair beside the window. Listeners therefore know who told, who listened, and who retold inside one village childhood story at the table.\n\nA retelling therefore proves listening as clearly as telling proves speaking in a café scene after lunch. Ana can therefore carry Amira childhood to Emir without borrowing present tense verbs from Book 1 lessons. The village, the bašta, and the kitchen stay identical while sam si and je rotate through the retelling. Amira smiles because her own story now walks through the café in Ana finished Bosnian sentences.",
+      "explanationBs": "Amira priča priču o djetinjstvu na selu i Ana je pripovijeda nazad s pažljivom promjenom subjekata u rečenicama. Amira počinje oblikom ja sam odrasla na selu jer govori o sopstvenim završenim ljetima djetinjstva na selu. Ana pripovijeda oblikom ti si odrasla na selu jer o Amiri govori sa stolice slušaoca u kafiću. Isti dugi glagol odrasla prati oba govornika dok sam i si mijenjaju osobu koja govori u rečenici.\n\nOblik amira je pričala o djetinjstvu na selu pokazuje prvo pripovijedanje s prijedlogom o i lokativom djetinjstvu. Oblik ana je slušala tvoju priču o djetinjstvu pažljivo pokazuje pripovijedanje s glagolom slušala za ženu koja sluša. Emir je slušao istu priču pažljivo kad je priču o djetinjstvu čuo sa svoje stolice pored prozora kafića. Slušaoci zato znaju ko je pričao, ko je slušao i ko je priču ponovo pričao.\n\nPripovijedanje zato dokazuje slušanje jednako jasno kao što pripovijedanje dokazuje govorenje u sceni kafića. Ana zato Amirino djetinjstvo može ponijeti Emiru bez posuđivanja glagola u sadašnjem vremenu iz prve knjige. Amira se smiješi jer njena sopstvena priča sada hoda kafićem u Aninim završenim bosanskim rečenicama. Selo, bašta i kuhinja ostaju isti dok Ana priču zatvara mirnim glasom za stolom u kafiću.",
+      "examples": [
+        {
+          "bosnian": "Ja sam odrasla na selu kod svoje babe svako ljeto.",
+          "english": "I grew up in the village at my grandma's house every summer."
+        },
+        {
+          "bosnian": "Ti si odrasla na selu kod svoje babe svako ljeto.",
+          "english": "You grew up in the village at your grandma's house every summer."
+        },
+        {
+          "bosnian": "Amira je pričala o djetinjstvu na selu kod babe.",
+          "english": "Amira talked about childhood in the village at grandma's house."
+        },
+        {
+          "bosnian": "Ana je slušala tvoju priču o djetinjstvu pažljivo danas.",
+          "english": "Ana listened carefully to your story about childhood today here."
+        },
+        {
+          "bosnian": "Baka je pekla hljeb u nedjelju ujutro rano sama.",
+          "english": "Grandma baked bread on Sunday morning very early alone herself."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Baka house on the village weekend",
+    "body": "A village grandma house holds a special place in Bosnian family memory because summers there smell of garden soil and fresh bread. Children arrive for the vikend or the school holidays and help in the bašta, the kitchen, and the fields around the house. Amira spent her childhood summers at her baka village home helping with small jobs before lunch every day. Ana listens to those memories and retells them back with careful past tense verbs at the café table. Neighbours drop by that village house on Sunday afternoons while children carry plates between kitchen and garden all afternoon.\n\nThe bašta behind such a house gives a child honest work that ends with food on the family table afterwards. Amira pomagala baki in the kitchen after gathering vegetables with djed in the garden all morning long. Baka herself kuhala ručak for everybody after the field work and baked hljeb on nedjelja morning early. Those finished jobs become the scenes Amira still tells with pride when friends ask about her childhood village summers. Fresh vegetables from that bašta taste different because the child who gathered them also helped cook lunch afterwards.\n\nAna retelling that childhood back proves listening is a speaking skill in Bosnian café life after lunch. She changes ja sam to ti si and keeps odrasla steady while Amira childhood walks through her sentences. Emir listens beside them and hears a village childhood become present tense free storytelling in Sarajevo. Amira smiles because her baka, her bašta, and her polje now live inside Ana correct Bosnian sentences. Such summers therefore live twice in a family memory, once in the fields themselves and once in every later retelling at the table.",
+    "bodyBs": "Kuća babe na selu drži posebno mjesto u bosanskom porodičnom sjećanju jer ljeta tamo mirišu na baštensku zemlju i svježi hljeb. Djeca dolaze za vikend ili školske praznike i pomažu u bašti, kuhinji i poljima oko kuće na selu cijeli dan. Amira je djetinjstvo provela ljeti kod svoje babe na selu pomažući s malim poslovima prije ručka svaki dan. Ana ta sjećanja sluša i za stolom kafića ih pažljivim glagolima u prošlom vremenu pripovijeda nazad Amiri. Komšije nedjeljom poslijepodne navraćaju u kuću i djeca nose tanjire između kuhinje i bašte.\n\nBašta iza takve kuće djetetu daje pošten posao koji završava hranom na porodičnom stolu poslije toga. Amira je pomagala baki u kuhinji poslije skupljanja povrća s djedom u bašti cijelo jutro na selu. Sama baka je kuhala ručak za sve poslije rada u polju i nedjelju ujutro rano pekla hljeb za kuću. Ti završeni poslovi postaju scene koje Amira još s ponosom priča kad prijatelji pitaju o njenim ljetima djetinjstva na selu. Svježe povrće iz bašte je ukusnije kad dijete poslije pomaže kuhati ručak kući.\n\nAnino pripovijedanje tog djetinjstva nazad dokazuje da je slušanje govorna vještina u bosanskom životu kafića poslije ručka. Ona oblik ja sam mijenja u ti si i odrasla drži mirnim dok Amirino djetinjstvo hoda kroz njene rečenice. Emir pored njih sluša i čuje kako djetinjstvo na selu postaje pripovijedanje bez sadašnjeg vremena u Sarajevu. Amira se smiješi jer njena baka, njena bašta i njeno polje sada žive unutar Aninih tačnih bosanskih rečenica. Takva ljeta žive dvaput u sjećanju porodice, u polju i u kasnijem pripovijedanju.",
+    "imageId": "hero-lukomir-itoraa-02-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Helping baki and cooking for djeda",
+      "body": "Start the village weekend retelling with helping, because a child at baka house always carries small finished jobs. Ana je pomagala baki u kuhinji shows a woman helper with baki in the dative after pomagala. Emir je pomagao djedu u bašti shows a man helper with djedu in the dative after pomagao. The place of helping stays in the locative, so kuhinji and bašti close those helping sentences calmly. The village air smells of cut grass, warm soil, and fresh bread around grandma small house this morning.\n\nAmira je kuhala kahvu za baku adds cooking with kahvu accusative and baku accusative after za in one sentence. Emir je kuhao ručak za djeda adds the masculine cook with ručak and djeda in matching accusative forms. Baka herself kuhala ručak za Amiru when Amira was a girl visiting the village house every summer. Every kitchen sentence therefore names the cook, the food, and the person who will eat that finished lunch. A child who helps before lunch understands why grandma kitchen smells like home on every village weekend returns.\n\nMi smo pomagali baki fits Ana and Emir together beside one village woman in a kitchen scene yesterday. One su kuhale kahvu fits Ana and Amira together after their shared cooking for grandma yesterday morning. Picture the helper, the cook, and the person helped before you choose any plural ending today. A village house becomes a complete past tense classroom whenever food and helping share one kitchen table. Say helping and cooking sentences with baki and djedu aloud before you whisper the plural forms in practice today.",
+      "bodyBs": "Počnite pripovijedanje vikenda na selu pomaganjem, jer dijete u kući babe uvijek nosi male završene poslove. Oblik ana je pomagala baki u kuhinji pokazuje ženu pomagača s oblikom baki u dativu iza glagola pomagala. Oblik emir je pomagao djedu u bašti pokazuje muškarca pomagača s oblikom djedu u dativu iza glagola pomagao. Mjesto pomaganja ostaje u lokativu pa kuhinji i bašti mirno zatvaraju te rečenice pomaganja za sto. Seoski zrak miriše na travu, zemlju i hljeb oko male kuće babe jutros.\n\nOblik amira je kuhala kahvu za baku dodaje kuhanje s kahvu u akuzativu i baku u akuzativu iza prijedloga za. Oblik emir je kuhao ručak za djeda dodaje muškog kuhara s ručak i djeda u odgovarajućim akuzativnim oblicima. Sama baka je kuhala ručak za Amiru kad je Amira kao djevojčica svako ljeto posjećivala kuću na selu. Svaka kuhinjska rečenica zato imenuje kuhara, hranu i osobu koja će jesti taj završeni ručak poslije. Dijete koje pomaže prije ručka razumije zašto bakina kuhinja miriše kao dom.\n\nOblik mi smo pomagali baki odgovara Ani i Emiru zajedno pored jedne žene na selu u kuhinjskoj sceni jučer. Oblik one su kuhale kahvu odgovara Ani i Amiri zajedno poslije njihovog zajedničkog kuhanja za baku jučer ujutro. Zamislite pomagača, kuhara i osobu kojoj se pomaže prije nego danas birate bilo koji završetak množine. Kuća na selu postaje potpuna učionica prošlog vremena kad god hrana i pomaganje dijele jedan kuhinjski sto. Pomaganje i kuhanje s baki i djedu recite naglas prije množine u vježbi.",
+      "tips": [
+        "Say pomagala baki for a woman helping grandma and pomagao djedu for a man helping grandpa.",
+        "Keep kahvu accusative after every kuhala or kuhao sentence about coffee in the kitchen.",
+        "Name the cook, the food, and za plus the person fed inside every cooking sentence."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Amira tells and Ana retells",
+      "body": "Amira tells her village childhood story at the café table and Ana retells it back sentence by sentence afterwards. Amira begins ja sam odrasla na selu kod svoje babe svako ljeto with her own finished summers inside. Ana retells ti si odrasla na selu kod svoje babe svako ljeto with si replacing sam in second place. The long verb odrasla stays feminine because both speakers are women describing the same village childhood summers. Amira voice softens when she reaches the bašta scenes because those garden mornings still feel like yesterday to her.\n\nAmira adds baka je radila u bašti cijelo jutro na selu sama when she pictures grandma garden work mornings. Ana retells ona je pomagala djedu u bašti cijelo jutro when she follows the helping inside that garden scene. Emir asks šta je baka kuhala za ručak u nedjelju ujutro rano from his listening chair beside them. Every question therefore lands inside a scene Ana has already heard carefully at the café table afterwards. Ana keeps her notebook open because written names baka, djed, and selo anchor every retold sentence today.\n\nAna answers with baka je kuhala ručak za djeda i za mene ujutro when Emir asks about Sunday lunch cooking. She adds ti si pomagala baki u kuhinji svako jutro when she retells Amira kitchen helping to her. Listening becomes speaking because every retold sentence proves that Ana heard the village story with both ears today. A childhood story thus travels from Amira memory into Ana mouth without losing its bašta or kitchen. Emir questions therefore sound like gifts because each answer returns Ana to a scene she heard only minutes ago.",
+      "bodyBs": "Amira svoju priču o djetinjstvu na selu priča za stolom kafića i Ana je poslije pripovijeda nazad rečenicu po rečenicu. Amira počinje oblikom ja sam odrasla na selu kod svoje babe svako ljeto sa sopstvenim završenim ljetima u rečenici. Ana pripovijeda oblikom ti si odrasla na selu kod svoje babe svako ljeto sa si umjesto sam na drugom mjestu. Dugi glagol odrasla ostaje ženski jer obje govornice opisuju ista ljeta djetinjstva na selu u priči. Amirin glas mekša kod scena bašte na selu.\n\nAmira dodaje oblik baka je radila u bašti cijelo jutro na selu sama kad zamišlja jutarnji rad babe u bašti. Ana pripovijeda oblik ona je pomagala djedu u bašti cijelo jutro kad prati pomaganje unutar te scene bašte na selu. Emir pita šta je baka kuhala za ručak u nedjelju ujutro rano sa svoje stolice slušaoca pored njih. Svako pitanje zato slijeće unutar scene koju je Ana poslije pažljivo čula za stolom kafića toga dana. Anina bilježnica ostaje otvorena za stolom kafića danas.\n\nAna odgovara oblikom baka je kuhala ručak za djeda i za mene ujutro kad Emir pita o kuhanju nedjeljnog ručka. Ona dodaje oblik ti si pomagala baki u kuhinji svako jutro kad Amiri pripovijeda njeno pomaganje u kuhinji babe. Slušanje postaje govorenje jer svaka pripovijedana rečenica dokazuje da je Ana priču o selu danas čula obama ušima. Priča o djetinjstvu zato putuje od sjećanja Amire u Anina usta bez gubitka bašte ili kuhinje u priči. Emirova pitanja vraćaju Anu u scene iz priče.",
+      "tips": [
+        "Change ja sam to ti si when you retell Amira childhood story back to her at the table.",
+        "Keep odrasla steady for women speaking about finished village summers in the past tense.",
+        "Answer Emir questions from inside the scenes you heard so listening proves itself aloud."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana retells the village weekend",
+      "body": "Ana retells the whole village weekend to Emir after Amira finishes her childhood story at the café table. She begins with the girl who odrasla na selu and carries her through bašta, kuhinja, and polje scenes in order. Emir listens beside the window while Amira pours kahva and checks that every helping verb landed correctly today. Mrvica sleeps under the nearest table and ignores the village entirely with professional café calm afterwards. The notebook page fills with selo, bašta, polje, and nedjelja while Amira watches her own childhood return safely.\n\nAna says baka je pekla hljeb u nedjelju ujutro rano when she reaches the Sunday kitchen scene in her retelling. She adds ona je išla poljem s djedom svako jutro when she pictures the field walks before breakfast at grandma house. Amira nods at kuhala and pomagala because those feminine forms belong to baka, to herself, and to Ana together. Emir hears kuhao only once when Ana describes a boy cousin cooking lunch for djed in the same village kitchen. Warm bread on the café counter makes the Sunday kitchen scene smell real again inside Ana retelling today.\n\nAna closes the retelling by saying ja sam slušala tvoju priču o djetinjstvu pažljivo to Amira with a smile. Amira answers that the village now lives in Ana sentences as safely as it lives in her own memory today. Emir applauds the bašta, the kitchen, and the field inside one fluent weekend retelling at the table. A childhood story told and retold therefore becomes three friends shared past in Bosnian speech. A retold childhood therefore belongs to both teller and listener whenever the last sentence lands cleanly together.",
+      "bodyBs": "Ana cijeli vikend na selu pripovijeda Emiru poslije nego Amira svoju priču o djetinjstvu završi za stolom kafića. Ona počinje djevojčicom koja je odrasla na selu i redom je nosi kroz scene bašte, kuhinje i polja u priči. Emir sluša pored prozora dok Amira toči kahvu i provjerava da je svaki glagol pomaganja danas sletio tačno. Mrvica spava ispod najbližeg stola i selo potpuno ignoriše s profesionalnim mirom kafića poslije ručka. Bilježnica se puni selom, baštom i poljem dok Amira gleda djetinjstvo.\n\nAna kaže baka je pekla hljeb u nedjelju ujutro rano kad u pripovijedanju stigne do nedjeljne scene kuhinje kuće. Ona dodaje ona je išla poljem s djedom svako jutro kad zamišlja šetnje poljem prije doručka u kući babe na selu. Amira klima na oblike kuhala i pomagala jer ti ženski oblici pripadaju baki, njoj samoj i Ani zajedno. Emir oblik kuhao čuje samo jednom kad Ana opisuje dječaka rođaka koji u istoj kuhinji na selu kuha ručak za djeda. Topli hljeb na šalteru kafića nedjeljnu scenu čini stvarnom u pripovijedanju.\n\nAna pripovijedanje zatvara riječima ja sam slušala tvoju priču o djetinjstvu pažljivo Amiri s osmijehom za sto. Amira odgovara da selo sada u Aninim rečenicama živi jednako sigurno kao što danas živi u njenom sjećanju. Emir plješće bašti, kuhinji i polju unutar jednog tečnog pripovijedanja vikenda za stolom u kafiću. Priča o djetinjstvu ispričana i pripovijedana zato postaje zajednička prošlost tri prijatelja u bosanskom govoru. Pripovijedano djetinjstvo pripada pripovjedaču i slušaocu kad posljednja rečenica čisto sleti.",
+      "tips": [
+        "Retell a whole village weekend in order from bašta and polje mornings to Sunday kitchen scenes.",
+        "Keep kuhala for baka and Amira, and save kuhao only for a named man cooking lunch.",
+        "Close by telling the first teller ja sam slušala so listening itself becomes a finished sentence."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Kod babe na selu",
+    "setting": "Amira café table after lunch while Amira tells her village childhood story and Ana retells it back sentence by sentence. Ana notebook lies open beside the kahva cups, Emir listens from the window chair, and the bašta, polje, and kitchen scenes travel from Amira memory into Ana spoken Bosnian. Mrvica sleeps nearby and ignores the countryside completely through the whole retelling.",
+    "imageId": "conversation-lukomir-itoraa-03-jpg",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Ja sam odrasla na selu kod svoje babe svako ljeto.",
+        "english": "I grew up in the village at my grandma's house every summer."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti si odrasla na selu kod svoje babe svako ljeto.",
+        "english": "You grew up in the village at your grandma's house every summer."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Baka je radila u bašti cijelo jutro na selu sama.",
+        "english": "Grandma worked in the garden all morning in the village alone herself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ona je pomagala djedu u bašti cijelo jutro na selu.",
+        "english": "She helped grandpa in the garden all morning in the village there."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Šta je baka kuhala za ručak u nedjelju ujutro rano?",
+        "english": "What did grandma cook for lunch on Sunday morning very early there?"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Baka je kuhala ručak za djeda i za mene ujutro.",
+        "english": "Grandma cooked lunch for grandpa and for me in the morning there."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti si pomagala baki u kuhinji svako jutro na selu.",
+        "english": "You helped grandma in the kitchen every morning in the village there."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ja sam kuhala kahvu za baku poslije ručka svaki dan.",
+        "english": "I cooked coffee for grandma after lunch every single day there."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da li si išla poljem s djedom svako jutro na selu?",
+        "english": "Did you walk through the field with grandpa every morning in the village?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ona je išla poljem s djedom svako jutro na selu.",
+        "english": "She went through the field with grandpa every morning in the village."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Baka je pekla hljeb u nedjelju ujutro u kuhinji.",
+        "english": "Grandma baked bread on Sunday morning in the kitchen there herself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam slušala tvoju priču o djetinjstvu na selu pažljivo.",
+        "english": "I listened carefully to your story about childhood in the village."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ti si pričala Amiri o selu prekrasno danas ovdje.",
+        "english": "You told Amira about the village beautifully today right here now."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the helper or cook form",
+      "prompt": "Match each past helping or cooking form to the person it describes.",
+      "items": [
+        {
+          "left": "pomagala",
+          "right": "she helped, feminine singular"
+        },
+        {
+          "left": "pomagao",
+          "right": "he helped, masculine singular"
+        },
+        {
+          "left": "kuhala",
+          "right": "she cooked, feminine singular"
+        },
+        {
+          "left": "kuhao",
+          "right": "he cooked, masculine singular"
+        },
+        {
+          "left": "odrasla",
+          "right": "she grew up, feminine"
+        },
+        {
+          "left": "pekla",
+          "right": "she baked, feminine singular"
+        },
+        {
+          "left": "radila",
+          "right": "she worked, feminine singular"
+        },
+        {
+          "left": "slušala",
+          "right": "she listened, feminine singular"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the village word",
+      "prompt": "Match each village word to the place or time it names in the lesson.",
+      "items": [
+        {
+          "left": "selo",
+          "right": "the village countryside place"
+        },
+        {
+          "left": "baka",
+          "right": "grandma of the house"
+        },
+        {
+          "left": "djed",
+          "right": "grandpa of the house"
+        },
+        {
+          "left": "bašta",
+          "right": "the garden with beds"
+        },
+        {
+          "left": "kuća",
+          "right": "the village house building"
+        },
+        {
+          "left": "polje",
+          "right": "the open field countryside"
+        },
+        {
+          "left": "nedjelja",
+          "right": "Sunday morning time"
+        },
+        {
+          "left": "djetinjstvo",
+          "right": "childhood years long ago"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write village in Bosnian for na selu in a sentence.",
+      "hint": "Locative selu after na",
+      "answer": "selo"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write grandma in Bosnian for kod babe in a sentence.",
+      "hint": "Genitive babe after kod",
+      "answer": "baka"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write garden in Bosnian for u bašti in a sentence.",
+      "hint": "Locative bašti after u",
+      "answer": "bašta"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write house in Bosnian for kuća moje babe.",
+      "hint": "Small village house long ago",
+      "answer": "kuća"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write field in Bosnian for poljem in a sentence.",
+      "hint": "Instrumental poljem for walking",
+      "answer": "polje"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write Sunday in Bosnian for u nedjelju morning time.",
+      "hint": "Sunday bread morning",
+      "answer": "nedjelja"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write helped for a woman in Ana je ___ baki jučer.",
+      "hint": "Feminine form pomagala",
+      "answer": "pomagala"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write helped for a man in Emir je ___ djedu jučer.",
+      "hint": "Masculine form pomagao",
+      "answer": "pomagao"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write cooked for a woman in Amira je ___ kahvu jučer.",
+      "hint": "Feminine form kuhala",
+      "answer": "kuhala"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write cooked for a man in Emir je ___ ručak jučer.",
+      "hint": "Masculine form kuhao",
+      "answer": "kuhao"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write to help in Bosnian as the verb before past forms.",
+      "hint": "Infinitive pomagati for helping",
+      "answer": "pomagati"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write to cook in Bosnian as the verb before past forms.",
+      "hint": "Infinitive kuhati for cooking",
+      "answer": "kuhati"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write childhood in Bosnian for o djetinjstvu in a sentence.",
+      "hint": "Locative after o in storytelling",
+      "answer": "djetinjstvo"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write weekend in Bosnian for za vikend in a sentence.",
+      "hint": "Short village visit time",
+      "answer": "vikend"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write I grew up in the village every summer in Bosnian.",
+      "hint": "Ja sam odrasla plus na selu",
+      "answer": "Ja sam odrasla na selu svako ljeto."
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write you helped grandma in the kitchen every morning in Bosnian.",
+      "hint": "Ti si pomagala baki plus kuhinji",
+      "answer": "Ti si pomagala baki u kuhinji svako jutro."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write grandma cooked coffee after lunch every day in Bosnian.",
+      "hint": "Baka je kuhala kahvu plus poslije ručka",
+      "answer": "Baka je kuhala kahvu poslije ručka svaki dan."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write what did grandma cook for lunch on Sunday in Bosnian.",
+      "hint": "Šta je baka kuhala plus za ručak",
+      "answer": "Šta je baka kuhala za ručak u nedjelju?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Baka at the heart of the village house",
+      "body": "A baka often sits at the heart of a village house because her kitchen feeds three generations under one roof. Amira childhood summers at her grandma home begin with garden work and end with lunch cooked for everybody afterwards. Children learn small jobs beside baka in the bašta and the kuhinja before they ever sit down to eat together. Ana therefore retells baka first because every village story in this lesson grows from her house and hands.\n\nGrandma authority in such a house is gentle rather than loud in Bosnian family storytelling today. Baka kuhala ručak za Amiru and za djeda in one calm sentence that feeds the whole family at midday. A child who pomagala baki in the kitchen earns praise, hot bread, and a story worth retelling years later. Amira still tells those summers proudly because baka kitchen taught her both work and Bosnian speech together.",
+      "bodyBs": "Baka često sjedi u srcu kuće na selu jer njena kuhinja hrani tri generacije ispod jednog krova. Amirina ljeta djetinjstva kod babe počinju radom u bašti i završavaju ručkom kuhanim za sve poslije toga. Djeca male poslove uz baku uče u bašti i kuhinji prije nego ikad sjednu jesti za sto porodice. Ana zato baku pripovijeda prvu jer svaka priča o selu u ovoj lekciji raste iz njene kuće i ruku.\n\nAutoritet bake u takvoj kući je nježan radije nego glasan u bosanskom porodičnom pripovijedanju. Baka je kuhala ručak za Amiru i za djeda u jednoj mirnoj rečenici koja u podne hrani cijelu porodicu. Dijete koje je pomagalo baki u kuhinji zaslužuje pohvalu, vrući hljeb i priču vrijednu pripovijedanja godinama poslije. Amira ta ljeta i danas ponosno priča jer ju je bakina kuhinja zajedno naučila poslu i bosanskom govoru.",
+      "imageId": "funfact-mioe-village-jpg"
+    },
+    {
+      "title": "Sunday bread smells of finished mornings",
+      "body": "Sunday bread carries a special smell in village stories because nedjelja morning baking feels like a family ceremony. Grandma baked bread on Sunday morning early in the small kitchen before field work began that day. Amira remembers that smell whenever she retells her childhood summers at grandma house in the village countryside. Ana therefore places nedjelja beside pekla when she retells the weekend back to Emir at the café table.\n\nBread baking also gives a learner one feminine past verb pekla that sits easily beside kuhala in retellings. Amira can therefore move from baka kuhala ručak to baka je pekla hljeb without changing the subject in her story. Emir hears both verbs and pictures one woman feeding a whole village house from a small warm kitchen. A Sunday loaf thus becomes a vocabulary anchor that carries food, family, and past tense together today.",
+      "bodyBs": "Nedjeljni hljeb nosi poseban miris u pričama o selu jer pečenje nedjeljom ujutro djeluje kao porodična ceremonija. Baka je pekla hljeb u nedjelju ujutro rano u maloj kuhinji prije nego je počeo rad u polju. Amira se tog mirisa sjeća svaki put kad pripovijeda svoja ljeta djetinjstva kod babe u kući na selu. Ana zato riječ nedjelja smješta uz glagol pekla kad vikend Emiru pripovijeda nazad za stolom kafića.\n\nPečenje hljeba također učeniku daje jedan ženski glagol u prošlom vremenu pekla koji lako sjedi uz kuhala u pripovijedanju. Amira zato može od oblika baka je kuhala ručak prijeći na oblik baka je pekla hljeb bez promjene subjekta priče. Emir čuje oba glagola i zamišlja jednu ženu koja iz male tople kuhinje hrani cijelu kuću na selu. Nedjeljna vekna zato postaje sidro rječnika koje nosi hranu, porodicu i prošlo vrijeme."
+    },
+    {
+      "title": "Garden mornings teach helping verbs",
+      "body": "Garden mornings teach helping verbs because a child in a bašta always carries, waters, or gathers something useful. Amira pomagala baki after gathering vegetables that djed had worked among all morning in the garden beds. Emir pomagao djedu when he visited a village house and copied the same morning rhythm in the bašta. Ana therefore hears pomagala and pomagao as garden sounds before she hears them as grammar labels afterwards.\n\nA bašta also gives listeners concrete places for locative endings such as bašti after u in helping sentences. Ana je pomagala baki u kuhinji moves the same helping verb from garden beds into the warm kitchen afterwards. Emir je pomagao djedu u bašti keeps the masculine helper inside the garden scene that morning in the village. Small jobs repeated daily therefore become the calmest past tense sentences a beginner can retell aloud today.",
+      "bodyBs": "Jutra u bašti uče glagole pomaganja jer dijete u bašti uvijek nešto korisno nosi, zalijeva ili skuplja. Amira je pomagala baki poslije skupljanja povrća među kojim je djed cijelo jutro radio u gredicama bašte. Emir je pomagao djedu kad je posjećivao kuću na selu i isto jutarnje ritam u bašti kopirao kao dječak. Ana zato oblike pomagala i pomagao čuje kao zvukove bašte prije nego ih poslije čuje kao gramatičke oznake.\n\nBašta slušaocima daje mjesta za lokativne završetke kao oblik bašti u rečenicama pomaganja. Oblik ana je pomagala baki u kuhinji isti glagol pomaganja pomiče s gredica bašte u toplu kuhinju poslije toga. Oblik emir je pomagao djedu u bašti muškog pomagača drži unutar scene bašte toga jutra na selu u priči. Mali poslovi ponavljani svakodnevno zato postaju najmirnije rečenice prošlog vremena koje početnik danas može naglas pripovijedati."
+    },
+    {
+      "title": "Retelling a childhood proves listening",
+      "body": "Retelling a childhood story proves listening because the reteller must carry another person past inside her own mouth. Ana changes ja sam odrasla to ti si odrasla when she gives Amira childhood back to its rightful owner at the table. The verb odrasla stays feminine while sam and si rotate, so both women sound correct inside one village story today. Emir therefore hears listening become speaking in the most honest possible café classroom setting after lunch.\n\nAmira smiles at that retelling because her bašta, her polje, and her baka kitchen now travel safely in Ana sentences. A story told once can fade from memory, yet a story retold aloud joins the reteller permanent Bosnian vocabulary. Ana will therefore remember pomagala, kuhala, and odrasla long after the café table has been cleared of cups. Village summers thus become lasting grammar for a Sarajevo learner who listened with both ears today.",
+      "bodyBs": "Pripovijedanje priče o djetinjstvu dokazuje slušanje jer pripovjedač tuđu prošlost mora nositi unutar sopstvenih usta za sto. Ana mijenja oblik ja sam odrasla u ti si odrasla kad Amirino djetinjstvo vraća njegovoj pravoj vlasnici za stolom kafića. Glagol odrasla ostaje ženski dok se sam i si okreću pa obje žene danas unutar jedne priče o selu zvuče tačno. Emir zato slušanje čuje kako postaje govorenje u najpoštenijem okruženju učionice kafića poslije ručka.\n\nAmira se tom pripovijedanju smiješi jer njena bašta, njeno polje i bakina kuhinja sada sigurno putuju u Aninim rečenicama. Priča ispričana jednom može izblijedjeti iz sjećanja, a ipak priča pripovijedana naglas pridružuje se Aninom rječniku. Ana će zato oblike pomagala, kuhala i odrasla pamtiti davno nakon što sto kafića bude očišćen od šoljica. Ljeta na selu zato postaju trajna gramatika za učenicu koja je slušala obama ušima."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 5"
+    },
+    {
+      "label": "Next. Lesson 6. Greške i isprike",
+      "url": "/learn",
+      "note": "Mistakes and apologies comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 5 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does selo mean in Amira childhood story in the village lesson?",
+        "options": [
+          "A city district",
+          "A village countryside",
+          "A café kitchen",
+          "A garden bed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Selo means a village and ana je odrasla na selu kod svoje babe svako ljeto places Amira childhood there. The locative selu follows na because she grew up inside that village place.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "What does baka mean in the village family vocabulary of this lesson?",
+        "options": [
+          "A young mother",
+          "A grandma grandmother",
+          "A café owner",
+          "A market seller"
+        ],
+        "correctIndex": 1,
+        "explanation": "Baka means grandma and amira je išla kod babe na selo svako ljeto davno starts her village summers. Kod babe takes the genitive because she went to grandma house in the village.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Which sentence correctly says that Ana helped grandma in the kitchen yesterday?",
+        "options": [
+          "Ana je pomagao baki u kuhinji jučer",
+          "Ana je pomagala baki u kuhinji jučer",
+          "Ana sam pomagala baki u kuhinji jučer",
+          "Ana si pomagala baki u kuhinji jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je pomagala baki u kuhinji jučer cijelo jutro matches a feminine helper with pomagala and baki in the dative. Emir uses pomagao djedu when he helps grandpa in the matching masculine sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "Which sentence correctly says that Emir helped grandpa in the garden yesterday?",
+        "options": [
+          "Emir je pomagala djedu u bašti jučer",
+          "Emir je pomagao djedu u bašti jučer",
+          "Emir sam pomagao djedu u bašti jučer",
+          "Emir si pomagao djedu u bašti jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je pomagao djedu u bašti jučer cijelo jutro matches a masculine helper with pomagao and djedu in the dative. The garden place bašti stays in the locative after u in that sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "What does bašta mean in the village morning scenes of this lesson?",
+        "options": [
+          "A kitchen stove",
+          "A garden with beds",
+          "A field of wheat",
+          "A village house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bašta means a garden and baka je radila u bašti cijelo jutro na selu sama places grandma work there. Amira gathers vegetables in that garden before helping baka in the kitchen afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "Which sentence correctly says that Amira cooked coffee for grandma yesterday morning?",
+        "options": [
+          "Amira je kuhala kahvu za baku jučer ujutro",
+          "Amira je kuhao kahvu za baku jučer ujutro",
+          "Amira je kuhali kahvu za baku jučer ujutro",
+          "Amira sam kuhala kahvu za baku jučer ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira je kuhala kahvu za baku jučer ujutro rano matches a feminine cook with kuhala and kahvu accusative. Baku stays accusative after za because Amira cooked for grandma herself.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Which sentence correctly says that Emir cooked lunch for grandpa yesterday?",
+        "options": [
+          "Emir je kuhala ručak za djeda jučer",
+          "Emir je kuhao ručak za djeda jučer",
+          "Emir je kuhale ručak za djeda jučer",
+          "Emir sam kuhao ručak za djeda jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je kuhao ručak za djeda jučer u kuhinji matches a masculine cook with kuhao in the sentence. Djeda stays accusative after za because Emir cooked lunch for grandpa there.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "How must kuhala change when a man cooks lunch in a village kitchen story?",
+        "options": [
+          "Kuhala becomes kuhao for him",
+          "Kuhala stays for everybody",
+          "Kuhala becomes kuhale always",
+          "Kuhala becomes kuha today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuhao is the masculine past form when a man such as Emir cooks lunch in the village kitchen. Kuhala belongs to baka, Amira, and Ana in matching feminine cooking sentences at the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does kuća mean in the sentence about Amira grandma village home?",
+        "options": [
+          "A garden bed",
+          "A house building",
+          "A field path",
+          "A kitchen stove"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kuća moje babe je bila mala na selu davno names the small village house of grandma in the lesson. Bila agrees with kuća because a house is feminine in Bosnian grammar here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "What does djetinjstvo mean when Amira tells her village childhood story?",
+        "options": [
+          "A Sunday loaf",
+          "A childhood period",
+          "A garden morning",
+          "A field walk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Djetinjstvo means childhood and amira je pričala o djetinjstvu na selu kod babe opens her storytelling. Ana retells that same djetinjstvo with slušala after listening carefully today at the café.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Which sentence correctly retells that Amira grew up at grandma house every summer?",
+        "options": [
+          "Ti si odrasla na selu kod svoje babe svako ljeto",
+          "Ti si odrastao na selu kod svoje babe svako ljeto",
+          "Ti sam odrasla na selu kod svoje babe svako ljeto",
+          "Ti je odrasla na selu kod svoje babe svako ljeto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti si odrasla na selu kod svoje babe svako ljeto retells Amira childhood with si for you listening. Amira herself begins ja sam odrasla when she owns the finished summers in her story.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q12",
+        "question": "Who baked bread on Sunday morning in the dialogue retelling?",
+        "options": [
+          "Emir baked the bread early",
+          "Grandma baked the bread early",
+          "Ana baked the bread early",
+          "Djed baked the bread early"
+        ],
+        "correctIndex": 1,
+        "explanation": "Baka je pekla hljeb u nedjelju ujutro rano sama tells grandma baking Sunday bread in the dialogue. Pekla carries the feminine form for baka in that warm village kitchen scene.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does polje mean when Amira walked with grandpa every morning?",
+        "options": [
+          "A kitchen table",
+          "A field countryside",
+          "A garden bed",
+          "A house door"
+        ],
+        "correctIndex": 1,
+        "explanation": "Poljem s djedom svako jutro na selu places Amira walks through the field with grandpa every morning. Poljem carries the instrumental form because she walked through that open field place.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Which sentence correctly says that grandma worked in the garden all morning?",
+        "options": [
+          "Baka je radio u bašti cijelo jutro na selu",
+          "Baka je radila u bašti cijelo jutro na selu",
+          "Baka sam radila u bašti cijelo jutro na selu",
+          "Baka si radila u bašti cijelo jutro na selu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Baka je radila u bašti cijelo jutro na selu sama matches a feminine subject with radila in the sentence. Ana retells that garden morning when she follows Amira childhood story back to her.",
+        "skill": "listening"
+      },
+      {
+        "id": "q15",
+        "question": "What did Amira do after lunch every day in the dialogue storytelling?",
+        "options": [
+          "She cooked coffee for grandma",
+          "She baked bread for grandpa",
+          "She walked the field alone",
+          "She opened the café door"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja sam kuhala kahvu za baku poslije ručka svaki dan shows Amira cooking coffee after lunch daily. Kuhala and kahvu stay correct because she cooked the coffee itself for grandma.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "How do you ask what grandma cooked for lunch on Sunday morning?",
+        "options": [
+          "Šta je baka kuhala za ručak u nedjelju",
+          "Šta je baka kuhao za ručak u nedjelju",
+          "Šta sam baka kuhala za ručak u nedjelju",
+          "Šta si baka kuhala za ručak u nedjelju"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šta je baka kuhala za ručak u nedjelju ujutro rano asks about grandma feminine cooking with je and kuhala. Emir uses that question from his listening chair beside Ana and Amira today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q17",
+        "question": "Which person form belongs in ti si ___ when Ana retells Amira helping grandma?",
+        "options": [
+          "Pomagao for a man only",
+          "Pomagala for a woman helper",
+          "Pomagali for a mixed group",
+          "Pomagale for women only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ti si pomagala baki u kuhinji svako jutro na selu retells Amira helping with the feminine pomagala. Ana keeps that form because Amira is the woman helper inside the village kitchen scene.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does vikend mean in Ana going to the village in this lesson?",
+        "options": [
+          "A Sunday loaf",
+          "A weekend visit",
+          "A garden job",
+          "A field walk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vikend is the weekend and ana je išla na selo za vikend kod Amire places a short village visit. Kod Amire takes the genitive because Ana visited Amira there that finished weekend.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Which sentence shows Ana listening carefully to Amira childhood story?",
+        "options": [
+          "Ja sam slušala tvoju priču o djetinjstvu pažljivo",
+          "Ja sam slušao tvoju priču o djetinjstvu pažljivo",
+          "Ja sam slušali tvoju priču o djetinjstvu pažljivo",
+          "Ja je slušala tvoju priču o djetinjstvu pažljivo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja sam slušala tvoju priču o djetinjstvu na selu pažljivo shows Ana listening as a woman at the table. Slušala carries the feminine form because Ana herself heard the whole village story today.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Why does odrasla stay steady when Ana retells Amira childhood with ti si?",
+        "options": [
+          "Because both speakers are women",
+          "Because odrasla names the village",
+          "Because si means grandma",
+          "Because selo is masculine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Odrasla stays steady because both Amira and Ana are women describing the same village childhood summers. Sam changes to si in second place while the feminine long verb itself remains unchanged.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "What does nedjelja add beside pekla in the Sunday bread sentence?",
+        "options": [
+          "It names the garden bed",
+          "It names Sunday morning time",
+          "It names the field worker",
+          "It names the kitchen door"
+        ],
+        "correctIndex": 1,
+        "explanation": "U nedjelju ujutro rano names Sunday morning beside pekla in baka je pekla hljeb u nedjelju ujutro rano. That time phrase anchors the finished baking inside Amira childhood village story clearly.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence correctly says that grandpa walked through the field alone yesterday?",
+        "options": [
+          "Djed je hodao poljem cijelo jutro na selu sam",
+          "Djed je hodala poljem cijelo jutro na selu sam",
+          "Djed je hodali poljem cijelo jutro na selu sam",
+          "Djed sam hodao poljem cijelo jutro na selu sam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Djed je hodao poljem cijelo jutro na selu sam matches a masculine walker with hodao in the sentence. Poljem carries the instrumental because he walked through the field that morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "How does Ana prove listening when she retells baka Sunday cooking to Emir?",
+        "options": [
+          "She answers from Amira scenes",
+          "She forgets the kitchen details",
+          "She borrows present tense verbs",
+          "She asks for the dictionary"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana answers from Amira scenes about baka kuhala ručak and baka je pekla hljeb on Sunday morning. Every retold detail proves she listened carefully to the whole village childhood story today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "What does the village bašta give Amira childhood story in culture terms?",
+        "options": [
+          "Honest work ending in food",
+          "A bus ticket to Travnik",
+          "A café table debate",
+          "A price in maraka"
+        ],
+        "correctIndex": 0,
+        "explanation": "The bašta gives Amira childhood honest work that ends with food cooked for the family afterwards at lunch. Those garden mornings become proud scenes she retells whenever friends ask about her village summers.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "selo",
+      "english": "village",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "baka",
+      "english": "grandma",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "djed",
+      "english": "grandpa",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "bašta",
+      "english": "garden",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "kuća",
+      "english": "house",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "pomagati",
+      "english": "to help someone",
+      "partOfSpeech": "verb",
+      "day": 5
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "partOfSpeech": "verb",
+      "day": 5
+    },
+    {
+      "bosnian": "pomagao",
+      "english": "helped, masculine singular",
+      "partOfSpeech": "participle",
+      "day": 5
+    },
+    {
+      "bosnian": "pomagala",
+      "english": "helped, feminine singular",
+      "partOfSpeech": "participle",
+      "day": 5
+    },
+    {
+      "bosnian": "kuhala",
+      "english": "cooked, feminine singular",
+      "partOfSpeech": "participle",
+      "day": 5
+    },
+    {
+      "bosnian": "kuhao",
+      "english": "cooked, masculine singular",
+      "partOfSpeech": "participle",
+      "day": 5
+    },
+    {
+      "bosnian": "odrasti",
+      "english": "to grow up",
+      "partOfSpeech": "verb",
+      "day": 5
+    },
+    {
+      "bosnian": "djetinjstvo",
+      "english": "childhood",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "polje",
+      "english": "field",
+      "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "nedjelja",
+      "english": "Sunday",
+      "partOfSpeech": "noun",
+      "day": 5
+    }
+  ],
+  "images": [
+    {
+      "id": "detail-haystacks-in-lukomir-3887503164-jpg",
+      "alt": "Kilim palette polygon painting of haystacks standing in the fields around Lukomir village in Bosnia.",
+      "localPath": "/images/book2/day-05-detail-haystacks-in-lukomir-3887503164-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Haystacks_in_Lukomir_%283887503164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHaystacks_in_Lukomir_%283887503164%29.jpg",
+      "author": "NH53",
+      "license": "CC BY 2.0",
+      "credit": "Haystacks, Lukomir"
+    },
+    {
+      "id": "hero-lukomir-itoraa-02-jpg",
+      "alt": "Kilim palette polygon painting of houses and fields in the mountain village of Lukomir in Bosnia.",
+      "localPath": "/images/book2/day-05-hero-lukomir-itoraa-02-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lukomir%2C_%C5%BDitora%C4%91a_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ALukomir%2C_%C5%BDitora%C4%91a_02.jpg",
+      "author": "Miljan Simonović",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lukomir village, Bosnia"
+    },
+    {
+      "id": "conversation-lukomir-itoraa-03-jpg",
+      "alt": "Kilim palette polygon painting of a red village house with a fenced yard in Lukomir in Bosnia.",
+      "localPath": "/images/book2/day-05-conversation-lukomir-itoraa-03-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lukomir%2C_%C5%BDitora%C4%91a_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ALukomir%2C_%C5%BDitora%C4%91a_03.jpg",
+      "author": "Miljan Simonović",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lukomir village, Bosnia"
+    },
+    {
+      "id": "funfact-mioe-village-jpg",
+      "alt": "Kilim palette polygon painting of Mioče village houses among green fields in Bosnia.",
+      "localPath": "/images/book2/day-05-funfact-mioe-village-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mio%C4%8De_Village.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMio%C4%8De_Village.JPG",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mioče village, Bosnia"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      },
+      {
+        "bosnian": "Bosanski jezik.",
+        "english": "Bosnian language."
+      },
+      {
+        "bosnian": "Zdravo!",
+        "english": "Hello!"
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Tell what baka did yesterday with radila, kuhala, and pekla in three complete past sentences.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write pomagala, pomagao, kuhala, and kuhao beside baki and djedu with the correct people after each.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite priču o djetinjstvu na selu partneru i promijenite ja sam u ti si u svakoj rečenici naglas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every kuhala and pomagala without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

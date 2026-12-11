@@ -24,7 +24,7 @@
       "id": "bosnian-editor",
       "name": "Bosnian language editor",
       "output": "review",
-      "instruction": "Audit every Bosnian form, translation, accent, pronunciation, dialogue line, quiz answer, and dictionary entry. Report concrete corrections with JSON paths and replacement text. Do not rewrite unrelated English prose."
+      "instruction": "Audit every Bosnian form, translation, accent, pronunciation, dialogue line, quiz answer, and dictionary entry. Report concrete corrections with JSON paths and replacement text. Do not rewrite unrelated English prose. Flag Emir saying Želim Emira. Flag piće used as drinks (must be pije). Flag accusative called locative or lokativ. Flag first-person self-object name drills."
     },
     {
       "id": "pedagogy-editor",
@@ -36,7 +36,7 @@
       "id": "fact-checker",
       "name": "Bosnia fact checker",
       "output": "review",
-      "instruction": "Audit culture, civicContext, funFacts, geography, contemporary claims, image references, and learnMore links. Flag claims that need a source or safer wording. Never fabricate a citation, image, URL, or attribution."
+      "instruction": "Audit culture, civicContext, funFacts, geography, contemporary claims, image references, and learnMore links. Flag claims that need a source or safer wording. Never fabricate a citation, image, URL, or attribution. Flag invented infrastructure. Gacko is known for TE Gacko, a coal-fired thermal plant on Gatačko polje, not a hydroelectric plant named Zetva on the Bistrica, and not a Trebišnjica hydro plant. Flag coat-of-arms animals and town mix-ups (Gacko vs Jajce)."
     },
     {
       "id": "copy-editor",

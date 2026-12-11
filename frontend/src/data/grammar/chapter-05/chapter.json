@@ -5,817 +5,954 @@
   "titleEn": "With, calling, the map",
   "theme": "S kahvom and Emire finish with and calling, then one map points the little words at jobs you already own.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Pedagogy polish after Fact Checker. Preserved Bosnian-editor instrumental/vocative forms (kahvom/Emirom/Anom/Emire/Ano/Amiro/autom and related lines). Fixed whyHere double-with, pests/trick slogan dumps, knownLine question mark. Vocab heads confirmed dictionary/list forms. Status draft; reviewedAt null. Soft-gap 0-8 pass 2026-09-09T14:59:41Z: t10 → Amiro vocative (look undrilled). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 60,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. English hangs with in front and uses a bare name to shout. Bosnian dresses both, then gives you one chart that points each English habit at a job you already learned."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because with coffee and hey Emir keep coffee and Emir almost still. You add with, or you just raise your voice. Bosnian moves the ending again. Kahva becomes kahvom after s, and Emir becomes Emire when you call him. Schools call those jobs instrumental and vokativ. You can keep saying with and calling. The map at the end is not a new pile. It is a street index for the jobs from Chapters 2 through 5."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already called Emir by name with Emire, koliko je sati, which means Emir, what time is it? That e on Emire is today’s calling mark on a he-pile person. The new twin is with. Amira can say Dolazim s kahvom, which means I am coming with coffee, when the cup travels with her. Kahvom is still she. It is not kahvu and not kahve.",
-    "speaker": "Ana",
-    "bosnian": "Emire, koliko je sati?",
-    "english": "Emir, what time is it?"
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "She-pile words swap that final a for om in the with job. Kahva becomes kahvom, and kuća becomes kućom. He-pile words usually take om too, so most becomes mostom and Emir becomes Emirom. Leftover words usually take om or em, so pivo becomes pivom and more becomes morem. Put s or sa in front when English says with. The calling job is smaller than the with job. Emir becomes Emire, Ana often becomes Ano, and Amira often becomes Amiro. Learn s kahvom and Emire first. Then read the map so each little word points at the right older job.",
-    "table": {
-      "headers": [
-        "Pile",
-        "List form",
-        "With"
-      ],
-      "rows": [
-        [
-          "she (ona)",
-          "kahva, kuća",
-          "kahvom, kućom"
-        ],
-        [
-          "he (on)",
-          "most, Emir",
-          "mostom, Emirom"
-        ],
-        [
-          "leftover (ono)",
-          "pivo, more",
-          "pivom, morem"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Three pests will trip you today. The first is S kahvu, which grabs the want-it form after with when the line needs kahvom. The second is calling Emir while leaving him as Emir in a shout across the room, when the calling form is Emire. The third pest is treating the map as seven new endings to memorize today. The map only points you back. U plus into still means the want-it job, nema still means the of job, and s still means the with job. Read the pointer and reuse the outfit you already own."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to invent a fresh ending every time you see a preposition. Prepositions are pickers, and they do not invent a parallel language. S picks with, iz picks from, and u picks into or in, while the next ending tells you which. The other trap is to mix calling with to. Emire is for calling him, and Emiru is for giving to him. If you hand coffee to Emire, you used the shout form in the give line.",
-    "table": {
-      "headers": [
-        "English habit",
-        "Little word tip",
-        "Job you already have"
-      ],
-      "rows": [
-        [
-          "name it",
-          "(none)",
-          "name-it list form"
-        ],
-        [
-          "want it / into",
-          "u + motion",
-          "want-it"
-        ],
-        [
-          "of / from / none",
-          "iz, od, nema",
-          "of / from / none"
-        ],
-        [
-          "to / in / on / about",
-          "give-to, u, na, o",
-          "to / at / about"
-        ],
-        [
-          "with",
-          "s / sa",
-          "with"
-        ],
-        [
-          "calling",
-          "(hey)",
-          "calling"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester had a with outfit on thing-words and a special calling form on names. Later English mostly dropped both on nouns. You kept with as a free word, and you call people with bare names plus tone of voice. You speak that later version.\n\nBosnian kept both marks. Instrumental is the with and by-means outfit. Vocative is the calling outfit. The map in this chapter is just honesty about prepositions. In older English the ending did more of the pointing. In your English the little word does more of the pointing. Bosnian still lets the ending finish the job the little word started."
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana sits down with Emir and Amira in an old town café, learns to say with coffee and to call a name across the street, and pins every case job she owns onto one small map.",
+  "learningGoals": {
+    "vocabulary": [
+      "Say s kahvom and s čajem for coffee and tea enjoyed together with another person at the table",
+      "Say s Anom and s Emirom for Ana and Emir as the people sitting beside you in the café",
+      "Use kod Amire and sa šećerom while you talk about visiting a home and sweetening a hot drink"
+    ],
+    "grammar": [
+      "Build the with form by adding om or em to she words and he words after the little word s",
+      "Call a person by name with the calling ending in Emire and prijatelju while Ana and Amira stay unchanged",
+      "Point every case job you already own at its place on one map from nominative through instrumental and vocative"
+    ],
+    "culture": [
+      "See a slow café sitting in the old town as the natural home of the with form in daily speech",
+      "Hear a name called across a narrow street as a normal warm opening rather than a shout of alarm",
+      "Carry the whole case map as street knowledge you can check against signs, tables, and doorways"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "kahva",
-      "english": "coffee",
-      "pronunciation": "KAH-hvah",
-      "partOfSpeech": "noun",
-      "example": "Dolazim s kahvom."
+      "bosnian": "s kahvom",
+      "english": "with coffee",
+      "pronunciation": "s KAH-vom",
+      "partOfSpeech": "phrase",
+      "example": "Emir sjedi s kahvom u kafiću i čeka Anu strpljivo."
     },
     {
-      "bosnian": "Emir",
-      "english": "Emir",
-      "pronunciation": "EH-meer",
+      "bosnian": "s čajem",
+      "english": "with tea",
+      "pronunciation": "s CHAH-yem",
+      "partOfSpeech": "phrase",
+      "example": "Amira čeka Anu s čajem u malom kafiću rano ujutro."
+    },
+    {
+      "bosnian": "s Anom",
+      "english": "with Ana",
+      "pronunciation": "s AH-nom",
+      "partOfSpeech": "phrase",
+      "example": "Emir pije kahvu s Anom u kafiću kod Sebilja svako jutro."
+    },
+    {
+      "bosnian": "s Emirom",
+      "english": "with Emir",
+      "pronunciation": "s EH-mee-rom",
+      "partOfSpeech": "phrase",
+      "example": "Ana sjedi s Emirom za malim stolom u staroj čaršiji."
+    },
+    {
+      "bosnian": "s prijateljem",
+      "english": "with a friend (one man)",
+      "pronunciation": "s pree-YAH-teh-lyem",
+      "partOfSpeech": "phrase",
+      "example": "Ana pije čaj s prijateljem u kafiću kraj stare ulice."
+    },
+    {
+      "bosnian": "s prijateljima",
+      "english": "with friends (several people)",
+      "pronunciation": "s pree-yah-teh-LYEE-mah",
+      "partOfSpeech": "phrase",
+      "example": "Emir sjedi s prijateljima u kafiću i pije kahvu polako."
+    },
+    {
+      "bosnian": "sa šećerom",
+      "english": "with sugar",
+      "pronunciation": "sah SHEH-cheh-rom",
+      "partOfSpeech": "phrase",
+      "example": "Ana pije kahvu sa šećerom u kafiću rano ujutro danas."
+    },
+    {
+      "bosnian": "olovkom",
+      "english": "with a pencil",
+      "pronunciation": "oh-LOV-kom",
       "partOfSpeech": "noun",
-      "example": "Emire, koliko je sati?"
+      "example": "Ana piše bilježnicu olovkom kod kuće svako jutro."
+    },
+    {
+      "bosnian": "s knjigom",
+      "english": "with a book",
+      "pronunciation": "s KNYEE-gom",
+      "partOfSpeech": "phrase",
+      "example": "Emir čita novine s knjigom na stolu u kafiću."
+    },
+    {
+      "bosnian": "Emire",
+      "english": "Emir! (calling him by name)",
+      "pronunciation": "EH-mee-reh",
+      "partOfSpeech": "noun",
+      "example": "Zdravo, Emire! Ana čeka tebe kod Sebilja danas."
+    },
+    {
+      "bosnian": "prijatelju",
+      "english": "friend! (calling a friend)",
+      "pronunciation": "pree-yah-TEH-lyoo",
+      "partOfSpeech": "noun",
+      "example": "Ana kaže hvala prijatelju i sjeda s njim za sto."
     },
     {
       "bosnian": "Ana",
-      "english": "Ana",
+      "english": "Ana! (calling Ana, form stays the same)",
       "pronunciation": "AH-nah",
+      "partOfSpeech": "proper noun",
+      "example": "Emir kaže Ana i pokazuje joj sto u kafiću pored ulice."
+    },
+    {
+      "bosnian": "kod Amire",
+      "english": "at Amira's place",
+      "pronunciation": "kod AH-mee-reh",
+      "partOfSpeech": "phrase",
+      "example": "Emir je kod Amire i pije kahvu u kuhinji danas."
+    },
+    {
+      "bosnian": "u džezvi",
+      "english": "in the coffee pot",
+      "pronunciation": "oo JEZ-vee",
+      "partOfSpeech": "phrase",
+      "example": "Kahva je u džezvi na malom stolu pored prozora."
+    },
+    {
+      "bosnian": "na stolu",
+      "english": "on the table",
+      "pronunciation": "nah STOH-loo",
+      "partOfSpeech": "phrase",
+      "example": "Knjiga je na stolu u maloj sobi kod kuće danas."
+    },
+    {
+      "bosnian": "karta",
+      "english": "map",
+      "pronunciation": "KAR-tah",
       "partOfSpeech": "noun",
-      "example": "Ano, gdje je kahva?"
-    },
-    {
-      "bosnian": "pivo",
-      "english": "beer",
-      "pronunciation": "PEE-vo",
-      "partOfSpeech": "noun",
-      "example": "Sjedim s pivom."
-    },
-    {
-      "bosnian": "auto",
-      "english": "car",
-      "pronunciation": "OW-toh",
-      "partOfSpeech": "noun",
-      "example": "Idem autom."
-    },
-    {
-      "bosnian": "Amira",
-      "english": "Amira",
-      "pronunciation": "ah-MEE-rah",
-      "partOfSpeech": "noun",
-      "example": "Amiro, molim kahvu."
-    },
-    {
-      "bosnian": "sati",
-      "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form",
-      "partOfSpeech": "phrase",
-      "example": "Emire, koliko je sati?"
-    },
-    {
-      "bosnian": "kahvom",
-      "english": "I am coming with coffee",
-      "partOfSpeech": "phrase",
-      "example": "Dolazim s kahvom."
-    },
-    {
-      "bosnian": "Anom",
-      "english": "I am going with Ana",
-      "partOfSpeech": "phrase",
-      "example": "Idem s Anom."
-    },
-    {
-      "bosnian": "Emirom",
-      "english": "I am going with Emir",
-      "partOfSpeech": "phrase",
-      "example": "Idem s Emirom."
-    },
-    {
-      "bosnian": "kahvu",
-      "english": "Amira, coffee please",
-      "partOfSpeech": "phrase",
-      "example": "Amiro, molim kahvu."
-    },
-    {
-      "bosnian": "autom",
-      "english": "I go by car",
-      "partOfSpeech": "phrase",
-      "example": "Idem autom."
-    },
-    {
-      "bosnian": "pivom",
-      "english": "I am sitting with beer",
-      "partOfSpeech": "phrase",
-      "example": "Sjedim s pivom."
-    },
-    {
-      "bosnian": "mostu",
-      "english": "I talk with Emir about the bridge",
-      "partOfSpeech": "phrase",
-      "example": "Pričam s Emirom o mostu."
+      "example": "Emir gleda kartu grada na stolu u kafiću ujutro."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
-  ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
-      {
-        "speaker": "Ana",
-        "bosnian": "Emire, koliko je sati?",
-        "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Dolazim s kahvom.",
-        "english": "I am coming with coffee. Kahvom is the with form on the she-word."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Idem s Anom.",
-        "english": "I am going with Ana. Anom is with Ana."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Idem s Emirom.",
-        "english": "I am going with Emir. Emirom is with Emir, not the calling form."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Ano, gdje je kahva?",
-        "english": "Ana, where is the coffee? Ano is a common calling form for Ana."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Amiro, molim kahvu.",
-        "english": "Amira, coffee please. Amiro is calling Amira."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Idem autom.",
-        "english": "I go by car. Pest auto takes autom in the with and by-means job."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Sjedim s pivom.",
-        "english": "I am sitting with beer. Pivom is the with form on leftover pivo."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Pričam s Emirom o mostu.",
-        "english": "I talk with Emir about the bridge. With is Emirom. About is mostu from Chapter 4."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "S kahvom je bolje.",
-        "english": "It is better with coffee. Same she-word as Nema kahve and Želim kahvu, now in the with form."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Stojim na mostu s Anom.",
-        "english": "I stand on the bridge with Ana. At is mostu. With is Anom."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Iz Sarajeva idem u kuću s kahvom.",
-        "english": "From Sarajevo I go into the house with coffee. From, into, and with each pick a job you already own."
-      }
-    ]
-  },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "Ana is coming with coffee. Which form after s?",
-        "options": [
-          "kahvu",
-          "kahve",
-          "kahvom"
-        ],
-        "correctIndex": 2,
-        "explanation": "With needs kahvom."
-      },
-      {
-        "id": "t2",
-        "prompt": "You need to call Emir across the room. Which form?",
-        "options": [
-          "Emir",
-          "Emira",
-          "Emire"
-        ],
-        "correctIndex": 2,
-        "explanation": "Emire is calling. Emira was seeing him. Emiru was giving to him."
-      },
-      {
-        "id": "t3",
-        "prompt": "Emir is going with Ana. Which form?",
-        "options": [
-          "Ani",
-          "Anom",
-          "Ano"
-        ],
-        "correctIndex": 1,
-        "explanation": "With Ana is Anom. Ani was to Ana. Ano is calling."
-      },
-      {
-        "id": "t4",
-        "prompt": "Ana goes by car. Which form?",
-        "options": [
-          "auto",
-          "auta",
-          "autom"
-        ],
-        "correctIndex": 2,
-        "explanation": "Autom is the with and by-means form on pest auto."
-      },
-      {
-        "id": "t5",
-        "prompt": "Someone says S kahvu. What went wrong?",
-        "options": [
-          "They used want-it after with.",
-          "They needed the of form kahve.",
-          "Coffee switched piles."
-        ],
-        "correctIndex": 0,
-        "explanation": "With is kahvom, not kahvu."
-      },
-      {
-        "id": "t6",
-        "prompt": "You hand coffee to Emir while calling him Emire. What went wrong?",
-        "options": [
-          "No problem. Same job.",
-          "Calling Emire is not the to form Emiru.",
-          "He needs Ani."
-        ],
-        "correctIndex": 1,
-        "explanation": "Emire is the shout. Emiru is to Emir."
-      },
-      {
-        "id": "t7",
-        "prompt": "On the map, nema points to which job?",
-        "options": [
-          "With",
-          "Of / from / none",
-          "Calling"
-        ],
-        "correctIndex": 1,
-        "explanation": "Nema kahve. The map only points."
-      },
-      {
-        "id": "t8",
-        "prompt": "On the map, u plus motion into points to which job?",
-        "options": [
-          "At form from Chapter 4",
-          "Want-it form from Chapter 2",
-          "With form from today"
-        ],
-        "correctIndex": 1,
-        "explanation": "Idem u kuću. Into reuses want-it."
-      },
-      {
-        "id": "t9",
-        "prompt": "Emir is sitting with beer. Which form?",
-        "options": [
-          "pivo",
-          "piva",
-          "pivom"
-        ],
-        "correctIndex": 2,
-        "explanation": "S pivom. Leftover takes om here."
-      },
-      {
-        "id": "t10",
-        "prompt": "You call Amira across the cafe. Which form?",
-        "options": [
-          "Amira",
-          "Amiri",
-          "Amiro"
-        ],
-        "correctIndex": 2,
-        "explanation": "Amiro is the everyday calling form for Amira, same shelf as Emire and Ano."
-      }
-    ]
-  },
-  "quiz": {
-    "title": "Quick check",
-    "passPercent": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "question": "S kahvom uses which job?",
-        "options": [
-          "Want-it",
-          "Of and none",
-          "With",
-          "Calling"
-        ],
-        "correctIndex": 2,
-        "explanation": "Kahvom is the with form. S is the picker.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q2",
-        "question": "Emire, koliko je sati? Why Emire?",
-        "options": [
-          "It is to Emir",
-          "It is calling Emir",
-          "It is with Emir",
-          "It is of Emir"
-        ],
-        "correctIndex": 1,
-        "explanation": "That shout is the calling job, and Book 1 already used it.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q3",
-        "question": "Idem s Emirom versus Emire. What is the difference?",
-        "options": [
-          "No difference",
-          "Emirom is with. Emire is calling.",
-          "Both mean to Emir",
-          "Both mean from Emir"
-        ],
-        "correctIndex": 1,
-        "explanation": "With and calling are different outfits.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q4",
-        "question": "What does the preposition map do?",
-        "options": [
-          "Teaches seven brand-new endings tonight",
-          "Points little words at jobs you already learned",
-          "Replaces piles",
-          "Deletes Chapter 2"
-        ],
-        "correctIndex": 1,
-        "explanation": "The map is an index, not a second grammar.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q5",
-        "question": "Why is Idem autom correct?",
-        "options": [
-          "Auto is leftover and stays auto",
-          "The by-means job takes autom on that he-pile pest",
-          "Cars never take endings",
-          "It should be s auto"
-        ],
-        "correctIndex": 1,
-        "explanation": "Autom is with and by means. Pest auto still follows he habits.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q6",
-        "question": "Calling Ana across the café. Which form?",
-        "options": [
-          "Ana",
-          "Ani",
-          "Anom",
-          "Ano"
-        ],
-        "correctIndex": 3,
-        "explanation": "Ano is the everyday calling form for Ana, same shelf as Emire and Amiro.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t7",
-        "question": "On the map, nema points to which job?",
-        "options": [
-          "With",
-          "Of / from / none",
-          "Calling",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "Nema kahve. The map only points.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t8",
-        "question": "On the map, u plus motion into points to which job?",
-        "options": [
-          "At form from Chapter 4",
-          "Want-it form from Chapter 2",
-          "With form from today",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "Idem u kuću. Into reuses want-it.",
-        "skill": "grammar"
-      }
-    ]
-  },
-  "next": {
-    "body": "You now have with and calling, and one map that points iz, nema, u, na, o, and s at the jobs from Chapters 2 to 5. Coffee still lives in the she pile. The outfits are the only news. Chapter 6 is matching words like my that have to ride with kahva when the job changes. The notebook moves from endings on the noun to endings on the words that stick to it.",
-    "chapter": 6
-  },
-  "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "toast",
-    "afterNerd": "mapa"
-  },
-  "images": [
-    {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "S kahvom puts the with job on coffee, so the ending is om, not the want-it u."
-    },
-    {
-      "id": "toast",
-      "alt": "Polygon painting of friends toasting with glasses raised",
-      "localPath": "/images/book1/day-30-friends-toast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wedding_Glasses_%284005789482%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWedding_Glasses_%284005789482%29.jpg",
-      "author": "Rennett Stowe from USA",
-      "license": "CC BY 2.0",
-      "credit": "Friends toasting",
-      "grammarCaption": "Friends raise glasses with company, the same with job you hear in s Emirom and s Anom."
-    },
-    {
-      "id": "mapa",
-      "alt": "Polygon painting of a colorful map of Bosnia and Herzegovina with Sarajevo and Mostar marked",
-      "localPath": "/images/book1/day-05-bih-map.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnia_and_Herzegovina_location_map.svg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_location_map.svg",
-      "author": "NordNordWest",
-      "license": "CC BY-SA 3.0",
-      "credit": "Map of Bosnia and Herzegovina",
-      "grammarCaption": "The preposition map only points. Each little word sends you back to a job you already own."
-    }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "A person mid-call with a raised hand would sharpen Emire beside the toast photo. The Book 1 toast still teaches company with the with job."
-  ],
-  "storyBeat": "Ana works through with, calling, the map with Emir and Amira over coffee.",
-  "learningGoals": {
-    "vocabulary": [
-      "Reuse the same café words from Book 1 on today’s system.",
-      "Hear and say the sample lines in this chapter."
-    ],
-    "grammar": [
-      "S kahvom and Emire finish with and calling, then one map points the little words at jobs you already own.",
-      "Keep one system on the table. Do not open the next chapter early."
-    ],
-    "culture": [
-      "See the pattern in a real café or street line, not on a blank chart."
-    ]
-  },
   "grammar": [
     {
-      "title": "Today’s pattern",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. She-pile words swap that final a for om in the with job. Kahva becomes kahvom, and kuća becomes kućom. He-pile words usually take om too, so most becomes mostom and Emir becomes Emirom.",
+      "title": "With wears an ending",
+      "explanation": "English carries the whole idea of togetherness in the separate little word with, and Bosnian asks the noun to dress up for that job as well. The little word s stands in front, and then the noun takes om after a she word or em after certain he words in the same pile. Kahva becomes kahvom, so the whole phrase s kahvom means with coffee at a shared table.\n\nAna becomes Anom after s, and Emir becomes Emirom, because people follow the same ending pattern as the things in the lesson word set. Čaj becomes čajem with em, and prijatelj becomes prijateljem, because those endings sit behind soft consonant sounds in ordinary speech. Knjiga becomes knjigom and šećer becomes šećerom, so one small ending family covers books, sugar, coffee, and tea around the table.\n\nYou can also use the ending without s when the noun names the tool in your hand during the action. Ana writes with a pencil as piše olovkom, and the pencil does the writing beside her hand in that sentence. Learn the with form as a chunk you say at a café table, because togetherness is a mouth habit before it is a chart on paper.",
+      "explanationBs": "Engleski nosi cijelu ideju zajedništva u posebnoj maloj riječi with, a bosanski traži da se imenica također obuče za taj posao u rečenici. Mala riječ s stoji ispred, a zatim imenica uzima om iza riječi iz skupine ona ili em iza određenih riječi iz skupine on. Kahva postaje kahvom, pa cijela fraza s kahvom znači uz kahvu za zajedničkim stolom u kafiću.\n\nAna postaje Anom iza s, a Emir postaje Emirom, jer ljudi slijede isti obrazac završetka kao stvari iz malog skupa riječi u lekciji. Čaj postaje čajem s em, a prijatelj postaje prijateljem, jer ti završeci stoje iza mekih suglasničkih glasova u običnom govoru. Knjiga postaje knjigom, a šećer postaje šećerom, pa jedna mala porodica završetaka pokriva knjige, šećer, kahvu i čaj oko stola.\n\nMožete također koristiti završetak bez s kad imenica imenuje alat u vašoj ruci tokom radnje u rečenici. Ana piše olovkom, a olovka radi pisanje pored njene ruke u toj rečenici svaki put. Naučite oblik zajedništva kao frazu koju govorite za stolom u kafiću, jer zajedništvo je navika usta prije tabele na papiru.",
       "examples": [
         {
-          "bosnian": "Emire, koliko je sati?",
-          "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form."
+          "bosnian": "Emir sjedi s kahvom i čeka Anu u kafiću.",
+          "english": "Emir sits with coffee and waits for Ana in the café."
         },
         {
-          "bosnian": "Dolazim s kahvom.",
-          "english": "I am coming with coffee."
+          "bosnian": "Emir sjedi s čajem i čita novine na stolu.",
+          "english": "Emir sits with tea and reads the newspaper on the table."
         },
         {
-          "bosnian": "Idem s Anom.",
-          "english": "I am going with Ana."
+          "bosnian": "Ana piše olovkom u bilježnicu kod kuće.",
+          "english": "Ana writes with a pencil in her notebook at home."
+        },
+        {
+          "bosnian": "Emir čita s knjigom na stolu u kafiću.",
+          "english": "Emir reads with a book on the table in the café."
+        },
+        {
+          "bosnian": "Ana sjedi s prijateljima za velikim stolom danas.",
+          "english": "Ana sits with friends at a big table today."
         }
       ]
     },
     {
-      "title": "The English habit",
-      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because with coffee and hey Emir keep coffee and Emir almost still. You add with, or you just raise your voice. Bosnian moves the ending again.",
+      "title": "Calling a name changes its skirt",
+      "explanation": "English uses exactly the same word when you name a person and when you call that person across a street toward you. Bosnian often changes the final letter of a he name when the word is doing the calling job in a sentence. Emir becomes Emire in Zdravo, Emire, and that small e at the end is the whole signal that you are calling him.\n\nPrijatelj becomes prijatelju when you call a friend, and the u at the end does the same calling job for that word. Sin becomes sine and brat becomes brate, while gospodin becomes gospodine in a polite call across a counter. She names behave quietly in comparison, because Ana stays Ana and Amira stays Amira when you call them by name.\n\nTreat the calling form as the word you shout across stones with a smile, because that picture fixes the ending faster than a rule does. Ana already knows Zdravo, Emire from the street in the earlier lessons, and this chapter simply gives that sound its proper home. Say the calling name first in practice, and then use the ordinary name form when the person is simply sitting beside you.",
+      "explanationBs": "Engleski koristi tačno istu riječ kad imenujete čovjeka i kad tog čovjeka zovete preko ulice prema sebi u razgovoru. Bosanski često mijenja posljednje slovo muškog imena kad riječ radi posao zivanja u rečenici pred ljudima. Emir postaje Emire u pozdravu Zdravo, Emire, a to malo e na kraju jeste cijeli znak da ga zovete sebi.\n\nPrijatelj postaje prijatelju kad zovete prijatelja, a slovo u na kraju radi isti posao zivanja za tu riječ u govoru. Sin postaje sine, a brat postaje brate, dok gospodin postaje gospodine u pristojnom zivanju preko šaltera. Ime iz skupine ona ponaša se tiše u poređenju, jer Ana ostaje Ana i Amira ostaje Amira kad ih zovete po imenu.\n\nUzmite oblik zivanja kao riječ koju vičete preko kamena s osmijehom, jer ta slika pričvršćuje završetak brže od pravila na papiru. Ana već zna Zdravo, Emire s ulice iz ranijih lekcija i ovo poglavlje jednostavno daje tom zvuku njegov pravi dom. Recite prvo ime zivanja tokom vježbe, a zatim koristite običan oblik imena kad osoba jednostavno sjedi pored vas.",
       "examples": [
         {
-          "bosnian": "Idem s Emirom.",
-          "english": "I am going with Emir."
+          "bosnian": "Zdravo, Emire! Ana čeka tebe kod Sebilja danas.",
+          "english": "Hello, Emir! Ana is waiting for you by Sebilj today."
         },
         {
-          "bosnian": "Ano, gdje je kahva?",
-          "english": "Ana, where is the coffee? Ano is a common calling form for Ana."
+          "bosnian": "Hvala, prijatelju! Ti si danas vrlo ljubazan prema meni.",
+          "english": "Thank you, friend! You are very kind to me today."
         },
         {
-          "bosnian": "Amiro, molim kahvu.",
-          "english": "Amira, coffee please."
+          "bosnian": "Dobar dan, Ana! Emir sjedi ovdje s kahvom za tebe.",
+          "english": "Good day, Ana! Emir is sitting here with coffee for you."
+        },
+        {
+          "bosnian": "Zdravo, Amira! Donosiš li kahvu nama za sto danas?",
+          "english": "Hello, Amira! Are you bringing coffee for us to the table today?"
+        },
+        {
+          "bosnian": "Dođi ovamo, sine! Čaj je vruć i sto je slobodan.",
+          "english": "Come over here, son! The tea is hot and the table is free."
         }
       ]
     },
     {
-      "title": "The bit that tricks you",
-      "explanation": "Treat this as a ready chunk you can say today. The trap is to invent a fresh ending every time you see a preposition. Prepositions are pickers, and they do not invent a parallel language. S picks with, iz picks from, and u picks into or in, while the next ending tells you which.",
+      "title": "The whole small map on one page",
+      "explanation": "Every case job in this handbook belongs on one small map, because the jobs always travel together through ordinary daily speech. The plain name form does the being job in Ana pije kahvu, where Ana acts and kahva is only named in the pile list. The want it form kahvu carries the accusative job after verbs such as želim and pije in a normal café sentence.\n\nThe of and none job appears in nema kahve, where the ending e shows absence rather than a thing you can point at. The to job appears in dajem Ani kahvu at the table, and the at home job appears in kahva je u džezvi on the small wooden table. The with job closes the map with s kahvom in this chapter, and the calling job closes it with Emire across the street.\n\nRead the map as a set of street signs rather than as a school chart, because each sign points at a job you can act out with people. S stands before kahvom and Anom, while sa stands before šećerom in sa šećerom because the next sound asks for the longer little word. Keep the map in your notebook beside the café scene, and check one sign at a time whenever a sentence feels lost.",
+      "explanationBs": "Svaki posao padeža u ovom priručniku pripada jednoj maloj karti, jer poslovi uvijek putuju zajedno kroz običan svakodnevni govor ljudi. Običan oblik imena radi posao bivanja u rečenici Ana pije kahvu, gdje Ana djeluje i kahva je samo imenovana u listi skupine. Oblik za želju kahvu nosi akuzativni posao iza glagola kao želim i pije u običnoj rečenici u kafiću pred ljudima.\n\nPosao od i ništa pojavljuje se u frazi nema kahve, gdje završetak e pokazuje odsustvo umjesto stvari koju možete pokazati prstom. Posao prema pojavljuje se u rečenici dajem Ani kahvu za stolom, a posao kod kuće pojavljuje se u rečenici kahva je u džezvi na malom drvenom stolu. Posao zajedništva zatvara kartu s frazom s kahvom u ovom poglavlju, a posao zivanja zatvara je s imenom Emire preko ulice pred ljudima.\n\nČitajte kartu kao skup uličnih znakova, a ne kao školsku tabelu, jer svaki znak pokazuje na posao koji možete odigrati s ljudima oko stola. S stoji ispred kahvom i Anom, dok sa stoji ispred šećerom u frazi sa šećerom jer sljedeći glas traži dužu malu riječ. Čuvajte kartu u bilježnici pored scene u kafiću i provjeravajte jedan znak odjednom kad god rečenica izgleda izgubljena.",
       "examples": [
         {
-          "bosnian": "Idem autom.",
-          "english": "I go by car."
+          "bosnian": "Ana sjedi s kahvom i čita knjigu na stolu mirno.",
+          "english": "Ana sits with coffee and reads a book on the table calmly."
         },
         {
-          "bosnian": "Sjedim s pivom.",
-          "english": "I am sitting with beer."
+          "bosnian": "Nema kahve u džezvi na stolu danas ujutro.",
+          "english": "There is no coffee in the pot on the table this morning."
         },
         {
-          "bosnian": "Pričam s Emirom o mostu.",
-          "english": "I talk with Emir about the bridge."
+          "bosnian": "Dajem Ani kahvu i Emiru čaj za stolom.",
+          "english": "I give Ana coffee and Emir tea at the table."
+        },
+        {
+          "bosnian": "Zdravo, Emire! Sjedi s nama za ovim stolom danas.",
+          "english": "Hello, Emir! Sit with us at this table today."
+        },
+        {
+          "bosnian": "Knjiga je na stolu, a kahva je u džezvi pored nje.",
+          "english": "The book is on the table, and the coffee is in the pot beside it."
         }
       ]
     }
   ],
   "culture": {
-    "title": "With, calling, the map",
-    "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. Book 1 already called Emir by name with Emire, koliko je sati, which means Emir, what time is it? That e on Emire is today’s calling mark on a he-pile person. The new twin is with. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
-    "imageId": "kahva"
+    "title": "Slow coffee and names across the street",
+    "body": "Sarajevo old town cafés reward people who sit down slowly and stay with a cup longer than hurry would allow in a busy office. A small table on stone pavement becomes a meeting place for neighbours, cousins, shopkeepers, and travellers who want one honest pause. The corpus cast uses that table again and again, because coffee in these lessons is a social appointment rather than a fuel stop.\n\nNames travel across narrow streets in this district with a warmth that surprises visitors from quieter pavement cultures. A person calls Emire across the stones to a friend near a fountain, and the friend answers without any sense of alarm or rudeness at all. Zdravo, Emire already lives in the mouths of learners from the first Book 1 greeting lesson onward. This chapter gives that familiar call its grammar home, so the sound stops feeling like a lucky accident of memory.\n\nThe with form belongs to the same table picture, because sitting s kahvom means the coffee accompanies the sitting rather than merely filling it. Amira kuha kahvu in a small kitchen, carries the džezva to the table, and lets the conversation settle around two or three cups. Sugar arrives sa šećerom in a small bowl, and nobody apologises for taking time over a drink that was never meant to be rushed.\n\nA paper map on the table can hold the case jobs beside the cups, because paper maps and street maps teach the same lesson here. Each little word points at a place or a job, and each ending dresses the noun for the work it must do in the sentence. Ana checks kod Amire for a visit, u džezvi for the pot, and na stolu for the book before she lifts her cup. That checking habit turns a café sitting into a quiet grammar lesson that nobody needs to announce out loud.",
+    "bodyBs": "Kafići u starom gradu Sarajeva nagrađuju ljude koji sjedaju polako i ostaju uz šalicu duže nego što bi žurba dopustila u zaposlenoj kancelariji. Mali sto na kamenom trotoaru postaje mjesto sastanka za komšije, rođake, prodavače i putnike koji žele jednu poštenu pauzu u danu.\n\nImena putuju preko uskih ulica u ovoj četvrti s toplinom koja iznenađuje posjetioce iz tiših uličnih kultura negdje drugdje. Čovjek zove Emire preko kamena prijatelju kod česme i prijatelj odgovara bez ikakvog osjećaja uzbune ili nepristojnosti uopće. Pozdrav Zdravo, Emire već živi u ustima učenika od prve lekcije pozdrava u prvoj knjizi nadalje svaki dan. Ovo poglavlje daje tom poznatom zivanju njegov gramatički dom, pa zvuk prestaje izgledati kao sretnu slučajnost pamćenja učenika.\n\nOblik zajedništva pripada istoj slici stola, jer sjedenje s kahvom znači da kahva prati sjedenje, a ne da ga samo puni u prolazu. Amira kuha kahvu u maloj kuhinji, nosi džezvu do stola i pušta da razgovor sjedne oko dvije ili tri šalice na stolu. Šećer stiže sa šećerom u maloj zdjelici i niko se ne izvinjava što uzima vrijeme za piće koje nikad nije bilo namijenjeno žurbi.\n\nPapirna karta na stolu može držati poslove padeža pored šalica, jer papirne karte i ulične karte ovdje uče istu lekciju svaki dan. Svaka mala riječ pokazuje na mjesto ili posao, a svaki završetak oblači imenicu za posao koji mora raditi u rečenici pred ljudima. Ana provjerava kod Amire za posjetu, u džezvi za lonac i na stolu za knjigu prije podizanja šalice. Ta navika pretvara kahvu u tihu lekciju gramatike za stolom.",
+    "imageId": "hero-bosnia-img-9288-sarajevo-old-town-jpg"
   },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Four lines you already own. Say them before Chapter A.",
+    "intro": "Warm up with four spoken lines you already own from the café and the street.",
     "lines": [
       {
-        "bosnian": "Emire, koliko je sati?",
-        "english": "Emir, what time is it?"
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "bosnian": "Hvala.",
-        "english": "Thank you."
+        "bosnian": "Zdravo, Emire!",
+        "english": "Hello, Emir!"
       },
       {
-        "bosnian": "Molim.",
-        "english": "Please. Or you are welcome."
+        "bosnian": "Ana pije kahvu ujutro.",
+        "english": "Ana drinks coffee in the morning."
       },
       {
-        "bosnian": "To je kahva.",
-        "english": "That is coffee."
+        "bosnian": "Hvala, Amira! Kahva je dobra.",
+        "english": "Thank you, Amira! The coffee is good."
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Chapter A. With, calling, the map",
-      "body": "Today you add with and calling as the last thing-word jobs, then you hang one map for the little words that pick those jobs. S kahvom means with coffee, and Emire is how you call Emir across the café. She-pile words swap that final a for om in the with job. Kahva becomes kahvom, and kuća becomes kućom. He-pile words usually take om too, so most becomes mostom and Emir becomes Emirom. Keep the same coffee, house, bridge, and beer you already know.",
+      "title": "Chapter A. Dress the noun for with and for calling",
+      "body": "Start at the café table with the simplest with sentence you can say to a friend without any pause for thought. Emir sjedi s kahvom puts s in front and om on kahva, and the whole chunk means he sits with coffee beside him. Ana sjedi s Anom never happens in speech, because a person does not sit with herself in that wording, so use s Anom from Emir or Amira about Ana instead. The pile decides the ending, because kahva and Ana both belong to the she pile and both take om in this job.\n\nHe words split into two small families in the with job, and the mouth learns the split by repeating whole chunks at the table. Čaj takes em in s čajem, and prijatelj takes em in s prijateljem, because soft endings sit behind those consonant sounds. Emir takes om in s Emirom, and šećer takes om in sa šećerom, so om remains the safer first guess for a new he word. Plural friends take ima in s prijateljima, while plural books would take ama in s knjigama for the she pile in a fuller table.\n\nCalling works in the opposite direction, because the ending changes even when no little word stands in front of the noun. Emire carries e in Zdravo, Emire, and prijatelju carries u in Hvala, prijatelju, when a friend is being called. Ana and Amira keep their ordinary forms, because she names do not change their final letter for the calling job. Drill with phrases first and calling phrases second, because sitting together usually matters before shouting across stones matters on a street.",
+      "bodyBs": "Počnite za stolom u kafiću s najjednostavnijom rečenicom zajedništva koju možete reći prijatelju bez pauze za razmišljanje. Emir sjedi s kahvom stavlja s ispred i om na kahvu, a cijela fraza znači sjedenje uz kahvu u kafiću. Rečenica Ana sjedi s Anom nikad se ne govori, pa koristite s Anom od drugih ljudi o njoj. Skupina odlučuje završetak, jer kahva i Ana obje pripadaju skupini ona i obje uzimaju om ovdje.\n\nRiječi iz skupine on dijele se u dvije male porodice u poslu zajedništva i usta uče tu podjelu ponavljanjem cijelih fraza za stolom. Čaj uzima em u frazi s čajem, a prijatelj uzima em u frazi s prijateljem, jer meki završeci stoje iza tih suglasničkih glasova u govoru. Emir uzima om u frazi s Emirom, a šećer uzima om u frazi sa šećerom, pa om ostaje sigurniji prvi pokušaj za novu riječ iz skupine on. Prijatelji u množini uzimaju ima u frazi s prijateljima, dok bi knjige u množini uzimale ama u frazi s knjigama za skupinu ona za stolom.\n\nZivanje radi u suprotnom smjeru, jer završetak se mijenja čak i kad nijedna mala riječ ne stoji ispred imenice u rečenici. Emire nosi e u pozdravu Zdravo, Emire, a prijatelju nosi u u rečenici Hvala, prijatelju, kad se prijatelj zove sebi. Ana i Amira zadržavaju svoje obične oblike, jer imena iz skupine ona ne mijenjaju posljednje slovo ovdje. Vježbajte prvo fraze zajedništva, a zatim fraze zivanja, jer sjedenje zajedno obično važi prije vikanja preko kamena na ulici.",
       "tips": [
-        "Name the pile or job in English first.",
-        "Say the whole café line. Do not hunt for a mega-chart.",
-        "If a word is a pest, memorize that word today."
+        "Say s kahvom as one chunk at the table, because the ending belongs to the little word in front.",
+        "Call Emire with e across the street, because the calling job changes the final letter.",
+        "Keep Ana and Amira unchanged when you call them, because she names stay still for that job."
       ]
     },
     {
       "id": "b",
-      "title": "Chapter B. Use it with Ana and Emir",
-      "body": "Book 1 already called Emir by name with Emire, koliko je sati, which means Emir, what time is it? That e on Emire is today’s calling mark on a he-pile person. The new twin is with. The trap is to invent a fresh ending every time you see a preposition. Prepositions are pickers, and they do not invent a parallel language. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "title": "Chapter B. Sit, call, and check the map",
+      "body": "Use the café scene as a guided rehearsal, because every form in this chapter belongs to a person sitting or calling near a table. Ana arrives, calls Zdravo, Emire across the stones, and then sits s kahvom beside Emir for the morning conversation. Amira brings tea to the table, and Emir sits s čajem beside his book during the whole conversation. The table teaches the difference between drinking tea and sitting with tea as a companion beside the cup in hand.\n\nSugar gives the cleanest s against sa lesson at the table, because kahvu sa šećerom sounds better than kahvu s šećerom in careful spoken Bosnian. The longer little word sa appears before šećer, while the short s appears before kahvom and Anom in ordinary café sentences. Students who memorise chunks rather than letters rarely choose wrong, because the mouth copies the rhythm of a phrase it has already heard. Say Ana pije kahvu sa šećerom ujutro until the choice feels automatic in your mouth during the scene.\n\nFinish the rehearsal by walking the map from the top with real objects on the real table in front of you. Knjiga je na stolu gives the at job, kahva je u džezvi gives the in job, and dajem Ani kahvu gives the to job in one spoken breath. Nema kahve gives the none job, s kahvom gives the with job, and Zdravo, Emire gives the calling job at the door. Point at each object while you say its sentence, because pointing fixes a case job faster than staring at a printed chart alone.",
+      "bodyBs": "Koristite scenu u kafiću kao vođenu probu, jer svaki oblik u ovom poglavlju pripada čovjeku koji sjedi ili zove pored stola u razgovoru. Ana dolazi, zove Zdravo, Emire preko kamena i zatim sjeda s kahvom pored Emira za jutarnji razgovor s prijateljem. Amira donosi čaj do stola i Emir sjedi s čajem pored svoje knjige tokom cijelog razgovora. Sto uči razliku između pijenja čaja i sjedenja s čajem kao pratiocem pored šalice u ruci za stolom.\n\nŠećer daje najčistiju lekciju s nasuprot sa za stolom, jer kahvu sa šećerom zvuči bolje od kahvu s šećerom u pažljivom govornom bosanskom jeziku. Duža mala riječ sa pojavljuje se ispred šećer, dok kratka s pojavljuje se ispred kahvom i Anom u običnim rečenicama u kafiću. Učenici koji pamte fraze umjesto slova rijetko biraju pogrešno, jer usta kopiraju ritam fraze koju su već čula u razgovoru. Recite Ana pije kahvu sa šećerom ujutro dok izbor ne postane automatski u vašim ustima tokom scene.\n\nZavršite probu hodanjem po karti od vrha s pravim predmetima na pravom stolu ispred vas u kafiću. Knjiga je na stolu daje posao na, kahva je u džezvi daje posao u, a dajem Ani kahvu daje posao prema u jednom govornom dahu. Nema kahve daje posao ništa, s kahvom daje posao zajedništva i Zdravo, Emire daje posao zivanja na vratima kafića. Pokazujte na svaki predmet dok govorite njegovu rečenicu, jer pokazivanje pričvršćuje posao padeža brže od gledanja u štampanu tabelu samu.",
       "tips": [
-        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
-        "Gloss a new Bosnian word the first time it appears.",
-        "Stop when the system for this chapter is done."
+        "Point at the book, the pot, and the cup while you say each map sentence out loud.",
+        "Choose sa before šećerom and s before kahvom, because the next sound picks the littler word.",
+        "Call across the stones first, then sit down, because greeting opens the café scene in order."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Ana checks the map over coffee",
+      "body": "Ana opens her notebook at the small table while Emir is already settled s kahvom in the morning sun by the window. She writes the map jobs in a column beside the cup rings, because paper beside coffee makes the system feel like street knowledge. Amira sets down kahvu sa šećerom for Ana and čaj za Emira in careful dative forms that the earlier chapters already taught. The notebook fills slowly, and nobody at the table treats the writing as anything stranger than a shopping list.\n\nEmir calls across the room to a friend with Hvala, prijatelju, and Ana hears the u ending land exactly where the panel promised it would. She tests the she names next by calling Ana across the table in jest, and Amira laughs because the form correctly refuses to change at all. That tiny joke teaches more than a page of rules, because the mouth discovers which piles move and which piles stay still. Ana writes sine and brate beside the joke, because family words between friends belong in the same calling family.\n\nBy the time the cups are empty, the whole map runs from plain names through with and calling without opening a new book. Ana can say where the book sits, where the coffee rests, who receives the cup, and who sits beside her at the table. Tomorrow the adjective chapter will dress those nouns with matching words, and the map in this notebook will stay open beside the cups. She closes the notebook only after checking sa šećerom against s kahvom one final time in clear spoken Bosnian.",
+      "bodyBs": "Ana otvara bilježnicu za malim stolom dok je Emir već smješten s kahvom u jutarnjem suncu pored prozora u kafiću. Ona piše poslove karte u koloni pored tragova šalica, jer papir pored kahve čini sistem osjećajem kao ulično znanje. Amira donosi kahvu sa šećerom za Anu i čaj za Emira u pažljivim dativnim oblicima koje su ranija poglavlja već poučila učenika. Bilježnica se puni polako i niko za stolom ne tretira pisanje kao nešto čudnije od liste kupovine u prodavnici.\n\nEmir zove preko sobe prijatelju rečenicom Hvala, prijatelju i Ana čuje kako slovo u slijeće tačno tamo gdje je panel obećao u lekciji. Ona zatim testira imena iz skupine ona zivanjem Ane preko stola u šali i Amira se smije jer oblik ispravno odbija promijeniti se uopće. Ta mala šala uči više od stranice pravila, jer usta otkrivaju koje skupine se miču i koje skupine ostaju mirne u govoru. Ana piše sine i brate pored šale, jer porodične riječi među prijateljima pripadaju istoj porodici zivanja u razgovoru.\n\nKada su šalice prazne, cijela karta ide od običnih imena kroz zajedništvo i zivanje bez otvaranja nove knjige na stolu. Ana može reći gdje knjiga stoji, gdje kahva počiva, ko prima šalicu i ko sjedi pored nje za stolom u kafiću. Sutra će poglavlje o pridjevima obući te imenice odgovarajućim riječima i karta u ovoj bilježnici ostat će otvorena pored šalica. Ona zatvara bilježnicu tek nakon što provjeri sa šećerom nasuprot s kahvom još jedan put u jasnom govornom bosanskom.",
+      "tips": [
+        "Write the map beside a real cup, because paper beside coffee fixes the jobs in memory.",
+        "Test Ana unchanged in jest at the table, because the joke shows which names refuse to move.",
+        "Check s against sa one last time aloud, because the final check locks the café chunk in place."
       ]
     }
   ],
   "conversation": {
-    "title": "With, calling, the map at the café",
-    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
-    "imageId": "toast",
+    "title": "Coffee, a call, and the map",
+    "setting": "A small café table on a stone street in the Sarajevo old town in the morning sun. Ana arrives with a notebook, Emir is already seated with coffee beside a window, Amira carries cups from a small kitchen, and Mrvica sleeps under a neighbouring chair. The whole scene is built from sitting phrases with coffee, one name called across the stones, and a paper map checked beside the cups before anyone leaves the table for the walk home.",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Emire, koliko je sati?",
-        "english": "Emir, what time is it? Calling uses Emire, the Book 1 shout form."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Dolazim s kahvom.",
-        "english": "I am coming with coffee. Kahvom is the with form on the she-word."
+        "bosnian": "Zdravo, Emire! Dugo te nisam vidjela u ovoj ulici.",
+        "english": "Hello, Emir! I have not seen you in this street for a long time."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Idem s Anom.",
-        "english": "I am going with Ana. Anom is with Ana."
+        "bosnian": "Zdravo, Ana! Sjedim ovdje s kahvom i čekam tebe kod Sebilja.",
+        "english": "Hello, Ana! I am sitting here with coffee and waiting for you by Sebilj."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Idem s Emirom.",
-        "english": "I am going with Emir. Emirom is with Emir, not the calling form."
+        "bosnian": "Hvala, Emire. Mogu li sjesti s tobom uz ovaj mali sto?",
+        "english": "Thank you, Emir. May I sit with you at this small table?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Naravno, Ana. Sjedaj ovdje i pij kahvu sa šećerom polako.",
+        "english": "Of course, Ana. Sit here and drink coffee with sugar slowly."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Ano, gdje je kahva?",
-        "english": "Ana, where is the coffee? Ano is a common calling form for Ana."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Amiro, molim kahvu.",
-        "english": "Amira, coffee please. Amiro is calling Amira."
+        "bosnian": "Dobar dan svima! Donosim kahvu Ani i čaj Emiru odmah.",
+        "english": "Good day, everyone! I am bringing coffee to Ana and tea to Emir right away."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Idem autom.",
-        "english": "I go by car. Pest auto takes autom in the with and by-means job."
+        "bosnian": "Hvala, Amira! Ova kahva miriše baš lijepo danas ujutro ovdje.",
+        "english": "Thank you, Amira! This coffee smells really lovely here this morning."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Sjedim s pivom.",
-        "english": "I am sitting with beer. Pivom is the with form on leftover pivo."
+        "bosnian": "Pijem čaj sa šećerom i pišem olovkom u svoju bilježnicu.",
+        "english": "I drink tea with sugar and write with a pencil in my notebook."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ana, dolaziš li kod mene danas poslije ovog čaja u kafiću?",
+        "english": "Ana, are you coming to my place today after this tea in the café?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Da, Amira. Dolazim kod tebe s knjigom poslije podne danas.",
+        "english": "Yes, Amira. I am coming to your place with a book this afternoon today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala, prijatelju! Ti si uvijek ljubazan prema meni ovdje.",
+        "english": "Thank you, friend! You are always kind to me here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Knjiga je na stolu, a kahva je u džezvi pored prozora.",
+        "english": "The book is on the table, and the coffee is in the pot by the window."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sjedim s kahvom i čitam kartu grada na stolu polako.",
+        "english": "I am sitting with coffee and reading the city map on the table slowly."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idem s tobom do kafića kod Amire poslije ovog čaja.",
+        "english": "I will go with you to the café at Amira's place after this tea."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-coffee-cup-on-checkered-tablecloth-in-outdoor-ca"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "title": "Match the with phrase",
+      "prompt": "Match each Bosnian with phrase to the English companion it names at the table.",
       "items": [
         {
-          "left": "she (ona)",
-          "right": "kahvom, kućom"
+          "left": "s kahvom",
+          "right": "with coffee beside you"
         },
         {
-          "left": "he (on)",
-          "right": "mostom, Emirom"
+          "left": "s čajem",
+          "right": "with tea beside you"
         },
         {
-          "left": "leftover (ono)",
-          "right": "pivom, morem"
+          "left": "s Anom",
+          "right": "with Ana beside you"
+        },
+        {
+          "left": "s Emirom",
+          "right": "with Emir beside you"
+        },
+        {
+          "left": "sa šećerom",
+          "right": "with sugar in the cup"
+        },
+        {
+          "left": "s prijateljem",
+          "right": "with one friend beside you"
+        },
+        {
+          "left": "s prijateljima",
+          "right": "with several friends beside you"
+        },
+        {
+          "left": "s knjigom",
+          "right": "with a book on the table"
         }
       ]
     },
     {
       "id": "p2",
       "type": "match",
-      "title": "Match the café line",
-      "prompt": "Match the Bosnian line to English.",
+      "title": "Match the calling name",
+      "prompt": "Match each plain name to the form you use when you call that person across the street.",
       "items": [
         {
-          "left": "Emire, koliko je sati?",
-          "right": "Emir, what time is it? Calling uses Emire, the Book 1 shout form"
+          "left": "Emir",
+          "right": "Emire, when calling Emir"
         },
         {
-          "left": "Dolazim s kahvom.",
-          "right": "I am coming with coffee"
+          "left": "prijatelj",
+          "right": "prijatelju, when calling a friend"
         },
         {
-          "left": "Idem s Anom.",
-          "right": "I am going with Ana"
+          "left": "Ana",
+          "right": "Ana, unchanged when calling Ana"
         },
         {
-          "left": "Idem s Emirom.",
-          "right": "I am going with Emir"
+          "left": "Amira",
+          "right": "Amira, unchanged when calling Amira"
         },
         {
-          "left": "Ano, gdje je kahva?",
-          "right": "Ana, where is the coffee? Ano is a common calling form for Ana"
+          "left": "sin",
+          "right": "sine, when calling a son"
+        },
+        {
+          "left": "brat",
+          "right": "brate, when calling a brother"
+        },
+        {
+          "left": "gospodin",
+          "right": "gospodine, in a polite call"
+        },
+        {
+          "left": "učitelj",
+          "right": "učitelju, when calling a teacher"
         }
       ]
     }
   ],
   "practice": [
     {
-      "id": "pr-t1",
-      "prompt": "Ana is coming with coffee. Which form after s?",
-      "hint": "With needs kahvom.",
-      "answer": "kahvom"
+      "id": "pr1",
+      "prompt": "Type with coffee as one chunk for the café table.",
+      "hint": "S plus kahvom",
+      "answer": "s kahvom"
     },
     {
-      "id": "pr-t2",
-      "prompt": "You need to call Emir across the room. Which form?",
-      "hint": "Emire is calling. Emira was seeing him. Emiru was giving to him.",
+      "id": "pr2",
+      "prompt": "Type with tea as one chunk for the café table.",
+      "hint": "S plus čajem with em",
+      "answer": "s čajem"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type the calling form of Emir for Zdravo across the street.",
+      "hint": "Ends in e",
       "answer": "Emire"
     },
     {
-      "id": "pr-t3",
-      "prompt": "Emir is going with Ana. Which form?",
-      "hint": "With Ana is Anom. Ani was to Ana. Ano is calling.",
-      "answer": "Anom"
+      "id": "pr4",
+      "prompt": "Type with Ana as other people say it about her.",
+      "hint": "S plus Anom",
+      "answer": "s Anom"
     },
     {
-      "id": "pr-t4",
-      "prompt": "Ana goes by car. Which form?",
-      "hint": "Autom is the with and by-means form on pest auto.",
-      "answer": "autom"
+      "id": "pr5",
+      "prompt": "Type with Emir as other people say it about him.",
+      "hint": "S plus Emirom",
+      "answer": "s Emirom"
     },
     {
-      "id": "pr-t5",
-      "prompt": "Someone says S kahvu. What went wrong?",
-      "hint": "With is kahvom, not kahvu.",
-      "answer": "They used want-it after with."
+      "id": "pr6",
+      "prompt": "Type with sugar with the longer little word before šećer.",
+      "hint": "Sa before the cluster sound",
+      "answer": "sa šećerom"
     },
     {
-      "id": "pr-t6",
-      "prompt": "You hand coffee to Emir while calling him Emire. What went wrong?",
-      "hint": "Emire is the shout. Emiru is to Emir.",
-      "answer": "Calling Emire is not the to form Emiru."
+      "id": "pr7",
+      "prompt": "Type with a friend for one man at the table.",
+      "hint": "Prijateljem with em",
+      "answer": "s prijateljem"
     },
     {
-      "id": "pr-t7",
-      "prompt": "On the map, nema points to which job?",
-      "hint": "Nema kahve. The map only points.",
-      "answer": "Of / from / none"
+      "id": "pr8",
+      "prompt": "Type with friends for several people at the big table.",
+      "hint": "Plural ima ending",
+      "answer": "s prijateljima"
     },
     {
-      "id": "pr-t8",
-      "prompt": "On the map, u plus motion into points to which job?",
-      "hint": "Idem u kuću. Into reuses want-it.",
-      "answer": "Want-it form from Chapter 2"
+      "id": "pr9",
+      "prompt": "Type with a pencil for the tool in Ana hand.",
+      "hint": "Piše olovkom",
+      "answer": "olovkom"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type at Amira place for a visit after the café.",
+      "hint": "Kod plus the genitive",
+      "answer": "kod Amire"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type the calling form of prijatelj for a friend across the room.",
+      "hint": "Ends in u",
+      "answer": "prijatelju"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type with a book on the table beside the cups.",
+      "hint": "S plus knjigom",
+      "answer": "s knjigom"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type in the coffee pot for the place of the coffee.",
+      "hint": "U plus džezvi",
+      "answer": "u džezvi"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type on the table for the place of the book.",
+      "hint": "Na plus stolu",
+      "answer": "na stolu"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type with you for sitting beside a friend at the table.",
+      "hint": "S plus tobom",
+      "answer": "s tobom"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type the want it form of kahva after Želim in a full sentence.",
+      "hint": "Accusative kahvu never locative",
+      "answer": "kahvu"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type there is no coffee for the empty pot on the table.",
+      "hint": "Nema plus kahve",
+      "answer": "nema kahve"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type a map for the paper on the café table.",
+      "hint": "Starts with ka",
+      "answer": "karta"
     }
   ],
   "funFacts": [
     {
-      "title": "Why it is like this",
-      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester had a with outfit on thing-words and a special calling form on names. Later English mostly dropped both on nouns. You kept with as a free word, and you call people with bare names plus tone of voice. You speak that later version.",
-      "imageId": "mapa"
+      "title": "S grows a vowel before hard clusters",
+      "body": "Bosnian speakers choose between the short little word s and the longer sa according to the sound that follows in ordinary speech. S kahvom keeps the short form before a single clear consonant at the start of the next word. Sa šećerom uses the longer form before words beginning with a cluster or a hissing sound. Learners who memorise whole café chunks rarely notice the choice at all. The mouth copies a rhythm it has already heard at a real table. Ana practises sa šećerom beside s kahvom in one breath. That pair shows the whole rule without any chart. Say both chunks aloud before you move to the next scene. The choice becomes automatic after a few mornings of coffee at crowded tables. Learners hear the longer form everywhere in fast street speech near the counters.",
+      "bodyBs": "Bosanski govornici biraju između kratke male riječi s i duže sa prema glasu koji slijedi u običnom govoru. S kahvom zadržava kratki oblik ispred jednog jasnog suglasnika na početku sljedeće riječi u rečenici. Sa šećerom koristi duži oblik ispred riječi koje počinju snopom ili šuštavim glasom u govoru. Učenici koji pamte cijele fraze iz kafića rijetko primjećuju izbor uopće tokom razgovora. Usta kopiraju ritam koji su već čula za pravim stolom negdje ujutro. Ana vježba sa šećerom pored s kahvom u jednom dahu za stolom. Taj par pokazuje cijelo pravilo bez ikakve tabele na papiru. Recite obje fraze naglas prije sljedeće scene u lekciji. Učenici čuju duži oblik svuda u brzom govoru na ulici pored šaltera.",
+      "imageId": "funfact-traditional-ottoman-shop-in-kujundiluk-mostar-bo"
     },
     {
-      "title": "English keeps the word still",
-      "body": "English lies because with coffee and hey Emir keep coffee and Emir almost still. You add with, or you just raise your voice. Bosnian moves the ending again. Kahva becomes kahvom after s, and Emir becomes Emire when you call him."
+      "title": "A name called across stones",
+      "body": "A Bosnian greeting across a narrow street often carries a changed name at its centre for every passerby to hear. Zdravo, Emire sounds warmer than a plain name because the final e signals a call rather than a label. Friends answer without surprise, because calling names is ordinary street music in the old town. The same call works from a doorway, a café table, or a shop counter across town. Ana learned the sound before she learned its name in a grammar book. This chapter returns the sound to its shelf in the case map. Prijatelju carries u for the same job with a friend. Sine and brate carry e inside a family. Hear the ending and you know somebody is wanted nearby across the stones. A grandmother calling from a balcony uses the same small ending toward the yard below.",
+      "bodyBs": "Bosanski pozdrav preko uske ulice često nosi promijenjeno ime u svom središtu da svaki prolaznik čuje na ulici. Pozdrav Zdravo, Emire zvuči toplije od običnog imena jer završno e označava zivanje, a ne oznaku u rečenici. Prijatelji odgovaraju bez iznenađenja jer je zivanje imena obična ulična muzika u staroj čaršiji grada. Isti poziv radi s vrata, stola u kafiću ili šaltera u prodavnici širom grada svaki dan. Ana je naučila zvuk prije nego je naučila njegovo ime u knjizi gramatike. Ovo poglavlje vraća zvuk na njegovu policu u karti padeža. Prijatelju nosi u za isti posao s prijateljem u razgovoru. Sine i brate nose e unutar porodice među rodbinom. Baka koja zove s balkona koristi isti mali završetak prema dvorištu ispod."
     },
     {
-      "title": "Same café words",
-      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+      "title": "Coffee that accompanies the sitting",
+      "body": "Sitting s kahvom describes coffee as a companion rather than coffee as a hurried drink swallowed standing up. The phrase suits a long table where neighbours talk through a whole morning without watching a clock. Amira kuha kahvu in the kitchen and carries cups out to people already seated with their own thoughts. Sugar sa šećerom sits in a small bowl for whoever wants a sweeter cup this morning. Nobody rushes the sitting, because the sitting itself is the appointment between friends. Ana writes the phrase in her notebook beside the cup ring. She reads it back aloud at the table for practice. The chunk stays in memory because the table stays in memory. Coffee plus company equals the whole Bosnian morning on stone streets. Regulars defend the slow sitting like a small ceremony shared by the whole street.",
+      "bodyBs": "Sjedenje s kahvom opisuje kahvu kao pratioca, a ne kahvu kao požureno piće progutano stojeći u prolazu. Fraza pristaje dugom stolu gdje komšije razgovaraju kroz cijelo jutro bez gledanja na sat na zidu. Amira kuha kahvu u kuhinji i nosi šalice ljudima koji već sjede sa svojim mislima za stolom. Šećer sa šećerom stoji u maloj zdjelici za svakoga ko želi slađu šalicu ovog jutra u kafiću. Niko ne žuri sjedenje jer je samo sjedenje sastanak među prijateljima za stolom. Ana piše frazu u bilježnicu pored traga šalice na stolu. Ona je čita naglas za stolom radi vježbe u razgovoru. Fraza ostaje u pamćenju jer sto ostaje u pamćenju učenika. Stalni gosti brane sporo sjedenje kao malu ceremoniju cijele ulice."
+    },
+    {
+      "title": "Paper maps and case maps",
+      "body": "A paper karta on a café table and a case map in a notebook teach the same habit of checking before moving. Ana checks u džezvi for the pot and na stolu for the book before she points at either object. Each little word works like a sign at a corner in the old town streets. S kahvom points at togetherness, kod Amire points at a visit, and Emire points at a person called. Lonely learners often skip the check and guess from English word order. The guess fails whenever Bosnian dresses the noun for its job. Checking aloud costs ten seconds at a table. The sentence that follows usually lands correctly the first time. Maps reward people who look before they walk anywhere in town. A folded map in a pocket survives rain better than a memorised rule does.",
+      "bodyBs": "Papirna karta na stolu u kafiću i karta padeža u bilježnici uče istu naviku provjeravanja prije kretanja u razgovoru. Ana provjerava u džezvi za lonac i na stolu za knjigu prije nego pokaže na bilo koji predmet rukom. Svaka mala riječ radi kao znak na uglu u ulicama stare čaršije grada svaki dan. S kahvom pokazuje na zajedništvo, kod Amire pokazuje na posjetu i Emire pokazuje na pozvanu osobu u govoru. Usamljeni učenici često preskaču provjeru i pogađaju iz engleskog reda riječi u rečenici. Pogađanje pada kad god bosanski obuče imenicu za njen posao u rečenici. Provjera naglas košta deset sekundi za stolom u kafiću. Presavijena karta u džepu preživi kišu bolje od napamet naučenog pravila."
+    }
+  ],
+  "quiz": {
+    "title": "Chapter 5 quiz. With, calling, the map",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does s kahvom mean when Emir says it at the café table?",
+        "options": [
+          "With coffee beside you",
+          "Coffee without any sugar",
+          "Coffee poured into a book",
+          "Coffee belonging to the pot"
+        ],
+        "correctIndex": 0,
+        "explanation": "S kahvom means with coffee as a companion at the table during the sitting. The om ending dresses kahva for the with job after the little word s.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which phrase means with tea in the café scene of this chapter?",
+        "options": [
+          "S čaj",
+          "S čajem",
+          "Sa čajom",
+          "Kod čaja"
+        ],
+        "correctIndex": 1,
+        "explanation": "S čajem uses em after čaj because soft endings sit behind that consonant sound in speech. The whole chunk is memorised at the table rather than built letter by letter.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Why does Ana say Zdravo, Emire rather than Zdravo, Emir across the street?",
+        "options": [
+          "Because streets require louder vowels",
+          "Because Emir prefers the longer name",
+          "Because the e ending does the calling job",
+          "Because s stands in front of the name there"
+        ],
+        "correctIndex": 2,
+        "explanation": "The final e in Emire signals that the name is calling a person rather than simply naming him. She names such as Ana and Amira stay unchanged for that same job.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "Which calling form fits prijatelj when Ana thanks a friend across the room?",
+        "options": [
+          "Prijatelj",
+          "Prijatelja",
+          "Prijatelju",
+          "Prijateljem"
+        ],
+        "correctIndex": 2,
+        "explanation": "Prijatelju carries u at the end because that ending does the calling job for this he word. Prijateljem would belong after the little word s in a with phrase instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "How do Amira and Ana sound when Emir calls them by name across the street?",
+        "options": [
+          "Amira and Ana both change ending",
+          "Amira changes while Ana stays still",
+          "Both names stay exactly unchanged",
+          "Both names take the ending om there"
+        ],
+        "correctIndex": 2,
+        "explanation": "She names keep their ordinary forms in the calling job, so Ana stays Ana and Amira stays Amira. Only he names such as Emir routinely change the final letter when called.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "Which sentence correctly puts sugar into the coffee at Amira table?",
+        "options": [
+          "Ana pije kahvu sa šećerom ujutro",
+          "Ana pije kahvu s šećer ujutro",
+          "Ana pije šećer sa kahvom ujutro",
+          "Ana pije kahvu kod šećera ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kahvu sa šećerom uses the longer little word sa before šećer and the om ending on the sugar word itself. Kahvu remains accusative because it is the drink being wanted and consumed.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "What job does kahvu do in Želim kahvu, molim at a café counter?",
+        "options": [
+          "The with job beside the speaker",
+          "The want it accusative job after the verb",
+          "The calling job across the street",
+          "The at home locative job in the pot"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahvu carries the accusative want it job after Želim in every café order in this book. It is never the locative, because locative waits for places such as u džezvi or na stolu.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Ana writes piše olovkom in her notebook. What does olovkom name there?",
+        "options": [
+          "The book being read aloud",
+          "The friend sitting beside her",
+          "The pencil working as her tool",
+          "The sugar inside her coffee cup"
+        ],
+        "correctIndex": 2,
+        "explanation": "Olovkom names the pencil as the tool beside her hand during the writing action itself. The instrumental ending can do tool work without a little word standing in front.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which phrase correctly means with Ana when Emir speaks about her at the table?",
+        "options": [
+          "S Ana",
+          "S Anom",
+          "Kod Ane",
+          "Ane"
+        ],
+        "correctIndex": 1,
+        "explanation": "S Anom adds om to Ana after the little word s because she words take om in the with job. Kod Ane would mean at Ana place rather than sitting beside Ana at a table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which map sentence puts the pot in its correct place on the table?",
+        "options": [
+          "Kahva je u džezvi na stolu danas",
+          "Kahva je s džezvu na stolu danas",
+          "Kahva je kod stola u džezvi danas",
+          "Kahva je džezvi u stolu na danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "U džezvi uses u plus the place form for the pot, while na stolu uses na plus the place form for the table. Those two place phrases together fix the whole still life on the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q11",
+        "question": "What does kod Amire mean when Ana talks about visiting after the café?",
+        "options": [
+          "With Amira inside the cup",
+          "To Amira across the street only",
+          "At Amira place for a visit",
+          "Amira called by name loudly"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kod Amire points at Amira home as the place of a visit after the café sitting ends. The genitive ending on Amire follows kod in the same way that kod mene would follow for my place.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Emir sits s prijateljima at the big table. What does the ending ima signal there?",
+        "options": [
+          "One friend sitting alone quietly",
+          "Several friends together at the table",
+          "A friend called across the street",
+          "Sugar stirred into a hot drink"
+        ],
+        "correctIndex": 1,
+        "explanation": "S prijateljima uses the plural ima ending because several friends share the big table in that sentence. The with job stays the same while the noun changes number around the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Which line best fits Amira bringing cups to the table in the dialogue?",
+        "options": [
+          "Donosim kahvu Ani i čaj Emiru odmah",
+          "Donosim kahvu s Anom i čaj s Emirom",
+          "Donosim Ani kahva i Emiru čaj odmah",
+          "Donosim kahvu kod Ane i čaj kod Emira"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira gives kahvu to Ani and čaj to Emiru, so both receivers take the to form while both drinks take the want it form. That pairing of jobs happens at every café table in the book.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Why does the chapter map put s kahvom beside kod Amire and Emire together?",
+        "options": [
+          "Because all three jobs use exactly one word",
+          "Because street signs often share one post",
+          "Because they finish the case jobs together",
+          "Because coffee shops ban separate charts there"
+        ],
+        "correctIndex": 2,
+        "explanation": "With, at a place, and calling finish the small case map that began with plain and want it forms earlier. One table scene can check every job without opening a second system.",
+        "skill": "culture"
+      },
+      {
+        "id": "q15",
+        "question": "Ana says sjedim s kahvom at the table. Which English line matches her meaning best?",
+        "options": [
+          "I sit and drink coffee very quickly standing",
+          "I am sitting with coffee beside me slowly",
+          "I pour coffee into the book for reading",
+          "I call coffee across the street loudly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sjedim s kahvom places coffee beside the sitter as a companion during a slow café sitting. The sentence describes accompaniment rather than a hurried swallow before leaving.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "Which hearing check catches the calling job in street speech most reliably?",
+        "options": [
+          "Final e on Emire when someone calls him",
+          "Om ending on kahvom beside a cup",
+          "U ending on stolu under a book",
+          "E ending on kahve in an empty pot"
+        ],
+        "correctIndex": 0,
+        "explanation": "A final e on a he name such as Emire marks the calling job in spoken street Bosnian. Om after s marks togetherness, so the ear must separate the two small signals carefully.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "What is odd about the unused chunk čaj s čajem in the guided scene?",
+        "options": [
+          "Tea never appears at café tables there",
+          "It doubles the same noun without need",
+          "It lacks the little word s entirely",
+          "It calls a person instead of a drink"
+        ],
+        "correctIndex": 1,
+        "explanation": "S čajem already means with tea as a companion, so adding čaj before it doubles the same noun without purpose. A drink itself takes the want it form such as kahvu after verbs of wanting.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "Which word names the paper Ana checks beside her cup at the table?",
+        "options": [
+          "Karta for the city and the map",
+          "Džezva for the coffee pot",
+          "Bilježnica for the torn page",
+          "Čaša for the drinking glass"
+        ],
+        "correctIndex": 0,
+        "explanation": "Karta names both a city map and the small case map that Ana checks beside her cup. Either kind of map rewards looking before moving through streets or sentences.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "How does Amira cook coffee in the culture scene of this chapter?",
+        "options": [
+          "Amira kuva kahvu in a large pot",
+          "Amira kuha kahvu in a džezva",
+          "Amira pije kahvu for her guests",
+          "Amira prodaje kahvu at the door"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu uses the standard Bosnian verb kuha in a small džezva on her kitchen stove. The variant kuva never belongs in standard Bosnian teaching sentences anywhere in this book.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Which sentence keeps the drink as a verb and piće as a noun correctly apart?",
+        "options": [
+          "Ana piće kahvu s prijateljem danas",
+          "Ana pije kahvu and piće is a noun",
+          "Piće Ana kahvu with friends today here",
+          "Ana pije piće kahvu s Anom danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije is the verb for drinking action, while piće is a noun naming a drink as a thing. Ana pije kahvu keeps that verb and noun apart in one ordinary café sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "What do sine and brate share with Emire in the calling family?",
+        "options": [
+          "All three end in the letter u",
+          "All three follow the little word sa",
+          "All three carry a calling ending in speech",
+          "All three name drinks after verbs"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sine, brate, and Emire all carry a calling ending because each word is addressing a person directly. The shared job matters more than the shared final letter in those forms.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "Ana checks her map aloud at the table. What habit does that scene teach best?",
+        "options": [
+          "Guess forms from English word order quickly",
+          "Point and check each job before speaking",
+          "Skip endings whenever the table looks friendly",
+          "Call every noun as if it were a person"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pointing at the book, pot, and cup while checking each job aloud fixes the map faster than silent reading does. The habit transfers from café tables to streets, shops, and doorways.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which opening best fits Emir greeting Ana from his café table seat?",
+        "options": [
+          "Zdravo, Emire, sjedi ovdje s kahvom",
+          "Zdravo, Ana, sjedi ovdje s kahvom",
+          "Emire, Ana sjedi ovdje s kahvom",
+          "Dobrodošla, kahvu sjedi ovdje s Anom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir greets Ana in the unchanged she name form and then invites her to sit with coffee beside him. Emire would be Ana calling Emir rather than Emir greeting his guest.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Why do chunks such as s kahvom travel better than single endings alone?",
+        "options": [
+          "Because chunks are shorter than every word",
+          "Because tables never allow printed charts there",
+          "Because speakers memorise phrases for real scenes",
+          "Because endings change whenever cups move there"
+        ],
+        "correctIndex": 2,
+        "explanation": "Speakers memorise whole phrases such as s kahvom for scenes they actually meet at café tables daily. The ending then rides inside a chunk the mouth already knows how to say.",
+        "skill": "grammar"
+      }
+    ]
+  },
+  "next": {
+    "body": "You can now sit with coffee, call a friend across stones, and check every case job on one small map beside the cups. Chapter 6 dresses those same nouns with matching describing words, because moja kahva becomes moju kahvu whenever the job changes around the table. Bring the notebook from this café scene, and keep s kahvom open beside the new matching words.",
+    "chapter": 6
+  },
+  "speakTargets": [
+    0,
+    1,
+    4
+  ],
+  "imageSlots": {
+    "hero": "hero-bosnia-img-9288-sarajevo-old-town-jpg",
+    "afterPattern": "detail-takum-near-river-jpg",
+    "afterNerd": "funfact-traditional-ottoman-shop-in-kujundiluk-mostar-bo"
+  },
+  "images": [
+    {
+      "id": "hero-bosnia-img-9288-sarajevo-old-town-jpg",
+      "alt": "A Sarajevo old town view shows the streets where s kahvom and a call like Emire belong in daily speech.",
+      "localPath": "/images/grammar/ch-05-hero-bosnia-img-9288-sarajevo-old-town-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bosnia_IMG_9288_sarajevo_Old_town.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnia_IMG_9288_sarajevo_Old_town.JPG",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 3.0",
+      "credit": "Sarajevo old town",
+      "grammarCaption": "A Sarajevo old town view shows the streets where s kahvom and a call like Emire belong in daily speech."
+    },
+    {
+      "id": "conversation-coffee-cup-on-checkered-tablecloth-in-outdoor-ca",
+      "alt": "A coffee cup at an outdoor cafe table in Mostar shows s kahvom when friends sit together in the morning sun.",
+      "localPath": "/images/grammar/ch-05-conversation-coffee-cup-on-checkered-tablecloth-in-outdoor-ca.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Coffee_cup_on_checkered_tablecloth_in_outdoor_cafe_in_Mostar_%282026%29-bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACoffee_cup_on_checkered_tablecloth_in_outdoor_cafe_in_Mostar_%282026%29-bs.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Coffee cup, Mostar cafe",
+      "grammarCaption": "A coffee cup at an outdoor cafe table in Mostar shows s kahvom when friends sit together in the morning sun."
+    },
+    {
+      "id": "detail-takum-near-river-jpg",
+      "alt": "A Bosnian coffee tray with a cezve pot shows the kahva that takes om in s kahvom at a shared table.",
+      "localPath": "/images/grammar/ch-05-detail-takum-near-river-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Takum_near_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATakum_near_river.jpg",
+      "author": "130309p",
+      "license": "CC BY-SA 3.0",
+      "credit": "Cezve coffee pot",
+      "grammarCaption": "A Bosnian coffee tray with a cezve pot shows the kahva that takes om in s kahvom at a shared table."
+    },
+    {
+      "id": "funfact-traditional-ottoman-shop-in-kujundiluk-mostar-bo",
+      "alt": "A traditional Ottoman house facade in Mostar shows the stones where names are called across to friends.",
+      "localPath": "/images/grammar/ch-05-funfact-traditional-ottoman-shop-in-kujundiluk-mostar-bo.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Traditional_Ottoman_shop_in_Kujund%C5%BEiluk%2C_Mostar_-_Bosnia_and_Herzegovina_%282026%29-bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATraditional_Ottoman_shop_in_Kujund%C5%BEiluk%2C_Mostar_-_Bosnia_and_Herzegovina_%282026%29-bs.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ottoman shop, Mostar old town",
+      "grammarCaption": "A traditional Ottoman house facade in Mostar shows the stones where names are called across to friends."
     }
   ]
 }

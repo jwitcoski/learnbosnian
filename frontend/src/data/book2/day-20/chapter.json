@@ -1,0 +1,1081 @@
+{
+  "day": 20,
+  "book": 2,
+  "title": "Prijatelj iz Tuzle",
+  "titleEn": "A friend from Tuzla",
+  "theme": "Meeting new people and placing them on the map",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "A Tuzla salt worker joins the café table and tells his commute story",
+  "section": 3,
+  "learningGoals": {
+    "vocabulary": [
+      "Name sol and radnik when a Tuzla salt worker joins the café table today",
+      "Use iz Tuzle and odakle si to place a new friend on the map kindly",
+      "Say jezero Modrac and autobus when the commute story reaches the table"
+    ],
+    "grammar": [
+      "Match iz Tuzle, iz Sarajeva, and iz Mostara beside iz kuće in origin answers",
+      "Use u Tuzli, iz Tuzle, and prema Tuzli as three doors for one town today",
+      "Retell putovao, došao, and živio beside radio sam in a commute story"
+    ],
+    "culture": [
+      "Hear salt wealth explained inside the name Tuzla at a Sarajevo café table",
+      "Understand odakle si as the kindest map question in Bosnian introductions daily",
+      "See a newcomer placed kindly through origin, home, work, and journey answers"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "Tuzla",
+      "english": "Tuzla, place name",
+      "pronunciation": "TOOZ-lah",
+      "partOfSpeech": "noun",
+      "example": "Tuzla je grad soli i Emir je putovao ovdje jučer."
+    },
+    {
+      "bosnian": "iz Tuzle",
+      "english": "from Tuzla",
+      "pronunciation": "eez TOOZ-leh",
+      "partOfSpeech": "phrase",
+      "example": "Prijatelj je iz Tuzle i došao je autobusom danas ovdje."
+    },
+    {
+      "bosnian": "u Tuzli",
+      "english": "in Tuzla",
+      "pronunciation": "oo TOOZ-lee",
+      "partOfSpeech": "phrase",
+      "example": "Radnik živi u Tuzli i radi u gradu soli danas."
+    },
+    {
+      "bosnian": "prema Tuzli",
+      "english": "towards Tuzla",
+      "pronunciation": "PREH-mah TOOZ-lee",
+      "partOfSpeech": "phrase",
+      "example": "Autobus putuje prema Tuzli i Ana gleda kartu danas ovdje."
+    },
+    {
+      "bosnian": "odakle",
+      "english": "from where",
+      "pronunciation": "OH-dah-kleh",
+      "partOfSpeech": "adverb",
+      "example": "Emir pita prijatelja odakle je i gdje živi danas ovdje."
+    },
+    {
+      "bosnian": "prijatelj",
+      "english": "friend, masculine",
+      "pronunciation": "PREE-yah-tely",
+      "partOfSpeech": "noun",
+      "example": "Prijatelj iz Tuzle sjedi s nama u kafiću danas ujutro."
+    },
+    {
+      "bosnian": "sol",
+      "english": "salt",
+      "pronunciation": "sohl",
+      "partOfSpeech": "noun",
+      "example": "Sol iz Tuzle poznata je u cijeloj Bosni danas ovdje."
+    },
+    {
+      "bosnian": "jezero",
+      "english": "lake",
+      "pronunciation": "YE-zeh-roh",
+      "partOfSpeech": "noun",
+      "example": "Jezero Modrac mirno je pored Tuzle i voda je plava danas."
+    },
+    {
+      "bosnian": "radnik",
+      "english": "worker",
+      "pronunciation": "RAHD-neek",
+      "partOfSpeech": "noun",
+      "example": "Radnik iz Tuzle radi s Emirom i priča o soli danas."
+    },
+    {
+      "bosnian": "posao",
+      "english": "work, job",
+      "pronunciation": "POH-sah-oh",
+      "partOfSpeech": "noun",
+      "example": "Posao u Tuzli uči prijatelja putovati svake sedmice ovdje."
+    },
+    {
+      "bosnian": "putovati",
+      "english": "to travel",
+      "pronunciation": "poo-TOH-vah-tee",
+      "partOfSpeech": "verb",
+      "example": "Prijatelj putuje iz Tuzle u Sarajevo autobusom svake sedmice."
+    },
+    {
+      "bosnian": "autobus",
+      "english": "bus",
+      "pronunciation": "ow-toh-BOOS",
+      "partOfSpeech": "noun",
+      "example": "Autobus iz Tuzle stigao je u Sarajevo danas ujutro rano."
+    },
+    {
+      "bosnian": "stanica",
+      "english": "station, stop",
+      "pronunciation": "STAH-nee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Stanica u Tuzli puna je ljudi jutros u šest sati."
+    },
+    {
+      "bosnian": "doći",
+      "english": "to come, to arrive",
+      "pronunciation": "DOH-chee",
+      "partOfSpeech": "verb",
+      "example": "Prijatelj je došao iz Tuzle u Sarajevo danas ujutro."
+    },
+    {
+      "bosnian": "upoznati",
+      "english": "to meet, to get to know",
+      "pronunciation": "oo-poh-ZNAH-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je upoznala prijatelja iz Tuzle danas u kafiću ovdje."
+    },
+    {
+      "bosnian": "živjeti",
+      "english": "to live somewhere",
+      "pronunciation": "ZHEE-vyeh-tee",
+      "partOfSpeech": "verb",
+      "example": "Prijatelj živi u Tuzli i voli jezero Modrac pored grada."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Iz Tuzle and iz Sarajeva origin tails",
+      "explanation": "Origin answers where a person comes from, and Bosnian changes the town ending after iz. Ana asks odakle si ti, and the new friend answers ja sam iz Tuzle calmly. Feminine towns trade final a for e after iz, so Tuzla becomes Tuzle in origin answers. Kuća follows the same tail, because Ana izlazi iz kuće when she leaves the house. Masculine and neuter towns add a after iz, as Sarajevo becomes Sarajeva in iz Sarajeva.\n\nMostar becomes Mostara and Travnik becomes Travnika after iz in journey origin sentences. Jajce becomes Jajca after iz, so Ana can say prijatelj iz Jajca without panic today. Kafić becomes kafića after iz in lines like došao sam iz kafića this morning. Present origin lines stay simple with ja sam iz Tuzle and Emir je iz Sarajeva. Past origin stories add verbs like došao and upoznala beside the same calm iz tails.\n\nAna je upoznala prijatelja iz Tuzle shows a feminine meeting verb plus masculine prijatelja. Prijatelj je došao iz Tuzle shows the masculine arrival verb beside the origin tail. Listeners hear iz Tuzle inside both present and past lines, so origin stays steady today. Write iz Tuzle, iz Sarajeva, iz Mostara, and iz Jajca beside iz kuće in your notebook. Say your own origin line aloud with ja sam iz plus your town name today.",
+      "explanationBs": "Odgovor o porijeklu kaže odakle osoba dolazi, a grad iza iz mijenja završetak. Ana pita odakle si ti, a prijatelj odgovara ja sam iz Tuzle. Ženski gradovi a mijenjaju u e iza iz pa Tuzla postaje Tuzle. Kuća prati isti završetak jer Ana izlazi iz kuće kad napušta kuću. Gradovi iza iz dodaju a poput Sarajeva u iz Sarajeva danas.\n\nMostar postaje Mostara iza iz, a Travnik postaje Travnika. Jajce iza iz postaje Jajca pa Ana kaže prijatelj iz Jajca. Kafić iza iz postaje kafića u rečenici došao sam iz kafića. Rečenice porijekla u sadašnjem vremenu ostaju jednostavne s ja sam iz Tuzle. Prošle priče dodaju glagole došao i upoznala pored istih završetaka iza iz.\n\nOblik Ana je upoznala prijatelja iz Tuzle pokazuje ženski glagol susreta ovdje. Oblik prijatelj je došao iz Tuzle pokazuje muški dolazak pored završetka. Slušaoci iz Tuzle čuju i u sadašnjoj i u prošloj rečenici. Zapišite iz Tuzle, iz Sarajeva, iz Mostara i iz Jajca pored iz kuće. Sopstvenu rečenicu porijekla izgovorite naglas s ja sam iz plus vaš grad.",
+      "examples": [
+        {
+          "bosnian": "Ja sam iz Tuzle i živim u Tuzli pored jezera danas.",
+          "english": "I am from Tuzla and I live in Tuzla beside the lake today."
+        },
+        {
+          "bosnian": "Emir je iz Sarajeva i radi kao vodič ovdje.",
+          "english": "Emir is from Sarajevo and he works as a guide right here."
+        },
+        {
+          "bosnian": "Prijatelj je došao iz Tuzle i stigao je danas ujutro.",
+          "english": "The friend came from Tuzla and arrived today this morning himself."
+        },
+        {
+          "bosnian": "Ana je upoznala prijatelja iz Tuzle danas u kafiću ovdje.",
+          "english": "Ana met a friend from Tuzla today in the café right here herself."
+        },
+        {
+          "bosnian": "Ana izlazi iz kuće i ide u kafić danas ujutro.",
+          "english": "Ana comes out of the house and goes to the café this morning today."
+        }
+      ]
+    },
+    {
+      "title": "U Tuzli, iz Tuzle, prema Tuzli city words",
+      "explanation": "Three small words place a city sentence, with u for inside, iz for origin, prema for direction. Prijatelj živi u Tuzli places him inside the town with the feminine i tail. Prijatelj je iz Tuzle places his origin with the e tail after iz in speech. Autobus putuje prema Tuzli points the vehicle toward the town with the same place form. The towards form borrows the place tail you already know after u and na today.\n\nNeuter towns keep one tail for in and towards, as u Sarajevu and prema Sarajevu show. Jajce keeps Jajcu for both jobs in u Jajcu and prema Jajcu travel lines here. Masculine towns add u for both jobs, giving u Travniku and prema Travniku lines. Feminine towns keep i for both jobs in u Tuzli and prema Tuzli sentences today. Listeners therefore hear direction without inventing a new ending for every journey sentence.\n\nPast travel lines join motion verbs with those tails, as putovao sam prema Tuzli shows. Stigao je u Sarajevo closes the journey inside the destination town with u plus tail. Future lines promise the same road again with ćemo putovati prema Tuzli tomorrow. Practise the triple aloud with one town before adding a second town name today. Ana now hears inside, from, and towards as three calm doors instead of one confusion.",
+      "explanationBs": "U označava unutra, iz porijeklo, a prema pravac putovanja. Prijatelj živi u Tuzli smješta ga u grad sa ženskim i. Prijatelj je iz Tuzle porijeklo smješta sa završetkom e iza iz. Autobus putuje prema Tuzli vozilo usmjerava istim oblikom za mjesto. Oblik za prema posuđuje završetak koji već znate iza u i na.\n\nSrednji gradovi jedan završetak čuvaju za u i prema poput Sarajevu. Jajce u izrazima u Jajcu i prema Jajcu čuva oblik Jajcu ovdje. Muški gradovi u dodaju za oba posla u Travniku i prema Travniku. Ženski gradovi i čuvaju za oba posla u Tuzli i prema Tuzli. Slušaoci zato pravac čuju bez izmišljanja novog završetka za putnu rečenicu.\n\nRečenica putovao sam prema Tuzli spaja prošli glagol i završetak za pravac. Oblik stigao je u Sarajevo putovanje zatvara u odredišnom gradu. Buduće rečenice isti put sutra obećavaju s ćemo putovati prema Tuzli. Trojku vježbajte naglas s jednim gradom prije drugog naziva grada danas. Ana sada čuje unutra, iz i prema kao tri mirna vrata umjesto zabune.",
+      "examples": [
+        {
+          "bosnian": "Prijatelj živi u Tuzli i radi u gradu soli danas.",
+          "english": "The friend lives in Tuzla and works in the salt town today himself."
+        },
+        {
+          "bosnian": "Autobus putuje prema Tuzli iz Sarajeva danas ujutro rano.",
+          "english": "The bus travels towards Tuzla from Sarajevo today early this morning."
+        },
+        {
+          "bosnian": "Ana je putovala prema Jajcu i stigla je u Jajce jučer.",
+          "english": "Ana travelled towards Jajce and arrived in Jajce yesterday herself."
+        },
+        {
+          "bosnian": "Sutra ćemo putovati prema Tuzli i gledati jezero Modrac.",
+          "english": "Tomorrow we will travel towards Tuzla and watch Lake Modrac ourselves."
+        },
+        {
+          "bosnian": "Emir je stigao u Travnik i vratio se u Sarajevo.",
+          "english": "Emir arrived in Travnik and returned to Sarajevo himself afterwards."
+        }
+      ]
+    },
+    {
+      "title": "Odakle si introduction stories",
+      "explanation": "Introduction stories begin with odakle si and continue with a small journey history. Emir asks a new guest odakle si ti, and the guest answers iz Tuzle proudly. Ana adds gdje živiš because origin and home often live in different towns here. A worker may live beside Lake Modrac while his daily bread begins in Tuzla itself. Listeners therefore place a person with two small answers, origin first and home second.\n\nPast commute stories need travel verbs, putovao, došao, and stigao beside time words. Prijatelj je putovao autobusom iz Tuzle jučer shows bus travel with the instrumental tail. Došao je u Sarajevo danas closes that journey with arrival inside the capital town. Živio sam u Tuzli retells earlier living with the masculine past beside radio sam. Feminine past forms like putovala and živjela belong beside Ana stories in practice.\n\nSwap interviewer and guest aloud until odakle si opens every introduction without stiffness. Ask where a guest lives, where he works, and how he travelled here today. Answer with origin, home, work, and journey in four calm sentences in order. Ana tells her own story with ja sam iz Amerike from Book 1 memory gladly. A placed guest therefore becomes a neighbour on the map instead of a stranger.",
+      "explanationBs": "Priče upoznavanja počinju s odakle si i nastavljaju malom istorijom puta. Emir gosta pita odakle si ti, a gost ponosno odgovara iz Tuzle. Ana dodaje gdje živiš jer porijeklo i dom često žive u različitim gradovima. Radnik može živjeti pored Modraca dok mu hljeb počinje u samoj Tuzli. Slušaoci zato osobu smještaju s dva odgovora, prvo porijeklo pa dom.\n\nPriče o putovanju trebaju glagole putovao, došao i stigao pored vremenskih riječi. Oblik putovao autobusom iz Tuzle pokazuje putovanje autobusom u prošloj rečenici. Oblik došao je u Sarajevo danas putovanje zatvara dolaskom u grad. Oblik živio sam u Tuzli ranije življenje pripovijeda s glagolom radio sam. Ženski oblici putovala i živjela pripadaju uz Anine priče u vježbi ovdje.\n\nZamijenite ispitivača i gosta dok odakle si svako upoznavanje ne otvori opušteno. Pitajte gdje gost živi, gdje radi i kako je danas putovao ovdje. Odgovorite porijeklom, domom, poslom i putovanjem u četiri mirne rečenice redom. Ana svoju priču počinje s ja sam iz Amerike iz Knjige jedan. Smješten gost zato postaje komšija na mapi umjesto stranca za stolom.",
+      "examples": [
+        {
+          "bosnian": "Odakle si ti i gdje živiš, prijatelju, danas ovdje?",
+          "english": "Where are you from and where do you live, friend, here today yourself?"
+        },
+        {
+          "bosnian": "Ja sam iz Tuzle i živio sam pored jezera Modrac.",
+          "english": "I am from Tuzla and I lived beside Lake Modrac myself before."
+        },
+        {
+          "bosnian": "Jučer sam putovao autobusom iz Tuzle u Sarajevo rano.",
+          "english": "Yesterday I travelled by bus from Tuzla to Sarajevo early myself."
+        },
+        {
+          "bosnian": "Ana je putovala iz Sarajeva i stigla je u Tuzlu jučer.",
+          "english": "Ana travelled from Sarajevo and arrived in Tuzla yesterday herself."
+        },
+        {
+          "bosnian": "Gdje si živio prije, u Tuzli ili pored Modraca ovdje?",
+          "english": "Where did you live before, in Tuzla or beside Modrac right here yourself?"
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Salt, a lake, and a kind map question",
+    "body": "Tuzla greets visitors with salt in its name and stories in every café conversation. The town grew around salt work, and neighbours still speak of that white wealth proudly. A salt worker therefore carries his town in his hands before any map opens. Ana hears that story at the café table and places a new friend on her mental map. Lake Modrac rests near the town and gives commuters a quiet blue pause nearby. Workers pass that water on ordinary mornings without treating beauty as a holiday. Bosnian towns thus weave work, water, and daily roads inside one spoken sentence.\n\nMeeting a stranger begins with odakle si, the kindest map question in Bosnian speech. Origin answers honour where a person began before questions about work or home begin. Amira listens for the home answer because kitchens and neighbours grow from that detail. Emir adds his own Sarajevo origin so the newcomer never stands alone under questions. Such fairness turns an introduction into a shared map instead of an interrogation. Ana then retells the friend journey with putovao and došao in correct order. Listeners receive a person, a town, and a road inside thirty seconds of talk.\n\nCommuting between Bosnian towns by bus is ordinary work weather for many families. The salt worker travels before dawn and returns with stories instead of complaints. Ana envies that calm geography because her own journey began across an ocean. Emir points from Sarajevo toward Tuzla on the café map with real pride. Mrvica listens politely and waits for bread beside the salt stories today. Ana pins Tuzla on her journey map with iz Tuzle written under the name. Beginners who place people kindly therefore travel farther than their bus tickets allow.",
+    "bodyBs": "Tuzla posjetioce dočekuje soli u imenu i pričama u svakom razgovoru. Grad je rastao oko soli i komšije o bogatstvu ponosno govore. Radnik soli zato grad nosi u rukama prije otvaranja bilo kakve mape. Ana tu priču čuje za stolom kafića i prijatelja smješta na mapu u glavi. Jezero Modrac pored grada počiva i putnicima daje mirnu plavu pauzu. Radnici pored te vode prolaze običnim jutrima bez praznika u mislima. Bosanski gradovi zato posao, vodu i ceste tkaju u jednu rečenicu.\n\nSusret sa strancem počinje s odakle si, najljubaznijim pitanjem mape u govoru. Odgovori o porijeklu poštuju gdje je osoba počela prije pitanja o poslu. Amira odgovor o domu sluša jer iz njega komšije rastu. Emir svoje porijeklo dodaje da gost sam pod pitanjima ne stoji. Takva pravednost upoznavanje pretvara u zajedničku mapu umjesto ispitivanja. Ana zatim putovanje prijatelja pripovijeda s putovao i došao pravilnim redom. Slušaoci u trideset sekundi razgovora dobijaju osobu, grad i cestu zajedno.\n\nPutovanje autobusom između bosanskih gradova obično je mnogim porodicama radni ritam. Radnik soli putuje prije zore i vraća se s pričama umjesto pritužbi. Ana mirnu geografiju zavidi jer je njeno putovanje počelo preko okeana. Emir na mapi kafića prema Tuzli pokazuje s pravim ponosom ovdje. Mrvica pristojno sluša i hljeb pored priča o soli danas čeka. Ana Tuzlu na mapu puta pripinje s iz Tuzle ispodu imena grada. Početnici koji ljude ljubazno smještaju putuju dalje od svoje karte.",
+    "imageId": "hero-modracko-jezero-morning-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Origin tails after iz",
+      "body": "Start origin talk with iz plus the town tail, because iz Tuzle already answers odakle si. Ana je iz Sarajeva is not her story, so she answers ja sam iz Amerike from Book 1. Feminine Tuzla becomes Tuzle after iz while neuter Sarajevo becomes Sarajeva in the same line. Masculine towns add a calmly, giving iz Mostara and iz Travnika for journey origin answers. Write the four origin tails in your notebook beside iz kuće from Grammar practice today. Say ja sam iz Tuzle aloud once before building longer stories about work and home.\n\nPresent origin sentences need only sam or je beside iz plus the correct town tail. Ja sam iz Tuzle and Emir je iz Sarajeva therefore stand as twin calm answers here. Listeners place both speakers instantly because the origin tail carries the whole first answer. Add gdje živiš next when home and origin deserve separate honest answers at the table. A salt worker may answer iz Tuzle for origin and pored Modraca for home today. Two small answers therefore draw a fairer map than one hurried birthplace word alone.\n\nPast origin stories keep the same iz tails while verbs carry the finished journey before it. Prijatelj je došao iz Tuzle jučer joins masculine došao with the feminine town tail. Ana je upoznala prijatelja iz Tuzle joins feminine upoznala with masculine prijatelja afterwards. Both lines stay honest because iz Tuzle refuses to change for past verbs today. Practise one present and one past origin line until your ear trusts both clocks. Ana smiles because meeting stories now open with odakle si instead of awkward silence.",
+      "bodyBs": "Razgovor o porijeklu počnite s iz jer iz Tuzle već odgovara na odakle. Oblik Ana je iz Sarajeva nije njena priča pa ona odgovara ja sam iz Amerike. Ženska Tuzla iza iz postaje Tuzle dok srednje Sarajevo u istoj rečenici postaje Sarajeva. Muški gradovi mirno dodaju a i daju izraze iz Mostara i iz Travnika za porijeklo. Četiri završetka porijekla zapišite u bilježnicu pored izraza iz kuće iz vježbe gramatike. Izraz ja sam iz Tuzle izgovorite naglas jednom prije dužih priča o poslu i domu.\n\nRečenicama porijekla u sadašnjem vremenu treba samo sam ili je pored iz i završetka. Oblik ja sam iz Tuzle i Emir je iz Sarajeva zato kao blizanci mirno stoje ovdje. Slušaoci oba govornika smještaju odmah jer završetak nosi prvi odgovor. Dodajte gdje živiš zatim kad porijeklo i dom za stolom zaslužuju odvojene odgovore. Radnik soli za porijeklo može odgovoriti iz Tuzle, a za dom pored Modraca danas. Dva mala odgovora zato pravedniju mapu crtaju od jedne žurne riječi o rođenju same.\n\nProšle priče o porijeklu iste završetke iza iz čuvaju dok glagoli nose završeno putovanje. Oblik prijatelj je došao iz Tuzle jučer muški glagol došao spaja sa ženskim završetkom. Oblik Ana je upoznala prijatelja iz Tuzle ženski glagol upoznala spaja s muškim prijatelja. Obje rečenice ostaju poštene jer iz Tuzle odbija mijenjanje za prošle glagole danas. Vježbajte jednu rečenicu porijekla u sadašnjem i jednu u prošlom vremenu dok uho ne povjeruje. Ana se smiješi jer susretne priče sada otvara odakle si umjesto neugodne tišine.",
+      "tips": [
+        "Answer odakle si with iz plus the town tail before adding any home detail today.",
+        "Match Tuzla becoming Tuzle and Sarajevo becoming Sarajeva beside kuća becoming kuće daily.",
+        "Pair ja sam iz Tuzle today with došao sam iz Tuzle yesterday in practice."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Three doors for one town",
+      "body": "City words give every journey three doors, inside with u, origin with iz, direction with prema. Ana drills the triple with Tuzla first because the salt town teaches all three jobs. U Tuzli places a person inside, iz Tuzle names origin, prema Tuzli points the road. The towards form borrows the place tail, so no new ending appears for direction today. Learners who master one town triple can travel the same pattern through Bosnia calmly. Say u Tuzli, iz Tuzle, prema Tuzli in order until the triple sounds calmly like one word.\n\nGuided travel stories join the triple to motion verbs in present, past, and future lines. Present lines say prijatelj živi u Tuzli and autobus putuje prema Tuzli this morning. Past lines say putovao sam iz Tuzle jučer and stigao je u Sarajevo danas rano. Future lines promise sutra ćemo putovati prema Tuzli with ćemo before the infinitive. Each clock therefore reuses the same three doors without inventing new town endings. Swap towns after one round and let Travnik, Jajce, and Mostar answer the same way.\n\nClose guided practice by narrating one full bus journey from Sarajevo toward Tuzla aloud. Sentence one names origin in Sarajevo, sentence two moves the bus toward the salt town. Sentence three arrives in Tuzla, and sentence four promises the return journey tomorrow. Ana performs that journey for Amira while Emir checks every town tail with pride. Mrvica approves the spoken ticket because no real bus waits outside the café today. Spoken journeys therefore prepare real roads because the mouth has already travelled them.",
+      "bodyBs": "Gradske riječi svakom putovanju daju troja vrata, unutra s u, porijeklo s iz, pravac s prema. Ana trojku najprije vježba s Tuzlom jer grad soli sve tri poslove uči. U Tuzli osobu smješta unutra, iz Tuzle imenuje porijeklo, a prema Tuzli pokazuje cestu. Oblik za prema završetak za mjesto posuđuje pa se novi završetak za pravac ne javlja. Učenici koji trojku jednog grada savladaju isti obrazac kroz Bosnu mirno mogu putovati. Recite u Tuzli, iz Tuzle, prema Tuzli redom dok trojka mirno ne zvuči kao jedna riječ.\n\nVođene priče o putovanju trojku spajaju s glagolima kretanja u sadašnjem, prošlom i budućem vremenu. Rečenice u sadašnjem vremenu kažu prijatelj živi u Tuzli i autobus putuje prema Tuzli. Rečenice u prošlom vremenu kažu putovao sam iz Tuzle jučer i stigao je u Sarajevo. Buduće rečenice obećavaju sutra ćemo putovati prema Tuzli s ćemo ispred infinitiva. Svaki sat zato troja ista vrata ponovo koristi bez izmišljanja novih završetaka gradova. Zamijenite gradove poslije jedne runde i pustite Travnik, Jajce i Mostar da isto odgovore.\n\nVođenu vježbu zatvorite pripovijedanjem jednog punog putovanja autobusom iz Sarajeva prema Tuzli naglas. Prva rečenica imenuje porijeklo u Sarajevu, druga autobus pomiče prema gradu soli danas. Treća rečenica u Tuzlu stiže, a četvrta sutrašnje povratno putovanje obećava svima. Ana to putovanje za Amiru izvodi dok Emir svaki završetak grada ponosno provjerava. Mrvica usmenu kartu odobrava jer pravi autobus danas ispred kafića ne čeka nikoga. Usmena putovanja zato prave ceste pripremaju jer su ih usta već proputovala govorom.",
+      "tips": [
+        "Drill u Tuzli, iz Tuzle, and prema Tuzli in order until the triple sounds single.",
+        "Borrow the place tail for prema instead of inventing a new ending for direction.",
+        "Narrate one full Sarajevo toward Tuzla journey in four sentences during guided practice."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. The salt worker joins the table",
+      "body": "A Tuzla salt worker joins the café table on a bright morning after an early bus ride. He says dobar dan svima and ja sam iz Tuzle before anybody asks him anything today. Ana asks odakle si ti and gdje živiš with the kindest introduction questions she owns. Emir adds his own iz Sarajeva story so fairness opens the whole table conversation. Mrvica inspects the newcomer solemnly and decides that salt stories smell acceptable today. Amira brings kahva for the traveller because journeys deserve warmth before long stories begin.\n\nThe friend retells his commute with putovao sam autobusom iz Tuzle jučer in a calm voice. He adds došao je u Sarajevo danas and smiles because the road treated him kindly. Ana retells živio sam u Tuzli beside his radio sam for the work half afterwards. She asks where he lived before, in Tuzla or beside Lake Modrac during quieter years. He answers porijeklo, dom, posao, i putovanje in four sentences without rushing anybody. Listeners therefore receive a whole neighbour instead of a single arriving stranger today.\n\nAmira thanks him for coming iz Tuzle and places his welcome inside the café family. Ana promises sutra ćemo putovati prema jezeru Modrac zajedno with everyone at the table. Emir checks the triple once more with u Tuzli, iz Tuzle, and prema Tuzli aloud. The salt worker laughs because his town now lives inside three Bosnian doors today. Mrvica approves the plan because lakes usually hide fish stories worth hearing carefully. Ana writes iz Tuzle under a new map pin and carries the friend story home gladly.",
+      "bodyBs": "Radnik soli iz Tuzle ujutro poslije rane vožnje autobusom pridružuje se stolu kafića. On svima kaže dobar dan i ja sam iz Tuzle prije ikakvog pitanja danas ovdje. Ana s najljubaznijim pitanjima upoznavanja pita odakle si ti i gdje živiš danas. Emir dodaje sopstvenu priču iz Sarajeva da pravednost cijeli razgovor za stolom otvori. Mrvica novog gosta svečano pregleda i odluči da priče o soli danas mirišu prihvatljivo. Amira putniku donosi kahvu jer putovanja toplinu zaslužuju prije dugih priča.\n\nPrijatelj svoje putovanje pripovijeda oblikom putovao sam autobusom iz Tuzle jučer mirnim glasom. Dodaje došao je u Sarajevo danas i smiješi se jer ga je cesta ljubazno vodila. Ana njegov oblik živio sam u Tuzli pored njegovog radio sam za dio o poslu pripovijeda. Ona pita gdje je živio prije, u Tuzli ili pored jezera Modrac u tišim godinama. On porijeklo, dom, posao i putovanje odgovara u četiri rečenice bez žurbe nikoga. Slušaoci zato cijelog komšiju dobijaju umjesto jednog stranca koji tek stiže danas ovdje.\n\nAmira mu zahvaljuje što je došao iz Tuzle i dobrodošlicu u porodicu kafića smješta. Ana obećava sutra ćemo putovati prema jezeru Modrac zajedno sa svima za stolom. Emir trojku još jednom provjerava s u Tuzli, iz Tuzle i prema Tuzli naglas. Radnik soli se smije jer njegov grad sada živi unutar tri bosanska vrata danas. Mrvica plan odobrava jer jezera obično kriju riblje priče vrijedne pažljivog slušanja. Ana iz Tuzle ispod nove pribadače na mapi piše i priču prijatelja kući rado nosi.",
+      "tips": [
+        "Welcome the newcomer with odakle si ti before asking where he lives today.",
+        "Retell putovao, došao, and živio beside radio sam in the commute story order.",
+        "Promise sutra ćemo putovati prema jezeru Modrac because welcome deserves a future plan."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Prijatelj iz Tuzle",
+    "setting": "A corner table in Amira café in Sarajevo on a bright morning just after an early intercity bus arrival. A salt worker from Tuzla has travelled before dawn, carries a small bag from the station, and accepts warm kahva with a grateful smile. Ana leads kind introduction questions, Emir shares his own Sarajevo origin fairly, and Amira listens for home details beside the counter. The newcomer retells his commute, names Lake Modrac proudly, promises a future lake trip, and relaxes fully at the table.",
+    "imageId": "conversation-gips-bus-lion-s-city-03-jpg",
+    "lines": [
+      {
+        "speaker": "Prijatelj",
+        "bosnian": "Dobar dan svima, ja sam prijatelj iz Tuzle danas ovdje.",
+        "english": "Good day everyone, I am a friend from Tuzla here today myself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Odakle si ti i gdje živiš, prijatelju, danas ovdje?",
+        "english": "Where are you from and where do you live, friend, here today yourself?"
+      },
+      {
+        "speaker": "Prijatelj",
+        "bosnian": "Ja sam iz Tuzle i živim u Tuzli pored jezera.",
+        "english": "I am from Tuzla and I live in Tuzla beside the lake myself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja putujem iz Sarajeva i radim kao vodič ovdje.",
+        "english": "I travel from Sarajevo and I work as a guide right here myself."
+      },
+      {
+        "speaker": "Prijatelj",
+        "bosnian": "Jučer sam putovao autobusom iz Tuzle u Sarajevo rano.",
+        "english": "Yesterday I travelled by bus from Tuzla to Sarajevo early myself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Danas sam upoznala prijatelja iz Tuzle u kafiću ovdje.",
+        "english": "Today I met a friend from Tuzla in the café right here myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Tuzla je grad soli i Modrac je mirno jezero ovdje.",
+        "english": "Tuzla is a salt town and Modrac is a calm lake right here today."
+      },
+      {
+        "speaker": "Prijatelj",
+        "bosnian": "Sutra putujem prema Tuzli i vraćam se kući autobusom.",
+        "english": "Tomorrow I travel towards Tuzla and return home by bus myself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Došao si iz Tuzle i stigao si u Sarajevo danas.",
+        "english": "You came from Tuzla and arrived in Sarajevo today yourself here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje si živio prije, u Tuzli ili pored jezera Modrac?",
+        "english": "Where did you live before, in Tuzla or beside Lake Modrac yourself?"
+      },
+      {
+        "speaker": "Prijatelj",
+        "bosnian": "Živio sam u Tuzli i radio sam s ljudima soli.",
+        "english": "I lived in Tuzla and worked with the salt people myself before."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala ti što si došao iz Tuzle danas ovdje nama.",
+        "english": "Thank you for coming from Tuzla to us here today yourself kindly."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sutra ćemo putovati prema jezeru Modrac zajedno svi ovdje.",
+        "english": "Tomorrow we will travel towards Lake Modrac together all here ourselves."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the origin tail",
+      "prompt": "Match each origin form to the town or place it names after iz.",
+      "items": [
+        {
+          "left": "iz Tuzle",
+          "right": "from Tuzla, salt town"
+        },
+        {
+          "left": "iz Sarajeva",
+          "right": "from Sarajevo, home town"
+        },
+        {
+          "left": "iz Mostara",
+          "right": "from Mostar, bridge town"
+        },
+        {
+          "left": "iz Jajca",
+          "right": "from Jajce, falls town"
+        },
+        {
+          "left": "iz Travnika",
+          "right": "from Travnik, fortress town"
+        },
+        {
+          "left": "iz kuće",
+          "right": "out of the house"
+        },
+        {
+          "left": "iz kafića",
+          "right": "out of the café place"
+        },
+        {
+          "left": "iz Amerike",
+          "right": "from America, Ana origin"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the city door",
+      "prompt": "Match each city phrase to the job its small word does in the sentence.",
+      "items": [
+        {
+          "left": "u Tuzli",
+          "right": "inside, living in Tuzla"
+        },
+        {
+          "left": "iz Tuzle",
+          "right": "origin, coming from Tuzla"
+        },
+        {
+          "left": "prema Tuzli",
+          "right": "direction, road toward Tuzla"
+        },
+        {
+          "left": "u Sarajevu",
+          "right": "inside, arriving in Sarajevo"
+        },
+        {
+          "left": "iz Sarajeva",
+          "right": "origin, leaving Sarajevo town"
+        },
+        {
+          "left": "prema Sarajevu",
+          "right": "direction, travelling toward Sarajevo"
+        },
+        {
+          "left": "u Jajcu",
+          "right": "inside, standing in Jajce town"
+        },
+        {
+          "left": "prema Jajcu",
+          "right": "direction, travelling toward Jajce"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write salt in Bosnian for sol in Tuzla story.",
+      "hint": "White wealth of salt town",
+      "answer": "sol"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write from Tuzla in Bosnian after iz for origin.",
+      "hint": "Ja sam iz Tuzle answer line",
+      "answer": "iz Tuzle"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write in Tuzla in Bosnian after u for home.",
+      "hint": "Živi u Tuzli home line",
+      "answer": "u Tuzli"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write towards Tuzla in Bosnian after prema for road.",
+      "hint": "Putuje prema Tuzli direction line",
+      "answer": "prema Tuzli"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write from where in Bosnian for odakle question.",
+      "hint": "Odakle si ti opening question",
+      "answer": "odakle"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write friend in Bosnian for prijatelj from Tuzla.",
+      "hint": "New friend at café table today",
+      "answer": "prijatelj"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write lake in Bosnian for jezero Modrac.",
+      "hint": "Calm lake beside Tuzla town",
+      "answer": "jezero"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write worker in Bosnian for radnik soli.",
+      "hint": "Salt worker joins café table",
+      "answer": "radnik"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write to travel in Bosnian for putovati bus journey.",
+      "hint": "Infinitive putovati for travelling",
+      "answer": "putovati"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write bus in Bosnian for autobus from Tuzla.",
+      "hint": "Early bus arrival in Sarajevo",
+      "answer": "autobus"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write station in Bosnian for stanica in Tuzla.",
+      "hint": "Station full early this morning",
+      "answer": "stanica"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write came in Bosnian for došao from Tuzla today.",
+      "hint": "Masculine past form došao",
+      "answer": "došao"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write travelled in Bosnian for putovao bus yesterday.",
+      "hint": "Masculine past form putovao",
+      "answer": "putovao"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write lived in Bosnian for živio in Tuzla before.",
+      "hint": "Masculine past form živio",
+      "answer": "živio"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write met in Bosnian for upoznala friend today.",
+      "hint": "Feminine past form upoznala",
+      "answer": "upoznala"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write I am from Tuzla in Bosnian.",
+      "hint": "Ja sam iz plus Tuzle tail",
+      "answer": "Ja sam iz Tuzle."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I travelled by bus from Tuzla yesterday in Bosnian.",
+      "hint": "Putovao sam autobusom plus iz Tuzle jučer",
+      "answer": "Putovao sam autobusom iz Tuzle jučer."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write where are you from friend today in Bosnian.",
+      "hint": "Odakle si plus ti question opening",
+      "answer": "Odakle si ti danas?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Salt named the town",
+      "body": "Salt named the town in local memory because white wealth rose from wells and pans here. Workers once boiled brine and neighbours guarded that treasure inside daily work rhythms. Ana hears the old word tuz behind Tuzla and suddenly the town name sounds edible. Modern salt stories therefore join ancient wells with café tables in one living sentence. Learners remember iz Tuzle faster when white wealth explains the town name itself.\n\nOld pans and wells still shape streets where neighbours measure wealth in white handfuls. Ana tasted that history politely when Amira joked about seasoning the café welcome. Jokes beside salt stories keep hard work human at a friendly café table today. Beginners should ask about local work weather before judging any town from postcards. Tuzla therefore teaches learners to hear wealth inside ordinary Bosnian words today.",
+      "bodyBs": "So je gradu dala ime u lokalnom sjećanju jer bijelo bogatstvo od bunara i bazena raste. Radnici su nekad slanu vodu kuhali i komšije to blago čuvali u dnevnom ritmu rada. Ana staru riječ tuz iza Tuzle čuje i naziv grada iznenada zvuči jestivo u ušima. Moderne priče o soli zato drevne bunare sa stolovima kafića spajaju u jednu živu rečenicu. Učenici izraz iz Tuzle pamte brže kad bijelo bogatstvo sam naziv grada objašnjava.\n\nStari bazeni ulice oblikuju gdje se bogatstvo bijelim šakama mjeri. Ana je istoriju kušala kad je Amira dobrodošlicu začinila šalom. Šale pored priča o soli rad čine ljudskim za stolom kafića. Početnici o lokalnom radu trebaju pitati prije suda o gradu s razglednica. Tuzla zato uči da bogatstvo čujete unutar običnih bosanskih riječi danas.",
+      "imageId": "funfact-pannonica-tuzla-jpg"
+    },
+    {
+      "title": "Modrac gives commuters a pause",
+      "body": "Lake Modrac gives commuters a blue pause between salt work and long café stories. Ana pictured that water while the friend described dawn roads beside green banks. Quiet lakes teach Bosnian listeners that beauty can share a weekday with ordinary work. Emir therefore added Modrac to tomorrow plan with prema jezeru Modrac in his promise. A lake therefore widens origin stories beyond factories into weather, birds, and rest.\n\nDawn commuters see mist on Modrac water before salt halls wake for the day. That quiet water reminds Ana that Bosnian mornings can begin without hurry today. Emir promised a lake walk because pointing at water teaches prema better than tables. Mrvica approved any plan ending beside fish stories and warm café bread afterwards. A calm lake therefore belongs inside introduction stories beside work and origin today.",
+      "bodyBs": "Jezero Modrac putnicima daje plavu pauzu između rada soli i dugih priča kafića. Ana je tu vodu zamišljala dok je prijatelj zorne ceste pored zelenih obala opisivao. Mirna jezera bosanske slušaoce uče da ljepota radni dan s običnim poslom može dijeliti. Emir je zato Modrac dodao sutrašnjem planu s izrazom prema jezeru Modrac u obećanju. Jezero zato priče o porijeklu širi izvan fabrika u vrijeme, ptice i odmor zajedno.\n\nPutnici u zoru maglu na Modracu vide prije buđenja sala soli. Mirna voda Anu podsjeća da jutra u Bosni bez žurbe počinju. Emir je šetnju jezerom obećao jer voda prema uči bolje od stolova. Mrvica je plan pored jezera i toplog hljeba odobrila danas. Mirno jezero zato porijeklu i poslu u pričama upoznavanja danas pripada."
+    },
+    {
+      "title": "Small roads reveal character",
+      "body": "Bus commutes stitch Bosnian towns together before breakfast stories reach the café table. The salt worker left before dawn with coffee warmth still travelling beside his ticket. Ana envied that ordinary bravery because her ocean journey needed months of preparation. Bosnian introductions therefore honour small roads as honestly as great migrations abroad. Beginners should praise the journey beside the origin because early daily roads reveal character honestly to everyone.\n\nStation benches across Bosnia hold workers whose stories warm café tables by noon. Ana now asks about journeys beside origins because roads explain patience and pride. Emir honours drivers and station staff because commuters depend on their kindness daily. Small kindnesses on early buses therefore become Bosnian lessons before breakfast begins. Beginners who thank drivers practise gratitude inside real travel sentences today.",
+      "bodyBs": "Vožnje autobusom bosanske gradove prišivaju prije nego priče za doručak do stola kafića stignu. Radnik soli krenuo je prije zore s toplinom kahve koja putuje pored njegove karte. Ana je tu običnu hrabrost zavidjela jer je njeno putovanje preko okeana mjesece pripreme trebalo. Bosanska upoznavanja zato male ceste poštuju jednako pošteno kao velike seobe u inostranstvo. Početnici porijeklo pored putovanja trebaju pohvaliti jer rane ceste karakter svima pošteno otkrivaju.\n\nStanice širom Bosne radnike drže čije priče stolove kafića zagrijavaju. Ana o putovanjima pita pored porijekla jer ceste ponos otkrivaju. Emir vozače poštuje jer putnici od njihove ljubaznosti svakodnevno ovise. Male ljubaznosti u ranim autobusima zato lekcije bosanskog postaju prije doručka. Početnici koji vozačima zahvaljuju zahvalnost u pravim putnim rečenicama vježbaju."
+    },
+    {
+      "title": "A kind map question welcomes",
+      "body": "Placing a guest on the map turns strangers into neighbours within one café welcome. Ana asked odakle si first because origin opens doors that suspicion would close quickly. Emir shared his own origin because fairness protects newcomers from lonely questioning. Amira listened for home details because neighbours grow from kitchens and streets. A kind map question therefore carries a whole Bosnian welcome inside seven words.\n\nSeven friendly words can turn suspicion into soup, bread, and shared laughter quickly. Ana saw that change when the salt worker relaxed beside warm kahva and questions. Amira then asked about home streets because welcome grows from such small details. Emir ended the welcome by promising tomorrow road toward the calm lake together. Kind questions therefore build neighbours faster than correct endings alone ever could.",
+      "bodyBs": "Smještanje gosta na mapu strance u komšije pretvara unutar jedne dobrodošlice kafića. Ana je najprije pitala odakle si jer porijeklo vrata otvara koja bi sumnja brzo zatvorila. Emir je sopstveno porijeklo dijelio jer pravednost nove goste od usamljenog ispitivanja štiti. Amira je slušala pojedinosti o domu jer komšije iz kuhinja i ulica rastu. Ljubazno pitanje mape zato cijelu bosansku dobrodošlicu nosi unutar sedam riječi govora.\n\nSedam ljubaznih riječi sumnju brzo u smijeh za stolom pretvara. Ana je promjenu vidjela kad se radnik soli opustio pored kahve. Amira je o ulicama doma pitala jer dobrodošlica iz pojedinosti raste. Emir je dobrodošlicu završio obećanjem sutrašnjeg puta prema mirnom jezeru zajedno. Ljubazna pitanja komšije grade brže od samih tačnih završetaka."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 20"
+    },
+    {
+      "label": "Next. Lesson 21. Ponavljanje",
+      "url": "/learn",
+      "note": "The review lesson comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 20 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does sol mean when the Tuzla worker tells salt stories at the table?",
+        "options": [
+          "White sugar",
+          "Salt from wells",
+          "Cold water",
+          "Warm bread"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sol means salt and sol iz Tuzle poznata je names its fame across Bosnia today. The worker carries that white wealth inside his town name and daily work stories.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which sentence correctly says the friend is from Tuzla in an origin answer?",
+        "options": [
+          "Prijatelj je iz Tuzli danas ovdje",
+          "Prijatelj je iz Tuzla danas ovdje",
+          "Prijatelj je iz Tuzle danas ovdje",
+          "Prijatelj je iz Tuzlom danas ovdje"
+        ],
+        "correctIndex": 2,
+        "explanation": "Prijatelj je iz Tuzle danas ovdje trades final a for e after iz in the feminine town. Iz Tuzli would answer an inside question instead of the origin question here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "What does odakle ask when Emir welcomes a newcomer at the café table?",
+        "options": [
+          "How much kahva",
+          "How old is he",
+          "Where is the station",
+          "From where is he"
+        ],
+        "correctIndex": 3,
+        "explanation": "Odakle asks from where and odakle si ti opens kind introduction stories in Bosnian speech. The guest then answers with iz plus his town tail in the next sentence.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "question": "Which sentence correctly says the worker lives in Tuzla beside the lake today?",
+        "options": [
+          "Radnik živi u Tuzli danas ovdje",
+          "Radnik živi u Tuzle danas ovdje",
+          "Radnik živi u Tuzla danas ovdje",
+          "Radnik živi u Tuzlom danas ovdje"
+        ],
+        "correctIndex": 0,
+        "explanation": "Radnik živi u Tuzli danas ovdje puts the feminine town in its place tail after u. U Tuzle would borrow the origin tail and break the inside town job here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly points the bus toward Tuzla on the morning road?",
+        "options": [
+          "Autobus putuje prema Tuzle danas",
+          "Autobus putuje prema Tuzli danas",
+          "Autobus putuje prema Tuzla danas",
+          "Autobus putuje prema Tuzlom danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Autobus putuje prema Tuzli danas borrows the place tail Tuzli for the towards job. Prema never takes the origin tail Tuzle inside a direction sentence like this.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "Which sentence correctly says the friend travelled from Tuzla yesterday by bus?",
+        "options": [
+          "Prijatelj je putovala iz Tuzle jučer",
+          "Prijatelj je putovali iz Tuzle jučer",
+          "Prijatelj je putovao iz Tuzle jučer",
+          "Prijatelj sam putovao iz Tuzle jučer"
+        ],
+        "correctIndex": 2,
+        "explanation": "Prijatelj je putovao iz Tuzle jučer matches a masculine traveller with putovao here. Putovala belongs beside a feminine traveller like Ana in matching past sentences.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "What is Modrac when the friend describes home beside quiet water today?",
+        "options": [
+          "A calm lake near Tuzla",
+          "A busy salt station",
+          "A narrow old street",
+          "A wooden café door"
+        ],
+        "correctIndex": 0,
+        "explanation": "Modrac is the calm lake near Tuzla and jezero Modrac mirno je pored Tuzle places it. Commuters therefore pass blue water beside ordinary work roads every morning.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence correctly says the friend came from Tuzla today early?",
+        "options": [
+          "Prijatelj je došla iz Tuzle danas",
+          "Prijatelj je došlo iz Tuzle danas",
+          "Prijatelj je došli iz Tuzle danas",
+          "Prijatelj je došao iz Tuzle danas"
+        ],
+        "correctIndex": 3,
+        "explanation": "Prijatelj je došao iz Tuzle danas matches a masculine comer with došao in the sentence. Feminine došla would belong beside Ana or Amira in matching arrival lines.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "How does Ana kindly open an introduction with a new café guest today?",
+        "options": [
+          "Odakle sam ti danas ovdje",
+          "Odakle si ti danas ovdje",
+          "Odakle je ti danas ovdje",
+          "Odakle si sam danas ovdje"
+        ],
+        "correctIndex": 1,
+        "explanation": "Odakle si ti danas ovdje asks a guest correctly with si for the you person. The friend then answers ja sam iz Tuzle with his own origin tail afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly says Ana met a friend from Tuzla today in the café?",
+        "options": [
+          "Ana je upoznao prijatelja iz Tuzle danas",
+          "Ana je upoznali prijatelja iz Tuzle danas",
+          "Ana je upoznala prijatelja iz Tuzle danas",
+          "Ana sam upoznala prijatelja iz Tuzle danas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana je upoznala prijatelja iz Tuzle danas matches a feminine meeter with upoznala. Prijatelja carries the masculine wanted ending because Ana met the friend himself.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Why does salt explain the town name Tuzla in café conversation today?",
+        "options": [
+          "Salt wealth named the town",
+          "Salt roads close at noon",
+          "Salt buses run on water",
+          "Salt streets hide the lake"
+        ],
+        "correctIndex": 0,
+        "explanation": "Salt wealth named the town because wells and pans shaped daily work in Tuzla. Ana hears tuz behind the name and remembers iz Tuzle with white handfuls.",
+        "skill": "culture"
+      },
+      {
+        "id": "q12",
+        "question": "What does živjeti mean when the friend answers where he lives today?",
+        "options": [
+          "To travel far",
+          "To live somewhere",
+          "To work with salt",
+          "To arrive early"
+        ],
+        "correctIndex": 1,
+        "explanation": "Živjeti means to live somewhere and prijatelj živi u Tuzli pored grada places his home. Živio sam u Tuzli then retells earlier living beside his work story.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Which sentence correctly says I lived in Tuzla and worked here as a man speaking?",
+        "options": [
+          "Živjela sam u Tuzli i radila sam ovdje",
+          "Živjeli smo u Tuzli i radili smo ovdje",
+          "Živio je u Tuzli i radio je ovdje",
+          "Živio sam u Tuzli i radio sam ovdje"
+        ],
+        "correctIndex": 3,
+        "explanation": "Živio sam u Tuzli i radio sam ovdje matches a masculine I speaker with sam twice. Živjela sam would belong beside a feminine speaker telling her own past instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "What does stanica mean when dawn travellers wait for the Tuzla bus today?",
+        "options": [
+          "A salt kitchen",
+          "A lake shore",
+          "A station for buses",
+          "A café corner table"
+        ],
+        "correctIndex": 2,
+        "explanation": "Stanica means a station and stanica u Tuzli puna je ljudi names its morning crowd. Workers therefore begin journeys there before salt halls and café tables wake.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Which sentence correctly gives Emir Sarajevo origin in a present answer?",
+        "options": [
+          "Emir je iz Sarajeva danas",
+          "Emir je iz Sarajevu danas",
+          "Emir je iz Sarajevo danas",
+          "Emir je iz Sarajevom danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir je iz Sarajeva danas adds a to the neuter town after iz for origin. Sarajevu would answer an inside or towards question instead of this origin line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "How does Lake Modrac reward commuters between salt work and café stories?",
+        "options": [
+          "With loud station noise",
+          "With a calm blue pause",
+          "With closed winter roads",
+          "With sudden salt rain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Modrac rewards commuters with a calm blue pause beside ordinary morning roads today. Ana therefore promises prema jezeru Modrac tomorrow with everyone at the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "Which sentence correctly says the bus arrived in Sarajevo today this morning?",
+        "options": [
+          "Autobus je stigla u Sarajevo danas",
+          "Autobus je stigli u Sarajevo danas",
+          "Autobus je stigao u Sarajevo danas",
+          "Autobus sam stigao u Sarajevo danas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Autobus je stigao u Sarajevo danas matches a masculine bus with stigao here. The destination tail Sarajevo stays after u inside the finished arrival sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "How does Ana ask where the new friend lives after his origin answer?",
+        "options": [
+          "Gdje sam živiš danas ovdje",
+          "Gdje je živiš danas ovdje",
+          "Gdje si živim danas ovdje",
+          "Gdje živiš danas ovdje ti"
+        ],
+        "correctIndex": 3,
+        "explanation": "Gdje živiš danas ovdje ti asks a you guest about living with živiš verb correctly. He answers živim u Tuzli pored jezera in the next calm sentence afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does radnik mean when salt work enters the café introduction story?",
+        "options": [
+          "A worker with hands",
+          "A guide for tourists",
+          "A driver of buses",
+          "A seller of bread"
+        ],
+        "correctIndex": 0,
+        "explanation": "Radnik means a worker and radnik iz Tuzle radi s Emirom places him beside Emir. His salt hands therefore carry Tuzla into the Sarajevo café welcome today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q20",
+        "question": "Which sentence correctly points a future road toward Sarajevo with prema?",
+        "options": [
+          "Putujemo prema Sarajeva sutra",
+          "Putujemo prema Sarajevu sutra",
+          "Putujemo prema Sarajevo sutra",
+          "Putujemo prema Sarajevom sutra"
+        ],
+        "correctIndex": 1,
+        "explanation": "Putujemo prema Sarajevu sutra borrows the place tail Sarajevu for the towards job. Prema plus Sarajeva would mix origin and direction jobs inside one wrong line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Why does Emir share his own origin during the newcomer welcome at the table?",
+        "options": [
+          "To hide the guest origin",
+          "To close the café early",
+          "To keep fairness in questions",
+          "To sell more bus tickets"
+        ],
+        "correctIndex": 2,
+        "explanation": "Emir shares iz Sarajeva so fairness keeps the newcomer from standing alone under questions. Such shared maps therefore turn introductions into neighbourly Bosnian welcome speech.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence correctly uses the bus vehicle tail in a past travel line?",
+        "options": [
+          "Putovao sam autobusa iz Tuzle jučer",
+          "Putovao sam autobusu iz Tuzle jučer",
+          "Putovao sam autobuse iz Tuzle jučer",
+          "Putovao sam autobusom iz Tuzle jučer"
+        ],
+        "correctIndex": 3,
+        "explanation": "Putovao sam autobusom iz Tuzle jučer uses autobusom for travelling by bus yesterday. Autobusa and autobusu cannot carry the by bus vehicle job in this line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Which sentence correctly promises a shared journey toward Tuzla tomorrow?",
+        "options": [
+          "Sutra ćemo putovati prema Tuzli zajedno",
+          "Sutra ću putovati prema Tuzli sama",
+          "Sutra ćeš putovati prema Tuzli ti",
+          "Sutra će putovati prema Tuzli on"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sutra ćemo putovati prema Tuzli zajedno matches a we promise with ćemo plus infinitive. The towards tail Tuzli stays calm inside that future shared road promise.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What does placing a guest with odakle si teach beginners about introductions?",
+        "options": [
+          "Hide every home detail",
+          "Turn strangers into neighbours",
+          "Close every café door",
+          "Forget every town name"
+        ],
+        "correctIndex": 1,
+        "explanation": "Placing a guest turns strangers into neighbours because origin and home arrive kindly together. Ana therefore carries iz Tuzle home inside a welcoming Bosnian introduction.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "Tuzla",
+      "english": "Tuzla, place name",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "iz Tuzle",
+      "english": "from Tuzla",
+      "partOfSpeech": "phrase",
+      "day": 20
+    },
+    {
+      "bosnian": "u Tuzli",
+      "english": "in Tuzla",
+      "partOfSpeech": "phrase",
+      "day": 20
+    },
+    {
+      "bosnian": "prema Tuzli",
+      "english": "towards Tuzla",
+      "partOfSpeech": "phrase",
+      "day": 20
+    },
+    {
+      "bosnian": "odakle",
+      "english": "from where",
+      "partOfSpeech": "adverb",
+      "day": 20
+    },
+    {
+      "bosnian": "prijatelj",
+      "english": "friend, masculine",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "sol",
+      "english": "salt",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "jezero",
+      "english": "lake",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "radnik",
+      "english": "worker",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "posao",
+      "english": "work, job",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "putovati",
+      "english": "to travel",
+      "partOfSpeech": "verb",
+      "day": 20
+    },
+    {
+      "bosnian": "autobus",
+      "english": "bus",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "stanica",
+      "english": "station, stop",
+      "partOfSpeech": "noun",
+      "day": 20
+    },
+    {
+      "bosnian": "doći",
+      "english": "to come, to arrive",
+      "partOfSpeech": "verb",
+      "day": 20
+    },
+    {
+      "bosnian": "upoznati",
+      "english": "to meet, to get to know",
+      "partOfSpeech": "verb",
+      "day": 20
+    },
+    {
+      "bosnian": "živjeti",
+      "english": "to live somewhere",
+      "partOfSpeech": "verb",
+      "day": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "detail-tuzla-solne-jezero-v-propadline-po-byvalych-dole",
+      "alt": "Flat low-polygon painting of the Tuzla salt lake shore with a black mining headframe tower above the water.",
+      "localPath": "/images/book2/day-20-detail-tuzla-solne-jezero-v-propadline-po-byvalych-dole.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tuzla%2C_solne_jezero_v_propadline_po_byvalych_dolech.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATuzla%2C_solne_jezero_v_propadline_po_byvalych_dolech.jpg",
+      "author": "Martin Brož",
+      "license": "CC BY 3.0",
+      "credit": "Tuzla salt lake"
+    },
+    {
+      "id": "hero-modracko-jezero-morning-jpg",
+      "alt": "Flat low-polygon painting of Lake Modrac near Tuzla with a canopy boat, wooded shore houses, and hazy hills beyond.",
+      "localPath": "/images/book2/day-20-hero-modracko-jezero-morning-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Modracko_Jezero_Morning.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AModracko_Jezero_Morning.JPG",
+      "author": "Julian Nyča",
+      "license": "CC BY 3.0",
+      "credit": "Lake Modrac, Tuzla"
+    },
+    {
+      "id": "conversation-gips-bus-lion-s-city-03-jpg",
+      "alt": "Flat low-polygon painting of a red GiPS city bus on a Tuzla street beside autumn trees and buildings.",
+      "localPath": "/images/book2/day-20-conversation-gips-bus-lion-s-city-03-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/GiPS_Bus_Lion%27s_City_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGiPS_Bus_Lion%27s_City_03.jpg",
+      "author": "KalyEV.",
+      "license": "CC BY 4.0",
+      "credit": "GiPS bus, Tuzla"
+    },
+    {
+      "id": "funfact-pannonica-tuzla-jpg",
+      "alt": "Flat low-polygon painting of the Pannonica lake beach in Tuzla with swimmers, sun loungers, and a red roof hut.",
+      "localPath": "/images/book2/day-20-funfact-pannonica-tuzla-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Pannonica_Tuzla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APannonica_Tuzla.jpg",
+      "author": "Szajci",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pannonica lakes, Tuzla"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from earlier lessons before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Dobar dan! Ja sam Ana i učim bosanski.",
+        "english": "Good day! I am Ana and I am learning Bosnian."
+      },
+      {
+        "bosnian": "Zdravo, Emire! Drago mi je da smo se upoznali.",
+        "english": "Hello, Emir! I am glad that we have met."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      },
+      {
+        "bosnian": "Dobar dan! Ja sam Ana i prvi put sam u Sarajevu.",
+        "english": "Good day! I am Ana and this is my first time in Sarajevo."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Answer odakle si with ja sam iz plus your town tail inside a full origin sentence aloud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write iz Tuzle, iz Sarajeva, u Tuzli, and prema Tuzli beside the correct small words correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite odakle si ti partneru i odgovorite s iz Tuzle naglas u razgovoru danas ovdje.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the café introduction once and catch every iz Tuzle and u Tuzli without reading English.",
+      "kind": "listen"
+    }
+  ]
+}

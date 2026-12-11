@@ -1,12 +1,32 @@
 const STORAGE_KEY = "learnbosnian-progress-v1";
 
 export type ProgressState = {
+  /** Book 1 completed lesson days (plain numbers; unchanged format). */
   completedDays: number[];
+  /** Completed lessons for Books 2+ as `${book}-${day}` (only set for book > 1). */
+  completedKeys?: string[];
   quizScores: Record<string, number>;
   /** Scores for section-1..section-4 and final */
   assessmentScores?: Record<string, number>;
   lastDay?: number;
 };
+
+function completedKey(book: number, day: number): string {
+  return `${book}-${day}`;
+}
+
+function quizScoreKey(day: number, book: number): string {
+  return book > 1 ? `b${book}-${day}` : String(day);
+}
+
+function sortCompletedKeys(keys: string[]): string[] {
+  return keys.sort((a, b) => {
+    const [bookA, dayA] = a.split("-").map(Number);
+    const [bookB, dayB] = b.split("-").map(Number);
+    if (bookA !== bookB) return bookA - bookB;
+    return dayA - dayB;
+  });
+}
 
 function read(): ProgressState {
   try {
@@ -28,9 +48,16 @@ export function getProgress(): ProgressState {
   return read();
 }
 
-export function markDayComplete(day: number) {
+export function markDayComplete(day: number, book = 1) {
   const state = read();
-  if (!state.completedDays.includes(day)) {
+  if (book > 1) {
+    const key = completedKey(book, day);
+    if (!state.completedKeys) state.completedKeys = [];
+    if (!state.completedKeys.includes(key)) {
+      state.completedKeys.push(key);
+      sortCompletedKeys(state.completedKeys);
+    }
+  } else if (!state.completedDays.includes(day)) {
     state.completedDays.push(day);
     state.completedDays.sort((a, b) => a - b);
   }
@@ -39,11 +66,18 @@ export function markDayComplete(day: number) {
   return state;
 }
 
-export function saveQuizScore(day: number, percent: number) {
+export function saveQuizScore(day: number, percent: number, book = 1) {
   const state = read();
-  state.quizScores[String(day)] = percent;
+  state.quizScores[quizScoreKey(day, book)] = percent;
   if (percent >= 70) {
-    if (!state.completedDays.includes(day)) {
+    if (book > 1) {
+      const key = completedKey(book, day);
+      if (!state.completedKeys) state.completedKeys = [];
+      if (!state.completedKeys.includes(key)) {
+        state.completedKeys.push(key);
+        sortCompletedKeys(state.completedKeys);
+      }
+    } else if (!state.completedDays.includes(day)) {
       state.completedDays.push(day);
       state.completedDays.sort((a, b) => a - b);
     }
@@ -53,8 +87,16 @@ export function saveQuizScore(day: number, percent: number) {
   return state;
 }
 
-export function isDayComplete(day: number): boolean {
-  return read().completedDays.includes(day);
+export function isBookDayComplete(book: number, day: number): boolean {
+  const state = read();
+  if (book > 1) {
+    return Boolean(state.completedKeys?.includes(completedKey(book, day)));
+  }
+  return state.completedDays.includes(day);
+}
+
+export function isDayComplete(day: number, book = 1): boolean {
+  return isBookDayComplete(book, day);
 }
 
 export function saveAssessmentScore(

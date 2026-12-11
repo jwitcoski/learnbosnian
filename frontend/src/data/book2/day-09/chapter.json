@@ -1,0 +1,1081 @@
+{
+  "day": 9,
+  "book": 2,
+  "title": "Planiramo ručak",
+  "titleEn": "Planning lunch",
+  "theme": "Who will cook, buy, and bring what",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Amira assigns lunch jobs and everyone promises out loud",
+  "section": 2,
+  "learningGoals": {
+    "vocabulary": [
+      "Name ručak lista pijaca and kuhinja when Amira assigns tomorrow lunch jobs at the counter",
+      "Use hljeb povrće voće sir meso and jogurt inside future buying and bringing sentences today",
+      "Say obećati after ću when a friendly speaker binds a lunch job to their own name aloud"
+    ],
+    "grammar": [
+      "Build ja ću kuhati ti ćeš kupiti and ana će donijeti with unchanged food infinitives today",
+      "Answer šta ćemo za ručak kuhati and mi ćemo zajedno kuhati for shared stove work tomorrow",
+      "Accept an assignment with ja ću kupiti after amira asks da li ćeš kupiti sutra rano"
+    ],
+    "culture": [
+      "Hear assignments ti ćeš kupiti soften orders into owned promises at a Sarajevo café counter",
+      "Understand why a written lista protects lunch from forgotten vegetables on busy mornings",
+      "See burek and sirnica reward careful future planning with warm pastry for hungry planners"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "ručak",
+      "english": "lunch",
+      "pronunciation": "ROO-chahk",
+      "partOfSpeech": "noun",
+      "example": "Sutra ćemo kuhati ručak zajedno u kuhinji kod Amire."
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "pronunciation": "KOO-hah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ja ću kuhati ručak sutra ujutro u kuhinji ovdje."
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "pronunciation": "KOO-pee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ti ćeš kupiti povrće na pijaci sutra rano ujutro sama."
+    },
+    {
+      "bosnian": "donijeti",
+      "english": "to bring",
+      "pronunciation": "doh-NYEH-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana će donijeti hljeb i voće kući poslije pijace."
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "bread",
+      "pronunciation": "HLYEB",
+      "partOfSpeech": "noun",
+      "example": "Ana će kupiti svježi hljeb na pijaci sutra rano ujutro."
+    },
+    {
+      "bosnian": "povrće",
+      "english": "vegetables",
+      "pronunciation": "POHV-rcheh",
+      "partOfSpeech": "noun",
+      "example": "Ti ćeš kupiti svježe povrće na pijaci sutra rano ujutro."
+    },
+    {
+      "bosnian": "voće",
+      "english": "fruit",
+      "pronunciation": "VOH-cheh",
+      "partOfSpeech": "noun",
+      "example": "Ana će donijeti voće i hljeb kući poslije pijace danas."
+    },
+    {
+      "bosnian": "sir",
+      "english": "cheese",
+      "pronunciation": "SEER",
+      "partOfSpeech": "noun",
+      "example": "Amira će kupiti sir i jogurt na pijaci sutra rano."
+    },
+    {
+      "bosnian": "meso",
+      "english": "meat",
+      "pronunciation": "MEH-soh",
+      "partOfSpeech": "noun",
+      "example": "Emir će kupiti meso za ručak na pijaci sutra rano."
+    },
+    {
+      "bosnian": "burek",
+      "english": "burek, meat pastry",
+      "pronunciation": "BOO-rek",
+      "partOfSpeech": "noun",
+      "example": "Za ručak ćemo jesti burek i sirnicu zajedno ovdje."
+    },
+    {
+      "bosnian": "jogurt",
+      "english": "yogurt",
+      "pronunciation": "YOH-goort",
+      "partOfSpeech": "noun",
+      "example": "Amira će donijeti jogurt i sir na sto poslije ručka."
+    },
+    {
+      "bosnian": "lista",
+      "english": "list",
+      "pronunciation": "LEE-stah",
+      "partOfSpeech": "noun",
+      "example": "Ana je napisala listu za pijacu jučer ujutro kod kuće."
+    },
+    {
+      "bosnian": "posao",
+      "english": "job, task",
+      "pronunciation": "POH-sah-oh",
+      "partOfSpeech": "noun",
+      "example": "Svaki posao za ručak će neko od nas završiti sutra."
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "pronunciation": "oh-BEH-chah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ja ću obećati Amiri da ću hljeb donijeti sutra rano."
+    },
+    {
+      "bosnian": "kuhinja",
+      "english": "kitchen",
+      "pronunciation": "KOO-hee-nyah",
+      "partOfSpeech": "noun",
+      "example": "Amira će kuhati ručak u kuhinji kafića sutra ujutro."
+    },
+    {
+      "bosnian": "pijaca",
+      "english": "market",
+      "pronunciation": "PEE-yah-tsah",
+      "partOfSpeech": "noun",
+      "example": "Emir će ići na pijacu rano ujutro prije ručka sutra."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ću kuhati and ćeš kupiti for lunch jobs",
+      "explanation": "Future food verbs keep the infinitive whole after ću and ćeš and će in lunch promises. Ja ću kuhati ručak sutra ujutro promises cooking before an infinitive that never changes shape. Ti ćeš kupiti povrće na pijaci assigns market buying to one person at the table. Ana će donijeti hljeb assigns bringing bread home after the market errand ends. The helper tells listeners who owns each job while kuhati kupiti donijeti stay calm.\n\nAmira first asks šta ćeš kupiti na pijaci sutra rano ujutro before writing the lunch list. Ana answers ja ću kupiti povrće i voće with the market words from Book 2 market lessons. Emir answers ja ću kupiti hljeb i meso because his hands will be free after the café morning. Nobody changes kuhati kupiti donijeti for gender in these future sentences at the table. A lunch plan therefore sounds organised before anybody lights a stove in the kitchen.\n\nSay your own job with ću before kuhati or kupiti or donijeti at the café table today. Ja ću kuhati ručak sutra fits a cook and ja ću donijeti hljeb fits a carrier equally well. Ti ćeš kupiti povrće fits the market walker who leaves earliest in the morning light. Keep the infinitive unchanged after every helper so listeners can focus only on the job owner. Written lists then match spoken promises without any confusing verb endings today.",
+      "explanationBs": "Glagoli za hranu u budućnosti infinitiv cijeli čuvaju iza ću ćeš će. Ja ću sutra ručak kuhati obećava kuhanje s nepromjenjivim infinitivom. Ti ćeš na pijaci povrće kupiti kupovinu jednoj osobi dodjeljuje. Ana će hljeb donijeti nošenje hljeba kući poslije pijace dodjeljuje. Pomoćni oblik slušaocima govori ko svaki posao posjeduje dok glagoli kuhati kupiti donijeti mirni ostaju.\n\nAmira prvo pita šta ćeš sutra na pijaci kupiti prije pisanja liste. Ana odgovara ja ću povrće i voće kupiti riječima s pijace iz lekcija Knjige 2. Emir odgovara ja ću hljeb i meso kupiti jer će mu ruke slobodne biti. Niko glagole kuhati kupiti donijeti za rod u rečenicama ne mijenja. Plan ručka zato zvuči organizovano prije paljenja šporeta danas.\n\nSopstveni posao s oblikom ću prije glagola kuhati ili kupiti ili donijeti danas recite. Ja ću sutra ručak kuhati i ja ću hljeb donijeti jednako odgovaraju. Ti ćeš povrće kupiti najranijem šetaču pijace ujutro odgovara. Infinitiv nepromijenjen iza svakog oblika držite da slušaoci samo na vlasnika posla pažnju daju. Pisane liste tada izgovorenim obećanjima odgovaraju bez zbunjujućih završetaka glagola danas.",
+      "examples": [
+        {
+          "bosnian": "Ja ću kuhati ručak sutra ujutro u kuhinji kod Amire.",
+          "english": "I will cook lunch tomorrow morning in the kitchen at Amira place."
+        },
+        {
+          "bosnian": "Ti ćeš kupiti povrće na pijaci sutra rano ujutro sama.",
+          "english": "You will buy vegetables at the market tomorrow early in the morning alone."
+        },
+        {
+          "bosnian": "Ana će donijeti hljeb i voće kući poslije pijace danas.",
+          "english": "Ana will bring bread and fruit home after the market today herself."
+        },
+        {
+          "bosnian": "Emir će kupiti meso za ručak na pijaci sutra rano.",
+          "english": "Emir will buy meat for lunch at the market tomorrow early himself."
+        },
+        {
+          "bosnian": "Šta ćeš kupiti na pijaci sutra rano ujutro ovdje.",
+          "english": "What will you buy at the market tomorrow early in the morning here."
+        }
+      ]
+    },
+    {
+      "title": "Ćemo ćete promises when Amira assigns jobs",
+      "explanation": "Amira assigns lunch jobs with ćemo for shared cooking and ćete for friends addressed together. Mi ćemo kuhati ručak zajedno sutra includes every speaker inside the kitchen work tomorrow. Vi ćete kupiti povrće i voće na pijaci assigns the morning walk to Ana and Emir together. Ona će donijeti sir i jogurt gives Amira the cold foods carried last to the table. Each helper therefore paints a small job picture before anybody touches a market bag.\n\nAna asks šta ćemo za ručak sutra kuhati when the ingredient list still sits unfinished on paper. Amira answers mi ćemo povrće i meso kuhati polako u kuhinji kafića zajedno tomorrow. Emir adds ja ću hljeb i voće donijeti kući poslije pijace for his own carrying job. Listeners hear shared ćemo for the stove and single ću for bags and errands afterwards. That difference keeps a busy lunch morning kind instead of confusing for tired beginners.\n\nPoint at each person before you assign a lunch job with ćemo or ćete or ću aloud. Say mi ćemo kuhati when your own hands will help at the stove tomorrow morning. Say vi ćete kupiti when Ana and Emir together will walk to the market early. Keep kuhati kupiti donijeti unchanged so the job words stay easy for every listener. A spoken assignment then becomes a written list without arguments at the counter.",
+      "explanationBs": "Amira poslove dodjeljuje s ćemo za zajedničko i ćete za prijatelje. Mi ćemo sutra zajedno ručak kuhati svakog govornika sutra uključuje. Vi ćete na pijaci povrće i voće kupiti šetnju Ani i Emiru dodjeljuje. Ona će sir i jogurt donijeti Amiri hladnu hranu na sto dodjeljuje. Svaki oblik zato malu sliku posla slika prije kese pijace.\n\nAna pita šta ćemo sutra za ručak kuhati kad lista još nedovršena leži. Amira odgovara mi ćemo sutra u kuhinji kafića povrće i meso polako zajedno kuhati. Emir dodaje ja ću poslije pijace kući hljeb i voće donijeti za sopstveni nosački posao. Slušaoci čuju ćemo za šporet i ću za kese poslije toga. Ta razlika jutro ručka ljubaznim drži umjesto zbunjujućim početnicima.\n\nPrije dodjele s ćemo ili ćete ili ću pokažite na svaku osobu. Recite mi ćemo kuhati kad će vaše ruke kod šporeta pomagati. Recite vi ćete kupiti kad će Ana i Emir rano hodati na pijacu. Glagole kuhati kupiti donijeti nepromijenjene držite da riječi poslova svakom slušaocu lake ostanu. Izgovorena dodjela tada bez rasprave za šalterom u pisanu listu postaje danas.",
+      "examples": [
+        {
+          "bosnian": "Mi ćemo kuhati ručak zajedno sutra ujutro u kuhinji.",
+          "english": "We will cook lunch together tomorrow morning in the kitchen here."
+        },
+        {
+          "bosnian": "Vi ćete kupiti povrće i voće na pijaci sutra rano.",
+          "english": "You will buy vegetables and fruit at the market tomorrow early yourselves."
+        },
+        {
+          "bosnian": "Ona će donijeti sir i jogurt na sto poslije ručka.",
+          "english": "She will bring cheese and yogurt to the table after lunch herself."
+        },
+        {
+          "bosnian": "Šta ćemo za ručak sutra kuhati u kuhinji zajedno.",
+          "english": "What will we cook for lunch tomorrow together in the kitchen here."
+        },
+        {
+          "bosnian": "Ja ću hljeb i voće donijeti kući poslije pijace danas.",
+          "english": "I will bring bread and fruit home after the market today myself."
+        }
+      ]
+    },
+    {
+      "title": "Promises with obećati and questions that hold",
+      "explanation": "A lunch promise sounds complete when obećati or ću plus an infinitive names the job owner. Ja ću obećati Amiri da ću hljeb donijeti sutra rano promises carrying before the verb obećati itself. Amira hears da ću hljeb donijeti inside that future promise at the crowded café table. She asks da li ćeš povrće kupiti sutra rano ujutro before trusting the morning walk plan. A clear question and a clear future answer therefore protect lunch from forgotten market errands.\n\nEmir promises ja ću meso kupiti na pijaci sutra rano with his helper before the buying infinitive. Ana promises ja ću povrće i voće kupiti sama before Amira writes the list in ink. Amira closes with mi ćemo ručak zajedno kuhati sutra when every job has a named owner. Those three promises sound different because ću repeats while kuhati kupiti donijeti stay unchanged. Listeners can therefore relax because the lunch plan now lives in spoken Bosnian.\n\nMake a promise for tomorrow lunch with ću plus kuhati kupiti or donijeti before noon today. Let a partner ask da li ćeš povrće kupiti sutra rano ujutro about your morning errand. Answer ja ću povrće kupiti na pijaci sutra rano without changing the buying infinitive. Repeat with donijeti hljeb until promises feel like small spoken contracts between friends. Lunch then begins before the stove because careful future sentences already cooked the plan.",
+      "explanationBs": "Obećanje zvuči potpuno kad obećati ili ću s infinitivom vlasnika imenuje. Ja ću Amiri obećati da ću sutra hljeb donijeti nošenje obećava. Amira u obećanju čuje da ću hljeb donijeti za prepunim stolom. Ona pita da li ćeš sutra povrće kupiti prije pouzdanja u šetnju. Jasno pitanje i odgovor zato ručak od zaboravljenih kupovina štite.\n\nEmir obećava ja ću sutra meso kupiti s oblikom prije infinitiva kupiti. Ana obećava ja ću sama povrće i voće kupiti prije mastila. Amira zatvara mi ćemo sutra zajedno ručak kuhati kad svaki posao vlasnika ima. Tri obećanja različito zvuče jer ću se ponavlja dok infinitivi ostaju. Slušaoci opušteno slušaju jer plan ručka u govoru sada živi.\n\nObećanje napravite s ću prije kuhati kupiti ili donijeti prije podne. Partner neka pita da li ćeš sutra povrće kupiti na pijaci. Odgovorite ja ću sutra povrće kupiti bez mijenjanja infinitiva. Ponavljajte s donijeti hljeb dok obećanja govornim ugovorima ne postanu. Ručak počinje prije šporeta jer buduće rečenice plan skuhaju naglas.",
+      "examples": [
+        {
+          "bosnian": "Ja ću obećati Amiri da ću hljeb donijeti sutra rano.",
+          "english": "I will promise Amira that I will bring bread tomorrow early herself."
+        },
+        {
+          "bosnian": "Da li ćeš povrće kupiti sutra rano ujutro na pijaci.",
+          "english": "Will you buy vegetables tomorrow early in the morning at the market."
+        },
+        {
+          "bosnian": "Ja ću meso kupiti na pijaci sutra rano ujutro ovdje.",
+          "english": "I will buy meat at the market tomorrow early in the morning here."
+        },
+        {
+          "bosnian": "Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji.",
+          "english": "We will cook lunch together tomorrow morning in the kitchen here."
+        },
+        {
+          "bosnian": "Ja ću povrće i voće kupiti sama na pijaci sutra.",
+          "english": "I will buy vegetables and fruit alone at the market tomorrow myself."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Amira assigns lunch like a kind commander",
+    "body": "Amira assigns lunch jobs aloud because a shared meal collapses quickly when nobody owns the morning errands. She stands at the café counter with a list and says ti ćeš povrće kupiti sutra rano ujutro. Ana repeats the promise with ja ću povrće i voće kupiti sama before she folds the list into her bag. Emir adds ja ću hljeb i meso kupiti na pijaci for the heavier bags he can carry home. The kitchen therefore begins before cooking because careful future sentences divide hands and roads fairly. Ana reads her own promise aloud once more so the morning walk feels firmly owned today.\n\nBosnian lunch planning joins market walking and stove work and table carrying in one friendly system. Amira will kuhati povrće i meso polako while guests arrive hungry around the small café kitchen. Ana will donijeti sir i jogurt na sto poslije ručka when the hot dishes finally leave the stove. Emir will hljeb i voće donijeti kući poslije pijace before Amira calls everyone to sit together. Each promise names an infinitive that listeners already recognise from market and kitchen lessons earlier. Emir nods at each named job because familiar infinitives make the plan easy to trust.\n\nBy noon the list is finished and every worker knows exactly which future sentence belongs to them. Ana carries kesu povrća kući thinking ja ću sutra opet kupiti for the next shared lunch plan. Emir promises meso ću donijeti sutra because Amira trusted him with the heavier market bag today. Mrvica watches the sir and jogurt arrive and pretends that lunch jobs were invented for cats. A promised lunch thus teaches future Bosnian through hunger and friendship and warm bread together. Amira folds the finished list neatly before the first kettle warms on the stove.",
+    "bodyBs": "Amira poslove za ručak naglas dodjeljuje jer zajednički obrok brzo propada kad niko jutarnje kupovine ne posjeduje. Ona za šalterom kafića s listom stoji i kaže ti ćeš sutra rano ujutro povrće kupiti. Ana obećanje ponavlja rečenicom ja ću sama povrće i voće kupiti prije savijanja liste u torbu. Emir dodaje ja ću na pijaci hljeb i meso kupiti za teže kese koje kući nositi može. Kuhinja zato počinje prije kuhanja jer pažljive buduće rečenice ruke i puteve pravedno dijele.\n\nBosansko planiranje ručka šetnju pijace i rad kod šporeta i nošenje na sto u jedan prijateljski sistem spaja. Amira će povrće i meso polako kuhati dok gosti gladni oko male kuhinje kafića stižu. Ana će poslije ručka na sto sir i jogurt donijeti kad vruća jela šporet konačno napuste. Emir će poslije pijace kući hljeb i voće donijeti prije nego Amira sve sjediti pozove. Svako obećanje infinitiv imenuje koji slušaoci već prepoznaju s pijace i iz kuhinjskih lekcija prije.\n\nDo podneva lista je gotova i svaki radnik tačno zna koja buduća rečenica njemu pripada danas. Ana kesu povrća kući noseći misli ja ću sutra za sljedeći zajednički ručak opet kupiti. Emir obećava meso ću sutra donijeti jer mu je Amira danas težu kesu s pijace povjerila. Mrvica gleda kako sir i jogurt stižu i pravi se da su poslovi za ručak za mačke izmišljeni. Obećani ručak zato budući bosanski kroz glad i prijateljstvo i topli hljeb zajedno uči.",
+    "imageId": "hero-markale-50052981501-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Future verbs carry lunch jobs",
+      "body": "Lunch jobs begin with future helpers because the meal belongs to tomorrow rather than today. Ja ću kuhati ručak sutra ujutro u kuhinji promises stove work with kuhati unchanged after ću. Ti ćeš kupiti povrće na pijaci sutra rano assigns the market walk before breakfast crowds arrive. Ana će donijeti hljeb i voće kući assigns carrying after the stalls close for the morning. Three helpers therefore divide cooking and buying and carrying before anybody reaches for a bag. Ana smiles because tomorrow jobs already feel lighter when spoken promises divide them fairly.\n\nAmira writes the promises beside ingredients so spoken jobs become a readable kitchen list afterwards. She writes ja ću povrće i voće kupiti beside Ana name in neat dark ink today. She writes ja ću meso kupiti na pijaci beside Emir name for the heavier errand. Her own line reads mi ćemo ručak zajedno kuhati sutra for the shared stove work tomorrow. The list therefore protects lunch from forgotten vegetables and missing bread on a busy morning. Mrvica reads the sir line hopefully because cheese often travels toward the table last.\n\nSay three lunch jobs aloud with ću and ćeš and će before the infinitive word each time. Let ja ću kuhati open your list and ti ćeš kupiti answer a partner question afterwards. Let ana će donijeti close the practice when bread carrying belongs to Ana tomorrow. Keep every infinitive whole while helpers change for each different job owner at the table. A morning plan then sounds calm because each promise already names its owner clearly. Amira ticks each spoken job in pencil before the café doors open for hungry guests.",
+      "bodyBs": "Poslovi za ručak počinju budućim pomoćnim oblicima jer obrok pripada sutra umjesto danas ovdje. Rečenica ja ću sutra ujutro u kuhinji ručak kuhati rad kod šporeta s glagolom kuhati iza ću obećava. Rečenica ti ćeš sutra rano na pijaci povrće kupiti šetnju pijace prije gužve za doručak dodjeljuje. Rečenica ana će kući hljeb i voće donijeti nošenje poslije zatvaranja štandova toga jutra dodjeljuje. Tri pomoćna oblika zato kuhanje i kupovanje i nošenje dijele prije nego iko kesu posegne.\n\nAmira obećanja pored sastojaka piše da izgovoreni poslovi čitljivom kuhinjskom listom poslije postanu. Ona pored Aninog imena urednim tamnim mastilom piše ja ću povrće i voće kupiti danas. Ona pored Emirovog imena za težu kupovinu piše ja ću na pijaci meso kupiti sutra. Sopstvena rečenica čita mi ćemo sutra zajedno ručak kuhati za zajednički rad kod šporeta. Lista zato ručak od zaboravljenog povrća i hljeba koji nedostaje prometnog jutra štiti.\n\nTri posla za ručak naglas s oblikom ću i ćeš i će prije infinitiva svaki put recite. Pustite ja ću kuhati da listu otvori i ti ćeš kupiti da poslije partnerovo pitanje odgovori. Pustite ana će donijeti da vježbu zatvori kad nošenje hljeba sutra Ani pripada. Svaki infinitiv cijeli držite dok se pomoćni oblici za svakog vlasnika posla za stolom mijenjaju. Jutarnji plan tada mirno zvuči jer svako obećanje vlasnika svog jasno imenuje danas.",
+      "tips": [
+        "Say ću kuhati ćeš kupiti će donijeti so helpers name each lunch job owner clearly.",
+        "Keep kuhati kupiti donijeti unchanged after every helper in future food promises today.",
+        "Write spoken jobs beside names until the lunch list matches your future sentences exactly."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Amira assigns who buys and brings",
+      "body": "Amira assigns jobs sentence by sentence because a shared lunch needs owners before ingredients arrive. Ti ćeš kupiti povrće i voće na pijaci sutra rano ujutro opens her list with the market walk. Ja ću meso i hljeb kupiti answers Emir for the heavier bags before the noon return. Ja ću sir i jogurt donijeti na sto poslije ručka gives Amira the final table carrying. Each assignment therefore sounds like a promise rather than an order shouted across the kitchen. Ana repeats her market promise softly so the words settle into memory before morning.\n\nAna asks šta ćemo za ručak sutra kuhati when the paper list still lacks a main dish name. Amira answers mi ćemo povrće i meso kuhati polako u kuhinji kafića zajedno tomorrow. Emir asks da li ćeš hljeb kupiti sutra rano ujutro before the market stalls grow crowded. Ana answers ja ću hljeb i voće kupiti sama and folds the list into her jacket pocket. The assignments thus settle themselves while Mrvica watches the sir hoping for a cat sized job. Emir laughs kindly because even the cat seems to respect a well spoken lunch plan.\n\nPractise assignments with a partner by swapping ćeš and ću between market and kitchen sentences. The buyer says ja ću povrće kupiti na pijaci sutra rano ujutro before leaving home. The cook answers mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji kod Amire afterwards. Swap again until ti ćeš for assignment and ja ću for acceptance feel automatic together. Lunch jobs then travel from the café counter to the market stalls without confusion tomorrow. Amira refolds the list carefully for the evening because tomorrow morning will need it again.",
+      "bodyBs": "Amira poslove rečenicu po rečenicu dodjeljuje jer zajedničkom ručku vlasnici trebaju prije sastojaka. Rečenica ti ćeš sutra rano ujutro na pijaci povrće i voće kupiti listu šetnjom pijace otvara. Odgovor ja ću meso i hljeb kupiti Emiru za teže kese prije podnevnog povratka pripada. Rečenica ja ću poslije ručka na sto sir i jogurt donijeti Amiri konačno nošenje za sto daje. Svaka dodjela zato zvuči kao obećanje umjesto naredbe doviknute preko kuhinje svima danas.\n\nAna pita šta ćemo sutra za ručak kuhati kad papirnoj listi glavno jelo još nedostaje ime. Amira odgovara mi ćemo sutra u kuhinji kafića povrće i meso polako zajedno kuhati. Emir pita da li ćeš sutra rano ujutro hljeb kupiti prije nego štandovi pijace prepunima postanu. Ana odgovara ja ću sama hljeb i voće kupiti i listu u džep jakne savija pažljivo. Dodjele se zato same smiruju dok Mrvica sir gleda nadajući se mačjem poslu za sto.\n\nDodjele s partnerom vježbajte zamjenjujući oblike ćeš i ću između rečenica pijace i kuhinje. Kupac kaže ja ću sutra rano ujutro na pijaci povrće kupiti prije odlaska od kuće. Kuhar poslije odgovara mi ćemo sutra ujutro u kuhinji kod Amire zajedno ručak kuhati. Zamijenite ponovo dok ti ćeš za dodjelu i ja ću za prihvatanje automatski ne postanu. Poslovi za ručak tada od šaltera kafića do štandova pijace sutra bez zabune putuju.",
+      "tips": [
+        "Assign with ti ćeš kupiti and accept with ja ću kupiti in matching lunch sentences aloud.",
+        "Use mi ćemo kuhati for shared stove work and single ću for separate carrying jobs.",
+        "Ask šta ćemo za ručak kuhati before the list lacks a main dish for tomorrow lunch."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Promises before the lunch stove",
+      "body": "Amira reads the finished list aloud while the café kitchen waits cold behind her shoulder today. Ja ću obećati Amiri da ću hljeb donijeti sutra rano repeats Ana promise in her own voice. Emir adds ja ću meso kupiti na pijaci sutra rano ujutro for the protein for lunch tomorrow. Amira answers mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji when every job sounds owned. Mrvica jumps onto the counter hoping that sir smells mean lunch has already begun today.\n\nThe next morning begins with Ana kupila povrće i voće na pijaci before the café wakes fully. Emir kupio hljeb i meso za ručak na pijaci sutra rano becomes the past version of his promise. Amira je kuhala ručak u kuhinji kafića poslije dolaska svih nosećih prijatelja zajedno. The future promises therefore prove themselves when bags arrive warm from the market below the café. Lunch arrives because yesterday future sentences divided hands before hunger made everyone hurry. Ana sets the table calmly while warm bread smells move from bags toward waiting plates.\n\nAna closes the day by writing ja ću sutra opet kupiti povrće for the next shared lunch. Emir writes ja ću meso donijeti sutra because Amira trusted his strong arms at the market. Amira smiles and says mi ćemo opet zajedno ručak kuhati when the next market list appears. Promises thus repeat kindly because lunch friendship now speaks with future helpers at the table. Tomorrow stove will wait less cold because today jobs already named their owners aloud. The friends eat slowly because promised work finished peacefully without anyone rushing.",
+      "bodyBs": "Amira gotovu listu naglas čita dok kuhinja kafića hladna iza njenog ramena danas čeka. Rečenica ja ću Amiri obećati da ću sutra rano hljeb donijeti Anino obećanje njenim glasom ponavlja. Emir dodaje ja ću sutra rano ujutro na pijaci meso kupiti za protein za sutrašnji ručak. Amira odgovara mi ćemo sutra ujutro u kuhinji zajedno ručak kuhati kad svaki posao posjedovan zvuči. Mrvica na šalter skače nadajući se da miris sira znači da je ručak već počeo danas.\n\nSljedeće jutro počinje rečenicom ana je na pijaci povrće i voće kupila prije nego kafić potpuno probudi. Rečenica emir je sutra rano na pijaci hljeb i meso kupio postaje prošla verzija njegovog obećanja. Rečenica amira je poslije dolaska svih prijatelja u kuhinji kafića ručak kuhala zajedno opisuje. Buduća obećanja zato sebe dokazuju kad kese tople s pijace ispod kafića stignu svima. Ručak stiže jer su jučerašnje buduće rečenice ruke podijelile prije nego glad sve požuri.\n\nAna dan zatvara pišući ja ću sutra za sljedeći zajednički ručak povrće opet kupiti pažljivo. Emir piše ja ću sutra meso donijeti jer mu je Amira na pijaci snažne ruke povjerila. Amira se smiješi i kaže mi ćemo opet zajedno ručak kuhati kad sljedeća lista pijace dođe. Obećanja zato ljubazno se ponavljaju jer prijateljstvo za ručak s budućim pomoćnim oblicima govori. Sutra će šporet manje hladan čekati jer su danas poslovi vlasnike naglas već imenovali.",
+      "tips": [
+        "Promise with ja ću obećati so job owners hear commitment before the market walk begins.",
+        "Answer da li ćeš questions with ja ću plus the food infinitive without changing kuhati kupiti.",
+        "Close by writing ja ću sutra opet kupiti so tomorrow lunch repeats the same kindly system."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Planiramo ručak",
+    "setting": "Amira café kitchen on a bright morning when a paper list lies open beside cooling kahva cups and a pencil. Amira stands at the counter assigning market walks and stove work while Ana folds a jacket over her arm. Emir holds two empty market bags and watches the door because he leaves earliest for fruit stalls. Mrvica sits beside the sir plate hoping that every lunch promise will leave a small taste for cats.",
+    "imageId": "conversation-bosnian-cuisine-10477142603-jpg",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Šta ćemo za ručak sutra kuhati u kuhinji zajedno ovdje?",
+        "english": "What will we cook for lunch tomorrow together in the kitchen here ourselves?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću povrće i voće kupiti sama na pijaci sutra.",
+        "english": "I will buy vegetables and fruit alone at the market tomorrow myself here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja ću meso i hljeb kupiti na pijaci sutra rano.",
+        "english": "I will buy meat and bread at the market tomorrow early myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ti ćeš kupiti povrće na pijaci sutra rano ujutro sama.",
+        "english": "You will buy vegetables at the market tomorrow early alone yourself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću obećati Amiri da ću hljeb donijeti sutra rano.",
+        "english": "I will promise Amira that I will bring bread tomorrow early myself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da li ćeš hljeb kupiti sutra rano ujutro prije gužve?",
+        "english": "Will you buy bread tomorrow early in the morning before the crowd yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću hljeb i voće kupiti sama na pijaci sutra.",
+        "english": "I will buy bread and fruit alone at the market tomorrow myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji.",
+        "english": "We will cook lunch together tomorrow morning in the kitchen ourselves."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja ću kuhati kahvu poslije ručka za sve nas zajedno.",
+        "english": "I will cook coffee after lunch for all of us together myself here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću sir i jogurt donijeti na sto poslije ručka.",
+        "english": "I will bring cheese and yogurt to the table after lunch myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Vi ćete kupiti povrće i voće na pijaci sutra rano.",
+        "english": "You will buy vegetables and fruit at the market tomorrow early yourselves."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mi ćemo burek i sirnicu jesti za ručak zajedno sutra.",
+        "english": "We will eat burek and cheese pastry for lunch together tomorrow ourselves."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sutra ćemo opet kupiti povrće za novi zajednički ručak.",
+        "english": "Tomorrow we will buy vegetables again for a new shared lunch ourselves."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the lunch job verb",
+      "prompt": "Match each future food verb to the job it promises for tomorrow lunch.",
+      "items": [
+        {
+          "left": "kuhati",
+          "right": "to cook the shared meal"
+        },
+        {
+          "left": "kupiti",
+          "right": "to buy at the market"
+        },
+        {
+          "left": "donijeti",
+          "right": "to bring home or to table"
+        },
+        {
+          "left": "ručak",
+          "right": "the midday meal itself"
+        },
+        {
+          "left": "hljeb",
+          "right": "bread bought fresh today"
+        },
+        {
+          "left": "povrće",
+          "right": "vegetables from market stalls"
+        },
+        {
+          "left": "voće",
+          "right": "fruit carried home afterwards"
+        },
+        {
+          "left": "obećati",
+          "right": "to promise a job owner"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the lunch helper",
+      "prompt": "Match each future helper to the person who owns a lunch job.",
+      "items": [
+        {
+          "left": "ću",
+          "right": "I will, the single promiser"
+        },
+        {
+          "left": "ćeš",
+          "right": "you will, the assigned walker"
+        },
+        {
+          "left": "će",
+          "right": "she or he will, named owner"
+        },
+        {
+          "left": "ćemo",
+          "right": "we will, shared stove work"
+        },
+        {
+          "left": "ćete",
+          "right": "you all will, addressed pair"
+        },
+        {
+          "left": "lista",
+          "right": "the written job plan"
+        },
+        {
+          "left": "pijaca",
+          "right": "the market morning walk"
+        },
+        {
+          "left": "kuhinja",
+          "right": "the kitchen stove room"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write lunch in Bosnian for ručak in a future sentence.",
+      "hint": "We will cook lunch tomorrow",
+      "answer": "ručak"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write to cook in Bosnian after ću for lunch.",
+      "hint": "Ću ___ ručak sutra",
+      "answer": "kuhati"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write to buy in Bosnian after ćeš for market.",
+      "hint": "Ćeš ___ povrće sutra",
+      "answer": "kupiti"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write to bring in Bosnian after će for bread.",
+      "hint": "Će ___ hljeb kući",
+      "answer": "donijeti"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write bread in Bosnian for hljeb in a sentence.",
+      "hint": "Buy fresh bread tomorrow",
+      "answer": "hljeb"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write vegetables in Bosnian for povrće in a sentence.",
+      "hint": "Buy vegetables at market",
+      "answer": "povrće"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write fruit in Bosnian for voće in a sentence.",
+      "hint": "Bring fruit home today",
+      "answer": "voće"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write cheese in Bosnian for sir in a sentence.",
+      "hint": "Buy cheese at market",
+      "answer": "sir"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write meat in Bosnian for meso in a sentence.",
+      "hint": "Buy meat for lunch",
+      "answer": "meso"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write yogurt in Bosnian for jogurt in a sentence.",
+      "hint": "Bring yogurt to table",
+      "answer": "jogurt"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write list in Bosnian for lista in a sentence.",
+      "hint": "List for market yesterday",
+      "answer": "lista"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write kitchen in Bosnian for kuhinja in a sentence.",
+      "hint": "Cook lunch in kitchen",
+      "answer": "kuhinja"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write market in Bosnian for pijaca in a sentence.",
+      "hint": "Go to market tomorrow",
+      "answer": "pijaca"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write to promise in Bosnian after ću for Amira.",
+      "hint": "Ću ___ Amiri sutra",
+      "answer": "obećati"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write I will cook lunch tomorrow morning in Bosnian.",
+      "hint": "Ja ću kuhati plus ručak sutra",
+      "answer": "Ja ću kuhati ručak sutra ujutro."
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write you will buy vegetables tomorrow early in Bosnian.",
+      "hint": "Ti ćeš kupiti plus povrće sutra",
+      "answer": "Ti ćeš kupiti povrće sutra rano ujutro."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write we will cook lunch together tomorrow in Bosnian.",
+      "hint": "Mi ćemo kuhati plus ručak zajedno",
+      "answer": "Mi ćemo kuhati ručak zajedno sutra."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write what will we cook for lunch tomorrow in Bosnian.",
+      "hint": "Šta ćemo plus za ručak sutra",
+      "answer": "Šta ćemo za ručak sutra kuhati?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Lunch lists speak future Bosnian",
+      "body": "Lunch lists speak future Bosnian because every ingredient needs an owner before shopping begins. Amira writes ti ćeš povrće kupiti sutra rano beside Ana name in dark café ink. Ana answers ja ću povrće i voće kupiti sama before folding that paper list into her bag. The written job therefore matches the spoken promise without any confusing verb ending today. Beginners learn that lists are future tense sentences pinned to a kitchen wall for everyone.\n\nBosnian market mornings reward learners who can say ja ću hljeb kupiti before stalls grow crowded. Emir can buy meso i hljeb early while Ana walks toward fruit and vegetable stalls nearby. Their separate helpers prevent two friends carrying the same bag home twice on one busy morning. Amira then trusts the stove plan because each market promise already sounded complete at breakfast. A simple list thus becomes spoken organisation for a whole Sarajevo lunch together.",
+      "bodyBs": "Liste za ručak govore budući bosanski jer svakom sastojku vlasnik treba prije kupovine. Amira pored Aninog imena tamnim mastilom kafića piše ti ćeš sutra rano povrće kupiti. Ana odgovara ja ću sama povrće i voće kupiti prije savijanja tog papirnog lista u torbu. Pisani posao zato izgovorenom obećanju odgovara bez zbunjujućeg završetka glagola danas.\n\nBosanska jutra na pijaci nagrađuju učenike koji mogu reći ja ću hljeb kupiti prije gužve. Emir može rano meso i hljeb kupiti dok Ana prema štandovima voća i povrća u blizini hoda. Njihovi zasebni pomoćni oblici priječe dva prijatelja s istom kesom kući dvaput jedno jutro. Amira zatim planu šporeta vjeruje jer je svako obećanje s pijace već na doručku potpuno zvučalo. Jednostavna lista zato postaje izgovorena organizacija za cijeli sarajevski ručak zajedno.",
+      "imageId": "funfact-sirnica-burek-jpg"
+    },
+    {
+      "title": "Amira assignments sound like promises",
+      "body": "Amira assignments sound like promises because Bosnian future helpers soften orders into owned jobs. Ti ćeš kupiti povrće na pijaci sutra assigns the market walk without shouting across the kitchen. Ja ću donijeti sir i jogurt na sto poslije ručka lets Amira claim the final carrying herself. Listeners therefore hear kindness inside future verbs rather than bossy commands at the counter today. A learner who assigns jobs with ćeš learns politeness through grammar at a real lunch table.\n\nThe word ćemo then gathers everybody back around the stove for shared cooking tomorrow morning. Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji promises help rather than solitary expertise. Ana and Emir both relax because the hardest cooking job belongs to the whole friendly group. Amira smiles because assignment grammar has turned market errands into teamwork before breakfast begins. Lunch friendship thus speaks in helpers before any pot reaches the stove.",
+      "bodyBs": "Amirine dodjele zvuče kao obećanja jer bosanski budući oblici naredbe u posjedovane poslove ublažavaju. Rečenica ti ćeš sutra na pijaci povrće kupiti šetnju pijace bez vikanja preko kuhinje dodjeljuje. Rečenica ja ću poslije ručka na sto sir i jogurt donijeti Amiri konačno nošenje samoj daje. Slušaoci zato ljubaznost unutar budućih glagola čuju umjesto zapovjednih naredbi za šalterom danas.\n\nRiječ ćemo zatim sve nazad oko šporeta za zajedničko kuhanje sutrašnjeg jutra okuplja. Rečenica mi ćemo sutra ujutro u kuhinji zajedno ručak kuhati pomoć obećava umjesto usamljene vještine. Ana i Emir oboje se opuštaju jer najteži posao kuhanja cijeloj prijateljskoj grupi pripada. Amira se smiješi jer je gramatika dodjele kupovinu na pijaci u timski rad prije doručka pretvorila. Prijateljstvo za ručak zato u pomoćnim oblicima govori prije nego lonac šporet dosegne."
+    },
+    {
+      "title": "Obećati makes a job trustworthy",
+      "body": "Obećati makes a lunch job trustworthy because the speaker binds a future infinitive to their own name. Ja ću obećati Amiri da ću hljeb donijeti sutra rano names Ana carrying before sunrise errands begin. Amira hears da ću hljeb donijeti inside the promise and trusts the bread will arrive warm. Emir then promises ja ću meso kupiti na pijaci with the same clear helper before kupiti. Trust therefore grows from repeated ću sentences rather than from a loud voice at the counter.\n\nBosnian lunch friendship depends on those small spoken contracts every single market day together. A forgotten vegetable list can delay soup while a promised hljeb keeps hungry guests calm at noon. Amira knows this and asks da li ćeš povrće kupiti sutra before she trusts Ana morning walk. Ana answers with ja ću kupiti povrće i voće and the whole table relaxes around kahva. Future grammar thus becomes kitchen reliability that friends can taste at lunch.",
+      "bodyBs": "Glagol obećati posao pouzdanim čini jer govornik infinitiv imenu veže. Ja ću Amiri obećati da ću sutra hljeb donijeti Anino nošenje imenuje. Amira čuje da ću hljeb donijeti i vjeruje da stiže topao. Emir zatim obećava ja ću na pijaci meso kupiti istim jasnim oblikom prije glagola kupiti. Povjerenje raste iz rečenica s ću umjesto glasnog glasa za šalterom.\n\nBosansko prijateljstvo za ručak zavisi od tih malih govornih ugovora svaki zajednički dan pijace. Zaboravljena lista povrća supu može odgoditi dok obećani hljeb gladne goste u podne mirnim drži. Amira to zna i pita da li ćeš sutra povrće kupiti prije nego Aninu jutarnju šetnju povjeri. Ana odgovara ja ću povrće i voće kupiti i cijeli sto oko kahve opušta se polako. Buduća gramatika postaje pouzdanost koju prijatelji za ručkom osjete."
+    },
+    {
+      "title": "Burek and sirnica reward planners",
+      "body": "Burek and sirnica reward planners because a promised lunch ends with pastry already warm on plates. Mi ćemo burek i sirnicu jesti za ručak zajedno sutra promises food rather than more planning words. Amira knows that market walking and stove work deserve a shared plate when noon finally arrives. Ana therefore buys voće carefully because sweet fruit will close the meal for tired walkers afterwards. Good future sentences thus end in eating together rather than paperwork left open on a table.\n\nMrvica also rewards the planners by watching sirnica crumbs fall beside the lunch table expectantly. She pretends that every market promise was secretly made for a cat waiting under chairs nearby. Amira laughs and offers her a safe corner because lunch teamwork should include the smallest guest. The lesson therefore teaches future verbs through appetite and kindness at one Sarajevo table together. Tomorrow planners will speak ću again because today promises ended with warm pastry.",
+      "bodyBs": "Burek i sirnica nagrađuju planere jer ručak toplim pecivom završava. Mi ćemo sutra burek i sirnicu jesti hranu obećava umjesto plana. Amira zna da šetnja i rad zajednički tanjir zaslužuju u podne. Ana zato pažljivo voće kupuje jer će slatko voće umorne šetače poslije obroka zatvoriti. Buduće rečenice završavaju jedenjem umjesto papirologije na stolu.\n\nMrvica također planere nagrađuje gledajući kako mrvice sirnice pored stola za ručak padaju očekujući. Ona se pravi da je svako obećanje s pijace tajno za mačku ispod stolica u blizini napravljeno. Amira se smije i siguran ugao joj nudi jer timski ručak najmanjeg gosta uključivati treba. Lekcija glagole uči kroz apetit i ljubaznost za stolom zajedno. Planeri će ponovo ću govoriti jer obećanja pecivom završavaju."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 9"
+    },
+    {
+      "label": "Next. Lesson 10. Ako bude kiša",
+      "url": "/learn",
+      "note": "If it rains comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 9 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does ručak mean in Amira shared lunch planning at the café?",
+        "options": [
+          "Breakfast early",
+          "Lunch midday meal",
+          "Evening kahva",
+          "Market closing hour"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji names the midday meal cooked together tomorrow. Amira therefore assigns market and stove jobs before hungry guests arrive at noon.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which sentence correctly promises that Ana will buy vegetables tomorrow early?",
+        "options": [
+          "Ja ću kupio povrće sutra rano",
+          "Ja ću kupiti povrće sutra rano",
+          "Ja ću kupili povrće sutra rano",
+          "Ja će kupiti povrće sutra rano"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću kupiti povrće sutra rano ujutro na pijaci keeps kupiti unchanged after ću for Ana buying. Kupio would belong to yesterday finished shopping rather than tomorrow market promise.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "How does Amira assign the market walk to Ana tomorrow morning?",
+        "options": [
+          "Ti ćeš kupiti povrće sutra rano",
+          "Ti ćeš kupio povrće sutra rano",
+          "Ti ćeš kupili povrće sutra rano",
+          "Ti ću kupiti povrće sutra rano"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti ćeš kupiti povrće na pijaci sutra rano ujutro sama assigns Ana the morning walk with ćeš before kupiti. Ana answers ja ću povrće i voće kupiti when she accepts that owned job.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q4",
+        "question": "What does kuhati add after ću in a promise to cook lunch tomorrow?",
+        "options": [
+          "A finished past ending",
+          "An unchanged cooking infinitive",
+          "A market price number",
+          "A bread carrying bag"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću kuhati ručak sutra ujutro u kuhinji keeps kuhati whole after ću for the stove promise. Yesterday cooking would need kuhala or kuhao after je in a finished sentence instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly says that Ana will bring bread and fruit home after the market?",
+        "options": [
+          "Ana će donio hljeb i voće kući",
+          "Ana će donijeti hljeb i voće kući",
+          "Ana će donijela hljeb i voće kući",
+          "Ana će donijele hljeb i voće kući"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana će donijeti hljeb i voće kući poslije pijace danas keeps donijeti unchanged after će for Ana. Past forms donio or donijela belong to finished carrying from an earlier market morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What word for the written lunch plan does Amira keep beside ingredients?",
+        "options": [
+          "Gramatika",
+          "Lista",
+          "Novine",
+          "Kalendar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je napisala listu za pijacu jučer ujutro kod kuće shows the written plan before shopping. Amira then writes future promises beside that lista so every job owner can read it.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "How do Ana and Emir together promise to buy market vegetables tomorrow?",
+        "options": [
+          "Vi ćete kupiti povrće i voće sutra",
+          "Vi ćeš kupiti povrće i voće sutra",
+          "Vi ću kupiti povrće i voće sutra",
+          "Vi ćemo kupiti povrće i voće sutra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi ćete kupiti povrće i voće na pijaci sutra rano addresses Ana and Emir together with ćete. Mi ćemo would include Amira herself inside that market walking group tomorrow instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "What does obećati do when Ana promises bread carrying to Amira?",
+        "options": [
+          "It hides the market bag",
+          "It binds a future job kindly",
+          "It closes the kitchen door",
+          "It prices fresh sir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću obećati Amiri da ću hljeb donijeti sutra rano binds Ana name to tomorrow bread carrying. Amira trusts that spoken contract more than a silent nod beside the counter.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which question correctly asks what the group will cook for lunch tomorrow?",
+        "options": [
+          "Šta ćemo za ručak sutra kuhati",
+          "Šta ćeš za ručak sutra kuhati",
+          "Šta ću za ručak sutra kuhati",
+          "Šta će za ručak sutra kuhati"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šta ćemo za ručak sutra kuhati u kuhinji zajedno ovdje includes the whole table group with ćemo. Ana asks it before Amira answers about povrće i meso for the shared pot.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly promises shared cooking tomorrow morning in the kitchen?",
+        "options": [
+          "Mi ćemo kuhali ručak sutra ujutro",
+          "Mi ćemo kuhati ručak sutra ujutro",
+          "Mi ćemo kuhale ručak sutra ujutro",
+          "Mi ćemo kuhao ručak sutra ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mi ćemo kuhati ručak zajedno sutra ujutro u kuhinji keeps kuhati unchanged after ćemo for everybody. Past kuhali would describe a finished group cooking session from yesterday instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What does pijaca mean in the morning walk assigned by Amira?",
+        "options": [
+          "The kitchen stove",
+          "The market stalls place",
+          "The café counter",
+          "The bus station"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ti ćeš kupiti povrće na pijaci sutra rano ujutro sama sends Ana to the market stalls before crowds. Emir će na pijacu ići rano ujutro prije ručka sutra follows the same morning road.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How does Emir promise to buy meat and bread for tomorrow lunch?",
+        "options": [
+          "Ja ću meso i hljeb kupiti sutra",
+          "Ja ću meso i hljeb kupio sutra",
+          "Ja ću meso i hljeb kupili sutra",
+          "Ja će meso i hljeb kupiti sutra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja ću meso i hljeb kupiti na pijaci sutra rano keeps kupiti after ću for Emir heavier errand. Amira then trusts his strong arms with that market bag tomorrow morning.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does kuhinja mean where Amira will cook lunch tomorrow?",
+        "options": [
+          "The market aisle",
+          "The kitchen room",
+          "The hotel bedroom",
+          "The station waiting hall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira će kuhati ručak u kuhinji kafića sutra ujutro places the stove work inside the café kitchen. Mi ćemo povrće i meso kuhati polako follows her there when guests arrive hungry.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "Which sentence correctly promises bringing cheese and yogurt after lunch?",
+        "options": [
+          "Ja ću sir i jogurt donio poslije ručka",
+          "Ja ću sir i jogurt donijeti poslije ručka",
+          "Ja ću sir i jogurt donijele poslije ručka",
+          "Ja će sir i jogurt donijeti poslije ručka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću sir i jogurt donijeti na sto poslije ručka keeps donijeti unchanged after ću for table carrying. Past donio or donijela would retell yesterday cold foods already placed on the table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Why does Amira ask da li ćeš before trusting the vegetable walk?",
+        "options": [
+          "To forget the list",
+          "To confirm the job owner",
+          "To close the stalls",
+          "To drink kahva first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Da li ćeš povrće kupiti sutra rano ujutro na pijaci confirms Ana owns the early market walk. She answers ja ću povrće kupiti so lunch ingredients no longer depend on guessing.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "What does posao mean in the sentence about every lunch job finishing tomorrow?",
+        "options": [
+          "A job or task owned",
+          "A market fruit price",
+          "A cold kitchen stove",
+          "A small kahva cup"
+        ],
+        "correctIndex": 0,
+        "explanation": "Svaki posao za ručak će neko od nas završiti sutra names each owned task for tomorrow lunch. Helpers ću ćeš će and ćemo therefore assign those poslovi before bags leave the café.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "Which sentence correctly says that they will eat burek and cheese pastry together tomorrow?",
+        "options": [
+          "Mi ćemo burek i sirnicu jesti sutra",
+          "Mi ćemo burek i sirnicu jeli sutra",
+          "Mi ćemo burek i sirnicu jedu sutra",
+          "Mi ćemo burek i sirnicu jede sutra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi ćemo burek i sirnicu jesti za ručak zajedno sutra keeps jesti unchanged after ćemo for eating tomorrow. Jeli would belong to yesterday finished pastry eating at the lunch table instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does sir add to the cold foods carried after the hot lunch dishes?",
+        "options": [
+          "Warm stove heat",
+          "Cheese for the table",
+          "Market stall noise",
+          "Bus ticket ink"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira će kupiti sir i jogurt na pijaci sutra rano places cheese among cold foods for after cooking. Ana će donijeti sir i jogurt na sto poslije ručka then carries that cheese to hungry guests.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "How does a written lista protect tomorrow lunch from confusion?",
+        "options": [
+          "It hides every ingredient",
+          "It matches spoken job promises",
+          "It closes the market early",
+          "It cools the kahva cups"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira writes ja ću povrće kupiti beside Ana name so the spoken promise becomes readable ink. The lista therefore prevents forgotten vegetables on a busy Sarajevo morning together.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Why does mi ćemo kuhati sound kinder than a single cook order?",
+        "options": [
+          "It hides the stove work",
+          "It shares cooking together",
+          "It forgets the market walk",
+          "It closes the kitchen door"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji shares stove work among the whole friendly group. Amira assignment grammar thus turns kitchen labour into teamwork before lunch begins.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "Which answer correctly accepts the market assignment from Amira?",
+        "options": [
+          "Ja ću povrće i voće kupiti sama",
+          "Ja ću povrće i voće kupio sama",
+          "Ja će povrće i voće kupiti sama",
+          "Ja ću povrće i voće kupili sama"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja ću povrće i voće kupiti sama na pijaci sutra accepts Ana owned market walk with ću before kupiti. Amira hears that future answer and trusts the morning vegetables will arrive home.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "What does donijeti promise when Emir carries bread and fruit home?",
+        "options": [
+          "Buying at the stall",
+          "Bringing bags afterwards",
+          "Cooking at the stove",
+          "Writing the paper list"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću hljeb i voće donijeti kući poslije pijace danas promises carrying after market buying ends. Ana ću listu napisala yesterday therefore becomes Emir carrying sentence tomorrow morning.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q23",
+        "question": "What skill does Ana show by promising obećati before the market walk?",
+        "options": [
+          "Forgetting ingredient names",
+          "Binding her name to a job",
+          "Hiding the shopping list",
+          "Blaming the stove loudly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja ću obećati Amiri da ću hljeb donijeti sutra rano binds Ana to bread carrying tomorrow morning. Amira therefore trusts lunch because future promises now carry named owners at the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How does the lunch plan begin before anybody lights the kitchen stove?",
+        "options": [
+          "With silent hunger only",
+          "With spoken future promises",
+          "With closed market stalls",
+          "With cold kahva cups"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira assignments with ću ćeš će and ćemo begin lunch before cooking because jobs already sound owned. Written lista and spoken obećanja therefore cook the plan before pots reach heat.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from earlier lessons before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Ja sam kupila povrće i voće na pijaci danas ujutro sama.",
+        "english": "I bought vegetables and fruit at the market this morning alone."
+      },
+      {
+        "bosnian": "Ja sam platila deset maraka prodavaču danas ujutro na pijaci.",
+        "english": "I paid ten marks to the seller today this morning at the market."
+      },
+      {
+        "bosnian": "Ja sam kuhala kahvu jučer ujutro za vas dvoje zajedno.",
+        "english": "I cooked coffee yesterday morning for the two of you together."
+      },
+      {
+        "bosnian": "Ja sam slušala tvoju priču o djetinjstvu na selu pažljivo.",
+        "english": "I listened carefully to your story about childhood in the village."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Assign a lunch job with ti ćeš kupiti and accept it with ja ću kupiti aloud today.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write kuhati kupiti donijeti obećati ručak and lista beside future helpers correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite šta ćemo za ručak kuhati partneru i odgovorite mi ćemo zajedno kuhati naglas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the lunch dialogue once and catch every ću ćeš će and ćemo without reading hints.",
+      "kind": "listen"
+    }
+  ],
+  "dictionaryEntries": [
+    {
+      "bosnian": "ručak",
+      "english": "lunch",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "partOfSpeech": "verb",
+      "day": 9
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "partOfSpeech": "verb",
+      "day": 9
+    },
+    {
+      "bosnian": "donijeti",
+      "english": "to bring",
+      "partOfSpeech": "verb",
+      "day": 9
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "bread",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "povrće",
+      "english": "vegetables",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "voće",
+      "english": "fruit",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "sir",
+      "english": "cheese",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "meso",
+      "english": "meat",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "burek",
+      "english": "burek, meat pastry",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "jogurt",
+      "english": "yogurt",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "lista",
+      "english": "list",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "posao",
+      "english": "job, task",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "partOfSpeech": "verb",
+      "day": 9
+    },
+    {
+      "bosnian": "kuhinja",
+      "english": "kitchen",
+      "partOfSpeech": "noun",
+      "day": 9
+    },
+    {
+      "bosnian": "pijaca",
+      "english": "market",
+      "partOfSpeech": "noun",
+      "day": 9
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-markale-50052981501-jpg",
+      "alt": "Kilim palette polygon painting of the arched entrance of Gradska tržnica Markale market hall in Sarajevo.",
+      "localPath": "/images/book2/day-09-hero-markale-50052981501-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Markale_%2850052981501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMarkale_%2850052981501%29.jpg",
+      "author": "Scott Edmunds",
+      "license": "CC BY 2.0",
+      "credit": "Markale market hall, Sarajevo"
+    },
+    {
+      "id": "conversation-bosnian-cuisine-10477142603-jpg",
+      "alt": "Kilim palette polygon painting of a Bosnian lunch table with cheese, eggs and bread on a floral cloth.",
+      "localPath": "/images/book2/day-09-conversation-bosnian-cuisine-10477142603-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bosnian_cuisine_%2810477142603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_cuisine_%2810477142603%29.jpg",
+      "author": "isaleal from Albania",
+      "license": "CC BY 2.0",
+      "credit": "Bosnian lunch table"
+    },
+    {
+      "id": "detail-cevapi-urban-grill-mostar-14779846287-jpg",
+      "alt": "Kilim palette polygon painting of ćevapi served in flatbread with chopped onions at a restaurant in Mostar.",
+      "localPath": "/images/book2/day-09-detail-cevapi-urban-grill-mostar-14779846287-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cevapi_-_Urban_Grill%2C_Mostar_%2814779846287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACevapi_-_Urban_Grill%2C_Mostar_%2814779846287%29.jpg",
+      "author": "Haydn Blackey from Cardiff, Wales",
+      "license": "CC BY-SA 2.0",
+      "credit": "Ćevapi in Mostar"
+    },
+    {
+      "id": "funfact-sirnica-burek-jpg",
+      "alt": "Kilim palette polygon painting of stacked sirnica pastry pieces served on a plate.",
+      "localPath": "/images/book2/day-09-funfact-sirnica-burek-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sirnica_%28Burek%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASirnica_%28Burek%29.JPG",
+      "author": "BiHVolim",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sirnica pastry plate"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ]
+}

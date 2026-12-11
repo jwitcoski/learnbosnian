@@ -6,23 +6,24 @@
   "theme": "Café “family” + the cat",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Mrvica adopts Ana. Amira’s café regulars start to feel like family.",
   "learningGoals": {
     "vocabulary": [
-      "Name majka, otac, sestra, brat, baba, djed, sin, and kći",
-      "Use porodica, prijatelj, prijateljica, and mačka around the café",
-      "Use the possessives moj, moja, tvoj, and tvoja"
+      "Name majka, otac, sestra, brat, baba, djed, sin, and kći in Bosnian",
+      "Use porodica, prijatelj, prijateljica, and mačka around the café table today",
+      "Match moj, moja, tvoj, and tvoja to the noun that follows them"
     ],
     "grammar": [
-      "Notice masculine versus feminine nouns",
-      "Match moj or moja and tvoj or tvoja to the noun",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Notice masculine and feminine nouns through the words you learn today",
+      "Choose moj or moja and tvoj or tvoja by the noun gender every time",
+      "Reuse On je and Ona je from Lesson 2 to say who is who at the table"
     ],
     "culture": [
-      "Café regulars as chosen family in Sarajevo",
-      "Mrvica as the café’s unofficial boss"
+      "Feel how café regulars become chosen family in a Sarajevo neighbourhood café",
+      "Meet Mrvica as the unofficial boss who adopts new guests at the table",
+      "Hear family words used for blood relatives and for café friends alike"
     ]
   },
   "vocabulary": [
@@ -31,136 +32,150 @@
       "english": "family",
       "pronunciation": "po-RO-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ovo je moja porodica."
+      "example": "Ovo je moja porodica i mi smo kod Amire u Sarajevu."
     },
     {
       "bosnian": "majka",
       "english": "mother",
       "pronunciation": "MY-kah",
       "partOfSpeech": "noun",
-      "example": "Moja majka je u Americi."
+      "example": "Moja majka je u Americi i ona voli kahvu."
     },
     {
       "bosnian": "otac",
       "english": "father",
       "pronunciation": "OH-tats",
       "partOfSpeech": "noun",
-      "example": "Moj otac voli kahvu."
+      "example": "Moj otac voli kahvu i on je u Americi danas."
     },
     {
       "bosnian": "sestra",
       "english": "sister",
       "pronunciation": "SES-trah",
       "partOfSpeech": "noun",
-      "example": "Imam jednu sestru."
+      "example": "Moja sestra je u Americi i ona uči bosanski jezik."
     },
     {
       "bosnian": "brat",
       "english": "brother",
       "pronunciation": "braht",
       "partOfSpeech": "noun",
-      "example": "Moj brat je student."
+      "example": "Moj brat je student i on uči u Americi danas."
     },
     {
       "bosnian": "baba",
       "english": "grandmother",
       "pronunciation": "BAH-bah",
       "partOfSpeech": "noun",
-      "example": "Moja baba peče hljeb."
+      "example": "Moja baba peče hljeb za porodicu svako jutro."
     },
     {
       "bosnian": "djed",
       "english": "grandfather",
       "pronunciation": "dyed",
       "partOfSpeech": "noun",
-      "example": "Moj djed je iz Travnika."
+      "example": "Moj djed je iz Travnika i on voli kahvu danas."
     },
     {
       "bosnian": "sin",
       "english": "son",
       "pronunciation": "seen",
       "partOfSpeech": "noun",
-      "example": "On je njen sin."
+      "example": "On je njen sin i on je moj prijatelj u Sarajevu."
     },
     {
       "bosnian": "kći",
       "english": "daughter",
       "pronunciation": "kchee",
       "partOfSpeech": "noun",
-      "example": "Ona je moja kći."
+      "example": "Ona je moja kći i ona je u Americi danas."
     },
     {
       "bosnian": "mačka",
       "english": "cat (female / general)",
       "pronunciation": "MACH-kah",
       "partOfSpeech": "noun",
-      "example": "Mrvica je mačka."
+      "example": "Mrvica je mačka i ona gleda lokum kod Amire danas."
     },
     {
       "bosnian": "prijatelj",
       "english": "friend (male)",
       "pronunciation": "pree-YA-telj",
       "partOfSpeech": "noun",
-      "example": "Emir je moj prijatelj."
+      "example": "Emir je moj prijatelj i on je vodič u Sarajevu."
     },
     {
       "bosnian": "prijateljica",
       "english": "friend (female)",
       "pronunciation": "pree-ya-TEL-yee-tsa",
       "partOfSpeech": "noun",
-      "example": "Amira je moja prijateljica."
+      "example": "Amira je moja prijateljica i ona kuha kahvu."
     },
     {
       "bosnian": "moj",
       "english": "my (masculine)",
       "pronunciation": "moy",
       "partOfSpeech": "possessive",
-      "example": "Moj brat."
+      "example": "Moj brat je student i moj otac voli kahvu."
     },
     {
       "bosnian": "moja",
       "english": "my (feminine)",
       "pronunciation": "MOY-ah",
       "partOfSpeech": "possessive",
-      "example": "Moja sestra."
+      "example": "Moja sestra je u Americi i moja majka je u Americi."
     },
     {
       "bosnian": "tvoj",
       "english": "your (masculine, informal)",
       "pronunciation": "tvoy",
       "partOfSpeech": "possessive",
-      "example": "Tvoj otac."
+      "example": "Tvoj otac je u Americi i tvoj brat je student."
     },
     {
       "bosnian": "tvoja",
       "english": "your (feminine, informal)",
       "pronunciation": "TVOY-ah",
       "partOfSpeech": "possessive",
-      "example": "Tvoja majka."
+      "example": "Tvoja majka je u Americi i tvoja sestra uči bosanski."
     }
   ],
   "grammar": [
     {
       "title": "Gender intro. He or she words",
-      "explanation": "Many Bosnian nouns feel masculine or feminine. A quick beginner tip helps. Words ending in -a are often feminine, such as majka, sestra, mačka, and porodica. Short words without that ending are often masculine in this lesson, such as otac, brat, and djed.",
+      "explanation": "Learn this as a gentle noticing game rather than a full gender table today. Many Bosnian nouns in this lesson feel masculine or feminine to a beginner ear. Words ending in a are often feminine, such as majka, sestra, baba, and mačka in your set. Porodica also ends in a and joins the feminine group in this lesson. Short words without that ending are often masculine in this set, such as otac, brat, djed, and sin.\n\nUse the ending tip only for the family words on this page today. The tip helps you choose moj or moja in the next panel without guessing. Kći is a special short word with ć that breaks the ending pattern in this set. Learn kći whole as a chunk for daughter beside sin for son. Mrvica is a mačka with a feminine ending that matches her café boss manner. Each word arrives with a person or a cat attached in the story.\n\nSay each family word twice out loud with a pointing hand at the café table. Point at Amira and say majka for a mother in your own family story. Point at Emir and say otac and brat for father and brother in the same breath. Point at Mrvica and say mačka with a laugh for the cat at the table. Ana draws a tiny family tree in her notebook and puts Mrvica at the top. Gender begins as a listening habit long before it becomes a grammar lesson.",
+      "explanationBs": "Učite ovo kao mirnu igru primjećivanja a ne kao cijelu tabelu roda danas. Mnoge bosanske imenice zvuče muški ili ženski početničkom uhu. Riječi koje završavaju na a su često ženske. Majka, sestra, baba i mačka pripadaju ženskom skupu u ovoj lekciji. Porodica također završava na a i pripada ženskom skupu u lekciji. Kratke riječi bez tog završetka su često muške.\n\nKoristite savjet o završetku samo za riječi porodice danas. Savjet vam pomaže izabrati moj ili moja u sljedećem panelu bez pogađanja. Riječ kći je poseban kratki oblik sa slovom ć koji lomi obrazac završetka. Naučite kći kao cijeli komad za kći pored sin za sina u priči. Mrvica je mačka sa ženskim završetkom koji odgovara njenom načinu u kafiću. Svaka riječ dolazi s osobom ili mačkom pričvršćenom u priči.\n\nRecite svaku riječ porodice dvaput naglas uz pokazivanje rukom. Pokažite na Amiru i recite majka za majku u vašoj priči. Pokažite na Emira i recite otac i brat u istom dahu u vježbi. Pokažite na Mrvicu i recite mačka uz smijeh za mačku za stolom. Ana piše malo porodično stablo u bilježnicu i Mrvica je na vrhu stabla. Rod počinje kao navika slušanja davno prije lekcije gramatike.",
       "examples": [
         {
           "bosnian": "sestra, majka, mačka",
-          "english": "feminine (-a)"
+          "english": "sister, mother, cat (feminine group)"
         },
         {
           "bosnian": "brat, otac, sin",
-          "english": "masculine"
+          "english": "brother, father, son (masculine group)"
         },
         {
           "bosnian": "Mrvica je mačka.",
           "english": "Mrvica is a cat."
+        },
+        {
+          "bosnian": "Moja baba peče hljeb.",
+          "english": "My grandmother bakes bread."
+        },
+        {
+          "bosnian": "Moj djed je iz Travnika.",
+          "english": "My grandfather is from Travnik."
+        },
+        {
+          "bosnian": "Ona je moja kći.",
+          "english": "She is my daughter."
         }
       ]
     },
     {
       "title": "Moj / moja and tvoj / tvoja",
-      "explanation": "Moj means my before a masculine noun. Moja means my before a feminine noun. The same split holds for informal your with tvoj and tvoja. Say Moj brat and Moja sestra. Do not mix them yet.",
+      "explanation": "Treat this as a ready chunk you can say today at the café table. Moj means my before a masculine noun in this lesson set of words. Moja means my before a feminine noun in the same set of words. The same split holds for informal your with tvoj and tvoja at the table. Say Moj brat for my brother and Moja sestra for my sister in practice. Say Tvoj otac for your father and Tvoja majka for your mother when Emir asks.\n\nMatch the possessive to the noun ending you noticed in the first panel today. Mačka is feminine, so the line is moja mačka for my cat in the café. Prijatelj is masculine, so the line is moj prijatelj for my friend Emir. Prijateljica is feminine, so the line is moja prijateljica for my friend Amira. Porodica is feminine, so the line is moja porodica for my family at the table. Say the noun first in your head and let the ending choose the possessive for you.\n\nWalk around Amira café and claim people with the right possessive in each line. Say Moj prijatelj Emir beside the counter with kahva in your hand today. Say Moja prijateljica Amira behind the counter with the džezva in her hand. Ask Moja mačka Mrvica with a smile when the cat claims your warm chair. Mrvica decides that Ana is hers and the café accepts the decision without a vote.",
+      "explanationBs": "Uzmite ovo kao gotov komad koji danas možete reći za stolom u kafiću. Riječ moj znači moj prije muške imenice u ovom skupu riječi lekcije. Riječ moja znači moja prije ženske imenice u istom skupu riječi. Isti razdjel važi za neformalno tvoje s riječima tvoj i tvoja za stolom. Recite Moj brat za moj brat i Moja sestra za moja sestra u vježbi. Recite Tvoj otac za tvoj otac i Tvoja majka za tvoja majka u vježbi.\n\nUskladite posvojnu riječ sa završetkom imenice koji ste primijetili danas. Mačka je ženska pa je rečenica moja mačka za mačku u kafiću. Prijatelj je muški pa je rečenica moj prijatelj za prijatelja Emira. Prijateljica je ženska pa je rečenica moja prijateljica za Amiru. Porodica je ženska pa je rečenica moja porodica za porodicu za stolom. Recite imenicu i pustite završetak da izabere posvojnu riječ.\n\nProhodajte oko Amirinog kafića i prisvojite ljude pravom riječju danas. Recite Moj prijatelj Emir pored pulta s kahvom u ruci danas. Recite Moja prijateljica Amira iza pulta s džezvom u ruci u kafiću. Pitajte Moja mačka Mrvica s osmijehom kada mačka zauzme vašu stolicu. Mrvica voli Anu na toploj stolici i kafić se smije bez glasanja danas.",
       "examples": [
         {
           "bosnian": "Moj otac. Moja majka.",
@@ -173,12 +188,25 @@
         {
           "bosnian": "Moja mačka.",
           "english": "My cat."
+        },
+        {
+          "bosnian": "Moj prijatelj Emir.",
+          "english": "My friend Emir."
+        },
+        {
+          "bosnian": "Moja prijateljica Amira.",
+          "english": "My friend Amira."
+        },
+        {
+          "bosnian": "Moja porodica.",
+          "english": "My family."
         }
       ]
     },
     {
       "title": "Who is who. On je / Ona je",
-      "explanation": "Reuse biti from Lesson 2 to point and name people. Say On je moj prijatelj. Say Ona je moja prijateljica. Say Ona je Mrvica, mačka! The same short pattern works for one bossy cat too.",
+      "explanation": "Say the whole line together with a pointing hand at the café table. Skip the full chart for now and reuse biti from Lesson 2 in every line. Say On je moj prijatelj when you point at Emir beside the tray. Say Ona je moja prijateljica when you point at Amira behind the counter. Say Ona je Mrvica mačka with a laugh for the boss of the café chairs.\n\nThe same short pattern works for real family members in the story today. Say On je moj brat for my brother in America from Ana notebook page. Say Ona je moja sestra for my sister in America beside the family tree. Say Moja majka je u Americi when Amira asks about home across the ocean. Point at the notebook drawing and name each person with je in one clean line.\n\nName the whole table in one round of pointing practice at the café. Point at Emir and say On je moj prijatelj with kahva steam between you. Point at Amira and say Ona je moja prijateljica behind the copper tray. Point at Mrvica and say Ona je moja mačka now with a smile at the cat. Point at yourself and say Ja sam Ana to close the round at the table. Who is who becomes a friendly café game with pointing.",
+      "explanationBs": "Recite cijelu rečenicu zajedno uz pokazivanje rukom za stolom u kafiću. Preskočite cijelu tabelu za sada i ponovite biti iz druge lekcije. Recite On je moj prijatelj kada pokazujete na Emira pored tacne. Recite Ona je moja prijateljica kada pokazujete na Amiru iza pulta. Recite Ona je Mrvica mačka uz smijeh za gazdu stolica u kafiću.\n\nIsti kratki obrazac radi za prave članove porodice u priči danas. Recite On je moj brat za brata u Americi s bilježnice Ane u priči. Recite Ona je moja sestra za sestru u Americi pored porodičnog stabla. Recite Moja majka je u Americi kada Amira pita o domu preko okeana. Pokažite na crtež u bilježnici i imenujte svaku osobu rečenicom je.\n\nImenujte cijeli sto u jednoj rundi pokazivanja u kafiću danas. Pokažite na Emira i recite On je moj prijatelj s parom kahve između vas. Pokažite na Amiru i recite Ona je moja prijateljica iza bakrene tacne. Pokažite na Mrvicu i recite Ona je moja mačka sada s osmijehom mački. Pokažite na sebe i recite Ja sam Ana za kraj runde za stolom. Ko je ko postaje prijateljska igra kafića uz pokazivanje rukom.",
       "examples": [
         {
           "bosnian": "On je moj brat.",
@@ -191,68 +219,123 @@
         {
           "bosnian": "Emir je moj prijatelj.",
           "english": "Emir is my friend."
+        },
+        {
+          "bosnian": "Amira je moja prijateljica.",
+          "english": "Amira is my friend."
+        },
+        {
+          "bosnian": "Ona je moja mačka.",
+          "english": "She is my cat."
         }
       ]
     }
   ],
   "culture": {
     "title": "Café family and one small boss",
-    "body": "In Sarajevo, a good café can feel like a living room. Regulars greet the owner by name, share news, and claim “their” chair. Amira’s place works the same way. Ana, Emir, and the usual guests start to feel like porodica. Family you choose. Mrvica the cat patrols the tables, steals warmth, and somehow adopts Ana. Learn the family words, then use them for blood relatives and for the people (and cats) who make a city feel like home.",
-    "imageId": "cafe-family"
+    "body": "In Sarajevo, a good café can feel like a living room with better coffee and warmer greetings. Regulars greet the owner by name, share news across the tables, and claim their chair by the window. Amira's place works the same way every single morning of the week. Ana, Emir, and the usual guests start to feel like porodica at the table. Family you choose carries the same warmth as family you are born into here. Mrvica the cat patrols the tables, steals warmth, and somehow adopts Ana. Regulars arrive with newspapers under their arms and greet Amira like family at the door.\n\nFamily words in Bosnian cover blood relatives with the same ease they cover café regulars. Ana says moja majka for her mother in America and moja prijateljica for Amira behind the counter. The possessive lines draw a small circle and the table sits inside it together. Emir laughs when Mrvica claims the warm chair beside Ana cup in the café. The cat decision settles the question of belonging at the table without a meeting. The possessive line closes the circle with moj and moja around every name at the table.\n\nLearn the family words, then use them for blood relatives across the ocean. Use them again for the people and cats who make a city feel like home in Sarajevo. Ana draws her real family in the notebook and then adds the café family around the tray. The drawing mixes America and Sarajevo on one page without any confusion at all. Tomorrow the lesson opens a map and points south toward Mostar on the table. Mrvica accepts the drawing with a slow blink from the warm chair beside Ana.",
+    "imageId": "hero-morica-han-1-jpg",
+    "bodyBs": "U Sarajevu dobar kafić može izgledati kao dnevna soba s boljom kahvom i toplijim pozdravima. Stalni gosti pozdravljaju vlasnicu po imenu i dijele vijesti preko stolova u kafiću. Stalni gosti zauzimaju svoju stolicu pored prozora svako jutro u sedmici. Amirin kafić radi isto svako jutro u sedmici za svoje goste. Ana, Emir i obični gosti počinju se osjećati kao porodica za stolom u kafiću. Porodica koju birate nosi istu toplinu kao porodica u koju se rađate ovdje. Mrvica mačka je na stolicama i gleda Anu s toplog mjesta danas.\n\nRiječi porodice na bosanskom pokrivaju krvne srodnike s istom lakoćom kao i goste kafića. Ana kaže moja majka za majku u Americi i moja prijateljica za Amiru iza pulta. Posvojne rečenice crtaju mali krug i sto sjedi unutra zajedno u kafiću. Emir se smije kada Mrvica zauzme toplu stolicu pored Anine šolje u kafiću. Odluka mačke rješava pitanje pripadnosti za stolom bez sastanka.\n\nNaučite riječi porodice i zatim ih koristite za krvne srodnike preko okeana. Koristite ih ponovo za ljude i mačke koji čine grad domom u Sarajevu. Ana crta svoju pravu porodicu u bilježnicu i zatim dodaje porodicu kafića oko tacne. Crtež miješa Ameriku i Sarajevo na jednoj strani bez ikakve zabune. Sutra Emir kaže Mostar je tamo na karti za stolom u kafiću."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Family words + gender",
-      "body": "Build the family tree with majka, otac, sestra, brat, baba, djed, sin, and kći. Say each word aloud twice. Mark the -a words as feminine in your notes. Add porodica for family and mačka for cat. Ana draws a tiny family tree in her notebook, then draws Mrvica at the top. Emir laughs and says To je porodica Mrvice!",
+      "body": "Build the family tree with majka, otac, sestra, and brat in the first row today. Say each word aloud twice with a pointing hand at the café table below. Add the older generation with baba for grandmother and djed for grandfather next. Add the younger generation with sin for son and kći for daughter to close the tree. Mark the a ending words as feminine in your notes for the possessive panel later. Add porodica for family and mačka for cat to complete the café word set.\n\nAna draws a tiny family tree in her notebook beside the kahva tray at the table. She writes majka and otac at the top with sestra and brat under her own name. She draws baba and djed at the top corners with warm bread and Travnik stories. Emir laughs and says To je porodica Mrvice when the cat sits on the notebook page. The tree holds America and Sarajevo on one page without anyone getting lost at all.\n\nSay the tree out loud from the top generation down to the cat at the end. Start with baba and djed for the grandparents in Ana family story today. Continue with majka, otac, sestra, and brat for the middle generation lines. Finish with sin, kći, porodica, and mačka for the youngest row of words. Mrvica listens to every name and answers only the one that sounds like food. Family words stick faster when a cat supervises the practice at the table. Emir claps once for the finished tree and orders another kahva for the table.",
+      "bodyBs": "Gradite porodično stablo s majka, otac, sestra i brat u prvom redu danas. Recite svaku riječ naglas dvaput uz pokazivanje rukom za stolom u kafiću. Dodajte stariju generaciju s baba za baku i djed za djeda u sljedećem koraku. Dodajte mlađu generaciju sa sin za sina i kći za kći za kraj stabla. Označite riječi sa završetkom a kao ženske u bilješci za panel posvojnosti. Dodajte porodica za porodicu i mačka za mačku za cijeli skup riječi kafića.\n\nAna piše malo porodično stablo u bilježnicu pored tacne kahve za stolom u kafiću. Ona piše majka i otac na vrhu sa sestrom i bratom ispod svog imena. Ona crta babu i djeda u gornjim uglovima s toplim hljebom i pričama. Emir se smije i kaže To je porodica Mrvice kada je mačka na stranici. Stablo drži Ameriku i Sarajevo na jednoj strani bez gubitka ikoga.\n\nRecite stablo naglas od gornje generacije dolje do mačke na kraju vježbe. Počnite s baba i djed za bake i djedove u priči porodice Ane danas. Nastavite s majka, otac, sestra i brat za srednju generaciju u nizu. Završite sa sin, kći, porodica i mačka za najmlađi red riječi u vježbi. Mrvica sluša svako ime i gleda samo tanjir koji zvuči kao hrana. Riječi porodice lijepe se brže kada mačka nadgleda vježbu za stolom.",
       "tips": [
-        "For this lesson’s nouns, -a endings are often feminine.",
-        "Kći needs ć. Include the special letter."
+        "For this lesson nouns the a endings are often feminine in your word set.",
+        "Kći needs the letter ć. Include the special letter every time you type it.",
+        "Draw the family tree beside the kahva tray so words stick to your story."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Moj / moja at Amira’s",
-      "body": "Claim people with possessives. Say Moj prijatelj Emir. Say Moja prijateljica Amira. Ask Moja mačka? Mrvica decides that Ana is hers. Practice the pairs Moj otac and Moja majka, then Tvoj brat and Tvoja sestra. Walk the café and point. Say Ona je Amira. Say On je Emir. Say Ona je Mrvica. The win in this lesson is short true sentences rather than a full case chart.",
+      "body": "Claim people with possessives while you walk around the café table today. Say Moj prijatelj Emir beside the counter and Moja prijateljica Amira behind it. Ask about the cat with Moja mačka and watch Mrvica claim the warm chair. Practice the core pairs Moj otac and Moja majka in one breath at the table. Practice Tvoj brat and Tvoja sestra when Emir plays the questioner across the tray. Walk the café and point at each person with a full short sentence today.\n\nSay Ona je Amira behind the counter with the džezva in her hand at the café. Say On je Emir beside the table with kahva steam rising between you both today. Say Ona je Mrvica on the chair back with a smile for the boss of the café. The win in this lesson is short true sentences rather than a full case chart. Ana stays in the present tense from the first majka to the last mačka. Short lines with pointing carry more warmth than long correct paragraphs at this stage.\n\nEnd the round by naming your own circle around the café table out loud. Say Ja sam Ana and point at yourself with kahva in your other hand today. Say Emir je moj prijatelj and Amira je moja prijateljica in the same breath. Say Mrvica je moja mačka now and let the café laugh at the adoption papers. Family words turn a table of strangers into a small chosen porodica in Sarajevo. Tomorrow Emir unfolds a map and the family points south toward Mostar on the same table together.",
+      "bodyBs": "Prisvojite ljude posvojnim riječima dok hodate oko stola u kafiću danas. Recite Moj prijatelj Emir pored pulta i Moja prijateljica Amira iza pulta. Pitajte o mački riječima Moja mačka i gledajte Mrvicu kako zauzima stolicu danas. Vježbajte osnovne parove Moj otac i Moja majka u jednom dahu za stolom. Vježbajte Tvoj brat i Tvoja sestra kada Emir igra ispitivača preko tacne. Hodajte kafićom i pokazujte na svaku osobu punom kratkom rečenicom danas.\n\nRecite Ona je Amira iza pulta s džezvom u ruci u kafiću danas. Recite On je Emir pored stola s parom kahve između vas oboje danas. Recite Ona je Mrvica na naslonu stolice s osmijehom za gazdu kafića. Pobjeda u ovoj lekciji su kratke istinite rečenice a ne cijela tabela padeža. Ana ostaje u sadašnjem vremenu od prve majke do zadnje mačke. Kratke rečenice uz pokazivanje nose više topline od dugih pasusa danas.\n\nZavršite rundu imenovanjem vlastitog kruga oko stola u kafiću naglas. Recite Ja sam Ana i pokažite na sebe s kahvom u drugoj ruci danas. Recite Emir je moj prijatelj i Amira je moja prijateljica u istom dahu. Recite Mrvica je moja mačka sada i pustite kafić da se smije usvajanju. Riječi porodice pretvaraju sto stranaca u malu izabranu porodicu u Sarajevu. Sutra Emir otvara kartu i porodica pokazuje jug prema Mostaru zajedno.",
       "tips": [
-        "Keep Moj, Moja, On je, and Ona je ready.",
-        "Match moj or moja to the noun’s gender."
+        "Keep Moj, Moja, On je, and Ona je ready at the café table today.",
+        "Match moj or moja to the noun gender before you speak the line.",
+        "Point at each person as you claim them with a full short sentence."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Mrvica adopts Ana",
+      "body": "The café fills slowly after the morning rush and the regulars claim their chairs. Baba from the market street greets Amira by name and sits near the warm stove. A student with a notebook orders kahva and joins the family tree conversation. Mrvica walks the table edge and inspects every cup with a serious judge face. Ana laughs and writes mačka beside the cat drawing in her notebook page. She stretches along the notebook edge as if the family tree were her own blanket.\n\nAmira asks Ana about her family across the ocean with gentle café curiosity. Ana answers with the tree from her notebook in short true Bosnian sentences today. She says Moja majka je u Americi for her mother across the ocean today. She adds Moj otac voli kahvu for her father and his morning habit at home. She closes with Moja sestra je u Americi for her sister in the same warm voice. Emir listens with kahva steam between them and nods at every correct possessive.\n\nBy the end of the break the café feels less like a class and more like a house. Amira is moja prijateljica behind the counter and Emir is moj prijatelj beside the tray. Mrvica is moja mačka on the chair back and the adoption feels official to everyone. Ana closes the notebook on majka, otac, baba, and djed with a satisfied smile. Tomorrow the map opens on this same table and the family learns where Mostar lives. Amira wipes the counter and smiles at the small family gathered around her café.",
+      "bodyBs": "Kafić se polako puni poslije jutarnje gužve i stalni gosti zauzimaju stolice. Baba s pijace pozdravlja Amiru po imenu i sjeda blizu tople peći u kafiću. Student s bilježnicom naručuje kahvu i pridružuje se razgovoru o porodici. Mrvica je na ivici stola i gleda svaki fildžan sa ozbiljnim licem gazde. Ana se smije i piše mačka pored crteža mačke u bilježnici.\n\nAmira pita Anu o porodici preko okeana s blagom radoznalošću kafića danas. Ana kaže riječi stabla iz bilježnice kratkim istinitim bosanskim rečenicama danas. Moja majka je u Americi i moj otac voli kahvu svako jutro po navici. Moja sestra je u Americi i moj brat je student u Americi s studentskim životom. Emir sluša s parom kahve između njih i kaže Bravo Ani za stolom danas.\n\nNa kraju pauze kafić izgleda manje kao učionica a više kao kuća za Anu. Amira je moja prijateljica iza pulta i Emir je moj prijatelj pored tacne. Mrvica je moja mačka na naslonu stolice i usvajanje izgleda zvanično svima. Ana zatvara bilježnicu na majka, otac, baba i djed sa zadovoljnim osmijehom. Sutra se karta otvara na istom stolu i porodica uči gdje živi Mostar.",
+      "tips": [
+        "Name your real family in short true sentences beside the kahva tray.",
+        "Let Mrvica claim the warm chair and accept the adoption with a smile.",
+        "Close the notebook on the tree and keep the café family around you."
       ]
     }
   ],
   "conversation": {
     "title": "Porodica za stolom",
-    "setting": "Amira’s café late afternoon. Steam, soft talk, Mrvica on a chair back.",
+    "setting": "Late afternoon at Amira café, with steam curling from small cups and soft talk moving between the tables. Ana sits with her notebook open to a small family tree drawing beside the copper tray on the table. Emir sits across from her with kahva in his hand while Amira works behind the counter with the džezva. Mrvica sits on the chair back between them and watches every word with the serious face of a café boss at work.",
+    "imageId": "conversation-eth-bib-sarajevo-trkisches-kaffee-haus-araplan-c",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Ana, tvoja porodica?",
-        "english": "Ana, your family?"
+        "bosnian": "Ana, reci mi o tvojoj porodici danas molim.",
+        "english": "Ana, tell me about your family today please now."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Moja majka je u Americi. Moj otac je u Americi.",
-        "english": "My mother is in America. My father is in America."
+        "bosnian": "Moja majka je u Americi i moj otac je tamo.",
+        "english": "My mother is in America and my father is there too."
       },
       {
         "speaker": "Emir",
-        "bosnian": "A sestra? Brat?",
-        "english": "And sister? Brother?"
+        "bosnian": "A tvoja sestra i brat, Ana? Reci nam danas.",
+        "english": "And your sister and brother, Ana? Tell us today now."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Moja sestra je u Americi. Brat? Ne.",
-        "english": "My sister is in America. Brother? No."
+        "bosnian": "Moja sestra je u Americi i moj brat je student.",
+        "english": "My sister is in America and my brother is a student there."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Dobro. Mi smo mala porodica!",
-        "english": "Good. We are a little family!"
+        "bosnian": "Dobro! Mi smo mala porodica ovdje u kafiću.",
+        "english": "Good! We are a small family here in the café today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Emir je moj prijatelj. Ti si moja prijateljica.",
-        "english": "Emir is my friend. You are my friend."
+        "bosnian": "Emir je moj prijatelj i ti si moja prijateljica.",
+        "english": "Emir is my friend and you are my friend, Amira, today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala, Ana! Ti si moja prijateljica u Sarajevu.",
+        "english": "Thank you, Ana! You are my friend here in Sarajevo today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam! Ja sam Ana i učim bosanski jezik.",
+        "english": "Thank you both! I am Ana and I am learning Bosnian language."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Bravo, Ana! Ti kažeš moja porodica lijepo danas.",
+        "english": "Bravo, Ana! You say my family beautifully today at the table."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mrvica je tvoja mačka sada, Ana, kod Amire.",
+        "english": "Mrvica is your cat now, Ana, here at Amira café today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Da! Mrvica je moja mačka i ona voli kahvu.",
+        "english": "Yes! Mrvica is my cat and she loves coffee time here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala, cure! Porodica za stolom je dobra danas.",
+        "english": "Thank you, girls! Family at the table is good today here."
       },
       {
         "speaker": "Mrvica",
@@ -261,18 +344,17 @@
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ona je tvoja mačka sada!",
-        "english": "She is your cat now!"
+        "bosnian": "Idemo sutra na kartu za stolom u kafiću danas zajedno.",
+        "english": "We go tomorrow to the map on the table in the café today together."
       }
-    ],
-    "imageId": "bascarsija-morning"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the family words",
-      "prompt": "Match each Bosnian word to the English meaning.",
+      "prompt": "Match each Bosnian family word to its English meaning at the table.",
       "items": [
         {
           "left": "majka",
@@ -291,6 +373,18 @@
           "right": "brother"
         },
         {
+          "left": "baba",
+          "right": "grandmother"
+        },
+        {
+          "left": "djed",
+          "right": "grandfather"
+        },
+        {
+          "left": "porodica",
+          "right": "family"
+        },
+        {
           "left": "mačka",
           "right": "cat"
         }
@@ -299,8 +393,8 @@
     {
       "id": "p2",
       "type": "match",
-      "title": "Match my / your",
-      "prompt": "Match each possessive to the English meaning.",
+      "title": "Match my and your",
+      "prompt": "Match each possessive or friend word to its English meaning today.",
       "items": [
         {
           "left": "moj",
@@ -319,8 +413,20 @@
           "right": "your (feminine)"
         },
         {
+          "left": "prijatelj",
+          "right": "friend (male)"
+        },
+        {
           "left": "prijateljica",
           "right": "friend (female)"
+        },
+        {
+          "left": "sin",
+          "right": "son"
+        },
+        {
+          "left": "kći",
+          "right": "daughter"
         }
       ]
     }
@@ -329,69 +435,136 @@
     {
       "id": "pr1",
       "prompt": "Write the Bosnian word for mother.",
-      "hint": "Ends in -a",
+      "hint": "Ends in a like sestra",
       "answer": "majka"
     },
     {
       "id": "pr2",
       "prompt": "Write the Bosnian word for father.",
-      "hint": "Starts with o-",
+      "hint": "Starts with o",
       "answer": "otac"
     },
     {
       "id": "pr3",
-      "prompt": "Write ‘my sister’ in Bosnian (moja + sestra).",
-      "hint": "Feminine possessive",
+      "prompt": "Write my sister in Bosnian with the feminine possessive.",
+      "hint": "Moja plus sestra",
       "answer": "Moja sestra"
     },
     {
       "id": "pr4",
-      "prompt": "Write ‘my brother’ in Bosnian (moj + brat).",
-      "hint": "Masculine possessive",
+      "prompt": "Write my brother in Bosnian with the masculine possessive.",
+      "hint": "Moj plus brat",
       "answer": "Moj brat"
     },
     {
       "id": "pr5",
       "prompt": "Write the Bosnian word for family.",
-      "hint": "po-ro-…",
+      "hint": "Starts with po ro",
       "answer": "porodica"
     },
     {
       "id": "pr6",
-      "prompt": "Write the word for cat (needs č).",
-      "hint": "Include the special letter for č",
+      "prompt": "Write the word for cat with the special letter č.",
+      "hint": "Include č in the middle",
       "answer": "mačka"
     },
     {
       "id": "pr7",
-      "prompt": "Write ‘daughter’ in Bosnian (needs ć).",
+      "prompt": "Write daughter in Bosnian with the special letter ć.",
       "hint": "Short word with ć",
       "answer": "kći"
     },
     {
       "id": "pr8",
-      "prompt": "Type. Emir is my friend. (Emir je moj prijatelj.)",
-      "hint": "Reuse je + moj",
+      "prompt": "Type Emir is my friend in a full Bosnian sentence.",
+      "hint": "Emir je moj plus prijatelj",
       "answer": "Emir je moj prijatelj"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write grandmother in Bosnian.",
+      "hint": "Starts with ba",
+      "answer": "baba"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write grandfather in Bosnian.",
+      "hint": "One syllable starting with dj",
+      "answer": "djed"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write son in Bosnian.",
+      "hint": "Short word starting with s",
+      "answer": "sin"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type my father in Bosnian.",
+      "hint": "Moj plus otac",
+      "answer": "Moj otac"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type my mother in Bosnian.",
+      "hint": "Moja plus majka",
+      "answer": "Moja majka"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type your father in Bosnian.",
+      "hint": "Tvoj plus otac",
+      "answer": "Tvoj otac"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type your mother in Bosnian.",
+      "hint": "Tvoja plus majka",
+      "answer": "Tvoja majka"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write friend female in Bosnian.",
+      "hint": "Long word ending in ica",
+      "answer": "prijateljica"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type Mrvica is a cat in a full sentence.",
+      "hint": "Mrvica je plus mačka",
+      "answer": "Mrvica je mačka"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type she is my friend in Bosnian.",
+      "hint": "Ona je moja plus prijateljica",
+      "answer": "Ona je moja prijateljica"
     }
   ],
   "funFacts": [
     {
       "title": "Baba and djed",
-      "body": "Baba and djed are everyday words for grandmother and grandfather. Families may use affectionate variants, but these two open many stories. Learners meet them early because family talk starts with the oldest generation. Learn baba and djed first, then build the rest of the family tree around them."
+      "imageId": null,
+      "body": "Baba and djed are everyday words for grandmother and grandfather in Bosnian family talk. Families may use affectionate variants at home, but these two open many stories. Learners meet them early because family talk starts with the oldest generation at the table. Learn baba and djed first, then build the rest of the family tree around them. Ana writes baba beside warm bread and djed beside Travnik in her notebook drawing. The oldest names carry the sweetest stories in the café conversation today. Grandparents anchor the tree because every family story starts at the top with food and memory. Ana hears baba and peče hljeb in her head whenever the café smells like fresh bread. Travellers meet grandparents first in every Bosnian family story told over kahva in the country.",
+      "bodyBs": "Baba i djed su svakodnevne riječi za baku i djeda u bosanskom razgovoru o porodici. Porodice mogu koristiti nježne varijante kod kuće ali ove dvije otvaraju mnoge priče. Učenici ih sreću rano jer razgovor o porodici počinje sa najstarijom generacijom za stolom. Naučite babu i djeda prvo i zatim gradite ostatak porodičnog stabla oko njih. Ana piše babu pored toplog hljeba i djeda pored Travnika u bilježnici. Bake i djedovi sidre stablo jer svaka porodična priča počinje na vrhu s hranom. Putnici sreću bake i djedove prvo u svakoj porodičnoj priči uz kahvu u zemlji."
     },
     {
       "title": "Prijatelj vs prijateljica",
-      "body": "Bosnian marks the gender of friend with two clear forms. Prijatelj is masculine, and prijateljica is feminine. Ana calls Emir prijatelj and Amira prijateljica for that reason. Get the pair right early, because real friendships need the right word from day one."
+      "imageId": null,
+      "body": "Bosnian marks the gender of friend with two clear forms for the café table today. Prijatelj is masculine, and prijateljica is feminine in every introduction line. Ana calls Emir prijatelj and Amira prijateljica for that exact reason at the table. Get the pair right early, because real friendships need the right word from day one. Emir is moj prijatelj beside the tray and Amira is moja prijateljica behind the counter. The pair teaches gender better than any table because the faces stand right there. Swap the words by mistake once and both friends correct you with a laugh at the table. The correct pair then stays in your mouth beside every future café introduction. Ana practices the pair at the fountain, at the counter, and at every table this month.",
+      "bodyBs": "Bosanski označava rod prijatelja s dva jasna oblika za sto u kafiću danas. Prijatelj je muški a prijateljica je ženska u svakoj rečenici upoznavanja. Ana zove Emira prijatelj a Amiru prijateljica iz tog tačnog razloga za stolom. Naučite par ispravno rano jer prava prijateljstva trebaju pravu riječ od prvog dana. Emir je moj prijatelj pored tacne a Amira je moja prijateljica iza pulta. Zamijenite riječi greškom jednom i oba prijatelja vas ispravljaju uz smijeh. Ana vježba par kod česme, za pultom i za svakim stolom ovog mjeseca u Sarajevu danas."
     },
     {
       "title": "Mrvica means little crumb",
-      "body": "Mrvica means little crumb, and the café cat lives up to it. She believes every lap and every lokum crumb is hers. Family vocabulary in this lesson somehow includes one very pushy mačka. If she claims Ana, Emir will treat that adoption as official."
+      "imageId": null,
+      "body": "Mrvica means little crumb, and the café cat lives up to her name every single day. She believes every lap and every lokum crumb at the table is hers by right. Family vocabulary in this lesson somehow includes one very pushy mačka on the chair back. If she claims Ana, Emir will treat that adoption as official at the café table. Ana writes mačka beside the cat drawing and laughs at the boss of the chairs. The crumb name fits a cat who patrols every table for dropped lokum pieces. Regulars drop crumbs on purpose now to keep the boss of the café happy at the table. Ana guards her lokum with one hand and offers friendship to the cat with the other. The whole café knows the crumb name and greets the boss cat by it every morning.",
+      "bodyBs": "Mrvica znači mala mrvica i mačka kafića živi svoje ime svaki dan u kafiću. Ona vjeruje da je svako krilo i svaka mrvica lokuma za stolom njena po pravu. Rječnik porodice u ovoj lekciji nekako uključuje jednu vrlo nametljivu mačku. Ako ona prisvoji Anu, Emir kaže da je usvajanje zvanično za stolom danas. Ana piše mačka pored crteža mačke i smije se gazdi stolica u kafiću. Stalni gosti namjerno puštaju mrvice da održe gazdu kafića sretnom za stolom. Cijeli kafić zna ime mrvice i pozdravlja mačku gazdu svako jutro u Sarajevu."
     },
     {
       "title": "Chosen family at the table",
-      "body": "Calling café regulars porodica is half joke and half truth. People share news, chairs, and kahva until the table feels like home. Warmth is part of the language lesson, not an extra decoration. When Ana uses family words at Amira’s, she is naming both blood relatives and chosen company.",
-      "imageId": "morica-han-dining"
+      "imageId": "morica-han-dining",
+      "body": "Calling café regulars porodica is half joke and half truth at a Sarajevo table. People share news, chairs, and kahva until the table feels like home every day. Warmth is part of the language lesson, not an extra decoration on the cafe wall. When Ana uses family words at Amira, she is naming both blood relatives and chosen company. The notebook tree holds America and Sarajevo on one page with Mrvica on top. A chosen family at a café table teaches possessives better than any drill at home. Amira hears herself called moja prijateljica every morning and smiles at the title. The warm circle at the table widens each week as new regulars learn the family words. Ana belongs to the circle now and the circle belongs to her café table in Sarajevo.",
+      "bodyBs": "Zvati stalne goste kafića porodicom je pola šala i pola istina za stolom u Sarajevu. Ljudi dijele vijesti, stolice i kahvu dok sto ne počne izgledati kao dom svaki dan. Toplina je dio lekcije jezika a ne ukras na zidu kafića u Sarajevu. Kada Ana koristi riječi porodice kod Amire, ona imenuje krvne srodnike i izabrano društvo. Stablo u bilježnici drži Ameriku i Sarajevo na jednoj strani s Mrvicom na vrhu. Amira čuje sebe zvanu moja prijateljica svako jutro i smiješi se naslovu. Ana sada pripada krugu i krug pripada njenom stolu u kafiću u Sarajevu."
     }
   ],
   "resources": [
@@ -417,7 +590,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does ‘majka’ mean?",
+        "skill": "vocabulary",
+        "question": "What does majka mean in Bosnian?",
         "options": [
           "Father",
           "Mother",
@@ -425,12 +599,12 @@
           "Cat"
         ],
         "correctIndex": 1,
-        "explanation": "Majka = mother.",
-        "skill": "vocabulary"
+        "explanation": "Majka means mother in the family word set from this lesson. Say Moja majka je u Americi when you talk about your mother."
       },
       {
         "id": "q2",
-        "question": "Which word means ‘brother’?",
+        "skill": "vocabulary",
+        "question": "Which word means brother in Bosnian?",
         "options": [
           "sestra",
           "brat",
@@ -438,12 +612,12 @@
           "sin"
         ],
         "correctIndex": 1,
-        "explanation": "Brat = brother. Sestra = sister.",
-        "skill": "vocabulary"
+        "explanation": "Brat means brother while sestra means sister in the tree. Say Moj brat je student for my brother the student today."
       },
       {
         "id": "q3",
-        "question": "Choose the correct pair:",
+        "skill": "grammar",
+        "question": "Choose the correct pair for my sister.",
         "options": [
           "moj sestra",
           "moja sestra",
@@ -451,12 +625,12 @@
           "tvoj majka"
         ],
         "correctIndex": 1,
-        "explanation": "Sestra is feminine, so moja sestra.",
-        "skill": "grammar"
+        "explanation": "Moja sestra is correct because sestra is feminine in this set. Match moja with feminine nouns and moj with masculine nouns."
       },
       {
         "id": "q4",
-        "question": "‘Moj otac’ means…",
+        "skill": "grammar",
+        "question": "Moj otac means which English phrase?",
         "options": [
           "My mother",
           "My father",
@@ -464,12 +638,12 @@
           "Our family"
         ],
         "correctIndex": 1,
-        "explanation": "Moj = my (masculine). Otac = father.",
-        "skill": "grammar"
+        "explanation": "Moj otac means my father with the masculine possessive moj. Otac is father and moj matches its masculine group."
       },
       {
         "id": "q5",
-        "question": "Mrvica is a…",
+        "skill": "vocabulary",
+        "question": "Mrvica is a what at Amira café?",
         "options": [
           "mačka",
           "brat",
@@ -477,12 +651,12 @@
           "fildžan"
         ],
         "correctIndex": 0,
-        "explanation": "Mrvica je mačka, the café cat.",
-        "skill": "vocabulary"
+        "explanation": "Mrvica je mačka means the café cat in Bosnian language. She sits on chair backs and watches lokum at the table."
       },
       {
         "id": "q6",
-        "question": "A female friend is a…",
+        "skill": "vocabulary",
+        "question": "A female friend is called what in Bosnian?",
         "options": [
           "prijatelj",
           "prijateljica",
@@ -490,12 +664,12 @@
           "kći"
         ],
         "correctIndex": 1,
-        "explanation": "Prijateljica = female friend.",
-        "skill": "vocabulary"
+        "explanation": "Prijateljica means female friend while prijatelj means male friend. Ana calls Amira moja prijateljica behind the counter."
       },
       {
         "id": "q7",
-        "question": "‘Baba’ in this lesson means…",
+        "skill": "vocabulary",
+        "question": "Baba in this lesson means which family member?",
         "options": [
           "Father",
           "Grandmother",
@@ -503,12 +677,12 @@
           "Coffee"
         ],
         "correctIndex": 1,
-        "explanation": "Baba = grandmother.",
-        "skill": "vocabulary"
+        "explanation": "Baba means grandmother in the oldest row of the family tree. Moja baba peče hljeb is a true sentence from Ana notebook."
       },
       {
         "id": "q8",
-        "question": "Which possessive goes with ‘mačka’?",
+        "skill": "grammar",
+        "question": "Which possessive goes with mačka for my cat?",
         "options": [
           "moj",
           "moja",
@@ -516,12 +690,12 @@
           "on"
         ],
         "correctIndex": 1,
-        "explanation": "Mačka is feminine → moja mačka.",
-        "skill": "grammar"
+        "explanation": "Moja mačka is correct because mačka is feminine in this set. Mrvica je moja mačka now at the café table today."
       },
       {
         "id": "q9",
-        "question": "‘Porodica’ means…",
+        "skill": "culture",
+        "question": "Porodica means which English word at the table?",
         "options": [
           "Friend",
           "Family",
@@ -529,8 +703,202 @@
           "Bridge"
         ],
         "correctIndex": 1,
-        "explanation": "Porodica = family, whether blood family or café family.",
-        "skill": "culture"
+        "explanation": "Porodica means family whether blood family or café family. Ana draws America and Sarajevo inside one family tree."
+      },
+      {
+        "id": "q10",
+        "skill": "vocabulary",
+        "question": "Djed means which member of the oldest generation?",
+        "options": [
+          "Grandmother",
+          "Father",
+          "Grandfather",
+          "Brother"
+        ],
+        "correctIndex": 2,
+        "explanation": "Djed means grandfather beside baba for grandmother in the tree. Moj djed je iz Travnika is the notebook line."
+      },
+      {
+        "id": "q11",
+        "skill": "grammar",
+        "question": "Tvoja majka uses tvoja because majka belongs to which group?",
+        "options": [
+          "masculine group",
+          "feminine group",
+          "cat group",
+          "café group"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tvoja majka matches the feminine group with tvoja for your. Emir asks with tvoja and Ana answers with moja at the table."
+      },
+      {
+        "id": "q12",
+        "skill": "dialogue",
+        "question": "Amira asks about your family. Best answer with moj otac?",
+        "options": [
+          "Moj otac voli kahvu.",
+          "Moja otac voli kahvu.",
+          "Moj otac je mačka.",
+          "Tvoj otac voli kahvu."
+        ],
+        "correctIndex": 0,
+        "explanation": "Moj otac voli kahvu correctly says my father loves coffee. Otac is masculine so moj stands in front of the noun."
+      },
+      {
+        "id": "q13",
+        "skill": "vocabulary",
+        "question": "Sin and kći are which pair in the tree?",
+        "options": [
+          "son and daughter",
+          "brother and sister",
+          "father and mother",
+          "cat and friend"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sin means son and kći means daughter in the youngest row. Kći carries the special letter ć in the middle of the word."
+      },
+      {
+        "id": "q14",
+        "skill": "grammar",
+        "question": "Emir je moj prijatelj is correct because prijatelj is which group?",
+        "options": [
+          "feminine",
+          "masculine",
+          "plural",
+          "cat"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je moj prijatelj matches masculine prijatelj with moj. Point at Emir and claim him with moj at the cafe table."
+      },
+      {
+        "id": "q15",
+        "skill": "culture",
+        "question": "Why does Mrvica sit on top of Ana family tree drawing?",
+        "options": [
+          "Cats love paper",
+          "She is the café boss who adopted Ana",
+          "She is the oldest grandmother",
+          "Trees need cats"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica sits on top because she is the café boss who adopted Ana. Emir treats the cat adoption as official at the table."
+      },
+      {
+        "id": "q16",
+        "skill": "dialogue",
+        "question": "Choose the correct line for she is my sister.",
+        "options": [
+          "On je moja sestra.",
+          "Ona je moj sestra.",
+          "Ona je moja sestra.",
+          "Ona je tvoja brat."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ona je moja sestra correctly uses ona with feminine moja sestra. Ana says it for her sister in America from the notebook."
+      },
+      {
+        "id": "q17",
+        "skill": "vocabulary",
+        "question": "Tvoj brat means which phrase for a friend?",
+        "options": [
+          "my brother",
+          "your brother",
+          "your sister",
+          "my father"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tvoj brat means your brother with the masculine tvoj form. Emir uses tvoj when he asks Ana about her brother."
+      },
+      {
+        "id": "q18",
+        "skill": "grammar",
+        "question": "Which set matches possessives to nouns correctly?",
+        "options": [
+          "moj sestra and moja brat",
+          "moj brat and moja sestra",
+          "tvoja brat and moj majka",
+          "moja mačka becomes moj mačka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Moj brat and moja sestra match masculine and feminine groups correctly. Let the noun ending choose between moj and moja."
+      },
+      {
+        "id": "q19",
+        "skill": "culture",
+        "question": "Calling café regulars porodica shows what in Sarajevo?",
+        "options": [
+          "Cafés are offices",
+          "Chosen family shares the table warmth",
+          "Cats run the government",
+          "Maps replace families"
+        ],
+        "correctIndex": 1,
+        "explanation": "Calling regulars porodica shows chosen family warmth at the table. Ana names blood relatives and café friends with the same words."
+      },
+      {
+        "id": "q20",
+        "skill": "vocabulary",
+        "question": "Moja porodica means which phrase in English?",
+        "options": [
+          "my friend",
+          "my family",
+          "my cat",
+          "my coffee"
+        ],
+        "correctIndex": 1,
+        "explanation": "Moja porodica means my family with feminine porodica taking moja. Mi smo mala porodica is the café table line."
+      },
+      {
+        "id": "q21",
+        "skill": "dialogue",
+        "question": "Ana points at Amira behind the counter. Correct line?",
+        "options": [
+          "On je moja prijateljica.",
+          "Ona je moj prijatelj.",
+          "Ona je moja prijateljica.",
+          "Ti si moja mačka."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ona je moja prijateljica correctly points at Amira behind the counter. Use ona for she and moja for the feminine friend word."
+      },
+      {
+        "id": "q22",
+        "skill": "listening",
+        "question": "Best first move with a song clip about majka?",
+        "options": [
+          "Translate every lyric first",
+          "Listen for majka and warm family feeling",
+          "Ignore the audio completely",
+          "Read the quiz answers first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Listen for majka and the warm family feeling during the first play. One familiar word plus mood is a real A1 listening win."
+      },
+      {
+        "id": "q23",
+        "skill": "vocabulary",
+        "question": "Otac and majka are which pair in the tree?",
+        "options": [
+          "grandparents",
+          "parents in the middle row",
+          "children in the front row",
+          "cats at the cafe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Otac and majka are father and mother in the middle row. Ana places them at the top of her notebook family tree."
+      },
+      {
+        "id": "q24",
+        "skill": "grammar",
+        "question": "On je moj brat uses which lesson pattern?",
+        "options": [
+          "Koliko plus a number",
+          "On je plus moj plus a masculine noun",
+          "Gdje je plus a place",
+          "Zovem se plus a name"
+        ],
+        "correctIndex": 1,
+        "explanation": "On je moj brat reuses biti with moj plus a masculine noun. Point at a brother photo and say the whole line today."
       }
     ]
   },
@@ -591,7 +959,7 @@
     },
     {
       "bosnian": "mačka",
-      "english": "cat",
+      "english": "cat (female / general)",
       "partOfSpeech": "noun",
       "day": 4
     },
@@ -621,29 +989,18 @@
     },
     {
       "bosnian": "tvoj",
-      "english": "your (masculine)",
+      "english": "your (masculine, informal)",
       "partOfSpeech": "possessive",
       "day": 4
     },
     {
       "bosnian": "tvoja",
-      "english": "your (feminine)",
+      "english": "your (feminine, informal)",
       "partOfSpeech": "possessive",
       "day": 4
     }
   ],
   "images": [
-    {
-      "id": "cafe-family",
-      "alt": "Polygon painting of guests at courtyard tables in Morića Han, Sarajevo, matching the credited Commons photo",
-      "localPath": "/images/book1/day-04-cafe-family.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mori%C4%87a_Han_(1).JPG",
-      "author": "JoJan",
-      "license": "CC BY 3.0",
-      "credit": "Morića Han courtyard café, Sarajevo",
-      "objectPosition": "50% 45%"
-    },
     {
       "id": "mrvica-cat",
       "alt": "Polygon painting of a tabby cat sitting on an outdoor stone wall matching the Commons source photo.",
@@ -654,16 +1011,6 @@
       "license": "CC BY-SA 3.0",
       "credit": "Cat",
       "objectPosition": "50% 55%"
-    },
-    {
-      "id": "family-table",
-      "alt": "Polygon painting of shared bread and coffee on a family-style café table",
-      "localPath": "/images/book1/day-04-family-table.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "author": "Michał Huniewicz",
-      "license": "CC BY 2.0",
-      "credit": "Bosnian coffee gathering"
     },
     {
       "id": "civic-parliament",
@@ -694,6 +1041,36 @@
       "author": "Jennifer Boyer from Fredrick, Maryland, USA",
       "license": "CC BY 2.0",
       "credit": "Morića Han, Sarajevo"
+    },
+    {
+      "id": "conversation-eth-bib-sarajevo-trkisches-kaffee-haus-araplan-c",
+      "alt": "Polygon painting based on a historic photograph of guests gathered in a Sarajevo coffee house.",
+      "localPath": "/images/book1/day-04-conversation-eth-bib-sarajevo-trkisches-kaffee-haus-araplan-c.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/ETH-BIB-Sarajevo%2C_T%C3%BCrkisches_Kaffee-Haus_%28Araplan-Caf%C3%A9%29-Dia_247-09643.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AETH-BIB-Sarajevo%2C_T%C3%BCrkisches_Kaffee-Haus_%28Araplan-Caf%C3%A9%29-Dia_247-09643.tif",
+      "author": "Leo Wehrli",
+      "license": "CC BY-SA 4.0",
+      "credit": "ETH-BIB-Sarajevo, Türkisches Kaffee-Haus (Araplan-Café)-Dia 247-09643.tif"
+    },
+    {
+      "id": "funfact-moria-han-1-jpg",
+      "alt": "Polygon painting of a quiet cafe courtyard with tables in the Sarajevo old town.",
+      "localPath": "/images/book1/day-04-funfact-moria-han-1-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMori%C4%87a_Han_%281%29.JPG",
+      "author": "JoJan",
+      "license": "CC BY 3.0",
+      "credit": "Morića Han (1).JPG"
+    },
+    {
+      "id": "hero-morica-han-1-jpg",
+      "alt": "Polygon painting of guests dining in the courtyard of Morica Han in Sarajevo.",
+      "localPath": "/images/book1/day-04-hero-morica-han-1-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Morica_Han_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMorica_Han_%281%29.jpg",
+      "author": "Jennifer Boyer from Fredrick, Maryland, USA",
+      "license": "CC BY 2.0",
+      "credit": "Morica Han (1).jpg"
     }
   ],
   "imagesNeeded": false,
@@ -780,5 +1157,27 @@
         "english": "I am Ana."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Name majka, otac, sestra, and brat aloud with a pointing hand at the table."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Say Moj brat and Moja sestra in one breath without mixing the possessives today."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear moja porodica in a slow line and repeat the possessive phrase back aloud."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type kći and mačka with the special letters ć and č correct in your answers."
+    }
+  ]
 }

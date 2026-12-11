@@ -6,23 +6,24 @@
   "theme": "Meeting Emir at Sebilj",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana meets Emir at the Sebilj fountain and learns to introduce herself.",
   "learningGoals": {
     "vocabulary": [
-      "Use the personal pronouns ja, ti, on, and ona",
-      "Introduce yourself with zovem se, ime, iz, and drago mi je",
-      "Learn the place word Sebilj"
+      "Use the pronouns ja, ti, on, and ona in short true sentences about real people",
+      "Say zovem se, ime, iz, and drago mi je when you meet someone new",
+      "Name Sebilj, vodič, prijatelj, prijateljica, and Amerika without hesitation"
     ],
     "grammar": [
-      "Use the present of biti with sam, si, and je",
-      "Introduce yourself with Ja sam and Zovem se",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Use sam, si, and je with the right pronoun every time you introduce people",
+      "Choose between Ja sam and Zovem se as two natural ways to give your name",
+      "Build an origin line with iz plus a place such as iz Sarajeva or iz Amerike"
     ],
     "culture": [
-      "Sebilj as Baščaršija’s meeting fountain",
-      "Warm first meetings in Sarajevo"
+      "Understand why the Sebilj fountain works as the classic meeting point in Baščaršija",
+      "Follow the friendly order of a first meeting from greeting to name to welcome",
+      "See how a landmark word like kod Sebilja saves time when phones and street numbers fail"
     ]
   },
   "vocabulary": [
@@ -31,104 +32,119 @@
       "english": "I",
       "pronunciation": "yah",
       "partOfSpeech": "pronoun",
-      "example": "Ja sam Ana."
+      "example": "Ja sam Ana i učim bosanski jezik u Sarajevu."
     },
     {
       "bosnian": "ti",
       "english": "you (informal singular)",
       "pronunciation": "tee",
       "partOfSpeech": "pronoun",
-      "example": "Ti si Emir."
+      "example": "Ti si Emir i ti si vodič u Sarajevu."
     },
     {
       "bosnian": "on",
       "english": "he",
       "pronunciation": "ohn",
       "partOfSpeech": "pronoun",
-      "example": "On je iz Sarajeva."
+      "example": "On je Emir i on je moj prijatelj u Sarajevu."
     },
     {
       "bosnian": "ona",
       "english": "she",
       "pronunciation": "OH-nah",
       "partOfSpeech": "pronoun",
-      "example": "Ona je Ana."
+      "example": "Ona je Amira i ona je moja prijateljica u Sarajevu."
     },
     {
       "bosnian": "sam",
       "english": "am (I am)",
       "pronunciation": "sahm",
       "partOfSpeech": "verb",
-      "example": "Ja sam Ana."
+      "example": "Ja sam Ana i ja sam iz Amerike danas."
     },
     {
       "bosnian": "si",
       "english": "are (you are)",
       "pronunciation": "see",
       "partOfSpeech": "verb",
-      "example": "Ti si Emir."
+      "example": "Ti si Emir i ti si iz Sarajeva danas."
     },
     {
       "bosnian": "je",
       "english": "is (he/she/it is)",
       "pronunciation": "yeh",
       "partOfSpeech": "verb",
-      "example": "On je vodič."
+      "example": "Emir je vodič i on je iz Sarajeva."
     },
     {
       "bosnian": "zovem se",
       "english": "my name is / I am called",
       "pronunciation": "ZOH-vem seh",
       "partOfSpeech": "phrase",
-      "example": "Zovem se Ana."
+      "example": "Zovem se Ana i učim bosanski jezik u Sarajevu."
     },
     {
       "bosnian": "ime",
       "english": "name",
       "pronunciation": "EE-meh",
       "partOfSpeech": "noun",
-      "example": "Kako se zoveš? Ime mi je Ana."
+      "example": "Ime mi je Ana i ja sam iz Amerike."
     },
     {
       "bosnian": "iz",
       "english": "from",
       "pronunciation": "eez",
       "partOfSpeech": "preposition",
-      "example": "Ja sam iz Amerike."
+      "example": "Ja sam iz Amerike i Emir je iz Sarajeva."
     },
     {
       "bosnian": "drago mi je",
       "english": "nice to meet you",
       "pronunciation": "DRAH-go mee yeh",
       "partOfSpeech": "phrase",
-      "example": "Drago mi je!"
+      "example": "Drago mi je i ja čekam kod Sebilja u Sarajevu."
     },
     {
       "bosnian": "Sebilj",
       "english": "Sebilj (wooden fountain in Baščaršija)",
       "pronunciation": "seh-BEEL",
       "partOfSpeech": "proper noun",
-      "example": "Čekam kod Sebilja."
+      "example": "Emir čeka kod Sebilja i Ana ide kod Sebilja."
     },
     {
       "bosnian": "vodič",
       "english": "guide",
       "pronunciation": "VOH-dich",
       "partOfSpeech": "noun",
-      "example": "Emir je vodič."
+      "example": "Emir je vodič u Sarajevu i on je moj prijatelj."
     },
     {
       "bosnian": "prijatelj",
       "english": "friend (male)",
       "pronunciation": "pree-YAH-telj",
       "partOfSpeech": "noun",
-      "example": "On je prijatelj."
+      "example": "Emir je moj prijatelj i on je vodič u Sarajevu."
+    },
+    {
+      "bosnian": "prijateljica",
+      "english": "friend (female)",
+      "pronunciation": "pree-ya-TEL-yee-tsa",
+      "partOfSpeech": "noun",
+      "example": "Amira je moja prijateljica i ona kuha kahvu."
+    },
+    {
+      "bosnian": "Amerika",
+      "english": "America",
+      "pronunciation": "ah-MEH-ree-kah",
+      "partOfSpeech": "proper noun",
+      "example": "Ja sam iz Amerike i učim bosanski jezik danas."
     }
   ],
   "grammar": [
     {
       "title": "biti. Sam, si, je",
-      "explanation": "The verb biti means to be. Beginners live on three short forms. Say ja sam for I am. Say ti si for you are. Say on je or ona je for he is or she is. Put the pronoun first when you want clarity, as in Ja sam Ana.",
+      "explanation": "Learn this as a full spoken phrase that you can say today without hesitation. Keep the whole line together in your mouth rather than treating it as a bare table. The verb biti means to be, and beginners live happily on three short forms for a long time. Say ja sam when you mean that you yourself are the person speaking. Say ti si for you are in friendly speech. Say on je for he is and ona je for she is. The pronoun in front does the pointing work for you.\n\nPut the pronoun first when you introduce people, because Ja sam Ana is clearer and friendlier than a lone verb form while you learn. Bosnian speakers drop the pronoun in fast talk. Say Ja sam Ana when Ana introduces herself by the fountain water. Say Ti si Emir when Emir plays the other person in practice. Say On je vodič when you point at the guide in the photograph. Say Ona je iz Sarajeva when you point at Amira in the café.\n\nDrill the four pronoun pairs out loud until they feel automatic in your mouth. Point at Ana in the square and say ona je. Point at Emir beside the fountain and say on je in the practice round. Point at yourself in the mirror and say ja sam without pausing first. Point at a friend across the table and say ti si in a warm friendly voice. Mrvica je mačka uses the same je here. Keep that pair order in your mouth all week long.",
+      "explanationBs": "Učite ovu rečenicu kao cijelu govornu cjelinu i ne gledajte je kao golu tabelu danas. Glagol biti znači biti, a početnici dugo i sretno žive od tri kratka oblika svaki dan. Recite ja sam kada govorite o sebi u prvoj rečenici upoznavanja. Recite ti si za ti si u prijateljskom govoru. Recite on je za on je i ona je za ona je u razgovoru.\n\nStavite zamjenicu prvu kada predstavljate ljude jer je Ja sam Ana jasnija i ljubaznija rečenica za početnika. Početnici često izostavljaju zamjenicu kada je glagolski oblik već jasan u govoru. Govornici bosanskog jezika to rade u brzom govoru svaki dan. Vaša prva sedmica zvuči bolje kada zamjenica ostaje na svome mjestu uvijek. Recite Ja sam Ana i recite Ti si Emir u razgovoru.\n\nVježbajte četiri para zamjenica naglas dok ne postanu automatska navika u vašim ustima. Pokažite na Anu i recite ona je u vježbi. Pokažite na Emira i recite on je u vježbi. Pokažite na sebe i recite ja sam u vježbi. Pokažite na prijatelja i recite ti si u vježbi. Mačka dobiva svoju vježbu uskoro jer Mrvica je mačka koristi isto je danas.",
       "examples": [
         {
           "bosnian": "Ja sam Ana.",
@@ -145,12 +161,21 @@
         {
           "bosnian": "Ona je iz Sarajeva.",
           "english": "She is from Sarajevo."
+        },
+        {
+          "bosnian": "On je moj prijatelj.",
+          "english": "He is my friend."
+        },
+        {
+          "bosnian": "Ona je moja prijateljica.",
+          "english": "She is my friend."
         }
       ]
     },
     {
       "title": "Two ways to introduce yourself",
-      "explanation": "Ja sam Ana states identity with biti. Zovem se Ana means “I am called Ana” or “my name is Ana.” Both are natural. For “nice to meet you,” say Drago mi je, which literally means “it is dear to me.”",
+      "explanation": "Treat this as a ready chunk you can say today. You now own two natural ways to give your name in Bosnian. Say Ja sam Ana when you state your identity with the verb biti. Say Zovem se Ana when you use the everyday introduction shape that literally means I am called Ana. Both lines are correct, warm, and common at a first meeting in Sarajevo. Pick the one that feels easier in your mouth and keep it for the whole first week.\n\nFor nice to meet you, say Drago mi je and smile at the same time. The phrase literally means it is dear to me, and it carries the welcome inside the words themselves. Answer a greeting with Drago mi je after names are exchanged. Answer a question about your name with Ime mi je plus your name when a shopkeeper or a new neighbour asks directly. Amira behind her café counter and Emir at the fountain both understand every one of these shapes without effort.\n\nSay the whole meeting order in one breath during practice. Greet first with zdravo or dobar dan from Lesson 1. Give your name second with Ja sam or Zovem se. Add Drago mi je third when the other person gives a name back. That three step order covers almost every first meeting you will have in Bosnia and Herzegovina this month. Rehearse it at the Sebilj fountain until the order feels like one single move.",
+      "explanationBs": "Uzmite ovo kao gotov govorni komad koji danas možete reći bez razmišljanja. Sada imate dva prirodna načina da kažete svoje ime na bosanskom jeziku. Recite Ja sam Ana kada govorite svoj identitet glagolom biti. Recite Zovem se Ana kada koristite svakodnevni oblik upoznavanja u govoru. Obje rečenice su ispravne i tople i česte na prvom sastanku u Sarajevu svaki dan.\n\nZa drago mi je recite Drago mi je i nasmiješite se u istom trenutku. Ova fraza doslovno znači drago mi je i nosi dobrodošlicu u samim riječima. Odgovorite na pozdrav rečenicom Drago mi je nakon razmjene imena. Odgovorite na pitanje o imenu rečenicom Ime mi je uz vaše ime. Ljudi u kafiću i Emir kod Sebilja razumiju svaki od ovih oblika bez napora.\n\nRecite cijeli redoslijed upoznavanja u jednom dahu tokom vježbe. Pozdravite prvo riječima zdravo ili dobar dan iz prve lekcije. Dajte svoje ime drugo rečenicama Ja sam ili Zovem se. Dodajte Drago mi je treće kada druga osoba kaže svoje ime. Taj redoslijed od tri koraka pokriva skoro svaki prvi sastanak u vašem mjesecu.",
       "examples": [
         {
           "bosnian": "Zovem se Ana.",
@@ -163,12 +188,21 @@
         {
           "bosnian": "Drago mi je!",
           "english": "Nice to meet you!"
+        },
+        {
+          "bosnian": "Kako se zoveš?",
+          "english": "What is your name?"
+        },
+        {
+          "bosnian": "Ime mi je Ana.",
+          "english": "My name is Ana."
         }
       ]
     },
     {
       "title": "iz. Saying where you are from",
-      "explanation": "Use iz plus a place for origin. Say Ja sam iz Amerike. Say Emir je iz Sarajeva.",
+      "explanation": "Say the whole origin line together in one smooth breath at the fountain. Leave the full grammar chart for a later book and a quieter desk. Use iz plus a place when you say where you come from in Bosnian. Say Ja sam iz Amerike for I am from America. Say Emir je iz Sarajeva for Emir is from Sarajevo. Say Ona je iz Mostara when the story points south toward the Neretva valley. The place word after iz carries the origin, and your listener hears the hometown inside one short ready line.\n\nKeep the pronoun and the verb in front of iz so the line stays balanced and easy. Ja sam iz Sarajeva names you and your origin in four beats. Ti si iz Mostara asks or confirms the other person in the same shape. On je iz Sarajeva and Ona je iz Amerike complete the little set you will reuse all month. Do not build a new ending for every city yet. Learn the three place chunks whole and swap the city name inside them like a coin in a Ticket machine.\n\nPractice origin lines while you look at a real map of Bosnia and Herzegovina on the table. Point at Sarajevo and say Ja sam iz Sarajeva. Point at Mostar and say Ona je iz Mostara. Point at your own country and say Ja sam iz Amerike with pride. Ana does exactly this beside Emir before their café stop tomorrow. Origin is the third fact in every friendly introduction after the greeting and the name.",
+      "explanationBs": "Recite cijelu rečenicu zajedno i preskočite cijelu tabelu za sada u učenju. Koristite iz uz mjesto kada kažete odakle dolazite na bosanskom jeziku. Recite Ja sam iz Amerike za rečenicu ja sam iz Amerike. Recite Emir je iz Sarajeva za rečenicu Emir je iz Sarajeva. Recite Ona je iz Mostara kada priča pokazuje jug prema dolini Neretve u razgovoru.\n\nDržite zamjenicu i glagol ispred iz tako da rečenica ostaje uravnotežena. Rečenica Ja sam iz Sarajeva imenuje vas i vaše porijeklo u četiri dijela. Rečenica Ti si iz Mostara pita ili potvrđuje drugu osobu u istom obliku. Rečenice On je iz Sarajeva i Ona je iz Amerike zatvaraju mali skup za ovaj mjesec. Ne gradite novi završetak za svaki grad još uvijek u učenju.\n\nVježbajte rečenice porijekla dok gledate pravu kartu Bosne i Hercegovine na stolu. Pokažite na Sarajevo i recite Ja sam iz Sarajeva naglas. Pokažite na Mostar i recite Ona je iz Mostara naglas. Pokažite na svoju zemlju i recite Ja sam iz Amerike s ponosom. Ana radi upravo ovo pored Emira prije pauze za kahvu sutra.",
       "examples": [
         {
           "bosnian": "Ja sam iz Amerike.",
@@ -181,79 +215,133 @@
         {
           "bosnian": "Ona je iz Mostara.",
           "english": "She is from Mostar."
+        },
+        {
+          "bosnian": "Ti si iz Sarajeva.",
+          "english": "You are from Sarajevo."
+        },
+        {
+          "bosnian": "Ja sam iz Sarajeva.",
+          "english": "I am from Sarajevo."
         }
       ]
     }
   ],
   "culture": {
     "title": "Sebilj. Where people meet",
-    "body": "The Sebilj is a wooden fountain in the middle of Baščaršija’s main square. Locals and visitors use it as a landmark: “Kod Sebilja” means meet me at the fountain. Pigeons gather, photos happen, and first hellos often start here. Emir waits for Ana at Sebilj. A classic Sarajevo rendezvous.",
-    "imageId": "hero-sarajevo-sebilj-49090400971-jpg"
+    "body": "The Sebilj is a wooden fountain in the middle of the main square of Baščaršija, and the whole old bazaar seems to turn around it. Locals and visitors use it as a landmark and kod Sebilja means meet me at the fountain in the square. Pigeons gather on the stone, photos happen at every hour, and first hellos often start right here beside the carved wood. Emir waits for Ana at Sebilj, because a classic Sarajevo rendezvous needs a place that nobody can miss and everybody can name.\n\nA fountain in the middle of a bazaar square does quiet social work all day long. Shoppers pause there with bags in their hands. Friends scan the crowd for a familiar face above the pigeons. Tea glasses arrive from nearby cafés while strangers ask directions to a street that begins two steps away. When Ana says she is waiting kod Sebilja, Emir knows the exact stone where she stands. That shared landmark language turns a crowded old town into a friendly meeting machine. Guides know this habit well because a fountain meeting survives noise, crowds, and dead phone batteries without any fuss at all.\n\nAna learns the meeting habit fast because the fountain forgives a beginner in every possible way. She can name the place with one word and still sound like a local. She can arrive early, watch the square breathe, and rehearse her greeting next to the water. Emir arrives with her name on a small sign, which makes the fountain feel like a stage door for her first Bosnian friendship. Ana writes kod Sebilja in her notebook as her very first landmark phrase in Bosnian. Tomorrow the same habit moves indoors to Amira and her coffee tray.",
+    "imageId": "hero-sarajevo-sebilj-49090400971-jpg",
+    "bodyBs": "Sebilj je drvena česma u sredini glavnog trga Baščaršije i cijela stara čaršija se okreće oko nje. Lokalni ljudi i posjetioci koriste je kao znak za sastanak u gradu. Izraz kod Sebilja znači nađimo se kod česme u razgovoru. Golubovi se okupljaju na kamenu i fotografije nastaju u svakom satu dana. Prvi pozdravi često počinju baš ovdje pored rezbarenog drveta u gradu.\n\nČesma u sredini bazarskog trga radi tihi društveni posao cijeli dan bez prestanka. Kupci zastaju tamo s kesama u rukama i čekaju prijatelje. Prijatelji traže poznato lice iznad golubova na trgu. Čaše čaja dolaze iz obližnjih kafića dok stranci pitaju za ulicu. Kada Ana kaže da čeka kod Sebilja, Emir zna tačan kamen gdje ona stoji. Taj zajednički jezik znakova pretvara gužvu u prijateljski gradski sistem. Vodiči dobro poznaju ovu naviku jer sastanak kod česme preživljava buku i gužvu.\n\nAna brzo uči naviku sastanka jer česma prašta početniku na svaki mogući način. Ona može imenovati mjesto jednom riječju i zvučati lokalno. Ona može doći rano i gledati kako trg diše pored vode. Emir dolazi s njenim imenom na malom znaku u ruci. Česma tada izgleda kao pozornica za njeno prvo bosansko prijateljstvo. Ana upisuje kod Sebilja u svoju bilježnicu kao prvu frazu znaka. Sutra se ista navika seli u zatvoreni prostor kod Amire."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Pronouns and biti",
-      "body": "Learn four pronouns in this lesson. Ja means I. Ti means you in informal speech. On means he. Ona means she. Pair them with biti. Say ja sam, ti si, on je, and ona je. Say them aloud until they feel automatic. Then build tiny truths. Say Ja sam Ana. Say Ti si Emir. Say On je vodič. Say Ona je prijateljica. We will meet more she words soon. For now Ona je Ana is enough. Beginners often drop the pronoun when the verb form is clear, but keeping Ja sam Ana is clearer and friendlier while you learn.",
+      "body": "Learn four pronouns in this lesson and pair every one with the verb biti. The pronoun ja means I in every sentence about yourself today. The pronoun ti means you in informal speech with friends and family members. The pronoun on means he for a man or a boy in the story. The pronoun ona means she for a woman or a girl in the story. Say ja sam, ti si, on je, and ona je out loud until the pairs feel automatic. Then build tiny true sentences about the people in front of you. Say Ja sam Ana when Ana introduces herself to Emir at the fountain. Say Ti si Emir when Emir plays the other person in your practice. Say On je vodič when you point at the guide in the photograph. Say Ona je moja prijateljica when Amira enters the story.\n\nBeginners often drop the pronoun when the verb form is already clear, and Bosnian speakers do the same in fast everyday talk. Keeping the pronoun is clearer and friendlier while you learn, so keep Ja sam Ana complete in your first sentences. The pronoun also helps your listener place the right person in a group at the fountain. Ana is new, Emir is waiting, and Amira will pour the coffee tomorrow. Clear little sentences beat clever short ones at this stage of the trip.\n\nDrill the pairs with pointing until your mouth stops translating first. Point at yourself in the mirror today and say ja sam without pausing first. Point at Emir beside the fountain and say ti si when he plays the other person. Point at the guide in a photo on the table and say on je vodič with a smile. Point at Amira behind the counter tomorrow and say ona je moja prijateljica in a warm voice. Emir laughs at Ana and names the cat in advance during practice. Mrvica je mačka will make perfect sense in Lesson 4 with the same je you own today.",
+      "bodyBs": "Naučite četiri zamjenice u ovoj lekciji i uparite svaku s glagolom biti. Zamjenica ja znači ja u svakoj rečenici o sebi danas. Zamjenica ti znači ti u neformalnom govoru s prijateljima i porodicom. Zamjenica on znači on za muškarca u našoj priči danas. Zamjenica ona znači ona za ženu u našoj priči danas. Recite ja sam, ti si, on je i ona je naglas dok parovi ne postanu automatski.\n\nPočetnici često izostavljaju zamjenicu kada je glagolski oblik već jasan. Govornici bosanskog jezika rade isto u brzom svakodnevnom govoru. Zadržavanje zamjenice je jasnije i ljubaznije dok učite. Zato držite rečenicu Ja sam Ana potpunu u prvim rečenicama. Zamjenica pomaže slušaocu da smjesti pravu osobu u grupi kod česme.\n\nVježbajte parove pokazivanjem dok vaša usta prestanu prevoditi prvo. Pokažite na sebe i recite ja sam naglas bez pauze. Pokažite na Emira i recite ti si u vježbi kod česme. Pokažite na vodiča na fotografiji i recite on je vodič s osmijehom. Pokažite na Amiru i recite ona je moja prijateljica toplim glasom. Emir se smije Ani i unaprijed imenuje mačku u vježbi. Vježbajte četiri rečenice još jednom prije odlaska na kahvu zajedno u Sarajevu.",
       "tips": [
-        "Drill ja sam, ti si, on je, and ona je.",
-        "Keep the pronoun when you introduce yourself with Ja sam."
+        "Drill ja sam, ti si, on je, and ona je until the pairs feel automatic.",
+        "Keep the pronoun in Ja sam Ana while your first sentences are still new.",
+        "Point at each person as you speak so the pronoun and the face stay together."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Meeting Emir",
-      "body": "At Sebilj, Ana needs a meeting script. Start with a greeting from Lesson 1, such as Zdravo! Or Dobar dan! Then say Zovem se Ana. Or say Ja sam Ana. Add origin if you want with Ja sam iz Amerike. When Emir answers, reply Drago mi je! Listen for On je Emir, Ja sam Emir, or Zovem se Emir. All of those are fine. End with a smile and maybe Hvala when he offers help. Tomorrow you will drink kahva with Amira. In this lesson you only need to be Ana.",
+      "body": "At the Sebilj, Ana needs a small meeting script that works in under a minute. Start with a greeting from Lesson 1 such as zdravo or dobar dan. Then give your name with Zovem se Ana or Ja sam Ana. Add your origin if you want with Ja sam iz Amerike. When Emir answers with his own name, reply Drago mi je and mean it. Listen for his shapes in return when he points at himself for practice at the fountain.\n\nThe order matters more than perfection in a first meeting at a busy fountain. A greeting first warms the stone square and opens the talk kindly. A name second gives the other person something solid to hold. An origin third gives the talk a direction toward maps and coffee. Ana ends the little script with Hvala when Emir offers help with her bag and her directions. That single thank you keeps the exchange polite in a public place where strangers are listening with friendly ears all around the square. Emir nods at the hvala and smiles back at her like a teacher who hears progress.\n\nWalk the script once with a partner and once alone beside a real fountain or a photograph. Swap roles and let Emir become Ana for one round without laughing too hard. Keep every line present tense and every name complete. Tomorrow Ana drinks kahva with Amira and meets the cat who runs the café. In this lesson she only needs to be Ana at the fountain. That honest little job is enough for one beautiful Sarajevo morning.",
+      "bodyBs": "Kod Sebilja Ani treba mali scenario sastanka koji radi za manje od minute. Počnite s pozdravom iz prve lekcije kao što su zdravo ili dobar dan. Zatim dajte svoje ime rečenicama Zovem se Ana ili Ja sam Ana. Dodajte svoje porijeklo ako želite rečenicom Ja sam iz Amerike. Kada Emir odgovori svojim imenom, odgovorite Drago mi je i mislite to iskreno.\n\nRedoslijed je važniji od savršenstva na prvom sastanku kod gužve na trgu. Pozdrav prvo grije kameni trg i otvara razgovor lijepo. Ime drugo daje drugoj osobi nešto čvrsto da drži u mislima. Porijeklo treće daje razgovoru smjer prema kartama i kahvi. Ana zatvara mali scenario riječju hvala kada Emir nudi pomoć. Ta jedna zahvalnost drži razmjenu ljubaznom na javnom mjestu pred strancima. Emir klima glavom na zahvalnost i smiješi se Ani kao učitelj.\n\nProhodajte scenario jednom s partnerom i jednom sami pored prave česme. Zamijenite uloge i pustite Emira da bude Ana na trenutak. Držite svaku rečenicu u sadašnjem vremenu i svako ime potpuno. Sutra Ana pije kahvu s Amirom i upoznaje mačku iz kafića. U ovoj lekciji ona samo treba biti Ana kod česme. Ta poštena mala uloga dovoljna je za jedno lijepo jutro.",
       "tips": [
-        "Meeting order is Zdravo, then Ja sam or Zovem se, then Drago mi je.",
-        "Reuse Lesson 1 greetings. Do not invent new ones yet."
+        "Meeting order is greeting, then name, then Drago mi je with a smile.",
+        "Reuse Lesson 1 greetings instead of inventing new ones this week.",
+        "End a public meeting with hvala when someone helps you with bags or directions."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. First words at the fountain",
+      "body": "Ana arrives at the fountain ten minutes early and pretends that the pigeons are her audience. She rehearses her lines facing the carved wood so the square cannot hear her mistakes. She says the greeting line Zdravo, Emire aloud beside the carved wooden fountain. She then says Ja sam Ana in a clear voice toward the morning square. She closes the rehearsal with Drago mi je and a small practice smile. The words feel large in her mouth and small in the open air of Baščaršija. A shopkeeper smiles without understanding every word, because greetings travel faster than grammar in any bazaar on earth.\n\nEmir finds her reading a small sign with her own name written in friendly letters. He laughs and says Ja sam Emir with the calm of a guide who gives his name a hundred times a week. Ana answers Drago mi je and adds the origin line she practiced by the water. He is from Sarajevo, she is from America, and the fountain holds both facts without effort. The pigeons keep pecking stone crumbs while two people become a small team.\n\nBy the time they leave the square together, Ana owns three lines she can reuse anywhere in Bosnia and Herzegovina. She can greet a stranger, give her name, and thank a helper with hvala. She can also say where she is from when a map appears on a café table. Emir walks beside her toward the coffee lesson tomorrow with an easy guide pace. The fountain stays behind them with its pigeons, its photographs, and its carved wooden shadow. Ana looks back once at the square and smiles at the stone where her first Bosnian friendship began this morning.",
+      "bodyBs": "Ana dolazi kod česme deset minuta ranije i pravi se da su golubovi njena publika. Ona vježba svoje rečenice okrenuta rezbarenom drvetu na trgu. Riječi pozdrava zvuče velike u njenim ustima u početku. Riječi zvuče male na otvorenom zraku Baščaršije oko nje. Prodavač se smije bez razumijevanja svake riječi u pozdravu. Pozdravi putuju brže od gramatike u svakoj čaršiji na svijetu danas.\n\nEmir je pronalazi kako čita mali znak s njenim imenom u prijateljskim slovima. On se smije i kaže Ja sam Emir mirno kao vodič. Ana odgovara Drago mi je i dodaje rečenicu porijekla. On je iz Sarajeva i ona je iz Amerike. Česma drži obje činjenice bez napora u razgovoru. Golubovi i dalje kljucaju mrvice kamena pored njih.\n\nKada zajedno napuštaju trg, Ana ima tri rečenice za svako mjesto u zemlji. Ona može pozdraviti stranca i dati svoje ime u razgovoru. Ona može zahvaliti pomagaču riječju hvala na javnom mjestu. Ona također može reći odakle je kada se karta pojavi na stolu. Emir hoda pored nje prema sutrašnjoj lekciji kahve laganim korakom vodiča. Česma ostaje iza njih s golubovima i fotografijama na trgu. Ana se jednom okreće prema trgu i smiješi se kamenu česme.",
+      "tips": [
+        "Rehearse beside the fountain until the three lines feel like one move.",
+        "Answer Emir with Drago mi je after he gives his own name.",
+        "Carry greeting, name, origin, and hvala into every café meeting this week."
       ]
     }
   ],
   "conversation": {
     "title": "Kod Sebilja",
-    "setting": "Baščaršija square by the Sebilj fountain. Pigeons scatter. Emir holds a small sign that says ANA.",
+    "setting": "The main square of Baščaršija in the morning, with the wooden Sebilj fountain at its center and pigeons turning on the stone. Ana stands by the carved wood with a small notebook in her hand, practicing the greeting she learned yesterday. Emir waits across the square holding a handwritten sign with her name in friendly capital letters. Shopkeepers lift their shutters, neighbours carry bread past the fountain, and Mrvica cat watches the whole rehearsal from a warm windowsill nearby with great interest.",
     "imageId": "conversation-2023-01-22-baarija-jpg",
     "lines": [
       {
         "speaker": "Emir",
-        "bosnian": "Zdravo! Ti si Ana?",
-        "english": "Hello! Are you Ana?"
+        "bosnian": "Zdravo, Ana! Ja sam Emir i čekam kod Sebilja danas.",
+        "english": "Hello, Ana! I am Emir and I am waiting by the Sebilj fountain today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Da! Ja sam Ana. Zovem se Ana.",
-        "english": "Yes! I am Ana. My name is Ana."
+        "bosnian": "Zdravo, Emire! Ja sam Ana i učim bosanski jezik.",
+        "english": "Hello, Emir! I am Ana and I am learning the Bosnian language."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Drago mi je! Ja sam Emir.",
-        "english": "Nice to meet you! I am Emir."
+        "bosnian": "Drago mi je, Ana! Ja sam Emir i ja sam vodič.",
+        "english": "Nice to meet you, Ana! I am Emir and I am a guide."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Drago mi je, Emir. Ti si iz Sarajeva?",
-        "english": "Nice to meet you, Emir. Are you from Sarajevo?"
+        "bosnian": "Drago mi je, Emire! Ti si vodič u Sarajevu?",
+        "english": "Nice to meet you, Emir! Are you a guide in Sarajevo?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Da. Ja sam iz Sarajeva.",
-        "english": "Yes. I am from Sarajevo."
+        "bosnian": "Da, ja sam vodič i ja sam iz Sarajeva.",
+        "english": "Yes, I am a guide and I am from Sarajevo."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Ti si vodič?",
-        "english": "Thank you! Are you a guide?"
+        "bosnian": "Hvala! Ja sam iz Amerike i učim bosanski jezik.",
+        "english": "Thank you! I am from America and I am learning the Bosnian language."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Da, ja sam vodič. Idemo!",
-        "english": "Yes, I am a guide. Let’s go!"
+        "bosnian": "Bravo, Ana! Ti učiš bosanski jezik svaki dan.",
+        "english": "Bravo, Ana! You are learning the Bosnian language every day."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja učim svaki dan i ja sam iz Amerike.",
+        "english": "I learn every day and I am from America."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala, Ana! Kako se ti zoveš danas u Sarajevu?",
+        "english": "Thank you, Ana! What is your name today here in Sarajevo?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ime mi je Ana i zovem se Ana, Emire.",
+        "english": "My name is Ana and I am called Ana, Emir, my friend."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Drago mi je, Ana! Mi smo prijatelji kod Sebilja.",
+        "english": "Nice to meet you, Ana! We are friends by the Sebilj fountain."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala ti, Emire! Ti si moj prijatelj u Sarajevu.",
+        "english": "Thank you, Emir! You are my friend in Sarajevo today."
       },
       {
         "speaker": "Mrvica",
         "bosnian": "Mjau!",
         "english": "Meow!"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Mrvica! Ja sam Ana i učim bosanski.",
+        "english": "Hello, Mrvica! I am Ana and I am learning Bosnian."
       }
     ]
   },
@@ -262,7 +350,7 @@
       "id": "p1",
       "type": "match",
       "title": "Match the forms",
-      "prompt": "Match each Bosnian form to English.",
+      "prompt": "Match each Bosnian form to its English meaning for quick recall.",
       "items": [
         {
           "left": "ja sam",
@@ -277,12 +365,24 @@
           "right": "he is"
         },
         {
+          "left": "ona je",
+          "right": "she is"
+        },
+        {
           "left": "zovem se",
           "right": "my name is"
         },
         {
           "left": "drago mi je",
           "right": "nice to meet you"
+        },
+        {
+          "left": "ime",
+          "right": "name"
+        },
+        {
+          "left": "iz",
+          "right": "from"
         }
       ]
     },
@@ -290,7 +390,7 @@
       "id": "p2",
       "type": "scramble",
       "title": "Unscramble the introductions",
-      "prompt": "Unscramble to make today’s phrases (spaces ignored in checking. Type the full phrase).",
+      "prompt": "Unscramble each line to make a full introduction phrase from this lesson.",
       "items": [
         {
           "scrambled": "sam ja Ana",
@@ -303,6 +403,26 @@
         {
           "scrambled": "je mi drago",
           "answer": "drago mi je"
+        },
+        {
+          "scrambled": "si ti Emir",
+          "answer": "ti si emir"
+        },
+        {
+          "scrambled": "je on vodič",
+          "answer": "on je vodič"
+        },
+        {
+          "scrambled": "je ona Ana",
+          "answer": "ona je ana"
+        },
+        {
+          "scrambled": "je mi ime Ana",
+          "answer": "ime mi je ana"
+        },
+        {
+          "scrambled": "sam ja iz Amerike",
+          "answer": "ja sam iz amerike"
         }
       ]
     }
@@ -310,64 +430,137 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Complete. Ja ___ Ana. (I am)",
-      "hint": "Short form of biti for ‘I’",
+      "prompt": "Complete the line. Ja ___ Ana. (I am)",
+      "hint": "Short form of biti for I",
       "answer": "sam"
     },
     {
       "id": "pr2",
-      "prompt": "Complete. Ti ___ Emir. (you are)",
-      "hint": "Short form for ‘you’",
+      "prompt": "Complete the line. Ti ___ Emir. (you are)",
+      "hint": "Short form for you",
       "answer": "si"
     },
     {
       "id": "pr3",
-      "prompt": "Complete. On ___ vodič. (he is)",
+      "prompt": "Complete the line. On ___ vodič. (he is)",
       "hint": "One short word",
       "answer": "je"
     },
     {
       "id": "pr4",
-      "prompt": "How do you say ‘My name is Ana’?",
-      "hint": "Two words + Ana",
+      "prompt": "How do you say my name is Ana in Bosnian?",
+      "hint": "Two words plus Ana",
       "answer": "Zovem se Ana"
     },
     {
       "id": "pr5",
-      "prompt": "Translate. Nice to meet you!",
-      "hint": "Three words",
+      "prompt": "Translate nice to meet you into Bosnian.",
+      "hint": "Three words with a warm welcome",
       "answer": "Drago mi je"
     },
     {
       "id": "pr6",
-      "prompt": "Say. I am from Sarajevo. (use Ja sam iz…)",
-      "hint": "Ja sam iz Sarajeva",
+      "prompt": "Say I am from Sarajevo using Ja sam iz.",
+      "hint": "Ja sam iz plus the city",
       "answer": "Ja sam iz Sarajeva"
     },
     {
       "id": "pr7",
       "prompt": "What is the wooden fountain landmark called?",
-      "hint": "Starts with Se-",
+      "hint": "Starts with Se and ends with bilj",
       "answer": "Sebilj"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write the Bosnian word for she.",
+      "hint": "Four letters starting with o",
+      "answer": "ona"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write the Bosnian word for he.",
+      "hint": "Two letters only",
+      "answer": "on"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write my name is Emir in Bosnian.",
+      "hint": "Zovem se plus the name",
+      "answer": "Zovem se Emir"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type the line Emir is a guide.",
+      "hint": "Emir je plus the job word with č",
+      "answer": "Emir je vodič"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write the word for name in Bosnian.",
+      "hint": "Short noun for a name",
+      "answer": "ime"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write the word for from in Bosnian.",
+      "hint": "Two letters before a place",
+      "answer": "iz"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type I am from America in full.",
+      "hint": "Ja sam iz plus Amerika in the iz form",
+      "answer": "Ja sam iz Amerike"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the Bosnian word for friend male in Emir je moj.",
+      "hint": "The masculine friend word",
+      "answer": "prijatelj"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write she is my friend in Bosnian.",
+      "hint": "Ona je moja plus the friend word",
+      "answer": "Ona je moja prijateljica"
+    },
+    {
+      "id": "pr17",
+      "prompt": "How do you ask what is your name in Bosnian? Include the question mark.",
+      "hint": "Kako se plus the you form",
+      "answer": "Kako se zoveš?"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type I am Ana and I am learning Bosnian as one full line without accents added wrongly.",
+      "hint": "Ja sam Ana i učim bosanski",
+      "answer": "Ja sam Ana i učim bosanski"
     }
   ],
   "funFacts": [
     {
       "title": "Sebilj means a public fountain",
-      "body": "Sebilj started as a practical word for a public fountain kiosk. The term comes from Ottoman Turkish roots for water offered to everyone in the square. Sarajevo’s Sebilj is now a city icon and a favorite meeting point. When Emir says to meet kod Sebilja, he is using landmark language locals still rely on."
+      "imageId": null,
+      "body": "Sebilj started as a practical word for a public fountain where anyone in the square could drink water for free. The term comes from Ottoman Turkish roots for water offered to everyone in the square. Sarajevo's Sebilj is now a city icon and a favourite meeting point for locals and visitors. When Emir says to meet kod Sebilja, he is using landmark language that locals still rely on every single day. Guides point to the fountain shape first when they explain the square to a group of visitors. The carved wood and the stone basin do more pointing work than any street sign in the bazaar. Ana hears the word kod Sebilja on her first morning and understands the whole meeting system at once. That is the power of a landmark word in a living old town.",
+      "bodyBs": "Sebilj je počela kao praktična riječ za javnu česmu gdje svako na trgu može piti vodu besplatno. Izraz dolazi od osmanskih turskih korijena za vodu ponuđenu svima na trgu. Sebilj u Sarajevu je sada ikona grada i omiljeno mjesto sastanka za lokalne ljude i posjetioce. Kada Emir kaže nađimo se kod Sebilja, on koristi jezik znakova na koji se lokalni ljudi oslanjaju svaki dan. Vodiči pokazuju oblik česme prvo kada objašnjavaju trg grupi posjetilaca. Rezbareno drvo i kameni bazen rade više posla pokazivanja od bilo kojeg znaka u čaršiji danas."
     },
     {
       "title": "sam / si / je are clitics",
-      "body": "The short biti forms sam, si, and je act like little grammar hitchhikers. In longer sentences they usually land in second position, right after the first word. Beginners do not need the full theory on day one. For now, keep your Ja sam patterns clear and let the rest come with practice."
+      "imageId": null,
+      "body": "The short biti forms sam, si, and je act like little grammar hitchhikers in a Bosnian sentence. In longer sentences they usually land in second position, right after the first word or phrase. Beginners do not need the full theory on day one of speaking. For now, keep your Ja sam patterns clear and let the rest come slowly with practice. Your ear will start expecting the short form in its usual seat. Listen to Emir say Ja sam Emir at the fountain and notice how sam rides right behind ja. Listen to Ana answer Zovem se Ana and hear the same small word family at work. The habit grows quietly while you practice names at real meetings. Practice the three forms beside Ana and Emir names until the small words sit in their seats.",
+      "bodyBs": "Kratki oblici biti sam, si i je ponašaju se kao mali gramatički putnici u bosanskoj rečenici. U dužim rečenicama obično sjedaju na drugo mjesto odmah iza prve riječi. Početnicima ne treba cijela teorija prvog dana govora. Za sada držite svoje obrasce Ja sam jasnim i pustite ostalo da dolazi sporo s vježbom. Vaše uho očekuje kratki oblik na uobičajenom mjestu u rečenici. Slušajte Emira kako kaže Ja sam Emir kod česme u razgovoru. Slušajte Anu kako odgovara Zovem se Ana s osmijehom. Navika raste tiho dok vježbate imena na pravim sastancima."
     },
     {
       "title": "Drago mi je is warm rather than stiff",
-      "body": "Drago mi je is the standard way to say nice to meet you. It sounds warm at outdoor cafés in Sarajevo, Mostar, Tuzla, and small towns across the country. Ana and Emir use it because real meetings need more than a name. Learn it as one ready phrase, then say it like you mean the welcome.",
-      "imageId": "mostar-cafe"
+      "imageId": "mostar-cafe",
+      "body": "Drago mi je is the standard way to say nice to meet you in everyday Bosnian speech. It sounds warm at outdoor cafés in Sarajevo, Mostar, Tuzla, and small towns across the country. Ana and Emir use it because real meetings need more than a name and a handshake. Learn it as one ready phrase, then say it like you mean the welcome inside the words. A smile at the fountain makes the phrase even warmer every time. Shopkeepers answer with the same phrase when a regular customer returns after a long winter away. Friends use it at café tables when a cousin arrives from another town for coffee. The phrase stays friendly because it names a feeling rather than a formal duty. That warmth carries the whole first meeting at the fountain.",
+      "bodyBs": "Drago mi je je standardni način da kažete drago mi je u svakodnevnom bosanskom govoru. Zvuči toplo u vanjskim kafićima u Sarajevu, Mostaru, Tuzli i malim gradovima širom zemlje. Ana i Emir koriste ovu frazu jer pravi sastanci trebaju više od imena i rukovanja. Naučite je kao jednu gotovu frazu i recite je kao da mislite dobrodošlicu. Osmijeh kod česme čini frazu još toplijom svaki put. Prodavači odgovaraju istom frazom kada se stalni kupac vrati nakon duge zime. Prijatelji koriste frazu za stolom u kafiću kada rođak dolazi iz drugog grada."
     },
     {
       "title": "Pigeons optional, rendezvous required",
-      "body": "Meeting kod Sebilja is local shorthand for a reliable rendezvous. Landmarks beat street numbers when your phone battery dies. Pigeons and photos are optional extras around the fountain. The useful skill is knowing how Bosnians point to a place everyone can find."
+      "imageId": null,
+      "body": "Meeting kod Sebilja is local shorthand for a reliable rendezvous in the old bazaar. Landmarks beat street numbers when your phone battery dies at the worst moment. Pigeons and photographs are optional extras around the fountain in the square. The useful skill is knowing how Bosnians point to a place that everyone can find without a map. Ana learns that skill on her first morning and uses it all month in Sarajevo. Emir chooses the fountain for their meeting because the landmark needs no explanation at all. A visitor can ask any shopkeeper where Sebilj is and receive a pointing hand without words. That kindness is part of how the old bazaar stays navigable for strangers. Ana says kod Sebilja with calm confidence on her very first morning in town.",
+      "bodyBs": "Sastanak kod Sebilja je lokalna skraćenica za pouzdan sastanak u staroj čaršiji. Znaci pobjeđuju brojeve ulica kada vam baterija telefona umre u najgorem trenutku. Golubovi i fotografije su opcioni dodaci oko česme na trgu. Korisna vještina je znanje kako Bosanci pokazuju na mjesto koje svako može pronaći bez karte. Ana uči tu vještinu prvog jutra i koristi je cijeli mjesec u Sarajevu. Emir bira česmu za sastanak jer znak ne treba nikakvo objašnjenje. Posjetilac može pitati bilo kojeg prodavača gdje je Sebilj i dobiti ruku pokazivanja u Sarajevu svaki dan."
     }
   ],
   "resources": [
@@ -393,20 +586,21 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does ‘Ja sam Ana’ mean?",
+        "skill": "dialogue",
+        "question": "What does Ja sam Ana mean in a first meeting?",
         "options": [
-          "My name is written Ana",
           "I am Ana",
+          "My name is written Ana",
           "She is Ana",
           "You are Ana"
         ],
-        "correctIndex": 1,
-        "explanation": "Ja sam = I am.",
-        "skill": "dialogue"
+        "correctIndex": 0,
+        "explanation": "Ja sam Ana means I am Ana with the verb biti in first person. Use it when you state your own identity at a first meeting."
       },
       {
         "id": "q2",
-        "question": "Which form means ‘you are’ (informal)?",
+        "skill": "vocabulary",
+        "question": "Which form means you are in informal speech?",
         "options": [
           "ja sam",
           "ti si",
@@ -414,12 +608,12 @@
           "ona je"
         ],
         "correctIndex": 1,
-        "explanation": "Ti si = you are.",
-        "skill": "vocabulary"
+        "explanation": "Ti si means you are when you speak to one friend or family member. Match ti with si and ja with sam every time."
       },
       {
         "id": "q3",
-        "question": "‘Zovem se Emir’ means…",
+        "skill": "dialogue",
+        "question": "Zovem se Emir means what in English?",
         "options": [
           "I call Emir on the phone",
           "My name is Emir",
@@ -427,12 +621,12 @@
           "Nice to meet Emir"
         ],
         "correctIndex": 1,
-        "explanation": "Zovem se = I am called / my name is.",
-        "skill": "dialogue"
+        "explanation": "Zovem se Emir means my name is Emir in the everyday introduction shape. It literally means I am called Emir in Bosnian."
       },
       {
         "id": "q4",
-        "question": "How do you say ‘nice to meet you’?",
+        "skill": "vocabulary",
+        "question": "How do you say nice to meet you in Bosnian?",
         "options": [
           "Dobar dan",
           "Drago mi je",
@@ -440,12 +634,12 @@
           "Molim"
         ],
         "correctIndex": 1,
-        "explanation": "Drago mi je is the standard meeting phrase.",
-        "skill": "vocabulary"
+        "explanation": "Drago mi je is the standard warm phrase for nice to meet you. Say it after names are exchanged and add a smile."
       },
       {
         "id": "q5",
-        "question": "‘On je vodič’ means…",
+        "skill": "vocabulary",
+        "question": "On je vodič means what in English?",
         "options": [
           "She is a guide",
           "He is a guide",
@@ -453,25 +647,25 @@
           "You are a fountain"
         ],
         "correctIndex": 1,
-        "explanation": "On je = he is. Vodič = guide.",
-        "skill": "vocabulary"
+        "explanation": "On je means he is and vodič means guide in this lesson. The pair on je works for Emir and for any man you point to."
       },
       {
         "id": "q6",
-        "question": "Sebilj is…",
+        "skill": "culture",
+        "question": "The Sebilj in Baščaršija is what kind of landmark?",
         "options": [
           "A mountain near Travnik",
           "A wooden fountain landmark in Baščaršija",
-          "Amira’s cat",
+          "The café cat",
           "A type of bread"
         ],
         "correctIndex": 1,
-        "explanation": "Sebilj is the famous fountain in the old bazaar square.",
-        "skill": "culture"
+        "explanation": "Sebilj is the famous wooden fountain in the old bazaar square of Baščaršija. Locals say kod Sebilja to mean meet me at the fountain."
       },
       {
         "id": "q7",
-        "question": "Which sentence means ‘I am from Sarajevo’?",
+        "skill": "grammar",
+        "question": "Which sentence means I am from Sarajevo?",
         "options": [
           "Ja sam iz Sarajeva.",
           "Ti si iz Mostara.",
@@ -479,12 +673,12 @@
           "Zovem se Sarajevo."
         ],
         "correctIndex": 0,
-        "explanation": "Ja sam iz + place expresses origin.",
-        "skill": "culture"
+        "explanation": "Ja sam iz Sarajeva means I am from Sarajevo with iz plus the place. Keep ja sam in front and swap the city after iz."
       },
       {
         "id": "q8",
-        "question": "‘Ona’ means…",
+        "skill": "vocabulary",
+        "question": "Ona means which pronoun in English?",
         "options": [
           "he",
           "she",
@@ -492,21 +686,215 @@
           "we"
         ],
         "correctIndex": 1,
-        "explanation": "Ona = she. On = he.",
-        "skill": "vocabulary"
+        "explanation": "Ona means she and on means he in Bosnian pronouns. Pair ona with je and on with je in your first sentences."
       },
       {
         "id": "q9",
-        "question": "Which pair is correct?",
+        "skill": "grammar",
+        "question": "Which pronoun and verb pair list is correct?",
         "options": [
-          "ja si / ti sam",
-          "ja sam / ti si / on je",
-          "ja je / ti sam",
-          "ona si / on sam"
+          "ja si and ti sam",
+          "ja sam and ti si and on je",
+          "ja je and ti sam",
+          "ona si and on sam"
         ],
         "correctIndex": 1,
-        "explanation": "Remember. Ja sam, ti si, on/ona je.",
-        "skill": "vocabulary"
+        "explanation": "The correct set is ja sam, ti si, and on je or ona je for he and she. Drill the three shapes until they feel automatic."
+      },
+      {
+        "id": "q10",
+        "skill": "vocabulary",
+        "question": "Ime mi je Ana means what in English?",
+        "options": [
+          "My mother is Ana",
+          "My name is Ana",
+          "Ana is my sister",
+          "Ana is from America"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ime mi je Ana means my name is Ana with ime for name. Use it when someone asks your name directly at a café."
+      },
+      {
+        "id": "q11",
+        "skill": "grammar",
+        "question": "Which line correctly says she is my friend?",
+        "options": [
+          "Ona je moj prijateljica.",
+          "Ona je moja prijatelj.",
+          "Ona je moja prijateljica.",
+          "On je moja prijateljica."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ona je moja prijateljica matches the feminine friend word with moja. Amira is the moja prijateljica in Ana story at the café."
+      },
+      {
+        "id": "q12",
+        "skill": "dialogue",
+        "question": "Emir asks Kako se zoveš? What is he asking?",
+        "options": [
+          "Where are you from?",
+          "What is your name?",
+          "Are you a guide?",
+          "How is your coffee?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kako se zoveš asks what is your name in friendly informal speech. Answer with Zovem se plus your name or Ime mi je plus your name."
+      },
+      {
+        "id": "q13",
+        "skill": "vocabulary",
+        "question": "Ja sam iz Amerike means what in English?",
+        "options": [
+          "I am in America today",
+          "I am from America",
+          "America is my name",
+          "I learn American coffee"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja sam iz Amerike means I am from America with origin after iz. Ana uses this line when Emir asks where she comes from."
+      },
+      {
+        "id": "q14",
+        "skill": "grammar",
+        "question": "Ti si iz Sarajeva is the right shape for which meaning?",
+        "options": [
+          "I am from Sarajevo",
+          "She is from Sarajevo",
+          "You are from Sarajevo",
+          "He is a guide"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ti si iz Sarajeva means you are from Sarajevo with ti si in front. Swap ti si for ja sam when you speak about yourself."
+      },
+      {
+        "id": "q15",
+        "skill": "culture",
+        "question": "Kod Sebilja is best understood as which instruction?",
+        "options": [
+          "Drink coffee inside the fountain",
+          "Meet me at the Sebilj fountain",
+          "Ask the pigeons for directions",
+          "Buy bread at the bakery"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod Sebilja means meet me at the Sebilj fountain in landmark language. Emir waits there because everyone in Baščaršija can find it."
+      },
+      {
+        "id": "q16",
+        "skill": "dialogue",
+        "question": "Ana hears Drago mi je from Emir. What is the friendly answer?",
+        "options": [
+          "Doviđenja now",
+          "Drago mi je also",
+          "Ti si vodič only",
+          "Molim vas coffee"
+        ],
+        "correctIndex": 1,
+        "explanation": "Answer Drago mi je with Drago mi je back after names are exchanged. The same warm phrase works for both people at a first meeting."
+      },
+      {
+        "id": "q17",
+        "skill": "vocabulary",
+        "question": "Vodič in Emir je vodič means what in English?",
+        "options": [
+          "driver",
+          "guide",
+          "friend",
+          "brother"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vodič means guide and Emir je vodič means Emir is a guide. He works in Sarajevo and shows visitors around the old town."
+      },
+      {
+        "id": "q18",
+        "skill": "grammar",
+        "question": "Which sentence correctly introduces Ana with her origin?",
+        "options": [
+          "Zovem se Sarajevo iz Ana.",
+          "Ja sam Ana iz Amerike.",
+          "On je Ana iz Amerike.",
+          "Ti si Ana iz Amerike."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja sam Ana iz Amerike keeps name before origin in one clean line. It says I am Ana from America for a first meeting."
+      },
+      {
+        "id": "q19",
+        "skill": "culture",
+        "question": "Why does Emir wait at Sebilj instead of a street number?",
+        "options": [
+          "Street numbers are secret in Sarajevo",
+          "The fountain is a landmark everyone can find easily",
+          "Pigeons give directions to visitors",
+          "Cafés refuse morning meetings"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir waits at Sebilj because the fountain is a landmark everyone can find easily. Landmark language beats street numbers when phones fail."
+      },
+      {
+        "id": "q20",
+        "skill": "vocabulary",
+        "question": "Prijateljica is the feminine word for which English word?",
+        "options": [
+          "sister",
+          "friend",
+          "guide",
+          "mother"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prijateljica means female friend while prijatelj means male friend. Ana calls Amira moja prijateljica at the café table."
+      },
+      {
+        "id": "q21",
+        "skill": "dialogue",
+        "question": "Choose the best first three steps at the fountain.",
+        "options": [
+          "Name, goodbye, coffee",
+          "Greeting, name, Drago mi je",
+          "Coffee, map, taxi",
+          "Origin, price, ticket"
+        ],
+        "correctIndex": 1,
+        "explanation": "Greeting, name, and Drago mi je is the friendly first meeting order. Start with zdravo, give your name, then welcome the other person."
+      },
+      {
+        "id": "q22",
+        "skill": "listening",
+        "question": "Best first move with a new Bosnian audio clip about introductions?",
+        "options": [
+          "Read the full English transcript first",
+          "Listen once for gist then check Ja sam anchors",
+          "Ignore audio and only study the quiz",
+          "Translate every word before pressing play"
+        ],
+        "correctIndex": 1,
+        "explanation": "Listen once for gist and then hunt for Ja sam or Zovem se anchors. Familiar name shapes are your first wins in real speech."
+      },
+      {
+        "id": "q23",
+        "skill": "grammar",
+        "question": "Ona je iz Mostara uses which pattern from this lesson?",
+        "options": [
+          "Zovem se plus a name",
+          "Iz plus a place for origin",
+          "Koliko plus a number",
+          "Kod plus a person"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ona je iz Mostara uses iz plus a place for origin with ona je in front. Swap Mostara for Sarajeva or Amerike in the same frame."
+      },
+      {
+        "id": "q24",
+        "skill": "vocabulary",
+        "question": "Which pair matches pronoun to meaning correctly?",
+        "options": [
+          "ja means she and ona means I",
+          "ti means you and on means he",
+          "sam means guide and si means name",
+          "ime means from and iz means name"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ti means you and on means he in the pronoun set from this lesson. Ja means I and ona means she in the same small set."
       }
     ]
   },
@@ -519,7 +907,7 @@
     },
     {
       "bosnian": "ti",
-      "english": "you (informal)",
+      "english": "you (informal singular)",
       "partOfSpeech": "pronoun",
       "day": 2
     },
@@ -537,25 +925,25 @@
     },
     {
       "bosnian": "sam",
-      "english": "am",
+      "english": "am (I am)",
       "partOfSpeech": "verb",
       "day": 2
     },
     {
       "bosnian": "si",
-      "english": "are (you)",
+      "english": "are (you are)",
       "partOfSpeech": "verb",
       "day": 2
     },
     {
       "bosnian": "je",
-      "english": "is",
+      "english": "is (he/she/it is)",
       "partOfSpeech": "verb",
       "day": 2
     },
     {
       "bosnian": "zovem se",
-      "english": "my name is",
+      "english": "my name is / I am called",
       "partOfSpeech": "phrase",
       "day": 2
     },
@@ -579,7 +967,7 @@
     },
     {
       "bosnian": "Sebilj",
-      "english": "Sebilj fountain",
+      "english": "Sebilj (wooden fountain in Baščaršija)",
       "partOfSpeech": "proper noun",
       "day": 2
     },
@@ -593,6 +981,18 @@
       "bosnian": "prijatelj",
       "english": "friend (male)",
       "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "prijateljica",
+      "english": "friend (female)",
+      "partOfSpeech": "noun",
+      "day": 2
+    },
+    {
+      "bosnian": "Amerika",
+      "english": "America",
+      "partOfSpeech": "proper noun",
       "day": 2
     }
   ],
@@ -678,6 +1078,16 @@
       "author": "Jennifer Boyer from Fredrick, Maryland, USA",
       "license": "CC BY 2.0",
       "credit": "Sebilj (1).jpg"
+    },
+    {
+      "id": "funfact-market-street-in-mostar-old-town-1-29853993325-j",
+      "alt": "Polygon painting of a stone street in the old town of Mostar with small shops and cafes.",
+      "localPath": "/images/book1/day-02-funfact-market-street-in-mostar-old-town-1-29853993325-j.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Market_street_in_Mostar_old_town_%281%29_%2829853993325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMarket_street_in_Mostar_old_town_%281%29_%2829853993325%29.jpg",
+      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "credit": "Market street in Mostar old town (1) (29853993325).jpg"
     }
   ],
   "imagesNeeded": false,
@@ -760,9 +1170,31 @@
         "english": "Can I help you?"
       },
       {
-        "bosnian": "Doviđenja!",
-        "english": "Goodbye!"
+        "bosnian": "Zdravo!",
+        "english": "Hello!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Introduce yourself at the Sebilj with a greeting, your name, and Drago mi je in that order."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Say where you are from with Ja sam iz plus your country or city in one clean line."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear Ja sam and Zovem se in a slow line and repeat both name shapes back aloud."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type Emir je vodič and Ona je moja prijateljica with every accent letter correct."
+    }
+  ]
 }

@@ -5,807 +5,959 @@
   "titleEn": "To, at, about",
   "theme": "Dajem Ani kahvu shows giving to someone, sitting at a place, and in versus into.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Pedagogy polish after Fact Checker. Preserved Bosnian-editor dative/locative forms (Ani/Emiru/Amiri/kući/kuću/kahvi/mostu/Sarajevu). Vocab heads confirmed dictionary/list forms. Light englishLies slogan merge. Status draft; reviewedAt null. Soft-gap 0-8 pass 2026-09-09T14:59:41Z: q1 → Sviđa mi se experiencer (look undrilled). Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 60,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn the to, at, and about job on the same coffee and house. Emir can give coffee to Ana, and Ana can already sit in Sarajevo. English hangs to and in in front. Bosnian hangs the job on the end, and it uses one shared outfit for giving to someone and being at a place. You also learn why into the house and in the house are not the same ending."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because the lines I give coffee to Ana and I am in the house keep Ana and house still. Little words do the work. Bosnian dresses the person you give to and the place you sit in. Ana becomes Ani, and kuća becomes kući. Schools split the labels into dativ for to and lokativ for at and about. On these words the ending is usually the same, so you can learn one chart and two English jobs."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already parked you in the city with U Sarajevu, which means in Sarajevo. That u on Sarajevu is today’s at job on a leftover place-word. The new twin is giving. Emir says Dajem Ani kahvu, which means I give Ana coffee. Ani is to Ana. Kahvu is still the want-it form from Chapter 2 for the thing being handed over. Two jobs can sit in one short line.",
-    "speaker": "Emir",
-    "bosnian": "U Sarajevu smo.",
-    "english": "We are in Sarajevo."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "She-pile words swap that final a for i in the to, at, and about job. Kahva becomes kahvi, kuća becomes kući, and Ana becomes Ani. He-pile words usually take u, so most becomes mostu and Emir becomes Emiru. Leftover-pile words usually take u too, so pivo becomes pivu and Sarajevo becomes Sarajevu. Use that form when you give to someone, when liking uses a to-me scrap like mi, when you are in or on a place, and when you talk about a thing. Keep the want-it form for motion into a place.",
-    "table": {
-      "headers": [
-        "Pile",
-        "List form",
-        "To / at / about"
-      ],
-      "rows": [
-        [
-          "she (ona)",
-          "kahva, kuća, Ana",
-          "kahvi, kući, Ani"
-        ],
-        [
-          "he (on)",
-          "most, Emir",
-          "mostu, Emiru"
-        ],
-        [
-          "leftover (ono)",
-          "pivo, Sarajevo",
-          "pivu, Sarajevu"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "The big pest is in versus into. Ja sam u kući means I am in the house, with today’s at form. Idem u kuću means I go into the house, with the want-it form from Chapter 2. The little word u stays the same while the house ending shows the job. The second pest is giving to Ana while leaving her as Ana. Dajem Ana kahvu is English word order with a Bosnian costume. She needs the to form Ani. The third pest is thinking to and at need two different endings on these words. They usually share one outfit."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to hear u and always reach for one ending. U is not the job. The job sits on the next word. Motion into a place wants the want-it form. Being in or at a place wants today’s form. The other trap is to mark the gift and forget the person. In Dajem Ani kahvu, Ani is to Ana, and kahvu is the coffee being given. If you only change coffee, you still missed the to job.",
-    "table": {
-      "headers": [
-        "English job",
-        "Form",
-        "What changed"
-      ],
-      "rows": [
-        [
-          "We are in Sarajevo.",
-          "Sarajevu",
-          "at, leftover takes u"
-        ],
-        [
-          "I give Ana coffee.",
-          "Ani",
-          "to Ana, she takes i"
-        ],
-        [
-          "I am in the house.",
-          "kući",
-          "at, she takes i"
-        ],
-        [
-          "I go into the house.",
-          "kuću",
-          "into, want-it from Chapter 2"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester marked to and at on thing-words and on people words. You still own scraps when you say him and them instead of he and they. Coffee and house lost those outfits in later English. You speak the later version.\n\nBosnian kept the outfits. The to job and the at job often wear the same ending on one word in the singular, which is why Ani and kući feel like one chart with two English uses. Schools still print two labels. Your ear can treat them as one shared suit until a later chapter needs a finer split."
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana learns dative receivers Ani and Emiru and locative places u kući and na mostu while trays travel at noon.",
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED bilingual chapter with fresh grammar images pending.",
+  "learningGoals": {
+    "vocabulary": [
+      "Give with Dajem Ani kahvu, Dajem Emiru čaj, and Dajem Amiri hljeb in complete café lines",
+      "Place people with u kući, na mostu, u Sarajevu, u kafiću, and na stolu in spoken phrases",
+      "Say Sviđa mi se ova ulica and Idem kući as fixed everyday phrases for liking and going home"
+    ],
+    "grammar": [
+      "Form receivers Ani and Amiri with i and Emiru with u for the to job in giving sentences",
+      "Form places kahvi, kući, mostu, Sarajevu, and kafiću after u, na, and o for location jobs",
+      "Name dative for to receivers and locative for in on at about places after café practice"
+    ],
+    "culture": [
+      "Watch noon trays at Amira café announce receivers aloud like a small theatre of giving",
+      "Hear locative lanterns u, na, and o travel before place endings in every café sentence",
+      "Compare Idem kući, Sjedim u kući, and Idem u kuću at the doorway before evening walks"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "Ana",
-      "english": "Ana",
-      "pronunciation": "AH-nah",
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-vah",
       "partOfSpeech": "noun",
-      "example": "Dajem Ani kahvu."
-    },
-    {
-      "bosnian": "Emir",
-      "english": "Emir",
-      "pronunciation": "EH-meer",
-      "partOfSpeech": "noun",
-      "example": "Dajem Emiru pivo."
+      "example": "Amira kuha kahvu i daje Ani kahvu svako jutro."
     },
     {
       "bosnian": "kuća",
       "english": "house",
-      "pronunciation": "KOO-cha",
+      "pronunciation": "KOO-chah",
       "partOfSpeech": "noun",
-      "example": "Ja sam u kući."
-    },
-    {
-      "bosnian": "Sarajevo",
-      "english": "Sarajevo",
-      "pronunciation": "sah-rah-YEH-vo",
-      "partOfSpeech": "noun",
-      "example": "U Sarajevu smo."
+      "example": "Ana sjedi u kući i čita knjigu kod kuće."
     },
     {
       "bosnian": "most",
       "english": "bridge",
       "pronunciation": "most",
       "partOfSpeech": "noun",
-      "example": "Stojim na mostu."
+      "example": "Emir čeka Anu na mostu svake večeri rano."
     },
     {
-      "bosnian": "kahva",
-      "english": "coffee",
-      "pronunciation": "KAH-hvah",
+      "bosnian": "Sarajevo",
+      "english": "Sarajevo",
+      "pronunciation": "sah-rah-YEH-voh",
+      "partOfSpeech": "proper noun",
+      "example": "Pričamo o Sarajevu i hodamo u Sarajevu danas."
+    },
+    {
+      "bosnian": "Ana",
+      "english": "Ana",
+      "pronunciation": "AH-nah",
+      "partOfSpeech": "proper noun",
+      "example": "Dajem Ani kahvu i Ana pije kahvu ujutro."
+    },
+    {
+      "bosnian": "Emir",
+      "english": "Emir",
+      "pronunciation": "EH-meer",
+      "partOfSpeech": "proper noun",
+      "example": "Dajem Emiru čaj i Emir pije čaj ujutro."
+    },
+    {
+      "bosnian": "Amira",
+      "english": "Amira",
+      "pronunciation": "ah-MEE-rah",
+      "partOfSpeech": "proper noun",
+      "example": "Dajem Amiri hljeb i Amira kuha kahvu."
+    },
+    {
+      "bosnian": "kafić",
+      "english": "café",
+      "pronunciation": "KAH-feetch",
       "partOfSpeech": "noun",
-      "example": "Pričam o kahvi."
+      "example": "Sjedimo u kafiću kod Sebilja svako jutro."
     },
     {
-      "bosnian": "smo",
-      "english": "We are in Sarajevo",
-      "partOfSpeech": "phrase",
-      "example": "U Sarajevu smo."
+      "bosnian": "stol",
+      "english": "table",
+      "pronunciation": "stol",
+      "partOfSpeech": "noun",
+      "example": "Kahva stoji na stolu kraj prozora danas."
     },
     {
-      "bosnian": "kahvu",
-      "english": "I give Ana coffee",
-      "partOfSpeech": "phrase",
-      "example": "Dajem Ani kahvu."
+      "bosnian": "čaj",
+      "english": "tea",
+      "pronunciation": "chai",
+      "partOfSpeech": "noun",
+      "example": "Dajem Emiru čaj i čaj stoji na stolu."
     },
     {
-      "bosnian": "pivo",
-      "english": "I give Emir beer",
-      "partOfSpeech": "phrase",
-      "example": "Dajem Emiru pivo."
+      "bosnian": "hljeb",
+      "english": "bread",
+      "pronunciation": "hlyeb",
+      "partOfSpeech": "noun",
+      "example": "Dajem Amiri hljeb i hljeb miriše ujutro."
     },
     {
-      "bosnian": "kući",
-      "english": "I am in the house",
-      "partOfSpeech": "phrase",
-      "example": "Ja sam u kući."
+      "bosnian": "ulica",
+      "english": "street",
+      "pronunciation": "OO-lee-tsa",
+      "partOfSpeech": "noun",
+      "example": "Sviđa mi se ova ulica u staroj čaršiji danas."
     },
     {
-      "bosnian": "kuću",
-      "english": "I go into the house",
-      "partOfSpeech": "phrase",
-      "example": "Idem u kuću."
+      "bosnian": "džezva",
+      "english": "coffee pot",
+      "pronunciation": "JEZ-vah",
+      "partOfSpeech": "noun",
+      "example": "Mala džezva kuha kahvu na šporetu svako jutro."
     },
     {
-      "bosnian": "mostu",
-      "english": "I am standing on the bridge",
-      "partOfSpeech": "phrase",
-      "example": "Stojim na mostu."
+      "bosnian": "Sebilj",
+      "english": "Sebilj fountain",
+      "pronunciation": "SEH-beely",
+      "partOfSpeech": "proper noun",
+      "example": "Srećemo se kod Sebilja svako jutro rano."
     },
     {
-      "bosnian": "kahvi",
-      "english": "I am talking about coffee",
-      "partOfSpeech": "phrase",
-      "example": "Pričam o kahvi."
+      "bosnian": "dajem",
+      "english": "I am giving",
+      "pronunciation": "DAH-yem",
+      "partOfSpeech": "verb",
+      "example": "Dajem Ani kahvu i dajem Emiru čaj danas."
     },
     {
-      "bosnian": "Sarajevu",
-      "english": "I live in Sarajevo",
-      "partOfSpeech": "phrase",
-      "example": "Živim u Sarajevu."
+      "bosnian": "sjedim",
+      "english": "I am sitting",
+      "pronunciation": "SYEH-deem",
+      "partOfSpeech": "verb",
+      "example": "Sjedim u kući i sjedim u kafiću ujutro."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
-  ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
-      {
-        "speaker": "Emir",
-        "bosnian": "U Sarajevu smo.",
-        "english": "We are in Sarajevo. Book 1 already used this at form on the city."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Dajem Ani kahvu.",
-        "english": "I give Ana coffee. Ani is to Ana. Kahvu is still the gift in the want-it form."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Dajem Emiru pivo.",
-        "english": "I give Emir beer. Emiru is to Emir on the he pile."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Ja sam u kući.",
-        "english": "I am in the house. Kući is the at form, not into."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Idem u kuću.",
-        "english": "I go into the house. Kuću is the Chapter 2 want-it form for motion into."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Stojim na mostu.",
-        "english": "I am standing on the bridge. Mostu is the at form on a he thing."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Pričam o kahvi.",
-        "english": "I am talking about coffee. O takes today’s about form kahvi."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Sviđa mi se Sarajevo.",
-        "english": "I like Sarajevo. The liking lands on mi, a to-me scrap, while the city stays name-it."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Amiri dajem kahvu.",
-        "english": "I give Amira coffee. Amiri is to Amira, same she-pile i as Ani."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Kahva je u kući.",
-        "english": "The coffee is in the house. Name-it kahva stays still while kući carries the at job."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Idem u Sarajevo.",
-        "english": "I go into Sarajevo. Leftover places often keep the list form in that motion job."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Živim u Sarajevu.",
-        "english": "I live in Sarajevo. Same city, at form, not the motion line."
-      }
-    ]
-  },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "Emir gives coffee to Ana. Which form of Ana?",
-        "options": [
-          "Ana",
-          "Ani",
-          "Anu"
-        ],
-        "correctIndex": 1,
-        "explanation": "To Ana needs Ani."
-      },
-      {
-        "id": "t2",
-        "prompt": "You are in the house. Which form?",
-        "options": [
-          "kuća",
-          "kuću",
-          "kući"
-        ],
-        "correctIndex": 2,
-        "explanation": "At and in take kući."
-      },
-      {
-        "id": "t3",
-        "prompt": "You go into the house. Which form?",
-        "options": [
-          "kuća",
-          "kuću",
-          "kući"
-        ],
-        "correctIndex": 1,
-        "explanation": "Into takes the want-it form kuću."
-      },
-      {
-        "id": "t4",
-        "prompt": "We are in Sarajevo. Which form?",
-        "options": [
-          "Sarajevo",
-          "Sarajeva",
-          "Sarajevu"
-        ],
-        "correctIndex": 2,
-        "explanation": "U Sarajevu. At form on leftover."
-      },
-      {
-        "id": "t5",
-        "prompt": "Amira gives beer to Emir. Which form of Emir?",
-        "options": [
-          "Emir",
-          "Emira",
-          "Emiru"
-        ],
-        "correctIndex": 2,
-        "explanation": "To Emir is Emiru. Emira was the Chapter 2 people pest for seeing him."
-      },
-      {
-        "id": "t6",
-        "prompt": "Talking about coffee. Which form after o?",
-        "options": [
-          "kahva",
-          "kahvu",
-          "kahvi"
-        ],
-        "correctIndex": 2,
-        "explanation": "O kahvi. About uses today’s form."
-      },
-      {
-        "id": "t7",
-        "prompt": "Standing on the bridge. Which form after na?",
-        "options": [
-          "most",
-          "mosta",
-          "mostu"
-        ],
-        "correctIndex": 2,
-        "explanation": "Na mostu. At form on he-pile most."
-      },
-      {
-        "id": "t8",
-        "prompt": "Someone says Dajem Ana kahvu. What went wrong?",
-        "options": [
-          "Coffee should be kahve.",
-          "Ana needs the to form Ani.",
-          "Ana needs Emiru."
-        ],
-        "correctIndex": 1,
-        "explanation": "The gift kahvu is fine. The person needs Ani."
-      },
-      {
-        "id": "t9",
-        "prompt": "Why do u kući and u kuću differ?",
-        "options": [
-          "One is leftover and one is she",
-          "In and into are different jobs",
-          "Kući is leftover and kuću is she"
-        ],
-        "correctIndex": 1,
-        "explanation": "The little word u stays the same, but the house takes a different job ending."
-      },
-      {
-        "id": "t10",
-        "prompt": "Do to and at need two different endings on Ana and kuća today?",
-        "options": [
-          "Yes, always different",
-          "No, these words usually share one outfit for both English jobs",
-          "Only cities share them"
-        ],
-        "correctIndex": 1,
-        "explanation": "One chart covers both English uses of to and at on these words."
-      }
-    ]
-  },
-  "quiz": {
-    "title": "Quick check",
-    "passPercent": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "question": "Sviđa mi se Sarajevo. What is mi doing?",
-        "options": [
-          "Marking the experiencer in the to job",
-          "Naming Sarajevo",
-          "With Sarajevo",
-          "Calling Sarajevo"
-        ],
-        "correctIndex": 0,
-        "explanation": "Sviđa mi se uses the to job on mi for the person who likes it. Sarajevo stays name-it.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q2",
-        "question": "Dajem Ani kahvu. What is Ani?",
-        "options": [
-          "Name-it Ana",
-          "To Ana",
-          "Of Ana",
-          "With Ana"
-        ],
-        "correctIndex": 1,
-        "explanation": "Ani is the to form. Kahvu is the gift.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q3",
-        "question": "Ja sam u kući versus Idem u kuću. What changed?",
-        "options": [
-          "The pile flipped",
-          "Both should be kuće",
-          "In uses kući. Into uses kuću.",
-          "U disappeared"
-        ],
-        "correctIndex": 2,
-        "explanation": "Little word u stays. The house ending shows the job.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q4",
-        "question": "Why does U Sarajevu look right in Book 1?",
-        "options": [
-          "Places never change",
-          "It is the of form from Chapter 3",
-          "It is vocative",
-          "It is the at form on leftover Sarajevo"
-        ],
-        "correctIndex": 3,
-        "explanation": "Sarajevu is today’s at outfit. Sarajeva was from.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q5",
-        "question": "Pričam o kahvi uses which job?",
-        "options": [
-          "About, on today’s shared chart",
-          "Want-it",
-          "Of and none",
-          "With"
-        ],
-        "correctIndex": 0,
-        "explanation": "O takes the about form kahvi.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q6",
-        "question": "What comes next?",
-        "options": [
-          "Past tense only",
-          "Seven jobs dumped on one page with no map",
-          "With, calling, and one preposition map",
-          "Adjective matching only"
-        ],
-        "correctIndex": 2,
-        "explanation": "Chapter 5 closes the case map with instrumental and vocative.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t7",
-        "question": "Standing on the bridge. Which form after na?",
-        "options": [
-          "most",
-          "mosta",
-          "mostu",
-          "None of these"
-        ],
-        "correctIndex": 2,
-        "explanation": "Na mostu. At form on he-pile most.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t8",
-        "question": "Someone says Dajem Ana kahvu. What went wrong?",
-        "options": [
-          "Coffee should be kahve.",
-          "Ana needs the to form Ani.",
-          "Ana needs Emiru.",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "The gift kahvu is fine. The person needs Ani.",
-        "skill": "grammar"
-      }
-    ]
-  },
-  "next": {
-    "body": "You now know why Ani and kući share an outfit for to and at, and why into still borrows the want-it form. U Sarajevu and Dajem Ani kahvu are the same family. Chapter 5 adds with and calling, then hangs one preposition map for the whole job set. You still will not drown in a naked seven-row dump.",
-    "chapter": 5
-  },
-  "imageSlots": {
-    "hero": "cafe",
-    "afterPattern": "kuca",
-    "afterNerd": "sarajevo"
-  },
-  "images": [
-    {
-      "id": "cafe",
-      "alt": "Polygon painting of guests at courtyard tables in Morića Han, Sarajevo",
-      "localPath": "/images/book1/day-04-cafe-family.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mori%C4%87a_Han_(1).JPG",
-      "author": "JoJan",
-      "license": "CC BY 3.0",
-      "credit": "Morića Han courtyard café, Sarajevo",
-      "grammarCaption": "Dajem Ani kahvu marks Ana with the to form Ani while coffee stays in the want-it form as the gift."
-    },
-    {
-      "id": "kuca",
-      "alt": "Polygon painting of a bright modern apartment kitchen",
-      "localPath": "/images/book1/day-26-flat-kitchen.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Modern_kitchen_and_dining_area_in_a_bright_apartment_on_a_sunny_day_with_simple_decor_and_furniture.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AModern_kitchen_and_dining_area_in_a_bright_apartment_on_a_sunny_day_with_simple_decor_and_furniture.jpg",
-      "author": "Shixart1985",
-      "license": "CC BY 2.0",
-      "credit": "Apartment kitchen",
-      "grammarCaption": "Ja sam u kući uses the at form, while Idem u kuću keeps into on the want-it ending."
-    },
-    {
-      "id": "sarajevo",
-      "alt": "Polygon painting of people at an outdoor café on Ferhadija street, Sarajevo",
-      "localPath": "/images/book1/day-01-ferhadija-cafe.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sarajevo_Ferhadija_2007-08-16.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Ferhadija_2007-08-16.jpg",
-      "author": "Milan Suvajac",
-      "license": "CC BY-SA 4.0",
-      "credit": "Outdoor café, Ferhadija, Sarajevo",
-      "grammarCaption": "U Sarajevu is the at form Book 1 already used for being in the city."
-    }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [
-    "A hand-off of a fildžan would sharpen Dajem Ani kahvu. The courtyard café still teaches giving and sitting in the same place."
-  ],
-  "storyBeat": "Ana works through to, at, about with Emir and Amira over coffee.",
-  "learningGoals": {
-    "vocabulary": [
-      "Reuse the same café words from Book 1 on today’s system.",
-      "Hear and say the sample lines in this chapter."
-    ],
-    "grammar": [
-      "Dajem Ani kahvu shows giving to someone, sitting at a place, and in versus into.",
-      "Keep one system on the table. Do not open the next chapter early."
-    ],
-    "culture": [
-      "See the pattern in a real café or street line, not on a blank chart."
-    ]
-  },
   "grammar": [
     {
-      "title": "Today’s pattern",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. She-pile words swap that final a for i in the to, at, and about job. Kahva becomes kahvi, kuća becomes kući, and Ana becomes Ani. He-pile words usually take u, so most becomes mostu and Emir becomes Emiru.",
+      "title": "Giving to Ani and Emiru",
+      "explanation": "English adds the small word to before a person when something travels toward them in a sentence. I give coffee to Ana keeps Ana still while the tray moves across the room toward her hands. Bosnian changes the person instead, because the receiver must wear a to ending in ordinary speech. Ana becomes Ani in Dajem Ani kahvu, and kahvu keeps its wanted shape beside her in the same line.\n\nDajem means I am giving in that café sentence, and the verb agrees with the giver in the room today. Ani receives the giving, kahvu receives the wanting, and each noun wears the ending for its own job. That double dressing surprises English eyes at first, because two endings change in one short honest line. Amira dajem patience to learners by repeating Dajem Ani kahvu until both endings feel ordinary at the counter.\n\nHe names take a different tailor for the same to job in the morning café routine at tables. Emir becomes Emiru in Dajem Emiru čaj when tea travels toward Emir at the window table. Amira becomes Amiri in Dajem Amiri hljeb when bread travels toward the cook beside the stove. She names trade a for i and he names add u, and both families arrive at giving together.",
+      "explanationBs": "Engleski dodaje malu riječ to prije osobe kad nešto u rečenici putuje prema njoj kroz prostoriju. I give coffee to Ana Anu drži mirnu, dok tacna po prostoriji putuje prema njenim rukama u kafiću. Bosanski umjesto toga mijenja osobu, jer primalac u običnom govoru mora nositi završetak za to. Ana postaje Ani u Dajem Ani kahvu i kahvu pored nje u istoj rečenici zadržava svoj željeni oblik.\n\nDajem znači I am giving u toj kafićkoj rečenici i glagol se slaže s davaocem u prostoriji danas. Ani prima davanje, kahvu prima želju i svaka imenica nosi završetak za svoj posao u rečenici. To dvostruko oblačenje engleske oči na početku iznenađuje, jer se u jednoj poštenoj rečenici mijenjaju dva završetka. Amira učenicima strpljenje daje ponavljajući Dajem Ani kahvu dok oba završetka na šalteru ne postanu obična.\n\nMuška imena za isti posao to u jutarnjoj kafićkoj rutini za stolovima uzimaju drugog krojača. Emir postaje Emiru u Dajem Emiru čaj kad čaj putuje prema Emiru za stolom kod prozora. Amira postaje Amiri u Dajem Amiri hljeb kad hljeb putuje prema kuharici pored šporeta u kuhinji. Ženska imena a mijenjaju za i, a muška imena dodaju u i obje porodice zajedno stižu davanju.",
       "examples": [
         {
-          "bosnian": "U Sarajevu smo.",
-          "english": "We are in Sarajevo."
-        },
-        {
           "bosnian": "Dajem Ani kahvu.",
-          "english": "I give Ana coffee."
+          "english": "I am giving Ana coffee."
         },
         {
-          "bosnian": "Dajem Emiru pivo.",
-          "english": "I give Emir beer."
+          "bosnian": "Dajem Emiru čaj.",
+          "english": "I am giving Emir tea."
+        },
+        {
+          "bosnian": "Dajem Amiri hljeb.",
+          "english": "I am giving Amira bread."
+        },
+        {
+          "bosnian": "Sviđa mi se ova ulica.",
+          "english": "I like this street."
+        },
+        {
+          "bosnian": "Sviđa mi se ovaj kafić.",
+          "english": "I like this café."
         }
       ]
     },
     {
-      "title": "The English habit",
-      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because the lines I give coffee to Ana and I am in the house keep Ana and house still. Little words do the work. Bosnian dresses the person you give to and the place you sit in.",
+      "title": "In a house, on a bridge, about coffee",
+      "explanation": "Places take their own endings when Bosnian talks about sitting in them, standing on them, or speaking about them. U kući puts somebody inside a house, na mostu puts somebody on a bridge, and u Sarajevu places them in the city. O kahvi starts a conversation about coffee, and o Ani starts a conversation about Ana at the table. The little words u, na, and o travel before these endings like lanterns before a walking party at dusk.\n\nShe places trade final a for i, so kahva becomes kahvi and kuća becomes kući in place phrases. He places add u to consonants, so most becomes mostu and kafić becomes kafiću in place phrases today. Sarajevo becomes Sarajevu in u Sarajevu because leftover names take the u tailor for places here. Ana becomes Ani in o Ani too, because talking about a person uses the same i ending as places.\n\nThree house phrases keep beginners honest at the doorway of this chapter for one careful minute. Idem kući means I am going home as a fixed everyday phrase for the doorway and street. Sjedim u kući means I am sitting inside the house with a book in the warm room. Idem u kuću means I am going into the house, and that into job belongs to the wanted ending family.",
+      "explanationBs": "Mjesta uzimaju svoje završetke kad bosanski govori o sjedenju u njima, stajanju na njima ili govoru o njima. U kući nekoga stavlja unutar kuće, na mostu nekoga stavlja na most, a u Sarajevu smješta ga u grad. O kahvi započinje razgovor o kahvi i o Ani započinje razgovor o Ani za stolom u kafiću. Male riječi u, na i o ispred ovih završetaka putuju kao fenjeri ispred pješačke družine u sumrak.\n\nŽenska mjesta svoje završno a mijenjaju za i, pa kahva postaje kahvi, a kuća postaje kući u frazama mjesta. Muška mjesta suglasnicima dodaju u, pa most postaje mostu, a kafić postaje kafiću u frazama mjesta danas. Sarajevo postaje Sarajevu u u Sarajevu, jer imena leftover ovdje za mjesta uzimaju krojača u. Ana u o Ani također postaje Ani, jer govor o osobi koristi isti završetak i kao mjesta.\n\nTri fraze o kući početnike na vratima ovog poglavlja drže poštenima na jednu pažljivu minutu. Idem kući znači idem kući kao stalna svakodnevna fraza za vrata i ulicu pred kućom. Sjedim u kući znači sjedim unutar kuće s knjigom u toploj sobi kod kuće. Idem u kuću znači idem u kuću i taj posao into pripada porodici željenog završetka u govoru.",
       "examples": [
         {
-          "bosnian": "Ja sam u kući.",
-          "english": "I am in the house."
+          "bosnian": "Sjedim u kući.",
+          "english": "I am sitting inside the house."
+        },
+        {
+          "bosnian": "Srećemo se na mostu.",
+          "english": "We are meeting on the bridge."
+        },
+        {
+          "bosnian": "Pričamo o kahvi.",
+          "english": "We are talking about coffee."
+        },
+        {
+          "bosnian": "Hodamo u Sarajevu.",
+          "english": "We are walking in Sarajevo."
+        },
+        {
+          "bosnian": "Idem kući.",
+          "english": "I am going home."
         },
         {
           "bosnian": "Idem u kuću.",
-          "english": "I go into the house."
-        },
-        {
-          "bosnian": "Stojim na mostu.",
-          "english": "I am standing on the bridge."
+          "english": "I am going into the house."
         }
       ]
     },
     {
-      "title": "The bit that tricks you",
-      "explanation": "Treat this as a ready chunk you can say today. The trap is to hear u and always reach for one ending. U is not the job. The job sits on the next word.",
+      "title": "Dative and locative in school words",
+      "explanation": "Schools give the to job and the place job two proper names, and both names feel friendly after café practice today. The to and for job for receivers like Ani and Emiru is called dative in school words for learners. A dative noun is simply a noun wearing the receiver ending when something travels toward it in a sentence. Dajem Ani kahvu shows dative Ani receiving and accusative kahvu being wanted in one working line.\n\nThe in, on, at, and about job for places like kući and mostu is called locative in school words today. A locative noun is simply a noun wearing the place ending after u, na, o, or a friendly neighbour word. U kući, na mostu, u Sarajevu, and o kahvi all wear that same place uniform in different piles. Locative always travels with its little word, because Bosnian places never sit alone in a sentence here.\n\nKeep dative and locative in your notebook margin beside kahva, kahvu, and kahve for the whole family portrait. Five endings now sit together, naming, wanting, belonging, giving, and placing in ordinary Bosnian sentences. Ana reads the row aloud at the café table while the waiter delivers cups to Ani and Emiru named guests. Tomorrow Chapter 5 will finish with and calling endings, leaving this to and at family in calm possession.",
+      "explanationBs": "Škole poslu to i poslu mjesta daju dva prava imena i oba imena danas se čine prijateljska poslije vježbe u kafiću. Posao to i for za primaoce poput Ani i Emiru zove se dativ. Imenica u dativu nosi završetak primaoca kad nešto putuje prema njoj. Dajem Ani kahvu pokazuje dativnu Ani kako prima i akuzativnu kahvu koja se želi u jednoj radnoj rečenici.\n\nPosao in, on, at i about za mjesta poput kući i mostu danas se u školskim riječima zove lokativ. Imenica u lokativu jednostavno je imenica koja nosi završetak mjesta iza u, na, o ili prijateljske riječi komšinice. U kući, na mostu, u Sarajevu i o kahvi sve nose istu uniformu mjesta u različitim gomilama riječi. Lokativ uvijek putuje sa svojom malom riječi, jer bosanska mjesta ovdje u rečenici nikada ne sjede sama.\n\nDativ i lokativ u bilježnicu pored kahva, kahvu i kahve držite za cijeli porodični portret završetaka. Sada zajedno sjedi pet završetaka, imenovanje, želja, pripadanje, davanje i smještanje u običnim bosanskim rečenicama. Ana red čita za stolom, dok konobar šolje dostavlja Ani i Emiru. Sutra će poglavlje pet dodati with i calling, ostavljajući porodicu to i at u miru.",
       "examples": [
         {
-          "bosnian": "Pričam o kahvi.",
-          "english": "I am talking about coffee."
+          "bosnian": "Ani je dativ.",
+          "english": "Ani is dative."
         },
         {
-          "bosnian": "Sviđa mi se Sarajevo.",
-          "english": "I like Sarajevo."
+          "bosnian": "Kući je lokativ.",
+          "english": "Kući is locative."
         },
         {
-          "bosnian": "Amiri dajem kahvu.",
-          "english": "I give Amira coffee."
+          "bosnian": "Emiru je dativ.",
+          "english": "Emiru is dative."
+        },
+        {
+          "bosnian": "Mostu je lokativ.",
+          "english": "Mostu is locative."
+        },
+        {
+          "bosnian": "Dajem Ani kahvu.",
+          "english": "I am giving Ana coffee."
         }
       ]
     }
   ],
   "culture": {
-    "title": "To, at, about",
-    "body": "Today you learn the to, at, and about job on the same coffee and house. Emir can give coffee to Ana, and Ana can already sit in Sarajevo. Book 1 already parked you in the city with U Sarajevu, which means in Sarajevo. That u on Sarajevu is today’s at job on a leftover place-word. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
-    "imageId": "cafe"
+    "title": "Noon trays and the theatre of giving",
+    "body": "Amira café at noon becomes a small theatre of giving, because every tray travels toward somebody named aloud. The waiter calls Dajem Ani kahvu while he carries the cup through the narrow aisle between tables. Guests at nearby tables repeat Ani and Emiru like refrains, because receiving endings make a pleasant chorus. Ana writes the chorus into her margin and marvels at how much grammar a lunch tray can carry.\n\nPlaces in the room join the lesson without asking permission from any syllabus or timetable at all. Cups rest na stolu, friends sit u kafiću, and stories begin o kahvi as soon as the steam rises. Emir talks o Ani at the window table while Ana laughs and corrects his i ending with a spoon gesture. The whole café seems to conjugate location and receiving together over soup, bread, and strong afternoon coffee.\n\nBy three o'clock Ana can give, place, and talk about in five calm Bosnian endings without notes. She says Dajem Ani kahvu for the tray, u kući for home, and na mostu for the evening meeting. Amira nephew applauds from the till and brings one free cup for the graduation of the receiving table. Ana closes her notebook on the family portrait and walks toward the bridge in golden afternoon light today. Emir carries the empty tray back to the counter and thanks the waiter in a perfect receiving sentence. The café settles into evening quiet, with kahvi, Ani, and mostu still glowing pleasantly in her notebook margin. A child at the next table copies Ani into a drawing of the tray and shows it proudly to Amira herself. Amira pins the drawing beside the till where every guest can admire the receiving ending before noon tomorrow.",
+    "bodyBs": "Amirin kafić u podne postaje malo pozorište davanja, jer svaka tacna putuje prema nekom izgovorenom imenu. Konobar kroz uski prolaz između stolova nosi šolju i viče Dajem Ani kahvu za cijelu prostoriju. Gosti za susjednim stolovima Ani i Emiru ponavljaju kao refrene, jer završeci primaoca čine ugodan hor. Ana hor u rub piše i čudi se koliko gramatike jedna tacna za ručak može nositi u kafiću.\n\nMjesta u prostoriji lekciji se pridružuju bez ikakvog pitanja dozvole od nastavnog plana ili rasporeda sati. Šolje počivaju na stolu, prijatelji sjede u kafiću i priče počinju o kahvi čim para poraste iznad šolja. Emir za stolom kod prozora govori o Ani, dok se Ana smiješi i kažiprstom ispravlja njegov završetak i. Cijeli kafić kao da zajedno konjugira mjesto i primanje uz čorbu, hljeb i jaku popodnevnu kahvu.\n\nDo tri sata Ana može davati, smještati i govoriti o u pet mirnih bosanskih završetaka bez bilježaka. Ona za tacnu kaže Dajem Ani kahvu, za kuću u kući i za večernji sastanak na mostu na ulici. Amirin nećak iza kase odobravajuće plješće i za maturu stola primaoca donosi jednu besplatnu šolju. Ana bilježnicu zatvara na porodičnom portretu i u zlatnom popodnevnom svjetlu hoda prema mostu danas. Emir praznu tacnu nosi nazad na šalter i konobaru zahvaljuje savršenom rečenicom primaoca.",
+    "imageId": "hero-caf"
   },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Four lines you already own. Say them before Chapter A.",
+    "intro": "Warm up with four genitive lines from yesterday before trays start moving.",
     "lines": [
       {
-        "bosnian": "U Sarajevu smo.",
-        "english": "We are in Sarajevo."
+        "bosnian": "Nema kahve u džezvi i gosti čekaju strpljivo.",
+        "english": "There is no coffee in the pot and guests wait patiently."
       },
       {
-        "bosnian": "Hvala.",
-        "english": "Thank you."
+        "bosnian": "Šolja kahve stoji na stolu kod prozora danas.",
+        "english": "A cup of coffee is standing on the table by the window today."
       },
       {
-        "bosnian": "Molim.",
-        "english": "Please. Or you are welcome."
+        "bosnian": "Tri kahve stižu za sto kod prozora danas.",
+        "english": "Three coffees are coming for the table by the window today."
       },
       {
-        "bosnian": "To je kahva.",
-        "english": "That is coffee."
+        "bosnian": "Ana izlazi iz kuće rano ujutro i hoda sama.",
+        "english": "Ana is coming out of the house early in the morning and walking alone."
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Chapter A. To, at, about",
-      "body": "Today you learn the to, at, and about job on the same coffee and house. Emir can give coffee to Ana, and Ana can already sit in Sarajevo. She-pile words swap that final a for i in the to, at, and about job. Kahva becomes kahvi, kuća becomes kući, and Ana becomes Ani. He-pile words usually take u, so most becomes mostu and Emir becomes Emiru. Keep the same coffee, house, bridge, and beer you already know.",
+      "title": "Chapter A. Receivers on place cards",
+      "body": "Gather Ani, Emiru, and Amiri around one tray today until receiving endings feel like names on place cards. Say Dajem Ani kahvu for coffee travelling to Ana, then Dajem Emiru čaj for tea travelling to Emir. Add Dajem Amiri hljeb for bread travelling to the cook, because three receivers prove the tailor pattern. She receivers take i and he receivers take u, and your tongue switches tailor without asking permission.\n\nNotice the verb dajem doing its quiet work at the front of every giving sentence in the café. Dajem means I am giving, and the giver changes only when a different person holds the tray today. Amira dajem lines for guests while her nephew carries, because showing and telling share the same counter kindly. Repeat the giving lines aloud until giving to somebody feels easier than giving coffee without a receiver.\n\nFinish with one liking sentence that many Bosnian speakers use for streets, cafés, and morning light. Sviđa mi se ova ulica says I like this street, with mi carrying the receiver job for the speaker. Ana likes the Sebilj corner and says Sviđa mi se ovaj kafić with pride at the table today. That one lively phrase belongs to the dative family even though no tray appears in the sentence at all. Ana uses it for soup, weather, and songs all afternoon without once reaching for English words. Emir answers with Sviđa mi se ovaj dan and both friends toast the receiver mi with their cups. The café laughter that follows proves dative can be warm company rather than cold school machinery.",
+      "bodyBs": "Okupite Ani, Emiru i Amiri oko jedne tacne danas dok završeci primaoca ne postanu imena na karticama mjesta. Recite Dajem Ani kahvu za kahvu koja putuje Ani, zatim Dajem Emiru čaj za čaj koji putuje Emiru. Dodajte Dajem Amiri hljeb za hljeb koji putuje kuharici, jer tri primaoca krojački obrazac dokazuju u govoru. Ženski primaoci uzimaju i i muški primaoci uzimaju u i vaš jezik krojača mijenja bez pitanja dozvole.\n\nPrimijetite glagol dajem kako tiho radi na početku svake rečenice davanja u kafiću danas. Dajem znači dajem i davalac se mijenja samo kad danas tacnu drži druga osoba u prostoriji. Amira gostima izgovara rečenice davanja, dok njen nećak nosi, jer pokazivanje i pričanje šalter dijele ljubazno. Rečenice davanja nekom naglas ponavljajte dok davanje nekome ne postane lakše od davanja kahve bez primaoca.\n\nZavršite jednom rečenicom sviđanja koju mnogi bosanski govornici koriste za ulice, kafiće i jutarnje svjetlo. Sviđa mi se ova ulica govori da mi se sviđa ulica, s mi koje za govornika nosi posao primaoca. Ana voli ugao kod Sebilja i danas za stolom ponosno kaže Sviđa mi se ovaj kafić u kafiću. Ta jedna živahna fraza pripada porodici dativa, iako se u rečenici uopće ne pojavljuje nikakva tacna. Ana je cijelo popodne koristi za čorbu, vrijeme i pjesme bez ijedne engleske riječi u govoru.",
       "tips": [
-        "Name the pile or job in English first.",
-        "Say the whole café line. Do not hunt for a mega-chart.",
-        "If a word is a pest, memorize that word today."
+        "Say Dajem Ani kahvu and Dajem Emiru čaj until receivers feel like place cards.",
+        "Add Dajem Amiri hljeb, because three receivers prove the i and u tailors.",
+        "Say Sviđa mi se ova ulica for liking, with mi receiving the feeling today."
       ]
     },
     {
       "id": "b",
-      "title": "Chapter B. Use it with Ana and Emir",
-      "body": "Book 1 already parked you in the city with U Sarajevu, which means in Sarajevo. That u on Sarajevu is today’s at job on a leftover place-word. The trap is to hear u and always reach for one ending. U is not the job. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "title": "Chapter B. Place the room with lantern words",
+      "body": "Walk through the room placing people and things with u, na, and o until location feels like furniture in speech. Sjedim u kući puts you inside at home, sjedim u kafiću puts you inside the café with friends today. Kahva stoji na stolu puts the cup on the table where steam can rise toward faces at lunch. Srećemo se na mostu puts the meeting on the bridge above the river in evening light outside.\n\nTalk about people and drinks with o until about feels as natural as drinking itself in conversation. Pričamo o kahvi opens talk about coffee, and pričamo o Ani opens talk about Ana at the table. The o word always travels before kahvi and Ani, because place endings never walk alone in Bosnian sentences. Ana talks o Emiru in practice lines and corrects herself to o Ani with a laugh at the corner table.\n\nStand at the doorway and sort the three house phrases before you step into the street outside today. Idem kući takes you home for lunch, Sjedim u kući keeps you inside with a book this evening. Idem u kuću takes you into the house through the door, and that into job wears the wanted ending. Amira waves from the doorway and recites all three phrases like a tiny leaving ceremony for guests. Ana repeats the ceremony at her own door that evening for a neighbour carrying bread from the market. The three phrases settle into habit faster than any chart, because doorways repeat themselves daily in life. Emir writes kući, u kući, and u kuću on the café receipt and tucks it into his pocket smiling.",
+      "bodyBs": "Prošetajte prostorijom smještajući ljude i stvari riječima u, na i o dok mjesto u govoru ne postane namještaj. Sjedim u kući vas stavlja unutra kod kuće, sjedim u kafiću vas danas stavlja unutra u kafić s prijateljima. Kahva stoji na stolu šolju stavlja na sto gdje para za ručkom može rasti prema licima za stolom. Srećemo se na mostu sastanak stavlja na most iznad rijeke u večernjem svjetlu izvan kafića.\n\nGovorite o ljudima i pićima riječi o dok about ne postane prirodno kao samo pijenje u razgovoru. Pričamo o kahvi otvara razgovor o kahvi i pričamo o Ani otvara razgovor o Ani za stolom u kafiću. Riječ o uvijek putuje ispred kahvi i Ani, jer završeci mjesta u bosanskim rečenicama nikada ne hodaju sami. Ana u vježbi govori o Emiru i svađi kod ugaonog stola ispravlja se u o Ani sa smijehom.\n\nStanite na vratima i tri fraze o kući sortirajte prije izlaska na ulicu izvan kafića danas. Idem kući vas za ručak vodi kući, Sjedim u kući vas večeras unutra drži s knjigom kod kuće. Idem u kuću vas kroz vrata vodi u kuću i taj posao into nosi željeni završetak u govoru. Amira s vrata maše i sve tri fraze recitira kao malu ceremoniju odlaska za goste na ulici. Ana ceremoniju te večeri ponavlja na svojim vratima za komšiju koji s pijace nosi hljeb kući.",
       "tips": [
-        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
-        "Gloss a new Bosnian word the first time it appears.",
-        "Stop when the system for this chapter is done."
+        "Place with u kući, na mostu, u Sarajevu, and na stolu in spoken lines.",
+        "Talk with o kahvi and o Ani, because about never walks without its lantern.",
+        "Sort Idem kući, Sjedim u kući, and Idem u kuću at the doorway today."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Graduation trays at golden hour",
+      "body": "The dinner tray arrives at last with soup for Ana, tea for Emir, and bread for the whole table together. The waiter announces Dajem Ani kahvu in a ringing voice, because graduation lines deserve an audience in this café. Ana answers with Sviđa mi se ovaj kafić and earns applause from two neighbouring tables in the room. Mrvica accepts a crumb as tuition and returns to sleep on the sunny windowsill beside the flowers.\n\nConversation turns to places as the light turns gold over the rooftops outside the café windows today. Emir says Srećemo se na mostu večeras and Ana repeats it while stacking cups beside the tray. They talk o kahvi, o mostu in practice, and then o planovima for tomorrow walk through the old town. Amira listens from the stove and smiles at the i and u endings trading places like dancers at a wedding.\n\nAna writes the family portrait one last time before closing the notebook for the evening walk home. Kahva, kahvu, kahve, kahvi for places, and Ani for receivers march across the margin in peaceful order. She reads them aloud to Emir at the door while the evening star appears above the minaret roofs. Tomorrow with and calling will complete the map, and this chapter closes with trays delivered and places settled. Ana walks home through streets she can now place, receive, and praise in honest Bosnian endings alone. The bridge meeting waits at seven, and both friends arrive knowing exactly which ending carries the location there. Ana pockets the receipt with kući, u kući, and u kuću written on it for her evening review at home.",
+      "bodyBs": "Večernja tacna konačno stiže s čorbom za Anu, čajem za Emira i hljebom za cijeli sto zajedno u kafiću. Konobar zvonkim glasom najavljuje Dajem Ani kahvu, jer maturantske rečenice u ovom kafiću zaslužuju publiku. Ana odgovara rečenicom Sviđa mi se ovaj kafić i od dva susjedna stola u prostoriji dobija aplauz. Mrvica mrvicu prima kao školarinu i vraća se spavati na sunčani prozor pored cvijeća u kafiću.\n\nRazgovor se okreće mjestima, dok svjetlo izvan prozora kafića postaje zlatno nad krovovima grada danas. Emir kaže Srećemo se na mostu večeras i Ana to ponavlja slažući šolje pored tacne na stolu. Oni govore o kahvi, o mostu u vježbi i zatim o planovima za sutrašnju šetnju starom čaršijom grada. Amira sa šporeta sluša i smiješi se završecima i i u kako u prostoriji mijenjaju mjesta kao plesači na svadbi.\n\nAna porodični portret posljednji put piše prije zatvaranja bilježnice za večernju šetnju kući kroz čaršiju. Kahva, kahvu, kahve, kahvi za mjesta i Ani za primaoce mirnim redom marširaju rubom stranice u bilježnici. Ona ih Emiru na vratima naglas čita, dok se večernja zvijezda pojavljuje iznad munara i krovova grada. Sutra će with i calling kartu dovršiti i ovo poglavlje zatvara se s dostavljenim tacnama i smještenim mjestima. Ana kući hoda ulicama koje sada može smjestiti, primiti i pohvaliti poštenim bosanskim završecima sama.",
+      "tips": [
+        "Announce Dajem Ani kahvu in a ringing voice for the graduation tray moment.",
+        "Answer with Sviđa mi se ovaj kafić and earn the neighbouring tables applause.",
+        "Read kahva, kahvu, kahve, kahvi, and Ani aloud as one family portrait."
       ]
     }
   ],
   "conversation": {
-    "title": "To, at, about at the café",
-    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
-    "imageId": "kuca",
+    "title": "Giving trays and naming places at noon",
+    "setting": "A golden noon inside Amira small café near Sebilj with trays travelling between narrow tables, soup and coffee steaming, and neighbours talking about walks and bridges. Ana receives coffee at the corner table, Emir receives tea by the window, and the waiter announces every receiver aloud. Mrvica sleeps on the windowsill while afternoon light fills the room and cups travel hand to hand.",
     "lines": [
       {
-        "speaker": "Emir",
-        "bosnian": "U Sarajevu smo.",
-        "english": "We are in Sarajevo. Book 1 already used this at form on the city."
+        "speaker": "Amira",
+        "bosnian": "Dobar dan, djeco! Dajem Ani kahvu i Emiru čaj odmah sada.",
+        "english": "Good day, children! I am giving Ana coffee and Emir tea right now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Sviđa mi se ovaj kafić i ova ulica danas.",
+        "english": "Thank you, Amira! I like this café and this street today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Dajem Ani kahvu.",
-        "english": "I give Ana coffee. Ani is to Ana. Kahvu is still the gift in the want-it form."
+        "bosnian": "Hvala, Amira! Čaj stoji na stolu i kahva miriše predivno.",
+        "english": "Thank you, Amira! The tea is on the table and the coffee smells wonderful."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dajem Emiru hljeb, Amira, i hljeb je svjež s pijace danas.",
+        "english": "I am giving Emir bread, Amira, and the bread is fresh from the market today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pričamo o kahvi, Ana, i pričamo o Ani za stolom ovdje.",
+        "english": "We are talking about coffee, Ana, and we are talking about Ana at the table here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sjedim u kafiću kod Sebilja i pijem kahvu polako ujutro.",
+        "english": "I am sitting in the café by Sebilj and drinking coffee slowly this morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Srećemo se na mostu večeras, Ana, oko sedam sati danas.",
+        "english": "We will meet on the bridge tonight, Ana, around seven o'clock today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Dajem Emiru pivo.",
-        "english": "I give Emir beer. Emiru is to Emir on the he pile."
+        "bosnian": "Dajem Amiri? Ne, dajem Ani kahvu i Emiru čaj za sto.",
+        "english": "Am I giving to Amira? No, I am giving Ana coffee and Emir tea for the table."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja sam u kući.",
-        "english": "I am in the house. Kući is the at form, not into."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Idem u kuću.",
-        "english": "I go into the house. Kuću is the Chapter 2 want-it form for motion into."
+        "bosnian": "Idem kući poslije kahve, Amira, i sjedim u kući večeras.",
+        "english": "I am going home after coffee, Amira, and I will sit inside the house tonight."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Stojim na mostu.",
-        "english": "I am standing on the bridge. Mostu is the at form on a he thing."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Pričam o kahvi.",
-        "english": "I am talking about coffee. O takes today’s about form kahvi."
+        "bosnian": "Hodamo u Sarajevu poslije ručka, Ana, i pričamo o mostu.",
+        "english": "We are walking in Sarajevo after lunch, Ana, and talking about the bridge."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Sviđa mi se Sarajevo.",
-        "english": "I like Sarajevo. The liking lands on mi, a to-me scrap, while the city stays name-it."
+        "bosnian": "Sviđa mi se ovaj dan, Emire, i sviđa mi se ova ulica.",
+        "english": "I like this day, Emir, and I like this street very much."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Uživajte u kahvi, djeco, i vratite se večeras u kafić ovdje.",
+        "english": "Enjoy the coffee, children, and come back to the café tonight here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Dajem Ani zadnju šolju kahve prije večernje šetnje mostom.",
+        "english": "I am giving Ana the last cup of coffee before the evening bridge walk."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-waitress-adding-dill-cha-ca-la-vong"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "title": "Match the giving line to its receiver",
+      "prompt": "Match each Bosnian giving phrase to the receiver it names at the café table today.",
       "items": [
         {
-          "left": "she (ona)",
-          "right": "kahvi, kući, Ani"
+          "left": "Dajem Ani kahvu.",
+          "right": "coffee to Ana, she receiver"
         },
         {
-          "left": "he (on)",
-          "right": "mostu, Emiru"
+          "left": "Dajem Emiru čaj.",
+          "right": "tea to Emir, he receiver"
         },
         {
-          "left": "leftover (ono)",
-          "right": "pivu, Sarajevu"
+          "left": "Dajem Amiri hljeb.",
+          "right": "bread to Amira, she receiver"
+        },
+        {
+          "left": "Sviđa mi se ova ulica.",
+          "right": "I like this street, mi receives"
+        },
+        {
+          "left": "Sviđa mi se ovaj kafić.",
+          "right": "I like this café very much"
+        },
+        {
+          "left": "Dajem Ani zadnju šolju.",
+          "right": "last cup to Ana tonight"
+        },
+        {
+          "left": "Kahva je za Anu.",
+          "right": "coffee is for Ana here"
+        },
+        {
+          "left": "Čaj je za Emira.",
+          "right": "tea is for Emir here"
         }
       ]
     },
     {
       "id": "p2",
       "type": "match",
-      "title": "Match the café line",
-      "prompt": "Match the Bosnian line to English.",
+      "title": "Match the place phrase to its meaning",
+      "prompt": "Match each Bosnian place phrase to the plain location job it does in daily speech.",
       "items": [
         {
-          "left": "U Sarajevu smo.",
-          "right": "We are in Sarajevo"
+          "left": "u kući",
+          "right": "inside the house sitting"
         },
         {
-          "left": "Dajem Ani kahvu.",
-          "right": "I give Ana coffee"
+          "left": "na mostu",
+          "right": "on the bridge meeting"
         },
         {
-          "left": "Dajem Emiru pivo.",
-          "right": "I give Emir beer"
+          "left": "u Sarajevu",
+          "right": "in Sarajevo walking"
         },
         {
-          "left": "Ja sam u kući.",
-          "right": "I am in the house"
+          "left": "u kafiću",
+          "right": "in the café sitting"
         },
         {
-          "left": "Idem u kuću.",
-          "right": "I go into the house"
+          "left": "na stolu",
+          "right": "on the table resting"
+        },
+        {
+          "left": "o kahvi",
+          "right": "about coffee talking"
+        },
+        {
+          "left": "o Ani",
+          "right": "about Ana talking"
+        },
+        {
+          "left": "Idem kući",
+          "right": "I am going home"
         }
       ]
     }
   ],
   "practice": [
     {
-      "id": "pr-t1",
-      "prompt": "Emir gives coffee to Ana. Which form of Ana?",
-      "hint": "To Ana needs Ani.",
+      "id": "pr1",
+      "prompt": "Type Ana in its to form. After Dajem.",
+      "hint": "Ends in i",
       "answer": "Ani"
     },
     {
-      "id": "pr-t2",
-      "prompt": "You are in the house. Which form?",
-      "hint": "At and in take kući.",
-      "answer": "kući"
-    },
-    {
-      "id": "pr-t3",
-      "prompt": "You go into the house. Which form?",
-      "hint": "Into takes the want-it form kuću.",
-      "answer": "kuću"
-    },
-    {
-      "id": "pr-t4",
-      "prompt": "We are in Sarajevo. Which form?",
-      "hint": "U Sarajevu. At form on leftover.",
-      "answer": "Sarajevu"
-    },
-    {
-      "id": "pr-t5",
-      "prompt": "Amira gives beer to Emir. Which form of Emir?",
-      "hint": "To Emir is Emiru. Emira was the Chapter 2 people pest for seeing him.",
+      "id": "pr2",
+      "prompt": "Type Emir in its to form. After Dajem.",
+      "hint": "Ends in u",
       "answer": "Emiru"
     },
     {
-      "id": "pr-t6",
-      "prompt": "Talking about coffee. Which form after o?",
-      "hint": "O kahvi. About uses today’s form.",
+      "id": "pr3",
+      "prompt": "Type Amira in its to form. After Dajem.",
+      "hint": "Ends in i",
+      "answer": "Amiri"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type coffee in its about form. After o.",
+      "hint": "Ends in i",
       "answer": "kahvi"
     },
     {
-      "id": "pr-t7",
-      "prompt": "Standing on the bridge. Which form after na?",
-      "hint": "Na mostu. At form on he-pile most.",
+      "id": "pr5",
+      "prompt": "Type house in its inside form. After u.",
+      "hint": "Ends in i",
+      "answer": "kući"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type bridge in its on form. After na.",
+      "hint": "Ends in u",
       "answer": "mostu"
     },
     {
-      "id": "pr-t8",
-      "prompt": "Someone says Dajem Ana kahvu. What went wrong?",
-      "hint": "The gift kahvu is fine. The person needs Ani.",
-      "answer": "Ana needs the to form Ani."
+      "id": "pr7",
+      "prompt": "Type Sarajevo in its in form. After u.",
+      "hint": "Ends in u",
+      "answer": "Sarajevu"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type café in its in form. After u.",
+      "hint": "Ends in u",
+      "answer": "kafiću"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type table in its on form. After na.",
+      "hint": "Ends in u",
+      "answer": "stolu"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I am giving in Bosnian. First verb.",
+      "hint": "Giving verb",
+      "answer": "dajem"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write I am sitting in Bosnian. First verb.",
+      "hint": "Sitting verb",
+      "answer": "sjedim"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say I am going home in Bosnian?",
+      "hint": "Idem plus kući",
+      "answer": "Idem kući"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say I like this street?",
+      "hint": "Sviđa mi se plus street",
+      "answer": "Sviđa mi se ova ulica"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say giving coffee to Ana?",
+      "hint": "Dajem Ani kahvu",
+      "answer": "Dajem Ani kahvu"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say giving tea to Emir?",
+      "hint": "Dajem Emiru čaj",
+      "answer": "Dajem Emiru čaj"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say we meet on the bridge?",
+      "hint": "Srećemo se na mostu",
+      "answer": "Srećemo se na mostu"
+    },
+    {
+      "id": "pr17",
+      "prompt": "How do you say talking about coffee?",
+      "hint": "Pričamo o kahvi",
+      "answer": "Pričamo o kahvi"
+    },
+    {
+      "id": "pr18",
+      "prompt": "How do you say in Sarajevo today?",
+      "hint": "U Sarajevu danas",
+      "answer": "U Sarajevu danas"
     }
   ],
   "funFacts": [
     {
-      "title": "Why it is like this",
-      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester marked to and at on thing-words and on people words. You still own scraps when you say him and them instead of he and they. Coffee and house lost those outfits in later English. You speak the later version.",
-      "imageId": "sarajevo"
+      "title": "Dajem Ani kahvu, a giving ceremony",
+      "body": "Dajem Ani kahvu is a complete little ceremony of giving that Bosnian mouths perform at tables every single day. The giver, the receiver Ani, and the wanted kahvu each wear a different ending inside one honest line. Learners who master that one line can survive most café deliveries without pointing or apologising at all. Amira nephew rings the line like a bell whenever a tray leaves the counter toward a named guest table. Guests turn their heads at Dajem Ani kahvu the way they turn at a wedding toast in a village hall. A learner who borrows that bell line at any counter in Bosnia sounds welcome before ordering anything. Ana practises the ceremony at home with cups and spoons until the tray choreography feels like music. The giving line becomes her favourite sentence in the whole handbook for its warmth and usefulness together.",
+      "bodyBs": "Dajem Ani kahvu mala je potpuna ceremonija davanja koju bosanska usta svaki dan izvode za stolovima u kafićima. Davalac, primalac Ani i željena kahvu svaki u jednoj poštenoj rečenici nose različit završetak u govoru. Učenici koji tu jednu rečenicu svladaju većinu kafićkih dostava mogu preživjeti bez pokazivanja i izvinjenja. Amirin nećak tu rečenicu zvoni kao zvono kad god tacna s šaltera krene prema imenovanom gostu za stolom. Gosti glave okreću na Dajem Ani kahvu onako kako se okreću na zdravicu na svadbi u seoskoj sali. Učenik koji tu liniju zvona posudi na bilo kojem šalteru u Bosni zvuči dobrodošao prije narudžbe. Ana ceremoniju kod kuće vježba sa šoljama i kašikama dok tacnina koreografija ne postane muzika u rukama.",
+      "imageId": "funfact-latin-bridge-in-sarajevo-jpg"
     },
     {
-      "title": "English keeps the word still",
-      "body": "English lies because the lines I give coffee to Ana and I am in the house keep Ana and house still. Little words do the work. Bosnian dresses the person you give to and the place you sit in. Ana becomes Ani, and kuća becomes kući."
+      "title": "Sviđa mi se and the receiving mi",
+      "body": "Sviđa mi se ova ulica carries liking inside the receiver ending mi without any tray or waiter at all. Bosnian speakers use that phrase for streets, songs, weather, and coffee with the same comfortable grammar today. Learners meet mi as the speaker receiving a feeling, which makes dative feel personal rather than merely correct. Ana says Sviđa mi se ovaj kafić at the corner table and means every warm word of the compliment. Shopkeepers, drivers, and grandmothers all use the same mi phrase for things they genuinely enjoy daily. A learner armed with Sviđa mi se can praise a street, a song, and a soup in one breath today. Emir answers Sviđa mi se ovaj dan whenever the sun returns over the rooftops after rain in town. The little receiver mi therefore carries weather, liking, and friendship in a single syllable for speakers.",
+      "bodyBs": "Sviđa mi se ova ulica sviđanje nosi unutar završetka primaoca mi bez ikakve tacne niti konobara uopće. Bosanski govornici tu frazu danas koriste za ulice, pjesme, vrijeme i kahvu istom ugodnom gramatikom. Učenici mi susreću kao govornika koji prima osjećaj, što dativ čini ličnim, a ne samo tačnim u govoru. Ana za ugaonim stolom kaže Sviđa mi se ovaj kafić i svaku toplu riječ pohvale iskreno misli. Prodavači, vozači i bake istu frazu mi koriste za stvari u kojima svakodnevno iskreno uživaju u gradu. Učenik naoružan rečenicom Sviđa mi se ulicu, pjesmu i čorbu može pohvaliti u jednom dahu danas. Emir odgovara Sviđa mi se ovaj dan kad god se sunce poslije kiše vrati nad krovove grada."
     },
     {
-      "title": "Same café words",
-      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+      "title": "Three doorway house phrases",
+      "body": "Idem kući is a fixed homecoming phrase that Bosnian children learn before they understand any tailor rules at all. Sjedim u kući and Idem u kuću stand beside it like two respectful neighbours with clearer jobs at the doorway. One goes homeward, one sits inside, and one enters through the door with the wanted ending on kuću. Learners who keep the three doorway phrases separate never feel lost between home, inside, and into again. Children shout Idem kući at school gates every afternoon before running toward dinners and homework nearby. Guests learn Sjedim u kući for reading evenings and Idem u kuću for stepping through doors in winter. Ana labels the three phrases with tiny house drawings in her margin for the walk home at dusk. The doorway trio becomes a comedy routine whenever friends leave the café together at sunset time.",
+      "bodyBs": "Idem kući stalna je fraza dolaska kući koju bosanska djeca nauče prije nego razumiju ikakva krojačka pravila. Sjedim u kući i Idem u kuću pored nje stoje kao dvije poštovane komšinice s jasnijim poslovima na vratima. Jedna ide kući, jedna sjedi unutra i jedna kroz vrata ulazi sa željenim završetkom na kuću u govoru. Učenici koji tri fraze s vrata drže odvojenima između kući, unutra i u nikada se ne izgube ponovno. Djeca svako poslijepodne na školskim kapijama viču Idem kući prije trka prema večeri i zadaći u blizini. Gosti Sjedim u kući uče za večeri čitanja i Idem u kuću za prolazak kroz vrata zimi kod kuće. Ana tri fraze u rub crta malim kućicama za večernju šetnju kući u sumrak kroz čaršiju grada."
+    },
+    {
+      "title": "Locative lanterns u, na, o",
+      "body": "Locative endings never walk alone in Bosnian, because u, na, and o always travel just before them in speech. U kući, na mostu, u Sarajevu, and o kahvi each keep their little lantern word at the front of the phrase. Beginners who drop the lantern arrive at a bare kući that sounds unfinished to every listening neighbour nearby. Ana keeps her lanterns polished in the margin and lets the endings shine safely behind them together. Teachers point at the little words first whenever a pupil produces a bare place ending at school. That correction sticks because lanterns are visible, cheerful, and easy to picture during evening reviews. Emir hides the u from na mostu as a joke and Ana protests loudly before the bridge appears. The game teaches more than scolding, because laughter welds small words to their endings for life.",
+      "bodyBs": "Završeci lokativa u bosanskom nikada ne hodaju sami, jer u, na i o uvijek putuju neposredno ispred njih u govoru. U kući, na mostu, u Sarajevu i o kahvi svaki svoju malu riječ fenjer drži na početku fraze pred ljudima. Početnici koji fenjer ispuste stižu do golog kući koje zvuči nedovršeno svakom slušajućem komšiji u blizini. Ana svoje fenjere u rubu polira i završecima dopušta da sigurno sjaje iza njih zajedno u rečenicama. Učitelji na male riječi pokazuju prvo kad god učenik u školi izgovori goli završetak mjesta u govoru. To ispravljanje ostaje jer su fenjeri vidljivi, veseli i laki za zamisliti tokom večernjih ponavljanja lekcije. Emir u iz na mostu skriva radi šale i Ana glasno protestuje prije nego se most pojavi pred njima."
     }
-  ]
+  ],
+  "quiz": {
+    "title": "Chapter 4 quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does Ani mean in Dajem Ani kahvu?",
+        "options": [
+          "Ana is giving coffee",
+          "Coffee goes to Ana",
+          "Ana made the coffee",
+          "Ana sits in a house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ani is Ana wearing the to ending when coffee travels toward her. Dajem Ani kahvu means I am giving coffee to Ana.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q2",
+        "question": "What does Emiru mean in Dajem Emiru čaj?",
+        "options": [
+          "Emir is giving tea",
+          "Tea goes to Emir",
+          "Emir cooked the tea",
+          "Emir sits on a bridge"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emiru is Emir wearing the to ending when tea travels toward him. He names add u for the receiver job here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "What is the school name for the to receiver job?",
+        "options": [
+          "Genitive job",
+          "Dative job",
+          "Locative job",
+          "Accusative job"
+        ],
+        "correctIndex": 1,
+        "explanation": "Schools call the to and for receiver job dative in grammar words. Ani and Emiru both wear that uniform.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does kahvu mean beside Ani in Dajem Ani kahvu?",
+        "options": [
+          "Coffee belonging to a cup",
+          "Coffee wanted and given",
+          "Coffee sitting in a house",
+          "Coffee missing from a pot"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahvu is the wanted coffee being given in that line at the table. Ani receives and kahvu is wanted together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "How do she receivers like Ani and Amiri form?",
+        "options": [
+          "Their final a becomes i",
+          "Their final a becomes e",
+          "Their final a becomes u",
+          "They stay exactly unchanged"
+        ],
+        "correctIndex": 0,
+        "explanation": "She receivers trade final a for i, so Ana becomes Ani and Amira becomes Amiri. That i tailor marks the to job.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "How do he receivers like Emiru form?",
+        "options": [
+          "Their ending gains i",
+          "Their ending gains u",
+          "Their ending gains e",
+          "They stay exactly unchanged"
+        ],
+        "correctIndex": 1,
+        "explanation": "He receivers gain u, so Emir becomes Emiru in giving sentences. Most and dan would take the same u tailor.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "What does u kući mean in Sjedim u kući?",
+        "options": [
+          "I want a house",
+          "I am sitting inside a house",
+          "I am going into a house",
+          "I talk about a house"
+        ],
+        "correctIndex": 1,
+        "explanation": "U kući means inside a house where somebody sits calmly there. The little word u travels before the place ending.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "What does na mostu mean at the evening meeting?",
+        "options": [
+          "By the bridge in genitive",
+          "On the bridge in locative",
+          "To the bridge in dative",
+          "For the bridge in accusative"
+        ],
+        "correctIndex": 1,
+        "explanation": "Na mostu means on the bridge where friends meet in the evening. Locative mostu follows na at the front.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does u Sarajevu mean in walking sentences?",
+        "options": [
+          "From Sarajevo in genitive",
+          "In Sarajevo in locative",
+          "To Sarajevo in dative",
+          "About Sarajevo with o"
+        ],
+        "correctIndex": 1,
+        "explanation": "U Sarajevu means in Sarajevo where people walk during the day. Sarajevo takes u for the place job after u.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "What does o kahvi mean in conversation sentences?",
+        "options": [
+          "I want coffee now",
+          "Talk about coffee now",
+          "Coffee belongs to a cup",
+          "Coffee is missing now"
+        ],
+        "correctIndex": 1,
+        "explanation": "O kahvi means about coffee when friends talk at a café table. Kahvi wears i after the little word o here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What does o Ani mean in Emir talk sentences?",
+        "options": [
+          "Giving coffee to Ana",
+          "Talking about Ana",
+          "Ana sitting in a house",
+          "Ana wanting coffee"
+        ],
+        "correctIndex": 1,
+        "explanation": "O Ani means about Ana when Emir talks at the window table. Ani wears i after o for the about job.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What is the school name for in, on, at, about places?",
+        "options": [
+          "Dative job",
+          "Genitive job",
+          "Locative job",
+          "Nominative job"
+        ],
+        "correctIndex": 2,
+        "explanation": "Schools call the in, on, at, and about place job locative in words. Kući here and mostu there both wear it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Which little words travel before locative endings?",
+        "options": [
+          "Only nema and još",
+          "U, na, and o before places",
+          "Tri and četiri counting",
+          "No little words at all"
+        ],
+        "correctIndex": 1,
+        "explanation": "U, na, and o travel before locative endings like lanterns in speech. U kući, na mostu, and o kahvi keep them.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "What does Idem kući mean as a fixed phrase?",
+        "options": [
+          "I sit inside the house",
+          "I am going home now",
+          "I enter the house now",
+          "I talk about houses"
+        ],
+        "correctIndex": 1,
+        "explanation": "Idem kući is the fixed phrase for going home in everyday speech. Children learn it before any tailor rules here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "What does Idem u kuću mean at the doorway?",
+        "options": [
+          "I am sitting inside now",
+          "I am going home now",
+          "I am going into the house",
+          "I am giving a house"
+        ],
+        "correctIndex": 2,
+        "explanation": "Idem u kuću means going into the house through the door today. Kuću wears the wanted ending for into here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What does Sviđa mi se ova ulica mean?",
+        "options": [
+          "I give this street coffee",
+          "I like this street very much",
+          "This street wants coffee",
+          "This street sits in a house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sviđa mi se ova ulica means I like this street with mi receiving. Mi carries the dative feeling for the speaker.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "What does u kafiću mean for sitting friends?",
+        "options": [
+          "In the café sitting together",
+          "To the café giving coffee",
+          "From the café coming out",
+          "About the café talking"
+        ],
+        "correctIndex": 0,
+        "explanation": "U kafiću means in the café where friends sit together drinking. Kafiću wears u after the little word u here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does na stolu mean for a resting cup?",
+        "options": [
+          "In the table sitting",
+          "On the table resting",
+          "To the table travelling",
+          "From the table missing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Na stolu means on the table where a cup rests during lunch. Stolu wears u after na for the place job.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Why must kahvu never be called locative in Chapter 2?",
+        "options": [
+          "Kahvu is accusative wanted job",
+          "Kahvu sits on tables",
+          "Locative needs no little word",
+          "Coffee fears place endings"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kahvu is accusative because somebody wants the coffee in a sentence. Locative waits for place phrases with u and na.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "Which line gives coffee and tea to named guests?",
+        "options": [
+          "Dajem Ani kahvu i Emiru čaj",
+          "Ani dajem kahva i čaj Emiru",
+          "Kahva daje Ani čaj Emiru",
+          "Čaj dajem kahvu Ani Emiru"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dajem Ani kahvu i Emiru čaj gives each guest a receiver ending. Ani takes i and Emiru takes u in one line.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "What does Amiri show in Dajem Amiri hljeb?",
+        "options": [
+          "Amira receiving bread from a giver",
+          "Amira sitting inside a house",
+          "Amira talking about coffee",
+          "Amira wanting bread loudly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amiri shows Amira receiving bread in that giving sentence at the stove. She receivers trade final a for i here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "What will Chapter 5 add after to and at jobs?",
+        "options": [
+          "Alphabet letters only",
+          "With and calling endings",
+          "Past tense verbs only",
+          "Counting numbers only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chapter 5 adds with and calling endings to finish the case map. Dative and locative keep to and at peacefully.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Which ending sits beside Ani for places like kahvi?",
+        "options": [
+          "Kahve for belonging jobs",
+          "Kahvi for place and about jobs",
+          "Kahvu for wanted jobs",
+          "Kahva for naming jobs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahvi sits beside Ani because both take i for place and receiver jobs. Kahvu keeps wanting and kahve keeps belonging apart.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "How does kahva change for locative place jobs?",
+        "options": [
+          "Kahva becomes kahvu",
+          "Kahva becomes kahve",
+          "Kahva becomes kahvi",
+          "Kahva stays kahva"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kahva becomes kahvi in o kahvi and u kahvi place phrases today. She places trade final a for i here.",
+        "skill": "grammar"
+      }
+    ]
+  },
+  "speakTargets": [
+    0,
+    3,
+    6
+  ],
+  "next": {
+    "body": "Chapter 5 finishes the case map with with and calling endings, then hangs every little-word job on one calm chart for review. Bring kahva, kahvu, kahve, kahvi, and Ani with you, because the family portrait is almost complete for the café table.",
+    "chapter": 5
+  },
+  "images": [
+    {
+      "id": "hero-caf",
+      "alt": "This café scene shows the tables where Dajem Ani kahvu delivers coffee to a named receiver at noon.",
+      "localPath": "/images/grammar/ch-04-hero-caf.png",
+      "sourceUrl": "https://live.staticflickr.com/61/194447486_bcd83cb9d2_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/62518311@N00/194447486",
+      "author": "Daquella manera",
+      "license": "CC CC0 1.0",
+      "credit": "Café scene",
+      "grammarCaption": "This café scene shows the tables where Dajem Ani kahvu delivers coffee to a named receiver at noon."
+    },
+    {
+      "id": "detail-houses",
+      "alt": "This old town street with houses shows kući, a house in its locative place form after u for inside and near.",
+      "localPath": "/images/grammar/ch-04-detail-houses.png",
+      "sourceUrl": "https://live.staticflickr.com/7091/7233289336_856253763f_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/68443716@N03/7233289336",
+      "author": "ralky",
+      "license": "CC BY 2.0",
+      "credit": "Old town street houses",
+      "grammarCaption": "This old town street with houses shows kući, a house in its locative place form after u for inside and near."
+    },
+    {
+      "id": "conversation-waitress-adding-dill-cha-ca-la-vong",
+      "alt": "This waitress serving a dish at a table shows giving to a receiver, the dative job in Dajem Ani kahvu.",
+      "localPath": "/images/grammar/ch-04-conversation-waitress-adding-dill-cha-ca-la-vong.png",
+      "sourceUrl": "https://live.staticflickr.com/4149/4837077925_19192b5350_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/10559879@N00/4837077925",
+      "author": "avlxyz",
+      "license": "CC BY-SA 2.0",
+      "credit": "Waitress serving",
+      "grammarCaption": "This waitress serving a dish at a table shows giving to a receiver, the dative job in Dajem Ani kahvu."
+    },
+    {
+      "id": "funfact-latin-bridge-in-sarajevo-jpg",
+      "alt": "The Latin Bridge over the Miljacka in Sarajevo shows the locative pattern na mostu in this chapter.",
+      "localPath": "/images/grammar/ch-04-funfact-latin-bridge-in-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Latin_Bridge_in_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ALatin_Bridge_in_Sarajevo.jpg",
+      "author": "Tumi-1983",
+      "license": "CC0",
+      "credit": "Latin Bridge, Sarajevo",
+      "grammarCaption": "The Latin Bridge over the Miljacka in Sarajevo shows the locative pattern na mostu in this chapter."
+    }
+  ],
+  "imageSlots": {
+    "hero": "hero-caf",
+    "afterPattern": "detail-houses",
+    "afterNerd": "funfact-latin-bridge-in-sarajevo-jpg"
+  },
+  "imagesNeeded": false
 }

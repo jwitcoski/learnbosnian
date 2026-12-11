@@ -101,7 +101,7 @@ export default function SectionQuiz({ chapter, embedded }: Props) {
     const percent = Math.round((correct / questions.length) * 100);
     const passPercent = chapter.sectionQuiz.passPercent ?? 70;
     const passed = percent >= passPercent;
-    saveQuizScore(chapter.day, percent);
+    saveQuizScore(chapter.day, percent, chapter.book || 1);
     setResult({ percent, passed, correctCount: correct, missedSkills });
   };
 
@@ -119,7 +119,10 @@ export default function SectionQuiz({ chapter, embedded }: Props) {
 
   const hrefFor = (hash: string) => {
     if (embedded) return `#${hash}`;
-    return `/learn/lesson/${chapter.day}#${hash}`;
+    const chapterBook = chapter.book || 1;
+    return chapterBook > 1
+      ? `/learn/book/${chapterBook}/lesson/${chapter.day}#${hash}`
+      : `/learn/lesson/${chapter.day}#${hash}`;
   };
 
   return (
@@ -297,7 +300,15 @@ export default function SectionQuiz({ chapter, embedded }: Props) {
           )}
           {result.passed && !embedded && (
             <p>
-              <Link to="/learn/book/1">Back to curriculum</Link>
+              <Link
+                to={
+                  (chapter.book || 1) > 1
+                    ? `/learn/book/${chapter.book}`
+                    : "/learn/book/1"
+                }
+              >
+                Back to curriculum
+              </Link>
             </p>
           )}
         </div>

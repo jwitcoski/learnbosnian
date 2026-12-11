@@ -1,6 +1,6 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
-import { buildDictionary } from "../../data/loadChapters";
+import { buildAllDictionary } from "../../data/loadChapters";
 import type { DictionaryEntry } from "../../types/chapter";
 import { DictRow, LessonPage, SectionDivider } from "../../components/lesson/styles";
 import { useClipAudio } from "../../hooks/useClipAudio";
@@ -16,6 +16,8 @@ const SORTS: { id: SortMode; label: string }[] = [
 
 const BOOKS: { id: number; label: string; ready: boolean }[] = [
   { id: 1, label: "Book 1", ready: true },
+  { id: 2, label: "Book 2", ready: true },
+  { id: 3, label: "Book 3", ready: true },
 ];
 
 function compareBosnian(a: DictionaryEntry, b: DictionaryEntry) {
@@ -51,7 +53,7 @@ const chipStyle = (active: boolean, disabled?: boolean): CSSProperties => ({
 });
 
 const Dictionary = () => {
-  const entries = useMemo(() => buildDictionary(true), []);
+  const entries = useMemo(() => buildAllDictionary(true), []);
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<SortMode>("bosnian");
   const [book, setBook] = useState(1);
@@ -72,8 +74,8 @@ const Dictionary = () => {
     <LessonPage>
       <h1>Dictionary</h1>
       <p>
-        Every word from the Book 1 lessons. Tap a word to hear it. Latin
-        script only.
+        Words from lessons you can open now. Tap a word to hear it. Pick a book
+        to see its list. Latin script only.
       </p>
       <p>
         <Link to={`/learn/book/${book}`}>← Book {book} curriculum</Link>

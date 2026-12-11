@@ -267,7 +267,7 @@ def main() -> int:
     source_path = tmp_dir / f"{args.book}-{prefix}-{image_id}.source"
     download(cand["downloadUrl"], source_path)
     result = subprocess.run(
-        [sys.executable, str(ROOT / "scripts" / "polygonize-photo.py"), str(source_path), str(out_path), "--kilim", "--cols", "170", "--rows", "128"],
+        [sys.executable, str(ROOT / "scripts" / "polygonize-photo.py"), str(source_path), str(out_path), "--kilim"],
         capture_output=True, text=True,
     )
     if result.returncode != 0:
