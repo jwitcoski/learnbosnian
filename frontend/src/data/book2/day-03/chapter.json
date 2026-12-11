@@ -1,0 +1,1081 @@
+{
+  "day": 3,
+  "book": 2,
+  "title": "Kupovina na pijaci",
+  "titleEn": "Shopping at the market",
+  "theme": "What Ana bought and what it cost",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Amira quizzes Ana on the market list she completed alone",
+  "section": 1,
+  "learningGoals": {
+    "vocabulary": [
+      "Name pijaca, povrće, voće, cijena, and prodavač when Ana retells her market morning",
+      "Use lista and kesa to show how a written plan and a heavy bag carry an errand",
+      "Say koliko and maraka amounts when you retell what a finished purchase cost yesterday"
+    ],
+    "grammar": [
+      "Build buying sentences with kupio and kupila that agree with the buyer in the scene",
+      "Add platiti with prodavaču and a maraka amount to close a market exchange in the past",
+      "Retell a stall price with koštao or koštale after asking koliko košta in the moment"
+    ],
+    "culture": [
+      "See Markale market as a morning classroom where prices and produce teach Bosnian speech",
+      "Understand why Amira quizzes Ana at the café after a list finished alone at the stalls",
+      "Hear a heavy kesa become proof that a beginner errand really happened in Sarajevo today"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "pijaca",
+      "english": "market",
+      "pronunciation": "PEE-yah-tsah",
+      "partOfSpeech": "noun",
+      "example": "Ana je kupila povrće na pijaci jučer ujutro sama."
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "pronunciation": "KOO-pee-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir je kupio hljeb za Amiru jučer ujutro u pekari."
+    },
+    {
+      "bosnian": "platiti",
+      "english": "to pay",
+      "pronunciation": "PLAH-tee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je platila prodavaču jučer ujutro na pijaci sama."
+    },
+    {
+      "bosnian": "povrće",
+      "english": "vegetables",
+      "pronunciation": "POH-vr-cheh",
+      "partOfSpeech": "noun",
+      "example": "Ana je kupila svježe povrće na pijaci jučer ujutro."
+    },
+    {
+      "bosnian": "voće",
+      "english": "fruit",
+      "pronunciation": "VO-cheh",
+      "partOfSpeech": "noun",
+      "example": "Amira je kupila zrelo voće na pijaci jučer ujutro."
+    },
+    {
+      "bosnian": "cijena",
+      "english": "price",
+      "pronunciation": "TSEE-yeh-nah",
+      "partOfSpeech": "noun",
+      "example": "Cijena povrća je bila dobra jučer na pijaci ujutro."
+    },
+    {
+      "bosnian": "koštati",
+      "english": "to cost",
+      "pronunciation": "KOSH-tah-tee",
+      "partOfSpeech": "verb",
+      "example": "Jabuke su koštale pet maraka jučer na pijaci ujutro."
+    },
+    {
+      "bosnian": "marka",
+      "english": "convertible mark, KM",
+      "pronunciation": "MAHR-kah",
+      "partOfSpeech": "noun",
+      "example": "Ana je platila deset maraka prodavaču na pijaci jučer."
+    },
+    {
+      "bosnian": "kesa",
+      "english": "bag",
+      "pronunciation": "KEH-sah",
+      "partOfSpeech": "noun",
+      "example": "Ana je nosila tešku kesu povrća kući jučer ujutro."
+    },
+    {
+      "bosnian": "lista",
+      "english": "list",
+      "pronunciation": "LEE-stah",
+      "partOfSpeech": "noun",
+      "example": "Ana je napisala listu za pijacu jučer ujutro kod kuće."
+    },
+    {
+      "bosnian": "prodavač",
+      "english": "seller, salesman",
+      "pronunciation": "pro-DAH-vahch",
+      "partOfSpeech": "noun",
+      "example": "Prodavač je radio na pijaci jučer cijelo jutro sam."
+    },
+    {
+      "bosnian": "kupio",
+      "english": "bought, masculine singular",
+      "pronunciation": "KOO-pee-oh",
+      "partOfSpeech": "participle",
+      "example": "Emir je kupio hljeb i čaj jučer ujutro u gradu."
+    },
+    {
+      "bosnian": "kupila",
+      "english": "bought, feminine singular",
+      "pronunciation": "koo-PEE-lah",
+      "partOfSpeech": "participle",
+      "example": "Ana je kupila povrće i voće jučer ujutro na pijaci."
+    },
+    {
+      "bosnian": "platio",
+      "english": "paid, masculine singular",
+      "pronunciation": "PLAH-tee-oh",
+      "partOfSpeech": "participle",
+      "example": "Emir je platio prodavaču jučer ujutro na pijaci sam."
+    },
+    {
+      "bosnian": "platila",
+      "english": "paid, feminine singular",
+      "pronunciation": "plah-TEE-lah",
+      "partOfSpeech": "participle",
+      "example": "Ana je platila prodavaču jučer ujutro na pijaci sama."
+    },
+    {
+      "bosnian": "koliko",
+      "english": "how much, how many",
+      "pronunciation": "KO-lee-koh",
+      "partOfSpeech": "adverb",
+      "example": "Ana je pitala koliko košta povrće na pijaci jučer."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Kupio and kupila at the market",
+      "explanation": "Kupiti becomes kupio or kupila in the past tense, and the ending follows the buyer in the sentence. Ana is kupila because she is a woman who bought vegetables at the market yesterday morning alone. Emir is kupio because he is a man who bought bread and tea in town yesterday morning. The helper je sits in second place while kupio or kupila carries the finished buying.\n\nBosnian objects after kupiti keep the accusative forms that Ana learned for ordering in Book 1 lessons. Hljeb stays hljeb for bread, povrće stays povrće for vegetables, and voće stays voće for fruit. Jabuke stays jabuke for apples in a plural buying sentence at the market stall. A learner who keeps those object forms steady can retell a whole market list without new machinery.\n\nMi smo kupili fits Ana and Emir together when a mixed group finished buying at the market. One su kupile fits Ana and Amira together when two women finished buying in a clear scene. Picture the buyers before you choose kupili or kupile in any plural market sentence. The stall, the kesa, and the list all stay calm when the buyers stand clearly in your mind.",
+      "explanationBs": "Glagol kupiti postaje kupio ili kupila u prošlom vremenu i završetak prati kupca u rečenici uvijek. Ana je kupila jer je žena koja je kupila povrće na pijaci jučer ujutro sama u gradu. Emir je kupio jer je muškarac koji je kupio hljeb i čaj u gradu jučer ujutro rano. Pomoćni glagol je sjedi na drugom mjestu dok kupio ili kupila nosi završenu kupovinu u rečenici.\n\nObjekti iza glagola kupiti zadržavaju akuzativne oblike koje je Ana naučila za naručivanje u prvoj knjizi. Hljeb ostaje hljeb za hljeb, povrće ostaje povrće za povrće i voće ostaje voće za voće. Jabuke ostaje jabuke za jabuke u rečenici kupovine u množini na štandu pijace ujutro. Učenik koji te oblike objekta drži mirnim može pripovijedati cijelu listu s pijace bez nove mašinerije.\n\nOblik mi smo kupili odgovara Ani i Emiru zajedno kad mješovita grupa završi kupovinu na pijaci. Oblik one su kupile odgovara Ani i Amiri zajedno kad dvije žene završe kupovinu u jasnoj sceni. Zamislite kupce prije nego birate kupili ili kupile u bilo kojoj rečenici množine s pijace. Štand, kesa i lista ostaju mirni kad kupci jasno stoje u vašem umu tokom dana.",
+      "examples": [
+        {
+          "bosnian": "Ana je kupila povrće i voće jučer ujutro na pijaci.",
+          "english": "Ana bought vegetables and fruit yesterday morning at the market."
+        },
+        {
+          "bosnian": "Emir je kupio hljeb i čaj jučer ujutro u gradu.",
+          "english": "Emir bought bread and tea yesterday morning in the town."
+        },
+        {
+          "bosnian": "Amira je kupila zrelo voće za kafić jučer ujutro.",
+          "english": "Amira bought ripe fruit for the café yesterday morning."
+        },
+        {
+          "bosnian": "Mi smo kupili jabuke i hljeb jučer ujutro na pijaci.",
+          "english": "We bought apples and bread yesterday morning at the market."
+        },
+        {
+          "bosnian": "One su kupile povrće za ručak jučer ujutro zajedno.",
+          "english": "They bought vegetables for lunch yesterday morning together."
+        }
+      ]
+    },
+    {
+      "title": "Platio and platila to the seller",
+      "explanation": "Platiti names the finished paying that closes a market exchange between buyer and seller at the stall. Ana says ja sam platila prodavaču because she paid the seller as a woman in the finished scene. Emir says ja sam platio prodavaču because he paid the seller as a man in the finished scene. The person paid takes the dative form prodavaču after platiti in ordinary Bosnian speech.\n\nAmounts follow the paying verb in the same calm order whenever Ana retells her finished market morning. Ana je platila deset maraka prodavaču keeps the amount before the person in a natural spoken order. Jabuke su koštale pet maraka tells the price of apples with maraka after pet in correct form. A listener hears what was bought, what it cost, and who received the money in three short scenes.\n\nMi smo platili fits Ana and Emir together after a shared purchase at a market stall yesterday. One su platile fits Ana and Amira together after their own shared purchase in a women only scene. Keep paid amounts small and concrete while the pattern is new in your mouth today. Ten marks to the seller beats a long vague sentence that nobody at the table can picture clearly.",
+      "explanationBs": "Glagol platiti imenuje završeno plaćanje koje zatvara razmjenu na pijaci između kupca i prodavača na štandu. Ana kaže ja sam platila prodavaču jer je platila prodavaču kao žena u završenoj sceni jučer. Emir kaže ja sam platio prodavaču jer je platio prodavaču kao muškarac u završenoj sceni jučer. Osoba kojoj se plaća uzima dativni oblik prodavaču iza glagola platiti u običnom bosanskom govoru.\n\nIznosi prate glagol plaćanja istim mirnim redom kad Ana pripovijeda svoje završeno jutro na pijaci. Oblik ana je platila deset maraka prodavaču drži iznos prije osobe prirodnim govornim redom. Oblik jabuke su koštale pet maraka govori cijenu jabuka s riječi maraka iza broja pet pravilno. Slušalac čuje šta je kupljeno, koliko je koštalo i ko je primio novac u tri kratke scene.\n\nOblik mi smo platili odgovara Ani i Emiru zajedno poslije zajedničke kupovine na štandu pijace jučer. Oblik one su platile odgovara Ani i Amiri zajedno poslije njihove zajedničke kupovine u sceni samo žena. Držite plaćene iznose malim i konkretnim dok je obrazac nov u vašim ustima danas. Deset maraka prodavaču pobjeđuje dugu nejasnu rečenicu koju niko za stolom ne može jasno zamisliti.",
+      "examples": [
+        {
+          "bosnian": "Ana je platila deset maraka prodavaču na pijaci jučer.",
+          "english": "Ana paid ten marks to the seller at the market yesterday."
+        },
+        {
+          "bosnian": "Emir je platio prodavaču pet maraka na pijaci jučer.",
+          "english": "Emir paid the seller five marks at the market yesterday."
+        },
+        {
+          "bosnian": "Mi smo platili prodavaču za jabuke jučer ujutro zajedno.",
+          "english": "We paid the seller for apples yesterday morning together."
+        },
+        {
+          "bosnian": "One su platile prodavaču za povrće jučer ujutro zajedno.",
+          "english": "They paid the seller for vegetables yesterday morning together."
+        },
+        {
+          "bosnian": "Ja sam platila prodavaču tačno bez dugovanja jučer ujutro.",
+          "english": "I paid the seller exactly without owing anything yesterday morning."
+        }
+      ]
+    },
+    {
+      "title": "Koliko košta retold as yesterday",
+      "explanation": "Koliko košta asks the price in the present moment, and koštao or koštale retells that price yesterday. Hljeb je koštao dvije marke jučer tells a finished bread price with a masculine subject in the sentence. Jabuke su koštale pet maraka jučer tells a finished apple price with a feminine plural subject. The costing verb agrees with the thing priced, and the amount follows it in maraka form.\n\nAna pitala koliko košta povrće keeps the direct question alive inside her retelling of the morning. She heard that question at the stall before she bought anything and before the seller weighed her vegetables. Emir hears the same question in her story and pictures the stall, the kesa, and the lista together. A price retold yesterday still needs a clear subject so listeners know exactly what cost what.\n\nCijena povrća je bila dobra jučer adds a judgement about the finished price without new verb machinery. Ana can therefore say that the price was good, that she paid ten maraka, and that the kesa was heavy. Three small sentences retell a complete market morning better than one long tangled sentence ever could. Amira quizzes Ana on exactly those three points at the café table after the market.",
+      "explanationBs": "Pitanje koliko košta pita cijenu u sadašnjem trenutku, a oblici koštao ili koštale pripovijedaju tu cijenu jučer. Oblik hljeb je koštao dvije marke jučer govori završenu cijenu hljeba s muškim subjektom u rečenici. Oblik jabuke su koštale pet maraka jučer govori završenu cijenu jabuka sa ženskim subjektom množine. Glagol koštanja slaže se s onim što ima cijenu i iznos ga prati u obliku maraka uvijek.\n\nAna je pitala koliko košta povrće drži direktno pitanje živim unutar svog pripovijedanja jutra na pijaci. Ona je to pitanje čula na štandu prije nego je išta kupila i prije nego je prodavač vagao povrće. Emir čuje isto pitanje u njenoj priči i zajedno zamišlja štand, kesu i listu za pijacu. Cijena ispričana jučer ipak treba jasan subjekat da slušaoci tačno znaju šta je koliko koštalo.\n\nOblik cijena povrća je bila dobra jučer dodaje sud o završenoj cijeni bez nove mašinerije glagola. Ana zato može reći da je cijena bila dobra, da je platila deset maraka i da je kesa bila teška. Tri male rečenice pripovijedaju potpuno jutro na pijaci bolje od jedne duge zamršene rečenice ikad. Amira ispituje Anu tačno o te tri tačke za stolom kafića poslije pijace ujutro.",
+      "examples": [
+        {
+          "bosnian": "Hljeb je koštao dvije marke jučer na pijaci ujutro.",
+          "english": "Bread cost two marks yesterday at the market in the morning."
+        },
+        {
+          "bosnian": "Jabuke su koštale pet maraka jučer na pijaci.",
+          "english": "Apples cost five marks yesterday at the market in town."
+        },
+        {
+          "bosnian": "Koliko košta hljeb danas na pijaci u gradu?",
+          "english": "How much does bread cost today at the market in town?"
+        },
+        {
+          "bosnian": "Cijena povrća je bila dobra jučer na pijaci ujutro.",
+          "english": "The price of vegetables was good yesterday at the market."
+        },
+        {
+          "bosnian": "Ana je pitala koliko košta voće na pijaci jučer.",
+          "english": "Ana asked how much fruit costs at the market yesterday."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Markale market in the morning",
+    "body": "Markale is the famous covered market in central Sarajevo, and its morning noise teaches prices faster than any classroom. Farmers and sellers arrive early with crates of vegetables, fruit, cheese, and bread for neighbourhood shoppers. Ana enters that noise with a written lista because she wants to finish the whole market list alone today. Amira trusts her with the errand and then quizzes her gently at the café table afterwards. Sellers call prices across the aisles while shoppers compare crates of greens, peppers, and tomatoes in basketfuls. Ana keeps her lista dry under one arm while she chooses firm tomatoes for lunch inside the café kitchen later.\n\nA market stall rewards a shopper who asks koliko košta before she lifts anything from the wooden crates. Ana asks about povrće, then about voće, and only then does she place her chosen food into the kesa. The prodavač answers with a price in maraka and weighs the purchase on small scales at the stall. Ana pays that amount without owing anything and carries the heavy kesa home before noon. The scales click at each stall and turn Ana spoken questions into weighed vegetables inside the kesa.\n\nPrices in maraka give Ana small concrete numbers to retell when Amira begins her friendly quiz over kahva. She can say what she bought, what it cost, and who received the money in three finished sentences. That tidy retelling proves that she completed the list alone without a dictionary open beside the kesa. Amira smiles because a market morning has become real past tense speech in a Sarajevo café. A finished list retold calmly therefore proves more than a pocketful of coins ever could at the table.",
+    "bodyBs": "Markale je poznata pokrivena pijaca u centru Sarajeva i njena jutarnja buka uči cijene brže od svake učionice. Seljaci i prodavači stižu rano s gajbama povrća, voća, sira i hljeba za komšijske kupce u gradu. Ana ulazi u tu buku s napisanom listom jer danas želi sama završiti cijelu listu s pijace. Amira joj povjerava zadatak i poslije je nježno ispituje za stolom kafića u razgovoru. Prodavači dozivaju cijene preko hodnika dok kupci upoređuju gajbe zelja, paprika i paradajza. Ana svoju listu drži suhom ispod jedne ruke dok bira čvrst paradajz za ručak u kafiću.\n\nŠtand na pijaci nagrađuje kupca koji pita koliko košta prije nego išta podigne s drvenih gajbi na štandu. Ana pita o povrću, zatim o voću i tek tada svoju izabranu hranu stavlja u kesu za kući. Prodavač odgovara cijenom u markama i važe kupovinu na malim vagama na štandu pijace ujutro. Ana plaća taj iznos bez ikakvog dugovanja i prije podne nosi tešku kesu kući sama. Vage klikću na svakom štandu i Anina govorna pitanja pretvaraju u izvagano povrće unutar kese.\n\nCijene u markama daju Ani male konkretne brojeve za pripovijedanje kad Amira počne svoje prijateljsko ispitivanje uz kahvu. Ona može reći šta je kupila, koliko je koštalo i ko je primio novac u tri završene rečenice. To uredno pripovijedanje dokazuje da je listu završila sama bez otvorenog rječnika pored kese kući. Amira se smiješi jer je jutro na pijaci postalo pravi govor u prošlom vremenu u sarajevskom kafiću. Završena lista ispričana mirno zato dokazuje više nego džep pun kovanica ikad mogao za stolom.",
+    "imageId": "hero-markale-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Bought at the market yesterday",
+      "body": "Build the market retelling from bought things first, because a list gives every finished sentence a concrete object. Ana je kupila povrće i voće names a woman buyer with vegetables and fruit after the verb kupila. Emir je kupio hljeb i čaj names a man buyer with bread and tea after the verb kupio. The object words stay in their accusative shapes while the buying verb changes its ending. The kesa fills slowly at the stalls while each finished item leaves the lista behind in order at the stall.\n\nAmira je kupila zrelo voće za kafić shows a café purchase that finished yesterday morning in Sarajevo. The lista in Ana notebook holds povrće, voće, and hljeb in the order she found them at the stalls. She crosses out each item after buying it so the finished list grows shorter during the morning. A written list therefore becomes the skeleton of her past tense retelling at the café table afterwards. A crossed out item therefore proves one finished purchase before the next stall even enters the scene at all today.\n\nMi smo kupili jabuke i hljeb covers Ana and Emir together after their shared morning purchase yesterday. One su kupile povrće covers Ana and Amira together after their shared purchase for lunch yesterday. Picture the buyers at the stall before you choose kupili or kupile in a plural sentence. Concrete buyers plus concrete objects make buy sentences that every listener can picture without effort. Name the vegetables, the fruit, and the bread aloud before you choose any plural ending today in speech.",
+      "bodyBs": "Gradite pripovijedanje s pijace prvo od kupljenih stvari, jer lista svakoj završenoj rečenici daje konkretan objekat. Oblik ana je kupila povrće i voće imenuje ženu kupca s povrćem i voćem iza glagola kupila u rečenici. Oblik emir je kupio hljeb i čaj imenuje muškarca kupca s hljebom i čajem iza glagola kupio. Riječi objekta ostaju u svojim akuzativnim oblicima dok glagol kupovine mijenja svoj završetak uvijek. Kesa se polako puni na štandovima dok svaka završena stavka redom napušta listu u pozadini.\n\nOblik amira je kupila zrelo voće za kafić pokazuje kupovinu za kafić koja je završila jučer ujutro u Sarajevu. Lista u Aninoj bilježnici drži povrće, voće i hljeb redom kojim ih je našla na štandovima pijace. Ona svaku stavku precrtava poslije kupovine da završena lista postaje kraća tokom jutra na pijaci. Pisana lista zato postaje kostur njenog pripovijedanja u prošlom vremenu za stolom kafića poslije. Precrtana stavka zato dokazuje jednu završenu kupovinu prije nego sljedeći štand uđe u scenu.\n\nOblik mi smo kupili jabuke i hljeb pokriva Anu i Emira zajedno poslije njihove zajedničke jutarnje kupovine jučer. Oblik one su kupile povrće pokriva Anu i Amiru zajedno poslije njihove kupovine za ručak jučer ujutro. Zamislite kupce na štandu prije nego birate kupili ili kupile u rečenici množine za pijacu. Konkretni kupci plus konkretni objekti čine rečenice kupovine koje svaki slušalac može zamisliti bez napora. Imenujte povrće, voće i hljeb naglas prije nego danas birate bilo koji završetak množine u govoru.",
+      "tips": [
+        "Say kupila for Ana buying and kupio for Emir buying before you name any market object.",
+        "Keep hljeb, povrće, voće, and jabuke in their accusative forms after the buying verb.",
+        "Cross out each finished item on your lista so the retelling follows a real order."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Amira quizzes the market list",
+      "body": "Amira quizzes Ana like a kind teacher because a finished market list deserves a spoken review over kahva. Šta si kupila danas na pijaci asks a woman buyer what her finished purchases were this morning alone. Koliko si platila prodavaču asks the same woman how much money reached the seller at the stall. The helper si sits behind šta or koliko, and the feminine form kupila or platila follows it. The quiz sounds friendly because Amira already knows the answers hidden inside the heavy kesa today.\n\nAna answers ja sam kupila povrće i voće when Amira asks about the contents of the heavy kesa. She answers ja sam platila deset maraka prodavaču when Amira asks what the finished purchase cost her. Each answer names the buyer, the action, the thing, and the person paid in one complete sentence. Amira nods after every answer because the list, the price, and the seller all stand inside the story. Each short answer earns a nod because the amount and the object both match the finished list exactly.\n\nChange the quiz roles and let Ana ask Emir šta si kupio and koliko si platio in the same café. Emir answers ja sam kupio hljeb i čaj and ja sam platio prodavaču pet maraka in finished sentences. The masculine endings kupio and platio teach Ana ear to hear gender inside every buying verb. A friendly quiz therefore turns one market morning into reusable past tense speech for both learners. Hearing kupio and platio from Emir helps Ana trust the masculine forms in her own ears at the table.",
+      "bodyBs": "Amira ispituje Anu kao ljubazna učiteljica jer završena lista s pijace zaslužuje govornu provjeru uz kahvu za stolom. Pitanje šta si kupila danas na pijaci pita ženu kupca koje su bile njene završene kupovine jutros same. Pitanje koliko si platila prodavaču pita istu ženu koliko je novca stiglo prodavaču na štandu pijace. Pomoćni glagol si sjedi iza riječi šta ili koliko i ženski oblici kupila ili platila ga prate. Ispitivanje zvuči prijateljski jer Amira već zna odgovore skrivene unutar teške kese danas ujutro.\n\nAna odgovara oblikom ja sam kupila povrće i voće kad Amira pita o sadržaju teške kese za kući. Ona odgovara oblikom ja sam platila deset maraka prodavaču kad Amira pita koliko ju je koštala kupovina. Svaki odgovor imenuje kupca, radnju, stvar i osobu kojoj je plaćeno u jednoj potpunoj rečenici. Amira klima poslije svakog odgovora jer lista, cijena i prodavač stoje unutar priče za stolom. Svaki kratki odgovor zaslužuje kimanje jer iznos i objekat tačno odgovaraju završenoj listi za sto.\n\nPromijenite uloge ispitivanja i pustite Anu da pita Emira šta si kupio i koliko si platio u istom kafiću. Emir odgovora ja sam kupio hljeb i čaj i ja sam platio prodavaču pet maraka u završenim rečenicama. Muški završeci kupio i platio uče Anino uho da čuje rod unutar svakog glagola kupovine. Prijateljsko ispitivanje zato jedno jutro na pijaci pretvara u govor u prošlom vremenu za oba učenika. Čuti kupio i platio od Emira pomaže Ani da vjeruje muškim oblicima svojim ušima za stolom.",
+      "tips": [
+        "Ask Šta si kupila and Koliko si platila when you quiz a woman about her market morning.",
+        "Answer with the buyer, the thing bought, the amount paid, and prodavaču in complete sentences.",
+        "Swap quiz roles with a partner so kupio and platio also become familiar in your ears."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana finished the list alone",
+      "body": "Ana leaves the café early with a written lista and returns before noon carrying a heavy kesa of food. Amira stays behind the counter while her friend crosses the market alone for the first time in Sarajevo. Ana asks koliko košta at every stall and buys povrće, voće, jabuke, and hljeb in list order. The prodavač weighs each purchase and receives deset maraka from her hand at the last stall. The morning air smells of wet stone, fresh vegetables, and warm bread along the market aisles today in Sarajevo.\n\nShe carries the kesa home before Amira opens the café for the first afternoon customers of the day. Mrvica watches the bag from the doorstep and studies the apples with complete professional interest in lunch. Ana puts the vegetables away, writes the prices beside each finished item, and closes her notebook with pride. A market list completed alone becomes a small proof that Bosnian can carry a real errand. Mrvica approved the apples from the doorstep before Ana even lifted the first vegetable from the kesa at home today.\n\nAmira quizzes her over kahva and Ana retells the whole morning in three calm finished scenes. She says šta je kupila, koliko je platila prodavaču, and how heavy the kesa felt coming home. Emir listens beside the window and hears a beginner sound finished rather than merely brave. Ana smiles because the market that frightened her yesterday now lives inside her own Bosnian sentences. Tomorrow a new lista will test the same bought and paid sentences at a different stall in town today.",
+      "bodyBs": "Ana rano izlazi iz kafića s napisanom listom i prije podne se vraća noseći tešku kesu hrane kući. Amira ostaje iza šaltera dok njena prijateljica prvi put sama prelazi pijacu u Sarajevu ujutro. Ana na svakom štandu pita koliko košta i redom liste kupuje povrće, voće, jabuke i hljeb. Prodavač važe svaku kupovinu i na posljednjem štandu iz njene ruke prima deset maraka ujutro. Jutarnji zrak miriše na mokri kamen, svježe povrće i topli hljeb duž hodnika pijace danas.\n\nOna kesu nosi kući prije nego Amira otvori kafić za prve poslijepodnevne goste toga dana. Mrvica iz praga gleda kesu i jabuke proučava s potpunim profesionalnim zanimanjem za ručak u kući. Ana povrće sprema, pored svake završene stavke piše cijene i s ponosom zatvara svoju bilježnicu. Lista s pijace završena sama postaje mali dokaz da bosanski može nositi stvarnu obavezu u gradu. Mrvica je s praga odobrila jabuke prije nego je Ana iz kese izvadila prvo povrće za ručak kod kuće.\n\nAmira je ispituje uz kahvu i Ana cijelo jutro pripovijeda u tri mirne završene scene za sto. Ona kaže šta je kupila, koliko je platila prodavaču i kako je teška kesa bila na povratku kući. Emir sluša pored prozora i čuje početnicu koja zvuči završeno, a ne samo hrabro u govoru. Ana se smiješi jer pijaca koja ju je jučer plašila sada živi unutar njenih bosanskih rečenica. Sutra će nova lista istim rečenicama o kupovini i plaćanju testirati Anu na drugom štandu u gradu.",
+      "tips": [
+        "Write the lista before the market so your finished sentences follow a real buying order.",
+        "Ask koliko košta at the stall, then retell the price with koštala or koštale afterwards.",
+        "Finish at the café table by naming what you bought, what you paid, and who received it."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Kupovina na pijaci",
+    "setting": "Amira café late in the morning after Ana market errand alone in central Sarajevo. Ana arrives carrying a heavy kesa of vegetables and fruit, writes the prices from memory, and sits beside Emir near the window. Amira quizzes her over kahva about the lista she completed, the amounts she paid, and the seller who weighed every purchase at the stall.",
+    "imageId": "conversation-sarajevo-markt01-jpg",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Ana, šta si ti kupila danas na pijaci rano ujutro sama?",
+        "english": "Ana, what did you buy today at the market early in the morning alone?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam kupila povrće i voće na pijaci danas ujutro sama.",
+        "english": "I bought vegetables and fruit at the market this morning alone."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Koliko si ti platila prodavaču danas ujutro na pijaci tamo?",
+        "english": "How much did you pay the seller today this morning at the market there?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam platila deset maraka prodavaču danas ujutro na pijaci.",
+        "english": "I paid ten marks to the seller today this morning at the market."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Šta si ti napisala na svojoj listi za pijacu danas?",
+        "english": "What did you write on your list for the market today yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam napisala povrće, voće i hljeb danas na listi.",
+        "english": "I wrote vegetables, fruit, and bread today on my list here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Jesi li kupila jabuke za kuhinju u kafiću danas ujutro?",
+        "english": "Did you buy apples for the kitchen in the café today this morning?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam kupila jabuke i donijela kesu povrća kući sama.",
+        "english": "I bought apples and brought a bag of vegetables home alone myself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ti si platila prodavaču tačno bez dugovanja danas ujutro.",
+        "english": "You paid the seller exactly without owing anything today this morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Prodavač je radio na pijaci cijelo jutro danas sam tamo.",
+        "english": "The seller worked at the market all morning today alone there himself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ti si pazila na cijenu jabuka na pijaci danas ujutro.",
+        "english": "You watched the price of apples at the market today this morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam nosila tešku kesu povrća kući danas prije podne.",
+        "english": "I carried a heavy bag of vegetables home today before noon myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Bravo, Ana! Ti si završila kupovinu sama danas ujutro.",
+        "english": "Bravo, Ana! You finished the shopping alone today this morning here."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the buyer to the verb form",
+      "prompt": "Match each finished buying or paying form to the person it describes.",
+      "items": [
+        {
+          "left": "kupio",
+          "right": "he bought, masculine singular"
+        },
+        {
+          "left": "kupila",
+          "right": "she bought, feminine singular"
+        },
+        {
+          "left": "platio",
+          "right": "he paid, masculine singular"
+        },
+        {
+          "left": "platila",
+          "right": "she paid, feminine singular"
+        },
+        {
+          "left": "kupili",
+          "right": "we bought, mixed group"
+        },
+        {
+          "left": "kupile",
+          "right": "they bought, women only"
+        },
+        {
+          "left": "platili",
+          "right": "we paid, mixed group"
+        },
+        {
+          "left": "platile",
+          "right": "they paid, women only"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the market word",
+      "prompt": "Match each market word to the thing it names at the stall.",
+      "items": [
+        {
+          "left": "pijaca",
+          "right": "the market place itself"
+        },
+        {
+          "left": "povrće",
+          "right": "vegetables from the stall"
+        },
+        {
+          "left": "voće",
+          "right": "fruit from the stall"
+        },
+        {
+          "left": "cijena",
+          "right": "the price of a thing"
+        },
+        {
+          "left": "marka",
+          "right": "one convertible mark unit"
+        },
+        {
+          "left": "kesa",
+          "right": "the bag for carrying food"
+        },
+        {
+          "left": "lista",
+          "right": "the written shopping list"
+        },
+        {
+          "left": "prodavač",
+          "right": "the seller at the stall"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write market in Bosnian for the place Ana bought vegetables.",
+      "hint": "Na pijaci in a sentence",
+      "answer": "pijaca"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write to buy in Bosnian as the verb before past forms.",
+      "hint": "Infinitive kupiti for buying",
+      "answer": "kupiti"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write to pay in Bosnian as the verb before past forms.",
+      "hint": "Infinitive platiti for paying",
+      "answer": "platiti"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write vegetables in Bosnian after kupila in a sentence.",
+      "hint": "Povrće stays unchanged here",
+      "answer": "povrće"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write fruit in Bosnian after kupila in a sentence.",
+      "hint": "Voće stays unchanged here",
+      "answer": "voće"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write price in Bosnian for cijena povrća in a sentence.",
+      "hint": "Made dobra jučer at the market",
+      "answer": "cijena"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write seller in Bosnian for paying prodavaču at the stall.",
+      "hint": "Dative form in a sentence",
+      "answer": "prodavač"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write bought for a woman in Ana je ___ povrće jučer.",
+      "hint": "Feminine form kupila",
+      "answer": "kupila"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write bought for a man in Emir je ___ hljeb jučer.",
+      "hint": "Masculine form kupio",
+      "answer": "kupio"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write paid for a woman in Ana je ___ prodavaču jučer.",
+      "hint": "Feminine form platila",
+      "answer": "platila"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write paid for a man in Emir je ___ prodavaču jučer.",
+      "hint": "Masculine form platio",
+      "answer": "platio"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write bag in Bosnian for tešku kesu in a sentence.",
+      "hint": "Heavy bag of vegetables",
+      "answer": "kesa"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write list in Bosnian for listu za pijacu in a sentence.",
+      "hint": "Written before leaving home",
+      "answer": "lista"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write how much in Bosnian for koliko košta at the stall.",
+      "hint": "Question word koliko",
+      "answer": "koliko"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write she bought vegetables yesterday in Bosnian.",
+      "hint": "Ana je kupila plus povrće",
+      "answer": "Ana je kupila povrće jučer."
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write he paid ten marks to the seller in Bosnian.",
+      "hint": "Emir je platio plus deset maraka",
+      "answer": "Emir je platio deset maraka prodavaču."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write apples cost five marks yesterday in Bosnian.",
+      "hint": "Jabuke su koštale plus pet maraka",
+      "answer": "Jabuke su koštale pet maraka jučer."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write what did you buy today at the market to a woman.",
+      "hint": "Šta si kupila plus danas na pijaci",
+      "answer": "Šta si kupila danas na pijaci?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Markale feeds the neighbourhood every morning",
+      "body": "Markale market in central Sarajevo has fed neighbourhood shoppers with fresh food since the nineteenth century. Sellers bring vegetables, fruit, cheese, honey, and bread from villages and farms around the city each morning. Ana walks those aisles with a lista and learns market Bosnian from real questions at real stalls beside her. A covered market therefore becomes a classroom where every sentence carries food home afterwards.\n\nThe market also teaches learners the social shape of a good question between strangers in the morning. Ana asks koliko košta politely, listens to the cijena in maraka, and only then buys her chosen vegetables. Shoppers who ask first and buy second earn patience from sellers even when their Bosnian still sounds new. Amira sends Ana there alone because a finished errand teaches faster than a repeated classroom dialogue.",
+      "bodyBs": "Pijaca Markale u centru Sarajeva vijekovima hrani komšijske kupce svježom hranom od devetnaestog stoljeća. Prodavači svako jutro dovode povrće, voće, sir, med i hljeb iz sela i farmi oko grada Sarajeva. Ana tim hodnicima hoda s listom i od stvarnih pitanja na stvarnim štandovima uči pijacni bosanski. Pokrivena pijaca zato postaje učionica u kojoj svaka rečenica poslije nosi hranu kući u kesi.\n\nPijaca također uči učenike društvenom obliku dobrog pitanja među nepoznatim ljudima ujutro na pijaci. Ana pristojno pita koliko košta, sluša cijenu u markama i tek tada kupuje izabrano povrće za kući. Kupci koji prvo pitaju i tek tada kupuju zaslužuju strpljenje prodavača čak i kad bosanski još zvuči nov. Amira je tamo šalje samu jer završen zadatak uči brže od ponovljenog dijaloga u učionici.",
+      "imageId": "funfact-gradskatrnicamarkalesarajevo-2-jpg"
+    },
+    {
+      "title": "Maraka prices stay small and concrete",
+      "body": "A price in maraka gives a beginner a small number to hold while the past tense pattern is still new. Ana can remember deset maraka after buying vegetables because the notes left her hand at the stall. Emir can remember pet maraka after buying bread because that smaller amount belonged to his own finished errand. Concrete amounts therefore anchor kupio and kupila sentences in real morning actions at the market.\n\nNumbers above four take the maraka form in prices such as pet maraka and deset maraka at the stall. Ana hears that same form from the prodavač before she hears her own name in the retelling afterwards. A learner who repeats the amount exactly as heard will sound calm at the café table during the quiz. Small exact numbers beat impressive vague sentences when Amira asks how much the market morning cost.",
+      "bodyBs": "Cijena u markama daje početniku mali broj za držanje dok obrazac prošlog vremena još bude nov u ustima. Ana može zapamtiti deset maraka poslije kupovine povrća jer su novčanice iz njene ruke otišle na štandu. Emir može zapamtiti pet maraka poslije kupovine hljeba jer je taj manji iznos pripadao njegovom zadatku. Konkretni iznosi zato sidre rečenice s glagolima kupio i kupila u stvarnim jutarnjim radnjama na pijaci.\n\nBrojevi iznad četiri uzimaju oblik maraka u cijenama kao pet maraka i deset maraka na štandu pijace. Ana taj isti oblik čuje od prodavača prije nego u pripovijedanju poslije čuje svoje ime za sto. Učenik koji iznos ponavlja tačno kako ga je čuo zvučat će mirno za stolom kafića tokom ispitivanja. Mali tačni brojevi pobjeđuju impresivne nejasne rečenice kad Amira pita koliko je jutro na pijaci koštalo."
+    },
+    {
+      "title": "A lista turns errands into stories",
+      "body": "A written lista turns a confusing market into a short story with a beginning, a middle, and an ending. Ana writes povrće, voće, and hljeb before she leaves home and crosses out each item at its stall. The finished list then tells Amira exactly which scenes her retelling should visit in order at the table. Learners who write lists therefore borrow organisation from paper before their spoken Bosnian can supply it.\n\nThe same lista also protects a beginner from buying the same vegetables twice at two separate stalls. Ana checks the lista before she pays so she buys each vegetable only once at the stall. She pays the seller, lifts the kesa, and walks home knowing that nothing on the list remains unfinished. Amira reads that confidence in Ana finished sentences long before she counts the remaining maraka in her purse.",
+      "bodyBs": "Pisana lista pretvara zbunjujuću pijacu u kratku priču s početkom, sredinom i završetkom za stolom kafića. Ana povrće, voće i hljeb piše prije polaska od kuće i svaku stavku precrtava na njenom štandu pijace. Završena lista zatim Amiri tačno kaže koje scene njeno pripovijedanje treba posjetiti redom za stolom. Učenici koji pišu liste zato posuđuju organizaciju od papira prije nego je njihov govorni bosanski može dati.\n\nIsta lista također štiti početnicu od kupovine istog povrća dvaput na dva odvojena štanda pijace ujutro. Ana plaća prodavaču, podiže kesu i kući hoda znajući da ništa s liste ne ostaje nedovršeno danas. Amira to samopouzdanje čita u Aninim završenim rečenicama davno prije nego broji preostale marke u njenoj torbici."
+    },
+    {
+      "title": "The heavy kesa is proof of errands",
+      "body": "A heavy kesa of vegetables is the finest proof that a market errand really happened that morning. Ana brings that bag into the café while Amira is still finishing the first kahva behind the counter. Mrvica studies the apples through the open bag with the serious attention of a professional lunch inspector. The bag makes Ana retelling concrete because every bought thing can be lifted out at the table afterwards.\n\nEmir therefore asks about each object in the kesa and hears kupila before he sees the vegetables themselves. Ana answers with jabuke, povrće, and hljeb until the bag stands empty beside her notebook on the table. A learner can trust that visible proof while her spoken past tense is still finding its balance. Sarajevo markets reward shoppers who carry their finished sentences home in a bag like Ana does today.",
+      "bodyBs": "Teška kesa povrća je najbolji dokaz da se zadatak na pijaci stvarno dogodio toga jutra u gradu. Ana tu kesu unosi u kafić dok Amira iza šaltera još završava prvu kahvu toga jutra. Mrvica jabuke kroz otvorenu kesu proučava sa ozbiljnom pažnjom profesionalnog inspektora ručka kući. Kesa čini Anino pripovijedanje konkretnim jer se svaka kupljena stvar poslije može izvaditi za stolom.\n\nEmir zato pita o svakom predmetu u kesi i čuje kupila prije nego vidi samo povrće za sto. Ana odgovara s jabuke, povrće i hljeb dok kesa ne ostane prazna pored njene bilježnice na stolu. Učenik može vjerovati tom vidljivom dokazu dok njeno govorno prošlo vrijeme još traži ravnotežu. Sarajevske pijace nagrađuju kupce koji svoje završene rečenice nose kući u kesi kao Ana danas."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 3"
+    },
+    {
+      "label": "Next. Lesson 4. Mrvica je pobjegla",
+      "url": "/learn",
+      "note": "Mrvica escaped comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 3 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does pijaca mean in the Bosnian market lesson vocabulary?",
+        "options": [
+          "A station building",
+          "A market place",
+          "A café table",
+          "A bus ticket"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pijaca means a market place and Ana buys vegetables and fruit there yesterday morning. Amira sends her to that market alone with a written lista for the day.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which sentence correctly says that Ana bought vegetables at the market yesterday?",
+        "options": [
+          "Ana je kupio povrće na pijaci jučer",
+          "Ana je kupila povrće na pijaci jučer",
+          "Ana sam kupila povrće na pijaci jučer",
+          "Ana si kupila povrće na pijaci jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je kupila povrće na pijaci jučer matches a feminine buyer with je and kupila in the sentence. A listener pictures Ana alone at the stall with her lista and kesa.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Which sentence correctly says that Emir bought bread yesterday morning?",
+        "options": [
+          "Emir je kupila hljeb jučer ujutro",
+          "Emir je kupio hljeb jučer ujutro",
+          "Emir sam kupio hljeb jučer ujutro",
+          "Emir si kupio hljeb jučer ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je kupio hljeb jučer ujutro matches a masculine buyer with je and kupio in the sentence. Hljeb stays hljeb after the buying verb in that finished morning scene.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "What does platiti mean when Ana finishes buying at the stall?",
+        "options": [
+          "To carry the kesa",
+          "To pay the seller",
+          "To write the lista",
+          "To ask the cijena"
+        ],
+        "correctIndex": 1,
+        "explanation": "Platiti means to pay and ana je platila prodavaču closes the exchange at the stall. The seller receives the amount and Ana receives the vegetables for home.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly says that Ana paid the seller ten marks yesterday?",
+        "options": [
+          "Ana je platila deset maraka prodavaču jučer",
+          "Ana je platio deset maraka prodavaču jučer",
+          "Ana sam platila deset maraka prodavaču jučer",
+          "Ana je platili deset maraka prodavaču jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana je platila deset maraka prodavaču jučer keeps the amount before prodavaču in natural order. The feminine form platila matches Ana as the woman buyer in the scene.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "How do you ask a woman how much she paid the seller this morning?",
+        "options": [
+          "Koliko si ti platio prodavaču",
+          "Koliko si ti platila prodavaču",
+          "Koliko sam ti platila prodavaču",
+          "Koliko je ti platila prodavaču"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko si ti platila prodavaču asks a woman buyer with si behind koliko and platila after it. Amira uses that question when she quizzes Ana over kahva afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q7",
+        "question": "What did Ana buy at the market in the dialogue with Amira?",
+        "options": [
+          "Vegetables and fruit alone",
+          "A bus ticket home",
+          "Coffee for the café",
+          "A notebook from Emir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja sam kupila povrće i voće na pijaci danas ujutro sama tells what Ana bought in the dialogue. Amira then asks what that finished purchase cost the buyer.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q8",
+        "question": "Which object stays unchanged after kupila in Ana market sentence?",
+        "options": [
+          "Kupila hljeb for bread",
+          "Kupila kahvu here",
+          "Kupila prodavaču here",
+          "Kupila stanicu here"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hljeb stays hljeb after kupila because bread is a masculine inanimate object in that sentence. Povrće and voće likewise stay in their accusative neuter forms after kupila.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does cijena mean when Ana judges the vegetable price yesterday?",
+        "options": [
+          "A written lista",
+          "A price of a thing",
+          "A heavy kesa",
+          "A market seller"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cijena povrća je bila dobra jučer na pijaci ujutro names the price Ana judged about vegetables. Povrća stands in the genitive after cijena in that finished price sentence.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly retells that apples cost five marks yesterday?",
+        "options": [
+          "Jabuke su koštale pet maraka jučer",
+          "Jabuke je koštao pet maraka jučer",
+          "Jabuke su koštao pet maraka jučer",
+          "Jabuke su koštali pet maraka jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jabuke su koštale pet maraka jučer matches a feminine plural subject with su and koštale. The costing verb agrees with jabuke and maraka follows pet in correct form.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which sentence correctly retells that bread cost two marks yesterday?",
+        "options": [
+          "Hljeb je koštala dvije marke jučer",
+          "Hljeb je koštao dvije marke jučer",
+          "Hljeb su koštale dvije marke jučer",
+          "Hljeb je koštali dvije marke jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hljeb je koštao dvije marke jučer matches a masculine subject with je and koštao in the sentence. A listener hears exactly what cost exactly two marks yesterday at the market.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What does lista mean in Ana preparation for the market alone?",
+        "options": [
+          "A price in maraka",
+          "A written shopping list",
+          "A heavy bag",
+          "A seller at a stall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lista means a written list and ana je napisala listu za pijacu before leaving home alone. She crosses out povrće, voće, and hljeb as each finished purchase happens.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Which sentence correctly says that Ana and Emir bought apples together yesterday?",
+        "options": [
+          "Mi smo kupili jabuke jučer ujutro zajedno",
+          "Mi smo kupila jabuke jučer ujutro zajedno",
+          "Mi je kupili jabuke jučer ujutro zajedno",
+          "Mi sam kupili jabuke jučer ujutro zajedno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi smo kupili jabuke jučer ujutro zajedno fits a mixed group with smo and kupili after it. Ana and Emir together take kupili because a man stands inside the group.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which form fits Ana and Amira buying vegetables together for lunch?",
+        "options": [
+          "One su kupili povrće jučer zajedno",
+          "One su kupile povrće jučer zajedno",
+          "One su kupio povrće jučer zajedno",
+          "One su kupila povrće jučer zajedno"
+        ],
+        "correctIndex": 1,
+        "explanation": "One su kupile povrće jučer zajedno fits two women with su and the feminine plural kupile. The lesson keeps plural buying inside named groups so the ending stays safe.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Who receives the money when Ana says platila prodavaču at the market?",
+        "options": [
+          "The bus driver receives it",
+          "The seller receives the money",
+          "Mrvica receives the apples",
+          "Emir receives the kesa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prodavaču is the dative person who receives the money after platila in the market sentence. Ana je platila deset maraka prodavaču jučer closes the stall exchange completely.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What did Amira ask Ana first in the café quiz in this lesson?",
+        "options": [
+          "What she wrote on the lista",
+          "What she bought at the market",
+          "How much she paid exactly",
+          "Whether she carried the kesa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Šta si ti kupila danas na pijaci rano ujutro sama opens the café quiz in the dialogue. Ana answers with povrće i voće before Amira asks about the price paid.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q17",
+        "question": "Which sentence shows Ana bringing apples and a bag of vegetables home?",
+        "options": [
+          "Ja sam kupila jabuke i donijela kesu povrća",
+          "Ja sam kupio jabuke i donijela kesu povrća",
+          "Ja sam kupila jabuke i donio kesu povrća",
+          "Ja sam kupila jabuke i donijele kesu povrća"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ja sam kupila jabuke i donijela kesu povrća kući sama shows Ana buying and bringing in one sentence. Both long verbs kupila and donijela carry the feminine ending for Ana.",
+        "skill": "listening"
+      },
+      {
+        "id": "q18",
+        "question": "What does koliko košta mean when Ana asks at the market stall?",
+        "options": [
+          "What did you buy yesterday",
+          "How much does it cost now",
+          "Who paid the seller today",
+          "Where is the station here"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko košta asks how much a thing costs in the present moment at the stall itself. Ana asks that before buying and retells the finished price afterwards at the café.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Why does Ana write a lista before she walks to the market alone?",
+        "options": [
+          "To forget the prices",
+          "To order the purchases",
+          "To close the notebook",
+          "To feed Mrvica lunch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana writes the lista before walking to the market so her purchases follow a clear order alone. She crosses out povrće, voće, and hljeb as the finished buying happens at each stall.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "What does kesa mean in Ana return home from the market?",
+        "options": [
+          "A written list",
+          "A bag for carrying",
+          "A price in maraka",
+          "A seller stall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tešku kesu povrća is the bag Ana carried home before noon with her finished purchases inside. The heavy kesa proves the errand when Amira quizzes her over kahva at the café.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q21",
+        "question": "Which sentence correctly says that Emir paid the seller five marks yesterday?",
+        "options": [
+          "Emir je platila prodavaču pet maraka jučer",
+          "Emir je platio prodavaču pet maraka jučer",
+          "Emir sam platio prodavaču pet maraka jučer",
+          "Emir je platili prodavaču pet maraka jučer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je platio prodavaču pet maraka jučer matches a masculine payer with je and platio. Prodavaču stays in the dative after platio in ordinary Bosnian speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "What did Ana do with the prices after she carried the kesa home?",
+        "options": [
+          "She wrote them beside each item",
+          "She forgot them at the stall",
+          "She gave them to Mrvica",
+          "She paid them again today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana writes the prices beside each finished item after putting the vegetables away at home. That notebook habit helps her answer Amira quiz with exact amounts in maraka afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Which word joins cijena to say the price of vegetables in Bosnian?",
+        "options": [
+          "Povrća in genitive form",
+          "Povrće in accusative form",
+          "Povrćem in instrumental form",
+          "Povrću in dative form"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cijena povrća je bila dobra jučer uses povrća because cijena takes the genitive of the thing priced. A learner hears that genitive whenever a price belongs to a named food.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What proves Ana finished the market list alone in the story scene?",
+        "options": [
+          "A present tense sentence",
+          "Three finished retellings",
+          "A silent notebook page",
+          "A closed café door"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana proves the finished list by retelling what she bought, what she paid, and how the kesa felt. Amira hears three complete past scenes and knows the morning errand truly happened alone.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "pijaca",
+      "english": "market",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "kupiti",
+      "english": "to buy",
+      "partOfSpeech": "verb",
+      "day": 3
+    },
+    {
+      "bosnian": "platiti",
+      "english": "to pay",
+      "partOfSpeech": "verb",
+      "day": 3
+    },
+    {
+      "bosnian": "povrće",
+      "english": "vegetables",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "voće",
+      "english": "fruit",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "cijena",
+      "english": "price",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "koštati",
+      "english": "to cost",
+      "partOfSpeech": "verb",
+      "day": 3
+    },
+    {
+      "bosnian": "marka",
+      "english": "convertible mark, KM",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "kesa",
+      "english": "bag",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "lista",
+      "english": "list",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "prodavač",
+      "english": "seller, salesman",
+      "partOfSpeech": "noun",
+      "day": 3
+    },
+    {
+      "bosnian": "kupio",
+      "english": "bought, masculine singular",
+      "partOfSpeech": "participle",
+      "day": 3
+    },
+    {
+      "bosnian": "kupila",
+      "english": "bought, feminine singular",
+      "partOfSpeech": "participle",
+      "day": 3
+    },
+    {
+      "bosnian": "platio",
+      "english": "paid, masculine singular",
+      "partOfSpeech": "participle",
+      "day": 3
+    },
+    {
+      "bosnian": "platila",
+      "english": "paid, feminine singular",
+      "partOfSpeech": "participle",
+      "day": 3
+    },
+    {
+      "bosnian": "koliko",
+      "english": "how much, how many",
+      "partOfSpeech": "adverb",
+      "day": 3
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-markale-jpg",
+      "alt": "Kilim palette polygon painting of the Markale covered market hall in central Sarajevo.",
+      "localPath": "/images/book2/day-03-hero-markale-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Markale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMarkale.jpg",
+      "author": "Jennifer Boyer from Fredrick, Maryland, USA",
+      "license": "CC BY 2.0",
+      "credit": "Markale market, Sarajevo"
+    },
+    {
+      "id": "conversation-sarajevo-markt01-jpg",
+      "alt": "Kilim palette polygon painting of market stalls with umbrellas at the entrance to the Markale market in Sarajevo.",
+      "localPath": "/images/book2/day-03-conversation-sarajevo-markt01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sarajevo_Markt01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Markt01.jpg",
+      "author": "Christian Bickel",
+      "license": "CC BY-SA 2.0 de",
+      "credit": "Markale market stalls"
+    },
+    {
+      "id": "detail-sarajevo-markale-2011-10-15-jpg",
+      "alt": "Kilim palette polygon painting of the long side wall and arches of the Markale covered market building in Sarajevo.",
+      "localPath": "/images/book2/day-03-detail-sarajevo-markale-2011-10-15-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sarajevo_Markale_2011-10-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Markale_2011-10-15.jpg",
+      "author": "Milan Suvajac",
+      "license": "CC BY-SA 4.0",
+      "credit": "Markale market side wall"
+    },
+    {
+      "id": "funfact-gradskatrnicamarkalesarajevo-2-jpg",
+      "alt": "Kilim palette polygon painting of the Markale covered market building in central Sarajevo.",
+      "localPath": "/images/book2/day-03-funfact-gradskatrnicamarkalesarajevo-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/GradskaTr%C5%BEnicaMarkaleSarajevo_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGradskaTr%C5%BEnicaMarkaleSarajevo_%282%29.JPG",
+      "author": "CeeGee",
+      "license": "CC BY-SA 4.0",
+      "credit": "Markale market building"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Dobar dan! Ja sam Ana i učim bosanski.",
+        "english": "Good day! I am Ana and I am learning Bosnian."
+      },
+      {
+        "bosnian": "Zdravo, Emire! Drago mi je da smo se upoznali.",
+        "english": "Hello, Emir! I am glad that we have met."
+      },
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Bosanski jezik.",
+        "english": "Bosnian language."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Tell a partner what you bought and paid yesterday with kupila or kupio and platila or platio.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write kupio, kupila, platio, and platila beside Emir and Ana with correct market objects after each.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite cijelu listu s pijace partneru i promijenite kupca u svakoj novoj završenoj rečenici naglas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every kupila and platila without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

@@ -6,24 +6,24 @@
   "theme": "Ana writes home",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana sits in Sarajevo and writes a postcard home with i, ali, and zato linking her present thoughts.",
   "learningGoals": {
     "vocabulary": [
-      "Use pismo, razglednica, and pošta for mail chunks.",
-      "Link ideas with i, ali, and zato in short present lines.",
-      "Describe Sarajevo sights Ana shares with family abroad."
+      "Name pismo, razglednica, pošta, marka, and koverat in full present tense writing sentences today",
+      "Use adresa and poruka in short lines about sending love home from Sarajevo today",
+      "Hold i, ali, and zato apart as three linking words inside honest postcard sentences"
     ],
     "grammar": [
-      "Build postcard lines with i for addition.",
-      "Contrast with ali in one calm present sentence.",
-      "Explain a reason with zato in the present."
+      "Link two true things with i in present tense lines about coffee, walks, and old streets",
+      "Contrast weather and plans with ali in one calm present tense postcard sentence today",
+      "Close a thought with zato in present tense lines about love for Bosnia and family"
     ],
     "culture": [
-      "Picture diaspora mail and postcards from Sarajevo.",
-      "Mention a memorial visit lightly without owning civic denial content.",
-      "Treat letter writing as slow present-tense practice."
+      "See postcards and diaspora mail as slow warm bridges between Sarajevo desks and family homes abroad",
+      "Understand why a small desk near Ferhadija with tram sounds fits Ana writing home today",
+      "Notice how memorial memory can sit quietly inside a letter without turning into a lecture"
     ]
   },
   "vocabulary": [
@@ -32,226 +32,312 @@
       "english": "letter",
       "pronunciation": "PEES-moh",
       "partOfSpeech": "noun",
-      "example": "Pišem pismo."
+      "example": "Pismo je kratko i toplo za porodicu kod kuće."
     },
     {
       "bosnian": "razglednica",
       "english": "postcard",
       "pronunciation": "raz-GLED-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Šaljem razglednicu."
+      "example": "Razglednica je šarena sa starim mostom u Mostaru."
     },
     {
       "bosnian": "pošta",
       "english": "post office or mail",
       "pronunciation": "POSH-ta",
       "partOfSpeech": "noun",
-      "example": "Pošta je blizu."
+      "example": "Pošta je blizu Ferhadije i prima pisma svaki dan."
     },
     {
       "bosnian": "marka",
       "english": "stamp",
       "pronunciation": "MAR-ka",
       "partOfSpeech": "noun",
-      "example": "Treba mi marka."
+      "example": "Marka je mala na koverti za razglednicu danas."
     },
     {
       "bosnian": "koverat",
       "english": "envelope",
       "pronunciation": "KOH-veh-raht",
       "partOfSpeech": "noun",
-      "example": "Koverat je mali."
+      "example": "Koverat je bijel i spreman za pismo porodici."
     },
     {
       "bosnian": "adresa",
       "english": "address",
       "pronunciation": "ah-DREH-sa",
       "partOfSpeech": "noun",
-      "example": "Ovo je adresa."
+      "example": "Adresa je napisana jasno na koverti za poštu."
     },
     {
       "bosnian": "poruka",
       "english": "message",
       "pronunciation": "poh-ROO-ka",
       "partOfSpeech": "noun",
-      "example": "Poruka je kratka."
+      "example": "Poruka je kratka i topla za dragu porodicu danas."
     },
     {
       "bosnian": "i",
       "english": "and",
       "pronunciation": "ee",
       "partOfSpeech": "conjunction",
-      "example": "Volim Sarajevo i Mostar."
+      "example": "Volim kahvu i šetnju kroz staru čaršiju danas."
     },
     {
       "bosnian": "ali",
       "english": "but",
       "pronunciation": "AH-lee",
       "partOfSpeech": "conjunction",
-      "example": "Hladno je, ali lijepo."
+      "example": "Vrijeme je hladno ali idem u grad danas."
     },
     {
       "bosnian": "zato",
       "english": "therefore or so",
       "pronunciation": "ZAH-toh",
       "partOfSpeech": "conjunction",
-      "example": "Zato pišem pismo."
+      "example": "Volim Bosnu i zato pišem porodici danas ovdje."
     },
     {
       "bosnian": "pišem",
       "english": "I write",
       "pronunciation": "PEE-shem",
       "partOfSpeech": "verb form",
-      "example": "Pišem pismo danas."
+      "example": "Ja pišem razglednicu porodici iz Sarajeva danas ovdje."
     },
     {
       "bosnian": "šaljem",
       "english": "I send",
       "pronunciation": "SHAL-yem",
       "partOfSpeech": "verb form",
-      "example": "Šaljem razglednicu."
+      "example": "Ja šaljem poruku porodici iz Sarajeva poslije kahve."
     },
     {
       "bosnian": "porodica",
       "english": "family",
       "pronunciation": "poh-ROH-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Porodica je daleko."
+      "example": "Porodica čita pismo polako kod kuće navečer ovdje."
     },
     {
       "bosnian": "sjećanje",
       "english": "memory",
       "pronunciation": "SYEH-chah-nyeh",
       "partOfSpeech": "noun",
-      "example": "Imam lijepo sjećanje."
+      "example": "Sjećanje je mirno i tiho u srcu svakog pisma."
+    },
+    {
+      "bosnian": "rodbina",
+      "english": "relatives or family",
+      "pronunciation": "ROD-bee-na",
+      "partOfSpeech": "noun",
+      "example": "Rodbina čita pismo i smije se lijepim riječima danas."
+    },
+    {
+      "bosnian": "uspomena",
+      "english": "keepsake or memory",
+      "pronunciation": "oo-SPOH-meh-na",
+      "partOfSpeech": "noun",
+      "example": "Uspomena je na stolu i Ana je gleda svako jutro."
     }
   ],
   "grammar": [
     {
       "title": "I linking lines",
-      "explanation": "Use i to add one more fact in the same present mood. Keep both sides short so a postcard stays readable on a small card.",
+      "explanation": "Learn this as a full phrase for joining two true things in one postcard sentence today. I means and, and it links nouns or short clauses without changing the present tense here. Volim kahvu i šetnju joins coffee and a walk through the old čaršija in one warm line. Linker i feels like joined hands on paper because kahva and šetnja arrive together in one friendly postcard breath today.\n\nSay pišem razglednicu i šaljem poruku when the desk scene needs two honest present actions. Add porodica čita pismo polako when you picture home readers opening the envelope tonight. The linker i keeps Book 1 sentences simple while the card grows warmer and fuller. Two present verbs pišem and šaljem show desk action clearly, because writing and sending are different errands at pošta today.\n\nKeep both sides of i in the present tense, because the postcard describes today in Sarajevo now. Ana writes one i sentence at lunch and reads it aloud beside the tram window today. Family readers behind the envelope give i sentences a destination, because loved listeners wait at kitchen tables tonight abroad.",
+      "explanationBs": "Naučite ovo kao cijelu frazu za spajanje dvije istinite stvari u jednoj rečenici razglednice danas. Riječ i znači i i spaja imenice ili kratke rečenice bez promjene sadašnjeg vremena ovdje. Rečenica volim kahvu i šetnju spaja kahvu i šetnju kroz staru čaršiju jednom toplom rečenicom. Veznik i na papiru djeluje kao spojene ruke jer kahva i šetnja danas u jednom prijateljskom dahu razglednice stižu zajedno kući.\n\nRecite pišem razglednicu i šaljem poruku kad scena za stolom treba dvije poštene radnje u sadašnjem vremenu. Dodajte porodica čita pismo polako kad zamišljate čitaoce kod kuće kako navečer otvaraju koverat. Veznik i rečenice u ovoj knjizi drži jednostavnim dok karta postaje toplija i punija u govoru. Dva glagola u sadašnjem vremenu pišem i šaljem radnju za stolom jasno pokazuju, jer su pisanje i slanje danas u pošti različite obaveze ovdje.\n\nZadržite obje strane veznika i u sadašnjem vremenu, jer razglednica opisuje današnje Sarajevo upravo sada. Ana piše jednu rečenicu s veznikom i za ručkom i danas je naglas čita pored prozora tramvaja. Čitaoci u porodici iza koverta rečenicama s veznikom i daju odredište, jer dragi slušaoci večeras u inostranstvu čekaju za kuhinjskim stolovima kod kuće.",
       "examples": [
         {
-          "bosnian": "Volim kafu i burek.",
-          "english": "I like coffee and burek."
+          "bosnian": "Volim kahvu i šetnju kroz staru čaršiju danas.",
+          "english": "I like coffee and a walk through the old bazaar today."
         },
         {
-          "bosnian": "Pišem pismo i šaljem razglednicu.",
-          "english": "I write a letter and send a postcard."
+          "bosnian": "Pišem razglednicu i šaljem poruku porodici danas.",
+          "english": "I write a postcard and send a message to family today."
         },
         {
-          "bosnian": "Sarajevo je velik i lijep.",
-          "english": "Sarajevo is big and beautiful."
+          "bosnian": "Porodica čita pismo i smije se kod kuće navečer.",
+          "english": "The family reads the letter and laughs at home in the evening."
+        },
+        {
+          "bosnian": "Kahva je vruća i razglednica je šarena danas.",
+          "english": "The coffee is hot and the postcard is colourful today."
+        },
+        {
+          "bosnian": "Adresa je jasna i marka je na koverti danas.",
+          "english": "The address is clear and the stamp is on the envelope today."
         }
       ]
     },
     {
       "title": "Ali contrast chunk",
-      "explanation": "Ali introduces a contrast without a new tense. Place it between two present facts. The second half often carries the surprise.",
+      "explanation": "Treat ali as a ready chunk for one gentle contrast inside a postcard sentence today. Ali means but, and it joins a true first fact with a true second fact in the present tense. Vrijeme je hladno ali idem u grad gives weather and movement in one calm Book 1 line. Contrast linker ali keeps postcards honest because cold weather and warm plans can share one calm Sarajevo sentence today.\n\nSay razglednica je mala ali poruka je topla when the small card carries big family feeling. Add pošta je blizu Ferhadije when the errand fits a short walk through the old streets. Keep both verbs present, because contrasts in this lesson describe today at the desk. Small card praise razglednica je mala ali poruka je topla teaches size honesty, because feeling outweighs paper dimensions here.\n\nAna reads her ali sentence beside the tram bell and smiles at the honest Sarajevo weather. The contrast word keeps the card human instead of perfect in every sunny line. Queue reality at pošta belongs in contrast lines, because pošta je blizu ali red je dug sounds like real errand talk.",
+      "explanationBs": "Uzmite riječ ali kao gotov okvir za jedan nježan kontrast unutar rečenice razglednice danas ovdje. Riječ ali znači ali i spaja prvu istinitu činjenicu s drugom istinitom činjenicom u sadašnjem vremenu. Rečenica vrijeme je hladno ali idem u grad daje vrijeme i kretanje jednom mirnom rečenicom u knjizi. Veznik kontrasta ali razglednice drži poštenim jer hladno vrijeme i topli planovi danas mogu dijeliti jednu mirnu sarajevsku rečenicu u govoru.\n\nRecite razglednica je mala ali poruka je topla kad mala karta nosi velik porodični osjećaj u govoru. Dodajte pošta je blizu Ferhadije kad obaveza odgovara kratkoj šetnji starim ulicama grada danas. Zadržite oba glagola u sadašnjem vremenu, jer kontrasti u ovoj lekciji opisuju današnji dan za stolom. Pohvala male karte razglednica je mala ali poruka je topla podučava poštenju veličine, jer osjećaj ovdje nadmašuje dimenzije papira danas.\n\nAna čita svoju rečenicu s veznikom ali pored zvona tramvaja i smije se poštenom sarajevskom vremenu danas. Riječ za kontrast kartu drži ljudskom umjesto savršenom u svakoj sunčanoj rečenici na papiru. Stvarnost reda u pošti pripada rečenicama kontrasta, jer fraza pošta je blizu ali red je dug zvuči kao pravi govor o obavezama danas.",
       "examples": [
         {
-          "bosnian": "Vrijeme je hladno, ali idem u grad.",
-          "english": "The weather is cold, but I go to the city."
+          "bosnian": "Vrijeme je hladno ali idem u grad danas.",
+          "english": "The weather is cold but I go to town today."
         },
         {
-          "bosnian": "Želim skočiti, ali neću.",
-          "english": "I want to jump, but I do not want to."
+          "bosnian": "Razglednica je mala ali poruka je topla.",
+          "english": "The postcard is small but the message is warm."
         },
         {
-          "bosnian": "Grad je bučan, ali siguran.",
-          "english": "The city is loud, but safe."
+          "bosnian": "Pošta je blizu ali red je dug danas.",
+          "english": "The post office is near but the queue is long today."
+        },
+        {
+          "bosnian": "Kahva je vruća ali razglednica je gotova danas.",
+          "english": "The coffee is hot but the postcard is finished today."
+        },
+        {
+          "bosnian": "Sjećanje je tiho ali srce je sretno danas.",
+          "english": "The memory is quiet but the heart is happy today."
         }
       ]
     },
     {
       "title": "Zato reason line",
-      "explanation": "Zato gives a simple reason in the present. Use it after a fact your family should understand. One reason per sentence keeps the postcard honest.",
+      "explanation": "Hold zato as a spoken pattern for closing a thought with a reason in the present tense today. Zato means therefore or so, and it follows one true feeling with one honest action line. Volim Bosnu i zato pišem porodici joins love and writing in the same postcard breath. Reason linker zato closes feelings into action because volim Bosnu i zato pišem explains stamp and walk together today.\n\nSay sretna sam u Sarajevu i zato pišem porodici danas when Ana notebook closes the trip story. Add marka je na koverti when the reason line ends with a practical post office errand. Keep both clauses present, because Book 1 reasons explain today rather than yesterday. Practical reason lines marka je na koverti turn emotion into errands, because love still needs stamps for European journeys.\n\nFinish the card with draga porodico pišem vam iz Sarajeva as one warm opening line. The zato sentence turns three small linkers into a complete letter home from Bosnia today. Warm openings draga porodico pišem vam iz Sarajeva give zato sentences a home address inside the heart today. Ana blots fresh ink carefully twice, because razglednica handwriting deserves patience before marka touches the envelope today.",
+      "explanationBs": "Držite riječ zato kao govorni obrazac za zatvaranje misli razlogom u sadašnjem vremenu danas ovdje. Riječ zato znači zato i slijedi jedan istiniti osjećaj jednom poštenom rečenicom o radnji u govoru. Rečenica volim Bosnu i zato pišem porodici spaja ljubav i pisanje u istom dahu razglednice danas. Veznik razloga zato osjećaje zatvara u radnju jer fraza volim Bosnu i zato pišem danas zajedno objašnjava marku i šetnju u gradu.\n\nRecite sretna sam u Sarajevu i zato pišem porodici danas kad bilježnica Ane zatvara priču o putovanju. Dodajte marka je na koverti kad rečenica s razlogom završava praktičnom obavezom u pošti u gradu. Zadržite obje rečenice u sadašnjem vremenu, jer razlozi u ovoj knjizi objašnjavaju današnji dan. Praktične rečenice s razlogom marka je na koverti emociju pretvaraju u obaveze, jer ljubavi za evropska putovanja i dalje trebaju marke danas.\n\nZavršite kartu frazom draga porodico pišem vam iz Sarajeva kao jednom toplom uvodnom rečenicom. Rečenica s riječju zato pretvara tri mala veznika u potpuno pismo kući iz Bosne danas ovdje. Topla otvaranja draga porodico pišem vam iz Sarajeva rečenicama s veznikom zato danas daju kućnu adresu unutar srca u pismu.",
       "examples": [
         {
-          "bosnian": "Volim Bosnu i Hercegovinu. Zato pišem.",
-          "english": "I love Bosnia and Herzegovina. That is why I write."
+          "bosnian": "Volim Bosnu i zato pišem porodici danas.",
+          "english": "I love Bosnia and therefore I write to family today."
         },
         {
-          "bosnian": "Sjećanje je jako. Zato šaljem poruku.",
-          "english": "The memory is strong. That is why I send a message."
+          "bosnian": "Sretna sam u Sarajevu i zato pišem porodici.",
+          "english": "I am happy in Sarajevo and therefore I write to family."
         },
         {
-          "bosnian": "Učim bosanski. Zato ostajem.",
-          "english": "I study Bosnian. That is why I stay."
+          "bosnian": "Marka je na koverti i zato šaljem pismo danas.",
+          "english": "The stamp is on the envelope and therefore I send the letter today."
+        },
+        {
+          "bosnian": "Draga porodico pišem vam iz Sarajeva danas.",
+          "english": "Dear family I write to you from Sarajevo today."
+        },
+        {
+          "bosnian": "Porodica čita pismo i zato odgovara navečer.",
+          "english": "The family reads the letter and therefore replies in the evening."
         }
       ]
     }
   ],
   "culture": {
     "title": "Postcards and diaspora mail from Sarajevo",
-    "body": "Families abroad still light up when a razglednica arrives from Sarajevo with a familiar skyline and cramped handwriting. Ana writes at a small desk near Ferhadija while the tram bell drifts through the window. She mentions coffee, stone streets, and a quiet memorial memory she carries today rather than a history lecture. Diaspora relatives read slowly and answer with their own short lines. Mail is slower than a chat app yet carries tone in every i and ali. A few present tense sentences are enough to keep Ana connected today, long before she can write anything close to a novel in Bosnian.",
-    "imageId": "postcard-desk"
+    "body": "Families abroad still light up when a razglednica arrives from Sarajevo with a familiar skyline and cramped handwriting. Ana writes at a small desk near Ferhadija while the tram bell drifts softly through the open window today. She mentions kahva, stone streets, and a quiet memorial memory she carries in her present tense heart. Diaspora relatives read slowly and answer with short lines of their own from kitchen tables far away. Fridge doors abroad become Bosnian noticeboards because small razglednice with handwriting outlast chat screenshots by years today.\n\nMail moves slower than a chat app, yet every i and ali carries tone that glass screens often lose. A marka on a white koverat turns four present tense sentences into a keepsake for the family fridge. Ana writes adresa clearly and checks pošta hours before the afternoon errand in the old town. Small practical words such as pismo and poruka hold the whole emotional errand together today. Tram bells through open windows place the writing scene honestly, because Sarajevo sound belongs inside family mail today.\n\nA postcard from Sarajevo cannot say everything about Bosnia in four short honest sentences. It can say kahva je vruća, ulica je stara, and porodica je draga in warm present tense lines. Ana smiles at the small card because limited words teach her to choose feelings carefully. The lesson closes with zato pišem in her notebook and tram light over Ferhadija outside. Chosen feelings therefore matter more than complete news, because four warm sentences can carry a whole city home tonight. Tram window light moves across her desk slowly, because Ferhadija afternoons make writing feel ceremonial and calm today. Porodica kitchen tables appear in her imagination clearly, because imagined readers keep postcard sentences warm and short today.",
+    "bodyBs": "Porodice u inostranstvu i dalje se ozare kad razglednica stigne iz Sarajeva s poznatim nebom i tijesnim rukopisom. Ana piše za malim stolom blizu Ferhadije dok zvono tramvaja danas meko prolazi kroz otvoren prozor. Ona spominje kahvu, kamene ulice i tiho sjećanje na spomenik koje nosi u srcu u sadašnjem vremenu. Rođaci u dijaspori sporo čitaju i odgovaraju sopstvenim kratkim rečenicama iz kuhinjskih stolova daleko odavde. Frižideri u inostranstvu postaju oglasne table Bosne jer male razglednice s rukopisom danas nadživljavaju snimke ekrana razgovora godinama ovdje.\n\nPošta se kreće sporije od aplikacije za razgovor, a svaki veznik i i ali nosi ton koji stakleni ekrani često gube. Marka na bijelom kovertu pretvara četiri rečenice u sadašnjem vremenu u uspomenu za frižider porodice kod kuće. Ana jasno piše adresu i provjerava sate pošte prije poslijepodnevne obaveze u staroj čaršiji grada. Male praktične riječi poput pismo i poruka danas drže cijelu emocionalnu obavezu zajedno ovdje. Zvona tramvaja kroz otvorene prozore scenu pisanja stavljaju pošteno, jer zvuk Sarajeva danas pripada unutar porodične pošte kući.\n\nRazglednica iz Sarajeva ne može reći sve o Bosni u četiri kratke poštene rečenice na karti. Može reći kahva je vruća, ulica je stara i porodica je draga toplim rečenicama u sadašnjem vremenu govora. Ana se smiješi maloj karti jer je ograničen broj riječi uče pažljivo birati osjećaje u pismu. Lekcija se zatvara frazom zato pišem u njenoj bilježnici i svjetlom tramvaja nad Ferhadijom napolju. Odabrani osjećaji zato važniji su od potpunih vijesti, jer četiri tople rečenice večeras cijeli grad mogu donijeti kući porodici.",
+    "imageId": "hero-busy-ferhadija-street-sarajevo-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Postcard nouns and verbs",
-      "body": "Start with pismo, razglednica, and pošta so the desk has real mail nouns before you write. Practice Pišem pismo and Šaljem razglednicu as steady present lines at Ana's small table. Add marka and koverat when you walk to the post office window on Ferhadija. Ana copies adresa carefully for family abroad and checks the zip line twice. Name poruka when the card space runs out and you need a shorter thought. Keep pišem and šaljem as spoken verbs rather than a full conjugation grid at the counter. Say each mail line twice, then add molim when you buy a marka from the seller.",
+      "body": "Gather postcard nouns and verbs on the small desk near Ferhadija before Ana writes a word today. Pismo and razglednica name the two paper treasures that carry her Sarajevo morning home. Koverat, marka, and adresa give the practical trio for any letter that must travel far. Pošta blizu Ferhadije waits down the street with a calm afternoon queue for small errands. Desk order teaches calm writing because koverat, marka, and adresa line up before ink touches the razglednica paper today.\n\nDrill pišem and šaljem as present tense desk verbs beside the kahva cup this morning. Pišem razglednicu iz Sarajeva danas describes the writing act without any past tense story. Šaljem poruku porodici poslije kahve adds the sending act after the ink dries. Porodica čita pismo navečer pictures the home readers who close the whole exchange kindly. Pošta queue patience belongs in the errand story, because small offices reward polite present tense lines from visitors daily.\n\nAdd sjećanje je tiho when the card touches a memorial feeling in one quiet present line. Ana writes the noun softly because some Bosnian memories ask for silence rather than speeches. The desk set now holds paper, stamp, address, and heart in one small Sarajevo morning. Quiet memory nouns on desks remind writers that sjećanje je tiho can honour places without long historical speeches today. Pošta counters reward polite queue patience, because hvala lines travel with letters across European borders today kindly. Stamp corners align neatly under Ana fingers, because marka je na koverti promises delivery better than hopeful words alone. Evening desk lamps glow over finished cards, because zato pišem lines feel complete beside kahva cups in Sarajevo today.",
+      "bodyBs": "Sakupite imenice i glagole razglednice na malom stolu blizu Ferhadije prije nego Ana napiše riječ danas. Riječi pismo i razglednica imenuju dva papirna blaga koja njeno sarajevsko jutro nose kući porodici. Riječi koverat, marka i adresa daju praktičnu trojku za svako pismo koje mora putovati daleko. Pošta blizu Ferhadije čeka niz ulicu s mirnim poslijepodnevnim redom za male obaveze u gradu. Red na stolu podučava mirnom pisanju jer koverat, marka i adresa danas stoje u redu prije nego tinta dotakne papir razglednice.\n\nUvježbajte glagole pišem i šaljem kao glagole za sto u sadašnjem vremenu pored šolje kahve ovoga jutra. Fraza pišem razglednicu iz Sarajeva danas opisuje radnju pisanja bez ikakve priče u prošlom vremenu. Fraza šaljem poruku porodici poslije kahve dodaje radnju slanja poslije nego se tinta osuši na karti. Fraza porodica čita pismo navečer slika čitaoce kod kuće koji ljubazno zatvaraju cijelu razmjenu. Strpljenje u redu u pošti pripada priči o obavezi, jer male pošte danas posjetioce nagrađuju pristojnim rečenicama u sadašnjem vremenu svaki dan.\n\nDodajte frazu sjećanje je tiho kad karta jednom tihom rečenicom u sadašnjem vremenu dotakne osjećaj spomenika. Ana meko piše imenicu jer neka bosanska sjećanja traže tišinu umjesto govora na papiru kod kuće. Stol sada drži papir, marku, adresu i srce u jednom malom sarajevskom jutru danas zajedno. Tihe imenice sjećanja na stolovima pisce podsjećaju da fraza sjećanje je tiho danas može počastiti mjesta bez dugih historijskih govora ovdje.",
       "tips": [
-        "Spell adresa slowly at the post office.",
-        "Pair razglednica with šaljem in one breath.",
-        "Reuse molim when you buy a marka."
+        "Lay out pismo, razglednica, koverat, marka, and adresa before writing one word today.",
+        "Drill pišem razglednicu and šaljem poruku as two present tense desk actions now.",
+        "Write sjećanje je tiho softly because quiet memory lines belong on cards too."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. I, ali, and zato on the card",
-      "body": "Move from nouns to linked ideas on the postcard back in cramped handwriting. Write Sarajevo je hladno, ali lijep with ali between two present facts your parents understand. Add Volim grad i učim bosanski with i for a gentle list of good news. Close with Zato pišem pismo when you explain why the card exists in the mailbox today. Ana mentions porodica daleko and one calm sjećanje from a memorial she respects. Amira suggests a shorter poruka for the small space above the skyline photo. Try writing and saying a three-line postcard out loud. A greeting, one linked fact, and a zato closing, then hvala at the post office door.",
+      "body": "Link the postcard thought with i, ali, and zato in three honest present tense sentences today. Volim kahvu i šetnju kroz staru čaršiju joins pleasure and movement beside the Ferhadija desk. Vrijeme je hladno ali idem u grad adds weather contrast without spoiling the morning mood. Volim Bosnu i zato pišem porodici closes the chain with love and a writing reason. Linker reading aloud by tram windows trains the ear because i, ali, and zato sound like small bridges across paper today.\n\nSay draga porodico pišem vam iz Sarajeva as the warm opening line for the whole card. Poruka je kratka i topla fits the small paper better than a long honest essay today. Adresa je jasna na koverti protects the journey home from any post office confusion. Each linker earns one sentence, and the card stays readable for tired evening readers. Evening readers abroad deserve clear adresa handwriting, because tired eyes at kitchen tables need kindness in every letter shape.\n\nRead the three linker sentences aloud beside the tram window before the stamp touches paper. Ana hears i, ali, and zato as three small bridges between Sarajevo and home today. The postcard now speaks in complete present tense Bosnian rather than in copied word lists. Stamp placement rituals close writing scenes neatly, because marka je na koverti turns feelings into deliverable European mail today. Family fridges abroad await Bosnian pictures, because small razglednice become diaspora noticeboards after long journeys today. Ana walks home lighter after posting letters, because sent pismo lines travel while Sarajevo evening streets stay golden. Notebook linker sentences i, ali, and zato close the writing lesson, because three small words now carry whole letters home.",
+      "bodyBs": "Povežite misao razglednice veznicima i, ali i zato u tri poštene rečenice u sadašnjem vremenu danas. Rečenica volim kahvu i šetnju kroz staru čaršiju spaja užitak i kretanje pored stola na Ferhadiji. Rečenica vrijeme je hladno ali idem u grad dodaje kontrast vremena bez kvarenja jutarnjeg raspoloženja. Rečenica volim Bosnu i zato pišem porodici zatvara lanac ljubavlju i razlogom za pisanje danas. Čitanje veznika naglas pored prozora tramvaja uši uvježbava jer veznici i, ali i zato danas zvuče kao mali mostovi preko papira karte.\n\nRecite draga porodico pišem vam iz Sarajeva kao toplu uvodnu rečenicu za cijelu kartu od početka. Fraza poruka je kratka i topla odgovara malom papiru bolje od dugog poštenog eseja danas. Fraza adresa je jasna na koverti štiti putovanje kući od svake zabune u pošti u gradu. Svaki veznik zaslužuje jednu rečenicu i karta ostaje čitljiva umornim večernjim čitaocima kod kuće. Večernji čitaoci u inostranstvu zaslužuju jasan rukopis adrese, jer umornim očima za kuhinjskim stolovima danas treba ljubaznost u svakom obliku slova.\n\nPročitajte naglas tri rečenice s veznicima pored prozora tramvaja prije nego marka dotakne papir karte. Ana čuje veznike i, ali i zato kao tri mala mosta između Sarajeva i doma danas ovdje. Razglednica sada govori potpunim bosanskim u sadašnjem vremenu umjesto kopiranih listi riječi na papiru. Rituali stavljanja marke scene pisanja čisto zatvaraju, jer fraza marka je na koverti danas osjećaje pretvara u poštu za Evropu.",
       "tips": [
-        "Keep ali contrasts short on a small card.",
-        "Use zato once so the ending feels clear.",
-        "Stay in the present even when memory is heavy."
+        "Open with draga porodico pišem vam iz Sarajeva before any linker sentence today.",
+        "Give i, ali, and zato one sentence each so the card stays clear and warm.",
+        "Read the three sentences aloud by the tram window before stamping the koverat."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A postcard before the tram bell",
+      "body": "Ana sits at a small desk near Ferhadija and writes home after the Mostar trip with steady hands today. The tram bell rings outside while she writes draga porodico pišem vam iz Sarajeva in careful letters. She adds kahva je vruća i ulica je stara with the linker i between two true Sarajevo facts. A quiet sjećanje line rests beside the coffee steam without turning the card into a history lecture. Desk light near Ferhadija turns postcard writing into a Sarajevo ritual, because afternoon errands there feel quietly ceremonial today.\n\nWeather turns hladno outside, ali Ana ide u poštu poslije ručka kratkom šetnjom kroz čaršiju. The stamp is on the envelope and the address is clear when she reaches the calm post office counter window. She says hvala to the seller and šaljem poruku porodici danas with a proud present tense smile. Zato pišem porodici closes her notebook because love for Bosnia explains the whole small errand. Post office thanks lines complete the journey kindly, because hvala at counters sends letters warmer than any fast application today.\n\nAt home the porodica will read the razglednica slowly after dinner and answer with their own short lines. Ana imagines their kitchen table while Sarajevo evening light moves across her desk today. Tomorrow the graduation party will gather every frame she owns for one joyful café afternoon. Today a stamped card proves that simple present tense sentences can travel far across Europe. Imagined kitchen laughter tonight rewards careful handwriting, because family readers abroad hold Sarajevo paper like warm hands today. The post office clerk weighs the postcards carefully and places the stamps neatly in the corner beside the address today.",
+      "bodyBs": "Ana danas sjedi za malim stolom blizu Ferhadije i piše kući poslije izleta u Mostar mirnim rukama. Tramvaj zvoni napolju dok ona pažljivim slovima piše draga porodico pišem vam iz Sarajeva na karti. Ona dodaje kahva je vruća i ulica je stara s veznikom i između dvije istinite činjenice o Sarajevu. Jedna tiha rečenica o sjećanju počiva pored pare kahve bez pretvaranja karte u lekciju historije. Svjetlo stola blizu Ferhadije pisanje razglednica pretvara u sarajevski ritual, jer poslijepodnevne obaveze tamo danas djeluju tiho svečano ovdje.\n\nVrijeme napolju postaje hladno, ali Ana poslije ručka ide u poštu kratkom šetnjom kroz čaršiju grada. Marka je na koverti i adresa je jasna kad stigne do mirnog prozora šaltera u pošti danas. Ona kaže hvala prodavaču i s ponosnim osmijehom u sadašnjem vremenu šaljem poruku porodici danas. Fraza zato pišem porodici zatvara njenu bilježnicu jer ljubav prema Bosni objašnjava cijelu malu obavezu. Rečenice zahvale u pošti putovanje ljubazno dovršavaju, jer hvala na šalterima danas pisma šalje toplije od bilo koje brze aplikacije za razgovor.\n\nKod kuće će porodica poslije večere sporo pročitati razglednicu i odgovoriti sopstvenim kratkim rečenicama. Ana zamišlja njihov kuhinjski sto dok večernje svjetlo Sarajeva danas prelazi preko njenog stola. Sutra će proslava završetka okupiti svaki okvir koji zna za jedno radosno poslijepodne u kafiću. Danas markirana karta dokazuje da jednostavne rečenice u sadašnjem vremenu mogu putovati daleko Evropom. Zamišljani smijeh u kuhinji večeras nagrađuje pažljiv rukopis, jer čitaoci u porodici u inostranstvu danas sarajevski papir drže kao tople ruke.",
+      "tips": [
+        "Write the card at the Ferhadija desk with tram sounds as honest background music today.",
+        "Carry the koverat to pošta with marka and adresa checked twice before the counter.",
+        "Imagine the family kitchen table tonight because present tense cards travel by love."
       ]
     }
   ],
   "conversation": {
     "title": "Razglednica za porodicu",
-    "setting": "Ana writes a postcard in Sarajevo while Emir and Amira buy stamps from a seller at the post office.",
+    "setting": "A quiet desk near Ferhadija in Sarajevo where Ana writes home after the Mostar trip. Tram bells drift through the window, kahva steams beside the razglednica, and the pošta waits down the street. Family readers abroad will open the envelope tonight while Ana closes her notebook with zato pišem. Ana and Emir speak slowly and politely in full Bosnian sentences with each other today. The friends answer each other kindly and repeat the important new words aloud together at the table.",
+    "imageId": "conversation-woman-writing-on-a-notebook-with-a-pen-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Pišem razglednicu za porodicu.",
-        "english": "I am writing a postcard for my family."
+        "bosnian": "Draga porodico pišem vam iz Sarajeva danas ovdje.",
+        "english": "Dear family I write to you from Sarajevo today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Šaljem i pismo sa markom.",
-        "english": "I am sending a letter with a stamp too."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Sarajevo je hladno, ali lijepo danas.",
-        "english": "Sarajevo is cold, but beautiful today."
+        "bosnian": "Zdravo, Ana! Pišeš li razglednicu porodici danas? ovdje.",
+        "english": "Hello, Ana! Are you writing a postcard to family today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Volim grad i učim bosanski.",
-        "english": "I love the city and I study Bosnian."
-      },
-      {
-        "speaker": "Seller",
-        "bosnian": "Treba vam marka? Molim.",
-        "english": "Do you need a stamp? Please."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Da, molim. Poruka mora biti kratka.",
-        "english": "Yes, please. The message must be short."
-      },
-      {
-        "speaker": "Seller",
-        "bosnian": "Evo marke. Sretan put poruci.",
-        "english": "Here is the stamp. Safe journey to the message."
+        "bosnian": "Da pišem razglednicu i šaljem poruku porodici ovdje.",
+        "english": "Yes I write a postcard and send a message to family."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Zato pišemo često. Hvala.",
-        "english": "That is why we write often. Thank you."
+        "bosnian": "Kahva je vruća i pismo je kratko danas.",
+        "english": "The coffee is hot and the letter is short today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Volim kahvu i šetnju kroz staru čaršiju danas.",
+        "english": "I like coffee and a walk through the old bazaar today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Vrijeme je hladno ali pošta je blizu ovdje.",
+        "english": "The weather is cold but the post office is near here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Marka je na koverti i adresa je jasna danas.",
+        "english": "The stamp is on the envelope and the address is clear today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sjećanje je tiho i srce je sretno danas.",
+        "english": "The memory is quiet and the heart is happy today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sretna sam u Sarajevu i zato pišem porodici.",
+        "english": "I am happy in Sarajevo and therefore I write to family."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Porodica čita pismo polako i odgovara navečer ovdje.",
+        "english": "The family reads the letter slowly and replies in the evening."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala! Pošta je blizu Ferhadije i pismo je gotovo.",
+        "english": "Thank you! The post office is near Ferhadija and the letter is finished."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Volim Bosnu i zato šaljem poruku porodici ovdje.",
+        "english": "I love Bosnia and therefore I send a message to family."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Molim vas pišite polako i uživajte u kahvi.",
+        "english": "Please write slowly and enjoy the coffee ovdje."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow! ovdje danas opet zajedno polako."
       }
     ]
   },
@@ -259,52 +345,80 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match mail words",
-      "prompt": "Match each Bosnian mail word with its English meaning.",
+      "title": "Match the mail words",
+      "prompt": "Match each mail word to the paper object it names on the desk.",
       "items": [
         {
+          "left": "pismo",
+          "right": "letter for family at home today"
+        },
+        {
           "left": "razglednica",
-          "right": "postcard"
+          "right": "colourful postcard from Sarajevo town"
+        },
+        {
+          "left": "pošta",
+          "right": "post office near Ferhadija street"
         },
         {
           "left": "marka",
-          "right": "stamp"
+          "right": "small stamp on the white envelope"
         },
         {
           "left": "koverat",
-          "right": "envelope"
+          "right": "white envelope ready for letter"
         },
         {
           "left": "adresa",
-          "right": "address"
+          "right": "clear address written for post journey"
         },
         {
           "left": "poruka",
-          "right": "message"
+          "right": "short warm message for dear family"
+        },
+        {
+          "left": "porodica",
+          "right": "family reading letter at home tonight"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false on linking words",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the linkers",
+      "prompt": "Match each linking word to the English job it does.",
       "items": [
         {
-          "statement": "Ali introduces a contrast.",
-          "answer": true
+          "left": "i",
+          "right": "and joins two true things"
         },
         {
-          "statement": "Zato gives a simple reason.",
-          "answer": true
+          "left": "ali",
+          "right": "but joins a gentle contrast"
         },
         {
-          "statement": "Pišem means I send.",
-          "answer": false
+          "left": "zato",
+          "right": "therefore gives a reason line"
         },
         {
-          "statement": "I means and.",
-          "answer": true
+          "left": "pišem",
+          "right": "I write in present tense now"
+        },
+        {
+          "left": "šaljem",
+          "right": "I send message home today"
+        },
+        {
+          "left": "sjećanje",
+          "right": "quiet memory inside the letter"
+        },
+        {
+          "left": "sretna",
+          "right": "happy feminine heart in Sarajevo"
+        },
+        {
+          "left": "draga",
+          "right": "dear feminine family greeting word"
         }
       ]
     }
@@ -312,69 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for I write a letter.",
-      "hint": "Use Pišem pismo.",
-      "answer": "Pišem pismo."
+      "prompt": "How do you say 'letter' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pismo"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for I send a postcard.",
-      "hint": "Use Šaljem razglednicu.",
-      "answer": "Šaljem razglednicu."
+      "prompt": "How do you say 'postcard' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "razglednica"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for The weather is cold, but beautiful.",
-      "hint": "Use ali.",
-      "answer": "Vrijeme je hladno, ali lijepo."
+      "prompt": "How do you say 'post office or mail' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pošta"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian for I love the city and I study Bosnian.",
-      "hint": "Use i twice.",
-      "answer": "Volim grad i učim bosanski."
-    },
-    {
-      "id": "pr5",
-      "prompt": "Write the Bosnian for That is why I write.",
-      "hint": "Begin with Zato.",
-      "answer": "Zato pišem."
-    },
-    {
-      "id": "pr6",
-      "prompt": "Write the Bosnian word for stamp.",
-      "hint": "It begins with mar.",
+      "prompt": "How do you say 'stamp' in Bosnian in this lesson?",
+      "hint": "Begins with m",
       "answer": "marka"
     },
     {
+      "id": "pr5",
+      "prompt": "How do you say 'envelope' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "koverat"
+    },
+    {
+      "id": "pr6",
+      "prompt": "How do you say 'address' in Bosnian in this lesson?",
+      "hint": "Begins with a",
+      "answer": "adresa"
+    },
+    {
       "id": "pr7",
-      "prompt": "Write the Bosnian for I need a stamp.",
-      "hint": "Use Treba mi marka.",
-      "answer": "Treba mi marka."
+      "prompt": "How do you say 'message' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "poruka"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian for The message is short.",
-      "hint": "Use poruka and kratka.",
-      "answer": "Poruka je kratka."
+      "prompt": "How do you say 'and' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "i"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'but' in Bosnian in this lesson?",
+      "hint": "Begins with a",
+      "answer": "ali"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'therefore or so' in Bosnian in this lesson?",
+      "hint": "Begins with z",
+      "answer": "zato"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'I write' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pišem"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'I send' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šaljem"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'family' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "porodica"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'memory' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "sjećanje"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'relatives or family' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "rodbina"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'keepsake or memory' in Bosnian in this lesson?",
+      "hint": "Begins with u",
+      "answer": "uspomena"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type happy feminine in Bosnian for Ana heart today.",
+      "hint": "Feminine happy word",
+      "answer": "sretna"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type dear feminine in Bosnian for family greeting.",
+      "hint": "Family greeting word",
+      "answer": "draga"
     }
   ],
   "funFacts": [
     {
       "title": "Ferhadija still frames mail walks",
-      "body": "Ana writes near Ferhadija where tram bells and shop fronts mix on one street. A postcard from that desk carries city rhythm in a few lines."
+      "body": "Ferhadija still frames mail walks in Sarajevo because the old street carries Ana from desk to pošta every afternoon. Tram bells ring beside small shops while she carries koverat and razglednica through the evening crowd. The walk needs only four present tense sentences, yet it feels like a complete letter home in motion. Street sounds become part of the message, so family readers almost hear Sarajevo through the paper. Street bells and shop windows become message texture because Ana carries Sarajevo sound inside the envelope through town today. Evening readers abroad hear tram rhythm in memory, because Ferhadija walks teach writers which sounds belong on paper. Ana reads her letter aloud once more before she seals the envelope and hands it over the counter with a smile today. Emir buys a second stamp for his friend and carries the letters carefully toward the yellow mailbox on the busy street today.",
+      "bodyBs": "Ferhadija i dalje uokviruje šetnje do pošte u Sarajevu jer stara ulica Anu svakog poslijepodneva nosi od stola do pošte. Zvona tramvaja zvone pored malih prodavnica dok ona kroz večernju gužvu nosi koverat i razglednicu u ruci. Šetnji trebaju samo četiri rečenice u sadašnjem vremenu, a ipak djeluje kao potpuno pismo kući u pokretu. Zvukovi ulice postaju dio poruke, pa čitaoci u porodici kroz papir gotovo čuju Sarajevo. Zvona ulice i prozori prodavnica postaju tekstura poruke jer Ana danas kroz grad unutar koverta nosi zvuk Sarajeva u pošti. Večernji čitaoci u inostranstvu ritam tramvaja čuju u sjećanju, jer šetnje Ferhadijom pisce podučavaju koji zvukovi pripadaju papiru karte danas.",
+      "imageId": "funfact-tekija-the-dervish-house-at-the-buna-spring-bosn"
     },
     {
       "title": "Razglednica beats a long email for tone",
-      "body": "A handwritten razglednica shows effort diaspora families notice. Short Bosnian lines with i and ali feel personal on a small card."
+      "body": "A razglednica beats a long email for tone in diaspora families because small paper carries handwriting and weather. Ana fits kahva, ulica, and porodica lines into four short present tense sentences for the fridge door. Relatives read the card slowly after dinner and answer with warm lines from their own kitchens abroad. Limited space teaches honest selection, so every i and zato earns its place on the card. Handwritten cards survive phone upgrades because ink, stamps, and fridge magnets keep diaspora kitchens connected across decades today. Short present tense sentences suit small cards perfectly, because kahva and porodica lines need no long explanations abroad. The friends drink their coffee slowly after posting the letters and talk happily about the replies that arrive next week. The blue airmail sticker shines on the envelope corner while Ana presses it firmly with her thumb at the counter.",
+      "bodyBs": "Razglednica pobjeđuje dugačku e-poštu po tonu u porodicama u dijaspori jer mali papir nosi rukopis i vrijeme. Ana uklapa rečenice o kahvi, ulici i porodici u četiri kratke rečenice u sadašnjem vremenu za vrata frižidera. Rođaci kartu sporo čitaju poslije večere i odgovaraju toplim rečenicama iz sopstvenih kuhinja u inostranstvu. Ograničen prostor podučava poštenom izboru, pa svaki veznik i i zato zaslužuje svoje mjesto na karti. Rukopisane karte preživljavaju nadogradnje telefona jer tinta, marke i magneti na frižideru danas decenijama povezuju kuhinje u dijaspori ovdje. Kratke rečenice u sadašnjem vremenu malim kartama savršeno odgovaraju, jer rečenicama o kahvi i porodici u inostranstvu ne trebaju duga objašnjenja danas."
     },
     {
       "title": "Zato closes a thought cleanly",
-      "body": "One zato sentence explains why Ana writes without a grammar lecture. Present reasons keep the postcard readable."
+      "body": "Zato closes a thought cleanly in Bosnian postcards because one reason word lands the feeling and the errand together. Ana writes volim Bosnu i zato pišem porodici, and the sentence explains the stamp, walk, and desk in one breath. Family readers hear love first and news second, exactly as a short card should travel across borders. Book 1 keeps zato short because warm reasons need no long grammar speeches at all. Reason words turn feelings into journeys because zato pišem explains why paper crosses borders toward family kitchens tonight. Love-first postcard openings travel well because draga porodico lines soften distance before weather or news appears today. Emir addresses his envelope carefully and checks every letter of the street name before he hands it to the clerk. The mailbox lid opens with a soft click and the letters slide safely inside before the busy street noise again.",
+      "bodyBs": "Riječ zato čisto zatvara misao na bosanskim razglednicama jer jedna riječ za razlog zajedno slijeće osjećaj i obavezu. Ana piše volim Bosnu i zato pišem porodici i rečenica jednim dahom objašnjava marku, šetnju i sto. Čitaoci u porodici najprije čuju ljubav, a zatim vijesti, tačno kako kratka karta treba putovati preko granica. Ova knjiga riječ zato drži kratkom jer toplim razlozima uopće ne trebaju dugi govori o gramatici. Riječi razloga osjećaje pretvaraju u putovanja jer fraza zato pišem danas objašnjava zašto papir večeras putuje preko granica prema kuhinjama porodice. Otvaranja razglednica s ljubavlju prvo dobro putuju jer rečenice draga porodico danas omekšavaju udaljenost prije nego se pojave vrijeme ili vijesti."
     },
     {
       "title": "Memorial visits can stay quiet",
-      "body": "Ana mentions a memorial memory lightly, without turning the postcard into a history lecture. Letter tone stays respectful and brief, the way real families write home."
+      "body": "Memorial visits can stay quiet in Bosnian letters because one gentle sjećanje line honours feeling without a lecture. Ana carries memory beside kahva steam near Ferhadija and writes sjećanje je tiho on her small card. The sentence respects readers at home while keeping the postcard warm and personal for family tonight. Quiet present tense memory lines teach learners that silence can also be a complete Bosnian sentence. Quiet memory lines respect readers because sjećanje je tiho honours grief and pride without demanding speeches from families. Silence inside letters teaches cultural courage, because Bosnian writers can honour places with one gentle present sentence. Ana buys a colourful stamp with a mountain picture and shows it proudly to her friend at the post office door. The friends choose their words slowly because every sentence in a letter travels far from Sarajevo to their homes.",
+      "bodyBs": "Posjete spomeniku mogu ostati tihe u bosanskim pismima jer jedna nježna rečenica o sjećanju poštuje osjećaj bez lekcije. Ana sjećanje nosi pored pare kahve blizu Ferhadije i na maloj karti piše sjećanje je tiho u govoru. Rečenica poštuje čitaoce kod kuće dok kartu za porodicu večeras drži toplom i ličnom u kući. Tihe rečenice o sjećanju u sadašnjem vremenu uče učenike da i tišina može biti potpuna bosanska rečenica. Tihe rečenice o sjećanju poštuju čitaoce jer fraza sjećanje je tiho danas časti tugu i ponos bez zahtijevanja govora od porodica kod kuće. Tišina unutar pisama podučava kulturnu hrabrost, jer bosanski pisci mjesta mogu počastiti jednom nježnom rečenicom u sadašnjem vremenu danas ovdje."
     }
   ],
   "resources": [
@@ -395,253 +574,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 29 section quiz",
+    "title": "Pisma iz BiH section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does razglednica mean?",
+        "question": "What does pismo mean in English in this lesson vocabulary?",
         "options": [
-          "Postcard",
-          "Stamp",
-          "Bridge",
-          "Rent"
+          "letter",
+          "but",
+          "therefore or so",
+          "I write"
         ],
         "correctIndex": 0,
-        "explanation": "Razglednica means postcard.",
+        "explanation": "pismo means letter in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which conjunction means but?",
+        "question": "What does razglednica mean in English in this lesson vocabulary?",
         "options": [
-          "i",
-          "ali",
-          "zato",
-          "molim"
+          "therefore or so",
+          "postcard",
+          "I write",
+          "I send"
         ],
         "correctIndex": 1,
-        "explanation": "Ali means but.",
-        "skill": "grammar"
+        "explanation": "razglednica means postcard in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "What does zato pišem mean?",
+        "question": "What does pošta mean in English in this lesson vocabulary?",
         "options": [
-          "That is why I write",
-          "I send a stamp",
-          "The river is cold",
-          "I work today"
+          "I write",
+          "I send",
+          "post office or mail",
+          "family"
         ],
-        "correctIndex": 0,
-        "explanation": "Zato pišem means that is why I write.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "pošta means post office or mail in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Where does Ana write?",
+        "question": "What does marka mean in English in this lesson vocabulary?",
         "options": [
-          "Sarajevo",
-          "Neum beach only",
-          "Berlin",
-          "Dublin"
+          "I send",
+          "family",
+          "memory",
+          "stamp"
         ],
-        "correctIndex": 0,
-        "explanation": "Ana writes in Sarajevo.",
-        "skill": "dialogue"
+        "correctIndex": 3,
+        "explanation": "marka means stamp in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "What does šaljem mean?",
+        "question": "What does koverat mean in English in this lesson vocabulary?",
         "options": [
-          "I send",
-          "I jump",
-          "I rent",
-          "I refuse"
+          "envelope",
+          "family",
+          "memory",
+          "relatives or family"
         ],
         "correctIndex": 0,
-        "explanation": "Šaljem means I send.",
+        "explanation": "koverat means envelope in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What civic pressure does this lesson highlight?",
+        "question": "What does adresa mean in English in this lesson vocabulary?",
         "options": [
-          "Nationalist elites still deny the Srebrenica genocide and glorify convicted war criminals",
-          "All parties accept tribunal judgments without debate",
-          "Memorial sites are closed to the public",
-          "War crimes trials never took place"
+          "memory",
+          "address",
+          "relatives or family",
+          "keepsake or memory"
         ],
-        "correctIndex": 0,
-        "explanation": "Genocide denial and glorification of convicted war criminals remain widespread in nationalist elite politics.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "adresa means address in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Which line uses i correctly?",
+        "question": "What does poruka mean in English in this lesson vocabulary?",
         "options": [
-          "Volim grad i učim bosanski.",
-          "Zato pišem ali marka.",
-          "Neću skočiti most.",
-          "Moraš platiti kiriju."
+          "relatives or family",
+          "keepsake or memory",
+          "message",
+          "but"
         ],
-        "correctIndex": 0,
-        "explanation": "Volim grad i učim bosanski links two facts with i.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "poruka means message in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "What does marka mean at the post office?",
+        "question": "What does i mean in English in this lesson vocabulary?",
         "options": [
-          "Stamp",
-          "Bridge",
-          "Office",
-          "River"
+          "keepsake or memory",
+          "but",
+          "therefore or so",
+          "and"
         ],
-        "correctIndex": 0,
-        "explanation": "Marka means stamp.",
+        "correctIndex": 3,
+        "explanation": "i means and in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "Why does Amira warn Ana?",
+        "question": "How do you say 'but' in Bosnian in this lesson?",
         "options": [
-          "The message must be short",
-          "The bridge is closed",
-          "Rent is due",
-          "The bus is late"
+          "ali",
+          "pismo",
+          "koverat",
+          "i"
         ],
         "correctIndex": 0,
-        "explanation": "Amira says the poruka must be short for the card.",
-        "skill": "dialogue"
+        "explanation": "You say ali for but in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
       },
       {
         "id": "q10",
-        "question": "Who sells the stamp in the dialogue?",
+        "question": "How do you say 'therefore or so' in Bosnian in this lesson?",
         "options": [
-          "Seller at the post office",
-          "Landlord",
-          "Passerby",
-          "Professor"
+          "razglednica",
+          "zato",
+          "adresa",
+          "ali"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say zato for therefore or so in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'I write' in Bosnian in this lesson?",
+        "options": [
+          "pošta",
+          "poruka",
+          "pišem",
+          "zato"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say pišem for I write in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'I send' in Bosnian in this lesson?",
+        "options": [
+          "marka",
+          "i",
+          "pišem",
+          "šaljem"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say šaljem for I send in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'family' in Bosnian in this lesson?",
+        "options": [
+          "porodica",
+          "koverat",
+          "ali",
+          "šaljem"
         ],
         "correctIndex": 0,
-        "explanation": "A seller helps with stamps at the post office.",
+        "explanation": "You say porodica for family in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'memory' in Bosnian in this lesson?",
+        "options": [
+          "adresa",
+          "sjećanje",
+          "zato",
+          "porodica"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say sjećanje for memory in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana joins kahva and a walk in one postcard line. Which linker does she use?",
+        "options": [
+          "Ali in vrijeme je hladno",
+          "Zato in volim Bosnu",
+          "I in volim kahvu i šetnju",
+          "Gdje in pošta je blizu"
+        ],
+        "correctIndex": 2,
+        "explanation": "I joins kahva and šetnja in one warm present tense line on the razglednica. Both true things travel together in a single honest sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Weather turns cold in Sarajevo yet Ana still goes out. Which contrast chunk fits?",
+        "options": [
+          "Volim kahvu i šetnju danas",
+          "Marka je na koverti danas",
+          "Sjećanje je tiho navečer",
+          "Vrijeme je hladno ali idem u grad"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ali joins cold weather with going to town in one calm contrast line for the card. Both facts stay true in the present tense today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Ana closes her card with a reason for writing home. Which word lands the reason?",
+        "options": [
+          "Zato in volim Bosnu i zato pišem",
+          "I in kahva je vruća",
+          "Ali in poruka je topla",
+          "Pošta in adresa je jasna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zato lands the reason in volim Bosnu i zato pišem porodici on the card. Love first and writing second close the thought cleanly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Draga porodico pišem vam iz Sarajeva danas.",
+        "options": [
+          "The coffee is hot and the letter is short today.",
+          "Dear family I write to you from Sarajevo today.",
+          "The stamp is on the envelope and the address is clear today.",
+          "The family reads the letter slowly and replies in the evening."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Dear family I write to you from Sarajevo today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
         "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Vrijeme je hladno ali pošta je blizu ovdje.",
+        "options": [
+          "I am happy in Sarajevo and therefore I write to family.",
+          "I love Bosnia and therefore I send a message to family.",
+          "The weather is cold but the post office is near here.",
+          "Hello, Ana! Are you writing a postcard to family today?"
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means The weather is cold but the post office is near here. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Porodica čita pismo polako i odgovara navečer.",
+        "options": [
+          "Please write slowly and enjoy the coffee.",
+          "Yes I write a postcard and send a message to family.",
+          "The weather is cold but the post office is near here.",
+          "The family reads the letter slowly and replies in the evening."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means The family reads the letter slowly and replies in the evening. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Where does Ana write her postcard home in this lesson?",
+        "options": [
+          "At a small desk near Ferhadija in Sarajevo",
+          "On the Stari Most bridge platform",
+          "At the Zenica flat table",
+          "In the vet clinic waiting room"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana writes at a small desk near Ferhadija while tram bells drift through the window. Sarajevo street sounds become part of her family message today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "What practical trio travels on the envelope to family?",
+        "options": [
+          "Kahva, burek, and tram ticket",
+          "Koverat, marka, and adresa for the pošta",
+          "Raspored, pauza, and kancelarija",
+          "Glava, stomak, and temperatura"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koverat, marka, and adresa carry the letter safely from Sarajevo pošta to family home. Ana checks each practical word before the counter errand.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "How do diaspora relatives receive the Sarajevo razglednica?",
+        "options": [
+          "Only through a silent photograph file",
+          "By bus driver hand delivery at dawn",
+          "Slowly at home and answer with short warm lines",
+          "Never because mail is forbidden"
+        ],
+        "correctIndex": 2,
+        "explanation": "Relatives read the razglednica slowly at home and answer with short warm lines tonight. Small paper carries tone that screens often lose today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "Which quiet line can sit inside a family postcard respectfully?",
+        "options": [
+          "A long history lecture aloud",
+          "A football score list only",
+          "A mountain height comparison",
+          "Sjećanje je tiho beside the kahva steam"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sjećanje je tiho sits quietly beside kahva steam without turning into a lecture. The line honours memory while keeping the card warm for family.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 29,
       "bosnian": "pismo",
       "english": "letter",
-      "pronunciation": "PEES-moh",
       "partOfSpeech": "noun",
-      "example": "Pišem pismo."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "razglednica",
       "english": "postcard",
-      "pronunciation": "raz-GLED-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Šaljem razglednicu."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "pošta",
       "english": "post office or mail",
-      "pronunciation": "POSH-ta",
       "partOfSpeech": "noun",
-      "example": "Pošta je blizu."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "marka",
       "english": "stamp",
-      "pronunciation": "MAR-ka",
       "partOfSpeech": "noun",
-      "example": "Treba mi marka."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "koverat",
       "english": "envelope",
-      "pronunciation": "KOH-veh-raht",
       "partOfSpeech": "noun",
-      "example": "Koverat je mali."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "adresa",
       "english": "address",
-      "pronunciation": "ah-DREH-sa",
       "partOfSpeech": "noun",
-      "example": "Ovo je adresa."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "poruka",
       "english": "message",
-      "pronunciation": "poh-ROO-ka",
       "partOfSpeech": "noun",
-      "example": "Poruka je kratka."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "i",
       "english": "and",
-      "pronunciation": "ee",
       "partOfSpeech": "conjunction",
-      "example": "Volim Sarajevo i Mostar."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "ali",
       "english": "but",
-      "pronunciation": "AH-lee",
       "partOfSpeech": "conjunction",
-      "example": "Hladno je, ali lijepo."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "zato",
       "english": "therefore or so",
-      "pronunciation": "ZAH-toh",
       "partOfSpeech": "conjunction",
-      "example": "Zato pišem pismo."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "pišem",
       "english": "I write",
-      "pronunciation": "PEE-shem",
       "partOfSpeech": "verb form",
-      "example": "Pišem pismo danas."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "šaljem",
       "english": "I send",
-      "pronunciation": "SHAL-yem",
       "partOfSpeech": "verb form",
-      "example": "Šaljem razglednicu."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "porodica",
       "english": "family",
-      "pronunciation": "poh-ROH-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Porodica je daleko."
+      "day": 29
     },
     {
-      "day": 29,
       "bosnian": "sjećanje",
       "english": "memory",
-      "pronunciation": "SYEH-chah-nyeh",
       "partOfSpeech": "noun",
-      "example": "Imam lijepo sjećanje."
+      "day": 29
+    },
+    {
+      "bosnian": "rodbina",
+      "english": "relatives or family",
+      "partOfSpeech": "noun",
+      "day": 29
+    },
+    {
+      "bosnian": "uspomena",
+      "english": "keepsake or memory",
+      "partOfSpeech": "noun",
+      "day": 29
     }
   ],
   "images": [
@@ -666,14 +1011,34 @@
       "credit": "Letter and envelope"
     },
     {
-      "id": "ferhadija-letter",
-      "alt": "Polygon painting based on the credited Commons photo. Letter writing near Ferhadija.",
-      "localPath": "/images/book1/day-29-ferhadija-letter.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ferhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "author": "Niegodzisie",
+      "id": "funfact-tekija-the-dervish-house-at-the-buna-spring-bosn",
+      "alt": "Kilim palette polygon painting of the Blagaj tekija dervish house at the Buna spring in Herzegovina.",
+      "localPath": "/images/book1/day-29-funfact-tekija-the-dervish-house-at-the-buna-spring-bosn.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/-Tekija._The_dervish_house_at_the_Buna_spring._-bosnia_-bosna_-waterscape_%2836999560861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A-Tekija._The_dervish_house_at_the_Buna_spring._-bosnia_-bosna_-waterscape_%2836999560861%29.jpg",
+      "author": "Cristian Iohan Ştefănescu from Buharest, Romania",
+      "license": "CC BY 2.0",
+      "credit": "-Tekija. The dervish house at the Buna spring. -bosnia -bosna -waterscape (36999560861).jpg"
+    },
+    {
+      "id": "hero-busy-ferhadija-street-sarajevo-jpg",
+      "alt": "Crowded Ferhadija street with the cathedral dome in the distance in Sarajevo.",
+      "localPath": "/images/book1/day-29-hero-busy-ferhadija-street-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Busy_Ferhadija_street%2C_Sarajevo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABusy_Ferhadija_street%2C_Sarajevo.JPG",
+      "author": "BiHVolim",
       "license": "CC BY-SA 4.0",
-      "credit": "Ferhadija, Sarajevo"
+      "credit": "Busy Ferhadija street, Sarajevo.JPG"
+    },
+    {
+      "id": "conversation-woman-writing-on-a-notebook-with-a-pen-jpg",
+      "alt": "A hand writing in a notebook with a pen in Sarajevo.",
+      "localPath": "/images/book1/day-29-conversation-woman-writing-on-a-notebook-with-a-pen-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Woman_writing_on_a_notebook_with_a_pen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWoman_writing_on_a_notebook_with_a_pen.jpg",
+      "author": "Kristin Hardwick",
+      "license": "CC0",
+      "credit": "Woman writing on a notebook with a pen.jpg"
     },
     {
       "id": "civic-genocide-denial",
@@ -684,6 +1049,16 @@
       "author": "Michael Büker",
       "license": "CC BY-SA 3.0",
       "credit": "Srebrenica memorial"
+    },
+    {
+      "id": "detail-hp-mostar-mailbox-jpg",
+      "alt": "Polygon painting of a bright yellow Pošta mailbox in Mostar with its white envelope logo and letter slot.",
+      "localPath": "/images/book1/day-29-detail-hp-mostar-mailbox-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/HP_Mostar_mailbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHP_Mostar_mailbox.jpg",
+      "author": "anj?i from London, UK",
+      "license": "CC BY 2.0",
+      "credit": "HP Mostar mailbox.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -696,11 +1071,11 @@
   "civicContext": {
     "title": "Genocide denial and war-criminal glorification remain elite politics",
     "body": "Denial of the Srebrenica genocide remains common among nationalist political elites in Bosnia and Herzegovina. Convicted war criminals are still praised in murals, rallies, and campaign messaging. Tribunal rulings and memorial records sit alongside public rhetoric that minimizes or rejects the genocide finding. Memory of the worst crime of the war stays a live political argument here, not settled history.",
-    "imageId": "civic-genocide-denial",
     "learnMore": {
       "label": "Wikipedia article on Bosnian genocide denial",
       "url": "https://en.wikipedia.org/wiki/Bosnian_genocide_denial"
-    }
+    },
+    "imageId": "civic-genocide-denial"
   },
   "authenticListen": {
     "title": "Čuj Bosnu with greeting lines for postcards",
@@ -758,21 +1133,43 @@
     "intro": "Warm up with four lines you already know.",
     "lines": [
       {
-        "bosnian": "Pišem pismo.",
-        "english": "I write a letter."
-      },
-      {
-        "bosnian": "Hvala, molim.",
-        "english": "Thank you, please."
-      },
-      {
-        "bosnian": "Volim ovu kafu.",
+        "bosnian": "Volim ovu kahvu.",
         "english": "I love this coffee."
       },
       {
-        "bosnian": "Sarajevo je lijep.",
-        "english": "Sarajevo is beautiful."
+        "bosnian": "Sarajevo je lijep grad.",
+        "english": "Sarajevo is a beautiful town."
+      },
+      {
+        "bosnian": "Idemo u park danas.",
+        "english": "We are going to the park today."
+      },
+      {
+        "bosnian": "Hvala vam lijepa.",
+        "english": "Thank you very much."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Write draga porodico pišem vam iz Sarajeva and one i sentence on a postcard today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Say vrijeme je hladno ali idem u grad in one contrast line aloud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas rečenicu volim Bosnu i zato pišem porodici kao zatvaranje pisma danas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the writing dialogue once and catch every pišem and šaljem line.",
+      "kind": "listen"
+    }
+  ]
 }

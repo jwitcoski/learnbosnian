@@ -1,0 +1,1081 @@
+{
+  "day": 13,
+  "book": 2,
+  "title": "Obećanja i dogovori",
+  "titleEn": "Promises and agreements",
+  "theme": "Making a plan stick with another person",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Emir and Ana agree on a study schedule and write it on the café board",
+  "section": 2,
+  "learningGoals": {
+    "vocabulary": [
+      "Name dogovoriti se and obećati when Ana and Emir agree a study schedule in the café today",
+      "Use kada and gdje in future questions about tomorrow morning study in the café with Emir together",
+      "Say ponedjeljak and srijeda and subota when the café board holds the whole study week clearly"
+    ],
+    "grammar": [
+      "Build Mi smo se dogovorili da ćemo plus an infinitive for a shared study agreement together here",
+      "Match obećala sam for Ana beside obećao je for Emir in matching promise sentences today at the table",
+      "Ask Kada ćeš doći and Gdje ćeš učiti with the future helper in second place today in Bosnian"
+    ],
+    "culture": [
+      "See a written schedule on a café board turn a casual promise into a date everyone honours daily",
+      "Understand why Bosnian study promises name the day, the place, and the person involved clearly beforehand",
+      "Hear weekday words anchor café agreements so nobody has to guess when studying happens again tomorrow"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "dogovoriti se",
+      "english": "to agree with each other, to arrange",
+      "pronunciation": "doh-goh-VOH-ree-tee seh",
+      "partOfSpeech": "verb",
+      "example": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću."
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "pronunciation": "oh-BEH-chah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je obećala Emiru da će doći u kafić sutra ujutro rano."
+    },
+    {
+      "bosnian": "dogovor",
+      "english": "agreement, arrangement",
+      "pronunciation": "DOH-goh-vor",
+      "partOfSpeech": "noun",
+      "example": "Emir je kasnio na dogovor s Anom danas ujutro u kafiću ovdje."
+    },
+    {
+      "bosnian": "obećanje",
+      "english": "promise",
+      "pronunciation": "oh-BEH-chah-nyeh",
+      "partOfSpeech": "noun",
+      "example": "Anino obećanje pomaže Emiru da mirno spava sutra navečer kod kuće."
+    },
+    {
+      "bosnian": "kada",
+      "english": "when, question word",
+      "pronunciation": "KAH-dah",
+      "partOfSpeech": "adverb",
+      "example": "Kada ćeš doći u kafić sutra ujutro na dogovor s Anom?"
+    },
+    {
+      "bosnian": "gdje",
+      "english": "where, question word",
+      "pronunciation": "GDYEH",
+      "partOfSpeech": "adverb",
+      "example": "Gdje ćeš učiti bosanski sutra ujutro s Emirom u kafiću ovdje?"
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "pronunciation": "SOO-trah",
+      "partOfSpeech": "adverb",
+      "example": "Sutra ću učiti bosanski u kafiću s Emirom rano ujutro opet."
+    },
+    {
+      "bosnian": "sljedeća sedmica",
+      "english": "next week",
+      "pronunciation": "SLYEH-deh-chah SEH-dee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Ana će učiti bosanski sljedeće sedmice svako jutro u kafiću ovdje."
+    },
+    {
+      "bosnian": "ponedjeljak",
+      "english": "Monday",
+      "pronunciation": "poh-NED-yel-yahk",
+      "partOfSpeech": "noun",
+      "example": "U ponedjeljak ćemo učiti bosanski ujutro u kafiću s Amirom zajedno."
+    },
+    {
+      "bosnian": "srijeda",
+      "english": "Wednesday",
+      "pronunciation": "SREE-yeh-dah",
+      "partOfSpeech": "noun",
+      "example": "U srijedu će Ana pisati bilježnicu olovkom u kafiću sama ujutro."
+    },
+    {
+      "bosnian": "petak",
+      "english": "Friday",
+      "pronunciation": "PEH-tahk",
+      "partOfSpeech": "noun",
+      "example": "U petak će Emir donijeti knjigu Ani u kafić rano ujutro opet."
+    },
+    {
+      "bosnian": "subota",
+      "english": "Saturday",
+      "pronunciation": "soo-BOH-tah",
+      "partOfSpeech": "noun",
+      "example": "U subotu ćemo ići na pijacu rano ujutro zajedno s Emirom opet."
+    },
+    {
+      "bosnian": "tabla",
+      "english": "board, blackboard",
+      "pronunciation": "TAH-blah",
+      "partOfSpeech": "noun",
+      "example": "Ana je napisala raspored na tablu u kafiću danas ujutro sama."
+    },
+    {
+      "bosnian": "bilježnica",
+      "english": "notebook",
+      "pronunciation": "bee-LYEHZH-nee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Ana piše bilježnicu olovkom kod kuće svako jutro rano ujutro."
+    },
+    {
+      "bosnian": "raspored",
+      "english": "schedule, timetable",
+      "pronunciation": "RAHS-poh-red",
+      "partOfSpeech": "noun",
+      "example": "Raspored na tabli pokazuje Emiru kada Ana dolazi u kafić ujutro."
+    },
+    {
+      "bosnian": "učiti",
+      "english": "to learn, to study",
+      "pronunciation": "OO-chee-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana uči bosanski u kafiću svako jutro s Emirom i Amirom zajedno."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Dogovorili smo se and obećala sam",
+      "explanation": "A shared agreement in Bosnian often begins with the reflexive perfect shape Mi smo se dogovorili for we agreed with each other. Ana and Emir use that shape at the café table when they fix a study time instead of leaving tomorrow vague. The clause after da names the shared action with ćemo plus an infinitive such as ćemo učiti bosanski. Learners therefore hear who agreed, what they agreed to do, and when the studying will happen tomorrow morning.\n\nThe word se sits inside the helper cluster because dogovoriti se is a reflexive verb that returns the action to the pair. Mi smo se dogovorili keeps smo and se together before the participle dogovorili in second place today. Ana i Emir dogovorili su se shows the same cluster after a longer subject at the café table this morning. A listener who waits for smo se or su se can therefore rebuild the agreement without guessing the subject afterwards.\n\nWriting the agreement on the café board turns a spoken dogovor into a promise everybody can read tomorrow morning. Ana writes the days, the hours, and the names beside učiti bosanski so Emir sees his own duty clearly. Amira reads the board aloud and asks whether the study time still stands for tomorrow morning at the café. Say the agreement with mi smo se first, name the action with ćemo second, and write the result on the board third today.",
+      "explanationBs": "Zajednički dogovor u bosanskom često počinje refleksivnim oblikom u prošlom vremenu mi smo se dogovorili za mi smo se dogovorili. Ana i Emir taj oblik koriste za stolom kafića kad umjesto nejasnog sutra dogovore učenje. Rečenica iza veznika da imenuje zajedničku radnju s oblikom ćemo i infinitivom kao što je ćemo učiti bosanski. Učenici zato čuju ko se dogovorio, šta rade i kada će učenje biti.\n\nRiječ se sjedi u skupu pomoćnih riječi jer je dogovoriti se refleksivni glagol koji radnju vraća paru. Oblik mi smo se dogovorili drži oblike smo i se zajedno prije participa dogovorili na drugom mjestu. Oblik ana i emir dogovorili su se pokazuje isti skup iza dužeg subjekta za stolom kafića. Slušalac koji čeka oblike smo se ili su se zato dogovor može obnoviti bez pogađanja subjekta.\n\nZapisivanje dogovora na tablu kafića izgovoreni dogovor pretvara u obećanje koje svi mogu pročitati. Ana pored oblika učiti bosanski piše dane, sate i imena da Emir svoju dužnost vidi. Amira tablu naglas čita i pita da li vrijeme učenja i dalje vrijedi sutra. Recite dogovor s oblikom mi smo se, radnju s oblikom ćemo drugo imenujte i rezultat treće na tablu napišite.",
+      "examples": [
+        {
+          "bosnian": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.",
+          "english": "We agreed with each other that we will study Bosnian tomorrow morning in the café."
+        },
+        {
+          "bosnian": "Ana i Emir dogovorili su se da će učiti bosanski zajedno u kafiću.",
+          "english": "Ana and Emir agreed with each other that they will study Bosnian together in the café."
+        },
+        {
+          "bosnian": "Obećala sam Emiru da ću doći u kafić sutra ujutro rano sama.",
+          "english": "I promised Emir that I will come to the café tomorrow morning early alone myself."
+        },
+        {
+          "bosnian": "Emir je obećao Ani da će donijeti knjigu u kafić ujutro sutra.",
+          "english": "Emir promised Ana that he will bring a book to the café tomorrow morning."
+        },
+        {
+          "bosnian": "Ana je napisala dogovor na tablu u kafiću danas ujutro sama.",
+          "english": "Ana wrote the agreement on the board in the café today this morning alone."
+        }
+      ]
+    },
+    {
+      "title": "Future questions with kada and gdje",
+      "explanation": "Future questions about a promise ask when and where the agreed action will take place tomorrow morning. Kada ćeš doći puts the question word first and the future helper ćeš in second place before the infinitive. Gdje ćeš učiti asks where the learning will happen with the same helper shape before učiti afterwards. Learners therefore hear the question word, the person, and the future action inside one clear Bosnian sentence today.\n\nAna asks kada ćeš doći na dogovor when she wants Emir to name his arrival time for study tomorrow morning. Emir answers with a full future sentence instead of a single word so the board schedule stays clear for Amira. Amira then hears gdje ćeš pisati bilježnicu when the place for writing still needs deciding at the table. Every question therefore receives a sentence answer with ćeš or ću plus the same infinitive that was asked about.\n\nSwap the questioner after ten questions so both partners practise kada and gdje with every future helper form. Ana asks with ćeš for Emir, Emir answers with ću for himself, and Amira tests both forms beside the board. A pair that can ask and answer about tomorrow can therefore hold a study date without pointing at a calendar. Keep each question whole and each answer whole because café promises deserve complete sentences today and tomorrow morning alike.",
+      "explanationBs": "Pitanja o budućnosti za obećanje pitaju kada i gdje će dogovorena radnja biti. Pitanje kada ćeš doći stavlja upitnu riječ prvo i budući pomoćni oblik ćeš drugo mjesto prije infinitiva. Pitanje gdje ćeš učiti pita gdje će učenje biti s istim pomoćnim oblikom prije oblika učiti. Učenici zato u jednoj jasnoj bosanskoj rečenici čuju upitnu riječ, osobu i buduću radnju.\n\nAna pita kada ćeš doći na dogovor kad od Emira za sutrašnje učenje želi vrijeme dolaska. Emir umjesto jedne riječi odgovara punom rečenicom o budućnosti da raspored na tabli ostane jasan. Amira zatim pitanje gdje ćeš pisati bilježnicu čuje kad mjesto za pisanje za stolom još treba odlučiti. Svako pitanje zato dobija odgovor rečenicom s oblicima ćeš ili ću i istim infinitivom oko kojeg je pitao.\n\nZamijenite ispitivača poslije deset pitanja da oba partnera s oblicima kada i gdje vježbaju svaki budući oblik. Ana pita s oblikom ćeš za Emira, Emir za sebe odgovara s ću i Amira pored table oba oblika ispituje. Par koji o sutra zna pitati i odgovoriti zato može držati datum učenja bez pokazivanja kalendara. Držite svako pitanje i svaki odgovor cijelim jer obećanja u kafiću i sutra ujutro zaslužuju potpune rečenice.",
+      "examples": [
+        {
+          "bosnian": "Kada ćeš doći u kafić sutra ujutro na dogovor s Anom?",
+          "english": "When will you come to the café tomorrow morning for the meeting with Ana?"
+        },
+        {
+          "bosnian": "Kada će Ana učiti bosanski s tobom u kafiću sljedeće sedmice?",
+          "english": "When will Ana study Bosnian with you in the café next week herself?"
+        },
+        {
+          "bosnian": "Gdje ćeš pisati bilježnicu sutra ujutro u kafiću s Emirom ovdje?",
+          "english": "Where will you write the notebook tomorrow morning in the café with Emir here?"
+        },
+        {
+          "bosnian": "Gdje će Emir čekati Anu u srijedu ujutro kod Sebilja ovdje?",
+          "english": "Where will Emir wait for Ana on Wednesday morning by Sebilj right here?"
+        },
+        {
+          "bosnian": "Kada ćemo ići na pijacu u subotu ujutro zajedno s Amirom?",
+          "english": "When will we go to the market on Saturday morning together with Amira?"
+        }
+      ]
+    },
+    {
+      "title": "Promises that hold a date",
+      "explanation": "A promise holds a date when the day, the place, and the person stand inside the same Bosnian sentence today. Ana je obećala Emiru da će doći names the person with Emiru in the dative after her promise verb. U ponedjeljak ćemo učiti bosanski carries the weekday in front because Bosnian speakers often open with the day. Learners therefore manage the whole arrangement before the main future action even begins inside the sentence.\n\nWeekday phrases u ponedjeljak, u srijedu, u petak, and u subotu move the promise onto the café board schedule. Ana writes u srijedu će Ana pisati for her own Wednesday duty beside Emiru name for Friday morning. Amira reads every weekday aloud from the board so nobody mistakes Wednesday studying for Saturday market plans. A promise with a named weekday therefore survives memory better than a promise that only says tomorrow vague.\n\nEmir je obećao Ani da će donijeti knjigu shows a promise carrying an object toward another person before Friday. Ana answers with her own obećala sam shape when her Wednesday writing duty needs the same clear date. Both partners therefore hear feminine and masculine promise verbs beside the same weekday board in the café. Finish every promise sentence with the day and the place spoken aloud before you trust the written board alone today.",
+      "explanationBs": "Obećanje drži datum kad dan, mjesto i osoba danas stoje unutar iste bosanske rečenice u govoru. Oblik ana je obećala Emiru da će doći imenuje osobu s oblikom Emiru u dativu iza glagola obećanja. Oblik u ponedjeljak ćemo učiti bosanski dan nosi naprijed jer bosanski govornici često otvaraju danom. Učenici zato cijeli dogovor razumiju prije nego glavna buduća radnja unutar rečenice uopće počne.\n\nFraze za dane u sedmici u ponedjeljak, u srijedu, u petak i u subotu obećanje nose na raspored table kafića. Ana za sopstvenu srijednu dužnost pored Emirinog imena za petak ujutro piše u srijedu će ana pisati. Amira s table svaki dan naglas čita da niko srijedno učenje ne zamijeni sa subotnjim planovima pijace. Obećanje s imenovanim danom zato pamćenje preživi bolje od obećanja koje nejasno kaže samo sutra.\n\nOblik emir je obećao Ani da će donijeti knjigu pokazuje obećanje koje predmet ka drugoj osobi prije petka nosi. Ana odgovara sopstvenim oblikom obećala sam kad njena srijedna dužnost pisanja treba isti jasan datum. Oba partnera zato pored iste table s danima u kafiću čuju ženske i muške glagole obećanja danas. Svaku rečenicu obećanja završite danom i mjestom izgovorenim naglas prije nego danas sami napisanoj tabli povjerujete.",
+      "examples": [
+        {
+          "bosnian": "U ponedjeljak ću učiti bosanski ujutro u kafiću s Emirom opet.",
+          "english": "On Monday I will study Bosnian in the morning in the café with Emir again."
+        },
+        {
+          "bosnian": "U srijedu će Ana pisati bilježnicu olovkom u kafiću sama ovdje.",
+          "english": "On Wednesday Ana will write the notebook with a pencil in the café alone here."
+        },
+        {
+          "bosnian": "U petak će Emir donijeti knjigu Ani u kafić rano ujutro opet.",
+          "english": "On Friday Emir will bring a book to Ana in the café early morning again."
+        },
+        {
+          "bosnian": "U subotu ćemo ići na pijacu s Amirom rano ujutro zajedno opet.",
+          "english": "On Saturday we will go to the market with Amira early morning together again."
+        },
+        {
+          "bosnian": "Obećanje Ane će pomoći Emiru da mirno dođe u kafić ujutro.",
+          "english": "Ana promise will help Emir come peacefully to the café in the morning himself."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "A board that holds café promises",
+    "body": "A café board in Sarajevo turns a friendly promise into a date that everybody near the counter can see tomorrow morning. Ana and Emir write their study schedule on the tabla in Amira café because spoken plans vanish beside busy tables. Amira reads the weekdays aloud from the board and asks whether ponedjeljak and srijeda still stand for both learners. A written schedule therefore protects a beginner promise from the cheerful forgetfulness of a crowded café morning daily. Neighbours lean toward the board during quiet minutes and read the study week without asking the pair anything at all today.\n\nBosnian promises sound stronger when the day, the place, and the person stand inside one complete sentence at the table. Ana je obećala Emiru da će doći carries the dative person inside the promise instead of leaving the duty vague. Emir answers with his own obećao shape and accepts a Friday book duty in front of everybody at the café. That named duty therefore sounds heavier than friendly intention because Friday books and Wednesday writing stand beside real names today. Neighbours hear that clarity and trust the pair more because the agreement no longer depends on memory alone today.\n\nWeekday words give a Sarajevo café week its gentle rhythm from market Saturday to quiet Monday study mornings together. Amira café board shows srijeda for writing, petak for books, and subota for the pijaca walk with friends. Learners who write their own ponedjeljak and sljedeće sedmice plans on paper therefore borrow that same café discipline. A board beside the counter thus teaches Bosnian promises better than a private resolution whispered at home alone. A beginner who copies the board rhythm learns to trust written days more than hopeful memory during busy café weeks.",
+    "bodyBs": "Tabla u sarajevskom kafiću prijateljsko obećanje pretvara u datum koji sutra ujutro svi blizu šaltera mogu vidjeti. Ana i Emir svoj raspored učenja pišu na tablu u kafiću kod Amire jer izgovoreni planovi pored prometnih stolova nestaju. Amira s table dane naglas čita i pita da li oblici ponedjeljak i srijeda za oba učenika i dalje vrijede. Napisan raspored zato početničko obećanje štiti od vedrog zaborava prometnog kafićkog jutra. Komšije se tokom tihih minuta prema tabli naginju i sedmicu učenja čitaju bez ikakvog pitanja paru danas.\n\nBosanska obećanja zvuče jače kad dan, mjesto i osoba za stolom stoje unutar jedne potpune rečenice u govoru. Oblik ana je obećala Emiru da će doći unutar obećanja nosi osobu u dativu umjesto ostavljanja dužnosti nejasnom. Emir sopstvenim oblikom obećao odgovara i petaknu dužnost s knjigom pred svima u kafiću prihvata. Taj imenovani zadatak zato od prijateljske namjere teže zvuči jer petakne knjige i srijedno pisanje pored pravih imena stoje. Komšije tu jasnoću čuju i paru više vjeruju jer dogovor danas više ne ovisi samo o pamćenju.\n\nRiječi za dane sedmice sarajevskom kafiću daju nježan ritam od pijačne subote do tihih ponedjeljnih jutara učenja zajedno. Tabla kod Amire pokazuje srijedu za pisanje, petak za knjige i subotu za šetnju pijacom s prijateljima danas. Učenici koji svoje planove za ponedjeljak i sljedeće sedmice na papir napišu zato istu disciplinu kafića posuđuju. Tabla pored šaltera zato bosanska obećanja uči bolje od tihe odluke šapnute same kod kuće. Početnik koji ritam table kopira napisanim danima više vjeruje nego nadanju tokom prometnih sedmica kafića.",
+    "imageId": "hero-restaurant-with-cool-decor-sarajevo-bosnia-38025"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. We agreed with each other",
+      "body": "Dogovoriti se builds a shared agreement with the reflexive perfect shape that already lives inside Mi smo se upoznali from earlier greetings. Mi smo se dogovorili da ćemo učiti bosanski puts smo and se together before dogovorili in second place today. Ana i Emir dogovorili su se shows the same helper cluster after a full pair subject at the café table. Learners therefore recognise the agreement before they even hear the infinitive ćemo učiti bosanski tomorrow morning. That opening shape therefore tells listeners that a shared duty is coming before any weekday is even named today.\n\nThe clause after da carries the future with ćemo, će, or ću plus an infinitive such as učiti, doći, or pisati. Ana je obećala Emiru da će doći gives the person in the dative before the future clause begins afterwards. Emir je obećao Ani da će donijeti knjigu answers with the masculine promise verb beside the same board. A listener can therefore track Ana feminine obećala and Emir masculine obećao inside one café conversation. Neighbours therefore hear a complete promise instead of a hopeful wish floating above the café tables this morning.\n\nWrite your own agreement sentence with mi smo se and a da clause before you trust the café board alone. Say mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću aloud with a partner today. Swap Ana and Emir shapes until obećala sam and obećao je both sound automatic in your mouth this morning. A spoken agreement written on the board therefore becomes a date that Amira can read back correctly tomorrow. Amira can then point at the chalk words whenever either learner starts guessing about tomorrow morning again today.",
+      "bodyBs": "Oblik dogovoriti se zajednički dogovor gradi refleksivnim oblikom u prošlom vremenu koji već živi unutar pozdrava mi smo se upoznali. Oblik mi smo se dogovorili da ćemo učiti bosanski oblike smo i se drži zajedno prije participa dogovorili danas. Oblik ana i emir dogovorili su se isti skup pomoćnih oblika pokazuje iza punog subjekta para za stolom kafića. Učenici zato dogovor prepoznaju prije nego sutra ujutro uopće čuju infinitiv ćemo učiti bosanski zajedno. Taj oblik zato najavljuje zajedničku dužnost svima za stolom danas.\n\nRečenica iza veznika da budućnost nosi s oblicima ćemo, će ili ću i infinitivom kao što su učiti, doći ili pisati. Oblik ana je obećala Emiru da će doći osobu u dativu daje prije nego buduća rečenica poslije počne. Oblik emir je obećao Ani da će donijeti knjigu uz istu tablu odgovara muškim glagolom obećanja danas. Slušalac zato unutar jednog razgovora u kafiću može pratiti Anino žensko obećala i Emirino muško obećao zajedno. Komšije zato čuju obećanje umjesto nejasne želje za stolom.\n\nSopstvenu rečenicu dogovora s oblikom mi smo se i rečenicom s da napišite prije nego sami tabli kafića povjerujete danas. Oblik mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću naglas s partnerom danas recite. Zamijenite oblike za Anu i Emira dok oblici obećala sam i obećao je ovog jutra u vašim ustima ne postanu automatski. Izgovoren dogovor napisan na tabli zato postaje datum koji Amira sutra može tačno pročitati naglas. Amira zatim kredom pokaže riječi kad učenik ponovo pogađa sutra.",
+      "tips": [
+        "Say Mi smo se dogovorili first so the reflexive agreement shape opens the sentence clearly today.",
+        "Add da ćemo plus an infinitive after the agreement so the shared action stands inside the sentence.",
+        "Write the finished agreement on the café board before you trust memory for tomorrow morning study."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. When and where tomorrow",
+      "body": "Future questions with kada and gdje turn a café promise into a schedule that both partners can read on the board. Kada ćeš doći sutra ujutro asks the arrival time with ćeš in second place before the infinitive doći. Gdje ćeš učiti bosanski asks the study place with the same helper shape before učiti afterwards today. Learners therefore practise the question word, the helper, and the infinitive inside one breath at the table. That shared order therefore makes kada questions easy to hear inside busy café noise this morning.\n\nAna asks kada ćeš doći na dogovor s Anom when Emir must name his morning arrival for tomorrow study. Emir answers Ja ću doći u kafić sutra ujutro rano with a full future sentence for the board. Amira follows Gdje ćeš pisati bilježnicu when the writing place still needs a café decision today. Every answer therefore repeats the infinitive from the question so the schedule stays visible to listeners afterwards. Amira therefore trusts the answer more because the whole schedule stands behind one complete spoken sentence.\n\nPractise ten kada questions and ten gdje questions with a partner before the board fills with weekday names. Swap ćeš questions for ću answers until honours for Ana, Emir, and Amira all sound natural in rotation. Add u ponedjeljak, u srijedu, u petak, and u subotu to answers so dates cannot blur together. A pair that asks kada and gdje cleanly can therefore hold any café study plan through the following week. Write ten answers beside ten questions before either partner looks at the chalk board again today.",
+      "bodyBs": "Pitanja o budućnosti s oblicima kada i gdje obećanje u kafiću pretvaraju u raspored koji oba partnera na tabli mogu pročitati. Pitanje kada ćeš doći sutra ujutro vrijeme dolaska pita s oblikom ćeš na drugom mjestu prije infinitiva doći. Pitanje gdje ćeš učiti bosanski mjesto učenja pita s istim pomoćnim oblikom prije oblika učiti poslije toga danas. Učenici zato za stolom u jednom dahu vježbaju upitnu riječ, pomoćni oblik i infinitiv zajedno. Taj redoslijed zato pitanja s kada čini lakim za čuti danas.\n\nAna pita kada ćeš doći na dogovor s anom kad Emir za sutrašnje učenje mora imenovati jutarnje vrijeme dolaska. Emir odgovara oblikom ja ću doći u kafić sutra ujutro rano punom rečenicom o budućnosti za tablu kafića. Amira nastavlja pitanjem gdje ćeš pisati bilježnicu kad mjesto pisanja u kafiću još treba odluku. Svaki odgovor zato infinitiv iz pitanja ponavlja da raspored poslije toga slušaocima ostane vidljiv u razgovoru. Amira zato odgovoru više vjeruje jer cijeli raspored iza rečenice stoji.\n\nPrije nego se tabla napuni imenima dana vježbajte deset pitanja s kada i deset pitanja s gdje s partnerom danas. Zamijenite pitanja s ćeš za odgovore s ću dok se oblici za Anu, Emira i Amiru u rotaciji ne čuju. Odgovorima dodajte oblike u ponedjeljak, u srijedu, u petak i u subotu da se datumi ne mogu pomiješati zajedno. Par koji čisto pita kada i gdje zato može držati svaki plan učenja u kafiću kroz sljedeću sedmicu govora. Napišite deset odgovora pored deset pitanja prije gledanja table.",
+      "tips": [
+        "Ask Kada ćeš doći with the question word first and the future helper in second place today.",
+        "Answer with a full ću sentence so Amira can read your arrival straight onto the board.",
+        "Add the weekday to every answer so Wednesday writing never blurs into Saturday market plans."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. The schedule on the café board",
+      "body": "Ana arrives at Amira café with a notebook and a promise verb ready for serious study planning this morning. Emir sits across the small table and asks Kada ćemo učiti bosanski sutra ujutro u kafiću ovdje together. Ana answers Mi smo se dogovorili da ćemo učiti bosanski zajedno svako jutro u kafiću from today onward. Amira listens from the counter because a written schedule will soon replace cheerful guessing at her café tables. The notebook stays open between them while pencils wait beside two small cups of kahva this morning.\n\nAna writes ponedjeljak, srijeda, petak, and subota on the tabla herself while Emir reads each weekday aloud behind her. She adds Obećala sam Emiru da ću doći u kafić sutra ujutro rano beside his name in white chalk. Emir answers Ja sam obećao Ani da ću donijeti knjigu u kafić u srijedu rano ujutro for Friday duty. Mrvica sleeps on the notebook corner and treats the new schedule as warm café furniture for the morning. Chalk dust softens both names because friendship writes better than strict classroom rules inside this café today.\n\nAmira reads Raspored na tabli pokazuje Emiru kada Ana dolazi u kafić ujutro from the board to both learners aloud. Ana closes with U redu je, Emire, raspored na tabli je jasan svima u kafiću danas for the whole table. Emir promises Sljedeće sedmice ćemo učiti bosanski svako jutro u kafiću zajedno opet before the kahva arrives. A schedule written together therefore carries Ana through the week without another vague promise at the café counter. Tomorrow morning study therefore begins inside a sentence that everybody at the table already heard today.",
+      "bodyBs": "Ana u kafić kod Amire dolazi s bilježnicom i glagolom obećanja spremnim za ozbiljno planiranje učenja ovog jutra. Emir sjedi preko malog stola i pita kada ćemo učiti bosanski sutra ujutro u kafiću ovdje zajedno danas. Ana odgovara mi smo se dogovorili da ćemo učiti bosanski zajedno svako jutro u kafiću od danas nadalje. Amira sa šaltera sluša jer će napisani raspored uskoro kod njenih stolova kafića zamijeniti veselo pogađanje. Bilježnica ostaje otvorena između njih dok olovke čekaju pored kahve.\n\nAna sama na tablu piše ponedjeljak, srijeda, petak i subota dok Emir iza nje svaki dan naglas čita. Ona pored njegovog imena bijelom kredom dodaje obećala sam Emiru da ću doći u kafić sutra ujutro rano. Emir odgovara ja sam obećao Ani da ću donijeti knjigu u kafić u srijedu rano ujutro za petaknu dužnost. Mrvica spava na uglu bilježnice i novi raspored tretira kao topao namještaj kafića za to jutro. Kreda oba imena ublažava jer prijateljstvo unutar kafića piše bolje od pravila.\n\nAmira oboma učenicima naglas s table čita raspored na tabli pokazuje Emiru kada ana dolazi u kafić ujutro. Ana za cijeli sto zatvara s u redu je, emire, raspored na tabli je jasan svima u kafiću danas. Emir prije dolaska kahve obećava sljedeće sedmice ćemo učiti bosanski svako jutro u kafiću zajedno opet. Zajedno napisan raspored zato Anu kroz sedmicu nosi bez još jednog nejasnog obećanja na šalteru kafića danas. Sutra ujutro zato uči unutar rečenice koju je cijeli sto danas čuo.",
+      "tips": [
+        "Ask Kada ćemo učiti before writing so the study time belongs to the whole table today.",
+        "Write ponedjeljak through subota on the board while a partner reads each weekday aloud.",
+        "Close with U redu je and the full schedule sentence before Amira reads the board back."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Obećanja i dogovori",
+    "setting": "Amira café on a quiet morning before the rush when Ana and Emir sit across the small table with notebooks, pencils, and one honest study question between them. The café board beside the counter stands empty and waits for white chalk, weekday names, and two careful promises written where everybody can read them tomorrow. Amira watches from the counter with kahva in hand while Mrvica claims the warm notebook corner beside the window for her morning nap in the sun.",
+    "imageId": "conversation-a-well-known-coffee-terrace-46610470381-jpg",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Emire, kada ćemo učiti bosanski sutra ujutro u kafiću ovdje?",
+        "english": "Emir, when will we study Bosnian tomorrow morning in the café here together?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mi ćemo učiti bosanski u ponedjeljak ujutro u kafiću zajedno s tobom.",
+        "english": "We will study Bosnian on Monday morning in the café together with you yourself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje ćeš pisati bilježnicu olovkom sutra ujutro u kafiću ovdje?",
+        "english": "Where will you write the notebook with a pencil tomorrow morning in the café here?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja ću pisati bilježnicu na stolu kod prozora u kafiću sutra ujutro.",
+        "english": "I will write the notebook on the table by the window in the café tomorrow morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mi smo se dogovorili da ćemo učiti bosanski zajedno svako jutro ovdje.",
+        "english": "We agreed with each other that we will study Bosnian together every morning here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam obećao Ani da ću donijeti knjigu u kafić u srijedu rano.",
+        "english": "I promised Ana that I will bring a book to the café on Wednesday early."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Raspored na tabli pomaže svima u kafiću da znaju svoje dane jasno.",
+        "english": "The schedule on the board helps everybody in the café know their days clearly."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "U srijedu ću ja pisati bilježnicu olovkom u kafiću sama ujutro.",
+        "english": "On Wednesday I will write the notebook with a pencil in the café alone morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Kada ćeš doći na pijacu u subotu ujutro s Amirom zajedno ovdje?",
+        "english": "When will you come to the market on Saturday morning with Amira together here?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću doći na pijacu u subotu rano ujutro s Emirom zajedno opet.",
+        "english": "I will come to the market on Saturday early morning with Emir together again."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Vaše obećanje stoji u bilježnici kao kahva u šoljici ovdje danas.",
+        "english": "Your promise stands in the notebook like coffee in a small cup here today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "U redu je, Emire, raspored na tabli je jasan svima u kafiću danas.",
+        "english": "It is all right, Emir, the schedule on the board is clear to everybody today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sljedeće sedmice ćemo učiti bosanski svako jutro u kafiću zajedno opet.",
+        "english": "Next week we will study Bosnian every morning in the café together again ourselves."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau, raspored je moj!",
+        "english": "Meow, the schedule is mine!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the day and question word",
+      "prompt": "Match each weekday or question word from the schedule lesson to its English meaning.",
+      "items": [
+        {
+          "left": "ponedjeljak",
+          "right": "Monday"
+        },
+        {
+          "left": "srijeda",
+          "right": "Wednesday"
+        },
+        {
+          "left": "petak",
+          "right": "Friday"
+        },
+        {
+          "left": "subota",
+          "right": "Saturday"
+        },
+        {
+          "left": "sutra",
+          "right": "tomorrow"
+        },
+        {
+          "left": "danas",
+          "right": "today"
+        },
+        {
+          "left": "kada",
+          "right": "when, question word"
+        },
+        {
+          "left": "gdje",
+          "right": "where, question word"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the promise form",
+      "prompt": "Match each promise or agreement form to the words it says in English.",
+      "items": [
+        {
+          "left": "dogovorili smo se",
+          "right": "we agreed with each other"
+        },
+        {
+          "left": "obećala sam",
+          "right": "I promised, a woman speaking"
+        },
+        {
+          "left": "obećao je",
+          "right": "he promised, a man speaking"
+        },
+        {
+          "left": "ćemo učiti",
+          "right": "we will study"
+        },
+        {
+          "left": "ćeš doći",
+          "right": "you will come"
+        },
+        {
+          "left": "ću pisati",
+          "right": "I will write"
+        },
+        {
+          "left": "raspored",
+          "right": "schedule on the board"
+        },
+        {
+          "left": "obećanje",
+          "right": "promise, the noun itself"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write to agree with each other in Bosnian for dogovoriti se.",
+      "hint": "Reflexive verb with se after it",
+      "answer": "dogovoriti se"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write to promise in Bosnian as the verb before past forms.",
+      "hint": "Infinitive obećati for promising",
+      "answer": "obećati"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write agreement in Bosnian for dogovor in a sentence.",
+      "hint": "Emir was late na dogovor",
+      "answer": "dogovor"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write promise as a noun in Bosnian for obećanje.",
+      "hint": "Her promise helps Emir sleep",
+      "answer": "obećanje"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write when as a question word in Bosnian for kada.",
+      "hint": "Kada ćeš doći tomorrow question",
+      "answer": "kada"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write where as a question word in Bosnian for gdje.",
+      "hint": "Gdje ćeš učiti question word",
+      "answer": "gdje"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write tomorrow in Bosnian for sutra in a sentence.",
+      "hint": "Sutra ću učiti tomorrow study",
+      "answer": "sutra"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write next week in Bosnian as one phrase for sljedeća sedmica.",
+      "hint": "Next week study phrase",
+      "answer": "sljedeća sedmica"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write Monday in U ___ ćemo učiti bosanski ujutro.",
+      "hint": "Weekday word ponedjeljak",
+      "answer": "ponedjeljak"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write Wednesday in U ___ će Ana pisati bilježnicu.",
+      "hint": "Weekday word srijeda",
+      "answer": "srijeda"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write Friday in U ___ će Emir donijeti knjigu.",
+      "hint": "Weekday word petak",
+      "answer": "petak"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write Saturday in U ___ ćemo ići na pijacu.",
+      "hint": "Weekday word subota",
+      "answer": "subota"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write board in Ana je napisala raspored na ___ danas.",
+      "hint": "Accusative tablu after na",
+      "answer": "tablu"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write schedule in Bosnian for raspored on the board.",
+      "hint": "Schedule shows Ana arrival",
+      "answer": "raspored"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write notebook in Bosnian for bilježnica in a sentence.",
+      "hint": "Ana piše bilježnicu olovkom",
+      "answer": "bilježnica"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write we agreed to study Bosnian tomorrow morning in Bosnian.",
+      "hint": "Mi smo se dogovorili plus da ćemo",
+      "answer": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I promised Emir that I will come tomorrow morning in Bosnian.",
+      "hint": "Obećala sam Emiru plus da ću",
+      "answer": "Obećala sam Emiru da ću doći sutra ujutro."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write when will you come to the café tomorrow morning in Bosnian.",
+      "hint": "Kada ćeš doći plus u kafić sutra",
+      "answer": "Kada ćeš doći u kafić sutra ujutro?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "A café board turns promises into dates",
+      "body": "A café board turns a spoken promise into a date because everybody near the counter can read the weekdays tomorrow morning. Ana and Emir write ponedjeljak, srijeda, petak, and subota on the tabla instead of trusting cheerful memory alone. Amira reads the schedule aloud from behind the counter and asks whether each study morning still stands for both learners. A public board therefore protects a beginner agreement from the forgetfulness of a crowded Sarajevo café morning daily.\n\nNeighbours who drink kahva beside the board also learn the pair study rhythm without anybody announcing it loudly. That quiet visibility makes lateness harder because Wednesday writing stands in chalk where Saturday market plans cannot hide. Emir therefore arrives with his promised book on Friday morning before Amira finishes reading the board aloud today. Learners who copy that board habit gain a Bosnian promise tool that works inside any café in Bosnia.",
+      "bodyBs": "Tabla u kafiću izgovoreno obećanje pretvara u datum jer sutra ujutro svi blizu šaltera dane mogu pročitati. Ana i Emir na tablu pišu ponedjeljak, srijeda, petak i subota umjesto vjerovanja vedrom pamćenju samom. Amira raspored sa šaltera naglas čita i pita da li svako jutro učenja za oba učenika i dalje vrijedi. Javna tabla zato dogovor početnika štiti od zaborava prometnog sarajevskog jutra u kafiću svaki dan.\n\nKomšije koje pored table piju kahvu također bez glasne najave uče ritam učenja para u kafiću. Ta tiha vidljivost kašnjenje čini težim jer srijedno pisanje kredom stoji gdje se subotnji planovi pijace ne mogu sakriti. Emir zato s obećanom knjigom u petak ujutro stiže prije nego Amira danas čitanje table naglas završi. Učenici koji tu naviku table kopiraju dobijaju alat obećanja koji u bilo kojem kafiću u Bosni radi.",
+      "imageId": "funfact-sarajevo-old-city-hallimg-1322-jpg"
+    },
+    {
+      "title": "Written promises hold better than spoken ones",
+      "body": "Written promises hold better than spoken ones in a café because chalk on a board outlives a busy morning conversation. Ana writes her srijeda writing duty beside Emir name so Wednesday cannot quietly become Saturday by accident. Emir reads his Friday book promise in white chalk and arrives early with the book in his bag anyway. Amira smiles because the board remembers both duties more honestly than either learner memory could today.\n\nBosnian speakers trust named days more than vague tomorrow plans at café tables across Sarajevo every week. A promise with ponedjeljak in front therefore sounds serious before the future verb even arrives in the sentence. Learners who write obećala sam and obećao je beside weekday names own a complete promise shape at once. Mrvica also trusts the board less because chalk schedules cannot warm her notebook corner during morning naps.",
+      "bodyBs": "Napisana obećanja u kafiću drže bolje od izgovorenih jer kreda na tabli nadživi prometni razgovor toga jutra. Ana svoju srijednu dužnost pisanja pored Emirinog imena piše da srijeda slučajno tiho ne postane subota. Emir svoje obećanje za knjigu u petak bijelom kredom čita i s knjigom u torbi ipak rano stiže. Amira se smiješi jer tabla obje dužnosti pamti poštenije nego što bi pamćenje ijednog učenika danas moglo.\n\nBosanski govornici u sarajevskim kafićima svake sedmice imenovanim danima više vjeruju nego nejasnim planovima za sutra. Obećanje s oblikom ponedjeljak naprijed zato zvuči ozbiljno prije nego budući glagol u rečenicu uopće stigne. Učenici koji oblike obećala sam i obećao je pored imena dana napišu odjednom posjeduju potpun oblik obećanja. Mrvica također tabli manje vjeruje jer raspored kredom tokom jutarnjeg drijemanja njen ugao bilježnice ne može grijati."
+    },
+    {
+      "title": "Weekday words carry the café week",
+      "body": "Weekday words carry a Bosnian café week because ponedjeljak opens study, srijeda holds writing, and subota belongs to the pijaca. Ana learns that u ponedjeljak and u srijedu stand before the future verb when a day opens the whole sentence. Emir learns that u petak carries his book duty while u subotu carries the market walk with Amira together. Amira reads all four weekdays from the board so learners hear the week as one spoken rhythm at the table.\n\nSarajevo cafés therefore teach calendar Bosnian without a classroom calendar page above the counter at all. A learner who says kada ćemo učiti and gdje ćemo pisati owns the two questions every schedule needs. Those questions plus weekday answers turn vague good intentions into visible chalk duties for everybody near the counter. Mrvica prefers Saturday because the café board promises market sounds instead of quiet notebook writing that morning.",
+      "bodyBs": "Riječi za dane sedmice nose sedmicu bosanskog kafića jer ponedjeljak otvara učenje, srijeda drži pisanje i subota pripada pijaci. Ana uči da oblici u ponedjeljak i u srijedu stoje prije budućeg glagola kad dan cijelu rečenicu otvara. Emir uči da oblik u petak nosi njegovu dužnost s knjigom dok oblik u subotu nosi šetnju pijacom s Amirom zajedno. Amira s table sva četiri dana naglas čita da učenici sedmicu za stolom čuju kao jedan ritam.\n\nSarajevski kafići zato kalendarski bosanski uče bez ikakve kalendarske stranice iznad šaltera uopće. Učenik koji kaže kada ćemo učiti i gdje ćemo pisati posjeduje dva pitanja koja svaki raspored treba. Ta pitanja s odgovorima o danima nejasne dobre namjere pretvaraju u dužnosti kredom za sve blizu šaltera. Mrvica subotu voli više jer tabla kafića to jutro umjesto tihog pisanja u bilježnicu obećava zvukove pijace."
+    },
+    {
+      "title": "Study schedules live happily in cafés",
+      "body": "Study schedules live happily in Sarajevo cafés because kahva, chalk, notebooks, and kind listeners share one small table. Ana and Emir bring dictionaries to Amira table instead of hiding their learning inside a silent room at home alone. Amira reads their board aloud like a menu and treats weekday study duties as seriously as fresh kahva orders. A learner therefore risks mistakes in public while the schedule keeps tomorrow study time safely written down.\n\nThat public rhythm suits beginners because neighbours hear kada and gdje questions long before formal lessons begin anywhere. Ana answers with ću and ćemo shapes while Emir listens for obećao beside her obećala in the chalk list. Mrvica applauds nobody and sleeps through both promises because cat schedules prefer cream to weekday chalk entirely. Sarajevo cafés thus become forgiving study rooms where written promises teach Bosnian more vividly than silent resolutions.",
+      "bodyBs": "Rasporedi učenja sretno žive u sarajevskim kafićima jer kahva, kreda, bilježnice i ljubazni slušaoci dijele jedan mali sto. Ana i Emir u kafić kod Amire rječnike donose umjesto skrivanja učenja unutar tihe sobe. Amira njihov raspored naglas čita kao jelovnik i dužnosti učenja po danima tretira ozbiljno kao narudžbe svježe kahve. Učenik zato dok raspored sutrašnje vrijeme učenja napisano čuva greške pred ljudima riskira u javnosti.\n\nTaj javni ritam početnicima odgovara jer komšije pitanja s kada i gdje čuju prije formalnih lekcija bilo gdje. Ana s oblicima ću i ćemo odgovara dok Emir u listi kredom sluša oblik obećao pored njenog obećala. Mrvica nikome ne plješće i kroz oba obećanja spava jer mačji rasporedi kremu vole više od kredom pisanih dana. Sarajevski kafići zato postaju opraštajuće sobe za učenje gdje napisana obećanja bosanski uče življe od tihe odluke same."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 13"
+    },
+    {
+      "label": "Next. Lesson 14. Ponavljanje",
+      "url": "/learn",
+      "note": "Review comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 13 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does dogovoriti se mean when Ana and Emir fix a study time together?",
+        "options": [
+          "To eat lunch alone",
+          "To agree with each other",
+          "To write a letter",
+          "To break a cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dogovoriti se means to agree with each other and mi smo se dogovorili da ćemo učiti bosanski names their shared study plan. Smo se inside the sentence shows the reflexive shape that returns the agreement to the pair today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "What does obećati mean in a café promise about tomorrow morning study?",
+        "options": [
+          "To promise something clearly",
+          "To forget a ticket",
+          "To spill fresh kahva",
+          "To close the café door"
+        ],
+        "correctIndex": 0,
+        "explanation": "Obećati means to promise something clearly and ana je obećala Emiru da će doći carries her duty toward Emir. The dative Emiru names the person who receives the promise inside that sentence today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Which sentence correctly says that we agreed to study Bosnian tomorrow morning?",
+        "options": [
+          "Mi sam se dogovorili da ćemo učiti bosanski sutra",
+          "Mi smo se dogovorila da ćemo učiti bosanski sutra",
+          "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro",
+          "Mi smo se dogovorili da ću učiti bosanski sutra ujutro"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro keeps smo se together before dogovorili in second place. Ćemo plus učiti carries the shared future action after the da clause opener today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "How do you ask when you will come to the café tomorrow morning?",
+        "options": [
+          "Kada sam ćeš doći u kafić sutra ujutro",
+          "Kada ćeš doći u kafić sutra ujutro",
+          "Kada ćeš došla u kafić sutra ujutro",
+          "Kada je ćeš doći u kafić sutra ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kada ćeš doći u kafić sutra ujutro puts kada first and ćeš second before the infinitive doći in the question. Ana uses that shape when Emir must name his study arrival time tomorrow morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly asks where Emir will wait for Ana on Wednesday?",
+        "options": [
+          "Gdje će Emir čekati Anu u srijedu ujutro ovdje",
+          "Gdje ćeš Emir čekati Anu u srijedu ujutro ovdje",
+          "Gdje je Emir čekati Anu u srijedu ujutro ovdje",
+          "Gdje sam Emir čekati Anu u srijedu ujutro ovdje"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gdje će Emir čekati Anu u srijedu ujutro ovdje asks where with će before the named subject Emir in the question. The weekday srijeda inside the question fixes the promised Wednesday meeting place today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What does ponedjeljak mean on the café study schedule board?",
+        "options": [
+          "Tuesday morning market",
+          "Friday book duty",
+          "Saturday pijaca walk",
+          "Monday study morning"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ponedjeljak means Monday and u ponedjeljak ćemo učiti bosanski opens the study week on the board schedule. Amira reads that Monday duty aloud before Wednesday writing and Friday book tasks today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "What does srijeda mean in Ana Wednesday writing duty on the board?",
+        "options": [
+          "Wednesday, the writing day",
+          "Thursday, the market day",
+          "Sunday, the rest day",
+          "Friday, the book day"
+        ],
+        "correctIndex": 0,
+        "explanation": "Srijeda means Wednesday and u srijedu će Ana pisati bilježnicu shows her Wednesday writing duty on the schedule. Emiru Friday book duty stands beside Wednesday writing in the same chalk list today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "What does tabla mean beside the counter in Amira café this morning?",
+        "options": [
+          "A small kahva cup",
+          "A café door latch",
+          "A board for writing",
+          "A market basket"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tabla means a board for writing and ana je napisala raspored na tablu shows the schedule written in chalk today. That public board lets Amira read every study duty aloud for both learners.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which sentence correctly says that Ana wrote the agreement on the board today?",
+        "options": [
+          "Ana je napisala dogovor na tablu danas ujutro",
+          "Ana je napisao dogovor na tablu danas ujutro",
+          "Ana sam napisala dogovor na tablu danas ujutro",
+          "Ana je napisali dogovor na tablu danas ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana je napisala dogovor na tablu u kafiću danas ujutro matches a feminine writer with napisala in the sentence. Tablu stays accusative because Ana wrote the agreement onto the board surface today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "What does obećanje mean as a noun beside the study schedule?",
+        "options": [
+          "A forgotten ticket",
+          "A promise itself",
+          "A spilled drink",
+          "A closed notebook"
+        ],
+        "correctIndex": 1,
+        "explanation": "Obećanje means a promise itself and anino obećanje pomaže Emiru shows the noun helping Emir rest calmly tonight. Ana promise written on the board therefore protects Emir from guessing about tomorrow morning study.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Which sentence correctly says that Ana promised Emir she will come tomorrow?",
+        "options": [
+          "Ana je obećao Emiru da će doći sutra",
+          "Ana sam obećala Emiru da će doći sutra",
+          "Ana je obećala Emiru da će doći sutra ujutro",
+          "Ana je obećala Emir da će doći sutra ujutro"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana je obećala Emiru da će doći sutra ujutro matches obećala with a feminine promiser and Emiru in the dative. Da će doći after the promise verb carries her future arrival toward Emir tomorrow.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What does sljedeća sedmica add to a promise about future study mornings?",
+        "options": [
+          "Next week beyond tomorrow",
+          "Yesterday market walk",
+          "Today broken cup",
+          "Tonight late kahva"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sljedeća sedmica means next week and ana će učiti bosanski sljedeće sedmice stretches study beyond a single tomorrow. Emir therefore hears a whole week of mornings instead of one vague promise today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "How does Ana ask Emir about the study time in the dialogue?",
+        "options": [
+          "Šta se dogodilo na tvom stolu danas ovdje",
+          "Kada ćemo učiti bosanski sutra ujutro u kafiću",
+          "Gdje si razbila šoljicu danas ujutro ovdje",
+          "Da li si prolila kahvu po stolu danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kada ćemo učiti bosanski sutra ujutro u kafiću ovdje opens the dialogue with a when question about shared study tomorrow. Emir then answers with a Monday morning sentence that Amira can write on the board afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Which dialogue question asks where the notebook writing will happen tomorrow?",
+        "options": [
+          "Šta si radila jučer u kafiću sama ovdje",
+          "Kada ćeš doći u kafić sutra ujutro rano",
+          "Da li si zaboravila kartu kod kuće danas",
+          "Gdje ćeš pisati bilježnicu sutra ujutro u kafiću"
+        ],
+        "correctIndex": 3,
+        "explanation": "Gdje ćeš pisati bilježnicu sutra ujutro u kafiću ovdje asks the writing place with ćeš before pisati in the question. Emir answers about the table by the window so the board schedule stays clear today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "Why does the café board help a study promise in this lesson?",
+        "options": [
+          "It hides the schedule",
+          "Everybody can read the dates",
+          "It closes the café early",
+          "It orders fresh kahva"
+        ],
+        "correctIndex": 1,
+        "explanation": "Everybody can read the dates on the board because ana je napisala raspored na tablu makes the schedule public today. Amira then reads weekday duties aloud so neither learner must trust memory alone tomorrow.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "What makes a Bosnian café promise sound stronger at the table?",
+        "options": [
+          "Day, place, and person named",
+          "A louder voice alone",
+          "A bigger kahva cup",
+          "A faster notebook"
+        ],
+        "correctIndex": 0,
+        "explanation": "Day, place, and person named make the promise complete because ana je obećala Emiru da će doći carries all three parts. Neighbours trust that sentence more than a vague tomorrow promise beside the counter today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "What does subota mean in the Saturday market part of the schedule?",
+        "options": [
+          "Monday study morning",
+          "Wednesday writing duty",
+          "Saturday market morning",
+          "Friday book delivery"
+        ],
+        "correctIndex": 2,
+        "explanation": "Subota means Saturday and u subotu ćemo ići na pijacu places the market walk at the end of the study week. Ana therefore learns Saturday sounds belong to the pijaca instead of notebook writing today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q18",
+        "question": "What does petak mean in Emir Friday book promise?",
+        "options": [
+          "Wednesday, the writing day",
+          "Friday, the book day",
+          "Monday, the start day",
+          "Saturday, the market day"
+        ],
+        "correctIndex": 1,
+        "explanation": "Petak means Friday and emir je obećao Ani da će donijeti knjigu places his book duty on Friday morning. U petak inside future sentences therefore carries that delivery promise through the week today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Which form correctly carries we will study tomorrow morning in the café?",
+        "options": [
+          "Ćemo učiti bosanski sutra ujutro u kafiću",
+          "Ćemo učila bosanski sutra ujutro u kafiću",
+          "Ću učiti bosanski sutra ujutro u kafiću mi",
+          "Smo učiti bosanski sutra ujutro u kafiću mi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ćemo učiti bosanski sutra ujutro u kafiću pairs the we future helper with the infinitive učiti in the sentence. Mi smo se dogovorili da ćemo učiti therefore closes the agreement clause correctly today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "What does raspored mean on the tabla beside the counter?",
+        "options": [
+          "A spilled kahva stain",
+          "A notebook pencil",
+          "A market basket",
+          "A schedule everyone reads"
+        ],
+        "correctIndex": 3,
+        "explanation": "Raspored means a schedule everyone reads and raspored na tabli pokazuje Emiru shows Ana arrival written clearly. Amira reads that schedule aloud so weekday duties cannot blur together this week.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q21",
+        "question": "What does bilježnica mean in Ana writing sentences every morning?",
+        "options": [
+          "A café board",
+          "A notebook for writing",
+          "A pijaca basket",
+          "A kahva tray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bilježnica means a notebook for writing and ana piše bilježnicu olovkom shows the object she fills every morning. Bilježnicu stays accusative because Ana writes inside the notebook itself today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "How does Ana accept the finished schedule in the dialogue closing?",
+        "options": [
+          "U redu je, Emire, raspored na tabli je jasan",
+          "U redu sam, Emire, raspored na tabli je jasan",
+          "U redu je, raspored, tabla na tabli je jasan",
+          "U redu je, Emire, raspored sam tabli je jasan"
+        ],
+        "correctIndex": 0,
+        "explanation": "U redu je, Emire, raspored na tabli je jasan svima u kafiću danas closes the schedule agreement kindly for the table. Ana therefore accepts the chalk plan without adding another vague promise afterwards today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does učiti mean in the study schedule sentences of this lesson?",
+        "options": [
+          "To break a cup",
+          "To spill kahva",
+          "To learn, to study",
+          "To forget a ticket"
+        ],
+        "correctIndex": 2,
+        "explanation": "Učiti means to learn, to study and ana uči bosanski u kafiću svako jutro shows her daily café study habit. Ćemo učiti after dogovorili therefore carries the agreed future study action tomorrow.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q24",
+        "question": "What does the lesson teach about studying inside a Sarajevo café?",
+        "options": [
+          "Hide learning at home",
+          "Share schedules in public",
+          "Forget weekday promises",
+          "Blame the café board"
+        ],
+        "correctIndex": 1,
+        "explanation": "Share schedules in public turns café neighbours into kind witnesses because raspored na tabli pokazuje Emiru kada Ana dolazi. That visibility therefore teaches promises better than a private resolution whispered alone at home today.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "dogovoriti se",
+      "english": "to agree with each other, to arrange",
+      "partOfSpeech": "verb",
+      "day": 13
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "partOfSpeech": "verb",
+      "day": 13
+    },
+    {
+      "bosnian": "dogovor",
+      "english": "agreement, arrangement",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "obećanje",
+      "english": "promise",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "kada",
+      "english": "when, question word",
+      "partOfSpeech": "adverb",
+      "day": 13
+    },
+    {
+      "bosnian": "gdje",
+      "english": "where, question word",
+      "partOfSpeech": "adverb",
+      "day": 13
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "partOfSpeech": "adverb",
+      "day": 13
+    },
+    {
+      "bosnian": "sljedeća sedmica",
+      "english": "next week",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "ponedjeljak",
+      "english": "Monday",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "srijeda",
+      "english": "Wednesday",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "petak",
+      "english": "Friday",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "subota",
+      "english": "Saturday",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "tabla",
+      "english": "board, blackboard",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "bilježnica",
+      "english": "notebook",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "raspored",
+      "english": "schedule, timetable",
+      "partOfSpeech": "noun",
+      "day": 13
+    },
+    {
+      "bosnian": "učiti",
+      "english": "to learn, to study",
+      "partOfSpeech": "verb",
+      "day": 13
+    }
+  ],
+  "images": [
+    {
+      "id": "detail-cafe-menu-unsplash-jpg",
+      "alt": "Kilim palette polygon painting of a café chalkboard menu beside a blurred street with a bicycle in the foreground.",
+      "localPath": "/images/book2/day-13-detail-cafe-menu-unsplash-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Cafe_menu_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACafe_menu_%28Unsplash%29.jpg",
+      "author": "Peter Miranda petermiranda",
+      "license": "CC0",
+      "credit": "Cafe menu chalkboard"
+    },
+    {
+      "id": "hero-restaurant-with-cool-decor-sarajevo-bosnia-38025",
+      "alt": "Kilim palette polygon painting of an ornate café doorway with red and green umbrellas and outdoor tables in Sarajevo.",
+      "localPath": "/images/book2/day-13-hero-restaurant-with-cool-decor-sarajevo-bosnia-38025.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Restaurant_with_Cool_Decor%2C_Sarajevo%2C_Bosnia_%283802594664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ARestaurant_with_Cool_Decor%2C_Sarajevo%2C_Bosnia_%283802594664%29.jpg",
+      "author": "Peretz Partensky from San Francisco, USA",
+      "license": "CC BY-SA 2.0",
+      "credit": "Restaurant interior, Sarajevo"
+    },
+    {
+      "id": "conversation-a-well-known-coffee-terrace-46610470381-jpg",
+      "alt": "Kilim palette polygon painting of the Café de Flore terrace with seated patrons, a waiter, and a pigeon in Paris.",
+      "localPath": "/images/book2/day-13-conversation-a-well-known-coffee-terrace-46610470381-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/A_well-known_coffee_terrace_%2846610470381%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AA_well-known_coffee_terrace_%2846610470381%29.jpg",
+      "author": "madras91",
+      "license": "CC BY 2.0",
+      "credit": "Coffee terrace"
+    },
+    {
+      "id": "funfact-sarajevo-old-city-hallimg-1322-jpg",
+      "alt": "Kilim palette polygon painting of Sarajevo city hall beside the Miljacka river with its bridge in the foreground.",
+      "localPath": "/images/book2/day-13-funfact-sarajevo-old-city-hallimg-1322-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sarajevo_old_city_hallIMG_1322.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_old_city_hallIMG_1322.JPG",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sarajevo old town"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Zdravo, Emire! Drago mi je da smo se upoznali.",
+        "english": "Hello, Emir! I am glad that we have met."
+      },
+      {
+        "bosnian": "Dobar dan! Ja sam Ana i prvi put sam u Sarajevu.",
+        "english": "Good day! I am Ana and this is my first time in Sarajevo."
+      },
+      {
+        "bosnian": "Doviđenja! Vidimo se sutra ujutro ovdje.",
+        "english": "Goodbye! We will see each other tomorrow morning here."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Promise a study time with Obećala sam da ću plus an infinitive and a weekday phrase aloud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write dogovorili smo se, obećala sam, and obećao je beside Ana and Emir correctly today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite Mi smo se dogovorili partneru i odgovorite na pitanja kada i gdje naglas u razgovoru.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every kada, gdje, and obećao without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

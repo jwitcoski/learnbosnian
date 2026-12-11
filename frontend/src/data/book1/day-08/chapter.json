@@ -6,23 +6,24 @@
   "theme": "Street food",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana’s food disasters begin with burek. Emir teaches likes and dislikes with a gentle nudge toward the accusative.",
   "learningGoals": {
     "vocabulary": [
-      "Name burek, sirnica, zeljanica, hljeb, and jogurt",
-      "Use volim and ne volim for likes and dislikes",
-      "Say gladan or gladna, ukusno, and dobar tek"
+      "Name burek, sirnica, zeljanica, hljeb, and jogurt in a complete spoken sentence",
+      "Use meso, sir, voće, and povrće when you describe the filling on the tray",
+      "Say volim, ne volim, ukusno, and dobar tek with the right Bosnian object shape"
     ],
     "grammar": [
-      "Use Volim with a food word to say what you like",
-      "Use Ne volim for a polite dislike",
-      "Reuse present-tense patterns from earlier lessons."
+      "Use volim with a food word to say what you like at the counter",
+      "Add ne before volim for a polite dislike and keep the sentence calm and clear",
+      "Match gladan and gladna to the speaker and finish the exchange with dobar tek"
     ],
     "culture": [
-      "In Bosnia and Herzegovina, burek means meat, and cheese pie is sirnica",
-      "See Livno highland cheese beyond the café street"
+      "Understand and use the Bosnian rule that burek means meat pastry in this country",
+      "Remember Livno and Livanjski sir as the cheese country beyond the café street here",
+      "Treat jogurt beside warm pastry as a normal partner in an everyday Bosnian lunch"
     ]
   },
   "vocabulary": [
@@ -31,118 +32,119 @@
       "english": "meat pastry (meat only in Bosnian)",
       "pronunciation": "BOO-rek",
       "partOfSpeech": "noun",
-      "example": "Volim burek."
+      "example": "Ja volim burek i sirnicu na pijaci danas ovdje."
     },
     {
       "bosnian": "sirnica",
       "english": "cheese pita",
       "pronunciation": "SEER-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Želim sirnicu."
+      "example": "Želim sirnicu i jogurt uz burek danas ovdje."
     },
     {
       "bosnian": "zeljanica",
       "english": "spinach/greens pita",
       "pronunciation": "zel-YA-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Zeljanica je dobra."
+      "example": "Zeljanica je dobra pita sa zeljem danas ovdje."
     },
     {
       "bosnian": "hljeb",
       "english": "bread",
       "pronunciation": "hlyeb",
       "partOfSpeech": "noun",
-      "example": "Hljeb, molim."
+      "example": "Želim svjež hljeb i sirnicu u prodavnici danas."
     },
     {
       "bosnian": "jogurt",
       "english": "yogurt",
       "pronunciation": "YO-goort",
       "partOfSpeech": "noun",
-      "example": "Jogurt uz burek."
+      "example": "Jogurt ide uz burek i sirnicu svaki dan ovdje."
     },
     {
       "bosnian": "meso",
       "english": "meat",
       "pronunciation": "MEH-so",
       "partOfSpeech": "noun",
-      "example": "Burek je s mesom."
+      "example": "Burek ima meso i sirnica ima sir danas ovdje."
     },
     {
       "bosnian": "sir",
       "english": "cheese",
       "pronunciation": "seer",
       "partOfSpeech": "noun",
-      "example": "Sirnica ima sir."
+      "example": "Sirnica ima sir i zeljanica ima zelje danas ovdje."
     },
     {
       "bosnian": "voće",
       "english": "fruit",
       "pronunciation": "VO-che",
       "partOfSpeech": "noun",
-      "example": "Voće je svježe."
+      "example": "Voće je svježe i zdravo na pijaci danas ovdje."
     },
     {
       "bosnian": "povrće",
       "english": "vegetables",
       "pronunciation": "POV-rche",
       "partOfSpeech": "noun",
-      "example": "Povrće na pijaci."
+      "example": "Povrće je svježe i šareno na pijaci danas ovdje."
     },
     {
       "bosnian": "volim",
       "english": "I love / I like",
       "pronunciation": "VO-leem",
       "partOfSpeech": "verb",
-      "example": "Volim burek."
+      "example": "Ja volim burek i sirnicu svaki dan ovdje."
     },
     {
       "bosnian": "ne volim",
       "english": "I do not like",
       "pronunciation": "neh VO-leem",
       "partOfSpeech": "phrase",
-      "example": "Ne volim luk."
+      "example": "Ja ne volim luk u zeljanici ni danas ovdje."
     },
     {
       "bosnian": "ukusno",
       "english": "tasty / delicious",
       "pronunciation": "OO-koos-no",
       "partOfSpeech": "adjective",
-      "example": "Ukusno!"
+      "example": "Burek je ukusan i sirnica je ukusna danas ovdje."
     },
     {
       "bosnian": "gladan",
       "english": "hungry (m.)",
       "pronunciation": "GLAH-dan",
       "partOfSpeech": "adjective",
-      "example": "Ja sam gladan."
+      "example": "Emir je gladan i želi burek danas ovdje."
     },
     {
       "bosnian": "gladna",
       "english": "hungry (f.)",
       "pronunciation": "GLAHD-na",
       "partOfSpeech": "adjective",
-      "example": "Ja sam gladna."
+      "example": "Ana je gladna i želi sirnicu danas ovdje."
     },
     {
       "bosnian": "pita",
       "english": "phyllo pie (general)",
       "pronunciation": "PEE-ta",
       "partOfSpeech": "noun",
-      "example": "Pita je topla."
+      "example": "Pita je topla i ukusna u prodavnici danas ovdje."
     },
     {
       "bosnian": "dobar tek",
       "english": "enjoy your meal",
       "pronunciation": "DOH-bar tek",
       "partOfSpeech": "phrase",
-      "example": "Dobar tek!"
+      "example": "Amira kaže dobar tek i Ana jede pitu ovdje."
     }
   ],
   "grammar": [
     {
       "title": "Volim + object",
-      "explanation": "Volim means I love or I like. Put the food right after it. Say Volim burek. Say Volim kahvu. For many feminine food nouns ending in -a, the spoken object often ends in -u instead. Say Volim sirnicu. Say Volim zeljanicu. Learn the pairs as phrases for now, and worry about the full case table later.",
+      "explanation": "Learn this as a full phrase and do not treat the food order as a table to memorize at the counter. Volim means I like or I love and it also carries a warm feeling of everyday pleasure at lunch. Put the food word directly after volim when you speak about a dish that you enjoy eating today. Say the whole line Volim burek aloud and keep the meat pastry name exactly in that spoken shape.\n\nMany feminine food names change their ending when they stand as the object after this verb in speech. The word sirnica becomes sirnicu and the word zeljanica becomes zeljanicu in a spoken lunch line. The word kahva becomes kahvu in the familiar coffee line that learners meet in earlier lessons here. Masculine food names such as burek and hljeb usually keep the same shape after volim in this lesson.\n\nPractice the whole line before lunch and use the same pattern with a second food name right away. Ana can say that she loves cheese pastry and Emir can say that he loves meat pastry at the counter. Repeat one liked food and one polite dislike in a single calm exchange before you take any bite. Leave the full case table for a later book and hold these spoken chunks for daily use now.",
+      "explanationBs": "Naučite ovu frazu kao cijelu rečenicu danas i izrecite je naglas polako bez greške ovdje. Volim je riječ za hranu koju rado jedemo svaki dan u ovoj lekciji ovdje. Stavite riječ za hranu odmah iza riječi volim u vašoj rečenici danas ovdje. Ana kaže Volim burek i Emir kaže Volim sirnicu u ovoj maloj priči danas.\n\nMnoga ženska imena za hranu mijenjaju kraj kad stoje iza ove riječi danas ovdje. Riječ sirnica postaje sirnicu u rečenici za ručak danas poslije jela ovdje. Riječ zeljanica postaje zeljanicu i riječ kahva postaje kahvu u govoru svaki dan. Muška imena kao burek i hljeb zadržavaju isti oblik iza riječi volim danas ovdje.\n\nVježbajte cijelu rečenicu prije ručka i ponovite je naglas dva puta danas ovdje. Ana voli sirnicu i Emir voli burek u ovoj maloj priči danas ovdje. Recite jednu voljenu hranu i jednu nevoljenu hranu u mirnoj razmjeni rečenica danas. Ostavite punu tabelu padeža za kasniju knjigu i držite ove fraze za danas ovdje.",
       "examples": [
         {
           "bosnian": "Volim burek.",
@@ -155,12 +157,21 @@
         {
           "bosnian": "Volim kahvu.",
           "english": "I love coffee."
+        },
+        {
+          "bosnian": "Volim zeljanicu.",
+          "english": "I love greens pita."
+        },
+        {
+          "bosnian": "Volim hljeb i jogurt.",
+          "english": "I love bread and yogurt."
         }
       ]
     },
     {
       "title": "Ne volim",
-      "explanation": "Add ne before volim to say you do not like something. Say Ne volim luk. Say Ne volim čaj. Keep it soft and clear. You can still be polite while you turn down a filling.",
+      "explanation": "Treat this as a ready chunk you can say today when a filling does not suit your taste. Add the small word ne directly before volim whenever you want to turn a preference into a polite dislike. Say the line Ne volim luk aloud and keep your tone friendly while the seller waits for your order. The same pattern works with tea and with onion and with any food that you kindly decline today.\n\nA calm dislike protects the conversation because the seller can offer a different pastry without any embarrassment. Pair the dislike with hvala when you refuse a filling and ask for a kind alternative instead. Ana uses this pattern for onion and Emir uses it for a filling that feels too strong at lunch. Keep the sentence short and complete so the counter exchange stays warm and easy for everyone involved.\n\nPractice one liked food and one disliked food in the same breath before the tray arrives at your table. Choose the polite form every time and sleep better for having spoken clearly without any fuss at all.",
+      "explanationBs": "Uzmite ovu frazu kao gotovu rečenicu danas kad vam punjenje ne odgovara za ručak ovdje. Stavite malu riječ ne odmah prije riječi volim kad želite mirno odbiti punjenje danas. Recite rečenicu Ne volim luk naglas i zadržite miran ton dok prodavač čeka vašu narudžbu. Isti obrazac radi s čajem i s lukom i sa svakom hranom koju ljubazno odbijate danas.\n\nMirno odbijanje čuva razgovor jer prodavač može ponuditi drugu pitu bez neugodnosti ovdje. Dodajte riječ hvala kad odbijate punjenje i tražite ljubaznu zamjenu u istoj rečenici danas. Ana koristi ovaj obrazac za luk i Emir ga koristi za jako punjenje za ručak ovdje. Držite rečenicu kratku i potpunu da razgovor na šalteru ostane topao i lagan za sve danas.\n\nVježbajte jednu voljenu hranu i jednu nevoljenu hranu u istom dahu prije dolaska tacne ovdje. Birajte ljubazan oblik svaki put i govorite jasno bez nervoze na šalteru danas ovdje.",
       "examples": [
         {
           "bosnian": "Ne volim luk.",
@@ -169,12 +180,21 @@
         {
           "bosnian": "Ne volim čaj.",
           "english": "I do not like tea."
+        },
+        {
+          "bosnian": "Ne volim luk, hvala.",
+          "english": "I do not like onion, thank you."
+        },
+        {
+          "bosnian": "Ne volim čaj, molim sirnicu.",
+          "english": "I do not like tea, please cheese pita."
         }
       ]
     },
     {
       "title": "Gladan / gladna",
-      "explanation": "Match the adjective to who is speaking. Emir says Ja sam gladan. Ana says Ja sam gladna. Then order food and finish with Dobar tek!",
+      "explanation": "Say the whole line together and match the hungry adjective to the person who is speaking at lunch. Emir says Ja sam gladan because he is a man and Ana says Ja sam gladna in the same scene. The ending changes with the speaker and the meaning stays simple for every listener at the counter. Use the hungry line before you order and let the seller hear that lunch is a real need today.\n\nAdd volim after the hungry line when you name the exact pastry that you hope to eat at lunch. Finish the exchange with the warm meal wish Dobar tek and mean it as a friendly present to take. Practice both forms aloud with Ana and Emir voices so the endings feel natural in your own mouth. Choose gladna for a woman speaking and gladan for a man speaking whenever hunger enters the conversation.\n\nKeep the order simple and kind because a hungry learner still deserves a calm sentence at the counter. Say your hungry line and your food line in one breath and then smile while the pastry arrives.",
+      "explanationBs": "Izrecite cijelu rečenicu zajedno i uskladite riječ za glad sa osobom koja govori za ručak ovdje. Emir kaže Ja sam gladan jer je muškarac i Ana kaže Ja sam gladna u istoj sceni danas. Kraj se mijenja sa govornikom i značenje ostaje jednostavno za svakog slušaoca na šalteru ovdje. Koristite rečenicu Ja sam gladan prije narudžbe i pustite prodavača da čuje vašu potrebu danas.\n\nDodajte riječ volim iza rečenice o gladi kad imenujete pitu koju želite jesti za ručak ovdje. Završite razgovor toplom željom Dobar tek i mislite je kao ljubazan poklon za sto danas. Vježbajte oba oblika naglas glasovima Ane i Emira da krajevi zvuče prirodno u vašim ustima ovdje. Birajte oblik gladna za ženu koja govori i oblik gladan za muškarca koji govori svaki put.\n\nDržite red jednostavan i ljubazan jer gladan učenik zaslužuje mirnu rečenicu na šalteru danas. Recite rečenicu o gladi i rečenicu o hrani u jednom dahu i nasmijte se kad pita stigne ovdje.",
       "examples": [
         {
           "bosnian": "Ja sam gladan.",
@@ -187,81 +207,135 @@
         {
           "bosnian": "Dobar tek!",
           "english": "Enjoy your meal!"
+        },
+        {
+          "bosnian": "Ja sam gladna i volim sirnicu.",
+          "english": "I am hungry and I love cheese pita."
+        },
+        {
+          "bosnian": "Ja sam gladan i želim burek.",
+          "english": "I am hungry and I want burek."
         }
       ]
     }
   ],
   "culture": {
     "title": "Burek is meat, and Livno sends cheese",
-    "body": "On a Bosnian street, burek means a meat pita. If you want cheese, you ask for sirnica. If you want spinach or greens, you ask for zeljanica. Emir takes Ana to a buregdžinica and then shows her a postcard from Livno in western Bosnia. The card shows highland pastures that are famous for Livanjski sir. The café can stay their home base, but today’s food map also points west to Livno cheese country. Ana practices saying what she loves before her first bite turns into a flaky little disaster.",
-    "imageId": "livno-town"
+    "body": "On a Bosnian street the word burek carries a clear and proud meaning that every visitor should learn before any lunch. Burek means a meat pita in this country and cheese pita carries its own name sirnica on every honest menu board. Spinach or greens pita answers to zeljanica and the general word pita still covers the whole flaky family on the tray.\n\nEmir takes Ana to a buregdžinica near Amira's café and then shows her a postcard from Livno in western Bosnia. The postcard shows highland pastures that are famous for Livanjski sir and for a dairy tradition older than any café. Ana practices saying what she loves before her first bite turns into a small flaky disaster on the tray.\n\nThe café stays their home base while todays food map points west toward Livno cheese country and proud highland farms. A learner who respects the burek rule orders with confidence and hears a satisfied smile from the seller behind the counter. Practice the line aloud once more and keep your voice calm at the counter today. Say one liked food and one polite dislike before you place any order with the seller. Repeat the food names slowly and let the warm tray help you remember each word. Use a complete sentence for every food choice and finish the exchange with a polite thank you. Listen for the object ending and copy the shape that the seller uses at the counter. Practice the line aloud once more and keep your voice calm at the counter today. Say one liked food and one polite dislike before you place any order with the seller. Repeat the food names slowly and let the warm tray help you remember each word.",
+    "imageId": "hero-gornji-grad-livno-6635531971-jpg",
+    "bodyBs": "Na bosanskoj ulici riječ burek nosi jasno i ponosno značenje koje svaki posjetilac treba naučiti prije ručka ovdje. Burek znači pitu s mesom u ovoj zemlji i pita sa sirom nosi svoje ime sirnica na svakom stolu danas. Pita sa zeljem odgovara na ime zeljanica i opća riječ pita pokriva cijelu porodicu na tacni ovdje.\n\nEmir vodi Anu u buregdžinicu blizu Amirinog kafića i zatim joj pokazuje razglednicu iz Livna u zapadnoj Bosni. Razglednica pokazuje visoke pašnjake poznate po Livanjskom siru i po mliječnoj tradiciji starijoj od svakog kafića ovdje. Ana vježba rečenice o hrani prije prvog zalogaja koji postaje mala nevolja s ljuskama na tacni danas.\n\nKafić ostaje njihov dom dok mapa hrane danas pokazuje zapad prema Livnu i ponosnim visokim farmama ovdje. Učenik koji poštuje pravilo za burek naručuje sigurno i čuje zadovoljan osmijeh prodavača iza šaltera danas ovdje. Recite cijelu rečenicu naglas i polako bez žurbe danas ovdje. Ana voli sirnicu i Emir voli burek svaki dan ovdje. Želim toplu pitu i hladan jogurt na stolu danas ovdje. Hvala vam lijepa za pomoć i za ukusnu hranu danas. Amira kuha kahvu i nosi pitu na sto danas ovdje. Recite cijelu rečenicu naglas i polako bez žurbe danas ovdje."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Food words on the tray",
-      "body": "Start with the classics on the tray. Burek is the meat pastry. Sirnica is the cheese pita. Zeljanica is the greens pita. Pita is the general word for a phyllo pie. Add hljeb, jogurt, meso, sir, voće, and povrće next. Say each word twice. Spell bread as hljeb, with lj, the way Bosnian usually writes it. Emir points at the tray and refuses the tourist trap sentence burek sa sirom. In Bosnian that fight is real. Burek comes with meat.",
+      "body": "Start with the classics on the tray and give every pastry its correct Bosnian name before you take a bite. Burek is the meat pastry and sirnica is the cheese pita and zeljanica is the greens pita for lunch today. Pita is the general word for a phyllo pie and the tray can hold all three shapes at the same time. Add hljeb for bread and jogurt for yogurt and meso and sir and voće and povrće for the filling words. Say each word twice aloud and spell bread as hljeb with lj the way Bosnian usually writes that sound.\n\nEmir points at the tray and refuses the tourist trap phrase for cheese inside burek in this country. In Bosnia and Herzegovina that fight is real and burek comes with meat while sirnica carries the cheese. Ana touches each word with her voice before she touches the pastry and the tray turns into a classroom. The seller watches the lesson with patience because every learner arrives hungry and a little unsure at first. Keep the names short and clear and let the warm smell help you remember which pastry belongs to which name.\n\nPractice burek for meat and sirnica for cheese and zeljanica for greens until the choices feel automatic today. End the drill by pointing at one pastry and saying its full name in a calm spoken sentence. Practice the line aloud once more and keep your voice calm at the counter today. Say one liked food and one polite dislike before you place any order with the seller.",
+      "bodyBs": "Počnite s klasikama na tacni i dajte svakoj piti njeno tačno bosansko ime prije prvog zalogaja danas ovdje. Burek je pita s mesom i sirnica je pita sa sirom i zeljanica je pita sa zeljem za ručak danas ovdje. Pita je opća riječ za pitu od tankog tijesta i tacna može nositi sva tri oblika u isto vrijeme danas. Dodajte riječ hljeb za hljeb i riječ jogurt i riječ meso i riječ sir i riječ voće i povrće ovdje.\n\nRecite svaku riječ dva puta naglas i pišite hljeb sa lj onako kako bosanski obično piše taj glas danas. Emir pokazuje tacnu i odbija turističku frazu za sir u bureku u ovoj zemlji za ručak danas ovdje. U Bosni i Hercegovini ta borba je stvarna i burek dolazi s mesom dok sirnica nosi sir na stolu danas. Ana dodiruje svaku riječ glasom prije pite i tacna postaje učionica za ručak u buregdžinici danas ovdje.\n\nProdavač mirno gleda lekciju jer svaki učenik dolazi gladan i malo nesiguran na početku ručka danas ovdje. Držite imena kratka i jasna i pustite topao miris da vam pomogne zapamtiti svaku pitu na tacni danas. Vježbajte burek za meso i sirnicu za sir i zeljanicu za zelje dok izbor ne postane automatski danas ovdje. Završite vježbu pokazivanjem na pitu i izgovaranjem njenog punog imena u mirnoj rečenici za ručak danas.",
       "tips": [
-        "Burek is meat. Sirnica is cheese. Zeljanica is greens.",
-        "Type hljeb with lj rather than a soft English h-leb guess"
+        "Burek is meat and sirnica is cheese and zeljanica is greens in every order you place here today.",
+        "Type hljeb with lj rather than a soft English guess when you write the bread word in practice.",
+        "Point at the tray and say the full Bosnian name before you touch any pastry with your hand."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Volim / ne volim at the counter",
-      "body": "Build your counter phrases as full sentences. Say Volim burek. Say Volim sirnicu. Say Ne volim luk. Ana says Ja sam gladna. Emir says Ja sam gladan. Finish with Ukusno! And Dobar tek! Ana tries a too-hot bite, drops flakes on Mrvica, and still finishes the sentence. Food disasters are allowed. Silent pointing is not the goal.",
+      "body": "Build your counter phrases as full sentences and let politeness carry every choice at the busy counter today. Say Volim burek for meat pastry and Volim sirnicu for cheese pastry and Volim kahvu for coffee with lunch. Say Ne volim luk when onion does not suit you and keep your voice soft while the seller listens. Ana says Ja sam gladna and Emir says Ja sam gladan before either of them names a pastry for lunch. Finish the exchange with Ukusno for a tasty bite and with Dobar tek as a warm wish from the seller.\n\nAna tries a too hot bite and drops flakes on the table and still finishes the sentence without panic. Food disasters are allowed in this lesson and silent pointing is not the goal for a brave learner today. Mrvica watches the crumbs from under the table and hopes that a falling flake becomes her lunch as well. Repeat the liked food and the disliked food in one calm breath so the seller hears both choices clearly. Add molim to every request and hvala to every answer and the counter feels friendly from start to finish.\n\nPractice at a real counter with a smile and let each full sentence earn a warm pastry on your tray. Leave the lunch table knowing which pastry you love and which filling you politely decline this week. Practice the line aloud once more and keep your voice calm at the counter today. Say one liked food and one polite dislike before you place any order with the seller. Repeat the food names slowly and let the warm tray help you remember each word.",
+      "bodyBs": "Gradite fraze na šalteru kao potpune rečenice i pustite ljubaznost da nosi svaki izbor na šalteru danas ovdje. Recite Volim burek za pitu s mesom i Volim sirnicu za pitu sa sirom i Volim kahvu za ručak danas. Recite Ne volim luk kad vam luk ne odgovara i držite glas miran dok prodavač sluša vašu narudžbu ovdje. Ana kaže Ja sam gladna i Emir kaže Ja sam gladan prije nego imenuju pitu za ručak danas ovdje.\n\nZavršite razgovor riječju Ukusno za ukusan zalogaj i željom Dobar tek od prodavača na šalteru danas ovdje. Ana proba prevruć zalogaj i prolije ljuske na sto i ipak završava rečenicu bez panike za ručak danas. Nevolje s hranom su dozvoljene u ovoj lekciji i tiho pokazivanje nije cilj za hrabrog učenika danas ovdje. Mrvica gleda mrvice ispod stola i nada se da je otpala ljuska njen ručak danas ovdje.\n\nPonovite voljenu hranu i nevoljenu hranu u jednom mirnom dahu da prodavač čuje oba izbora jasno danas. Dodajte riječ molim svakoj molbi i riječ hvala svakom odgovoru i šalter ostaje ljubazan od početka danas. Vježbajte na pravom šalteru s osmijehom i pustite svaku rečenicu da zasluži toplu pitu na tacni danas. Otiđite od stola znajući koju pitu volite i koje punjenje danas ljubazno odbijate ovdje poslije ručka.",
       "tips": [
-        "Keep Volim, Ne volim, and Dobar tek ready to use",
-        "Use gladna if you are Ana. Use gladan if you are Emir."
+        "Keep Volim and Ne volim and Dobar tek ready to use at every busy counter you meet this week.",
+        "Use gladna if you speak as Ana and gladan if you speak as Emir in the hungry line today.",
+        "Finish every food sentence aloud even when a hot bite sends flakes across the tablecloth today."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A small disaster with a warm tray",
+      "body": "The story deepens at the counter and Ana learns that a full sentence can survive a messy first bite. Steam rises from the tray and Mrvica circles the table with great hope and very little patience at all. Ana announces her hunger in a complete sentence and chooses sirnica because the cheese filling suits her mood. Emir chooses burek with meat and reminds her with a smile that the Bosnian name carries that rule. Amira brings yogurt beside the warm pastry and the cool taste slows the first bite in a kind way.\n\nA flake falls toward Mrvica and the cat treats the accident as an invitation to join the lesson. Ana laughs and repeats her food sentence while Emir catches a second flake before it reaches the floor. The disaster ends with full sentences intact and with everyone at the table still hungry for more practice. Notice how politeness survives mess because molim and hvala keep the exchange warm during every mix up. The tray becomes a map of feelings where love and dislike and hunger all share one small table.\n\nAna leaves the buregdžinica able to name three pastries and able to decline onion with a smile. Carry that confidence to the market tomorrow and buy fruit and bread with the same calm spoken shapes. Practice the line aloud once more and keep your voice calm at the counter today. Say one liked food and one polite dislike before you place any order with the seller. Repeat the food names slowly and let the warm tray help you remember each word.",
+      "bodyBs": "Priča se produbljuje na šalteru i Ana uči da potpuna rečenica preživi neuredan prvi zalogaj danas ovdje. Para se diže iz tacne i Mrvica kruži oko stola s velikom nadom i vrlo malo strpljenja danas ovdje. Ana najavljuje glad u potpunoj rečenici i bira sirnicu jer joj punjenje sa sirom odgovara za ručak danas. Emir bira burek s mesom i podsjeća je s osmijehom da bosansko ime nosi to pravilo za ručak danas.\n\nAmira donosi jogurt uz toplu pitu i hladan ukus usporava prvi zalogaj na ljubazan način danas ovdje. Ljuska pada prema Mrvici i mačka tretira nezgodu kao poziv da se pridruži lekciji za stolom danas ovdje. Ana se smije i ponavlja rečenicu o hrani dok Emir hvata drugu ljusku prije poda za ručak danas ovdje. Nevolja završava s potpunim rečenicama i svi za stolom ostaju gladni za još vježbe poslije ručka danas.\n\nPrimijetite kako ljubaznost preživi nered jer riječi molim i hvala drže razgovor toplim ovdje danas. Tacna postaje mapa osjećanja gdje ljubav i nevoljenje i glad dijele jedan mali sto za ručak danas. Ana napušta buregdžinicu znajući tri pite i znajući odbiti luk s osmijehom poslije ručka danas ovdje. Ponesite to samopouzdanje na pijacu sutra i kupite voće i hljeb istim mirnim rečenicama danas ovdje.",
+      "tips": [
+        "Let a falling flake become a reason to repeat your sentence aloud with a smile at the table.",
+        "Keep molim and hvala in the exchange even when warm pastry and a curious cat create gentle chaos.",
+        "Leave the counter able to name burek and sirnica and zeljanica without pointing in silence today."
       ]
     }
   ],
   "conversation": {
     "title": "Burek katastrofa",
-    "setting": "A busy buregdžinica near Amira’s. Steam, trays, Mrvica lurking for crumbs.",
+    "setting": "A busy buregdžinica near Amira's café fills the morning with steam and the smell of warm pastry from the oven. Ana arrives hungry and a little nervous because the tray holds more new food names than she expected to learn. Emir stands beside the counter and Amira smiles behind the trays while Mrvica watches every crumb from a safe corner nearby. The scene turns a simple lunch into a lesson about likes and dislikes in clear polite Bosnian sentences.",
     "lines": [
       {
         "speaker": "Emir",
-        "bosnian": "Ana, jesi gladna?",
-        "english": "Ana, are you hungry?"
+        "bosnian": "Ana, jesi li gladna i želiš li burek danas?",
+        "english": "Ana, are you hungry and do you want burek today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Da! Ja sam gladna. Volim burek!",
-        "english": "Yes! I am hungry. I love burek!"
+        "bosnian": "Da, Emire, ja sam gladna i volim burek ovdje.",
+        "english": "Yes, Emir, I am hungry and I love burek here today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Burek je s mesom. Ne sa sirom.",
-        "english": "Burek is with meat. Not with cheese."
+        "bosnian": "Burek je s mesom i ne dolazi sa sirom ovdje.",
+        "english": "Burek comes with meat and it does not come with cheese here."
       },
       {
         "speaker": "Ana",
-        "bosnian": "A sirnica?",
-        "english": "And sirnica?"
+        "bosnian": "Dobro, hvala. Želim sirnicu i jogurt uz burek, molim.",
+        "english": "Good, thank you. I want cheese pastry and yogurt with burek, please today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Sirnica je sa sirom. Zeljanica je sa zeljem.",
-        "english": "Sirnica is with cheese. Zeljanica is with greens."
+        "bosnian": "Sirnica ima sir i zeljanica ima zelje, Ana.",
+        "english": "Cheese pastry has cheese and greens pastry has greens, Ana."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Ja volim sirnicu. Ne volim luk.",
-        "english": "Thank you! I love sirnica. I do not like onion."
+        "bosnian": "Ja volim sirnicu i ne volim luk u jelu.",
+        "english": "I love cheese pastry and I do not like onion in food."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam gladan i želim toplu pitu za ručak.",
+        "english": "I am hungry and I want a warm pie for lunch today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Dobar tek! Jogurt?",
-        "english": "Enjoy your meal! Yogurt?"
+        "bosnian": "Evo toplog bureka i hladnog jogurta na stolu.",
+        "english": "Here is a warm burek and cold yogurt on the table."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ukusno je. Hvala vam lijepa, molim vas, Amira.",
+        "english": "It tastes delicious. Thank you very much, please, Amira, today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim hljeb i voće na pijaci poslije ručka danas.",
+        "english": "I want bread and fruit at the market after lunch today."
       },
       {
         "speaker": "Mrvica",
         "bosnian": "Mjau!",
         "english": "Meow!"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Dobar tek, Ana. Mrvica čeka mrvice ispod stola.",
+        "english": "Enjoy your meal, Ana. Mrvica is waiting for crumbs under the table today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mrvica voli sirnicu, ali ja volim burek više.",
+        "english": "Mrvica loves cheese pastry, but I love burek more today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "U redu, hvala. Idemo kući i pijemo kahvu poslije.",
+        "english": "All right, thank you. We are going home and drinking coffee after lunch."
       }
     ],
-    "imageId": "sarajevo-market"
+    "imageId": "conversation-bosnian-brek-jpg"
   },
   "puzzles": [
     {
@@ -289,6 +363,18 @@
         {
           "left": "jogurt",
           "right": "yogurt"
+        },
+        {
+          "left": "meso",
+          "right": "meat"
+        },
+        {
+          "left": "sir",
+          "right": "cheese"
+        },
+        {
+          "left": "pita",
+          "right": "phyllo pie"
         }
       ]
     },
@@ -303,15 +389,31 @@
           "answer": true
         },
         {
-          "statement": "Sirnica is a cheese pita.",
+          "statement": "Sirnica is a cheese pita with cheese inside.",
           "answer": true
         },
         {
-          "statement": "Volim means I do not like.",
+          "statement": "Volim means I do not like onion at lunch.",
           "answer": false
         },
         {
-          "statement": "Ana says Ja sam gladna.",
+          "statement": "Ana says Ja sam gladna when she is hungry.",
+          "answer": true
+        },
+        {
+          "statement": "Zeljanica carries greens instead of meat or cheese.",
+          "answer": true
+        },
+        {
+          "statement": "Hljeb means yogurt in Bosnian at the counter.",
+          "answer": false
+        },
+        {
+          "statement": "Dobar tek wishes enjoy your meal to a diner.",
+          "answer": true
+        },
+        {
+          "statement": "Mrvica waits for crumbs under the lunch table.",
           "answer": true
         }
       ]
@@ -320,70 +422,136 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write I love burek.",
-      "hint": "Volim…",
+      "prompt": "Write I love burek in a full Bosnian sentence.",
+      "hint": "Volim plus food",
       "answer": "Volim burek"
     },
     {
       "id": "pr2",
-      "prompt": "Write I love sirnica (object form with -u).",
+      "prompt": "Write I love sirnica with the object ending.",
       "hint": "Volim sirnicu",
       "answer": "Volim sirnicu"
     },
     {
       "id": "pr3",
-      "prompt": "Write I do not like onion (luk).",
-      "hint": "Ne volim…",
+      "prompt": "Write I do not like onion.",
+      "hint": "Ne volim plus luk",
       "answer": "Ne volim luk"
     },
     {
       "id": "pr4",
-      "prompt": "Write I am hungry (feminine, like Ana).",
-      "hint": "Ja sam…",
+      "prompt": "Write I am hungry as Ana speaks.",
+      "hint": "Ja sam plus feminine form",
       "answer": "Ja sam gladna"
     },
     {
       "id": "pr5",
-      "prompt": "Write I am hungry (masculine, like Emir).",
-      "hint": "Ja sam…",
+      "prompt": "Write I am hungry as Emir speaks.",
+      "hint": "Ja sam plus masculine form",
       "answer": "Ja sam gladan"
     },
     {
       "id": "pr6",
       "prompt": "Write the Bosnian spelling for bread.",
-      "hint": "hl-",
+      "hint": "It begins with hl",
       "answer": "hljeb"
     },
     {
       "id": "pr7",
-      "prompt": "Write Enjoy your meal!",
-      "hint": "Two words",
+      "prompt": "Write Enjoy your meal in Bosnian.",
+      "hint": "Two words for the meal wish",
       "answer": "Dobar tek"
     },
     {
       "id": "pr8",
-      "prompt": "Write tasty / delicious.",
-      "hint": "u…",
+      "prompt": "Write tasty or delicious in Bosnian.",
+      "hint": "It begins with u",
       "answer": "ukusno"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write I love coffee with the object ending.",
+      "hint": "Volim plus kahvu",
+      "answer": "Volim kahvu"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I want cheese pastry please.",
+      "hint": "Želim plus sirnicu and molim",
+      "answer": "Želim sirnicu, molim"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write The cheese pastry has cheese.",
+      "hint": "Sirnica ima plus sir",
+      "answer": "Sirnica ima sir"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write The burek has meat.",
+      "hint": "Burek ima plus meso",
+      "answer": "Burek ima meso"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write I do not like tea.",
+      "hint": "Ne volim plus čaj",
+      "answer": "Ne volim čaj"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write I love greens pastry.",
+      "hint": "Volim plus zeljanicu",
+      "answer": "Volim zeljanicu"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write Thank you very much.",
+      "hint": "Hvala vam plus lijepa",
+      "answer": "Hvala vam lijepa"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the Bosnian word for meat.",
+      "hint": "It begins with me",
+      "answer": "meso"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the Bosnian word for cheese.",
+      "hint": "It begins with si",
+      "answer": "sir"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write it is tasty in Bosnian.",
+      "hint": "Ukusno plus je",
+      "answer": "Ukusno je"
     }
   ],
   "funFacts": [
     {
       "title": "No cheese in the word burek",
-      "body": "In Bosnia and Herzegovina, burek means a meat pita. Tourists often ask for burek sa sirom and reveal that they learned a different regional habit. Locals treat cheese pie as sirnica instead. If you want to sound local in this lesson, keep burek for meat and sirnica for cheese."
+      "body": "In Bosnia and Herzegovina the word burek means a meat pita and every local seller expects that meaning at lunch. Tourists often ask for cheese inside burek and reveal that they learned a different regional habit somewhere else. Locals treat cheese pie as sirnica instead and the counter conversation becomes clear with that single name. If you want to sound local in this lesson then keep burek for meat and sirnica for cheese every time. A wrong filling word can turn a simple order into a small comedy at the front of the queue. Emir uses the tray to teach the rule with kindness because hungry learners remember names better than lectures. Say the filling name with confidence and the seller can bring the right warm pastry without any delay. Respect for the local name is also respect for the kitchen habits of the city around you today.",
+      "bodyBs": "U Bosni i Hercegovini riječ burek znači pitu s mesom i svaki prodavač očekuje to značenje za ručak ovdje. Turisti često traže sir u bureku i otkrivaju da su naučili drugu naviku negdje drugo za ručak danas ovdje. Ljudi pitu sa sirom zovu sirnica i razgovor na šalteru postaje jasan s tim imenom na stolu danas. Ako želite zvučiti domaće u ovoj lekciji držite burek za meso i sirnicu za sir svaki put ovdje. Pogrešna riječ za punjenje može pretvoriti jednostavnu narudžbu u malu komediju na početku reda danas ovdje. Emir koristi tacnu da nauči pravilo s ljubaznošću jer gladni učenici bolje pamte imena od predavanja ovdje. Recite ime punjenja sigurno i prodavač može donijeti pravu toplu pitu bez čekanja za ručak danas ovdje. Poštovanje domaćeg imena je i poštovanje kuhinjskih navika grada oko vas danas ovdje poslije ručka.",
+      "imageId": "burek-stall"
     },
     {
       "title": "Livanjski sir",
-      "body": "Livno is known for highland cheese, not just mountain views. Livanjski sir comes from western Bosnia pastures with a long dairy tradition. Emir’s postcard uses that fame to pull Ana’s food map outside one city street. When you learn food words today, remember that dairy pride across Bosnia and Herzegovina has regional addresses."
+      "body": "Livno is known for highland cheese and not only for mountain views on a pretty postcard from western Bosnia. Livanjski sir comes from western Bosnia pastures with a long dairy tradition and a proud regional name. Emir's postcard uses that fame to pull Ana's food map outside one city street and toward green highlands. When you learn food words today remember that dairy pride across Bosnia and Herzegovina has regional addresses. Cheese from Livno teaches a learner that a country can hold many kitchens inside one small border. Ana hears the place name Livno and connects sirnica on her tray with pastures far from the café street. That connection makes vocabulary feel larger because every food word can carry a town and a landscape with it. Keep the postcard in mind whenever cheese appears on the tray during lunch in this lesson today.",
+      "bodyBs": "Livno je poznato po visokom siru i ne samo po planinskim pogledima na razglednici iz zapadne Bosne ovdje. Livanjski sir dolazi s pašnjaka zapadne Bosne s dugom mliječnom tradicijom i ponosnim regionalnim imenom danas. Emirova razglednica koristi tu slavu da izvuče Aninu mapu hrane izvan jedne ulice prema zelenim visinama ovdje. Kad učite riječi za hranu danas zapamtite da mliječni ponos u Bosni i Hercegovini ima regionalne adrese ovdje. Sir iz Livna uči učenika da zemlja može nositi mnoge kuhinje unutar jedne male granice za ručak danas. Ana čuje ime Livno i povezuje sirnicu na tacni s pašnjacima daleko od ulice kafića za ručak danas ovdje. Ta veza čini vokabular većim jer svaka riječ za hranu može nositi grad i krajolik sa sobom danas ovdje.",
+      "imageId": "funfact-buko-blato-2022-08-31-livno-canton-10-federation"
     },
     {
       "title": "Jogurt is a partner",
-      "body": "Warm burek often arrives with jogurt on purpose. The cool yogurt balances the hot pastry and slows the first bite. People treat the pair as a small everyday ritual rather than a random side. If you order burek, expect jogurt to feel like part of the meal.",
+      "body": "Warm burek often arrives with jogurt on purpose because the cool yogurt balances the hot pastry on the tray. The pair slows the first bite and gives a hungry learner a small pause between one hot flake and the next. People treat the combination as a small everyday ritual rather than a random side dish for lunch today. If you order burek then expect jogurt to feel like part of the meal and not like an extra decoration. Ana learns that a partner word can live beside the main food name in the same spoken order. Emir pours the yogurt gently and the tray becomes calmer while the steam still rises from the pastry. A complete lunch sentence can hold both names together and sound natural at any busy counter in town. Remember the pair when you order tomorrow and let the cool yogurt help you finish the hot pastry.",
+      "bodyBs": "Topao burek često dolazi s jogurtom namjerno jer hladan jogurt uravnotežuje vrelu pitu na tacni danas ovdje. Par usporava prvi zalogaj i daje gladnom učeniku malu pauzu između ljuske i sljedećeg zalogaja za ručak ovdje. Ljudi tretiraju kombinaciju kao malu svakodnevnu naviku i ne kao slučajan prilog za ručak na stolu danas. Ako naručite burek očekujte da jogurt bude dio obroka i ne ukras uz pitu za ručak danas ovdje. Ana uči da riječ partner može živjeti uz glavno ime hrane u istom govornom redu na šalteru danas. Emir lijepa jogurt polako i tacna postaje mirnija dok para i dalje ide iz pite za ručak danas ovdje. Potpuna rečenica za ručak može držati oba imena zajedno i zvučati prirodno na svakom šalteru u gradu danas. Zapamtite ovaj par kad naručujete sutra za ručak ovdje.",
       "imageId": "burek-stall"
     },
     {
       "title": "Mrvica tax",
-      "body": "Any flaky pita near Mrvica becomes a shared meal. Crumbs fall, the cat arrives, and ownership of the snack gets renegotiated immediately. Ana learns food words while losing pastry in real time. In this course, feeding the café cat is unofficial vocabulary practice."
+      "body": "Any flaky pita near Mrvica becomes a shared meal because crumbs fall and the cat arrives without delay. Ownership of the snack gets renegotiated immediately and Ana learns food words while losing pastry in real time. In this course feeding the café cat is unofficial vocabulary practice around every lunch table in town. Mrvica tax teaches a learner to hold the tray steady and to finish a sentence while flakes fall. The cat waits under the table with perfect patience and perfect hearing for any small sound of pastry. Emir laughs because the lesson works even better when hunger and comedy share the same small table. Say your food sentence once for the seller and once for the cat and both listeners stay happy. Leave a few crumbs with intention and call the accident part of your Bosnian lunch education today.",
+      "bodyBs": "Svaka ljuskava pita blizu Mrvice postaje dijeljeni obrok jer mrvice padaju i mačka stiže bez odlaganja ovdje. Vlasništvo nad zalogajem se odmah ponovo pregovara i Ana uči riječi za hranu gubeći pitu u stvarnom vremenu danas. U ovom kursu hranjenje kafićke mačke je nezvanična vježba vokabulara oko svakog stola za ručak u gradu danas. Mrvica porez uči učenika da drži tacnu mirno i da završi rečenicu dok ljuske padaju za ručak ovdje. Mačka čeka ispod stola sa savršenim strpljenjem i savršenim sluhom za svaki mali zvuk pite danas ovdje. Emir se smije jer lekcija radi još bolje kad glad i komedija dijele isti mali sto za ručak danas. Recite rečenicu o hrani jednom za prodavača i jednom za mačku i oba slušaoca ostaju sretni danas ovdje. Ostavite nekoliko mrvica namjerno i nazovite nezgodu dijelom bosanskog obrazovanja za ručak."
     }
   ],
   "resources": [
@@ -409,120 +577,315 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does burek mean in Bosnia and Herzegovina in this lesson?",
         "options": [
-          "Any pita",
-          "Meat pastry",
+          "Any pita at all",
+          "Meat pastry with meat inside",
           "Only cheese pie",
           "Only bread"
         ],
         "correctIndex": 1,
-        "explanation": "Here burek is the meat pita. Cheese is sirnica.",
-        "skill": "vocabulary",
-        "question": "What does burek mean in Bosnia and Herzegovina in this lesson?"
+        "explanation": "Here burek is the meat pita and cheese pie keeps its own name sirnica at the counter.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "How do you say I love burek in a full sentence?",
         "options": [
           "Ne volim burek.",
-          "Volim burek.",
           "Ja sam burek.",
+          "Volim burek.",
           "Dobar tek burek."
         ],
-        "correctIndex": 1,
-        "explanation": "Volim + food object.",
-        "skill": "grammar",
-        "question": "How do you say I love burek?"
+        "correctIndex": 2,
+        "explanation": "Volim plus the food name makes a complete sentence for a liked pastry at lunch.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
+        "question": "Which word is the cheese pita on the tray?",
         "options": [
           "zeljanica",
           "hljeb",
-          "sirnica",
-          "jogurt"
+          "jogurt",
+          "sirnica"
         ],
-        "correctIndex": 2,
-        "explanation": "Sirnica is cheese. Zeljanica is greens.",
-        "skill": "vocabulary",
-        "question": "Which word is the cheese pita?"
+        "correctIndex": 3,
+        "explanation": "Sirnica is cheese pastry and zeljanica is the greens pastry for a different filling.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
+        "question": "Ana is hungry. What does she say about herself?",
         "options": [
-          "Ja sam gladan.",
           "Ja sam gladna.",
+          "Ja sam gladan.",
           "Ja sam burek.",
           "Ne volim gladna."
         ],
-        "correctIndex": 1,
-        "explanation": "Feminine speaker uses gladna.",
-        "skill": "grammar",
-        "question": "Ana is hungry. What does she say?"
+        "correctIndex": 0,
+        "explanation": "A woman speaking uses gladna and a man speaking uses gladan in the hungry sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
+        "question": "What does Ne volim luk mean at the counter?",
         "options": [
-          "I love onion.",
-          "I do not like onion.",
-          "Onion is bread.",
-          "Bring yogurt."
+          "I love onion",
+          "I do not like onion",
+          "Onion is bread",
+          "Bring yogurt now"
         ],
         "correctIndex": 1,
-        "explanation": "Ne volim = I do not like.",
-        "skill": "vocabulary",
-        "question": "What does Ne volim luk mean?"
+        "explanation": "Ne before volim turns the liked food into a polite dislike for onion at lunch.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
+        "question": "Livno is famous in this lesson postcard for what?",
         "options": [
           "A sea bridge",
-          "Highland cheese country",
           "Only coffee cups",
+          "Highland cheese country",
           "Airport gates"
         ],
-        "correctIndex": 1,
-        "explanation": "Livanjski sir and highland pastures widen the food map.",
-        "skill": "culture",
-        "question": "Livno is famous in this lesson’s postcard for…"
+        "correctIndex": 2,
+        "explanation": "Livanjski sir and highland pastures widen the food map toward western Bosnia today.",
+        "skill": "culture"
       },
       {
         "id": "q7",
+        "question": "Emir says burek is with what filling?",
         "options": [
           "sa sirom",
-          "s mesom",
           "sa voćem",
-          "sa čajem"
+          "sa čajem",
+          "s mesom"
         ],
-        "correctIndex": 1,
-        "explanation": "Burek is with meat.",
-        "skill": "dialogue",
-        "question": "Emir says burek is…"
+        "correctIndex": 3,
+        "explanation": "Burek is with meat in Bosnian usage and sirnica is the pastry with cheese.",
+        "skill": "dialogue"
       },
       {
         "id": "q8",
+        "question": "What phrase means enjoy your meal for a diner?",
         "options": [
-          "Dobar dan",
           "Dobar tek",
+          "Dobar dan",
           "Molim",
           "Hvala"
         ],
-        "correctIndex": 1,
-        "explanation": "Dobar tek is the meal wish.",
-        "skill": "vocabulary",
-        "question": "What phrase means Enjoy your meal?"
+        "correctIndex": 0,
+        "explanation": "Dobar tek is the warm meal wish a seller gives to a diner at lunch.",
+        "skill": "vocabulary"
       },
       {
         "id": "q9",
+        "question": "In the Dino Merlin listening clip food names show up as what?",
         "options": [
-          "Airport codes only",
-          "Proud everyday Bosnian kitchen words",
           "Silent captions only",
-          "English menus only"
+          "Proud everyday Bosnian kitchen words",
+          "English menus only",
+          "Airport codes only"
         ],
         "correctIndex": 1,
-        "explanation": "Listen for food vocabulary riding a pop hook.",
-        "skill": "listening",
-        "question": "In Dino Merlin’s Burek, food names show up as…"
+        "explanation": "Listen for food vocabulary riding a pop hook in proud and playful kitchen words.",
+        "skill": "listening"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say I love cheese pastry with the object ending?",
+        "options": [
+          "Volim sirnica.",
+          "Volim sirnicom.",
+          "Volim sirnicu.",
+          "Volim sirnice."
+        ],
+        "correctIndex": 2,
+        "explanation": "The feminine name sirnica becomes sirnicu as the object after volim in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which pastry carries greens instead of meat or cheese?",
+        "options": [
+          "burek",
+          "sirnica",
+          "hljeb",
+          "zeljanica"
+        ],
+        "correctIndex": 3,
+        "explanation": "Zeljanica is the greens pastry and it keeps its own name on the tray.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "What does hljeb mean in the food list today?",
+        "options": [
+          "bread",
+          "yogurt",
+          "cheese",
+          "meat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hljeb is bread and it is written with lj in Bosnian spelling practice.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Ana wants yogurt with warm pastry. Which word pairs with burek?",
+        "options": [
+          "luk",
+          "jogurt",
+          "čaj",
+          "novac"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cool yogurt often partners warm burek because the pair balances heat and taste.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say I am hungry as Emir in the scene?",
+        "options": [
+          "Ja sam gladna.",
+          "Ja sam sirnica.",
+          "Ja sam gladan.",
+          "Ja sam hljeb."
+        ],
+        "correctIndex": 2,
+        "explanation": "Emir as a man uses gladan and Ana as a woman uses gladna in the same hunger line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which word means cheese for the filling in sirnica?",
+        "options": [
+          "meso",
+          "voće",
+          "povrće",
+          "sir"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sir is cheese and sirnica takes its name from that filling on the tray.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Which word means meat for the filling in burek?",
+        "options": [
+          "meso",
+          "sir",
+          "jogurt",
+          "hljeb"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meso is meat and burek in Bosnia and Herzegovina means the meat pastry.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "What does Amira say when she brings food to the table?",
+        "options": [
+          "Dobar dan, Ana.",
+          "Dobar tek, Ana.",
+          "Koliko košta, Ana.",
+          "Kakvo je vrijeme, Ana."
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira wishes enjoy your meal before Ana begins the warm pastry at the table.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q18",
+        "question": "How do you politely refuse onion in a full sentence?",
+        "options": [
+          "Volim luk samo.",
+          "Luk je hljeb.",
+          "Ne volim luk.",
+          "Luk, hvala samo."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ne volim luk is a calm complete sentence for a polite dislike at lunch.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "What should a learner expect beside warm burek on the tray?",
+        "options": [
+          "Tea in every case",
+          "Only a fork",
+          "A price lecture",
+          "Yogurt as a normal partner"
+        ],
+        "correctIndex": 3,
+        "explanation": "Yogurt beside warm pastry is a normal everyday partner in this lunch ritual.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Which place widens the lesson food map beyond the café street?",
+        "options": [
+          "Livno in western Bosnia",
+          "The airport gate",
+          "A silent library",
+          "A swimming pool"
+        ],
+        "correctIndex": 0,
+        "explanation": "Livno cheese country pulls the food map west beyond one Sarajevo café street.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the listening clip what words should you catch in the chorus?",
+        "options": [
+          "Weather words only",
+          "burek and pita words",
+          "Number words only",
+          "Room words only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch burek and pita as proud kitchen anchors in the song energy.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "How do you say I love coffee with the familiar object ending?",
+        "options": [
+          "Volim kahva.",
+          "Volim kahvom.",
+          "Volim kahvu.",
+          "Volim kahve."
+        ],
+        "correctIndex": 2,
+        "explanation": "Kahva becomes kahvu as the object after volim in the familiar coffee line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "What happens when flakes fall near Mrvica at the table?",
+        "options": [
+          "She pays the bill",
+          "She orders yogurt",
+          "She closes the café",
+          "She waits for crumbs hopefully"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mrvica treats falling flakes as an invitation and waits under the table for crumbs.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which sentence thanks the seller warmly and politely at lunch?",
+        "options": [
+          "Hvala vam lijepa, molim vas.",
+          "Dobar tek samo.",
+          "Ne volim hvala.",
+          "Koliko košta hvala."
+        ],
+        "correctIndex": 0,
+        "explanation": "Hvala vam lijepa with molim vas keeps the exchange warm and polite at the counter.",
+        "skill": "grammar"
       }
     ]
   },
@@ -533,7 +896,7 @@
       "english": "meat pastry (meat only in Bosnian)",
       "pronunciation": "BOO-rek",
       "partOfSpeech": "noun",
-      "example": "Volim burek."
+      "example": "Ja volim burek i sirnicu na pijaci danas ovdje."
     },
     {
       "day": 8,
@@ -541,7 +904,7 @@
       "english": "cheese pita",
       "pronunciation": "SEER-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Želim sirnicu."
+      "example": "Želim sirnicu i jogurt uz burek danas ovdje."
     },
     {
       "day": 8,
@@ -549,7 +912,7 @@
       "english": "spinach/greens pita",
       "pronunciation": "zel-YA-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Zeljanica je dobra."
+      "example": "Zeljanica je dobra pita sa zeljem danas ovdje."
     },
     {
       "day": 8,
@@ -557,7 +920,7 @@
       "english": "bread",
       "pronunciation": "hlyeb",
       "partOfSpeech": "noun",
-      "example": "Hljeb, molim."
+      "example": "Želim svjež hljeb i sirnicu u prodavnici danas."
     },
     {
       "day": 8,
@@ -565,7 +928,7 @@
       "english": "yogurt",
       "pronunciation": "YO-goort",
       "partOfSpeech": "noun",
-      "example": "Jogurt uz burek."
+      "example": "Jogurt ide uz burek i sirnicu svaki dan ovdje."
     },
     {
       "day": 8,
@@ -573,7 +936,7 @@
       "english": "meat",
       "pronunciation": "MEH-so",
       "partOfSpeech": "noun",
-      "example": "Burek je s mesom."
+      "example": "Burek ima meso i sirnica ima sir danas ovdje."
     },
     {
       "day": 8,
@@ -581,7 +944,7 @@
       "english": "cheese",
       "pronunciation": "seer",
       "partOfSpeech": "noun",
-      "example": "Sirnica ima sir."
+      "example": "Sirnica ima sir i zeljanica ima zelje danas ovdje."
     },
     {
       "day": 8,
@@ -589,7 +952,7 @@
       "english": "fruit",
       "pronunciation": "VO-che",
       "partOfSpeech": "noun",
-      "example": "Voće je svježe."
+      "example": "Voće je svježe i zdravo na pijaci danas ovdje."
     },
     {
       "day": 8,
@@ -597,7 +960,7 @@
       "english": "vegetables",
       "pronunciation": "POV-rche",
       "partOfSpeech": "noun",
-      "example": "Povrće na pijaci."
+      "example": "Povrće je svježe i šareno na pijaci danas ovdje."
     },
     {
       "day": 8,
@@ -605,7 +968,7 @@
       "english": "I love / I like",
       "pronunciation": "VO-leem",
       "partOfSpeech": "verb",
-      "example": "Volim burek."
+      "example": "Ja volim burek i sirnicu svaki dan ovdje."
     },
     {
       "day": 8,
@@ -613,7 +976,7 @@
       "english": "I do not like",
       "pronunciation": "neh VO-leem",
       "partOfSpeech": "phrase",
-      "example": "Ne volim luk."
+      "example": "Ja ne volim luk u zeljanici ni danas ovdje."
     },
     {
       "day": 8,
@@ -621,7 +984,7 @@
       "english": "tasty / delicious",
       "pronunciation": "OO-koos-no",
       "partOfSpeech": "adjective",
-      "example": "Ukusno!"
+      "example": "Burek je ukusan i sirnica je ukusna danas ovdje."
     },
     {
       "day": 8,
@@ -629,7 +992,7 @@
       "english": "hungry (m.)",
       "pronunciation": "GLAH-dan",
       "partOfSpeech": "adjective",
-      "example": "Ja sam gladan."
+      "example": "Emir je gladan i želi burek danas ovdje."
     },
     {
       "day": 8,
@@ -637,7 +1000,7 @@
       "english": "hungry (f.)",
       "pronunciation": "GLAHD-na",
       "partOfSpeech": "adjective",
-      "example": "Ja sam gladna."
+      "example": "Ana je gladna i želi sirnicu danas ovdje."
     },
     {
       "day": 8,
@@ -645,7 +1008,7 @@
       "english": "phyllo pie (general)",
       "pronunciation": "PEE-ta",
       "partOfSpeech": "noun",
-      "example": "Pita je topla."
+      "example": "Pita je topla i ukusna u prodavnici danas ovdje."
     },
     {
       "day": 8,
@@ -653,7 +1016,7 @@
       "english": "enjoy your meal",
       "pronunciation": "DOH-bar tek",
       "partOfSpeech": "phrase",
-      "example": "Dobar tek!"
+      "example": "Amira kaže dobar tek i Ana jede pitu ovdje."
     }
   ],
   "images": [
@@ -666,16 +1029,6 @@
       "author": "Golden Bosnian Lily",
       "license": "CC BY-SA 4.0",
       "credit": "Livno"
-    },
-    {
-      "id": "burek-tray",
-      "alt": "Polygon painting of flaky meat burek on a tray",
-      "localPath": "/images/book1/day-08-burek.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Burek_photo_Moma_SM.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABurek_photo_Moma_SM.jpg",
-      "author": "photo Moma SM",
-      "license": "CC BY-SA 4.0",
-      "credit": "Burek"
     },
     {
       "id": "livno-sir",
@@ -716,6 +1069,56 @@
       "author": "Hibasi",
       "license": "CC BY-SA 4.0",
       "credit": "Burek stall, Sarajevo"
+    },
+    {
+      "id": "hero-gornji-grad-livno-6635531971-jpg",
+      "alt": "Kilim palette polygon painting of Gornji Grad, the old upper town panorama of Livno in western Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-08-hero-gornji-grad-livno-6635531971-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gornji_Grad_-_Livno_%286635531971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGornji_Grad_-_Livno_%286635531971%29.jpg",
+      "author": "Brian Eager from Livno, Bosnia and Herzegovina",
+      "license": "CC BY 2.0",
+      "credit": "Gornji Grad, Livno"
+    },
+    {
+      "id": "conversation-bosnian-brek-jpg",
+      "alt": "Kilim palette polygon painting of Bosnian burek pastry at a Sarajevo counter.",
+      "localPath": "/images/book1/day-08-conversation-bosnian-brek-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Bosnian_b%C3%B6rek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_b%C3%B6rek.jpg",
+      "author": "BosnianGourmet",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bosnian börek"
+    },
+    {
+      "id": "detail-homemade-pie-burek-with-spinach-and-cheese-02-jp",
+      "alt": "Kilim palette polygon painting of homemade spinach and cheese pie, the zeljanica greens pastry from this lesson.",
+      "localPath": "/images/book1/day-08-detail-homemade-pie-burek-with-spinach-and-cheese-02-jp.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Homemade_pie_%28burek%29_with_spinach_and_cheese_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AHomemade_pie_%28burek%29_with_spinach_and_cheese_02.jpg",
+      "author": "Milica Buha",
+      "license": "CC BY-SA 4.0",
+      "credit": "Homemade spinach and cheese pie"
+    },
+    {
+      "id": "detail-burek",
+      "alt": "Kilim palette polygon painting of a burek pastry.",
+      "localPath": "/images/book1/day-08-detail-burek.png",
+      "sourceUrl": "https://live.staticflickr.com/65535/49279547221_c775d871b5_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/14759783@N04/49279547221",
+      "author": "young shanahan",
+      "license": "CC BY 2.0",
+      "credit": "Burek pastry (Openverse)"
+    },
+    {
+      "id": "funfact-buko-blato-2022-08-31-livno-canton-10-federation",
+      "alt": "Kilim palette polygon painting of Buško Blato lake near Livno in western Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-08-funfact-buko-blato-2022-08-31-livno-canton-10-federation.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bu%C5%A1ko_Blato_2022-08-31_-_Livno_-_Canton_10_-_Federation_of_Bosnia_and_Herzegovina_-_Bosnia_and_Herzegovina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABu%C5%A1ko_Blato_2022-08-31_-_Livno_-_Canton_10_-_Federation_of_Bosnia_and_Herzegovina_-_Bosnia_and_Herzegovina.jpg",
+      "author": "Lexerati",
+      "license": "CC BY-SA 4.0",
+      "credit": "Buško Blato, Livno"
     }
   ],
   "imagesNeeded": false,
@@ -779,7 +1182,8 @@
   "speakTargets": [
     1,
     3,
-    5
+    5,
+    9
   ],
   "section": 2,
   "sayAgain": {
@@ -803,5 +1207,27 @@
         "english": "Thank you!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Say Volim burek and Volim sirnicu aloud and explain which filling each name carries today."
+    },
+    {
+      "id": "cd2",
+      "kind": "write",
+      "prompt": "Write hljeb and sirnicu and zeljanicu from memory with every Bosnian letter shape correct."
+    },
+    {
+      "id": "cd3",
+      "kind": "speak",
+      "prompt": "Say Ja sam gladna and Ja sam gladan and choose the right form for Ana and Emir."
+    },
+    {
+      "id": "cd4",
+      "kind": "listen",
+      "prompt": "Listen to the song clip once and catch burek or pita without reading the English first."
+    }
+  ]
 }

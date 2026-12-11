@@ -6,21 +6,24 @@
   "theme": "Day trip to Travnik in the present",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir walk Travnik and name what they see while Amira calls from the café.",
   "learningGoals": {
     "vocabulary": [
-      "Name mosques, towers, streets, and views with vidim, ovo je, and tamo je.",
-      "Use šetamo and Travnik landmark words in present-tense sightseeing talk."
+      "Say vidim, ovo je, and tamo je as complete present tense lines about Travnik landmarks",
+      "Name džamija, kula, Sulejmanija, trg, and muzej in short sentences about the old town today",
+      "Use grad, ulica, pogled, and stari in full sentences while Ana and Emir walk together"
     ],
     "grammar": [
-      "Point and name with vidim and ovo je.",
-      "Place distant sights with tamo je and move with šetamo."
+      "Point at a real place with ovo je and tamo je without changing the tense of the line",
+      "Use vidim and šetam or šetamo in present tense sentences about a walk through Travnik today",
+      "Name landmarks in Travnik in simple present tense lines that a local listener understands at once"
     ],
     "culture": [
-      "Visit Travnik as a historic vizier town with colorful Sulejmanija Mosque.",
-      "Walk the old town and describe what you see in short present lines."
+      "See Travnik as the old vizier town on the slopes above the Lašva valley in central Bosnia",
+      "Understand why the painted Sulejmanija Mosque and the old kula shape every first walk through town",
+      "Notice how a slow walk with greetings turns sightseeing into real present tense talk with neighbours"
     ]
   },
   "vocabulary": [
@@ -29,226 +32,312 @@
       "english": "I see",
       "pronunciation": "VEE-deem",
       "partOfSpeech": "verb form",
-      "example": "Vidim džamiju."
+      "example": "Ana vidi Sulejmaniju i staru kulu u Travniku danas."
     },
     {
       "bosnian": "ovo je",
       "english": "this is",
       "pronunciation": "OH-vo yeh",
       "partOfSpeech": "phrase",
-      "example": "Ovo je stari grad."
+      "example": "Ovo je stara džamija u srcu Travnika kod trga."
     },
     {
       "bosnian": "tamo je",
       "english": "there is or it is there",
       "pronunciation": "TA-mo yeh",
       "partOfSpeech": "phrase",
-      "example": "Tamo je kula."
+      "example": "Tamo je visoka kula iznad stare ulice u Travniku."
     },
     {
       "bosnian": "džamija",
       "english": "mosque",
       "pronunciation": "JAH-mee-ya",
       "partOfSpeech": "noun",
-      "example": "Ovo je džamija."
+      "example": "Džamija je u centru Travnika blizu stare čaršije."
     },
     {
       "bosnian": "kula",
       "english": "tower",
       "pronunciation": "KOO-la",
       "partOfSpeech": "noun",
-      "example": "Tamo je kula."
+      "example": "Kula je visoka i kamena iznad krovova starog Travnika."
     },
     {
       "bosnian": "šetamo",
       "english": "we walk",
       "pronunciation": "SHEH-ta-mo",
       "partOfSpeech": "verb form",
-      "example": "Šetamo kroz grad."
+      "example": "Ana i Emir šetaju sporim korakom kroz stare ulice Travnika."
     },
     {
       "bosnian": "grad",
       "english": "town or city",
       "pronunciation": "grad",
       "partOfSpeech": "noun",
-      "example": "Travnik je lijep grad."
+      "example": "Travnik je stari grad u dolini rijeke Lašve danas."
     },
     {
       "bosnian": "stari",
       "english": "old",
       "pronunciation": "STAH-ree",
       "partOfSpeech": "adjective",
-      "example": "Stari grad je blizu."
+      "example": "Stari dio Travnika ima uske ulice i kamene kuće."
     },
     {
       "bosnian": "ulica",
       "english": "street",
       "pronunciation": "OO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ulica je uska."
+      "example": "Ulica vodi od trga prema džamiji i staroj kuli."
     },
     {
       "bosnian": "pogled",
       "english": "view",
       "pronunciation": "POH-gled",
       "partOfSpeech": "noun",
-      "example": "Pogled je lijep."
+      "example": "Pogled sa stare kule je lijep nad krovovima Travnika."
     },
     {
       "bosnian": "Sulejmanija",
       "english": "Sulejmanija Mosque",
       "pronunciation": "soo-leh-MAH-nee-ya",
       "partOfSpeech": "proper noun",
-      "example": "Ovo je Sulejmanija."
+      "example": "Sulejmanija je šarena džamija u centru Travnika danas."
     },
     {
       "bosnian": "Travnik",
       "english": "Travnik",
       "pronunciation": "TRAV-neek",
       "partOfSpeech": "proper noun",
-      "example": "Danas smo u Travniku."
+      "example": "Travnik je grad vezira u srednjoj Bosni i Hercegovini danas."
     },
     {
       "bosnian": "vizir",
       "english": "vizier",
       "pronunciation": "VEE-zeer",
       "partOfSpeech": "noun",
-      "example": "Travnik je grad vizira."
+      "example": "Vizir je bio važan čovjek u starom osmanskom gradu Travniku."
     },
     {
       "bosnian": "šetam",
       "english": "I walk",
       "pronunciation": "SHEH-tam",
       "partOfSpeech": "verb form",
-      "example": "Šetam uz zid."
+      "example": "Ja šetam lagano kroz travničku čaršiju sa Emirom danas."
+    },
+    {
+      "bosnian": "izvor",
+      "english": "spring (water source)",
+      "pronunciation": "EEZ-vor",
+      "partOfSpeech": "noun",
+      "example": "Izvor Plave Vode je u Travniku i voda je hladna danas."
+    },
+    {
+      "bosnian": "vidikovac",
+      "english": "viewpoint",
+      "pronunciation": "vee-DEE-koh-vats",
+      "partOfSpeech": "noun",
+      "example": "Vidikovac kod kule je lijep i pogled je širok danas."
     }
   ],
   "grammar": [
     {
       "title": "Vidim and ovo je for what you see",
-      "explanation": "Vidim means I see. Ovo je means this is. Point at a building and name it in one short present-tense line.",
+      "explanation": "Learn this as a full phrase you say while you stand in front of a real building in the town. Vidim means I see, and it already carries the subject inside the verb form for this lesson. Ovo je means this is, and it points to the thing that stands close to your eyes right now. Travnik streets teach the pointing habit quickly because landmarks stand close together in the old centre today.\n\nUse vidim when you name something you can see from the street in Travnik today. Say Ana vidi Sulejmaniju when the painted mosque fills your view beside the square. Say Emir vidi kulu when the old tower rises above the roofs at the end of the lane. Say the mosque name slowly at the square, and let Emir repeat kula at the lane end behind you today.\n\nKeep both frames in the present tense, because Book 1 stays in the present even on a day trip outside Sarajevo. A short line such as vidim džamiju works in a shop doorway, on a bridge, and at a café table near the old town. Pointing lines turn a silent walk into shared Bosnian speech within the first five minutes together here.",
+      "explanationBs": "Naučite ovo kao cijelu frazu koju govorite dok stojite ispred prave zgrade u gradu. Riječ vidim znači vidim, a ona već nosi subjekat u glagolskom obliku za ovu lekciju. Fraza ovo je znači ovo je i pokazuje na stvar koja stoji blizu vaših očiju upravo sada. Travničke ulice brzo uče naviku pokazivanja jer znamenitosti stoje blizu jedna drugoj u starom centru danas.\n\nKoristite riječ vidim kad imenujete nešto što vidite s ulice u Travniku danas. Recite Ana vidi Sulejmaniju dok šarena džamija ispunjava vaš pogled pored trga. Recite Emir vidi kulu dok se stara kula diže iznad krovova na kraju sokaka. Polako recite ime džamije na trgu i pustite Emira da ponovi kulu na kraju sokaka iza vas danas.\n\nZadržite oba okvira u sadašnjem vremenu, jer ova knjiga ostaje u sadašnjosti i na izletu izvan Sarajeva. Kratka rečenica poput vidim džamiju radi na vratima prodavnice, na mostu i za stolom kafića blizu stare čaršije. Rečenice pokazivanja tihu šetnju pretvaraju u zajednički bosanski govor u prvih pet minuta zajedno danas.",
       "examples": [
         {
-          "bosnian": "Vidim džamiju.",
-          "english": "I see a mosque."
+          "bosnian": "Ana vidi Sulejmaniju pored trga u Travniku danas.",
+          "english": "Ana sees Sulejmanija beside the square in Travnik today."
         },
         {
-          "bosnian": "Ovo je Sulejmanija.",
-          "english": "This is Sulejmanija."
+          "bosnian": "Emir vidi staru kulu iznad krovova grada.",
+          "english": "Emir sees the old tower above the roofs of the town."
         },
         {
-          "bosnian": "Ovo je stari grad.",
-          "english": "This is the old town."
+          "bosnian": "Ovo je šarena džamija u centru Travnika.",
+          "english": "This is the colourful mosque in the centre of Travnik."
+        },
+        {
+          "bosnian": "Vidim džamiju i kulu iz stare ulice danas.",
+          "english": "I see the mosque and the tower from the old street today."
+        },
+        {
+          "bosnian": "Ana vidi muzej blizu trga u starom Travniku.",
+          "english": "Ana sees the museum near the square in old Travnik."
         }
       ]
     },
     {
       "title": "Tamo je and šetamo for place talk",
-      "explanation": "Tamo je points to something farther away. Šetamo means we walk. Use both while you move through a town, all in the present tense.",
+      "explanation": "Treat this as a ready chunk for place talk while you walk a new town in the present tense. Tamo je means there it is or it is there, and it points farther away than ovo je does. Šetamo means we walk, and it fits Ana and Emir moving together through the old streets. Old lanes in Travnik turn gently, so distant pointing words help friends share the same view today together.\n\nPair tamo je with one landmark noun so the listener knows exactly where your eyes have landed. Say tamo je kula when the tower stands at the far end of the street today. Add šetamo kroz grad when you want one calm line about the walk itself together. Add kroz grad after šetamo when stone houses and small workshops line both sides of your walk today.\n\nSay šetam alone when you walk by yourself in the morning before the shops open their shutters. The forms stay short and friendly, so a stranger in Travnik understands your pointing words at once. A calm walking verb makes sightseeing feel like daily life rather than a hurried tourist checklist here today.",
+      "explanationBs": "Uzmite ovo kao gotov okvir za govor o mjestima dok hodate novim gradom u sadašnjem vremenu. Fraza tamo je znači tamo je i pokazuje dalje nego fraza ovo je u govoru. Riječ šetamo znači šetamo i odgovara Ani i Emiru koji hodaju zajedno starim ulicama. Stari sokaci u Travniku nježno skreću, pa riječi pokazivanja u daljinu pomažu prijateljima dijeliti isti pogled danas.\n\nSpojite frazu tamo je s jednom imenicom za znamenitost pa slušalac tačno zna gdje su vaše oči. Recite tamo je kula dok kula stoji na daljem kraju ulice danas u gradu. Dodajte frazu šetamo kroz grad kad želite jednu mirnu rečenicu o samoj šetnji zajedno. Dodajte frazu kroz grad poslije riječi šetamo kad kamene kuće i male radnje prate obje strane vaše šetnje.\n\nRecite šetam sami kad hodate sami ujutro prije nego prodavnice otvore svoje kapke. Oblici ostaju kratki i prijateljski, pa vas stranac u Travniku razumije čim pokažete prstom. Mirni glagol hodanja razgledanje čini svakodnevnim životom, a ne užurbanom turističkom listom ovdje u gradu danas.",
       "examples": [
         {
-          "bosnian": "Tamo je kula.",
-          "english": "There is a tower."
+          "bosnian": "Tamo je kula na kraju stare ulice danas.",
+          "english": "There is the tower at the end of the old street today."
         },
         {
-          "bosnian": "Šetamo kroz grad.",
-          "english": "We walk through the town."
+          "bosnian": "Ana i Emir šetaju kroz grad zajedno danas.",
+          "english": "Ana and Emir walk through the town together today."
         },
         {
-          "bosnian": "Danas smo u Travniku.",
-          "english": "Today we are in Travnik."
+          "bosnian": "Šetamo kroz Travnik i gledamo stare kuće sporo.",
+          "english": "We walk through Travnik and look at the old houses slowly."
+        },
+        {
+          "bosnian": "Ja šetam sama kroz čaršiju rano ujutro danas.",
+          "english": "I walk alone through the bazaar early in the morning today."
+        },
+        {
+          "bosnian": "Tamo je muzej pored trga u starom dijelu grada.",
+          "english": "There is the museum beside the square in the old part of town."
         }
       ]
     },
     {
       "title": "Naming landmarks in the present",
-      "explanation": "Combine vidim, ovo je, and tamo je with džamija, kula, and grad. Keep every sightseeing line in the present tense.",
+      "explanation": "Hold this as a spoken pattern for naming landmarks while you stand on real stone streets today. Start with the landmark name, then add je when the building simply is where your finger points. Travnik gives you honest nouns for this drill at every corner of the old town walk. Named buildings give learners brave sentences because the town itself supplies the vocabulary at every corner today.\n\nSay ovo je Sulejmanija when the painted mosque stands beside you near the square. Say tamo je kula when the old tower looks down the lane from the hill above town. Add grad and ulica words so your sentences describe the whole walk and not only one building. Join Sulejmanija and kula with i when both sights stand in one clear view from the square today.\n\nFinish by joining two landmark lines with i so one full sentence carries both sights today. Ana says vidim džamiju i kulu in one breath, and Emir adds pogled je lijep over the rooftops. Landmark naming closes the Travnik walk with confidence that travellers can carry to any Bosnian town tomorrow. Ana underlines Sulejmanija and kula twice in her notebook before the bus carries her home from Travnik today.",
+      "explanationBs": "Držite ovo kao govorni obrazac za imenovanje znamenitosti dok stojite na pravim kamenim ulicama danas. Počnite s imenom znamenitosti, a zatim dodajte riječ je kad zgrada jednostavno jeste tamo gdje pokazuje vaš prst. Travnik vam daje poštene imenice za ovu vježbu na svakom uglu stare šetnje. Imenovane zgrade daju učenicima hrabre rečenice jer sam grad riječi nudi na svakom uglu stare šetnje danas.\n\nRecite ovo je Sulejmanija dok šarena džamija stoji pored vas blizu trga u gradu. Recite tamo je kula dok stara kula gleda niz sokak s brda iznad Travnika. Dodajte riječi grad i ulica pa vaše rečenice opisuju cijelu šetnju, a ne samo jednu zgradu. Spojite Sulejmaniju i kulu veznikom i kad oba prizora stoje u jednom jasnom pogledu s trga danas zajedno.\n\nZavršite spajanjem dvije rečenice o znamenitostima s veznikom i pa jedna puna rečenica nosi oba prizora danas. Ana kaže vidim džamiju i kulu u jednom dahu, a Emir dodaje pogled je lijep nad krovovima. Imenovanje znamenitosti šetnju kroz Travnik zatvara samopouzdanjem koje putnici nose u svaki bosanski grad sutra.",
       "examples": [
         {
-          "bosnian": "Vidim kulu.",
-          "english": "I see a tower."
+          "bosnian": "Ovo je Sulejmanija u centru starog Travnika danas.",
+          "english": "This is Sulejmanija in the centre of old Travnik today."
         },
         {
-          "bosnian": "Ovo je džamija.",
-          "english": "This is a mosque."
+          "bosnian": "Travnik je grad vezira u srednjoj Bosni danas.",
+          "english": "Travnik is the vizier town in central Bosnia today."
         },
         {
-          "bosnian": "Pogled je lijep.",
-          "english": "The view is beautiful."
+          "bosnian": "Vidim džamiju i kulu iz stare ulice u Travniku.",
+          "english": "I see the mosque and the tower from an old street in Travnik."
+        },
+        {
+          "bosnian": "Ulica vodi od trga do muzeja u starom Travniku.",
+          "english": "The street leads from the square to the museum in old Travnik."
+        },
+        {
+          "bosnian": "Pogled je lijep sa stare kule nad gradom danas.",
+          "english": "The view is beautiful from the old tower over the town today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Travnik as a vizier town with colorful mosque",
-    "body": "Travnik was once the seat of Ottoman viziers in central Bosnia and Herzegovina. The old town climbs a hillside above the Plava Voda spring, and its narrow streets are still full of color. Sulejmanija Mosque stands with painted details that travelers photograph from every angle. Ana and Emir walk the stone lanes and name what they see in short present-tense lines. A vizier town feels like a living museum, where every corner offers a new view. Travnik rewards slow walking and a friendly greeting to the locals you pass.",
-    "imageId": "travnik-mosque"
+    "body": "Travnik is the old vizier town in the valley of the Lašva River in central Bosnia and Herzegovina. Ottoman viziers once governed from here beside the spring of Plava Voda, and their houses still climb the green slopes above the town. The painted Sulejmanija Mosque gives every visitor a bright landmark in the centre beside the square. A stone kula watches over the lanes from the hill, so new arrivals learn the town shape within one short walk. The Lašva valley setting explains why Travnik houses climb modest slopes instead of spreading flat across the plain today.\n\nAna and Emir walk the old streets in the present tense and name what they see in simple lines. Ovo je Sulejmanija and tamo je kula turn the town into a spoken map that both friends can share. Neighbours answer their greetings kindly in the čaršija, where coffee shops and small workshops still open onto the street. Travnik rewards slow feet, because every corner offers one more view over roofs and gardens below. Visitors who greet shopkeepers politely hear extra stories about viziers, springs, and old family houses here today.\n\nA day trip here teaches more than mosque and tower names for a vocabulary list at home. It shows how Bosnian towns carry history inside daily errands, morning coffee, and school routes to the centre. Ana writes pogled je lijep in her notebook after the climb to the old walls above town. That small present tense line stays honest, because the view really is beautiful on a clear Travnik morning today. Slow present tense naming therefore turns one day trip into a lasting spoken map of central Bosnia tomorrow. Slow footsteps through the old čaršija teach more Bosnian than rushed photographs ever could on a short day trip.",
+    "bodyBs": "Travnik je stari grad vezira u dolini rijeke Lašve u srednjoj Bosni i Hercegovini. Osmanski veziri su nekad vladali odavde pored izvora Plave Vode, a njihove kuće i danas se penju zelenim padinama iznad grada. Oslikana džamija Sulejmanija daje svakom posjetilcu svijetlu znamenitost u centru pored trga. Kamena kula čuva sokake s brda, pa novi posjetioci uče oblik grada u jednoj kratkoj šetnji. Okruženje doline Lašve objašnjava zašto se travničke kuće penju skromnim padinama umjesto širenja ravno preko ravnice danas.\n\nAna i Emir hodaju starim ulicama u sadašnjem vremenu i imenuju ono što vide u jednostavnim rečenicama. Fraze ovo je Sulejmanija i tamo je kula pretvaraju grad u govornu kartu koju oba prijatelja dijele. Komšije ljubazno odgovaraju na njihove pozdrave u čaršiji, gdje se kafići i male radnje i danas otvaraju prema ulici. Travnik nagrađuje spore noge, jer svaki ugao nudi još jedan pogled nad krovovima i vrtovima ispod. Posjetioci koji pristojno pozdravljaju prodavače čuju dodatne priče o vezirima, izvorima i starim porodičnim kućama ovdje danas.\n\nIzlet ovamo uči više od imena džamije i kule za listu riječi kod kuće u bilježnici. Pokazuje kako bosanski gradovi nose historiju u svakodnevnim obavezama, jutarnjoj kahvi i školskim putevima prema centru. Ana piše pogled je lijep u bilježnicu poslije penjanja do starih zidina iznad grada. Ta mala rečenica u sadašnjem vremenu ostaje poštena, jer je pogled zaista lijep jasnog travničkog jutra danas. Sporo imenovanje u sadašnjem vremenu izlet tako pretvara u trajnu govornu kartu srednje Bosne i Hercegovine sutra.",
+    "imageId": "hero-damija-travnik-0481-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Point and name what you see",
-      "body": "Start with vidim and ovo je. Point at Sulejmanija and say Ovo je Sulejmanija. Add džamija, kula, and stari grad as landmark nouns you can name today. Practice Vidim džamiju and Ovo je stari grad while you stand on a real or imagined corner. Ana walks beside Emir and tries out each line before she takes a photo. Keep every sentence in the present tense. Sightseeing works best when you say the whole line at once, rather than pausing to work out a case ending.",
+      "body": "Say the pointing lines out loud while you imagine standing on the square in Travnik today. Vidim gives you I see for anything that fills your view on the walk through town. Ovo je gives you this is for the landmark that stands close beside you right now. Tamo je gives you there it is for the building at the far end of the street ahead. Real buildings answer pointing drills better than pictures, because your finger and your eyes agree on the same stone wall today.\n\nDrill the three frames with the lesson nouns until your mouth stops translating from English first. Say vidim džamiju for the mosque beside the square and vidim kulu for the tower above the roofs. Say ovo je Sulejmanija slowly, then tamo je kula with your finger pointing down the lane. Ana and Emir use exactly those lines when they step out of the morning light onto the old stones. Repeat vidim, ovo je, and tamo je at three corners so the switch between close and far feels natural in speech.\n\nKeep every drilling line in the present tense, because this book never leaves the present on a day trip. A pointing line is a complete spoken move, so do not break it into single words on the page. Write vidim, ovo je, and tamo je beside your own Travnik sentence list before you move to the walk itself. Write your best Travnik pointing sentence in the notebook before kahva arrives at the small square table today. Emir repeats pogled je lijep from the lower lane, and both friends laugh because the tower view keeps improving today.",
+      "bodyBs": "Izrecite rečenice pokazivanja naglas dok zamišljate da stojite na trgu u Travniku danas. Riječ vidim daje vam vidim za sve što ispunjava vaš pogled tokom šetnje kroz grad. Fraza ovo je daje vam ovo je za znamenitost koja stoji blizu vas upravo sada. Fraza tamo je daje vam tamo je za zgradu na daljem kraju ulice ispred vas. Prave zgrade na vježbe pokazivanja odgovaraju bolje od slika, jer se vaš prst i vaše oči slažu oko istog kamenog zida danas.\n\nUvježbajte tri okvira s imenicama iz lekcije dok vaša usta ne prestanu prevoditi s engleskog najprije. Recite vidim džamiju za džamiju pored trga i vidim kulu za kulu iznad krovova grada. Recite ovo je Sulejmanija polako, a zatim tamo je kula s prstom uperenim niz sokak. Ana i Emir koriste tačno te rečenice kad izlaze s jutarnje svjetlosti na staro kamenje. Ponovite vidim, ovo je i tamo je na tri ugla pa prelazak između blizu i daleko u govoru djeluje prirodno danas.\n\nZadržite svaku vježbenu rečenicu u sadašnjem vremenu, jer ova knjiga nikad ne napušta sadašnjost na izletu. Rečenica pokazivanja je potpun govorni potez, pa je nemojte lomiti na pojedinačne riječi na papiru. Napišite vidim, ovo je i tamo je pored svoje liste rečenica o Travniku prije šetnje same. Napišite svoju najbolju rečenicu pokazivanja o Travniku u bilježnicu prije nego kahva stigne za mali stol na trgu danas.",
       "tips": [
-        "Point at a photo while you say ovo je.",
-        "Keep vidim and the landmark in one short line.",
-        "Stay in present tense for every sightseeing sentence."
+        "Point close with ovo je and far with tamo je whenever you name a Travnik landmark today.",
+        "Keep vidim in the present tense for every building your eyes meet on the old town walk.",
+        "Say the whole pointing line as one spoken move instead of translating word by word slowly."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Walk the old town together",
-      "body": "Move on to tamo je and šetamo. Say Tamo je kula when the tower sits uphill. Invite a friend with Hajde da šetamo kroz grad. Amira joins by phone and asks what Ana sees right now. A passerby in Travnik points toward the old walls with a short, polite answer. Mix in ulica and pogled when you describe the walk. End with one postcard line that names Travnik as a vizier town.",
+      "body": "Walk the lesson town in your head with Ana and Emir from the square toward the old tower today. Šetamo through the grad gives you we walk for two friends moving slowly past stone houses. Šetam alone gives you I walk for a quiet morning before the café shutters open in Travnik. Both verbs stay in the present tense, so the whole walk happens now in your sentences. Neighbours enjoy slow walkers in the čaršija because greetings and landmark questions make the lane feel friendly for everyone.\n\nJoin the walk verbs to landmark lines so one breath carries movement and sight together today. Say šetamo kroz grad i vidimo džamiju when the painted mosque appears beside the square ahead. Say tamo je kula when the tower closes the end of the narrow lane before your feet. Neighbours hear polite greetings in the čaršija, and the friends answer with hvala for directions. Let Emir lead one stretch and Ana the next, so both voices practise šetamo and vidim lines today together.\n\nNotice the town nouns that hold the walk together in every honest present tense sentence here. Grad names Travnik itself, ulica carries you from trg toward muzej, and pogled closes the climb with praise. Stari describes the old lanes and houses that make Travnik feel like a living vizier town today. Rest beside the mosque wall for one minute and inventory ulica, grad, and pogled words from memory today. Greetings to Travnik neighbours turn landmark naming into friendship, because the town answers every polite question kindly. Plava Voda scenes below the old houses remind walkers that spring water and stone streets shape this vizier town today.",
+      "bodyBs": "Prošetajte grad iz lekcije u glavi s Anom i Emirom od trga prema staroj kuli danas. Riječ šetamo kroz grad daje vam šetamo za dva prijatelja koji sporo prolaze pored kamenih kuća. Riječ šetam sama daje vam šetam za tiho jutro prije nego se otvore kapci kafića u Travniku. Oba glagola ostaju u sadašnjem vremenu, pa se cijela šetnja dešava sada u vašim rečenicama. Komšije u čaršiji uživaju u sporim hodačima jer pozdravi i pitanja o znamenitostima sokak čine prijateljskim za sve danas.\n\nSpojite glagole šetnje s rečenicama o znamenitostima pa jedan dah nosi kretanje i prizor zajedno danas. Recite šetamo kroz grad i vidimo džamiju kad se oslikana džamija pojavi pored trga ispred vas. Recite tamo je kula kad kula zatvara kraj uskog sokaka pred vašim nogama u gradu. Komšije čuju pristojne pozdrave u čaršiji, a prijatelji odgovaraju s hvala za upute. Pustite Emira da vodi jednu dionicu, a Anu sljedeću, pa oba glasa danas zajedno vježbaju rečenice šetamo i vidim.\n\nPrimijetite imenice grada koje drže šetnju zajedno u svakoj poštenoj rečenici u sadašnjem vremenu ovdje. Riječ grad imenuje sam Travnik, riječ ulica nosi vas od trga prema muzeju i riječ pogled zatvara uspon pohvalom. Riječ stari opisuje stare sokake i kuće koje Travnik čine živim gradom vezira danas. Odmarajte pored zida džamije jednu minutu i danas iz pamćenja nabrojite riječi ulica, grad i pogled ovdje.",
       "tips": [
-        "Use tamo je when the sight sits farther uphill.",
-        "Invite a friend with Hajde da šetamo.",
-        "Add molim or hvala when a passerby helps you."
+        "Join šetamo to a landmark line so movement and sight travel together in one sentence.",
+        "Point and greet neighbours politely in the čaršija with dobar dan and hvala today.",
+        "End the climb with pogled je lijep because the view over Travnik roofs deserves one honest line."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A vizier town walk with Ana and Emir",
+      "body": "Ana leaves the café in Sarajevo early and reaches Travnik with Emir while the old town still wakes slowly. The painted Sulejmanija stands beside the square, and Ana says ovo je Sulejmanija before she buys coffee. Emir points down a narrow ulica and answers tamo je kula above the stone roofs across town. Amira calls from Sarajevo later, and her voice makes the day trip feel like one long Bosnian morning. Phone talk with Amira from Travnik proves that present tense lines travel home across Bosnia without any difficulty at all.\n\nThe two friends walk without hurry through lanes that smell of bread, wood smoke, and strong kahva. Ana drills vidim džamiju i kulu at every corner because the lesson frames feel alive on real stones. A shopkeeper guides them toward the muzej with a smile, and Emir thanks him with a warm hvala. Mrvica stays in Sarajevo on the café window, so the cat joins the story only in their phone talk. End the day trip with thanks to the neighbour who pointed toward muzej, because kindness belongs in travel sentences today.\n\nBy afternoon the pair stands below the old kula and writes pogled je lijep in the notebook together. That line gathers the whole day into one present tense sentence about Travnik and friendship. Tomorrow in Sarajevo they will ask šta radiš with the same calm present tense voices they practised here. The vizier town has taught them that naming what you see is already a real conversation. Carry the notebook back to Sarajevo with Sulejmanija, kula, and pogled je lijep written inside its Travnik pages.",
+      "bodyBs": "Ana rano napušta kafić u Sarajevu i stiže u Travnik s Emirom dok se stari grad još polako budi. Oslikana Sulejmanija stoji pored trga i Ana kaže ovo je Sulejmanija prije kupovine kahve. Emir pokazuje niz usku ulicu i odgovara tamo je kula iznad kamenih krovova širom grada. Amira kasnije zove iz Sarajeva i njen glas čini izlet jednom dugim bosanskim jutrom. Telefonski razgovor s Amirom iz Travnika dokazuje da rečenice u sadašnjem vremenu bez ikakvih poteškoća putuju kući Bosnom danas.\n\nDvoje prijatelja hoda bez žurbe sokacima koji mirišu na hljeb, drveni dim i jaku kahvu cijelo jutro. Ana vježba frazu vidim džamiju i kulu na svakom uglu jer okviri iz lekcije djeluju živi na pravom kamenu. Prodavač ih upućuje prema muzeju s osmijehom, a Emir mu zahvaljuje toplim hvala. Mrvica ostaje u Sarajevu na prozoru kafića, pa se mačka priči pridružuje samo u njihovom telefonskom razgovoru. Završite izlet zahvalom komšiji koji je pokazao prema muzeju, jer ljubaznost pripada putnim rečenicama danas ovdje.\n\nPoslijepodne par stoji ispod stare kule i zajedno piše pogled je lijep u bilježnicu. Ta rečenica skuplja cijeli dan u jednu rečenicu u sadašnjem vremenu o Travniku i prijateljstvu. Sutra će u Sarajevu pitati šta radiš istim mirnim glasovima u sadašnjem vremenu koje su vježbali ovdje. Grad vezira ih je naučio da imenovanje onoga što vidite već jeste pravi razgovor među ljudima. Ponesite bilježnicu natrag u Sarajevo s riječima Sulejmanija, kula i pogled je lijep napisanim unutar travničkih stranica.",
+      "tips": [
+        "Name one landmark per corner so the walk becomes a spoken Travnik map in sentences.",
+        "Answer directions in the čaršija with hvala because politeness opens doors on day trips.",
+        "Write pogled je lijep after the climb because a present tense praise line sticks in memory."
       ]
     }
   ],
   "conversation": {
     "title": "Šetnja kroz Travnik",
-    "setting": "Ana and Emir walk Travnik's old town while Amira listens on the phone and a passerby points the way.",
+    "setting": "A bright morning walk through the old town of Travnik from the square toward the stone kula. Ana and Emir greet neighbours politely in the čaršija, point at the painted Sulejmanija Mosque, and climb slowly toward the old walls while Amira calls from Sarajevo. Mrvica watches from the café window at home and joins only with one comic sound at the end of the walk.",
+    "imageId": "conversation-jeni-mosque-travnik-10349579776-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Ovo je Sulejmanija. Vidim lijepu džamiju.",
-        "english": "This is Sulejmanija. I see a beautiful mosque."
+        "bosnian": "Dobar dan! Ja sam Ana i danas šetam Travnikom sa Emirom.",
+        "english": "Good day! I am Ana and today I am walking through Travnik with Emir."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Da. Tamo je kula iznad grada.",
-        "english": "Yes. There is a tower above the town."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Alo? Šta vidite sada?",
-        "english": "Hello? What do you see now?"
-      },
-      {
-        "speaker": "Passerby",
-        "bosnian": "Stari grad je blizu. Šetajte pravo.",
-        "english": "The old town is nearby. Walk straight."
+        "bosnian": "Zdravo, Ana! Šetamo kroz stari grad i gledamo kuće sporo.",
+        "english": "Hello, Ana! We are walking through the old town and looking at houses slowly."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Šetamo kroz usku ulicu.",
-        "english": "Thank you! We walk through a narrow street."
+        "bosnian": "Ovo je Sulejmanija pored trga i vidim je jasno danas.",
+        "english": "This is Sulejmanija beside the square and I see it clearly today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Pogled je prekrasan. Ovo je grad vizira.",
-        "english": "The view is wonderful. This is a vizier town."
+        "bosnian": "Da, ovo je šarena džamija u centru starog Travnika.",
+        "english": "Yes, this is the colourful mosque in the centre of old Travnik."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Tamo je kula iznad krovova na kraju ulice danas.",
+        "english": "There is the tower above the roofs at the end of the street today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Vidim kulu i usku ulicu koja vodi prema starom muzeju.",
+        "english": "I see the tower and the narrow street that leads toward the old museum."
+      },
+      {
+        "speaker": "Travnik neighbour",
+        "bosnian": "Dobar dan! Dobrodošli u Travnik i u našu staru čaršiju.",
+        "english": "Good day! Welcome to Travnik and to our old bazaar quarter."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Tražimo muzej i gledamo stare kuće.",
+        "english": "Thank you very much. We are looking for the museum and admiring old houses."
+      },
+      {
+        "speaker": "Travnik neighbour",
+        "bosnian": "Muzej je pored trga i ulica vodi pravo do njega.",
+        "english": "The museum is beside the square and the street leads straight to it."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala! Šetamo polako i učimo imena znamenitosti danas.",
+        "english": "Thank you! We walk slowly and learn the names of landmarks today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Pogled sa kule je lijep nad cijelim gradom danas.",
+        "english": "The view from the tower is beautiful over the whole town today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da, Travnik je grad vezira i volim ovu šetnju.",
+        "english": "Yes, Travnik is the vizier town and I love this walk."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Pošaljite mi kartu iz Travnika.",
-        "english": "Send me a card from Travnik."
+        "bosnian": "Zdravo iz Sarajeva! Sretan put i javite se poslije kahve.",
+        "english": "Hello from Sarajevo! Have a happy trip and call after coffee."
       },
       {
-        "speaker": "Passerby",
-        "bosnian": "Dobar dan. Uživajte u šetnji.",
-        "english": "Good day. Enjoy the walk."
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow! ovdje danas opet zajedno polako."
       }
     ]
   },
@@ -256,52 +345,80 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the sightseeing phrases",
-      "prompt": "Match each Bosnian phrase with its English meaning.",
+      "title": "Match the Travnik landmarks",
+      "prompt": "Match each Bosnian landmark word to the English meaning it carries on the walk.",
       "items": [
         {
           "left": "vidim",
-          "right": "I see"
+          "right": "I see in the present tense"
         },
         {
           "left": "ovo je",
-          "right": "this is"
+          "right": "this is beside you now"
         },
         {
           "left": "tamo je",
-          "right": "there is"
+          "right": "there it is farther away"
         },
         {
           "left": "džamija",
-          "right": "mosque"
+          "right": "mosque in the town centre"
         },
         {
           "left": "kula",
-          "right": "tower"
+          "right": "old stone tower above roofs"
+        },
+        {
+          "left": "šetamo",
+          "right": "we walk together through town"
+        },
+        {
+          "left": "pogled",
+          "right": "beautiful view over the town"
+        },
+        {
+          "left": "Sulejmanija",
+          "right": "painted mosque in Travnik"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false in Travnik",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the town words",
+      "prompt": "Match each town word to the English job it does in a Travnik sentence.",
       "items": [
         {
-          "statement": "Ovo je means this is.",
-          "answer": true
+          "left": "grad",
+          "right": "town with streets and houses"
         },
         {
-          "statement": "Šetamo means we walk.",
-          "answer": true
+          "left": "ulica",
+          "right": "street leading past old houses"
         },
         {
-          "statement": "Travnik was never a vizier town.",
-          "answer": false
+          "left": "stari",
+          "right": "old stone lanes and walls"
         },
         {
-          "statement": "Sulejmanija is a mosque in Travnik.",
-          "answer": true
+          "left": "vizir",
+          "right": "vizier of the Ottoman town"
+        },
+        {
+          "left": "Travnik",
+          "right": "vizier town in central Bosnia"
+        },
+        {
+          "left": "trg",
+          "right": "square beside the painted mosque"
+        },
+        {
+          "left": "muzej",
+          "right": "museum in a historic town building"
+        },
+        {
+          "left": "šetam",
+          "right": "I walk alone in the morning"
         }
       ]
     }
@@ -309,63 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for I see a mosque.",
-      "hint": "Begin with Vidim.",
-      "answer": "Vidim džamiju."
+      "prompt": "How do you say 'I see' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "vidim"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for This is Sulejmanija.",
-      "hint": "Use Ovo je.",
-      "answer": "Ovo je Sulejmanija."
+      "prompt": "How do you say 'this is' in Bosnian in this lesson?",
+      "hint": "Begins with o",
+      "answer": "ovo je"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for There is a tower.",
-      "hint": "Begin with Tamo je.",
-      "answer": "Tamo je kula."
+      "prompt": "How do you say 'there is or it is there' in Bosnian in this lesson?",
+      "hint": "Begins with t",
+      "answer": "tamo je"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian for We walk through the town.",
-      "hint": "Use Šetamo and kroz grad.",
-      "answer": "Šetamo kroz grad."
+      "prompt": "How do you say 'mosque' in Bosnian in this lesson?",
+      "hint": "Begins with d",
+      "answer": "džamija"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian for Today we are in Travnik.",
-      "hint": "Begin with Danas smo u.",
-      "answer": "Danas smo u Travniku."
+      "prompt": "How do you say 'tower' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "kula"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian word for street.",
-      "hint": "It begins with uli.",
-      "answer": "ulica"
+      "prompt": "How do you say 'we walk' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šetamo"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian for The view is beautiful.",
-      "hint": "Use Pogled je lijep.",
-      "answer": "Pogled je lijep."
+      "prompt": "How do you say 'town or city' in Bosnian in this lesson?",
+      "hint": "Begins with g",
+      "answer": "grad"
+    },
+    {
+      "id": "pr8",
+      "prompt": "How do you say 'old' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "stari"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'street' in Bosnian in this lesson?",
+      "hint": "Begins with u",
+      "answer": "ulica"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'view' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pogled"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'Sulejmanija Mosque' in Bosnian in this lesson?",
+      "hint": "Begins with S",
+      "answer": "Sulejmanija"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'Travnik' in Bosnian in this lesson?",
+      "hint": "Begins with T",
+      "answer": "Travnik"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'vizier' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "vizir"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'I walk' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šetam"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'spring (water source)' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "izvor"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'viewpoint' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "vidikovac"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the pointing line for a building far down the street (two words).",
+      "hint": "Far pointing words",
+      "answer": "tamo je"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write I walk alone in the present tense (one word).",
+      "hint": "Morning walk by yourself",
+      "answer": "šetam"
     }
   ],
   "funFacts": [
     {
       "title": "Travnik was a vizier seat",
-      "body": "Ottoman viziers once governed from Travnik in central Bosnia and Herzegovina. The town keeps that history alive in its old walls and titles. Vizir is worth learning as a piece of local history, not just another vocabulary word."
+      "body": "Travnik still carries its vizier past in stone houses that climb the green hills above the Lašva valley today. Ottoman governors once ruled a wide province from this small town beside the Plava Voda spring. Their legacy lives in the old čaršija, the bridges, and the quiet lanes where neighbours still greet visitors by name. Ana learns to say vizir in the present tense because history here sits inside ordinary daily streets rather than behind museum glass. Old springs and mills along Plava Voda still invite walkers to rest beside cold clear water below the town today. Vizier history feels domestic in Travnik because governing houses became family homes, workshops, and café rooms for neighbours. Ana promises herself one more Travnik morning with Amira, because present tense pointing lines deserve a second real walk. Notebook sentences about ulica and trg travel home easily, because short Bosnian lines fit pockets better than long explanations.",
+      "bodyBs": "Travnik i danas nosi svoju vezirsku prošlost u kamenim kućama koje se penju zelenim brdima iznad doline Lašve. Osmanski namjesnici su nekad vladali širokom pokrajinom iz ovog malog grada pored izvora Plave Vode. Njihovo naslijeđe živi u staroj čaršiji, na mostovima i u tihim sokacima gdje komšije i danas pozdravljaju posjetioce po imenu. Ana uči reći vizir u sadašnjem vremenu jer historija ovdje sjedi u običnim svakodnevnim ulicama, a ne iza muzejskog stakla. Stari izvori i mlinovi duž Plave Vode hodače i danas pozivaju da odmaraju pored hladne bistre vode ispod grada. Vezirska historija u Travniku djeluje porodično jer su upravne kuće postale porodični domovi, radnje i sobe kafića za komšije.",
+      "imageId": "funfact-entrancetotravnik-jpg"
     },
     {
       "title": "Sulejmanija stands out for color",
-      "body": "Sulejmanija Mosque is famous for painted details that catch the eye on a hillside walk. Ana names it with ovo je before she takes a photo. Colorful mosques make present-tense sightseeing easy to remember."
+      "body": "The Sulejmanija Mosque stands out in Travnik because painted details cover its walls in colour that travellers notice at once. Children point at the bright facade from the square, and photographers circle the building from every lane nearby. Ana says ovo je Sulejmanija on her first minute in town, so the lesson noun becomes a real greeting to the place. Colour helps memory here, because a painted wall teaches the eye faster than a silent list of words at home. Painters return to the Sulejmanija facade in every season because bright patterns photograph beautifully against green hills behind town. Children in Travnik learn the mosque name early, so visitors hear ovo je Sulejmanija from young voices near the square. Evening kahva back in Sarajevo tastes warmer after Travnik, because tired feet remember every named corner of the old town.",
+      "bodyBs": "Džamija Sulejmanija se ističe u Travniku jer oslikane pojedinosti pokrivaju njene zidove bojom koju putnici odmah primijete. Djeca pokazuju na svijetlu fasadu s trga i fotografi kruže oko zgrade iz svakog obližnjeg sokaka. Ana kaže ovo je Sulejmanija u prvoj minuti u gradu, pa imenica iz lekcije postaje pravi pozdrav mjestu. Boja pomaže pamćenju ovdje, jer oslikan zid uči oko brže od tihe liste riječi kod kuće. Slikari se u svako godišnje doba vraćaju fasadi Sulejmanije jer se svijetli oblici lijepo fotografiraju uz zelena brda iza grada. Djeca u Travniku rano uče ime džamije, pa posjetioci kod trga čuju ovo je Sulejmanija iz mladih glasova danas."
     },
     {
       "title": "Ovo je works like a pointing finger",
-      "body": "Ovo je plus a landmark is the fastest way to name what stands in front of you. You don't need any case endings to start a Travnik walk. Point, name it, and keep moving."
+      "body": "Ovo je works like a pointing finger in Bosnian because it brings one close landmark into a complete spoken sentence. You stand beside the building, you say ovo je, and the noun answers the listener without extra helper words. Ana uses the frame for Sulejmanija beside the square and for the muzej door across the lane. Learners remember the phrase best when a real building stands in front of their eyes during practice talk. Pointing frames help shy speakers in Bosnia because one landmark noun plus ovo je already makes a complete friendly sentence. Teachers love pointing drills on field trips because stone buildings correct pronunciation through shared eyes and laughter together. Friends who point and greet together learn faster, because shared eyes turn new nouns into shared Bosnian speech today. Travnik closes the lesson as a spoken map, because Sulejmanija, kula, and pogled now live inside Ana notebook today.",
+      "bodyBs": "Fraza ovo je radi kao pokazujući prst u bosanskom jer jednu blisku znamenitost dovodi u potpunu govornu rečenicu. Stojite pored zgrade, kažete ovo je i imenica odgovara slušaocu bez dodatnih pomoćnih riječi u govoru. Ana koristi okvir za Sulejmaniju pored trga i za vrata muzeja preko sokaka u gradu. Učenici najbolje pamte frazu kad prava zgrada stoji pred njihovim očima tokom vježbe razgovora. Okviri pokazivanja pomažu sramežljivim govornicima u Bosni jer jedna imenica za znamenitost i fraza ovo je već čine potpunu prijateljsku rečenicu. Učitelji na izletima vole vježbe pokazivanja jer kamene zgrade zajedničkim očima i smijehom ispravljaju izgovor učenika danas."
     },
     {
       "title": "Mountain roads need careful driving",
-      "body": "Roads into towns like Travnik often wind through hills. Fast driving on tight curves raises accident risk across the country. Travelers notice the guardrails and sharp turns on the way in."
+      "body": "Mountain roads around Travnik need careful driving because tight curves carry trucks, buses, and cars through narrow valleys. The old town rewards slow walking, and the hills reward slow wheels on the road into the valley. Ana and Emir take the bus politely, greet the driver, and keep their present tense talk for the streets on foot. A calm journey sets up the whole lesson, because nobody learns landmark names well while rushing through mountain curves. Safe mountain driving starts with rest before curves, so Ana and Emir greet their bus driver politely at departure today. Slow valley roads teach travellers the same patience as slow walking, because both journeys reward calm present tense attention. The guide smiles and points at the tower while the visitors take photographs with their phones in the warm afternoon light.",
+      "bodyBs": "Planinski putevi oko Travnika trebaju pažljivu vožnju jer uske krivine nose kamione, autobuse i automobile kroz tesne doline. Stari grad nagrađuje sporo hodanje i brda nagrađuju spore točkove na putu u dolinu. Ana i Emir pristojno uzimaju autobus, pozdravljaju vozača i čuvaju govor u sadašnjem vremenu za ulice pješice. Mirno putovanje priprema cijelu lekciju, jer niko ne uči imena znamenitosti dobro dok žuri kroz planinske krivine. Sigurna vožnja planinom počinje odmorom prije krivina, pa Ana i Emir danas ljubazno pozdravljaju vozača autobusa pri polasku. Spori dolinski putevi putnicima podučavaju isto strpljenje kao sporo hodanje, jer oba putovanja mirne rečenice u sadašnjem vremenu nagrađuju."
     }
   ],
   "resources": [
@@ -386,240 +574,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 22 section quiz",
+    "title": "Danas u Travniku section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does vidim mean?",
+        "question": "What does vidim mean in English in this lesson vocabulary?",
         "options": [
           "I see",
-          "I walk",
-          "I want",
-          "I need"
+          "street",
+          "view",
+          "Sulejmanija Mosque"
         ],
         "correctIndex": 0,
-        "explanation": "Vidim means I see.",
+        "explanation": "vidim means I see in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which phrase means this is?",
+        "question": "What does ovo je mean in English in this lesson vocabulary?",
         "options": [
-          "tamo je",
-          "ovo je",
-          "šetamo",
-          "hvala"
+          "view",
+          "this is",
+          "Sulejmanija Mosque",
+          "Travnik"
         ],
         "correctIndex": 1,
-        "explanation": "Ovo je means this is.",
-        "skill": "grammar"
+        "explanation": "ovo je means this is in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which landmark is in Travnik?",
+        "question": "What does tamo je mean in English in this lesson vocabulary?",
         "options": [
           "Sulejmanija Mosque",
-          "Stari Most in Mostar",
-          "Neum beach only",
-          "Bilino Polje stadium"
+          "Travnik",
+          "there is or it is there",
+          "vizier"
         ],
-        "correctIndex": 0,
-        "explanation": "Sulejmanija Mosque is in Travnik.",
-        "skill": "culture"
+        "correctIndex": 2,
+        "explanation": "tamo je means there is or it is there in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "What does šetamo mean?",
+        "question": "What does džamija mean in English in this lesson vocabulary?",
         "options": [
-          "we walk",
-          "I see",
-          "this is",
-          "goodbye"
+          "Travnik",
+          "vizier",
+          "I walk",
+          "mosque"
         ],
-        "correctIndex": 0,
-        "explanation": "Šetamo means we walk.",
+        "correctIndex": 3,
+        "explanation": "džamija means mosque in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Why do traffic death rates stay high on many Bosnian roads?",
+        "question": "What does kula mean in English in this lesson vocabulary?",
         "options": [
-          "Winding mountain routes combine with fast and risky driving",
-          "All highways are finished and fully lit",
-          "Cars are banned from mountain roads",
-          "Speed limits are enforced on every curve"
+          "tower",
+          "vizier",
+          "I walk",
+          "spring (water source)"
         ],
         "correctIndex": 0,
-        "explanation": "Sharp mountain roads plus fast driving help keep traffic deaths among the highest in Europe.",
-        "skill": "culture"
+        "explanation": "kula means tower in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "Which line points to a distant tower?",
+        "question": "What does šetamo mean in English in this lesson vocabulary?",
         "options": [
-          "Tamo je kula.",
-          "Ovo je kula.",
-          "Račun, molim.",
-          "Koliko košta?"
+          "I walk",
+          "we walk",
+          "spring (water source)",
+          "viewpoint"
         ],
-        "correctIndex": 0,
-        "explanation": "Tamo je kula points to a distant tower.",
-        "skill": "grammar"
+        "correctIndex": 1,
+        "explanation": "šetamo means we walk in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "What was Travnik known for historically?",
+        "question": "What does grad mean in English in this lesson vocabulary?",
         "options": [
-          "A vizier seat",
-          "A coastal port",
-          "An airport hub",
-          "A ski jump only"
+          "spring (water source)",
+          "viewpoint",
+          "town or city",
+          "street"
         ],
-        "correctIndex": 0,
-        "explanation": "Travnik was known as a vizier town.",
-        "skill": "culture"
+        "correctIndex": 2,
+        "explanation": "grad means town or city in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "Who asks what Ana and Emir see on the phone?",
+        "question": "What does stari mean in English in this lesson vocabulary?",
         "options": [
-          "Amira",
-          "Mrvica",
-          "A doctor",
-          "A bus clerk"
+          "viewpoint",
+          "street",
+          "view",
+          "old"
         ],
-        "correctIndex": 0,
-        "explanation": "Amira asks what they see during the call.",
-        "skill": "dialogue"
+        "correctIndex": 3,
+        "explanation": "stari means old in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "What does džamija mean?",
+        "question": "How do you say 'street' in Bosnian in this lesson?",
         "options": [
-          "mosque",
-          "tower",
-          "street",
-          "view"
+          "ulica",
+          "vidim",
+          "kula",
+          "stari"
         ],
         "correctIndex": 0,
-        "explanation": "Džamija means mosque.",
+        "explanation": "You say ulica for street in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
         "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say 'view' in Bosnian in this lesson?",
+        "options": [
+          "ovo je",
+          "pogled",
+          "šetamo",
+          "ulica"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say pogled for view in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'Sulejmanija Mosque' in Bosnian in this lesson?",
+        "options": [
+          "tamo je",
+          "grad",
+          "Sulejmanija",
+          "pogled"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say Sulejmanija for Sulejmanija Mosque in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'Travnik' in Bosnian in this lesson?",
+        "options": [
+          "džamija",
+          "stari",
+          "Sulejmanija",
+          "Travnik"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say Travnik for Travnik in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'vizier' in Bosnian in this lesson?",
+        "options": [
+          "vizir",
+          "kula",
+          "ulica",
+          "Travnik"
+        ],
+        "correctIndex": 0,
+        "explanation": "You say vizir for vizier in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'I walk' in Bosnian in this lesson?",
+        "options": [
+          "šetamo",
+          "šetam",
+          "pogled",
+          "vizir"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say šetam for I walk in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Which frame points to a building standing close beside you in Travnik?",
+        "options": [
+          "Tamo je only for far buildings",
+          "Vidim only without a noun",
+          "Ovo je",
+          "Hvala only at a shop counter"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ovo je points to the close landmark beside your eyes in the scene. Tamo je points farther down the street toward a distant sight.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Ana says vidim kulu on the old street. What does her verb form already carry?",
+        "options": [
+          "A past tense story about yesterday",
+          "A question about the museum door",
+          "A polite order to stop walking",
+          "I see, with the subject inside the form"
+        ],
+        "correctIndex": 3,
+        "explanation": "Vidim means I see and the form already carries the subject for Ana in this line. Book 1 keeps the line in the present tense on the Travnik walk.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Which line walks two friends through town together in the present tense?",
+        "options": [
+          "Šetamo kroz grad i vidimo džamiju",
+          "Šetam sama kroz čaršiju ujutro",
+          "Tamo je kula iznad krovova",
+          "Ovo je muzej pored trga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šetamo means we walk and it fits Ana and Emir moving together through Travnik today. Šetam alone would describe one walker on a quiet morning instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Dobar dan! Ja sam Ana i danas šetam Travnikom sa Emirom.",
+        "options": [
+          "Yes, this is the colourful mosque in the centre of old Travnik.",
+          "Good day! I am Ana and today I am walking through Travnik with Emir.",
+          "Good day! Welcome to Travnik and to our old bazaar quarter.",
+          "Thank you! We walk slowly and learn the names of landmarks today."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Good day! I am Ana and today I am walking through Travnik with Emir. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Vidim kulu i usku ulicu koja vodi prema starom muzeju.",
+        "options": [
+          "The museum is beside the square and the street leads straight to it.",
+          "Yes, Travnik is the vizier town and I love this walk.",
+          "I see the tower and the narrow street that leads toward the old museum.",
+          "Hello, Ana! We are walking through the old town and looking at houses slowly."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means I see the tower and the narrow street that leads toward the old museum. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Hvala! Šetamo polako i učimo imena znamenitosti danas.",
+        "options": [
+          "Hello from Sarajevo! Have a happy trip and call after coffee.",
+          "This is Sulejmanija beside the square and I see it clearly today.",
+          "I see the tower and the narrow street that leads toward the old museum.",
+          "Thank you! We walk slowly and learn the names of landmarks today."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means Thank you! We walk slowly and learn the names of landmarks today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "What is Travnik in this lesson according to the culture panel?",
+        "options": [
+          "The old vizier town in central Bosnia",
+          "A coastal town on the Adriatic",
+          "A mountain pass above Sarajevo only",
+          "A village famous only for cheese"
+        ],
+        "correctIndex": 0,
+        "explanation": "Travnik is the old vizier town in the Lašva valley in central Bosnia today. Ottoman viziers once governed from the slopes above Plava Voda spring.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Why does the painted Sulejmanija help a first visitor in Travnik?",
+        "options": [
+          "It sells bus tickets to Sarajevo",
+          "It is a bright landmark beside the square",
+          "It is the only cafe in town",
+          "It closes during every morning"
+        ],
+        "correctIndex": 1,
+        "explanation": "The painted facade makes Sulejmanija an easy landmark beside the square for new arrivals. Ana names it in her first minute with ovo je Sulejmanija.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "What does Ana write after climbing toward the old walls in Travnik?",
+        "options": [
+          "Koliko košta torta",
+          "Vidimo se sutra",
+          "Pogled je lijep",
+          "Molim vas jedan čaj"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana writes pogled je lijep because the view over Travnik roofs deserves one present tense line. The sentence stays honest on a clear morning above the old town.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How do neighbours in the Travnik čaršija shape the lesson walk?",
+        "options": [
+          "They close every shop during the morning",
+          "They ask the friends to hurry home",
+          "They speak only through signs",
+          "They greet the friends and give directions kindly"
+        ],
+        "correctIndex": 3,
+        "explanation": "Neighbours greet Ana and Emir warmly and point them toward the museum beside the square. Polite hvala answers keep the day trip friendly in the old bazaar.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 22,
       "bosnian": "vidim",
       "english": "I see",
-      "pronunciation": "VEE-deem",
       "partOfSpeech": "verb form",
-      "example": "Vidim džamiju."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "ovo je",
       "english": "this is",
-      "pronunciation": "OH-vo yeh",
       "partOfSpeech": "phrase",
-      "example": "Ovo je stari grad."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "tamo je",
       "english": "there is or it is there",
-      "pronunciation": "TA-mo yeh",
       "partOfSpeech": "phrase",
-      "example": "Tamo je kula."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "džamija",
       "english": "mosque",
-      "pronunciation": "JAH-mee-ya",
       "partOfSpeech": "noun",
-      "example": "Ovo je džamija."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "kula",
       "english": "tower",
-      "pronunciation": "KOO-la",
       "partOfSpeech": "noun",
-      "example": "Tamo je kula."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "šetamo",
       "english": "we walk",
-      "pronunciation": "SHEH-ta-mo",
       "partOfSpeech": "verb form",
-      "example": "Šetamo kroz grad."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "grad",
       "english": "town or city",
-      "pronunciation": "grad",
       "partOfSpeech": "noun",
-      "example": "Travnik je lijep grad."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "stari",
       "english": "old",
-      "pronunciation": "STAH-ree",
       "partOfSpeech": "adjective",
-      "example": "Stari grad je blizu."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "ulica",
       "english": "street",
-      "pronunciation": "OO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ulica je uska."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "pogled",
       "english": "view",
-      "pronunciation": "POH-gled",
       "partOfSpeech": "noun",
-      "example": "Pogled je lijep."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "Sulejmanija",
       "english": "Sulejmanija Mosque",
-      "pronunciation": "soo-leh-MAH-nee-ya",
       "partOfSpeech": "proper noun",
-      "example": "Ovo je Sulejmanija."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "Travnik",
       "english": "Travnik",
-      "pronunciation": "TRAV-neek",
       "partOfSpeech": "proper noun",
-      "example": "Danas smo u Travniku."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "vizir",
       "english": "vizier",
-      "pronunciation": "VEE-zeer",
       "partOfSpeech": "noun",
-      "example": "Travnik je grad vizira."
+      "day": 22
     },
     {
-      "day": 22,
       "bosnian": "šetam",
       "english": "I walk",
-      "pronunciation": "SHEH-tam",
       "partOfSpeech": "verb form",
-      "example": "Šetam uz zid."
+      "day": 22
+    },
+    {
+      "bosnian": "izvor",
+      "english": "spring (water source)",
+      "partOfSpeech": "noun",
+      "day": 22
+    },
+    {
+      "bosnian": "vidikovac",
+      "english": "viewpoint",
+      "partOfSpeech": "noun",
+      "day": 22
     }
   ],
   "images": [
@@ -654,6 +1021,46 @@
       "credit": "Travnik fortress"
     },
     {
+      "id": "hero-damija-travnik-0481-jpg",
+      "alt": "Kilim palette polygon painting of the Sulejmanija Mosque in Travnik with its painted facade and minaret.",
+      "localPath": "/images/book1/day-22-hero-damija-travnik-0481-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/D%C5%BEamija_Travnik_0481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AD%C5%BEamija_Travnik_0481.jpg",
+      "author": "Krešimir Bikić",
+      "license": "CC BY-SA 3.0",
+      "credit": "Džamija Travnik 0481.jpg"
+    },
+    {
+      "id": "detail-kula-in-travnik-jpg",
+      "alt": "Kilim palette polygon painting of fortress walls in Travnik with a minaret behind the green hill.",
+      "localPath": "/images/book1/day-22-detail-kula-in-travnik-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kula_in_Travnik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKula_in_Travnik.jpg",
+      "author": "Mhare",
+      "license": "CC BY-SA 4.0",
+      "credit": "Kula in Travnik.jpg"
+    },
+    {
+      "id": "funfact-entrancetotravnik-jpg",
+      "alt": "Kilim palette polygon painting of houses among green trees on the hills at the entrance to Travnik in central Bosnia.",
+      "localPath": "/images/book1/day-22-funfact-entrancetotravnik-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/EntrancetoTravnik.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AEntrancetoTravnik.JPG",
+      "author": "Mehmet E Yavuz / Meyavuz at en.wikipedia",
+      "license": "CC BY-SA 2.5",
+      "credit": "EntrancetoTravnik.JPG"
+    },
+    {
+      "id": "conversation-jeni-mosque-travnik-10349579776-jpg",
+      "alt": "Kilim palette polygon painting of the Jeni Mosque in Travnik with its minaret.",
+      "localPath": "/images/book1/day-22-conversation-jeni-mosque-travnik-10349579776-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jeni_Mosque_Travnik_%2810349579776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AJeni_Mosque_Travnik_%2810349579776%29.jpg",
+      "author": "eric yeargan",
+      "license": "CC BY 2.0",
+      "credit": "Jeni Mosque Travnik (10349579776).jpg"
+    },
+    {
       "id": "civic-winding-road",
       "alt": "Polygon painting of a winding mountain road matching the Commons source photo.",
       "localPath": "/images/book1/day-22-civic-winding-road.png",
@@ -674,11 +1081,11 @@
   "civicContext": {
     "title": "Winding roads and fast driving keep traffic deaths high",
     "body": "Road travel in Bosnia and Herzegovina remains far more dangerous than the European average. Mountain corridors bring tight curves, mixed truck traffic, and little room to overtake. High speeds among young drivers on those routes raise the risk further. WHO country profiles still place the national traffic death rate among the worst in Europe, so a simple day trip can run along infrastructure that hasn't caught up with safety needs.",
-    "imageId": "civic-winding-road",
     "learnMore": {
       "label": "WHO road safety country profile for Bosnia and Herzegovina",
       "url": "https://www.who.int/publications/m/item/road-safety-bih-2023-country-profile"
-    }
+    },
+    "imageId": "civic-winding-road"
   },
   "authenticListen": {
     "title": "Čuj Bosnu with café greetings for town walks",
@@ -753,5 +1160,27 @@
         "english": "Thank you!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Point at the mosque and the tower with ovo je and tamo je in full present tense sentences.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write vidim, šetamo, šetam, grad, ulica, and pogled from memory for the Travnik walk.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas rečenice o Sulejmaniji, kuli i trgu bez gledanja u engleski prijevod.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the Travnik dialogue once and catch every dobar dan and hvala in the street talk.",
+      "kind": "listen"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { book1Outline } from "../../data/loadChapters";
+import { book1Outline, book2Outline, book3Outline } from "../../data/loadChapters";
 import { grammarOutline } from "../../data/loadGrammar";
 import {
   DayTile,
@@ -38,6 +38,22 @@ const Learn = () => {
           <div className="theme">
             Level {book1Outline.level}. Lesson 0 plus thirty present-tense
             lessons. Cast: {book1Outline.cast?.join(", ")}.
+          </div>
+        </DayTile>
+        <DayTile as={Link} to="/learn/book/2" $open $done={false}>
+          <div className="daynum">Book 2</div>
+          <div className="title">{book2Outline.title}</div>
+          <div className="theme">
+            Level {book2Outline.level}. Thirty lessons in the past and future
+            tenses. Cast: {book2Outline.cast?.join(", ")}.
+          </div>
+        </DayTile>
+        <DayTile as={Link} to="/learn/book/3" $open $done={false}>
+          <div className="daynum">Book 3</div>
+          <div className="title">{book3Outline.title}</div>
+          <div className="theme">
+            Level {book3Outline.level}. Thirty lessons of media, writing, and
+            debate. Cast: {book3Outline.cast?.join(", ")}.
           </div>
         </DayTile>
         <DayTile as={Link} to="/learn/grammar" $open $done={false}>

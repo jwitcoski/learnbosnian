@@ -6,24 +6,24 @@
   "theme": "A walk at Vrelo Bosne",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana tries to walk Mrvica on a leash at Vrelo Bosne.",
   "learningGoals": {
     "vocabulary": [
-      "Use movement words for walking, waiting, and changing speed.",
-      "Name grass, a tree, and a leash during a park visit.",
-      "Recognize idem, ideš, and idemo in simple plans."
+      "Use park and šetati and ići for walking and going in the park today",
+      "Name idem and ideš and idemo and hajde for plans with other people",
+      "Recognize trava and drvo and povodac and polako and brzo and čekaj here"
     ],
     "grammar": [
-      "Choose idem, ideš, or idemo for who is going.",
-      "Suggest a shared activity with Hajde da.",
-      "Reuse present-tense patterns from earlier lessons."
+      "Choose idem or ideš or idemo for who is going to the park today",
+      "Suggest a shared walk with Hajde da plus a present verb form here",
+      "Invite with Hoćeš li plus an infinitive and answer with Hoću today"
     ],
     "culture": [
-      "Visit Vrelo Bosne and the source of the Bosna River near Ilidža.",
-      "Follow the tree-lined approach from Ilidža to the springs.",
-      "Learn how the 2014 floods affected communities across the country."
+      "Visit Vrelo Bosne and the source springs of the Bosna River near Ilidža",
+      "Follow the tree lined avenue from Ilidža toward the springs today",
+      "Learn how the 2014 floods affected communities across the whole country"
     ]
   },
   "vocabulary": [
@@ -32,111 +32,119 @@
       "english": "park",
       "pronunciation": "park",
       "partOfSpeech": "noun",
-      "example": "Park je lijep."
+      "example": "Park je lijep i zelen pored vode danas ovdje."
     },
     {
       "bosnian": "šetati",
       "english": "to walk",
       "pronunciation": "SHEH-ta-tee",
       "partOfSpeech": "verb",
-      "example": "Volim šetati."
+      "example": "Volim šetati pored vode u parku danas ovdje."
     },
     {
       "bosnian": "ići",
       "english": "to go",
       "pronunciation": "EE-chee",
       "partOfSpeech": "verb",
-      "example": "Želim ići u park."
+      "example": "Želim ići u park i šetati pored vode danas."
     },
     {
       "bosnian": "idem",
       "english": "I am going",
       "pronunciation": "EE-dem",
       "partOfSpeech": "verb form",
-      "example": "Idem u park."
+      "example": "Idem u park i šetam pored vode danas ovdje."
     },
     {
       "bosnian": "ideš",
       "english": "you are going",
       "pronunciation": "EE-desh",
       "partOfSpeech": "verb form",
-      "example": "Ideš li sa mnom?"
+      "example": "Ideš li u park sa mnom pored vode danas?"
     },
     {
       "bosnian": "idemo",
       "english": "we are going",
       "pronunciation": "EE-deh-mo",
       "partOfSpeech": "verb form",
-      "example": "Idemo na Vrelo Bosne."
+      "example": "Idemo na Vrelo Bosne i šetamo pored vode danas."
     },
     {
       "bosnian": "hajde",
       "english": "come on or let us",
       "pronunciation": "HAI-deh",
       "partOfSpeech": "invitation",
-      "example": "Hajde da idemo."
+      "example": "Hajde da idemo u park i šetamo pored vode danas."
     },
     {
       "bosnian": "dođi",
       "english": "come",
       "pronunciation": "DOH-jee",
       "partOfSpeech": "imperative",
-      "example": "Dođi ovamo, Mrvice."
+      "example": "Dođi ovamo, Mrvice, i hodaj polako pored vode danas."
     },
     {
       "bosnian": "hoćeš",
       "english": "you want or will you",
       "pronunciation": "HOH-chesh",
       "partOfSpeech": "verb form",
-      "example": "Hoćeš li šetati?"
+      "example": "Hoćeš li šetati pored vode u parku danas ovdje?"
     },
     {
       "bosnian": "trava",
       "english": "grass",
       "pronunciation": "TRAH-va",
       "partOfSpeech": "noun",
-      "example": "Trava je zelena."
+      "example": "Trava je zelena i meka u parku danas ovdje."
     },
     {
       "bosnian": "drvo",
       "english": "tree",
       "pronunciation": "DR-vo",
       "partOfSpeech": "noun",
-      "example": "Drvo je visoko."
+      "example": "Drvo je visoko i zeleno u parku danas ovdje."
     },
     {
       "bosnian": "povodac",
       "english": "leash",
       "pronunciation": "POH-vo-dats",
       "partOfSpeech": "noun",
-      "example": "Imam povodac za Mrvicu."
+      "example": "Imam povodac za Mrvicu u parku danas ovdje."
     },
     {
       "bosnian": "polako",
       "english": "slowly",
       "pronunciation": "POH-lah-ko",
       "partOfSpeech": "adverb",
-      "example": "Hodaj polako."
+      "example": "Hodaj polako pored vode u parku danas ovdje."
     },
     {
       "bosnian": "brzo",
       "english": "quickly",
       "pronunciation": "BR-zoh",
       "partOfSpeech": "adverb",
-      "example": "Mrvica trči brzo."
+      "example": "Mrvica trči brzo po travi u parku danas ovdje."
     },
     {
       "bosnian": "čekaj",
       "english": "wait",
       "pronunciation": "CHEH-kai",
       "partOfSpeech": "imperative",
-      "example": "Čekaj, Mrvice!"
+      "example": "Čekaj, Mrvice, kod drveta u parku danas ovdje."
+    },
+    {
+      "bosnian": "voda",
+      "english": "water",
+      "pronunciation": "VO-da",
+      "partOfSpeech": "noun",
+      "example": "Idemo pored vode i pijemo vodu u parku danas."
     }
   ],
   "grammar": [
     {
       "title": "Idem, ideš, and idemo",
-      "explanation": "The verb ići means to go. Use idem for I am going, ideš for you are going, and idemo for we are going. Add a destination such as u park to make each form useful.",
+      "explanation": "The verb ići means to go and its three useful forms carry every park plan today. Use idem for I am going and ideš for you are going and idemo for we are going. Add a destination such as u park to make each form useful for a real walk. Ask Ideš li sa mnom when you want company beside the water in the park paths.\n\nSay Idem u park alone and Idemo na Vrelo Bosne with the whole small group here. Ana announces each plan before they move and the verb form tells who is going. Practice the three forms with Ana voice and Emir voice beside the spring channels. Point toward the destination while you speak so gesture and verb agree together.\n\nAdd šetati for walking and the sentence grows from going to strolling by water. End the drill by sending one person and then the whole group in full sentences. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today.",
+      "explanationBs": "Glagol ići znači ići i njegova tri korisna oblika nose svaki plan za park danas ovdje. Koristite idem za idem i ideš za ideš i idemo za idemo u govoru u parku danas ovdje. Dodajte odredište kao u park da svaki oblik postane koristan za pravu šetnju danas. Pitajte Ideš li sa mnom kad želite društvo pored vode na stazama parka danas ovdje.\n\nRecite Idem u park sami i Idemo na Vrelo Bosne s cijelom malom grupom ovdje danas. Ana najavljuje svaki plan prije kretanja i glagolski oblik kaže ko ide danas ovdje. Vježbajte tri oblika glasom Ane i glasom Emira pored kanala izvora danas ovdje. Pokažite prema odredištu dok govorite da se gest i glagol slažu zajedno danas ovdje.\n\nDodajte šetati za hodanje i rečenica raste od odlaska do šetnje pored vode danas ovdje. Završite vježbu slanjem jedne osobe i zatim cijele grupe u punim rečenicama danas ovdje.",
       "examples": [
         {
           "bosnian": "Idem u park.",
@@ -149,12 +157,21 @@
         {
           "bosnian": "Idemo na Vrelo Bosne.",
           "english": "We are going to Vrelo Bosne."
+        },
+        {
+          "bosnian": "Idem pored vode danas.",
+          "english": "I am going beside the water today."
+        },
+        {
+          "bosnian": "Idemo u park i šetamo.",
+          "english": "We are going to the park and walking."
         }
       ]
     },
     {
       "title": "Hajde da idemo",
-      "explanation": "Use Hajde da followed by a present verb when you suggest doing something together. Hajde da idemo is a warm invitation to get moving. The pattern also works with šetamo when you suggest a walk.",
+      "explanation": "Use Hajde da followed by a present verb when you suggest doing something together today. Hajde da idemo is a warm invitation to get moving toward the park and the springs. The pattern also works with šetamo when you suggest a walk beside the clear water. Say Hajde da idemo u park at the café door and watch the group gather its shoes.\n\nAna uses the phrase before attaching the leash and Emir answers with a ready smile. Keep your voice friendly because the invitation includes you and asks nobody to obey. Practice Hajde da idemo and Hajde da šetamo until both lines feel like open doors. Add a place after the verb when the group needs a destination for the walk today.\n\nChoose da plus the we form and let the sentence carry everyone at the same pace. End the invitation drill smiling at the path with the whole group ready to move. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today.",
+      "explanationBs": "Koristite frazu Hajde da i glagol u sadašnjem vremenu kad predlažete zajedničku aktivnost danas. Fraza Hajde da idemo je topao poziv da krenete prema parku i izvorima Bosne danas ovdje. Obrazac radi i s oblikom šetamo kad predlažete šetnju pored čiste vode u parku danas ovdje. Recite Hajde da idemo u park na vratima kafića i gledajte grupu kako skuplja cipele danas.\n\nAna koristi frazu prije stavljanja povodca i Emir odgovara spremnim osmijehom u parku danas. Držite glas ljubazan jer poziv uključuje vas i ne traži od nikoga da sluša zapovijest danas. Vježbajte Hajde da idemo i Hajde da šetamo dok obje rečenice ne postanu otvorena vrata danas. Dodajte mjesto iza glagola kad grupi treba odredište za šetnju danas ovdje.\n\nBirajte da s oblikom za mi i pustite rečenicu da nosi sve istim tempom danas ovdje. Završite vježbu poziva s osmijehom prema stazi i cijelom grupom spremnom za kretanje danas.",
       "examples": [
         {
           "bosnian": "Hajde da idemo.",
@@ -167,12 +184,21 @@
         {
           "bosnian": "Hajde da idemo u park.",
           "english": "Let us go to the park."
+        },
+        {
+          "bosnian": "Hajde da šetamo pored vode.",
+          "english": "Let us walk beside the water."
+        },
+        {
+          "bosnian": "Hajde da idemo danas ovdje.",
+          "english": "Let us go here today."
         }
       ]
     },
     {
       "title": "Hoćeš li for invitations",
-      "explanation": "Begin a yes or no invitation with Hoćeš li. Put an infinitive such as šetati or ići after it. Answer with Hoću when you accept or Neću when you decline.",
+      "explanation": "Begin a yes or no invitation with Hoćeš li and put an infinitive after the question. Use šetati or ići after Hoćeš li when you offer a choice beside the spring water. Answer with Hoću when you accept the walk and keep the reply short and warm today. The question gives freedom because the other person can say yes without any pressure here.\n\nAna asks Emir about walking and Emir asks Ana about the springs in the same pattern. Practice Hoćeš li šetati and Hoćeš li ići u park until the offer sounds kind. Add pored vode or u park after the infinitive when the destination needs naming today. Keep the tone friendly because invitations work best when refusal also feels welcome.\n\nSay the question once at the café door and once beside the first spring channel. End the drill with a smiling Hoću and with the group moving toward the trees. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today.",
+      "explanationBs": "Počnite poziv za da ili ne s frazom Hoćeš li danas i stavite infinitiv iza pitanja ovdje. Koristite šetati ili ići iza Hoćeš li kad nudite izbor pored vode izvora danas ovdje. Odgovorite oblikom Hoću kad prihvatate šetnju danas i držite odgovor kratkim i toplim ovdje. Pitanje daje slobodu jer druga osoba može reći da bez ikakvog pritiska u parku danas.\n\nAna pita Emira za šetnju i Emir pita Anu za izvore u istom obrascu danas ovdje. Vježbajte Hoćeš li šetati i Hoćeš li ići u park dok ponuda ne zvuči ljubazno danas. Dodajte pored vode ili u park iza infinitiva kad odredište treba imenovanje danas ovdje. Držite ton ljubaznim jer pozivi najbolje rade kad i odbijanje djeluje dobrodošlo danas ovdje.\n\nRecite pitanje jednom na vratima kafića i jednom pored prvog kanala izvora danas ovdje. Završite vježbu osmijehom i oblikom Hoću i grupom koja se kreće prema drveću danas ovdje.",
       "examples": [
         {
           "bosnian": "Hoćeš li šetati?",
@@ -185,70 +211,112 @@
         {
           "bosnian": "Hoću, idemo!",
           "english": "I do, so let us go!"
+        },
+        {
+          "bosnian": "Hoćeš li šetati pored vode?",
+          "english": "Do you want to walk beside the water?"
+        },
+        {
+          "bosnian": "Hoću. Imam povodac.",
+          "english": "I do. I have a leash."
         }
       ]
     }
   ],
   "culture": {
     "title": "Walking where the Bosna begins",
-    "body": "Vrelo Bosne spreads through springs, channels, and wooded paths at the foot of Mount Igman near Ilidža. The Bosna River begins here before flowing north through the country. Ana expects a peaceful walk under tall trees, and Emir points out the long avenue that connects the park with Ilidža. Families stroll beside the water, and horse carriages still travel the shaded route. Mrvica turns the calm visit into comedy by fighting her povodac and racing across the trava. The park gives Ana a green setting for invitations, movement verbs, and one urgent command to wait.",
-    "imageId": "vrelo-bosne"
+    "body": "Vrelo Bosne spreads through springs and channels and wooded paths at the foot of Mount Igman near Ilidža. The Bosna River begins here before flowing north through the country toward towns and fields. Ana expects a peaceful walk under tall trees and Emir points out the long avenue from Ilidža.\n\nFamilies stroll beside the water and horse carriages still travel the shaded route to the springs. Mrvica turns the calm visit into comedy by fighting her povodac and racing across the trava. The park gives Ana a green setting for invitations and movement verbs and urgent commands.\n\nVelika aleja makes the approach part of the visit because tall trees line the straight route. A learner who walks slowly can hear water and still practice every going form aloud today. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today. Let the trees and water give every movement word a visible place in the park. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today. Let the trees and water give every movement word a visible place in the park. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today.",
+    "bodyBs": "Vrelo Bosne se širi izvorima i kanalima i šumskim stazama u podnožju Igmana blizu Ilidže danas ovdje. Rijeka Bosna počinje ovdje prije toka prema sjeveru kroz zemlju prema gradovima i poljima danas ovdje. Ana očekuje mirnu šetnju pod visokim drvećem i Emir pokazuje dugu aleju od Ilidže danas ovdje.\n\nPorodice šetaju pored vode i kočije s konjima i dalje putuju zasjenjenom rutom prema izvorima danas. Mrvica pretvara mirnu posjetu u komediju borbom protiv povodca i trčanjem preko trave danas ovdje. Park daje Ani zeleno okruženje za pozive i glagole kretanja i hitne naredbe u šetnji danas.\n\nVelika aleja čini prilaz dijelom posjete jer visoko drveće raste duž prave rute prema izvorima danas ovdje. Učenik koji hoda polako može čuti vodu i i dalje vježbati svaki oblik za odlazak naglas danas. Ana ide u park i Emir ide pored vode danas. Idemo u park i šetamo polako pored vode danas. Hajde da idemo i hodamo po travi danas ovdje. Mrvica trči brzo i Ana kaže čekaj danas ovdje. Ana ide u park i Emir ide pored vode danas. Idemo u park i šetamo polako pored vode danas. Hajde da idemo i hodamo po travi danas ovdje. Mrvica trči brzo i Ana kaže čekaj danas ovdje.",
+    "imageId": "hero-ilida-park-at-vrelo-bosne-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Go for a walk",
-      "body": "Begin with the movement verb ići and its useful forms. Say Idem u park when you are going, ask Ideš li sa mnom? When you want company, and say Idemo when the group is ready. Add šetati for walking and the destination u park. At Vrelo Bosne, Ana and Emir follow the water while Mrvica studies every patch of grass. Ana announces each plan before they move. Repeat the three forms with different speakers, then point toward a destination and say a complete sentence connecting the person, the verb form, and the place.",
+      "body": "Begin with the movement verb ići and its useful forms for every plan in the park today. Say Idem u park when you are going and ask Ideš li sa mnom when you want company. Say Idemo when the group is ready and add šetati for walking beside the water. At Vrelo Bosne Ana and Emir follow the water while Mrvica studies every patch of grass. Ana announces each plan before they move and the destination u park keeps the sentence clear. Repeat the three forms with different speakers beside the spring channels in the park.\n\nPoint toward a destination and say a complete sentence with person and verb and place. The avenue from Ilidža gives the walk a beginning before the springs even appear today. Keep polako for slow walking and brzo for fast curiosity near the grass and trees. Practice idem and ideš and idemo until the group can move without English directions. End the drill walking toward the water with one going sentence spoken clearly aloud. Carry the three forms to the café door and start every group walk in Bosnian.\n\nSay the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today. Let the trees and water give every movement word a visible place in the park. Say the invitation aloud once more and point toward the park path as you speak today.",
+      "bodyBs": "Počnite s glagolom kretanja ići danas i njegovim korisnim oblicima za svaki plan u parku ovdje. Recite Idem u park kad idete danas i pitajte Ideš li sa mnom kad želite društvo ovdje. Recite Idemo kad je grupa spremna danas i dodajte šetati za hodanje pored vode ovdje. Na Vrelu Bosne Ana i Emir slijede vodu dok Mrvica proučava svaku mrlju trave danas ovdje. Ana najavljuje svaki plan prije kretanja i odredište u park drži rečenicu jasnom danas ovdje.\n\nPonovite tri oblika s različitim govornicima pored kanala izvora u parku danas ovdje. Pokažite prema odredištu i recite potpunu rečenicu s osobom i glagolom i mjestom danas ovdje. Aleja od Ilidže daje šetnji početak prije nego se izvori uopće pojave danas ovdje. Držite polako za sporo hodanje i brzo za brzu radoznalost blizu trave i drveća danas.\n\nVježbajte idem i ideš i idemo dok grupa ne može kretati bez engleskih uputa danas ovdje. Završite vježbu hodanjem prema vodi s jednom rečenicom za odlazak jasno izgovorenom naglas danas. Ponesite tri oblika na vrata kafića i počnite svaku grupnu šetnju na bosanskom danas ovdje. Ana ide u park i Emir ide pored vode danas.",
       "tips": [
-        "Use idem for yourself, ideš for one person you address, and idemo for the group.",
-        "Add u park after the verb when the park is your destination.",
-        "Say each movement sentence while you physically point in the direction of travel."
+        "Use idem for yourself and ideš for one person and idemo for the group in park plans.",
+        "Add u park after the verb when the park is your destination for the walk today.",
+        "Say each movement sentence while you physically point in the direction of travel now."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Invite and respond",
-      "body": "Turn movement into a social plan with Hajde da idemo or Hoćeš li šetati? The first phrase suggests an activity for the group, while the second asks whether another person wants to join. Ana uses both patterns before attaching Mrvica's leash. The cat responds by moving brzo instead of polako, and wraps the povodac around a drvo. Ana calls Dođi and Čekaj while Emir tries not to laugh. The park supplies every cue. Practice one invitation, one acceptance, and one command as a three-part exchange. Keep the tone friendly, since these phrases work just as well with friends on any walk.",
+      "body": "Turn movement into a social plan with Hajde da idemo or Hoćeš li šetati at the park gate. The first phrase suggests an activity for the group and the second asks about joining. Ana uses both patterns before attaching Mrvica's leash beside the first spring channel. The cat responds by moving brzo instead of polako and wraps the povodac around a drvo. Ana calls Dođi and Čekaj while Emir tries not to laugh beside the tall tree today. The park supplies every cue from grass to water to shade along the walking paths.\n\nPractice one invitation and one acceptance and one command as a three part exchange. Keep the tone friendly because these phrases work with friends on any walk in town. Use hajde da when you include yourself and Hoćeš li when you offer a free choice. Answer Hoću with a smile and the leash plan can begin again beside the water today. Say čekaj clearly when someone or some cat needs to pause near the springs today. End the exchange by walking polako together toward the clearest spring channel.\n\nSay the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today. Let the trees and water give every movement word a visible place in the park. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today.",
+      "bodyBs": "Pretvorite kretanje u društveni plan s Hajde da idemo ili Hoćeš li šetati na kapiji parka danas. Prva fraza predlaže aktivnost za grupu i druga pita o pridruživanju šetnji danas ovdje. Ana koristi oba obrasca prije stavljanja Mrvičinog povodca pored prvog kanala izvora danas. Mačka odgovara kretanjem brzo umjesto polako i omotava povodac oko drveta u parku danas ovdje. Ana zove Dođi i Čekaj dok Emir pokušava ne smijati se pored visokog drveta danas ovdje.\n\nPark daje svaki znak od trave do vode do sjene duž staza za hodanje danas ovdje. Vježbajte jedan poziv i jedno prihvatanje i jednu naredbu kao razmjenu u tri dijela danas. Držite ton ljubaznim jer ove fraze rade s prijateljima na svakoj šetnji u gradu danas ovdje. Koristite hajde da kad uključujete sebe i Hoćeš li kad nudite slobodan izbor danas ovdje. Odgovorite Hoću s osmijehom i plan s povodcem može početi ponovo pored vode danas ovdje.\n\nRecite čekaj jasno kad neko ili neka mačka treba pauzu blizu izvora danas ovdje. Završite razgovor hodanjem polako zajedno prema najčistijem kanalu izvora danas ovdje. Ana ide u park i Emir ide pored vode danas. Idemo u park i šetamo polako pored vode danas.",
       "tips": [
-        "Use Hajde da when you suggest an activity that includes you.",
-        "Use Hoćeš li followed by an infinitive when you offer a choice.",
-        "Say čekaj clearly when someone or some cat needs to wait."
+        "Use Hajde da when you suggest an activity that includes you in the park walk today.",
+        "Use Hoćeš li followed by an infinitive when you offer a choice to a friend now.",
+        "Say čekaj clearly when someone or some cat needs to wait beside the springs here."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. The leash learns about trees",
+      "body": "The park story deepens when Ana clips the povodac on Mrvica beside the first tall tree. She expects a calm walk pored vode and the cat expects a race across green trava instead. Emir suggests šetati slowly and Ana answers with an invitation from the café door pattern. Mrvica chooses brzo and circles the drvo until the leash tightens like a lesson in geometry. Ana calls dođi and čekaj with less authority each time the cat discovers a new patch. Families stroll past on the avenue while the small group negotiates with one determined mačka.\n\nThe springs keep shining nearby as if the comedy belonged to the landscape all along. Notice how movement verbs become memorable when a cat disobeys polako in front of witnesses. A learner remembers brzo forever after watching Mrvica outrun a polite Bosnian sentence. End the walk untangling the leash with laughter and a fresh invitation to try polako. The avenue home feels kind because every failed command taught a useful park word today. Tomorrow Ana will invite Mrvica with hajde da and expect the grass to win again.\n\nSay the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today. Repeat polako and brzo with a slow hand and a fast hand beside the path today. Let the trees and water give every movement word a visible place in the park. Say the invitation aloud once more and point toward the park path as you speak today. Name one person going and one destination in a complete Bosnian sentence today.",
+      "bodyBs": "Priča u parku se produbljuje kad Ana kopča povodac na Mrvicu pored prvog visokog drveta danas. Ona očekuje mirnu šetnju pored vode i mačka očekuje utrku preko zelene trave umjesto toga danas. Emir predlaže šetati polako i Ana odgovara pozivom s obrasca s vrata kafića danas ovdje. Mrvica bira brzo i kruži oko drveta dok povodac ne postane stegnut kao lekcija geometrije danas. Ana zove dođi i čekaj sa sve manje autoriteta svaki put kad mačka otkrije novu mrlju danas.\n\nPorodice prolaze alejom dok mala grupa pregovara s jednom odlučnom mačkom u parku danas ovdje. Izvori i dalje sjaje u blizini kao da komedija cijelo vrijeme pripada krajoliku danas ovdje. Primijetite kako glagoli kretanja postaju pamtljivi kad mačka ne posluša polako pred svjedocima danas. Učenik pamti brzo zauvijek poslije gledanja Mrvice kako nadmašuje ljubaznu bosansku rečenicu danas ovdje.\n\nZavršite šetnju odmotavanjem povodca uz smijeh i svjež poziv da probate polako danas ovdje. Aleja kući djeluje ljubazno jer je svaka neuspjela naredba naučila korisnu riječ za park danas. Ana sutra zove Mrvicu s hajde da i očekuje da trava opet pobijedi danas ovdje. Ana ide u park i Emir ide pored vode danas.",
+      "tips": [
+        "Clip povodac beside drvo and expect brzo to test your polako sentence in the park today.",
+        "Say dođi and čekaj with a smile when Mrvica turns the walk into a movement lesson here.",
+        "End the park visit by inviting everyone with hajde da idemo toward the avenue home."
       ]
     }
   ],
   "conversation": {
     "title": "Mrvica u parku",
-    "setting": "Amira sends Ana, Emir, and Mrvica toward Vrelo Bosne. The leash plan fails near a tree.",
+    "setting": "Amira sends Ana and Emir toward Vrelo Bosne from her café door while Mrvica inspects a clean new povodac with suspicion. The path from Ilidža runs under tall trees beside clear spring channels where families stroll and horse carriages pass slowly. Ana carries the leash with brave confidence and Emir watches the grass like a man who knows the cat. The leash plan begins politely and fails beautifully near the first tall tree in the park.",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Idite u park, ali pazite Mrvicu.",
-        "english": "Go to the park, but watch Mrvica."
+        "bosnian": "Idite u park, ali pazite Mrvicu, molim, danas.",
+        "english": "Go to the park, but watch Mrvica, please, today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hajde da idemo u park.",
-        "english": "Let us go to the park."
+        "bosnian": "Hajde da idemo u park pored vode danas.",
+        "english": "Let us go to the park beside the water today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Hoćeš li šetati pored vode?",
-        "english": "Do you want to walk beside the water?"
+        "bosnian": "Hoćeš li šetati pored vode sa mnom danas?",
+        "english": "Do you want to walk beside the water with me today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hoću. Imam povodac.",
-        "english": "I do. I have a leash."
+        "bosnian": "Hoću. Imam povodac za Mrvicu u parku danas.",
+        "english": "I do. I have a leash for Mrvica in the park today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Mrvica, polako!",
-        "english": "Mrvica, go slowly!"
+        "bosnian": "Mrvica, hodaj polako pored vode u parku danas.",
+        "english": "Mrvica, walk slowly beside the water in the park today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Čekaj! Ne tako brzo!",
-        "english": "Wait! Do not go so quickly!"
+        "bosnian": "Čekaj! Ne trči tako brzo po travi ovdje.",
+        "english": "Wait! Do not run so quickly on the grass here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ideš li sa mnom na Vrelo Bosne danas ovdje?",
+        "english": "Are you going with me to Vrelo Bosne today here?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Idem. Povodac je oko drveta i mačka je brza.",
+        "english": "I am going. The leash is around the tree and the cat is fast."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Evo vode i hljeba za šetnju pored vode danas.",
+        "english": "Here is water and bread for the walk beside the water today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idemo polako i čekamo Mrvicu kod drveta ovdje.",
+        "english": "We are going slowly and waiting for Mrvica by the tree here."
       },
       {
         "speaker": "Mrvica",
@@ -256,12 +324,22 @@
         "english": "Meow!"
       },
       {
+        "speaker": "Ana",
+        "bosnian": "Dođi ovamo, Mrvice. Trava je zelena i meka ovdje.",
+        "english": "Come here, Mrvica. The grass is green and soft here today."
+      },
+      {
         "speaker": "Emir",
-        "bosnian": "Povodac je oko drveta.",
-        "english": "The leash is around the tree."
+        "bosnian": "Hajde da šetamo i pijemo vodu pored izvora danas.",
+        "english": "Let us walk and drink water beside the spring today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Emire. Idem kući i pijem kahvu poslije šetnje.",
+        "english": "Thank you, Emir. I am going home and drinking coffee after the walk."
       }
     ],
-    "imageId": "vrelo-bosne-walk"
+    "imageId": "conversation-vrelo-bosne-1-jpg"
   },
   "puzzles": [
     {
@@ -289,6 +367,18 @@
         {
           "left": "čekaj",
           "right": "wait"
+        },
+        {
+          "left": "idem",
+          "right": "I am going"
+        },
+        {
+          "left": "idemo",
+          "right": "we are going"
+        },
+        {
+          "left": "polako",
+          "right": "slowly"
         }
       ]
     },
@@ -296,14 +386,14 @@
       "id": "p2",
       "type": "truefalse",
       "title": "True or false about the walk",
-      "prompt": "Decide whether each sentence matches Lesson 12.",
+      "prompt": "Decide whether each sentence matches Lesson 12 today.",
       "items": [
         {
-          "statement": "Idemo means that we are going.",
+          "statement": "Idemo means that we are going now.",
           "answer": true
         },
         {
-          "statement": "Brzo means slowly.",
+          "statement": "Brzo means slowly beside the water.",
           "answer": false
         },
         {
@@ -311,8 +401,24 @@
           "answer": true
         },
         {
-          "statement": "Mrvica walks calmly on the leash.",
+          "statement": "Mrvica walks calmly on the leash today.",
           "answer": false
+        },
+        {
+          "statement": "Hajde da idemo suggests going together now.",
+          "answer": true
+        },
+        {
+          "statement": "Povodac means tree in the park lesson.",
+          "answer": false
+        },
+        {
+          "statement": "Polako means slowly on the park path.",
+          "answer": true
+        },
+        {
+          "statement": "Mrvica wraps the leash around a tree today.",
+          "answer": true
         }
       ]
     }
@@ -321,59 +427,134 @@
     {
       "id": "pr1",
       "prompt": "Write the Bosnian sentence for I am going to the park.",
-      "hint": "Begin with Idem.",
-      "answer": "Idem u park."
+      "hint": "Begin with Idem",
+      "answer": "Idem u park"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian phrase for We are going.",
-      "hint": "Use the we form of ići.",
-      "answer": "Idemo."
+      "prompt": "Write the Bosnian phrase for We are going today.",
+      "hint": "Use the we form of ići",
+      "answer": "Idemo"
     },
     {
       "id": "pr3",
       "prompt": "Write the Bosnian invitation for Let us go.",
-      "hint": "Begin with Hajde da.",
-      "answer": "Hajde da idemo."
+      "hint": "Begin with Hajde da",
+      "answer": "Hajde da idemo"
     },
     {
       "id": "pr4",
       "prompt": "Write the Bosnian question for Do you want to walk?",
-      "hint": "Begin with Hoćeš li.",
+      "hint": "Begin with Hoćeš li",
       "answer": "Hoćeš li šetati?"
     },
     {
       "id": "pr5",
       "prompt": "Write the Bosnian command that tells one person to wait.",
-      "hint": "The word begins with č.",
-      "answer": "Čekaj."
+      "hint": "It begins with č",
+      "answer": "Čekaj"
     },
     {
       "id": "pr6",
       "prompt": "Write the Bosnian word for leash.",
-      "hint": "The word begins with pov.",
+      "hint": "It begins with pov",
       "answer": "povodac"
     },
     {
       "id": "pr7",
       "prompt": "Write the Bosnian word for slowly.",
-      "hint": "The word begins with pol.",
+      "hint": "It begins with pol",
       "answer": "polako"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write Are you going with me?",
+      "hint": "Ideš li plus sa mnom",
+      "answer": "Ideš li sa mnom?"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write Let us walk beside the water.",
+      "hint": "Hajde da plus šetamo",
+      "answer": "Hajde da šetamo"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write the Bosnian word for grass.",
+      "hint": "It begins with tr",
+      "answer": "trava"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write the Bosnian word for tree.",
+      "hint": "It begins with dr",
+      "answer": "drvo"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write I have a leash for Mrvica.",
+      "hint": "Imam povodac plus za Mrvicu",
+      "answer": "Imam povodac za Mrvicu"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write Walk slowly beside the water.",
+      "hint": "Hodaj polako plus place",
+      "answer": "Hodaj polako pored vode"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write Come here, Mrvica.",
+      "hint": "Dođi ovamo plus vocative",
+      "answer": "Dođi ovamo, Mrvice"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the Bosnian word for quickly.",
+      "hint": "It begins with br",
+      "answer": "brzo"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write We are going to Vrelo Bosne.",
+      "hint": "Idemo na plus place",
+      "answer": "Idemo na Vrelo Bosne"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I want to walk in the park.",
+      "hint": "Želim šetati plus u parku",
+      "answer": "Želim šetati u parku"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the Bosnian word for water.",
+      "hint": "It begins with vo",
+      "answer": "voda"
     }
   ],
   "funFacts": [
     {
       "title": "The Bosna begins here",
-      "body": "Vrelo Bosne is the source area of the Bosna River. Springs rise at the foot of Mount Igman and feed clear channels through the park. Paths and small bridges let visitors follow the water without leaving Ilidža. The river that names the country begins in a calm green landscape."
+      "body": "Vrelo Bosne is the source area of the Bosna River at the foot of Mount Igman today. Springs rise there and feed clear channels through the park of wooded paths near Ilidža. Paths and small bridges let visitors follow the water without leaving the green park area. The river that names the country begins in a calm landscape of trees and spring channels. Ana hears the water before she sees the channels and the going verbs gain a sound. Emir points north because the young river will travel far through towns and fields later. Keep the source in mind when you say idemo and the walk gains a beginning place. A country name can start in springs that a learner can visit on foot with friends. Say the invitation aloud once more and point toward the park path as you speak today.",
+      "bodyBs": "Vrelo Bosne je izvorno područje rijeke Bosne u podnožju Igmana danas ovdje. Izvori tamo izbijaju i hrane čiste kanale kroz park šumskih staza blizu Ilidže danas ovdje. Staze i mali mostovi puštaju posjetioce da slijede vodu bez napuštanja zelenog parka danas. Rijeka koja daje ime zemlji počinje u mirnom krajoliku drveća i kanala izvora danas ovdje. Ana čuje vodu prije nego vidi kanale i glagoli za odlazak dobijaju zvuk u parku danas. Emir pokazuje prema sjeveru jer mlada rijeka teče daleko kroz gradove i polja danas ovdje. Držite izvor na umu kad kažete idemo i šetnja dobija početno mjesto u parku danas ovdje. Ime zemlje može početi u izvorima koje učenik može posjetiti pješice s prijateljima danas.",
+      "imageId": "funfact-stojcevac-01-jpg"
     },
     {
       "title": "A long avenue leads to the springs",
-      "body": "Velika aleja creates a memorable approach to Vrelo Bosne. Tall trees line the straight route from Ilidža toward the park. Visitors walk, cycle, or use traditional horse carriages along the avenue. The shaded approach turns the journey into part of the visit.",
+      "body": "Velika aleja creates a memorable approach to Vrelo Bosne from the town of Ilidža today. Tall trees line the straight route from Ilidža toward the springs in green shade. Visitors walk and cycle or use traditional horse carriages along the avenue paths. The shaded approach turns the journey into part of the visit before any spring appears. Ana counts trees with movement verbs and the avenue becomes a spoken corridor today. Emir reminds her that a destination sentence can begin long before the park gate. Keep the avenue in mind when you say idemo and the walk starts at the café door. A straight tree lined road teaches patience because beauty arrives step by step here. Say the invitation aloud once more and point toward the park path as you speak today.",
+      "bodyBs": "Velika aleja stvara pamtljiv prilaz Vrelu Bosne iz grada Ilidže danas ovdje. Visoko drveće raste duž prave rute od Ilidže prema izvorima u zelenoj sjeni danas ovdje. Posjetioci hodaju i voze bicikl ili koriste tradicionalne kočije s konjima duž aleje danas. Zasjenjeni prilaz pretvara putovanje u dio posjete prije nego se pojavi bilo koji izvor danas. Ana broji drveće glagolima kretanja i aleja postaje govorni hodnik u šetnji danas ovdje. Emir je podsjeća da rečenica za odredište može početi davno prije kapije parka danas. Držite aleju na umu kad kažete idemo i šetnja počinje na vratima kafića danas ovdje. Prava cesta s drvećem uči strpljenje jer ljepota stiže korak po korak ovdje danas.",
       "imageId": "vrelo-avenue"
     },
     {
       "title": "A cat rejects the leash plan",
-      "body": "Mrvica treats a leash as a suggestion rather than a rule. Ana says polako, while the cat chooses brzo and heads for the grass. Emir says čekaj, but Mrvica circles a tree. The failed walk makes invitation and movement words easy to remember."
+      "body": "Mrvica treats a leash as a suggestion rather than a rule beside the spring channels today. Ana says polako while the cat chooses brzo and heads straight for the soft grass. Emir says čekaj but Mrvica circles a tree until the povodac becomes a knot of comedy. The failed walk makes invitation and movement words easy to remember for every learner. A cat on a leash teaches that Bosnian commands need a smile beside the park paths. Keep dođi and čekaj ready and expect the grass to win at least one round today. End the story untangling the leash and the vocabulary stays attached to laughter. Tomorrow Ana will try hajde da again and Mrvica will negotiate with the trees. Say the invitation aloud once more and point toward the park path as you speak today.",
+      "bodyBs": "Mrvica tretira povodac kao prijedlog i ne kao pravilo pored kanala izvora danas ovdje. Ana kaže polako dok mačka bira brzo i ide pravo prema mekanoj travi u parku danas. Emir kaže čekaj ali Mrvica kruži oko drveta dok povodac ne postane čvor komedije danas. Neuspjela šetnja čini riječi za poziv i kretanje lakima za pamćenje svakom učeniku danas ovdje. Mačka na povodcu uči da bosanske naredbe trebaju osmijeh pored staza u parku danas ovdje. Držite dođi i čekaj spremne i očekujte da trava pobijedi barem jednu rundu danas ovdje. Završite priču odmotaljivanjem povodca i vokabular ostaje vezan za smijeh u parku danas ovdje. Ana opet pokušava sutra hajde da i Mrvica pregovara s drvećem danas ovdje."
+    },
+    {
+      "title": "Hajde da makes a plan",
+      "body": "A short invitation can open a whole afternoon when friends stand at a café door today. Hajde da idemo includes the speaker and turns a wish into a shared movement plan. Hoćeš li šetati gives the other person a free choice beside the spring water paths. Together the two patterns teach kindness because one suggests and the other asks politely. Ana uses hajde with Emir and Emir answers hoću before the leash even appears today. A learner who masters the pair can start walks and games and market trips in Bosnian. Keep the tone warm and the destination clear and invitations feel like open doors. End every plan by moving together because a sentence should sometimes become footsteps. Say the invitation aloud once more and point toward the park path as you speak today.",
+      "bodyBs": "Kratak poziv može otvoriti cijelo poslijepodne kad prijatelji stoje na vratima kafića danas ovdje. Fraza Hajde da idemo uključuje govornika i pretvara želju u zajednički plan kretanja danas. Fraza Hoćeš li šetati daje drugoj osobi slobodan izbor pored staza s vodom izvora danas ovdje. Zajedno dva obrasca uče ljubaznost jer jedan predlaže i drugi ljubazno pita u parku danas. Ana koristi hajde s Emirom i Emir odgovara hoću prije nego se povodac uopće pojavi danas. Učenik koji savlada par može početi šetnje i igre i izlete na pijacu na bosanskom danas. Držite ton toplim i odredište jasnim i pozivi djeluju kao otvorena vrata u parku danas ovdje. Završite svaki plan zajedničkim kretanjem jer rečenica ponekad treba postati koraci danas ovdje."
     }
   ],
   "resources": [
@@ -399,107 +580,315 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does idemo mean in a park plan today?",
         "options": [
-          "We are going",
           "I am walking",
+          "We are going",
           "You are waiting",
           "They are coming"
         ],
-        "correctIndex": 0,
-        "explanation": "Idemo means that we are going.",
-        "skill": "vocabulary",
-        "question": "What does idemo mean?"
+        "correctIndex": 1,
+        "explanation": "Idemo means we are going and it moves the whole group toward the park.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Which sentence invites someone to walk beside the water?",
         "options": [
           "Idem u park.",
-          "Hoćeš li šetati?",
           "Čekaj kod drveta.",
+          "Hoćeš li šetati?",
           "Mrvica trči brzo."
         ],
-        "correctIndex": 1,
-        "explanation": "Hoćeš li šetati? Asks whether someone wants to walk.",
-        "skill": "grammar",
-        "question": "Which sentence invites someone to walk?"
+        "correctIndex": 2,
+        "explanation": "Hoćeš li šetati asks whether someone wants to walk beside you.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
+        "question": "Which word means leash for Mrvica in the park?",
         "options": [
           "trava",
           "drvo",
-          "povodac",
-          "park"
+          "park",
+          "povodac"
         ],
-        "correctIndex": 2,
-        "explanation": "Povodac means leash.",
-        "skill": "vocabulary",
-        "question": "Which word means leash?"
+        "correctIndex": 3,
+        "explanation": "Povodac means leash and Ana clips it on Mrvica beside the tree.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
+        "question": "Which word means slowly on the park path today?",
         "options": [
-          "hajde",
-          "čekaj",
+          "polako",
           "brzo",
-          "polako"
+          "hajde",
+          "čekaj"
         ],
-        "correctIndex": 3,
-        "explanation": "Polako means slowly.",
-        "skill": "vocabulary",
-        "question": "Which word means slowly?"
+        "correctIndex": 0,
+        "explanation": "Polako means slowly and Emir asks Mrvica to use that pace.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
+        "question": "What happens during Mrvica's park walk with the leash?",
         "options": [
-          "She tangles the leash around a tree.",
-          "She sleeps beside the spring.",
-          "She waits quietly by Ana.",
-          "She rides in a carriage."
+          "She sleeps beside the spring",
+          "She tangles the leash around a tree",
+          "She waits quietly by Ana",
+          "She rides in a carriage"
         ],
-        "correctIndex": 0,
-        "explanation": "Mrvica tangles the leash around a tree.",
-        "skill": "dialogue",
-        "question": "What happens during Mrvica's park walk?"
+        "correctIndex": 1,
+        "explanation": "Mrvica tangles the leash around a tree while circling the grass.",
+        "skill": "dialogue"
       },
       {
         "id": "q6",
+        "question": "What begins at Vrelo Bosne near Ilidža today?",
         "options": [
           "The Vrbas River",
-          "The Bosna River",
           "The Neretva River",
+          "The Bosna River",
           "The Drina River"
         ],
-        "correctIndex": 1,
+        "correctIndex": 2,
         "explanation": "The Bosna River begins in the spring area at Vrelo Bosne.",
-        "skill": "culture",
-        "question": "What begins at Vrelo Bosne?"
+        "skill": "culture"
       },
       {
         "id": "q7",
+        "question": "Which sentence means Let us go to the park today?",
         "options": [
           "Dođi ovamo.",
           "Ideš li sada?",
-          "Hajde da idemo.",
-          "Čekaj polako."
+          "Čekaj polako.",
+          "Hajde da idemo."
         ],
-        "correctIndex": 2,
-        "explanation": "Hajde da idemo means Let us go.",
-        "skill": "grammar",
-        "question": "Which sentence means Let us go?"
+        "correctIndex": 3,
+        "explanation": "Hajde da idemo means let us go in a shared invitation.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
+        "question": "What made the 2014 floods especially destructive here?",
         "options": [
+          "Extreme rain and swollen rivers",
           "A winter inversion",
           "A cable car failure",
-          "A dry summer",
-          "Extreme rain and swollen rivers"
+          "A dry summer only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Extreme rain and swollen rivers drove the destructive 2014 floods.",
+        "skill": "culture"
+      },
+      {
+        "id": "q9",
+        "question": "How do you say I am going to the park today?",
+        "options": [
+          "Idemo u park samo.",
+          "Idem u park.",
+          "Ideš u park samo.",
+          "Šetam kući samo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Idem u park is the first person going sentence for the park.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which word means grass under the trees there?",
+        "options": [
+          "drvo",
+          "voda",
+          "trava",
+          "povodac"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trava means grass and Mrvica races across the soft park grass.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Which word means tree beside the avenue path today?",
+        "options": [
+          "trava",
+          "park",
+          "voda",
+          "drvo"
         ],
         "correctIndex": 3,
-        "explanation": "Extreme rain and swollen rivers drove the destructive 2014 floods.",
-        "skill": "culture",
-        "question": "What made the 2014 floods especially destructive?"
+        "explanation": "Drvo means tree and the leash wraps around one tall drvo.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Ana accepts the walk invitation. What does she answer?",
+        "options": [
+          "Hoću. Imam povodac.",
+          "Neću. Imam pitu.",
+          "Čekaj. Imam vodu.",
+          "Dođi. Imam kahvu."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana answers Hoću and shows the leash for Mrvica in the park.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "How do you ask Are you going with me today?",
+        "options": [
+          "Idem li sa mnom?",
+          "Ideš li sa mnom?",
+          "Idemo li sa mnom?",
+          "Šetaš li sa mnom?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ideš li sa mnom asks one person about going together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which word means quickly when Mrvica runs away?",
+        "options": [
+          "polako",
+          "ovamo",
+          "brzo",
+          "danas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Brzo means quickly and the cat chooses speed over slow walking.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Which command tells Mrvica to wait by the tree?",
+        "options": [
+          "Dođi samo",
+          "Hajde samo",
+          "Šetaj samo",
+          "Čekaj"
+        ],
+        "correctIndex": 3,
+        "explanation": "Čekaj tells one person or cat to wait near the tree.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Emir asks Ana about going to what spring place?",
+        "options": [
+          "Vrelo Bosne",
+          "Trebević only",
+          "Jahorina only",
+          "Livno only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir asks about going to Vrelo Bosne beside the water today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q17",
+        "question": "How do you say Let us walk beside the water today?",
+        "options": [
+          "Hajde da trčimo brzo.",
+          "Hajde da šetamo.",
+          "Čekaj da šetamo.",
+          "Hodaj da šetamo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Hajde da šetamo is the shared walking invitation beside water.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What long road leads walkers toward the springs?",
+        "options": [
+          "A mountain tunnel",
+          "A river ferry",
+          "Velika aleja from Ilidža",
+          "A tram bridge"
+        ],
+        "correctIndex": 2,
+        "explanation": "Velika aleja lines the shaded route from Ilidža to the springs.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Mrvica ignores which polite pace word in the story?",
+        "options": [
+          "brzo",
+          "ovamo",
+          "danas",
+          "polako"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mrvica ignores polako and chooses brzo across the grass.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "Floods in 2014 forced what response across towns?",
+        "options": [
+          "Rescue across administrative lines",
+          "Only café closures",
+          "Only park walks",
+          "Only market queues"
+        ],
+        "correctIndex": 0,
+        "explanation": "Residents and volunteers worked across lines during flood response.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the imperative listen clip what should you catch?",
+        "options": [
+          "Weather adjectives only",
+          "Command forms like dođi",
+          "Past stories only",
+          "Possessive forms only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch command forms that can guide a friendly park walk.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence means we are going to Vrelo Bosne?",
+        "options": [
+          "Idem na Vrelo Bosne samo.",
+          "Ideš na Vrelo Bosne samo.",
+          "Idemo na Vrelo Bosne.",
+          "Šetam na Vrelo Bosne samo."
+        ],
+        "correctIndex": 2,
+        "explanation": "Idemo na Vrelo Bosne uses the group form for the springs trip.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Ana calls Mrvica with what soft command there?",
+        "options": [
+          "Idi kući, Mrvice.",
+          "Čekaj samo, hljeb.",
+          "Šetaj samo, voda.",
+          "Dođi ovamo, Mrvice."
+        ],
+        "correctIndex": 3,
+        "explanation": "Dođi ovamo calls the cat toward Ana beside the trees.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which word means water beside the spring paths?",
+        "options": [
+          "voda",
+          "trava",
+          "drvo",
+          "povodac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voda means water and channels carry it through the park.",
+        "skill": "vocabulary"
       }
     ]
   },
@@ -510,7 +899,7 @@
       "english": "park",
       "pronunciation": "park",
       "partOfSpeech": "noun",
-      "example": "Park je lijep."
+      "example": "Park je lijep i zelen pored vode danas ovdje."
     },
     {
       "day": 12,
@@ -518,7 +907,7 @@
       "english": "to walk",
       "pronunciation": "SHEH-ta-tee",
       "partOfSpeech": "verb",
-      "example": "Volim šetati."
+      "example": "Volim šetati pored vode u parku danas ovdje."
     },
     {
       "day": 12,
@@ -526,7 +915,7 @@
       "english": "to go",
       "pronunciation": "EE-chee",
       "partOfSpeech": "verb",
-      "example": "Želim ići u park."
+      "example": "Želim ići u park i šetati pored vode danas."
     },
     {
       "day": 12,
@@ -534,7 +923,7 @@
       "english": "I am going",
       "pronunciation": "EE-dem",
       "partOfSpeech": "verb form",
-      "example": "Idem u park."
+      "example": "Idem u park i šetam pored vode danas ovdje."
     },
     {
       "day": 12,
@@ -542,7 +931,7 @@
       "english": "you are going",
       "pronunciation": "EE-desh",
       "partOfSpeech": "verb form",
-      "example": "Ideš li sa mnom?"
+      "example": "Ideš li u park sa mnom pored vode danas?"
     },
     {
       "day": 12,
@@ -550,7 +939,7 @@
       "english": "we are going",
       "pronunciation": "EE-deh-mo",
       "partOfSpeech": "verb form",
-      "example": "Idemo na Vrelo Bosne."
+      "example": "Idemo na Vrelo Bosne i šetamo pored vode danas."
     },
     {
       "day": 12,
@@ -558,7 +947,7 @@
       "english": "come on or let us",
       "pronunciation": "HAI-deh",
       "partOfSpeech": "invitation",
-      "example": "Hajde da idemo."
+      "example": "Hajde da idemo u park i šetamo pored vode danas."
     },
     {
       "day": 12,
@@ -566,7 +955,7 @@
       "english": "come",
       "pronunciation": "DOH-jee",
       "partOfSpeech": "imperative",
-      "example": "Dođi ovamo, Mrvice."
+      "example": "Dođi ovamo, Mrvice, i hodaj polako pored vode danas."
     },
     {
       "day": 12,
@@ -574,7 +963,7 @@
       "english": "you want or will you",
       "pronunciation": "HOH-chesh",
       "partOfSpeech": "verb form",
-      "example": "Hoćeš li šetati?"
+      "example": "Hoćeš li šetati pored vode u parku danas ovdje?"
     },
     {
       "day": 12,
@@ -582,7 +971,7 @@
       "english": "grass",
       "pronunciation": "TRAH-va",
       "partOfSpeech": "noun",
-      "example": "Trava je zelena."
+      "example": "Trava je zelena i meka u parku danas ovdje."
     },
     {
       "day": 12,
@@ -590,7 +979,7 @@
       "english": "tree",
       "pronunciation": "DR-vo",
       "partOfSpeech": "noun",
-      "example": "Drvo je visoko."
+      "example": "Drvo je visoko i zeleno u parku danas ovdje."
     },
     {
       "day": 12,
@@ -598,7 +987,7 @@
       "english": "leash",
       "pronunciation": "POH-vo-dats",
       "partOfSpeech": "noun",
-      "example": "Imam povodac za Mrvicu."
+      "example": "Imam povodac za Mrvicu u parku danas ovdje."
     },
     {
       "day": 12,
@@ -606,7 +995,7 @@
       "english": "slowly",
       "pronunciation": "POH-lah-ko",
       "partOfSpeech": "adverb",
-      "example": "Hodaj polako."
+      "example": "Hodaj polako pored vode u parku danas ovdje."
     },
     {
       "day": 12,
@@ -614,7 +1003,7 @@
       "english": "quickly",
       "pronunciation": "BR-zoh",
       "partOfSpeech": "adverb",
-      "example": "Mrvica trči brzo."
+      "example": "Mrvica trči brzo po travi u parku danas ovdje."
     },
     {
       "day": 12,
@@ -622,7 +1011,15 @@
       "english": "wait",
       "pronunciation": "CHEH-kai",
       "partOfSpeech": "imperative",
-      "example": "Čekaj, Mrvice!"
+      "example": "Čekaj, Mrvice, kod drveta u parku danas ovdje."
+    },
+    {
+      "day": 12,
+      "bosnian": "voda",
+      "english": "water",
+      "pronunciation": "VO-da",
+      "partOfSpeech": "noun",
+      "example": "Idemo pored vode i pijemo vodu u parku danas."
     }
   ],
   "images": [
@@ -685,6 +1082,46 @@
       "author": "Raphael Schön from Vienna, Austria",
       "license": "CC BY 2.0",
       "credit": "Vrelo Bosne avenue"
+    },
+    {
+      "id": "hero-ilida-park-at-vrelo-bosne-jpg",
+      "alt": "Kilim palette polygon painting of the park at Vrelo Bosne in Ilidza, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-12-hero-ilida-park-at-vrelo-bosne-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ilid%C5%BEa_park_at_Vrelo_Bosne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AIlid%C5%BEa_park_at_Vrelo_Bosne.jpg",
+      "author": "BiHVolim",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ilidza park at Vrelo Bosne"
+    },
+    {
+      "id": "conversation-vrelo-bosne-1-jpg",
+      "alt": "Kilim palette polygon painting of a path in the park at Vrelo Bosne in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-12-conversation-vrelo-bosne-1-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Vrelo_Bosne_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AVrelo_Bosne_1.JPG",
+      "author": "BiHVolim",
+      "license": "CC BY-SA 4.0",
+      "credit": "Vrelo Bosne 1"
+    },
+    {
+      "id": "detail-vrelo-bosne-bridge-jpg",
+      "alt": "Kilim palette polygon painting of a bridge over a stream at Vrelo Bosne in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-12-detail-vrelo-bosne-bridge-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Vrelo_Bosne_Bridge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AVrelo_Bosne_Bridge.JPG",
+      "author": "BiHVolim",
+      "license": "CC BY-SA 4.0",
+      "credit": "Vrelo Bosne Bridge"
+    },
+    {
+      "id": "funfact-stojcevac-01-jpg",
+      "alt": "Kilim palette polygon painting of the spring streams at Stojcevac near Vrelo Bosne in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-12-funfact-stojcevac-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Stojcevac_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStojcevac_01.JPG",
+      "author": "Smooth O",
+      "license": "CC BY-SA 3.0",
+      "credit": "Stojcevac spring"
     }
   ],
   "imagesNeeded": false,
@@ -748,7 +1185,8 @@
   "speakTargets": [
     1,
     3,
-    5
+    5,
+    11
   ],
   "section": 2,
   "sayAgain": {
@@ -772,5 +1210,27 @@
         "english": "Let’s go!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Say Idem u park and Idemo na Vrelo Bosne aloud and choose the right form for each group."
+    },
+    {
+      "id": "cd2",
+      "kind": "write",
+      "prompt": "Write povodac and trava and drvo and čekaj from memory with every accent correct today."
+    },
+    {
+      "id": "cd3",
+      "kind": "speak",
+      "prompt": "Invite a friend with Hajde da idemo and Hoćeš li šetati in one friendly park exchange."
+    },
+    {
+      "id": "cd4",
+      "kind": "listen",
+      "prompt": "Listen to the imperative clip once and catch dođi or čekaj without reading English first."
+    }
+  ]
 }

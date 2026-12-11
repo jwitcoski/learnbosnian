@@ -6,23 +6,24 @@
   "theme": "Orientation. What Bosnian is and who this course is for",
   "status": "published",
   "reviewedAt": "2026-08-05",
-  "reviewerNotes": "Published for live preview. Orientation chapter. Comparative notes intentional on Lesson 0 only.",
-  "estimatedMinutes": 35,
+  "reviewerNotes": "Published for live preview. Orientation chapter. Comparative notes intentional on Lesson 0 only. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 90,
   "storyBeat": "Before Ana lands in Sarajevo, we pause for a clear map. What Bosnian is, where the name comes from, how it relates to neighboring standards, who speaks it, and who these lessons are for.",
   "learningGoals": {
     "vocabulary": [
-      "Learn bosanski, jezik, Bosna i Hercegovina, and dobrodošli",
-      "Meet the cast names Ana, Emir, Amira, and Mrvica"
+      "Learn bosanski, jezik, Bosna i Hercegovina, BiH, and dobrodošli for day one",
+      "Meet the cast names Ana, Emir, Amira, and Mrvica before the story starts",
+      "Preview zdravo, dobar dan, hvala, molim, and doviđenja as polite day one words"
     ],
     "grammar": [
-      "Know that Book 1 teaches ready phrases in the present tense rather than full case tables or conjugation charts.",
-      "Use Latin script only from Lesson 1 onward. This course never teaches Cyrillic."
+      "Know that Book 1 teaches ready phrases in the present tense rather than full case tables",
+      "Use Latin script only from Lesson 1 onward without Cyrillic anywhere in the course",
+      "See why learnt chunks come before conjugation charts in this course path"
     ],
     "culture": [
-      "Understand why this course teaches Bosnian specifically",
-      "Learn the etymology and origin of the name bosanski",
-      "See how Bosnian relates to Croatian and Serbian, then stay Bosnian-focused",
-      "Know who speaks Bosnian, and who this course is written for"
+      "Understand why this course teaches Bosnian specifically for this country",
+      "Learn the etymology and origin of the name bosanski from Bosna itself",
+      "See how Bosnian relates to Croatian and Serbian then stay Bosnian focused"
     ]
   },
   "vocabulary": [
@@ -31,76 +32,119 @@
       "english": "Bosnian (language / adjective)",
       "pronunciation": "bo-SAHN-ski",
       "partOfSpeech": "adjective / noun",
-      "example": "Učim bosanski."
+      "example": "Učim bosanski jezik i Ana uči bosanski svako jutro."
     },
     {
       "bosnian": "jezik",
       "english": "language / tongue",
       "pronunciation": "YEH-zeek",
       "partOfSpeech": "noun",
-      "example": "Bosanski jezik."
+      "example": "Ana uči bosanski jezik svako jutro kod Amire u Sarajevu."
     },
     {
       "bosnian": "Bosna i Hercegovina",
       "english": "Bosnia and Herzegovina",
       "pronunciation": "BOS-nah ee her-tseh-go-VEE-nah",
       "partOfSpeech": "proper noun",
-      "example": "Živim u Bosni i Hercegovini."
+      "example": "Živim u Bosni i Hercegovini i učim bosanski jezik."
     },
     {
       "bosnian": "BiH",
       "english": "BiH (short for Bosnia and Herzegovina)",
       "pronunciation": "beh-ee-hah",
       "partOfSpeech": "abbreviation",
-      "example": "BiH je lijepa."
+      "example": "Ana uči bosanski jezik u BiH svako jutro u Sarajevu."
     },
     {
       "bosnian": "dobrodošli",
       "english": "welcome (plural / formal)",
       "pronunciation": "do-bro-DOSH-lee",
       "partOfSpeech": "interjection",
-      "example": "Dobrodošli!"
+      "example": "Dobrodošli u Bosnu i Hercegovinu, Ana kaže danas ovdje."
     },
     {
       "bosnian": "učiti",
       "english": "to learn / to study",
       "pronunciation": "OO-chee-tee",
       "partOfSpeech": "verb",
-      "example": "Želim učiti bosanski."
+      "example": "Želim učiti bosanski jezik svako jutro u Sarajevu."
     },
     {
       "bosnian": "Ana",
       "english": "Ana (learner character)",
       "pronunciation": "AH-nah",
       "partOfSpeech": "proper noun",
-      "example": "Ana uči bosanski."
+      "example": "Ana uči bosanski jezik svako jutro u Sarajevu danas."
     },
     {
       "bosnian": "Emir",
       "english": "Emir (guide character)",
       "pronunciation": "eh-MEER",
       "partOfSpeech": "proper noun",
-      "example": "Emir je iz Sarajeva."
+      "example": "Emir je iz Sarajeva i on je vodič u Sarajevu."
     },
     {
       "bosnian": "Amira",
       "english": "Amira (café owner)",
       "pronunciation": "ah-MEER-ah",
       "partOfSpeech": "proper noun",
-      "example": "Amira kuha kahvu."
+      "example": "Amira kuha kahvu i ona je u Sarajevu svako jutro."
     },
     {
       "bosnian": "Mrvica",
       "english": "Mrvica (the cat)",
       "pronunciation": "MR-vee-tsa",
       "partOfSpeech": "proper noun",
-      "example": "Mrvica je mačka."
+      "example": "Mrvica je mačka i ona je kod Amire svako jutro."
+    },
+    {
+      "bosnian": "Sarajevo",
+      "english": "Sarajevo",
+      "pronunciation": "sa-ra-YEH-vo",
+      "partOfSpeech": "proper noun",
+      "example": "Ana je u Sarajevu i uči bosanski jezik svako jutro."
+    },
+    {
+      "bosnian": "hvala",
+      "english": "thank you",
+      "pronunciation": "HVAH-lah",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže hvala Amiri kod stola svako jutro."
+    },
+    {
+      "bosnian": "molim",
+      "english": "please",
+      "pronunciation": "MO-leem",
+      "partOfSpeech": "interjection",
+      "example": "Emir kaže molim u maloj prodavnici u Sarajevu."
+    },
+    {
+      "bosnian": "zdravo",
+      "english": "hello (informal)",
+      "pronunciation": "ZDRAH-vo",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže zdravo ljudima u Baščaršiji svako jutro."
+    },
+    {
+      "bosnian": "dobar dan",
+      "english": "good day",
+      "pronunciation": "DO-bar dan",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže dobar dan ljudima u Sarajevu svako jutro."
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "pronunciation": "do-vee-JEN-yah",
+      "partOfSpeech": "interjection",
+      "example": "Ana kaže doviđenja kod Sebilja u Sarajevu danas."
     }
   ],
   "grammar": [
     {
       "title": "This course teaches Bosnian. Latin script only",
-      "explanation": "From Lesson 1 you will see and type Bosnian in the Latin alphabet (with letters like č, ć, š, ž, đ). Official Bosnian can also appear in Cyrillic, but this course never teaches or displays Cyrillic. One path, one script, less noise.",
+      "explanation": "Learn this as a full phrase and keep one script for the whole course path. Bosnian writing in this course uses the Latin script only from the first line. Official Bosnian can also appear in Cyrillic in public life across the country. This course never teaches or displays Cyrillic on any page or screen here. One path and one script keep your attention on speaking Bosnian from day one. The letters č, ć, š, ž, and đ arrive in Lesson 1 with sounds and words.\n\nThe Latin alphabet here has thirty letters rather than the twenty six letters of English. Most letters look familiar and sound close to English sounds in your daily words. A few special letters carry hats and tails that change the sound in Bosnian speech. Lesson 1 walks the whole alphabet like a street in Baščaršija with Ana as your guide. You type every special letter from the first practice round onward in this course. Accents in Bosnian letters are sounds rather than decorations on the page.\n\nSay bosanski jezik aloud once before you leave this orientation page today. The phrase means Bosnian language and it opens every lesson in the course. Ana practices the phrase on the plane before she lands in Sarajevo tomorrow. The script choice stays simple so your notebook matches the street signs in town. Latin only is the promise on the cover of Book 1 for every learner here.",
+      "explanationBs": "Naučite ovu frazu kao cijelu govornu cjelinu i držite jedno pismo za cijeli kurs. Bosansko pisanje u ovom kursu koristi samo latinicu od prve rečenice. Zvanični bosanski se također može pojaviti ćirilicom u javnom životu. Ovaj kurs nikada ne uči i ne pokazuje ćirilicu na stranici ili ekranu. Jedan put i jedno pismo drže vašu pažnju na govoru bosanskog od prvog dana. Slova č, ć, š, ž i đ dolaze u prvoj lekciji sa zvucima i riječima.\n\nLatinska abeceda ima trideset slova umjesto dvadeset i šest engleskih slova. Većina slova izgleda poznato i zvuči blizu engleskim zvucima. Nekoliko posebnih slova nose šešire i repove koji mijenjaju zvuk. Prva lekcija ide cijelom abecedom kao ulicom u Baščaršiji s Anom kao vodičem. Pišete svako posebno slovo od prve runde vježbe nadalje. Akcenti u bosanskim slovima su zvukovi a ne ukrasi na stranici uopšte.\n\nRecite bosanski jezik naglas jednom prije nego što napustite ovu stranu orijentacije danas. Fraza znači bosanski jezik i otvara svaku lekciju u kursu za učenike ovdje. Ana vježba frazu u avionu prije puta u Sarajevo. Izbor pisma ostaje jednostavan tako da bilježnica odgovara znakovima ulica. Samo latinica je obećanje na koricama prve knjige za svakog učenika ovdje.",
       "examples": [
         {
           "bosnian": "bosanski jezik",
@@ -109,12 +153,25 @@
         {
           "bosnian": "Učim bosanski.",
           "english": "I am learning Bosnian."
+        },
+        {
+          "bosnian": "Ana uči bosanski jezik.",
+          "english": "Ana learns the Bosnian language."
+        },
+        {
+          "bosnian": "Dobrodošli u Sarajevo.",
+          "english": "Welcome to Sarajevo."
+        },
+        {
+          "bosnian": "Kahvu, molim.",
+          "english": "Coffee, please."
         }
       ]
     },
     {
       "title": "Book 1 teaches phrases rather than full grammar tables",
-      "explanation": "Bosnian grammar is real and complicated. Cases, endings, and long verb charts can overwhelm beginners. Book 1 does not teach that full system. You learn ready phrases in the present tense that you can say today. Order coffee, ask the time, introduce yourself, stay polite. Grammar labels appear only to help you notice a useful pattern. Full case tables and past-tense storytelling wait for Book 2.",
+      "explanation": "Treat this as a ready chunk you can say today without a grammar chart anywhere. Bosnian grammar is real and rich with cases, endings, and long verb charts inside it. Book 1 does not teach that full system in the first month of learning here. You learn ready phrases in the present tense that you can say today in town. Order kahva, ask the time, introduce yourself, and stay polite in every public scene. Grammar labels appear only to help you notice a useful pattern in a phrase.\n\nFull case tables and past tense storytelling wait calmly for Book 2 later on. Book 1 keeps you speaking with short reusable lines in the present tense only. Ana says Ja sam Ana when she introduces herself at the fountain tomorrow. Ana says Kahvu molim at the café counter with Amira soon. Ana asks Koliko je sati when the Sarajevo morning kahva time arrives at the table. Each line works on day one without a single table memorised in a notebook.\n\nExpect phrases you can pull out in conversation during the whole first book here. The chunks repeat in new scenes until they feel like habits in your mouth daily. Luis route is a survival path for short stays and early expat life in Bosnia. You will order food, find your way, talk about rooms, and meet people politely. Present tense phrases carry a traveller through a whole first month in the country.",
+      "explanationBs": "Uzmite ovo kao gotov komad koji danas možete reći bez ikakve tabele gramatike. Bosanska gramatika je stvarna i bogata padežima, završecima i dugim tabelama glagola. Prva knjiga ne uči taj cijeli sistem u prvom mjesecu učenja. Učite gotove rečenice u sadašnjem vremenu koje danas možete reći u gradu. Recite Kahvu, molim i Koliko je sati i Ja sam Ana za pultom. Oznake gramatike pojavljuju se samo da vam pomognu primijetiti obrazac u frazi.\n\nCijele tabele padeža i pripovijedanje u prošlom vremenu mirno čekaju drugu knjigu kasnije. Prva knjiga drži vas u govoru kratkim višekratnim rečenicama u samo sadašnjem vremenu. Ana kaže Ja sam Ana i Ana kaže Kahvu, molim za pultom. Ana kaže Koliko je sati kada jutarnje vrijeme kahve dođe za sto u Sarajevu. Svaka rečenica radi prvog dana bez ijedne tabele u bilježnici.\n\nOčekujte fraze koje možete izvući u razgovoru tokom cijele prve knjige ovdje. Komadi se ponavljaju u novim scenama dok ne postanu navika u vašim ustima. Ovaj put je staza preživljavanja za kratke boravke i rani život u Bosni. Naručujete hranu i pronalazite put i razgovarate o sobama i upoznajete ljude ljubazno. Fraze u sadašnjem vremenu nose putnika kroz cijeli prvi mjesec u zemlji.",
       "examples": [
         {
           "bosnian": "Kahvu, molim.",
@@ -123,92 +180,164 @@
         {
           "bosnian": "Ja sam Ana.",
           "english": "I am Ana. (say the whole line)"
+        },
+        {
+          "bosnian": "Koliko je sati?",
+          "english": "What time is it?"
+        },
+        {
+          "bosnian": "Hvala! Molim.",
+          "english": "Thank you! Please."
+        },
+        {
+          "bosnian": "Idemo kod Amire.",
+          "english": "We go to Amira place."
         }
       ]
     },
     {
       "title": "Close neighbors, separate standards",
-      "explanation": "Bosnian, Croatian, and Serbian share a common South Slavic dialect base (Štokavian) and are largely mutually intelligible. They are separate standard languages with their own norms, preferred words, and cultural identities. This course teaches standard Bosnian as used in Bosnia and Herzegovina. After today, we will not add “also in Croatian…” sidebars. We stay in Bosnian.",
+      "explanation": "Say the whole line together with the map of the neighbourhood in your mind. Bosnian, Croatian, and Serbian share a common South Slavic dialect base called Štokavian. Speakers can usually understand each other across those standards in daily talk. They are separate standard languages with their own norms, preferred words, and identities. This course teaches standard Bosnian as used in Bosnia and Herzegovina every day.\n\nDifferences show up in preferred vocabulary, spelling habits, sound habits, and script choices. Identity matters most of all when a speaker names the language at home or abroad. Calling the language Bosnian honours the country and the forms you will hear here. After today, we will not add comparative sidebars in the lessons for you. We stay in Bosnian with Ana, Emir, Amira, and Mrvica from Lesson 1 onward.\n\nHear the neighbourhood once in the listening clip and then let the question rest. The clip compares the three standards so your ear meets the language family today. Razumijemo se is the key line that calms the identity question for a beginner. We understand each other is true and still this course stays Bosnian focused here. One named standard at a time is the kindest path for a first month learner.",
+      "explanationBs": "Recite cijelu rečenicu zajedno s kartom susjedstva u mislima za sto danas. Bosanski, hrvatski i srpski dolaze iz iste južnoslavenske osnove zvane štokavština. Govornici obično razumiju jedni druge preko tih standarda u svakodnevnom govoru. Oni su odvojeni standardni jezici sa svojim normama, riječima i identitetima. Ovaj kurs uči standardni bosanski kakav se koristi u Bosni i Hercegovini svaki dan.\n\nRazlike se pojavljuju u omiljenim riječima, navikama pisanja, navikama zvuka i izborima pisma. Identitet je najvažniji kada govornik imenuje jezik kod kuće ili u inostranstvu. Ime bosanski časti zemlju i oblike koje ljudi čuju ovdje u govoru. Poslije danas nećemo dodavati uporedne okvire u lekcijama za vas u kursu. Ostajemo uz bosanski s Anom, Emirom, Amirom i Mrvicom od prve lekcije nadalje.\n\nČujte susjedstvo jednom u slušnom isječku i zatim pustite pitanje da miruje danas. Isječak pokazuje tri standarda tako da vaše uho upozna porodicu jezika danas. Rečenica Razumijemo se je ključna rečenica koja smiruje pitanje identiteta za početnika. Rečenica razumijemo se je istinita i ipak ovaj kurs ostaje uz bosanski ovdje. Jedan imenovani standard u isto vrijeme je najljubazniji put za početnika prvog mjeseca.",
       "examples": [
         {
           "bosnian": "kahva",
-          "english": "coffee (common Bosnian form you will learn)"
+          "english": "coffee (common Bosnian café form)"
         },
         {
           "bosnian": "hljeb",
-          "english": "bread (Bosnian form you will meet later)"
+          "english": "bread (Bosnian form you meet later)"
+        },
+        {
+          "bosnian": "Razumijemo se.",
+          "english": "We understand each other."
+        },
+        {
+          "bosnian": "Bosanski jezik.",
+          "english": "The Bosnian language."
+        },
+        {
+          "bosnian": "Učim bosanski u Sarajevu.",
+          "english": "I learn Bosnian in Sarajevo."
         }
       ]
     }
   ],
   "culture": {
     "title": "A language of a whole country. Not only one city",
-    "body": "Bosnian (bosanski) is a South Slavic language and one of the official languages of Bosnia and Herzegovina (Bosna i Hercegovina / BiH). The name comes from the historic region of Bosnia. People have used forms of this name for the speech of the land for centuries. In the 1990s, after independence, Bosnian was codified as a modern standard with spelling and grammar guides, alongside Croatian and Serbian as official languages of Bosnia and Herzegovina. Speakers often understand one another across those standards, but names matter. Calling the language Bosnian honors the country’s identity and the forms you will hear from the mountains to the Neretva, in Mostar, Travnik, Banja Luka, Sarajevo, and beyond. Book 1 starts Ana’s story in Sarajevo, but Lesson 0 is about the whole map.",
-    "imageId": "mostar-neretva"
+    "body": "Bosnian (bosanski) is a South Slavic language and one of the official languages of Bosnia and Herzegovina. The name comes from the historic region of Bosnia in the north of the country. People have used forms of this name for the speech of the land for centuries. In the 1990s, after independence, Bosnian was codified as a modern standard with spelling and grammar guides. It stands alongside Croatian and Serbian as official languages of Bosnia and Herzegovina today. The standard has spelling guides and grammar books that students use in classrooms today. Herzegovina joins Bosnia in the country name on every official map in schools today daily.\n\nSpeakers often understand one another across those standards in daily conversation here. Names still matter even when understanding comes easily between neighbours in the region. Calling the language Bosnian honours the country identity and the forms you will hear. You will hear those forms from the mountains to the Neretva river in the south. Book 1 starts Ana story in Sarajevo, but Lesson 0 is about the whole map. Ana hears the same language name in Mostar cafés and Travnik streets during the book journey today kindly.\n\nMostar, Travnik, Banja Luka, Sarajevo, and beyond all belong on the first map today. Each town carries the same language name into its own streets, cafés, and family tables. Ana lands in the capital first and the country opens outward from her notebook page. The orientation ends with one clear promise for the whole course path today. Lesson 1 walks into Baščaršija with greetings ready in her mouth tomorrow morning. The final lessons return to Mostar with the name bosanski already warm in her mouth daily.",
+    "imageId": "hero-baarija-jpg",
+    "bodyBs": "Bosanski je južnoslavenski jezik i jedan od zvaničnih jezika Bosne i Hercegovine danas. Ime dolazi od historijske regije Bosne na sjeveru zemlje u pričama o jeziku. Ljudi su koristili oblike ovog imena za govor zemlje stoljećima u prošlosti. U devedesetim godinama poslije nezavisnosti bosanski je moderni standard. On stoji pored hrvatskog i srpskog kao zvanični jezici Bosne i Hercegovine danas.\n\nGovornici često razumiju jedni druge preko tih standarda u svakodnevnom razgovoru ovdje. Imena i dalje važe čak i kada razumijevanje dolazi lako između susjeda u regiji. Ime bosanski časti identitet zemlje i oblike koje ljudi čuju ovdje. Te oblike ljudi čuju od planina do rijeke Neretve na jugu zemlje svaki dan. Prva knjiga počinje priču Ane u Sarajevu ali lekcija nula je o cijeloj karti.\n\nMostar, Travnik, Banja Luka, Sarajevo i dalje pripadaju prvoj karti danas za učenike. Svaki grad nosi isto ime jezika u svoje ulice, kafiće i porodične stolove širom zemlje. Ana slijeće prvo u glavni grad i zemlja se otvara izvan njene bilježnice na strani. Orijentacija završava jasnim obećanjem za cijeli kurs danas ovdje. Prva lekcija hoda u Baščaršiju s pozdravima spremnim u ustima sutra ujutro. Ana čuje isto ime jezika u kafićima Mostara i na ulicama Travnika kasnije."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. What is Bosnian, and where does the name come from?",
-      "body": "Bosnian is the standard language taught and used as bosanski jezik in Bosnia and Herzegovina. The word bosanski comes from Bosna, the name of the region and the river Bosna, plus a Slavic adjective ending that roughly means of Bosnia. So the language name is tied to place rather than to a single invented brand. Standard Bosnian is built on the widespread Štokavian dialect shared with neighboring standards. The area sat at a crossroads of Slavic speech, Ottoman administration, and Austro-Hungarian schooling. That history left everyday Bosnian with familiar Slavic words plus older loanwords from Turkish, Arabic, and Persian that feel at home in café talk, food talk, and everyday politeness. You do not need the full history to start. You need one clear label. You are learning Bosnian.",
+      "body": "Bosnian is the standard language taught and used as bosanski jezik in Bosnia and Herzegovina. The word bosanski comes from Bosna, the name of the region and the river Bosna. A Slavic adjective ending joins the place name in a form that roughly means of Bosnia. So the language name is tied to place rather than to a single invented brand name. Standard Bosnian is built on the widespread Štokavian dialect shared with neighbouring standards.\n\nThe area sat at a crossroads of Slavic speech, Ottoman administration, and Austro-Hungarian schooling. That history left everyday Bosnian with familiar Slavic words plus older loanwords from Turkish days. Kahva and fildžan and lokum carry that old bazaar history onto the café tray today. Ana hears the words at Amira counter before she ever reads the history again. Ana repeats kahva, fildžan, and lokum with the tray words she uses every morning at the café. Place names in this course always carry a story you can drink, eat, or walk through.\n\nSay the etymology once at the café table with a pointing hand at the map today. Point at Bosna in the north and say bosanski for the language name in one breath. Point at the river line and say Bosna again for the water that names the country. Emir laughs because the small word carries a whole geography lesson inside it daily. Names tied to places are easier to remember than names tied to brands or slogans. The place name story makes the capital feel like a doorway into the whole country map daily.",
+      "bodyBs": "Bosanski je standardni jezik koji se uči i koristi kao bosanski jezik u zemlji. Riječ bosanski dolazi od Bosne, imena regije i rijeke Bosne u našoj priči danas. Slavenski pridjevski završetak spaja ime mjesta u obliku koji otprilike znači bosanski. Zato je ime jezika vezano za mjesto a ne za jedan izmišljeni brend u priči. Standardni bosanski je građen na širokoj štokavskoj osnovi koju dijele susjedni standardi.\n\nPodručje je na raskrsnici slavenskog govora, osmanske uprave i austrougarskog školstva. Ta historija je ostavila svakodnevnom bosanskom poznate slavenske riječi i stare posuđenice. Riječi kahva i fildžan i lokum nose historiju stare čaršije na tacnu kafića danas. Ana čuje riječi za pultom kod Amire prije nego što ikada ponovo čita historiju. Imena mjesta u ovom kursu uvijek nose priču koju možete piti, jesti ili prohodati.\n\nRecite etimologiju jednom za stolom u kafiću uz pokazivanje rukom na karti danas. Pokažite na Bosnu na sjeveru i recite bosanski za ime jezika u jednom dahu. Pokažite na liniju rijeke i recite Bosna ponovo za vodu koja imenuje zemlju. Emir se smije jer mala riječ nosi cijelu lekciju geografije unutra svaki dan. Imena vezana za mjesta lakše se pamte od imena vezanih za brendove ili slogane.",
       "tips": [
-        "Say bosanski jezik aloud once. It means Bosnian language.",
-        "The name points to Bosnia (Bosna), the place."
+        "Say bosanski jezik aloud once. It means Bosnian language in this course.",
+        "The name points to Bosnia the place rather than a brand or a slogan.",
+        "Point at Bosna on the map and at the river line in the same breath."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Why Bosnian is not “just Croatian or Serbian,” and who speaks it",
-      "body": "People often ask whether Bosnian is the same as Croatian or Serbian. The honest short answer is that speakers can usually understand each other, because the standards grew from the same dialect family. The honest longer answer is that they are not the same course, the same classroom label, or the same cultural home. Differences show up in preferred vocabulary, some spelling and sound habits, script choices in public life, and identity above all. Bosnian is an official language of Bosnia and Herzegovina. It is spoken by Bosniaks and by many other people across the country, and it is also spoken in diaspora communities worldwide. Neighbors may call their own standards Croatian or Serbian. Mutual understanding does not erase those names. This book teaches Bosnian forms used in everyday life in Bosnia and Herzegovina. From Lesson 1 we will not train you to compare three columns of vocabulary. We will train you to sound at home saying zdravo in Sarajevo.",
+      "body": "People often ask whether Bosnian is the same as Croatian or Serbian in the neighbourhood. The honest short answer is that speakers can usually understand each other across the border. They grew from the same dialect family in the same South Slavic ground of the region. The honest longer answer is that they are not the same course or classroom label. They are not the same cultural home for the speaker who names the language daily. A shared dialect base explains the understanding without erasing the names people choose daily.\n\nDifferences show up in preferred vocabulary, some spelling and sound habits, and script choices. Differences show up in public life and identity above all other differences between standards. Bosnian is an official language of Bosnia and Herzegovina in schools and in media life. It is spoken by Bosniaks and by many other people across the whole country every day. It is also spoken in diaspora communities that keep the home language alive abroad today. Diaspora families keep the standard warm in kitchens and weekend schools far from home today.\n\nMutual understanding is not the same as identical language identity for any speaker here. A traveller who learns Bosnian understands a lot next door in neighbouring towns. That traveller is still studying a named standard with its own books and news pride. Names matter because the classroom on this page stays Bosnian focused after today. No three language columns will march through the lessons beside Ana story ever again. Lesson 1 walks into Baščaršija with Bosnian only in her mouth from the first greeting onward.",
+      "bodyBs": "Ljudi često pitaju da li je bosanski isti kao hrvatski ili srpski u susjedstvu. Kratak pošten odgovor je da govornici obično razumiju jedni druge preko granice danas. Oni dolaze iz iste porodice dijalekata na istom južnoslavenskom tlu regije ovdje. Duži pošten odgovor je da oni nisu isti kurs niti ista oznaka učionice u školi. Oni nisu isti kulturni dom za govornika koji imenuje jezik svaki dan u životu.\n\nRazlike se pojavljuju u omiljenim riječima, nekim navikama pisanja i zvuka i izborima pisma. Razlike se pojavljuju u javnom životu i identitetu iznad svih drugih razlika među standardima. Bosanski je zvanični jezik Bosne i Hercegovine u školama i u medijskom životu zemlje. Njega govore Bošnjaci i mnogi drugi ljudi širom cijele zemlje svaki dan u godini. Njega također govore zajednice dijaspore koje drže maternji jezik živim u inostranstvu danas.\n\nMeđusobno razumijevanje nije isto što i identičan identitet jezika za bilo kojeg govornika. Putnik koji uči bosanski razumije mnogo u susjednim gradovima pored granice zemlje. Taj putnik i dalje uči imenovani standard sa svojim knjigama i vijestima i ponosom. Imena važe jer učionica na ovoj strani ostaje uz bosanski poslije danas ovdje. Nikakve tri kolone jezika neće marširati kroz lekcije pored priče Ane ikada ponovo.",
       "tips": [
-        "Mutual understanding is not the same as identical language identity.",
-        "After Lesson 0, stay Bosnian-focused. There are no comparative sidebars."
+        "Mutual understanding is not the same as identical language identity here.",
+        "After Lesson 0 stay Bosnian focused without comparative sidebars ever again.",
+        "Names matter in schools, in media, and in diaspora homes abroad today."
       ]
     },
     {
       "id": "c",
       "title": "Lesson C. Why learn Bosnian, and who these lessons are for",
-      "body": "Why Bosnian? Because you care about this place and these people. You may visit Bosnia and Herzegovina for a short stay, move here for work, have family or partners with roots in the country, reclaim a home language from diaspora, or simply refuse a vague Balkans label. Book 1 is a survival path for travelers and newcomers. You will order food, find your way, talk about weather and rooms, meet people politely, and stay in the present tense. Bosnian grammar (cases, endings, long charts) is rich and complicated, so Book 1 does not teach that full system yet. You learn ready phrases you can use this week. This course is for absolute beginners and false beginners who read English. It fits adults and older teens who can spend about an hour a day with Latin-script Bosnian only. It is not a linguistics degree, a three-language comparative grammar, a Cyrillic course, or an A2 storytelling course. Past-tense stories and deeper grammar wait for Book 2. Lesson 0 is your map. Lesson 1 is your first step onto the stone streets of Baščaršija.",
+      "body": "Why Bosnian is the first honest question for every new learner here today because you care about this place and these people in daily life. You may visit Bosnia and Herzegovina for a short stay with a small notebook in your bag. You may move here for work and build a daily life in a Sarajevo neighbourhood. You may have family or partners with roots in the country and a home language waiting. You may reclaim a home language from diaspora or refuse a vague Balkans label on a postcard.\n\nBook 1 is a survival path for travellers and newcomers in the country this month. You will order food, find your way, talk about weather and rooms, and meet people politely. You will stay in the present tense from the first greeting to the final party lesson. Bosnian grammar with cases and endings is rich and complicated for a later book. Book 1 does not teach that full system yet in the first month of learning here. Short stay visitors gain polite café lines for their very first week in the country.\n\nYou learn ready phrases you can use the same day in a café or a shop doorway. Plan about ninety minutes for this orientation today and then settle into the daily lessons. Lesson 1 walks Baščaršija with Ana and the full alphabet in her notebook tomorrow. The cast waits ready for Lesson 1 tomorrow in the story today. Say Učim bosanski once more and let the country open on the first map today. Emir waits at the fountain tomorrow with the alphabet walk ready in his guide notebook.",
+      "bodyBs": "Pitanje Zašto bosanski je prvo pošteno pitanje za svakog učenika ovdje danas zato što vam je stalo do ovog mjesta i ovih ljudi u svakodnevnom životu. Možete posjetiti Bosnu i Hercegovinu za kratak boravak s malom bilježnicom u torbi. Možete se preseliti ovdje zbog posla i graditi svakodnevni život u sarajevskom naselju. Možete imati porodicu ili partnere s korijenima u zemlji i maternji jezik koji čeka. Možete povratiti maternji jezik iz dijaspore ili odbiti nejasnu oznaku Balkana na razglednici.\n\nPrva knjiga je staza preživljavanja za putnike i novopridošlice u zemlji ovog mjeseca. Naručujete hranu i pronalazite put i razgovarate o vremenu i sobama i upoznajete ljude. Ostajete u sadašnjem vremenu od prvog pozdrava do zadnje lekcije proslave u knjizi. Bosanska gramatika s padežima i završecima je bogata i složena za kasniju knjigu. Prva knjiga ne uči taj cijeli sistem još u prvom mjesecu učenja.\n\nUčite gotove fraze koje možete koristiti isti dan u kafiću ili na vratima prodavnice. Planirajte oko devedeset minuta za ovu orijentaciju danas i zatim se smjestite u svakodnevne lekcije. Prva lekcija hoda Baščaršijom s Anom i cijelom abecedom u njenoj bilježnici sutra. Glumačka ekipa čeka spremna za prvu lekciju sutra u priči danas. Recite Učim bosanski još jednom i pustite zemlju da se otvori na prvoj karti danas.",
       "tips": [
-        "If you can read this page in English, you are in the right audience.",
-        "Expect phrases you can say rather than case tables to memorize.",
-        "Plan about 35 minutes today, then about 60 minutes from Lesson 1."
+        "If you can read this page in English you are in the right audience here.",
+        "Expect phrases you can say rather than case tables to memorise this month.",
+        "Plan about ninety minutes today and then daily lessons from Lesson 1."
       ]
     }
   ],
   "conversation": {
     "title": "A preview on the plane",
-    "setting": "Ana’s flight to Sarajevo. She reads a small orientation card while Emir waits to meet her tomorrow. For now, the narrator sets the scene.",
+    "setting": "A quiet aeroplane cabin in the morning with soft light at the windows and a small orientation card in Ana hands. Ana reads the card while the mountains of Bosnia and Herzegovina slide past below the wing in the bright sky. Emir waits to meet her tomorrow at the Sebilj fountain in Baščaršija with a handwritten welcome sign in his hand. For now the narrator sets the scene and Ana rehearses her first Bosnian lines aloud to an empty seat beside her.",
+    "imageId": "hero-baarija-jpg",
     "lines": [
       {
         "speaker": "Narrator",
-        "bosnian": "Dobrodošli.",
-        "english": "Welcome."
+        "bosnian": "Dobrodošli! Avion ide za Sarajevo danas ujutro sada.",
+        "english": "Welcome! The plane goes to Sarajevo today in the morning now."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Učim bosanski.",
-        "english": "I am learning Bosnian."
+        "bosnian": "Učim bosanski jezik i ja sam Ana iz Amerike.",
+        "english": "I am learning the Bosnian language and I am Ana from America."
       },
       {
         "speaker": "Narrator",
-        "bosnian": "Bosanski jezik. Bosna i Hercegovina.",
-        "english": "Bosnian language. Bosnia and Herzegovina."
+        "bosnian": "Bosanski jezik čeka Anu u Sarajevu sutra ujutro.",
+        "english": "The Bosnian language waits for Ana in Sarajevo tomorrow morning."
       },
       {
         "speaker": "Ana",
-        "bosnian": "BiH… Ana.",
-        "english": "BiH… Ana. (BiH means Bosnia and Herzegovina.)"
+        "bosnian": "Zovem se Ana i učim bosanski jezik svako jutro.",
+        "english": "My name is Ana and I learn the Bosnian language every morning."
       },
       {
         "speaker": "Narrator",
-        "bosnian": "Emir, Amira, Mrvica… sutra.",
-        "english": "Emir, Amira, Mrvica… tomorrow."
+        "bosnian": "Emir čeka Anu kod Sebilja u Sarajevu sutra.",
+        "english": "Emir waits for Ana by the Sebilj fountain in Sarajevo tomorrow."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Dobrodošli, Bosna!",
-        "english": "Welcome, Bosnia! (Ana practicing aloud)"
+        "bosnian": "Hvala! Ja sam Ana i idem za Sarajevo danas.",
+        "english": "Thank you! I am Ana and I go to Sarajevo today now."
+      },
+      {
+        "speaker": "Narrator",
+        "bosnian": "Amira kuha kahvu u malom kafiću u Sarajevu sutra.",
+        "english": "Amira cooks coffee in a small café in Sarajevo tomorrow morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Jednu kahvu, molim, kod Amire sutra ujutro u Sarajevu.",
+        "english": "One coffee, please, at Amira tomorrow morning in Sarajevo city."
+      },
+      {
+        "speaker": "Narrator",
+        "bosnian": "Mrvica je mačka i ona je kod Amire u Sarajevu.",
+        "english": "Mrvica is a cat and she is at Amira café in Sarajevo city."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Mrvica! Ti si mačka kod Amire danas.",
+        "english": "Hello, Mrvica! You are the cat at Amira café today now."
+      },
+      {
+        "speaker": "Narrator",
+        "bosnian": "Dobrodošli u Bosnu i Hercegovinu, Ana, sutra ujutro.",
+        "english": "Welcome to Bosnia and Herzegovina, Ana, tomorrow morning bright and early."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dobar dan! Ja sam Ana i učim bosanski jezik.",
+        "english": "Good day! I am Ana and I am learning the Bosnian language."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Doviđenja za danas! Vidimo se sutra u Sarajevu.",
+        "english": "Goodbye for today! We see each other tomorrow in Sarajevo city."
       }
     ]
   },
@@ -217,7 +346,7 @@
       "id": "p1",
       "type": "match",
       "title": "Match the orientation words",
-      "prompt": "Match each Bosnian word or phrase to English.",
+      "prompt": "Match each Bosnian word or phrase to English for day one recall.",
       "items": [
         {
           "left": "bosanski",
@@ -238,34 +367,58 @@
         {
           "left": "Bosna i Hercegovina",
           "right": "Bosnia and Herzegovina"
+        },
+        {
+          "left": "Sarajevo",
+          "right": "capital city"
+        },
+        {
+          "left": "hvala",
+          "right": "thank you"
+        },
+        {
+          "left": "molim",
+          "right": "please"
         }
       ]
     },
     {
       "id": "p2",
       "type": "truefalse",
-      "title": "True or false?",
-      "prompt": "Decide if each statement is true or false for this course.",
+      "title": "True or false",
+      "prompt": "Decide if each statement is true or false for this course path.",
       "items": [
         {
-          "statement": "This course teaches Latin-script Bosnian only.",
+          "statement": "This course teaches Latin script Bosnian only here.",
           "answer": true
         },
         {
-          "statement": "Lesson 0 is mainly about conjugating verbs.",
+          "statement": "Lesson 0 is mainly about conjugating verbs in tables.",
           "answer": false
         },
         {
-          "statement": "Bosnian, Croatian, and Serbian are largely mutually intelligible but are separate standards with their own identities.",
+          "statement": "Bosnian and neighbours are largely mutually intelligible standards.",
           "answer": true
         },
         {
-          "statement": "From Lesson 1 we will constantly compare three language columns side by side.",
+          "statement": "From Lesson 1 we constantly compare three language columns.",
           "answer": false
         },
         {
-          "statement": "Book 1 teaches full Bosnian case tables and conjugation charts from the start.",
+          "statement": "Book 1 teaches full case tables from the start here.",
           "answer": false
+        },
+        {
+          "statement": "Ana is the learner character in the story.",
+          "answer": true
+        },
+        {
+          "statement": "Cyrillic appears in every lesson on this course.",
+          "answer": false
+        },
+        {
+          "statement": "Amira kuha kahvu in the story at the café.",
+          "answer": true
         }
       ]
     }
@@ -273,67 +426,137 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "How do you say ‘Bosnian’ (the language) in Bosnian?",
-      "hint": "One word, ends with -ski",
+      "prompt": "How do you say Bosnian the language in Bosnian?",
+      "hint": "One word ending in ski",
       "answer": "bosanski"
     },
     {
       "id": "pr2",
-      "prompt": "Translate. Language",
-      "hint": "One word",
+      "prompt": "Translate language into Bosnian.",
+      "hint": "One short word",
       "answer": "jezik"
     },
     {
       "id": "pr3",
-      "prompt": "Write the full country name in Bosnian (three words. B… i H…).",
+      "prompt": "Write the full country name in Bosnian B i H words.",
       "hint": "Bosna i Hercegovina",
       "answer": "Bosna i Hercegovina"
     },
     {
       "id": "pr4",
-      "prompt": "How do you say ‘welcome’ (the form in today’s dialogue)?",
-      "hint": "Starts with dobro-",
+      "prompt": "How do you say welcome in the dialogue form today?",
+      "hint": "Starts with dobro",
       "answer": "dobrodošli"
     },
     {
       "id": "pr5",
-      "prompt": "Which script does this course teach. Latin or cyrillic?",
-      "hint": "One word. Latin",
+      "prompt": "Which script does this course teach Latin or Cyrillic?",
+      "hint": "One word Latin",
       "answer": "latin"
     },
     {
       "id": "pr6",
-      "prompt": "Name the learner character in Book 1.",
-      "hint": "Three letters",
+      "prompt": "Name the learner character in Book 1 story.",
+      "hint": "Three letters A n a",
       "answer": "Ana"
     },
     {
       "id": "pr7",
-      "prompt": "Name the cat.",
-      "hint": "Starts with Mr-",
+      "prompt": "Name the cat in the café story.",
+      "hint": "Starts with Mr",
       "answer": "Mrvica"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Name the guide character from Sarajevo.",
+      "hint": "Starts with Em",
+      "answer": "Emir"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Name the café owner who cooks kahva.",
+      "hint": "Starts with Am",
+      "answer": "Amira"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write hello informal in Bosnian.",
+      "hint": "Starts with zd",
+      "answer": "zdravo"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write good day in Bosnian.",
+      "hint": "Two words with dan",
+      "answer": "dobar dan"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write thank you in Bosnian.",
+      "hint": "Starts with hv",
+      "answer": "hvala"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write please in Bosnian.",
+      "hint": "Starts with mo",
+      "answer": "molim"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write goodbye in Bosnian.",
+      "hint": "Long word ending nj a",
+      "answer": "doviđenja"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type Bosnian language in Bosnian.",
+      "hint": "bosanski plus jezik",
+      "answer": "bosanski jezik"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type I am learning Bosnian in a full line.",
+      "hint": "Učim plus bosanski",
+      "answer": "Učim bosanski"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write to learn in Bosnian.",
+      "hint": "Infinitive ending iti",
+      "answer": "učiti"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type I am Ana in a full line.",
+      "hint": "Ja sam plus Ana",
+      "answer": "Ja sam Ana"
     }
   ],
   "funFacts": [
     {
       "title": "Etymology in one line",
-      "body": "Bosanski is basically “Bosnian / of Bosnia”. The language name is anchored in the place name Bosna."
+      "imageId": null,
+      "body": "Bosanski is basically Bosnian or of Bosnia in everyday words from the country name. The language name is anchored in the place name Bosna in the north today. Ana repeats bosanski jezik on the plane as her very first full phrase to learn. The place name carries the river and the region inside one small adjective word. Emir smiles at the Sebilj fountain when Ana uses the name correctly on day one. Ana traces the river Bosna on the map with one fingertip during the plane rehearsal today. Travellers repeat the phrase at bus stops from Sarajevo to Mostar during the first week. The small adjective carries a compass for every later place name in the book. Ana writes Bosna beside bosanski in her notebook margin proudly today daily kindly now.",
+      "bodyBs": "Riječ bosanski znači otprilike bosanski ili od Bosne u svakodnevnim riječima imena zemlje. Ime jezika je sidreno u imenu mjesta Bosna na sjeveru zemlje danas u priči. Ana ponavlja bosanski jezik u avionu kao svoju prvu punu frazu za učenje danas. Ime mjesta nosi rijeku i regiju unutra u jednoj maloj pridjevskoj riječi danas. Emir se smije kod česme kada Ana koristi ime ispravno prvog dana u Sarajevu. Ana prati rijeku Bosnu na karti prstom tokom vježbe u avionu danas. Putnici ponavljaju frazu na stanicama od Sarajeva do Mostara prve sedmice danas."
     },
     {
       "title": "Official rather than obscure",
-      "body": "Bosnian is an official language of Bosnia and Herzegovina, used in schools, media, and daily life. Not a dialect label invented for tourists."
+      "imageId": null,
+      "body": "Bosnian is an official language of Bosnia and Herzegovina in schools and in media life. It serves in daily life from Sarajevo streets to small town café tables across the country. Speakers use the standard in classrooms, newsrooms, and family kitchens every single day. That official status makes Bosnian a named standard rather than a dialect label for tourists. Ana hears the standard form at Amira counter on her second day in the capital city. The teachable standard gives Book 1 a clear voice to follow from Lesson 1 onward. Students meet the standard in reading books before they hear it in cafés across the country. Ana trusts the taught form when she answers at Amira counter on day two. Ana hears the standard at the counter and writes bosanski jezik in her notebook today.",
+      "bodyBs": "Bosanski je zvanični jezik Bosne i Hercegovine u školama i u medijskom životu zemlje. Služi u svakodnevnom životu od ulica Sarajeva do stolova u malim kafićima širom zemlje. Govornici koriste standard u učionicama, redakcijama i porodičnim kuhinjama svaki dan. Taj zvanični status čini bosanski imenovanim standardom a ne dijalektnom oznakom za turiste. Ana čuje standardni oblik za pultom kod Amire drugog dana u glavnom gradu zemlje. Ana piše bosanski jezik u bilježnicu za pultom kod Amire danas. Učenici imaju standard u knjigama prije slušanja u kafićima širom zemlje danas ovdje."
     },
     {
       "title": "Mutual understanding, separate classrooms",
-      "body": "A traveler who learns Bosnian will understand a lot next door. And still be studying a named standard with its own books, news, and pride."
+      "imageId": null,
+      "body": "A traveller who learns Bosnian will understand a lot next door in neighbouring towns today. Speakers across the standards usually understand each other in markets, buses, and café talk. And still the traveller is studying a named standard with its own books and news pride. Each standard keeps preferred words and spelling habits that mark the classroom door clearly. This course stays with Bosnian forms after Lesson 0 without comparative sidebars in lessons. Ana understands neighbours and still answers in Bosnian at Amira café table every morning. Travellers hear the same greetings in shops and buses across the three standards today. Neighbour towns share greetings while each classroom keeps its own name on the classroom door. Ana learns to answer in Bosnian even when the whole street understands her anyway today.",
+      "bodyBs": "Putnik koji uči bosanski razumije mnogo u susjednim gradovima pored granice zemlje danas. Govornici preko standarda obično razumiju jedni druge na pijacama, autobusima i u kafićima. I putnik i dalje uči imenovani standard sa svojim knjigama i vijestima i ponosom. Svaki standard drži omiljene riječi i navike pisanja koje jasno označavaju vrata učionice. Ovaj kurs ostaje uz bosanske oblike poslije lekcije nula bez uporednih okvira u lekcijama. Putnici čuju iste pozdrave u prodavnicama i autobusima preko tri standarda danas. Susjedni gradovi imaju iste pozdrave i svaka učionica ima svoje ime na vratima."
     },
     {
       "title": "Why we skip Cyrillic here",
-      "body": "Official Bosnian can be written in Cyrillic as well as Latin, but this course teaches Latin only so you can focus your attention in one place. Master Latin Bosnian first. You can always explore Cyrillic later if you want."
-    },
-    {
-      "title": "Why we skip the big grammar table",
-      "body": "Bosnian has cases and endings that can overwhelm beginners. Book 1 keeps you speaking with short, reusable lines. You will see grammar labels, but you learn phrases first. The big tables come later in Book 2."
+      "imageId": null,
+      "body": "Official Bosnian can be written in Cyrillic as well as Latin in public life across the country. This course teaches Latin only so you can focus your attention in one place from day one. Master Latin Bosnian first with Ana in Baščaršija streets and café counters in Sarajevo. You can always explore Cyrillic later with a separate path after the Latin alphabet feels easy. The letters č, ć, š, ž, and đ give Lesson 1 enough adventure for the first morning walk. One script at a time keeps the notebook clean for a beginner learning in Bosnia today. Ana types every special letter in Lesson 1 practice with a proud careful hand. Street signs in Latin letters guide Ana through Baščaršija on her first morning walk. The alphabet adventure waits kindly in Lesson 1 tomorrow morning.",
+      "bodyBs": "Zvanični bosanski se može pisati ćirilicom kao i latinicom u javnom životu. Ovaj kurs uči samo latinicu tako da možete usmjeriti pažnju na jedno mjesto od prvog dana. Prvo savladajte bosanski latinicom s Anom u ulicama Baščaršije i za pultovima u Sarajevu. Kasnije uvijek možete istražiti ćirilicu odvojenim putem poslije lake latinice u vašim rukama. Slova č, ć, š, ž i đ daju prvoj lekciji dovoljno avanture za prvu jutarnju šetnju. Ana piše svako posebno slovo u vježbi prve lekcije s ponosnom rukom danas. Ana čita znakove ulica latinicom prvog jutra u Baščaršiji u Sarajevu."
     }
   ],
   "resources": [
@@ -359,120 +582,315 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does ‘bosanski’ refer to in this course?",
+        "skill": "culture",
+        "question": "What does bosanski refer to in this course?",
         "options": [
           "Only a mountain dialect near Mostar",
-          "The Bosnian language (and adjective) we are learning",
+          "The Bosnian language we are learning",
           "A brand of coffee",
           "Cyrillic handwriting only"
         ],
         "correctIndex": 1,
-        "explanation": "Bosanski is Bosnian. The language (and adjective) this course teaches.",
-        "skill": "culture"
+        "explanation": "Bosanski is the Bosnian language this course teaches from Lesson 1. The name comes from Bosna the place in the north."
       },
       {
         "id": "q2",
-        "question": "The name bosanski is etymologically tied to…",
+        "skill": "culture",
+        "question": "The name bosanski is tied to which place name?",
         "options": [
-          "A 21st-century app brand",
-          "The historic place name Bosna (Bosnia)",
+          "A modern app brand",
+          "The historic place name Bosna",
           "The Latin word for bread",
-          "A single café in Zagreb"
+          "A single café abroad"
         ],
         "correctIndex": 1,
-        "explanation": "Bosanski comes from Bosna (the region/place name) plus a Slavic adjective ending.",
-        "skill": "culture"
+        "explanation": "Bosanski comes from Bosna plus a Slavic adjective ending for of Bosnia. The language name is anchored in the place itself."
       },
       {
         "id": "q3",
-        "question": "How should you think about Bosnian vs Croatian/Serbian for this course?",
+        "skill": "culture",
+        "question": "How should you think about Bosnian and neighbours here?",
         "options": [
-          "Identical in every word, so labels do not matter",
-          "Unrelated languages with zero overlap",
-          "Closely related, largely mutually intelligible standards. We teach Bosnian forms and stay Bosnian-focused after Lesson 0",
-          "We will memorize three parallel columns every day"
+          "Identical in every word always",
+          "Unrelated with zero overlap",
+          "Closely related standards taught as Bosnian here",
+          "Three columns every day"
         ],
         "correctIndex": 2,
-        "explanation": "They are close and often mutually intelligible, but this course teaches Bosnian and does not become a three-way comparative class.",
-        "skill": "culture"
+        "explanation": "They are closely related and largely mutually intelligible standards in the region. This course teaches Bosnian forms and stays focused after Lesson 0."
       },
       {
         "id": "q4",
-        "question": "Who speaks Bosnian?",
+        "skill": "culture",
+        "question": "Who speaks Bosnian in the real world today?",
         "options": [
           "Only characters in fiction",
-          "People in and from Bosnia and Herzegovina (and diaspora communities), as an official language of Bosnia and Herzegovina",
+          "People in Bosnia and diaspora communities",
           "Only medieval scribes",
-          "Nobody. It was replaced in 1990"
+          "Nobody after 1990"
         ],
         "correctIndex": 1,
-        "explanation": "Bosnian is an official language of Bosnia and Herzegovina and is spoken in the country and in diaspora communities.",
-        "skill": "culture"
+        "explanation": "Bosnian is an official language spoken in Bosnia and Herzegovina and in diaspora communities. Schools and media use the standard every day."
       },
       {
         "id": "q5",
+        "skill": "culture",
         "question": "Who is the primary audience for these lessons?",
         "options": [
-          "English-reading beginners who want Latin-script Bosnian for travel, family, study, or curiosity",
-          "Only professional translators of legal codes",
-          "People who already speak fluent Croatian and want advanced syntax only",
-          "Learners who refuse culture and want verb tables alone"
+          "English beginners for travel and early expat life",
+          "Only legal translators",
+          "Fluent neighbours needing advanced syntax",
+          "Learners refusing culture"
         ],
         "correctIndex": 0,
-        "explanation": "Book 1 is for English-reading beginners and false beginners who want clear, cultural, Latin-script Bosnian through ready phrases rather than verb tables alone.",
-        "skill": "culture"
+        "explanation": "Book 1 serves English reading beginners for travel, family, study, and short stay survival. Ready phrases in present tense come before grammar tables."
       },
       {
         "id": "q6",
-        "question": "Which script does How to Speak Bosnian teach?",
+        "skill": "grammar",
+        "question": "Which script does this course teach on every page?",
         "options": [
           "Cyrillic only",
           "Latin only",
-          "Both every day from the start",
+          "Both every day",
           "Arabic script"
         ],
         "correctIndex": 1,
-        "explanation": "Latin script only. A deliberate choice to keep the path clear.",
-        "skill": "culture"
+        "explanation": "Latin only is the deliberate script choice for the whole course path. Official life also uses Cyrillic but lessons stay Latin."
       },
       {
         "id": "q7",
-        "question": "What is ‘jezik’?",
+        "skill": "vocabulary",
+        "question": "Jezik means which English word in Bosnian?",
         "options": [
           "Coffee",
-          "Language / tongue",
+          "Language",
           "Bridge",
           "Cat"
         ],
         "correctIndex": 1,
-        "explanation": "Jezik means language (or tongue).",
-        "skill": "culture"
+        "explanation": "Jezik means language or tongue and bosanski jezik is the key phrase. Ana rehearses the phrase on the plane to Sarajevo."
       },
       {
         "id": "q8",
-        "question": "After Lesson 0, the lessons will…",
+        "skill": "culture",
+        "question": "After Lesson 0 the lessons will do what?",
         "options": [
-          "Keep comparing Croatian and Serbian sidebars",
-          "Stay Bosnian-focused with Ana, Emir, Amira, and Mrvica",
-          "Switch entirely to linguistics theory",
-          "Skip culture and only teach flags"
+          "Keep comparative sidebars daily",
+          "Stay Bosnian focused with the cast",
+          "Switch to theory only",
+          "Skip culture for flags"
         ],
         "correctIndex": 1,
-        "explanation": "Lesson 0 answers the map questions. Lessons 1 to 30 teach Bosnian through story and practice.",
-        "skill": "culture"
+        "explanation": "Lessons stay Bosnian focused with Ana, Emir, Amira, and Mrvica after orientation. The map questions end and the story begins tomorrow."
       },
       {
         "id": "q9",
-        "question": "How does Book 1 handle Bosnian grammar?",
+        "skill": "grammar",
+        "question": "How does Book 1 handle Bosnian grammar at the start?",
         "options": [
-          "Full case tables and conjugation charts from Lesson 1",
-          "Ready phrases you can say today. Deeper grammar waits for Book 2",
-          "Only linguistics theory with no speaking practice",
-          "Three parallel language columns every day"
+          "Full case tables from Lesson 1",
+          "Ready phrases today with tables later",
+          "Theory with no speaking",
+          "Three columns daily"
         ],
         "correctIndex": 1,
-        "explanation": "Bosnian grammar is complicated, so Book 1 teaches usable phrases first. Full case tables and past tense wait for Book 2.",
-        "skill": "grammar"
+        "explanation": "Book 1 teaches ready phrases you can say today in present tense. Full case tables and past storytelling wait for Book 2."
+      },
+      {
+        "id": "q10",
+        "skill": "vocabulary",
+        "question": "Učim bosanski means Ana is doing what?",
+        "options": [
+          "forgetting Bosnian",
+          "learning Bosnian",
+          "teaching coffee",
+          "visiting Mostar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Učim bosanski means I am learning Bosnian in the first person. Ana says it on the plane before landing in Sarajevo."
+      },
+      {
+        "id": "q11",
+        "skill": "culture",
+        "question": "Amira kuha kahvu shows Amira in which role?",
+        "options": [
+          "guide",
+          "café owner",
+          "learner",
+          "cat"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu means Amira cooks coffee as the café owner in the story. Her café becomes headquarters from Lesson 3 onward."
+      },
+      {
+        "id": "q12",
+        "skill": "grammar",
+        "question": "Latin only in this course means learners focus on what?",
+        "options": [
+          "two scripts at once",
+          "one script for speaking practice",
+          "handwriting only",
+          "signs only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Latin only keeps attention on one script for speaking practice in lessons. Special letters arrive in Lesson 1 with sounds."
+      },
+      {
+        "id": "q13",
+        "skill": "vocabulary",
+        "question": "Dobrodošli means which greeting for arrivals?",
+        "options": [
+          "goodbye",
+          "welcome",
+          "thanks",
+          "please"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobrodošli means welcome in the plural or formal greeting form. The narrator uses it as the plane lands near Sarajevo."
+      },
+      {
+        "id": "q14",
+        "skill": "culture",
+        "question": "Štokavian is the shared base behind which neighbours?",
+        "options": [
+          "Bosnian, Croatian, and Serbian standards",
+          "only mountain dialects",
+          "only café words",
+          "only river names"
+        ],
+        "correctIndex": 0,
+        "explanation": "Štokavian is the widespread dialect base behind the three standards. Speakers usually understand each other across the names."
+      },
+      {
+        "id": "q15",
+        "skill": "dialogue",
+        "question": "Ana rehearses on the plane. Best first line?",
+        "options": [
+          "Doviđenja, Sarajevo",
+          "Učim bosanski jezik.",
+          "Koliko košta avion?",
+          "Gdje je Mostar sada?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Učim bosanski jezik is the honest first rehearsal line on the plane. It names the learner and the language in one breath."
+      },
+      {
+        "id": "q16",
+        "skill": "grammar",
+        "question": "Present tense only in Book 1 means learners use what?",
+        "options": [
+          "past storytelling forms",
+          "ready present phrases today",
+          "future charts first",
+          "no verbs at all"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present tense only means ready present phrases for daily survival today. Past storytelling belongs to Book 2 on purpose."
+      },
+      {
+        "id": "q17",
+        "skill": "culture",
+        "question": "Bosna in bosanski points to what geography?",
+        "options": [
+          "a brand",
+          "the historic region and river",
+          "a café cat",
+          "a mountain dialect only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bosna is the historic region and river behind the language name. The name is tied to place rather than a brand."
+      },
+      {
+        "id": "q18",
+        "skill": "vocabulary",
+        "question": "BiH is the short form for which country name?",
+        "options": [
+          "Bosnia only",
+          "Bosna i Hercegovina",
+          "Herzegovina only",
+          "Sarajevo city"
+        ],
+        "correctIndex": 1,
+        "explanation": "BiH shortens Bosna i Hercegovina for the whole country name. Lesson 0 uses the full name beside the short form."
+      },
+      {
+        "id": "q19",
+        "skill": "listening",
+        "question": "Best first move with the orientation comparison clip?",
+        "options": [
+          "Transcribe every word first",
+          "Listen for gist then move on",
+          "Ignore the neighbourhood",
+          "Memorise three columns"
+        ],
+        "correctIndex": 1,
+        "explanation": "Listen for gist about close standards and then move on to Bosnian. Razumijemo se is the anchor line from the clip."
+      },
+      {
+        "id": "q20",
+        "skill": "dialogue",
+        "question": "Narrator says Dobrodošli. Ana answers with what?",
+        "options": [
+          "Doviđenja now",
+          "Učim bosanski, hvala.",
+          "Koliko košta?",
+          "Gdje je Mostar?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Učim bosanski hvala answers welcome with learning and thanks together. Polite chunks open the story before landing."
+      },
+      {
+        "id": "q21",
+        "skill": "grammar",
+        "question": "Ready phrases before tables means learners say what first?",
+        "options": [
+          "long verb charts",
+          "whole spoken chunks",
+          "case endings alone",
+          "alphabet theory only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Whole spoken chunks come first in Book 1 lessons for beginners. Tables wait until phrases feel familiar in the mouth."
+      },
+      {
+        "id": "q22",
+        "skill": "culture",
+        "question": "Diaspora speakers keep Bosnian alive where?",
+        "options": [
+          "only in Sarajevo",
+          "in communities abroad",
+          "only on planes",
+          "only in books"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diaspora communities abroad keep the home language alive in daily life. Book 1 welcomes reclaimers alongside travellers and newcomers."
+      },
+      {
+        "id": "q23",
+        "skill": "vocabulary",
+        "question": "Mrvica is which cast member in the preview?",
+        "options": [
+          "the guide",
+          "the café cat",
+          "the shopkeeper",
+          "the narrator"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica is the cat at Amira café in the cast preview here. She appears in the plane rehearsal as a tomorrow promise."
+      },
+      {
+        "id": "q24",
+        "skill": "grammar",
+        "question": "Staying Bosnian focused after Lesson 0 means what?",
+        "options": [
+          "three columns weekly",
+          "Bosnian forms in story lessons",
+          "Cyrillic from tomorrow",
+          "theory without dialogue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Staying Bosnian focused means Bosnian forms inside story lessons from Lesson 1. No comparative sidebars march through the course."
       }
     ]
   },
@@ -503,7 +921,7 @@
     },
     {
       "bosnian": "dobrodošli",
-      "english": "welcome",
+      "english": "welcome (plural / formal)",
       "partOfSpeech": "interjection",
       "day": 0
     },
@@ -515,13 +933,13 @@
     },
     {
       "bosnian": "Ana",
-      "english": "Ana (learner)",
+      "english": "Ana (learner character)",
       "partOfSpeech": "proper noun",
       "day": 0
     },
     {
       "bosnian": "Emir",
-      "english": "Emir (guide)",
+      "english": "Emir (guide character)",
       "partOfSpeech": "proper noun",
       "day": 0
     },
@@ -535,6 +953,42 @@
       "bosnian": "Mrvica",
       "english": "Mrvica (the cat)",
       "partOfSpeech": "proper noun",
+      "day": 0
+    },
+    {
+      "bosnian": "Sarajevo",
+      "english": "Sarajevo",
+      "partOfSpeech": "proper noun",
+      "day": 0
+    },
+    {
+      "bosnian": "hvala",
+      "english": "thank you",
+      "partOfSpeech": "interjection",
+      "day": 0
+    },
+    {
+      "bosnian": "molim",
+      "english": "please",
+      "partOfSpeech": "interjection",
+      "day": 0
+    },
+    {
+      "bosnian": "zdravo",
+      "english": "hello (informal)",
+      "partOfSpeech": "interjection",
+      "day": 0
+    },
+    {
+      "bosnian": "dobar dan",
+      "english": "good day",
+      "partOfSpeech": "interjection",
+      "day": 0
+    },
+    {
+      "bosnian": "doviđenja",
+      "english": "goodbye",
+      "partOfSpeech": "interjection",
       "day": 0
     }
   ],
@@ -550,34 +1004,34 @@
       "credit": "Mostar and the Neretva"
     },
     {
-      "id": "stari-most",
-      "alt": "Polygon painting of Stari Most, the Old Bridge in Mostar",
-      "localPath": "/images/book1/day-00-stari-most.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg/1280px-Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "author": "Djani Behram",
+      "id": "hero-baarija-jpg",
+      "alt": "Polygon painting of the old bazaar streets of Baščaršija in Sarajevo with stone houses and shops in morning light.",
+      "localPath": "/images/book1/day-00-hero-baarija-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ba%C5%A1%C4%8Dar%C5%A1ija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABa%C5%A1%C4%8Dar%C5%A1ija.jpg",
+      "author": "Yukof",
       "license": "CC BY-SA 4.0",
-      "credit": "Stari Most, Mostar"
+      "credit": "Baščaršija.jpg"
     },
     {
-      "id": "mostar-panorama",
-      "alt": "Polygon painting of Mostar old town panorama with Stari Most",
-      "localPath": "/images/book1/day-00-mostar-panorama.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mostar_Old_Town_Panorama_2007.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
-      "author": "Ramirez",
-      "license": "CC BY-SA 4.0",
-      "credit": "Mostar Old Town panorama"
+      "id": "detail-subdivisions-of-bosnia-and-herzegovina-blank-png",
+      "alt": "Polygon painting of an outline map of Bosnia and Herzegovina with its internal regions drawn in white.",
+      "localPath": "/images/book1/day-00-detail-subdivisions-of-bosnia-and-herzegovina-blank-png.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Subdivisions_of_Bosnia_and_Herzegovina_%28Blank%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASubdivisions_of_Bosnia_and_Herzegovina_%28Blank%29.png",
+      "author": "Sulfire2",
+      "license": "CC0",
+      "credit": "Subdivisions of Bosnia and Herzegovina (Blank).png"
     },
     {
-      "id": "civic-dayton-map",
-      "alt": "Map-style view of Bosnia and Herzegovina used for the two Dayton entities civic note",
-      "localPath": "/images/book1/day-00-civic-entities.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnia_and_Herzegovina_location_map.svg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_location_map.svg",
-      "author": "NordNordWest",
-      "license": "CC BY-SA 3.0",
-      "credit": "Map of Bosnia and Herzegovina"
+      "id": "funfact-map-bih-entities-png",
+      "alt": "Polygon painting of a map of Bosnia and Herzegovina showing the two Dayton entities side by side.",
+      "localPath": "/images/book1/day-00-funfact-map-bih-entities-png.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Map_Bih_entities.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMap_Bih_entities.png",
+      "author": "User:PANONIAN",
+      "license": "Public domain",
+      "credit": "Map Bih entities.png"
     }
   ],
   "imagesNeeded": false,
@@ -585,7 +1039,7 @@
   "civicContext": {
     "title": "A state built so one entity can block the rest",
     "body": "Bosnia and Herzegovina’s postwar constitution makes national decision-making easy to block. Dayton divided the country into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and many state decisions require agreement across that structure. The design helped stop the war, but it also lets obstruction at entity level delay reforms needed for EU accession. Learning the language therefore starts inside a country whose basic map is still a postwar power-sharing machine.",
-    "imageId": "civic-dayton-map",
+    "imageId": "funfact-map-bih-entities-png",
     "learnMore": {
       "label": "Wikipedia. Political divisions of Bosnia and Herzegovina",
       "url": "https://en.wikipedia.org/wiki/Political_divisions_of_Bosnia_and_Herzegovina"
@@ -641,7 +1095,51 @@
   "speakTargets": [
     1,
     3,
-    5
+    11
   ],
-  "section": 0
+  "section": 0,
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know.",
+    "lines": [
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      },
+      {
+        "bosnian": "Bosanski jezik.",
+        "english": "Bosnian language."
+      },
+      {
+        "bosnian": "Ja sam Ana.",
+        "english": "I am Ana."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Say Učim bosanski and Bosanski jezik aloud as your first two Bosnian phrases today."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Introduce the cast by name Ana, Emir, Amira, and Mrvica in one spoken round."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear Razumijemo se in the clip and explain the neighbour idea in English words."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type bosanski, jezik, and dobrodošli with every special letter correct today."
+    }
+  ]
 }

@@ -5,524 +5,955 @@
   "titleEn": "Subject and the thing you want",
   "theme": "Želim kahvu shows who does the wanting versus the thing you want.",
   "status": "draft",
-  "reviewerNotes": "Draft for human review.",
-  "estimatedMinutes": 60,
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana learns to order at Amira counter by changing kahva to kahvu for the wanted job, with names in third person.",
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED bilingual chapter with fresh grammar images pending.",
   "learningGoals": {
     "vocabulary": [
-      "kahva names the coffee",
-      "kahvu is the coffee you want",
-      "kuća names the house, kuću is the house you want",
-      "most and pivo keep the same form",
-      "Emir names him, Emira is the want-it form"
+      "Say kahva for naming and kahvu for wanting in complete café lines without hesitation",
+      "Order čaj and hljeb unchanged as he words that stay still when wanted at the counter",
+      "Use pije for the verb drinks, piće for the noun a drink, and kuha for cooking coffee"
     ],
     "grammar": [
-      "English keeps coffee in both jobs",
-      "Bosnian moves the ending when the word is what you want"
+      "Switch kahva to kahvu whenever somebody wants or cooks the coffee in a sentence",
+      "Say Ana želi Emira and Vidim Emira as safe third person wanted-name lines in speech",
+      "Name nominative for the starter job and accusative for the wanted job after plain practice"
     ],
     "culture": [
-      "Gacko stands on Gatačko polje in eastern Herzegovina",
-      "TE Gacko is the coal-fired plant on that plain"
+      "Hear Amira counter as a spoken classroom where waiters repeat orders in wanted forms kindly",
+      "Understand that kahvu is accusative and never locative, which waits for in and on later",
+      "Watch Ana move from naming coffee at the table to ordering it confidently at noon"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "kahva",
-      "english": "coffee, when you name it"
+      "english": "coffee (naming form)",
+      "pronunciation": "KAH-vah",
+      "partOfSpeech": "noun",
+      "example": "To je kahva na stolu u kafiću danas ujutro."
     },
     {
       "bosnian": "kahvu",
-      "english": "coffee, when you want it"
+      "english": "coffee (wanted form)",
+      "pronunciation": "KAH-voo",
+      "partOfSpeech": "noun",
+      "example": "Želim kahvu i Amira kuha kahvu svako jutro."
     },
     {
       "bosnian": "kuća",
-      "english": "house, when you name it"
-    },
-    {
-      "bosnian": "kuću",
-      "english": "house, when you want it"
+      "english": "house (naming form)",
+      "pronunciation": "KOO-chah",
+      "partOfSpeech": "noun",
+      "example": "Kuća kraj ulice ima mala vrata i topli prozor."
     },
     {
       "bosnian": "most",
-      "english": "bridge, same form either way"
+      "english": "bridge",
+      "pronunciation": "most",
+      "partOfSpeech": "noun",
+      "example": "Stari most stoji mirno iznad rijeke u Sarajevu."
+    },
+    {
+      "bosnian": "čaj",
+      "english": "tea",
+      "pronunciation": "chai",
+      "partOfSpeech": "noun",
+      "example": "Želim čaj i Emir pije čaj u maloj prodavnici."
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "bread",
+      "pronunciation": "hlyeb",
+      "partOfSpeech": "noun",
+      "example": "Želim hljeb i svježi hljeb stiže svako jutro."
     },
     {
       "bosnian": "pivo",
-      "english": "beer, same form either way"
+      "english": "beer",
+      "pronunciation": "PEE-voh",
+      "partOfSpeech": "noun",
+      "example": "Hladno pivo stoji na stolu u kafiću danas."
+    },
+    {
+      "bosnian": "auto",
+      "english": "car",
+      "pronunciation": "OW-toh",
+      "partOfSpeech": "noun",
+      "example": "Crveni auto stoji ispred kuće na ulici svako jutro."
+    },
+    {
+      "bosnian": "piće",
+      "english": "a drink (noun)",
+      "pronunciation": "PEE-cheh",
+      "partOfSpeech": "noun",
+      "example": "Hladno piće stoji na tacni kraj šolje kahve."
+    },
+    {
+      "bosnian": "Ana",
+      "english": "Ana (she name)",
+      "pronunciation": "AH-nah",
+      "partOfSpeech": "proper noun",
+      "example": "Ana pije kahvu u malom kafiću svako jutro."
     },
     {
       "bosnian": "Emir",
-      "english": "Emir, when you name him"
+      "english": "Emir (he name)",
+      "pronunciation": "EH-meer",
+      "partOfSpeech": "proper noun",
+      "example": "Ana želi Emira i vidim Emira kod Sebilja ujutro."
     },
     {
-      "bosnian": "Emira",
-      "english": "Emir, when you want him. Same letters as the woman's name Emira."
+      "bosnian": "Amira",
+      "english": "Amira (she name)",
+      "pronunciation": "ah-MEE-rah",
+      "partOfSpeech": "proper noun",
+      "example": "Amira kuha kahvu i pozdravlja komšije u kafiću."
+    },
+    {
+      "bosnian": "želi",
+      "english": "wants (she/he form)",
+      "pronunciation": "ZHEH-lee",
+      "partOfSpeech": "verb",
+      "example": "Ana želi kahvu i želi čaj za goste danas."
+    },
+    {
+      "bosnian": "pije",
+      "english": "drinks (she/he form)",
+      "pronunciation": "PEE-yeh",
+      "partOfSpeech": "verb",
+      "example": "Ana pije kahvu i Emir pije čaj ujutro."
+    },
+    {
+      "bosnian": "kuha",
+      "english": "cooks (she/he form)",
+      "pronunciation": "KOO-hah",
+      "partOfSpeech": "verb",
+      "example": "Amira kuha kahvu u maloj džezvi svako jutro."
+    },
+    {
+      "bosnian": "vidim",
+      "english": "I see",
+      "pronunciation": "VEE-deem",
+      "partOfSpeech": "verb",
+      "example": "Vidim Emira kod česme Sebilja svako jutro rano."
     }
   ],
   "grammar": [
     {
-      "title": "Nominative and accusative",
-      "explanation": "Bosnian uses one noun, and the ending tells you the job. To je kahva means \"this is coffee.\" The noun is only being named, so it stays in the dictionary form. Želim kahvu means \"I want coffee.\" The noun is now the thing the verb reaches, so the ending changes. You did not learn a second word for coffee. You learned a case mark. Schools call the naming form the nominative and the want-it form the accusative.\n\nEnglish still shows the same split, but only on pronouns. He becomes him. She becomes her. The noun coffee does not change, which is why an English speaker cannot hear this job on a thing. Bosnian marks it on the noun, and the class of the noun decides the shape. In the singular, a noun that ends in a, such as kahva or kuća, takes u. A thing such as most or pivo usually keeps the nominative shape in the accusative. A masculine person takes a, so Emir becomes Emira. This chapter is singular only. Plurals come later.\n\nThe ending, not the seat in the line, carries the job. Emir vidi Anu means \"Emir sees Ana.\" Ana vidi Emira means \"Ana sees Emir.\" Swap the endings and you swap who sees and who is seen.",
+      "title": "Naming kahva, wanting kahvu",
+      "explanation": "Say To je kahva when you only want to name the coffee sitting on the table in front of you. That plain line asks for nothing, gives nothing away, and reports nothing missing in the café. Now say Želim kahvu at the same counter, and listen for the last letter changing from a to u. The coffee itself did not move an inch, yet Bosnian listeners hear a completely different job for the word.\n\nBeginners from English often hear that change as decoration rather than information in the sentence. English says I want coffee without touching the word coffee at either end of the line. Bosnian refuses that stillness, because the wanted thing must wear its wanted ending in speech. Kahva names the coffee, kahvu wants the coffee, and your ear learns the difference after a few mornings at Amira counter.\n\nKeep the pair together in your mouth today like two spoons in one drawer at home. Say kahva for naming, then kahvu for wanting, and switch back whenever the café game asks. Amira kuha kahvu in the morning kitchen shows both jobs in one ordinary working sentence for learners. That tiny pair carries the entire chapter, and everything else here simply practises it in friendlier company.",
+      "explanationBs": "Recite To je kahva kad samo želite imenovati kahvu koja stoji na stolu ispred vas u kafiću. Ta obična rečenica ništa ne traži, nikome ništa ne daje i ništa nedostajuće ne javlja u prostoriji. Sada na istom šalteru recite Želim kahvu i slušajte kako posljednje slovo mijenja a u u. Sama kahva nije se pomjerila ni pedalj, a bosanski slušaoci čuju potpuno drugi posao za tu riječ.\n\nPočetnici iz engleskog često tu promjenu čuju kao ukras, a ne kao informaciju u rečenici. Engleski kaže I want coffee bez dodirivanja riječi coffee na ijednom kraju rečenice u govoru. Bosanski odbija tu mirnoću, jer željena stvar u govoru mora nositi svoj završetak za želju. Kahva imenuje kahvu, kahvu je želi i vaše uho razliku nauči poslije nekoliko jutara kod Amire.\n\nDanas taj par držite zajedno u ustima kao dvije kašike u jednoj ladici kod kuće. Recite kahva za imenovanje, zatim kahvu za želju i vratite se kad god kafićka igra to traži. Amira kuha kahvu u jutarnjoj kuhinji pokazuje oba posla u jednoj običnoj radnoj rečenici za učenike. Taj mali par nosi cijelo poglavlje i sve ostalo ovdje jednostavno ga vježba u ljubaznijem društvu.",
       "examples": [
         {
           "bosnian": "To je kahva.",
-          "english": "This is coffee."
+          "english": "That is coffee."
         },
         {
           "bosnian": "Želim kahvu.",
           "english": "I want coffee."
         },
         {
+          "bosnian": "Amira kuha kahvu.",
+          "english": "Amira is cooking coffee."
+        },
+        {
+          "bosnian": "Kahva je vruća.",
+          "english": "The coffee is hot."
+        },
+        {
+          "bosnian": "Želim kahvu, molim.",
+          "english": "I want coffee, please."
+        }
+      ]
+    },
+    {
+      "title": "Who wants, who is wanted",
+      "explanation": "Every sentence with a wanted thing also needs somebody who does the wanting in the room aloud. Ana želi Emira shows a she person wanting a he person, and both names ride their own endings here. Emir appears as Emira when Ana wants him or sees him across the square in the morning. Vidim Emira says I see Emir, and the same wanted ending tells listeners that Emir receives the seeing.\n\nNotice the courtesy in that pattern before you test it with your own mouth at the counter. Bosnian in this handbook talks about Emir in the third person whenever somebody wants or sees him. Ana želi Emira and Vidim Emira are the safe spoken shapes for learners in cafés and streets. Nobody here needs a clumsy sentence about wanting oneself, because the third person carries the whole lesson kindly.\n\nThings in the he pile often keep their shape when wanted, which surprises learners pleasantly at first. Želim čaj keeps čaj unchanged because tea already ends in a consonant for the he pile. Želim hljeb likewise keeps hljeb unchanged beside the bread basket in the morning market. She words change their final a to u for the wanted job, and that single vowel carries the news.",
+      "explanationBs": "Svaka rečenica sa željenom stvari također treba nekoga ko želi u prostoriji naglas pred ljudima. Ana želi Emira pokazuje žensku osobu koja želi mušku osobu i oba imena ovdje nose svoje završetke. Emir se pokazuje kao Emira kad ga Ana želi ili ga vidi preko trga ujutro u gradu. Vidim Emira kaže da vidim Emira i isti željeni završetak slušaocima govori da Emir prima gledanje.\n\nPrimijetite ljubaznost u tom obrascu prije provjere vlastitim ustima na šalteru u kafiću. Bosanski u ovom priručniku o Emiru govori u trećem licu kad god ga neko želi ili vidi. Ana želi Emira i Vidim Emira sigurni su govorni oblici za učenike u kafićima i na ulicama. Ovdje nikome ne treba nespretna rečenica o želji samoga sebe, jer treće lice cijelu lekciju nosi ljubazno.\n\nStvari u muškoj gomili često zadržavaju svoj oblik kad se žele, što učenike na početku ugodno iznenađuje. Želim čaj čaj ostavlja nepromijenjen, jer čaj već završava suglasnikom za mušku gomilu u govoru. Želim hljeb također hljeb ostavlja nepromijenjen pored korpe hljeba na jutarnjoj pijaci u gradu. Ženske riječi svoje završno a mijenjaju u u za željeni posao i taj jedan samoglasnik nosi vijest.",
+      "examples": [
+        {
           "bosnian": "Ana želi Emira.",
           "english": "Ana wants Emir."
+        },
+        {
+          "bosnian": "Vidim Emira.",
+          "english": "I see Emir."
+        },
+        {
+          "bosnian": "Želim čaj.",
+          "english": "I want tea."
+        },
+        {
+          "bosnian": "Želim hljeb.",
+          "english": "I want bread."
+        },
+        {
+          "bosnian": "Ana pije kahvu.",
+          "english": "Ana is drinking coffee."
+        }
+      ]
+    },
+    {
+      "title": "Nominative and accusative in school words",
+      "explanation": "Schools give the two jobs in this chapter proper names, and those names are welcome now that your ear knows both endings. The starter job, where kahva names and Ana acts, is called nominative in school words for the learner. A noun in that job is simply a word sitting in its plain dictionary shape at the front of affairs. Kahva in To je kahva and Ana in Ana želi Emira both stand in nominative before anything happens.\n\nThe wanted job, where kahvu receives the wanting and Emira receives the seeing, is called accusative in school words. A case in grammar talk is simply the job that a noun is doing inside one sentence. Kahvu is accusative because somebody wants the coffee, and Emira is accusative because somebody sees or wants Emir. Locative waits for a later chapter with in and on, and kahvu must never be called locative here.\n\nKeep both school words in your notebook margin beside the plain pair kahva and kahvu for reference. Nominative names, accusative wants, and the endings themselves will do the real work at the counter. Amira kuha kahvu shows nominative Amira cooking accusative kahvu in one honest kitchen sentence. When Chapter 3 arrives, the same kahva will wear a third ending for of and none at the table.",
+      "explanationBs": "Škole dvama poslovima u ovom poglavlju daju prava imena i ta imena dobrodošla su sada kad uho već zna oba završetka. Početni posao, gdje kahva imenuje, a Ana djeluje, u školskim riječima zove se nominativ za učenika. Imenica u tom poslu jednostavno je riječ koja stoji u svom običnom rječničkom obliku na početku stvari. Kahva u To je kahva i Ana u Ana želi Emira obje stoje u nominativu prije nego se išta dogodi.\n\nŽeljeni posao, gdje kahvu prima želju, a Emira prima gledanje, u školskim riječima zove se akuzativ. Slučaj u govoru o gramatici jednostavno je posao koji imenica radi unutar jedne rečenice za slušaoca. Kahvu je akuzativ, jer neko želi kahvu, a Emira je akuzativ, jer neko vidi ili želi Emira. Lokativ čeka kasnije poglavlje s in i on i kahvu ovdje nikada ne smijete zvati lokativom.\n\nNa rubu bilježnice pored običnog para kahva i kahvu držite obje školske riječi za podsjetnik. Nominativ imenuje, akuzativ želi i sami završeci radit će stvarni posao na šalteru pred ljudima. Amira kuha kahvu pokazuje nominativnu Amiru kako kuha akuzativnu kahvu u jednoj poštenoj kuhinjskoj rečenici. Kad stigne poglavlje tri, ista kahva nosit će treći završetak za of i none za stolom.",
+      "examples": [
+        {
+          "bosnian": "Kahva je nominativ.",
+          "english": "Kahva is nominative."
+        },
+        {
+          "bosnian": "Kahvu je akuzativ.",
+          "english": "Kahvu is accusative."
+        },
+        {
+          "bosnian": "Emir je nominativ.",
+          "english": "Emir is nominative."
+        },
+        {
+          "bosnian": "Emira je akuzativ.",
+          "english": "Emira is accusative."
+        },
+        {
+          "bosnian": "Amira kuha kahvu.",
+          "english": "Amira is cooking coffee."
         }
       ]
     }
   ],
+  "culture": {
+    "title": "The wanted ending at Amira counter",
+    "body": "Amira café counter teaches the wanted ending faster than any classroom chart could manage on a tired morning. Regulars arrive thirsty and announce their jobs in endings before they finish sitting down at the tables. Ana stands beside the counter with her notebook and listens for the small vowel that turns naming into wanting. Every order in the room becomes a tiny lesson wearing a coffee smell and a friendly face at once.\n\nThe waiter, a patient nephew of Amira, repeats each order back in the wanted form without teasing beginners. He says kahvu for Ana, čaj for Emir, and hljeb for the table by the window in the same breath. Learners hear that she words change while he words stay still, and the contrast settles into memory. Ana whispers Želim kahvu once more and feels the u land exactly where her tongue expects it. She repeats the order for a waiting guest beside her and smiles when the guest copies the ending correctly. The counter becomes a chorus of small wanted vowels rising and falling with the morning steam.\n\nBy noon the counter has taught what the morning pages promised in quieter ink at the table. Ana can now name coffee, want coffee, and watch Amira cook coffee in three honest Bosnian shapes. She writes kahva and kahvu side by side and draws one small arrow between the two sisters. A guest at the next table leans over, copies the arrow into a phone note, and thanks her warmly. That arrow will grow company tomorrow, because kahve for none waits patiently in the next chapter. Ana draws a second empty arrow beside the first one and labels it for tomorrow morning at the counter.",
+    "bodyBs": "Amirin kafićki šalter brže uči željeni završetak od svake tabele u učionici u umorno jutro kod kuće. Stalni gosti dolaze žedni i svoje poslove najavljuju završecima prije nego sjednu za stolove u prostoriji. Ana stoji pored šaltera s bilježnicom i sluša mali samoglasnik koji imenovanje pretvara u želju. Svaka narudžba u prostoriji postaje mala lekcija s mirisom kahve i prijateljskim licem u isti mah.\n\nKonobar, strpljivi Amirin nećak, svaku narudžbu bez zadirkivanja početnika ponavlja u željenom obliku nazad. On za Anu kaže kahvu, za Emira čaj i za sto kod prozora hljeb u istom dahu govora. Učenici čuju da se ženske riječi mijenjaju, dok muške ostaju mirne i ta razlika sjeda u pamćenje. Ana još jednom šapće Želim kahvu i osjeća kako u slijeće tačno ondje gdje ga jezik očekuje. Porudžbinu ponavlja i za gosta koji čeka pored nje i smiješi se kad gost završetak tačno kopira. Šalter postaje hor malih željenih samoglasnika koji rastu i padaju s jutarnjom parom u prostoriji.\n\nDo podneva šalter je naučio ono što su jutarnje stranice obećale mirnijom tintom za stolom prije. Ana sada može imenovati kahvu, željeti kahvu i gledati kako Amira kuha kahvu u tri poštena bosanska oblika. Ona kahvu i kahvu piše jednu pored druge i crta malu strelicu između dvije sestre u bilježnici. Gost za sljedećim stolom naginje se, strelicu prepisuje u bilješku telefona i toplo joj zahvaljuje. Ta strelica sutra će dobiti društvo, jer kahve za none strpljivo čeka u sljedećem poglavlju. Ana pored prve crta drugu praznu strelicu i označava je za sutrašnje jutro na šalteru u kafiću.",
+    "imageId": "hero-turkish-coffee"
+  },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Last chapter sorted the list words into piles. Say these four lines before any ending moves.",
+    "intro": "Warm up with four pile lines from yesterday before ordering today.",
     "lines": [
       {
-        "bosnian": "To je kahva.",
-        "english": "This is coffee. Kahva sits in the she pile."
+        "bosnian": "Kahva je she i završava na a u govoru.",
+        "english": "Coffee is she and it ends in a in speech."
       },
       {
-        "bosnian": "To je most.",
-        "english": "This is a bridge. Most sits in the he pile."
+        "bosnian": "Most je he i završava na t u govoru.",
+        "english": "The bridge is he and it ends in t in speech."
       },
       {
-        "bosnian": "To je pivo.",
-        "english": "This is beer. Pivo sits in the leftover pile."
+        "bosnian": "Pivo je leftover i završava na o u govoru.",
+        "english": "Beer is leftover and it ends in o in speech."
       },
       {
-        "bosnian": "To je kuća.",
-        "english": "This is a house. Kuća sits in the she pile."
+        "bosnian": "To je auto i tata je ovdje.",
+        "english": "That is a car and dad is here. Both he pile pests from Chapter 1."
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Lesson A. Final a becomes u",
-      "body": "This lesson is the class that ends in a. The nominative forms are kahva and kuća. To je kahva means \"this is coffee.\" To je kuća means \"this is a house.\" Both are feminine nouns of the a-class, which is why the last chapter filed them in the she pile. The pile was a filing fact. It did not yet say anything about wanting.\n\nIn the accusative, final a becomes u. Želim kahvu means \"I want coffee.\" Želim kuću is the drill sentence \"I want the house.\" You do not need to want a house. You need to hear the same replacement on a second noun, so the rule is not a private fact about coffee. Emir želi kahvu keeps Emir in the nominative, because he is the subject. The object takes the new ending.\n\nŽelim kahva is the wrong line. A listener can recover your meaning and still hear the nominative sitting in the accusative slot. The repair is the vowel. Name the drink with kahva. Want it with kahvu.",
-      "tips": []
-    },
-    {
-      "id": "b",
-      "title": "Lesson B. The thing stays",
-      "body": "Most and pivo are a different class, and the accusative does not give them a new letter. To je most means \"this is a bridge.\" To je pivo means \"this is beer.\" Most is a masculine thing ending in a consonant. Pivo is a neuter noun ending in o. You filed those piles already. The new question is what the accusative does to them.\n\nIt leaves them unchanged. Želim most means \"I want the bridge.\" Želim pivo means \"I want beer.\" Emir želi most and Emir želi pivo are the full lines. This is still the accusative, the same job as kahvu. For these two classes, in the singular, the accusative has the same shape as the nominative. Sameness is the mark. It is not a missing mark.\n\nDo not build mostu or pivu to make them look like kahvu. Those forms are not the accusative of these words. A listener hears a noun from another case, or a noun that does not exist. When the class stays, say the nominative shape and mean the accusative.",
-      "tips": []
-    },
-    {
-      "id": "c",
-      "title": "Lesson C. A man takes a",
-      "body": "Masculine persons do not follow the thing-rule from the last lesson. Emir is masculine because he is a man, not because of a final consonant. To je Emir means \"that is Emir,\" in the nominative. A bridge is also masculine, and the bridge stayed most. A man does not stay. Living masculine nouns take a different accusative from lifeless ones.\n\nThe accusative adds a. Ana želi Emira means \"Ana wants Emir.\" Vidim Emira means \"I see Emir.\" Ana and the implied subject of vidim stay in the nominative. Emir is the object, so the name wears a. That a is the same shape you will meet next chapter on a different job, after nema. Today it means only this: a masculine person as the object.\n\nThe letters Emira are also a woman's name, in the nominative. To je Emira can mean \"that is Emira,\" a woman being named. Ana želi Emira means \"Ana wants Emir,\" a man as the object. The sentence around the word tells you which one you heard. A bridge never takes this a. Vidim most is the thing. Vidim Emir, with no a, puts the nominative where the accusative belongs.",
-      "tips": []
-    }
-  ],
-  "sectionQuizzes": [
-    {
-      "id": "a",
-      "title": "Coffee and the house",
-      "questions": [
-        {
-          "id": "a-1",
-          "question": "How do you say I want coffee?",
-          "options": [
-            "Želim kahvu.",
-            "Želim kahva.",
-            "Želim kahve.",
-            "Želim kahvi."
-          ],
-          "correctIndex": 0,
-          "explanation": "The drink you want takes u.",
-          "skill": "grammar"
-        }
+      "title": "Chapter A. Drill naming against wanting",
+      "body": "Drill the wanted pair until your tongue switches jobs before your mind finishes translating the sentence. Say To je kahva for naming, then Želim kahvu for wanting, and hear the final vowel change jobs aloud. Add Amira kuha kahvu for cooking, because a working kitchen sentence proves the ending earns its keep. Repeat the three lines at walking speed until the u in kahvu feels as natural as the a in kahva. Neighbours at the next table begin mouthing the endings silently, because cafés tutor everyone who lingers. The waiter brings your cup faster than usual, as if rewarding a pupil who finally heard the vowel. A small celebration in steam and porcelain closes the first half of the drill together.\n\nNow widen the drill with he words that stay still when wanted in the same café game today. Želim čaj keeps its consonant ending, and Želim hljeb keeps its consonant ending beside the basket. Point at each drink and loaf while saying the wanted line, because pointing anchors the unchanged shape kindly. Ana drills both kinds at the counter while Amira nephew nods approval from the till with a smile.\n\nFinish the drill with names in the third person, which this handbook always uses for wanted people. Ana želi Emira shows a she name wanting a he name across the morning square in town. Vidim Emira shows the same wanted ending on Emir when somebody sees him near Sebilj. Say both lines slowly, thank the counter, and carry the wanted vowel home in your pocket. Amira nephew applauds once from the till and pours your reward cup without being asked at all.",
+      "bodyBs": "Uvježbajte željeni par dok vaš jezik ne mijenja poslove prije nego um završi prevođenje rečenice. Recite To je kahva za imenovanje, zatim Želim kahvu za želju i naglas čujte kako završni samoglasnik mijenja posao. Dodajte Amira kuha kahvu za kuhanje, jer radna kuhinjska rečenica dokazuje da završetak zarađuje svoje mjesto. Tri rečenice ponavljajte brzinom hoda dok u u kahvu ne postane prirodno kao a u kahva u ustima. Komšije za sljedećim stolom tiho počinju izgovarati završetke, jer kafići uče svakog ko se zadržava.\n\nSada vježbu proširite muškim riječima koje ostaju mirne kad se žele u istoj kafićkoj igri danas. Želim čaj zadržava svoj suglasnički završetak i Želim hljeb zadržava svoj suglasnički završetak pored korpe. Pokažite na svako piće i veknu dok izgovarate željenu rečenicu, jer pokazivanje nepromijenjeni oblik ljubazno sidri. Ana obje vrste vježba na šalteru, dok Amirin nećak odobravajuće klima iza kase s osmijehom.\n\nVježbu završite imenima u trećem licu, koje ovaj priručnik uvijek koristi za željene ljude u govoru. Ana želi Emira pokazuje žensko ime kako želi muško ime preko jutarnjeg trga u gradu. Vidim Emira pokazuje isti željeni završetak na Emiru kad ga neko vidi kod Sebilja. Obje rečenice izrecite polako, zahvalite šalteru i željeni samoglasnik ponesite kući u džepu. Amirin nećak jednom odobravajuće pljesće iza kase i bez pitanja sipa vašu nagradu u šolji.",
+      "tips": [
+        "Say kahva for naming and kahvu for wanting until the vowel switch feels natural.",
+        "Add Amira kuha kahvu, because a cooking sentence proves the ending works.",
+        "Say Ana želi Emira and Vidim Emira slowly as safe third person lines."
       ]
     },
     {
       "id": "b",
-      "title": "The bridge and the beer",
-      "questions": [
-        {
-          "id": "b-1",
-          "question": "How do you say I see the bridge?",
-          "options": [
-            "Vidim most.",
-            "Vidim mosta.",
-            "Vidim mostu.",
-            "Vidim mostom."
-          ],
-          "correctIndex": 0,
-          "explanation": "The bridge stays in this job.",
-          "skill": "grammar"
-        }
+      "title": "Chapter B. Order confidently at the counter",
+      "body": "Stand at the counter in your imagination and place one order with each job ending you learned today. Name the coffee with To je kahva while the waiter smiles at your careful final vowel in speech. Want the coffee with Želim kahvu and watch the tray turn toward your table in the warm room. Drink the coffee with Ana pije kahvu repeated softly, because pije carries the drinker inside the verb.\n\nNotice that pije is the verb and piće is a different word entirely for a drink on a tray. Ana pije kahvu uses the verb pije for drinking, while hladno piće names cold drink as a noun. Write both words in your margin and say each one alone before using either in a sentence today. That small contrast prevents a common beginner tangle that Amira hears kindly every single week in her café. She untangles it with a smile, a spoon, and one slow repetition at the counter before lunch. Regulars smile knowingly, because every Bosnian speaker once swapped those exact cousins as a learner. The tangle dissolves quickly once the margin pair pije against piće stays written where eyes can check.\n\nOrder tea for a friend with Želim čaj and bread for the table with Želim hljeb in the same visit. He words stay unchanged in those orders, and your relief at the stillness is part of the lesson. Finish by watching Amira kuha kahvu at the stove and repeating the line as a compliment to the kitchen. You leave the counter able to name, want, and cook coffee in honest Bosnian endings today. A neighbour who overheard your order nods respectfully and slides the sugar bowl toward your table.",
+      "bodyBs": "Zamislite da stojite na šalteru i svakim završetkom naučenim danas naručite po jednu stvar u igri. Kahvu imenujte rečenicom To je kahva dok se konobar smiješi vašem pažljivom završnom samoglasniku u govoru. Kahvu želite rečenicom Želim kahvu i gledate kako se tacna okreće prema vašem stolu u toploj prostoriji. Kahvu pijete tiho ponavljajući Ana pije kahvu, jer pije pijača nosi unutar glagola u toj rečenici.\n\nPrimijetite da je pije glagol i da je piće potpuno druga riječ za piće na tacni pred vama. Ana pije kahvu koristi glagol pije za pijenje, dok hladno piće imenuje hladno piće kao imenicu u govoru. Obje riječi napišite na rub i svaku izrecite samu prije korištenja ijedne u rečenici danas. Ta mala razlika sprječava uobičajenu početničku zbrku koju Amira ljubazno čuje svake sedmice u kafiću. Ona je smiješkom, kašikom i jednim sporim ponavljanjem na šalteru razmrsi prije ručka kod kuće.\n\nZa prijatelja naručite čaj rečenicom Želim čaj i za sto hljeb rečenicom Želim hljeb u istoj posjeti. Muške riječi u tim narudžbama ostaju nepromijenjene i vaše olakšanje zbog mirnoće dio je lekcije. Završite gledajući kako Amira kuha kahvu na šporetu i rečenicu ponavljajući kao pohvalu kuhinji. Danas šalter napuštate sposobni imenovati, željeti i kuhati kahvu poštenim bosanskim završecima. Komšija koji je vašu narudžbu preslušao poštovno klima i klizi posudu šećera prema vašem stolu.",
+      "tips": [
+        "Name with To je kahva, want with Želim kahvu, and drink with Ana pije kahvu.",
+        "Keep pije the verb apart from piće the noun in your margin notebook today.",
+        "Order Želim čaj and Želim hljeb unchanged, because he words stay still."
       ]
     },
     {
       "id": "c",
-      "title": "His name",
-      "questions": [
-        {
-          "id": "c-1",
-          "question": "How do you say Ana wants Emir?",
-          "options": [
-            "Ana želi Emira.",
-            "Ana želi Emir.",
-            "Ana želi Emiru.",
-            "Ana želi Emire."
-          ],
-          "correctIndex": 0,
-          "explanation": "Ana is speaking. His name takes a.",
-          "skill": "grammar"
-        }
+      "title": "Chapter C. Evening thanks at the counter",
+      "body": "Ana returns to the corner table with a fresh cup and the wanted vowel still warm on her tongue today. Emir arrives from the market carrying bread and asks whether kahva became kahvu at the counter this morning. Ana demonstrates with Želim kahvu and watches him nod like a teacher whose favourite example finally landed. Mrvica watches the demonstration from the windowsill with professional indifference from her warm sunny post.\n\nAmira nephew brings čaj for Emir without changing its shape at all in the wanted order from the counter. Ana notices the stillness and laughs, because he words staying put feels almost unfair beside changing she words. Emir explains kindly that consonant endings already signal the pile, so the wanted job needs no new vowel there. That explanation belongs to the piles chapter yesterday, and today it suddenly saves her real embarrassment. Emir demonstrates once more with Želim čaj while the waiter pours, and both shapes land side by side. Ana laughs at the neat contrast and copies čaj beside kahvu in her margin for the walk home.\n\nBy evening Ana has written nominative and accusative beside kahva and kahvu in her notebook margin for school. She reads the pair aloud once more at the emptying counter as thanks to the whole café staff. To je kahva names, Želim kahvu wants, and Ana pije kahvu drinks in three calm Bosnian beats. She closes the notebook contentedly, because tomorrow kahve will join the family for of and none. Mrvica yawns at the announcement and settles deeper into the warm windowsill sunshine.",
+      "bodyBs": "Ana se vraća ugaonom stolu sa svježom šoljom i željenim samoglasnikom još toplim na jeziku danas. Emir dolazi s pijace noseći hljeb i pita je li kahva postala kahvu na šalteru jutros u kafiću. Ana demonstrira rečenicom Želim kahvu i gleda kako klima kao učitelj čiji je omiljeni primjer konačno sjeo. Mrvica demonstraciju posmatra s prozora s profesionalnom ravnodušnošću sa svog toplog sunčanog mjesta.\n\nAmirin nećak Emiru donosi čaj bez ikakve promjene oblika u željenoj narudžbi sa šaltera u kafiću. Ana primjećuje mirnoću i smije se, jer muške riječi koje ostaju mirne djeluju gotovo nepravedno pored promjenjivih ženskih. Emir ljubazno objašnjava da suglasnički završeci već signaliziraju gomilu, pa željenom poslu ondje ne treba novi samoglasnik. To objašnjenje pripada jučerašnjem poglavlju o gomilama i danas joj iznenada štedi pravu neugodnost. Emir još jednom demonstrira rečenicom Želim čaj dok konobar sipa i oba oblika slijeću jedan pored drugog.\n\nDo večeri Ana je u rub bilježnice pored kahve i kahve napisala nominativ i akuzativ za školu. Ona par još jednom naglas čita na praznom šalteru kao zahvalu cijelom osoblju kafića uveče. To je kahva imenuje, Želim kahvu želi i Ana pije kahvu pije u tri mirna bosanska takta. Ona zadovoljno zatvara bilježnicu, jer će sutra kahve porodici pridružiti se za of i none. Mrvica na najavu zijeva i dublje se smješta u toplu sunčanu prozorsku dasku pored stola.",
+      "tips": [
+        "Demonstrate Želim kahvu for Emir until he nods like a satisfied teacher.",
+        "Notice čaj staying still at the table and laugh at the unfairness kindly.",
+        "Write nominative and accusative beside kahva and kahvu in your notebook margin."
       ]
     }
   ],
   "conversation": {
-    "title": "Ana and Emir",
-    "setting": "Looking at a street",
+    "title": "Ordering coffee at Amira counter",
+    "setting": "A warm morning in Amira small café near Sebilj with regulars at the counter, fresh coffee cooking on a small stove, and bread arriving from the market basket. Ana orders at the counter while Emir drinks tea beside her, the waiter repeats every order kindly, and Mrvica supervises from the sunny windowsill. Cups clink, coffee steams, and neighbours greet each other across the narrow friendly room.",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "To je kahva.",
-        "english": "This is coffee."
+        "bosnian": "Dobar dan, Amira! Želim kahvu i sjedam za ugaoni sto.",
+        "english": "Good day, Amira! I want coffee and I am sitting at the corner table."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "To je kuća.",
-        "english": "That is a house."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Želim kuću.",
-        "english": "I want the house."
+        "speaker": "Amira",
+        "bosnian": "Dobar dan, Ana! Kahva je gotova i šolja čeka tebe sada.",
+        "english": "Good day, Ana! The coffee is ready and the cup is waiting for you now."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Vidim most.",
-        "english": "I see the bridge."
+        "bosnian": "Hvala, Amira! To je kahva i kahva miriše predivno jutros.",
+        "english": "Thank you, Amira! That is coffee and the coffee smells wonderful this morning."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ana želi Emira.",
-        "english": "Ana wants Emir."
+        "bosnian": "Zdravo, Ana! Želim čaj i donosim hljeb s pijace danas.",
+        "english": "Hello, Ana! I want tea and I am bringing bread from the market today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Ana pije kahvu, a ti piješ čaj ujutro ovdje.",
+        "english": "Hello, Emir! Ana is drinking coffee, and you are drinking tea here this morning."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim hljeb, Ana, i hljeb je svjež iz prodavnice danas.",
+        "english": "I want bread, Ana, and the bread is fresh from the shop today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Evo kahve za Anu i čaja za Emira na tacni sada.",
+        "english": "Here is coffee for Ana and tea for Emir on the tray now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Amira kuha kahvu najbolje u cijelom gradu, zar ne, Emire?",
+        "english": "Amira cooks coffee best in the whole city, is that not true, Emir?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Tako je, Ana! Vidim Emira? Ne, vidim Anu kod Sebilja.",
+        "english": "That is right, Ana! Do I see Emir? No, I see Ana by Sebilj."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ana želi Emira? Ne, Ana želi kahvu i tišinu ujutro.",
+        "english": "Does Ana want Emir? No, Ana wants coffee and quiet this morning."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Piće je na stolu, djeco, i kahva je vruća za obje ruke.",
+        "english": "The drink is on the table, children, and coffee is hot for both hands."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala, Amira! Kahvu pijem polako i uživam u jutru ovdje.",
+        "english": "Thank you, Amira! I am drinking coffee slowly and enjoying the morning here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim kahvu sutra također, Amira, i vidimo se ujutro ovdje.",
+        "english": "I want coffee tomorrow too, Amira, and we will meet here in the morning."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-friends-enjoying-a-hot-coffee"
   },
-  "practice": [
-    {
-      "id": "pr-1",
-      "prompt": "How do you say I want coffee?",
-      "hint": "The drink moves.",
-      "answer": "Želim kahvu."
-    },
-    {
-      "id": "pr-2",
-      "prompt": "How do you say Ana wants the house?",
-      "hint": "The house moves.",
-      "answer": "Ana želi kuću."
-    },
-    {
-      "id": "pr-3",
-      "prompt": "How do you say I do not like the bridge?",
-      "hint": "The bridge stays.",
-      "answer": "Ne volim most."
-    },
-    {
-      "id": "pr-4",
-      "prompt": "How do you say I am holding the beer?",
-      "hint": "The beer stays.",
-      "answer": "Držim pivo."
-    },
-    {
-      "id": "pr-5",
-      "prompt": "How do you say I like Emir?",
-      "hint": "The person moves.",
-      "answer": "Volim Emira."
-    }
-  ],
-  "funFacts": [
-    {
-      "title": "Why the shapes disagree",
-      "body": "Older English marked this job on nouns as well as on pronouns. Modern English kept the pronoun leftover, he becomes him, and let ordinary nouns collapse, so coffee looks the same in both jobs. Bosnian, like the rest of South Slavic, kept case on the noun. The accusative is not a decoration added to a dictionary word. It is the form that tells the listener the noun is the object.\n\nThe shapes disagree because the nouns belong to different historical classes. Feminine a-class nouns replace final a with u, which is why kahva becomes kahvu and kuća becomes kuću. Masculine nouns that end in a consonant, when they are things, show no new letter in the singular accusative, which is why most stays most. Masculine nouns for people took the a of Emira. A man and a bridge can share a pile and still not share an accusative."
-    }
-  ],
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each word to the form this chapter taught.",
+      "title": "Match the line to its job",
+      "prompt": "Match each Bosnian line to the plain job it does in a café sentence today.",
       "items": [
         {
-          "left": "kahva",
-          "right": "kahvu"
+          "left": "To je kahva.",
+          "right": "naming job, nominative"
         },
         {
-          "left": "kuća",
-          "right": "kuću"
+          "left": "Želim kahvu.",
+          "right": "wanting job, accusative"
         },
         {
-          "left": "most",
-          "right": "most"
+          "left": "Ana želi Emira.",
+          "right": "Ana wants Emir, third person"
         },
         {
-          "left": "pivo",
-          "right": "pivo"
+          "left": "Vidim Emira.",
+          "right": "I see Emir, wanted name"
         },
         {
-          "left": "Emir",
-          "right": "Emira"
+          "left": "Želim čaj.",
+          "right": "I want tea, he word still"
+        },
+        {
+          "left": "Želim hljeb.",
+          "right": "I want bread, he word still"
+        },
+        {
+          "left": "Ana pije kahvu.",
+          "right": "Ana drinks coffee, verb pije"
+        },
+        {
+          "left": "Amira kuha kahvu.",
+          "right": "Amira cooks coffee at stove"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the word pair to its rule",
+      "prompt": "Match each word pair to the rule learners drill at the counter in this chapter.",
+      "items": [
+        {
+          "left": "kahva - kahvu",
+          "right": "she word changes a to u"
+        },
+        {
+          "left": "čaj - čaj",
+          "right": "he word stays unchanged"
+        },
+        {
+          "left": "hljeb - hljeb",
+          "right": "he word stays unchanged"
+        },
+        {
+          "left": "Emir - Emira",
+          "right": "he name gains a when wanted"
+        },
+        {
+          "left": "pije",
+          "right": "verb meaning drinks"
+        },
+        {
+          "left": "piće",
+          "right": "noun meaning a drink"
+        },
+        {
+          "left": "kuha",
+          "right": "verb meaning cooks"
+        },
+        {
+          "left": "želi",
+          "right": "verb form meaning wants"
         }
       ]
     }
   ],
-  "quickReview": {
-    "title": "Quick review",
-    "body": "Nominative names the noun. Accusative makes it the object. Final a becomes u: kahva, kahvu, kuća, kuću. Most and pivo stay, and that unchanged form is still the accusative. A masculine person takes a: Ana želi Emira. Those letters are also the woman's name."
-  },
-  "resources": [
+  "practice": [
     {
-      "label": "Companion video",
-      "url": "",
-      "note": "Not posted yet"
+      "id": "pr1",
+      "prompt": "Type coffee in its naming form. Ends in a.",
+      "hint": "Starter job",
+      "answer": "kahva"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type coffee in its wanted form after Želim.",
+      "hint": "Ends in u",
+      "answer": "kahvu"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type house in its naming form with č.",
+      "hint": "Ends in a",
+      "answer": "kuća"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type tea in Bosnian. He word stays still.",
+      "hint": "Hot glass drink",
+      "answer": "čaj"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type bread in Bosnian. He word stays still.",
+      "hint": "Fresh in morning",
+      "answer": "hljeb"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type a drink as a noun. Not the verb.",
+      "hint": "On a tray",
+      "answer": "piće"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write the verb for drinks in Ana pije kahvu.",
+      "hint": "Third person verb",
+      "answer": "pije"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write the verb for cooks in Amira kuha kahvu.",
+      "hint": "Third person verb",
+      "answer": "kuha"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write the verb for wants in Ana želi Emira.",
+      "hint": "Third person verb",
+      "answer": "želi"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I see in Bosnian from Vidim Emira.",
+      "hint": "First person verb",
+      "answer": "vidim"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write Emir in its wanted form after Vidim.",
+      "hint": "Ends in a",
+      "answer": "Emira"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type bridge in Bosnian. He pile consonant.",
+      "hint": "Over a river",
+      "answer": "most"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type beer in Bosnian. Leftover pile.",
+      "hint": "Ends in o",
+      "answer": "pivo"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type car in Bosnian. He pest.",
+      "hint": "Ends in o yet he",
+      "answer": "auto"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say I want coffee? Type Želim plus kahvu.",
+      "hint": "Wanted ending u",
+      "answer": "Želim kahvu"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say that is coffee? Type To je plus kahva.",
+      "hint": "Naming ending a",
+      "answer": "To je kahva"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Who drinks coffee in Ana pije kahvu? Type her name.",
+      "hint": "She name actor",
+      "answer": "Ana"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Who cooks coffee in Amira kuha kahvu? Type her name.",
+      "hint": "She name cook",
+      "answer": "Amira"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Kahvu is accusative, never locative",
+      "body": "Kahvu is accusative because somebody wants the coffee in a sentence like Želim kahvu at a café counter. Schools call the wanted job accusative once learners already hear the final u in their ears. Locative is a different school job that waits for in and on in a later chapter of this handbook. Bosnian children never confuse the two endings in speech, and adult learners need not confuse them either here. Teachers in Sarajevo classrooms repeat that warning every autumn when new pupils meet kahvu for the first time. A learner who files kahvu under accusative from the start never has to unlearn a wrong label later. Ana writes accusative in her margin and draws a small locative hourglass labelled later chapter beside it. The hourglass reminds her that in and on jobs belong to a future sitting with coffee and patience.",
+      "bodyBs": "Kahvu je akuzativ, jer neko želi kahvu u rečenici poput Želim kahvu na šalteru u kafiću. Škole željeni posao zovu akuzativ kad učenici završno u već čuju u ušima u govoru. Lokativ je drugi školski posao koji čeka u i on u kasnijem poglavlju ovog priručnika za učenike. Bosanska djeca u govoru ta dva završetka nikada ne brkaju i odrasli učenici ovdje to također ne trebaju. Učitelji u sarajevskim učionicama to upozorenje ponavljaju svake jeseni kad novi učenici kahvu susreću prvi put. Učenik koji kahvu od početka sortira u akuzativ nikada kasnije ne mora odvikavati pogrešnu oznaku. Ana u rub piše akuzativ i pored njega crta mali pješčani sat s oznakom kasnije poglavlje. Podsjetnik joj govori da poslovi in i on pripadaju budućem sjedenju s kahvom i strpljenjem zajedno.",
+      "imageId": "funfact-copper-cezve"
+    },
+    {
+      "title": "Pije the verb, piće the noun",
+      "body": "Pije is the verb that drinks in sentences such as Ana pije kahvu at a small café table in town. Piće is a noun that means a drink being carried on a tray or standing on a table nearby. Beginners sometimes swap those two cousins and produce sentences that Amira must kindly untangle at the counter. Learning the pair early saves embarrassment in every café order for the rest of your Bosnian life together. Waiters across town hear the same swap weekly and correct it with the kindness of old neighbours. A pupil who separates pije from piće in the margin orders drinks calmly all year without rehearsing apologies. Ana practises both words under her breath while the tray passes and feels the tangle loosen. The distinction sounds tiny on paper, yet it carries soup, water, and coffee orders everywhere.",
+      "bodyBs": "Pije je glagol koji pije u rečenicama poput Ana pije kahvu za malim stolom u kafiću u gradu. Piće je imenica koja znači piće nošeno na tacni ili koje stoji na stolu u blizini. Početnici ponekad ta dva rođaka zamijene i izgovore rečenice koje Amira na šalteru mora ljubazno razmrsiti. Rano učenje tog para posramljenost štedi u svakoj kafićkoj narudžbi ostatak vašeg bosanskog života zajedno. Konobari širom grada istu zamjenu čuju sedmično i ispravljaju je ljubaznošću starih komšija u kafiću. Učenik koji pije od pića na rubu razdvoji pića cijele godine naručuje mirno bez uvježbavanja izvinjenja. Ana obje riječi vježba u sebi dok tacna prolazi i osjeća kako se zbrka popušta u ustima. Razlika na papiru zvuči mala, a ipak nosi narudžbe čorbe, vode i kahve posvuda po gradu."
+    },
+    {
+      "title": "Emir becomes Emira when wanted",
+      "body": "Emir becomes Emira when Ana wants him or when somebody sees him across a busy morning square in town. That small change looks theatrical on paper, yet Bosnian mouths make it without pausing for applause at all. Third person sentences such as Ana želi Emira and Vidim Emira carry the lesson in safe everyday shapes. Learners who practise those shapes aloud never need a clumsy sentence about wanting themselves in speech. Ana says Ana želi Emira at the table and Emir answers with a pleased thumbs up gesture. The third person keeps the drill polite, funny, and reusable in markets, schools, and family kitchens. Friends at the café repeat the line for amusement until the wanted ending sounds ordinary to everyone. A name that changes clothes politely teaches more than a hundred silent paradigm charts ever could.",
+      "bodyBs": "Emir postaje Emira kad ga Ana želi ili kad ga neko vidi preko užurbanog jutarnjeg trga u gradu. Ta mala promjena na papiru izgleda teatralno, a ipak je bosanska usta prave bez pauze za aplauz. Rečenice u trećem licu poput Ana želi Emira i Vidim Emira lekciju nose u sigurnim svakodnevnim oblicima. Učenici koji te oblike vježbaju naglas u govoru nikada ne trebaju nespretnu rečenicu o želji samih sebe. Ana za stolom kaže Ana želi Emira i Emir odgovara zadovoljnim palcem gore u znak odobravanja. Treće lice vježbu drži pristojnom, smiješnom i ponovno upotrebljivom na pijacama, u školama i porodičnim kuhinjama. Prijatelji u kafiću rečenicu ponavljaju radi zabave dok željeni završetak svima ne postane običan. Ime koje ljubazno mijenja odjeću uči više od stotinu tihih tabela ikada u složenim knjigama."
+    },
+    {
+      "title": "He words stay still when wanted",
+      "body": "He words such as čaj and hljeb stay unchanged when somebody wants them at a café or market counter. That stillness surprises learners who expect every wanted noun to change its clothes for the new job. Consonant endings already announce the he pile clearly, so the wanted job borrows the plain shape instead. Ana feels cheated for one funny minute, then grateful that half her orders stay mercifully simple today. She orders čaj and hljeb in one breath and enjoys watching the waiter nod without any surprise. He words reward busy mornings, because a hurried guest still sounds correct without extra vowels changing. Learners who master stillness early spend their courage on vocabulary instead of endings later. The market stall becomes calmer when half the shopping list refuses to change its clothes.",
+      "bodyBs": "Muške riječi poput čaja i hljeba ostaju nepromijenjene kad ih neko želi na šalteru u kafiću ili na pijaci. Ta mirnoća iznenađuje učenike koji očekuju da svaka željena imenica za novi posao promijeni odjeću. Suglasnički završeci mušku gomilu već jasno najavljuju, pa željeni posao umjesto toga posuđuje običan oblik. Ana se na jednu smiješnu minutu osjeća prevareno, a zatim zahvalno što pola njenih narudžbi ostaje milosrdno jednostavno. Čaj i hljeb naručuje u jednom dahu i uživa gledajući konobara kako klima bez iznenađenja. Muške riječi nagrađuju užurbana jutra, jer i žuran gost zvuči tačno bez promjene dodatnih samoglasnika. Učenici koji mirnoću rano svladaju hrabrost troše na rječnik umjesto na završetke kasnije u životu. Pijacina tezga mirnija postaje kad pola liste za kupovinu odbija promijeniti odjeću u govoru."
     }
   ],
   "quiz": {
-    "title": "Lesson quiz",
+    "title": "Chapter 2 quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "How do you say I want coffee?",
+        "question": "Which Bosnian line only names the coffee?",
         "options": [
-          "Želim kahvu.",
-          "Želim kahva.",
-          "Želim kahve.",
-          "Želim kahvi."
+          "Želim kahvu",
+          "To je kahva",
+          "Nema kahve",
+          "Ana pije kahvu"
         ],
-        "correctIndex": 0,
-        "explanation": "The drink you want takes u.",
+        "correctIndex": 1,
+        "explanation": "To je kahva only names what sits on the table in front of you. It asks for nothing at the counter that morning.",
         "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "How do you say I want the house?",
+        "question": "Which Bosnian line wants the coffee at the counter?",
         "options": [
-          "Želim kuću.",
-          "Želim kuća.",
-          "Želim kuće.",
-          "Želim kući."
+          "To je kahva",
+          "Kahva je vruća",
+          "Želim kahvu",
+          "Piće je na stolu"
         ],
-        "correctIndex": 0,
-        "explanation": "The house takes the same u as kahvu.",
+        "correctIndex": 2,
+        "explanation": "Želim kahvu wants the coffee and wears the wanted ending kahvu. The final u tells listeners that somebody wants it.",
         "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "How do you say I see the bridge?",
+        "question": "Kahvu in Želim kahvu is which school job?",
         "options": [
-          "Vidim most.",
-          "Vidim mosta.",
-          "Vidim mostu.",
-          "Vidim mostom."
+          "Nominative naming job",
+          "Accusative wanted job",
+          "Locative in and on job",
+          "No job at all"
         ],
-        "correctIndex": 0,
-        "explanation": "The bridge stays in this job.",
+        "correctIndex": 1,
+        "explanation": "Kahvu is accusative because somebody wants the coffee in that sentence. Locative waits for in and on in a later chapter.",
         "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "How do you say I want beer?",
+        "question": "Kahva in To je kahva is which school job?",
         "options": [
-          "Želim pivo.",
-          "Želim piva.",
-          "Želim pivu.",
-          "Želim pive."
+          "Accusative wanted job",
+          "Locative in and on job",
+          "Nominative naming job",
+          "No job at all"
         ],
-        "correctIndex": 0,
-        "explanation": "Beer stays in this job.",
+        "correctIndex": 2,
+        "explanation": "Kahva is nominative because it simply names the coffee on the table. Schools call that plain starter job nominative.",
         "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "How do you say Ana wants Emir?",
+        "question": "What happens to a she word in the wanted job?",
         "options": [
-          "Ana želi Emira.",
-          "Ana želi Emir.",
-          "Ana želi Emiru.",
-          "Ana želi Emire."
+          "Its final a becomes u",
+          "Its final a becomes e",
+          "It gains two new letters",
+          "It stays exactly the same"
         ],
         "correctIndex": 0,
-        "explanation": "His name takes a. The speaker is Ana.",
+        "explanation": "A she word changes its final a to u for the wanted job. Kahva becomes kahvu when somebody wants the coffee.",
         "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "How do you say this is coffee?",
+        "question": "What happens to čaj when somebody wants tea?",
         "options": [
-          "To je kahva.",
-          "To je kahvu.",
-          "To je kahve.",
-          "To je kahvi."
+          "It becomes čaja for wanting",
+          "It becomes čaju for wanting",
+          "It stays čaj unchanged",
+          "It becomes čajev for wanting"
+        ],
+        "correctIndex": 2,
+        "explanation": "Čaj stays unchanged when wanted because he words keep their consonant shape. Želim čaj sounds exactly like naming tea.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "What happens to hljeb when somebody wants bread?",
+        "options": [
+          "It stays hljeb unchanged",
+          "It becomes hljeba for wanting",
+          "It becomes hljebu for wanting",
+          "It becomes hljebom for wanting"
         ],
         "correctIndex": 0,
-        "explanation": "Naming the drink keeps kahva.",
+        "explanation": "Hljeb stays unchanged when wanted beside the bread basket at market. He words borrow the plain shape for wanting.",
         "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Which safe line shows Ana wanting Emir in third person?",
+        "options": [
+          "Emira želi Ana",
+          "Ana želi Emira",
+          "Emir želi Ana",
+          "Želi Emira Ana"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana želi Emira is the safe third person shape for learners. It shows a she name wanting a he name kindly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Which safe line shows seeing Emir in this chapter?",
+        "options": [
+          "Vidim Emira",
+          "Vidim Emir",
+          "Vidim Anu Emir",
+          "Emira vidim Ana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vidim Emira shows the wanted ending on Emir when somebody sees him. The same ending appears in Ana želi Emira too.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q10",
+        "question": "What is pije in Ana pije kahvu?",
+        "options": [
+          "A noun for a drink",
+          "The verb meaning drinks",
+          "The name of a café",
+          "A small coffee cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije is the verb meaning drinks in that sentence at the table. Piće is the separate noun meaning a drink.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "What is piće in everyday Bosnian speech?",
+        "options": [
+          "The verb drinks",
+          "A noun meaning a drink",
+          "A bridge over water",
+          "A word for house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Piće is a noun meaning a drink on a tray or table. The verb for drinking is pije in present sentences.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "What does Amira kuha kahvu mean?",
+        "options": [
+          "Amira wants the pot",
+          "Amira is cooking coffee",
+          "Amira sees the bridge",
+          "Amira carries a tray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu means Amira is cooking coffee in the kitchen. Kuha is the verb and kahvu is the wanted thing.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Why must kahvu never be called locative here?",
+        "options": [
+          "Locative means wanted thing",
+          "Kahvu is the wanted job itself",
+          "Coffee cannot sit in places",
+          "Schools ban the word locative"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahvu already is the wanted job called accusative in schools. Locative waits later for in and on with places.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "What is a case in simple grammar talk?",
+        "options": [
+          "A coffee cup size",
+          "The job a noun does in a sentence",
+          "The colour of a café",
+          "The price of bread"
+        ],
+        "correctIndex": 1,
+        "explanation": "A case is simply the job that a noun does inside one sentence. Naming and wanting are two different cases here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "What is nominative in simple school words?",
+        "options": [
+          "The wanted job ending",
+          "The plain naming starter job",
+          "The in and on place job",
+          "The none job ending"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nominative is the plain naming starter job for kahva and Ana. It stands in dictionary shape before anything happens.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What is accusative in simple school words?",
+        "options": [
+          "The plain naming starter job",
+          "The wanted or seen thing job",
+          "The in and on place job",
+          "The of and from job"
+        ],
+        "correctIndex": 1,
+        "explanation": "Accusative is the wanted or seen thing job for kahvu and Emira. Somebody wants or sees that noun in the sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Who drinks in Ana pije kahvu?",
+        "options": [
+          "Amira is drinking",
+          "Emir is drinking",
+          "Ana is drinking",
+          "Nobody is drinking"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana is the drinker and pije agrees with her in the verb. Kahvu names the coffee she drinks at the table.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q18",
+        "question": "Which line orders tea correctly at the café?",
+        "options": [
+          "Želim čaja",
+          "Želim čaju",
+          "Želim čaj",
+          "Želim čaje"
+        ],
+        "correctIndex": 2,
+        "explanation": "Želim čaj is correct because he words stay unchanged when wanted. The consonant ending already signals the he pile.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "Which line orders bread correctly at the market?",
+        "options": [
+          "Želim hljeba",
+          "Želim hljeb",
+          "Želim hljebu",
+          "Želim hljebom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Želim hljeb is correct because he words stay unchanged when wanted. Hljeb keeps its consonant ending beside the basket.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does Želim kahvu sound like to a Bosnian ear?",
+        "options": [
+          "Coffee is missing now",
+          "Coffee is hot now",
+          "Somebody wants coffee now",
+          "Coffee sits on a bridge"
+        ],
+        "correctIndex": 2,
+        "explanation": "Želim kahvu tells Bosnian ears that somebody wants coffee now. The final u carries the wanting without extra words.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "What will Chapter 3 do with kahva next?",
+        "options": [
+          "Give it a none ending kahve",
+          "Forget the word entirely",
+          "Turn it into a bridge",
+          "Make it a verb forever"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chapter 3 gives kahva a third ending kahve for of and none. Nema kahve will headline that next chapter soon.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "Which pair should learners drill together today?",
+        "options": [
+          "Kahva naming, kahvu wanting",
+          "Most naming, most wanting",
+          "Čaj naming, čaj wanting",
+          "All pairs behave alike"
+        ],
+        "correctIndex": 0,
+        "explanation": "Drill kahva for naming against kahvu for wanting until the vowel switch feels natural. He words teach a quieter contrast beside them.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Why do he words stay still when wanted here?",
+        "options": [
+          "Consonant endings signal the pile",
+          "Tea fears changing clothes",
+          "Bread costs too much change",
+          "Cafés ban new endings"
+        ],
+        "correctIndex": 0,
+        "explanation": "Consonant endings already signal the he pile clearly in speech. The wanted job therefore borrows the plain shape kindly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What does the waiter repeat back at Amira counter?",
+        "options": [
+          "Only English word order",
+          "Each order in the wanted form",
+          "Silence for every guest",
+          "Prices in loud numbers"
+        ],
+        "correctIndex": 1,
+        "explanation": "The waiter repeats each order back in the wanted form for learners. He says kahvu, čaj, and hljeb in one breath.",
+        "skill": "culture"
       }
     ]
   },
+  "speakTargets": [
+    0,
+    3,
+    5
+  ],
   "next": {
-    "body": "Next: Of, from, none",
+    "body": "Chapter 3 gives that same kahva a third ending for of, from, and none, beginning with Nema kahve when the pot stands empty at the counter. Bring kahva and kahvu with you, because the family grows by one patient cousin tomorrow morning.",
     "chapter": 3
-  },
-  "imageSlots": {
-    "hero": ""
   },
   "images": [
     {
-      "id": "g1",
-      "alt": "The Coat of Arms of Gacko symbolizes the town's history.",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Coat_of_Arms_of_Gacko.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gacko.png",
-      "author": "Unknown author",
-      "license": "Public domain",
-      "credit": "The Coat of Arms of Gacko symbolizes the town's history."
+      "id": "hero-turkish-coffee",
+      "alt": "This Turkish coffee cup shows kahva ready to become kahvu when a guest wants the drink.",
+      "localPath": "/images/grammar/ch-02-hero-turkish-coffee.png",
+      "sourceUrl": "https://live.staticflickr.com/5456/9238208624_295e98dbb4_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/99622129@N00/9238208624",
+      "author": "BOMBMAN",
+      "license": "CC BY 2.0",
+      "credit": "Turkish coffee cup",
+      "grammarCaption": "This Turkish coffee cup shows kahva ready to become kahvu when a guest wants the drink."
     },
     {
-      "id": "g2",
-      "alt": "Gacko, a town near a power plant on a plain.",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gacko%2C_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou%2C_t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_mestecko_na_stejnojmennem_polji_s_obri_elektrarnou,_t.jpg",
-      "author": "Martin Brož",
-      "license": "CC BY 3.0",
-      "credit": "Gacko, a town near a power plant on a plain."
+      "id": "detail-turkish-coffee",
+      "alt": "This small Turkish coffee cup shows kahvu, coffee in its wanted accusative form after Želim at the counter.",
+      "localPath": "/images/grammar/ch-02-detail-turkish-coffee.png",
+      "sourceUrl": "https://live.staticflickr.com/7182/6813477570_04d5ee2c49_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/33899330@N00/6813477570",
+      "author": "the opoponax",
+      "license": "CC BY 2.0",
+      "credit": "Turkish coffee cup",
+      "grammarCaption": "This small Turkish coffee cup shows kahvu, coffee in its wanted accusative form after Želim at the counter."
     },
     {
-      "id": "g3",
-      "alt": "View of Gacko's town from a hill.",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gacko%2C_pohled_na_m%C4%9Bsto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_pohled_na_m%C4%9Bsto.jpg",
-      "author": "Aktron",
-      "license": "CC BY 3.0",
-      "credit": "View of Gacko's town from a hill."
+      "id": "conversation-friends-enjoying-a-hot-coffee",
+      "alt": "These friends enjoying hot coffee at a café table show Želim kahvu in a real spoken order together.",
+      "localPath": "/images/grammar/ch-02-conversation-friends-enjoying-a-hot-coffee.png",
+      "sourceUrl": "https://live.staticflickr.com/1909/45739284032_0a33674413_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/147875007@N03/45739284032",
+      "author": "Rawpixel Ltd",
+      "license": "CC BY 2.0",
+      "credit": "Friends enjoying coffee",
+      "grammarCaption": "These friends enjoying hot coffee at a café table show Želim kahvu in a real spoken order together."
     },
     {
-      "id": "g4",
-      "alt": "Arriving in Gacko, a small town in Bosnia and Herzegovina.",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gacko%2C_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko,_p%C5%99%C3%ADjezd_do_m%C4%9Bsta.jpg",
-      "author": "Aktron",
-      "license": "CC BY 3.0",
-      "credit": "Arriving in Gacko, a small town in Bosnia and Herzegovina."
-    },
-    {
-      "id": "g5",
-      "alt": "The coal-fired thermal plant TE Gacko stands on the plain.",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gacko_%E2%80%93_Power_Plant_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gacko_%E2%80%93_Power_Plant_1.jpg",
-      "author": "Julian Nyča",
-      "license": "CC BY-SA 3.0",
-      "credit": "The coal-fired thermal plant TE Gacko stands on the plain."
+      "id": "funfact-copper-cezve",
+      "alt": "This copper cezve pot shows the džezva in which Amira kuha kahvu every morning at the café stove.",
+      "localPath": "/images/grammar/ch-02-funfact-copper-cezve.png",
+      "sourceUrl": "https://live.staticflickr.com/65535/52222430201_701dfe7447_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/195403219@N08/52222430201",
+      "author": "markolaz",
+      "license": "CC BY 2.0",
+      "credit": "Copper cezve",
+      "grammarCaption": "This copper cezve pot shows the džezva in which Amira kuha kahvu every morning at the café stove."
     }
   ],
-  "imagesNeeded": true,
-  "beats": [
-    {
-      "kind": "goals"
-    },
-    {
-      "kind": "video"
-    },
-    {
-      "kind": "light",
-      "title": "Gacko",
-      "body": "Gacko is a town on Gatačko polje in eastern Herzegovina. The coat of arms is the municipal mark for that town.",
-      "imageId": "g1"
-    },
-    {
-      "kind": "vocab",
-      "imageId": "g2"
-    },
-    {
-      "kind": "grammar"
-    },
-    {
-      "kind": "sayAgain"
-    },
-    {
-      "kind": "lesson",
-      "blockId": "a"
-    },
-    {
-      "kind": "sectionQuiz",
-      "quizId": "a"
-    },
-    {
-      "kind": "light",
-      "title": "Gacko",
-      "body": "The town sits on a wide karst plain. The plant on the plain is TE Gacko, a coal-fired thermal station.",
-      "imageId": "g3"
-    },
-    {
-      "kind": "lesson",
-      "blockId": "b"
-    },
-    {
-      "kind": "sectionQuiz",
-      "quizId": "b"
-    },
-    {
-      "kind": "light",
-      "title": "Gacko",
-      "body": "From the hill the houses sit low, and the plain opens around the town.",
-      "imageId": "g4"
-    },
-    {
-      "kind": "conversation"
-    },
-    {
-      "kind": "practice"
-    },
-    {
-      "kind": "funFacts"
-    },
-    {
-      "kind": "picture",
-      "title": "Gacko",
-      "body": "TE Gacko is the coal-fired thermal plant on Gatačko polje. The station burns coal.",
-      "imageId": "g5"
-    },
-    {
-      "kind": "lesson",
-      "blockId": "c"
-    },
-    {
-      "kind": "sectionQuiz",
-      "quizId": "c"
-    },
-    {
-      "kind": "light",
-      "title": "Gacko",
-      "body": "Gacko is a town on Gatačko polje in eastern Herzegovina. The coat of arms is the municipal mark for that town."
-    },
-    {
-      "kind": "game"
-    },
-    {
-      "kind": "review"
-    },
-    {
-      "kind": "resources"
-    },
-    {
-      "kind": "quiz"
-    }
-  ]
+  "imageSlots": {
+    "hero": "hero-turkish-coffee",
+    "afterPattern": "detail-turkish-coffee",
+    "afterNerd": "funfact-copper-cezve"
+  },
+  "imagesNeeded": false
 }

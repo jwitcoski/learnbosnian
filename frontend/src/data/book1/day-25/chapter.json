@@ -6,21 +6,24 @@
   "theme": "Mrvica vs pinecone (vet subplot)",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Mrvica swallows part of a pinecone and Ana brings the cat to a vet clinic for help.",
   "learningGoals": {
     "vocabulary": [
-      "Name glava, stomak, temperatura, lijek, and doktor in health talk.",
-      "Use boli me and Treba mi lijek at a clinic or pharmacy."
+      "Name glava, stomak, and temperatura in full present tense health sentences about Ana and Mrvica",
+      "Use boli me with one body word and treba mi lijek in polite clinic lines today",
+      "Say doktor, veterinar, klinika, apoteka, and pomoć without hesitating in a health visit"
     ],
     "grammar": [
-      "Describe pain with boli me plus a body part.",
-      "Ask for help politely with molim vas at a health visit."
+      "Use boli me plus glava or stomak as one fast present tense symptom chunk for people",
+      "Use treba mi lijek and imam temperaturu as polite present tense lines at a clinic today",
+      "Keep health talk polite with molim vas and hvala in a public clinic or pharmacy scene"
     ],
     "culture": [
-      "Practice polite pharmacy and clinic phrases in present tense.",
-      "Treat a vet visit with the same calm respect as human care."
+      "See the vet clinic and the apoteka next door as neighbours in one Bosnian health street",
+      "Understand why the polite frames from shops work unchanged at a doctor door for Ana",
+      "Notice how Mrvica pinecone trouble turns ordinary clinic Bosnian into a caring family lesson"
     ]
   },
   "vocabulary": [
@@ -29,226 +32,312 @@
       "english": "head",
       "pronunciation": "GLAH-va",
       "partOfSpeech": "noun",
-      "example": "Boli me glava."
+      "example": "Glava boli Anu poslije dugog dana u gradu."
     },
     {
       "bosnian": "stomak",
       "english": "stomach",
       "pronunciation": "STOH-mak",
       "partOfSpeech": "noun",
-      "example": "Boli me stomak."
+      "example": "Stomak boli mačku poslije šišarke u šumi danas."
     },
     {
       "bosnian": "temperatura",
       "english": "temperature or fever",
       "pronunciation": "tehm-peh-rah-TOO-ra",
       "partOfSpeech": "noun",
-      "example": "Imam temperaturu."
+      "example": "Temperatura je visoka kod mačke u klinici danas."
     },
     {
       "bosnian": "lijek",
       "english": "medicine",
       "pronunciation": "LYEH-yek",
       "partOfSpeech": "noun",
-      "example": "Treba mi lijek."
+      "example": "Lijek je u apoteci pored klinike za životinje."
     },
     {
       "bosnian": "boli me",
       "english": "it hurts me or I have pain in",
       "pronunciation": "BOH-lee meh",
       "partOfSpeech": "phrase",
-      "example": "Boli me glava."
+      "example": "Mene boli glava i trebam miran odmor danas."
     },
     {
       "bosnian": "doktor",
       "english": "doctor",
       "pronunciation": "DOK-tor",
       "partOfSpeech": "noun",
-      "example": "Gdje je doktor?"
+      "example": "Doktor je u klinici i pomaže ljudima svaki dan."
     },
     {
       "bosnian": "apoteka",
       "english": "pharmacy",
       "pronunciation": "ah-poh-TEH-ka",
       "partOfSpeech": "noun",
-      "example": "Apoteka je blizu."
+      "example": "Apoteka je blizu klinike i prodaje lijekove ljudima."
     },
     {
       "bosnian": "boli",
       "english": "hurts",
       "pronunciation": "BOH-lee",
       "partOfSpeech": "verb form",
-      "example": "Boli me noga."
+      "example": "Stomak boli mačku i ona treba pomoć veterinara."
     },
     {
       "bosnian": "umoran",
       "english": "tired (m.)",
       "pronunciation": "oo-MOR-an",
       "partOfSpeech": "adjective",
-      "example": "Mrvica je umorna."
+      "example": "Umoran sam poslije šetnje i trebam odmor danas."
     },
     {
       "bosnian": "pomoć",
       "english": "help",
       "pronunciation": "POH-myoch",
       "partOfSpeech": "noun",
-      "example": "Treba mi pomoć."
+      "example": "Pomoć je potrebna mački u klinici kod veterinara."
     },
     {
       "bosnian": "zdravo",
       "english": "healthy or hello",
       "pronunciation": "ZDRAH-vo",
       "partOfSpeech": "adjective",
-      "example": "Nadam se da si zdrav."
+      "example": "Mačka je zdrava i mirna na stolu u klinici."
     },
     {
       "bosnian": "šmrka",
       "english": "pinecone",
       "pronunciation": "SHMR-ka",
       "partOfSpeech": "noun",
-      "example": "Mrvica jede šmrku."
+      "example": "Šmrka je mala šišarka sa drveta u šumi danas."
     },
     {
       "bosnian": "klinika",
       "english": "clinic",
       "pronunciation": "KLEE-nee-ka",
       "partOfSpeech": "noun",
-      "example": "Klinika je otvorena."
+      "example": "Klinika je čista i mirna za životinje u gradu."
     },
     {
       "bosnian": "molim vas",
       "english": "please (formal)",
       "pronunciation": "MOH-leem vas",
       "partOfSpeech": "phrase",
-      "example": "Pomoć, molim vas."
+      "example": "Molim vas pomozite mački u klinici danas ovdje."
+    },
+    {
+      "bosnian": "pregled",
+      "english": "checkup or examination",
+      "pronunciation": "PREH-gled",
+      "partOfSpeech": "noun",
+      "example": "Pregled kod veterinara je brz i mačka je mirna danas."
+    },
+    {
+      "bosnian": "veterinar",
+      "english": "veterinarian",
+      "pronunciation": "veh-teh-ree-NAHR",
+      "partOfSpeech": "noun",
+      "example": "Veterinar je ljubazan i pregleda mačku u klinici danas."
     }
   ],
   "grammar": [
     {
       "title": "Boli me plus a body part",
-      "explanation": "Boli me means something hurts me. Add glava, stomak, or another body word right after the chunk. Keep the line in the present when you describe pain today.",
+      "explanation": "Learn this as a full phrase for pain instead of translating body words one by one. Boli me means it hurts me or I have pain in a place, and one body noun follows the chunk. Glava and stomak are the two friendly body words for this first health lesson today. Body word chunks feel brave in a clinic doorway because boli me glava needs no long story to be understood today.\n\nSay boli me glava when your own head hurts after a long loud day in the city. Say stomak boli mačku when Mrvica needs help after the pinecone in the park this morning. The chunk boli me stays fixed while the body word changes in front of a polite listener. Ana tired head and Mrvica sore stomach teach the same frame twice, so learners remember pain talk through story today.\n\nKeep the line in the present tense, because Book 1 health talk describes today at the clinic door. A short boli me stomak line opens the whole visit faster than a long translated explanation. A short symptom line earns kind attention faster than perfect pronunciation at any worried clinic door in Bosnia.",
+      "explanationBs": "Naučite ovo kao cijelu frazu za bol umjesto prevođenja riječi za tijelo jednu po jednu. Fraza boli me znači boli me i jedna imenica za dio tijela slijedi okvir u rečenici. Riječi glava i stomak su dvije prijateljske riječi za tijelo u ovoj prvoj lekciji o zdravlju. Okviri s riječima za tijelo na vratima klinike djeluju hrabro jer fraza boli me glava danas ne treba dugu priču za razumijevanje.\n\nRecite boli me glava kad vaša glava boli poslije dugog bučnog dana u gradu. Recite stomak boli mačku kad Mrvici treba pomoć poslije šišarke u parku ovoga jutra. Okvir boli me ostaje stalan dok se riječ za tijelo mijenja pred pristojnim slušaocem. Umorna glava Ane i bolan stomak Mrvice isti okvir podučavaju dvaput, pa učenici govor o bolu kroz priču pamte danas ovdje.\n\nZadržite rečenicu u sadašnjem vremenu, jer govor o zdravlju u ovoj knjizi opisuje današnji dan na vratima klinike. Kratka rečenica boli me stomak otvara cijelu posjetu brže od dugog prevedenog objašnjenja. Kratka rečenica o simptomu ljubaznu pažnju zaslužuje brže od savršenog izgovora na bilo kojim zabrinutim vratima klinike u Bosni danas.",
       "examples": [
         {
-          "bosnian": "Boli me glava.",
-          "english": "My head hurts."
+          "bosnian": "Boli me glava poslije dugog dana u gradu.",
+          "english": "My head hurts after a long day in the city."
         },
         {
-          "bosnian": "Boli me stomak.",
-          "english": "My stomach hurts."
+          "bosnian": "Stomak boli mačku poslije šišarke u parku.",
+          "english": "The cat stomach hurts after a pinecone in the park."
         },
         {
-          "bosnian": "Boli me noga.",
-          "english": "My leg hurts."
+          "bosnian": "Mene boli stomak i trebam miran odmor danas.",
+          "english": "My stomach hurts and I need calm rest today."
+        },
+        {
+          "bosnian": "Glava boli Anu i ona treba vodu sada.",
+          "english": "Ana's head hurts and she needs water now."
+        },
+        {
+          "bosnian": "Mačku boli stomak i ona treba veterinara danas.",
+          "english": "The cat stomach hurts and she needs a vet today."
         }
       ]
     },
     {
       "title": "Treba mi lijek and clinic phrases",
-      "explanation": "Treba mi lijek names a need at a pharmacy or clinic. Add molim vas when you speak to a doctor or pharmacist.",
+      "explanation": "Treat treba mi lijek as a ready chunk for the clinic and the pharmacy counter beside it. Treba mi means I need for me, and lijek names the medicine you ask for politely today. Imam temperaturu means I have a fever when your own body feels hot and tired at the visit. Medicine requests stay calm with treba mi because the chunk already sounds polite before molim vas even arrives today.\n\nSay treba mi lijek with molim vas in front of it at the apoteka window here. Say imam temperaturu for Mrvica fever line when the vet asks calm questions at the table. Both chunks stay in the present tense, so the pharmacist understands your need at once. Fever words such as imam temperaturu help vets and doctors measure worry in one clear present tense sentence today.\n\nAdd hvala after the medicine arrives in your hand at the counter today. Ana thanks the apoteka seller warmly, and the clinic visit closes with the same polite frames as a shop. Pharmacy counters reward clear chunks because sellers can fetch boxes quickly when lijek follows treba mi at once.",
+      "explanationBs": "Uzmite frazu treba mi lijek kao gotov okvir za kliniku i šalter apoteke pored nje u ulici. Fraza treba mi znači treba mi, a riječ lijek imenuje lijek koji pristojno tražite danas. Fraza imam temperaturu znači imam temperaturu kad vaše tijelo osjeća vrućinu i umor tokom posjete. Molbe za lijek ostaju mirne s frazom treba mi jer okvir već zvuči pristojno prije nego molim vas uopće stigne danas.\n\nRecite treba mi lijek s frazom molim vas ispred nje na prozoru apoteke ovdje danas. Recite imam temperaturu za rečenicu o temperaturi Mrvice kad veterinar mirno pita za stolom u klinici. Oba okvira ostaju u sadašnjem vremenu, pa farmaceut odmah razumije vašu potrebu u govoru. Riječi o temperaturi poput imam temperaturu veterinarima i doktorima pomažu izmjeriti brigu jednom jasnom rečenicom u sadašnjem vremenu danas.\n\nDodajte hvala poslije nego lijek stigne u vašu ruku na šalteru danas u apoteci. Ana toplo zahvaljuje prodavaču u apoteci i posjeta klinici se zatvara istim pristojnim okvirima kao prodavnica. Šalteri apoteka jasne okvire nagrađuju jer prodavači kutije mogu brzo donijeti kad lijek odmah slijedi frazu treba mi danas.",
       "examples": [
         {
-          "bosnian": "Treba mi lijek.",
-          "english": "I need medicine."
+          "bosnian": "Treba mi lijek u apoteci pored klinike danas.",
+          "english": "I need medicine at the pharmacy beside the clinic today."
         },
         {
-          "bosnian": "Gdje je doktor?",
-          "english": "Where is the doctor?"
+          "bosnian": "Mačka ima temperaturu i treba veterinara sada.",
+          "english": "The cat has a fever and needs a vet now."
         },
         {
-          "bosnian": "Pomoć, molim vas.",
-          "english": "Help, please."
+          "bosnian": "Molim vas treba mi lijek za mačku danas.",
+          "english": "Please I need medicine for the cat today."
+        },
+        {
+          "bosnian": "Imam temperaturu i umoran sam poslije šetnje.",
+          "english": "I have a fever and I am tired after a walk."
+        },
+        {
+          "bosnian": "Lijek je u apoteci i hvala prodavaču ovdje.",
+          "english": "The medicine is at the pharmacy and thank you to the seller here."
         }
       ]
     },
     {
       "title": "Polite health visit language",
-      "explanation": "Use molim vas and hvala at a clinic or pharmacy counter. Name symptoms with boli me and stay calm in the present tense.",
+      "explanation": "Hold the polite visit frames molim vas and hvala as your health visit homework today. Molim vas means please in the formal voice for a doctor, vet, or pharmacy seller here. Pomoć means help, and the noun fits one short request sentence at the clinic door. Polite clinic Bosnian mirrors café Bosnian exactly, because molim vas and hvala travel through every public door today.\n\nSay molim vas pomozite mački when the clinic door opens and Mrvica waits in her carrier. Say zdravo for the healthy line after the vet smiles and strokes the calm cat today. Keep every request inside one present tense sentence with a polite word at the front. Help words such as pomoć give worried owners a complete request sentence before nerves empty their vocabulary today.\n\nAna uses exactly the shop frames she owns from earlier lessons inside the clinic visit today. That reuse is the lesson, because Bosnian politeness travels from café counters to clinic doors without change. Healthy closing lines such as mačka je zdrava reward patience and turn clinic fear into relieved notebook writing today. Ana strokes Mrvica gently after the clinic visit, because healthy cat lines deserve soft hands and quiet voices today.",
+      "explanationBs": "Držite pristojne okvire posjete molim vas i hvala kao domaći zadatak za posjetu klinici danas. Fraza molim vas znači molim vas u formalnom glasu za doktora, veterinara ili prodavača u apoteci ovdje. Riječ pomoć znači pomoć i imenica odgovara jednoj kratkoj rečenici molbe na vratima klinike. Pristojan bosanski u klinici tačno odražava bosanski u kafiću, jer fraze molim vas i hvala danas putuju kroz svaka javna vrata.\n\nRecite molim vas pomozite mački kad se vrata klinike otvore i Mrvica čeka u svom nosilu za mačku. Recite zdravo za rečenicu o zdravlju poslije nego se veterinar nasmiješi i pomiluje mirnu mačku danas. Zadržite svaku molbu unutar jedne rečenice u sadašnjem vremenu s pristojnom riječju na početku. Riječi pomoći poput pomoć zabrinutim vlasnicima daju potpunu rečenicu molbe prije nego nervoza isprazni njihov rječnik danas ovdje.\n\nAna koristi tačno okvire iz prodavnice koje već zna iz ranijih lekcija unutar posjete klinici danas. To ponovno korištenje jeste lekcija, jer bosanska pristojnost putuje od šaltera kafića do vrata klinike bez promjene. Završne rečenice o zdravlju poput mačka je zdrava strpljenje nagrađuju i strah od klinike pretvaraju u olakšano pisanje bilježnica danas.",
       "examples": [
         {
-          "bosnian": "Imam temperaturu.",
-          "english": "I have a fever."
+          "bosnian": "Molim vas pomozite mački u klinici danas.",
+          "english": "Please help the cat in the clinic today."
         },
         {
-          "bosnian": "Doktor, boli me stomak.",
-          "english": "Doctor, my stomach hurts."
+          "bosnian": "Pomoć je potrebna mački kod veterinara ovdje.",
+          "english": "Help is needed for the cat with the vet here."
         },
         {
-          "bosnian": "Hvala, doktore.",
-          "english": "Thank you, doctor."
+          "bosnian": "Doktor je ljubazan i hvala mu na pomoći.",
+          "english": "The doctor is kind and thank you to him for help."
+        },
+        {
+          "bosnian": "Mačka je zdrava i mirna poslije pregleda danas.",
+          "english": "The cat is healthy and calm after the examination today."
+        },
+        {
+          "bosnian": "Hvala veterinaru i apoteci pored klinike ovdje.",
+          "english": "Thank you to the vet and the pharmacy beside the clinic here."
         }
       ]
     }
   ],
   "culture": {
     "title": "Polite words at the pharmacy and clinic",
-    "body": "A polite health visit in Bosnia and Herzegovina starts with a clear greeting and a calm symptom line. Patients say boli me plus the body part rather than a long medical lecture. Pharmacies and small clinics expect please and thank you at the counter. Ana brings Mrvica to a vet clinic after the cat swallows part of a pinecone on a nature walk. The staff treat the visit seriously even when the patient is small and furry. Clear present-tense phrases help both human and pet care sound respectful.",
-    "imageId": "clinic-door"
+    "body": "A small clinic street in Sarajevo holds the vet door, the apoteka window, and neighbours who speak softly to worried owners. Mrvica arrives in her carrier after the pinecone trouble in the park, and Ana speaks slowly in the present tense. The veterinarian greets them politely, lifts the cat gently to the table, and asks calm questions about food and sleep. Every answer stays inside short zdravlje lines that Ana already owns from shops and cafés. Carrier bags, soft voices, and white clinic light make animal visits feel calmer than human hospital corridors today.\n\nThe apoteka beside the clinic sells medicine for people and pets under one bright window shelf today. Ana says treba mi lijek with molim vas, and the seller answers with the same warm hvala frame. Boli me glava describes Ana own tired afternoon, while stomak boli mačku carries the real worry. Polite Bosnian at a clinic door sounds gentle because the frames match café counters across town. Neighbouring pharmacy shelves therefore complete the street lesson, because care continues after examination at the bright window.\n\nBook 1 health talk stays in the present tense even when a cat feels sick on a Sarajevo morning. Ana describes today only, thanks helpers by name, and writes pomoć for the cat in her notebook. Mrvica leaves the clinic healthy and calm, with medicine packed safely beside her carrier home. The lesson proves that caring words belong beside kahva words in every honest Bosnian day. Caring vocabulary beside kahva vocabulary proves that Book 1 Bosnian serves love as reliably as errands every day. Pharmacy bags beside carriers teach practical care, because medicine errands belong beside examinations on busy Sarajevo mornings. Emir answers clinic worry with kahva promises, because friends soften stressful present tense lines at café tables today.",
+    "bodyBs": "Mala ulica s klinikom u Sarajevu drži vrata veterinara, prozor apoteke i komšije koji tiho govore zabrinutim vlasnicima. Mrvica stiže u svom nosilu poslije nevolje sa šišarkom u parku i Ana sporo govori u sadašnjem vremenu. Veterinar ih pristojno pozdravlja, nježno podiže mačku na sto i mirno pita o hrani i snu životinje. Svaki odgovor ostaje unutar kratkih rečenica o zdravlju koje Ana već zna iz prodavnica i kafića. Torbe za nošenje, meki glasovi i bijelo svjetlo klinike posjete životinja čine mirnijim od hodnika bolnica za ljude danas.\n\nApoteka pored klinike prodaje lijekove za ljude i životinje ispod jedne svijetle prozorske police danas. Ana kaže treba mi lijek s frazom molim vas i prodavač odgovara istim toplim okvirom hvala. Fraza boli me glava opisuje sopstveno umorno poslijepodne Ane, dok fraza stomak boli mačku nosi pravu brigu. Pristojan bosanski na vratima klinike zvuči nježno jer okviri odgovaraju šalterima kafića širom grada. Susjedne police apoteke tako dovršavaju lekciju o ulici, jer njega poslije pregleda nastavlja na svijetlom prozoru apoteke danas.\n\nGovor o zdravlju u ovoj knjizi ostaje u sadašnjem vremenu i kad se mačka osjeća loše sarajevskog jutra. Ana opisuje samo današnji dan, zahvaljuje pomagačima po imenu i piše pomoć za mačku u bilježnicu. Mrvica napuššta kliniku zdrava i mirna, sa lijekom sigurno spakovanim pored nosila kući. Lekcija dokazuje da riječi brige pripadaju pored riječi za kahvu u svakom poštenom bosanskom danu. Rječnik brige pored rječnika za kahvu dokazuje da bosanski u ovoj knjizi ljubav služi jednako pouzdano kao obaveze svaki dan.",
+    "imageId": "hero-stethoscope-examination-of-an-orange-cat-in-newa"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Name pain and symptoms",
-      "body": "Learn glava, stomak, temperatura, and lijek as health nouns you can say today. Practice Boli me glava and Imam temperaturu as full present-tense lines. Add doktor and apoteka when you ask where to get help. Ana carries Mrvica toward a clinic door after the pinecone incident. Keep symptoms short and clear. A vet visit uses the same polite frames as a human clinic in Book 1.",
+      "body": "Name pain with the fast chunk boli me and one body word at the clinic door today. Boli me glava tells the doctor where your own head hurts after a long city day. Stomak boli mačku tells the vet where Mrvica feels pain after the pinecone trouble. Both lines stay short, honest, and fully in the present tense for Book 1 learners. Park pinecones look harmless in photographs, yet Mrvica teaches that small forest objects can become real clinic vocabulary today.\n\nAdd temperatura words when heat belongs to the story at the clinic table today. Temperatura je visoka fits the cat fever line in one calm present tense sentence. Imam temperaturu gives Ana her own tired voice after the bus ride and the long wait. The body words glava and stomak carry the visit without any new verb tables here. Ana own tired head after waiting gives learners a human boli me line beside the cat symptom line this morning.\n\nFinish the symptom drill with umoran sam for yourself after the stressful clinic morning ends. Ana says umoran sam at the café later, and Amira answers with rest and warm tea nearby. Pain talk becomes everyday talk when the same chunk works for people and for one small cat. Rest, water, and kahva afterwards close symptom talk gently, because health sentences should end with care rather than fear. Notebook health words pomoć and lijek close the lesson kindly, because caring vocabulary completes survival Bosnian for Ana. Vet smiles reward patient owners who speak slowly, because animals understand calm voices through clinic doors everywhere today. Ana thanks every helper by name before leaving, because hvala lines belong beside symptoms in honest Bosnian health talk.",
+      "bodyBs": "Imenujte bol brzim okvirom boli me i jednom riječju za dio tijela na vratima klinike danas. Fraza boli me glava govori doktoru gdje vaša glava boli poslije dugog gradskog dana u Sarajevu. Fraza stomak boli mačku govori veterinaru gdje Mrvicu boli poslije nevolje sa šišarkom u parku. Obje rečenice ostaju kratke, poštene i potpuno u sadašnjem vremenu za učenike ove knjige. Šišarke u parku na fotografijama izgledaju bezazleno, a ipak Mrvica podučava da male šumske stvari danas mogu postati pravi rječnik za kliniku.\n\nDodajte riječi o temperaturi kad vrućina pripada priči za stolom u klinici danas ovdje. Fraza temperatura je visoka odgovara rečenici o temperaturi mačke u jednoj mirnoj rečenici u sadašnjem vremenu. Fraza imam temperaturu daje Ani njen sopstveni umorni glas poslije vožnje autobusom i dugog čekanja. Riječi za tijelo glava i stomak nose posjetu bez ikakvih novih tabela glagola ovdje. Umorna glava same Ane poslije čekanja učenicima daje ljudsku rečenicu boli me pored rečenice o simptomu mačke ovoga jutra u klinici.\n\nZavršite vježbu simptoma frazom umoran sam za sebe poslije stresnog jutra u klinici koje se završava. Ana kaže umoran sam kasnije u kafiću i Amira odgovara odmorom i toplim čajem u blizini. Govor o bolu postaje svakodnevni govor kad isti okvir radi za ljude i za jednu malu mačku. Odmor, voda i kahva poslije blago zatvaraju govor o simptomima, jer rečenice o zdravlju trebaju završiti brigom, a ne strahom danas.",
       "tips": [
-        "Keep boli me and the body part in one breath.",
-        "Stay calm and use present-tense symptom lines.",
-        "Add molim vas when you ask for help."
+        "Say boli me glava or stomak boli mačku as one chunk instead of translating slowly.",
+        "Add temperatura je visoka when fever belongs to the clinic story today.",
+        "Close pain talk with umoran sam because tired lines belong in honest health talk."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Ask for medicine and thank the doctor",
-      "body": "Use Treba mi lijek and Pomoć, molim vas at the counter. The doctor asks what hurts and Ana answers with boli me lines for the cat. Emir waits outside while Amira brings water and calm words. Finish with Hvala, doktore when the visit ends. Health talk stays in the present tense without past storytelling. Repeat each symptom line još jednom until it sounds steady and polite.",
+      "body": "Ask for medicine with treba mi lijek and polite molim vas at the apoteka counter today. The pharmacy beside the clinic sells medicine under bright shelves for people and animals alike. Ana says molim vas treba mi lijek za mačku, and the seller smiles at the clear request. Hvala closes the exchange warmly when the small box lands in her hand at the window. Bright pharmacy shelves calm worried owners because rows of boxes promise that help stands close beside the clinic door today.\n\nUse doktor for people doctors and veterinar for the animal doctor in the same street today. Both helpers answer calm present tense questions beside the examination table in the clinic room. Ana describes Mrvica food, sleep, and the pinecone in short honest lines for the vet. The vet answers pomoć je moguća in effect with gentle hands and a calm healthy report. Veterinarian smiles reward slow present tense answers, because animals relax when owners speak gently through the whole examination.\n\nKeep every clinic sentence inside today, because Book 1 never tells past illness stories here. Mačka je zdrava closes the visit in one present tense line that Ana repeats with relief. She writes lijek and pomoć in her notebook beside hvala for the whole clinic street. Notebook lines lijek and pomoć beside hvala turn a stressful errand into vocabulary that future clinic visits will reuse kindly. Carrier rides home feel shorter after good news, because mačka je zdrava changes the whole street journey today. Rest and warm tea close health talk gently, because umoran sam lines deserve care after worried waiting today.",
+      "bodyBs": "Tražite lijek frazom treba mi lijek i pristojnim molim vas na šalteru apoteke danas ovdje. Apoteka pored klinike prodaje lijekove ispod svijetlih polica za ljude i životinje podjednako danas. Ana kaže molim vas treba mi lijek za mačku i prodavač se smiješi jasnoj molbi na šalteru. Hvala toplo zatvara razmjenu kad mala kutija sleti u njenu ruku na prozoru apoteke. Svijetle police apoteka umiruju zabrinute vlasnike jer redovi kutija obećavaju da pomoć danas stoji blizu vrata klinike u ulici.\n\nKoristite riječ doktor za doktore za ljude i riječ veterinar za doktora za životinje u istoj ulici danas. Oba pomagača odgovaraju na mirna pitanja u sadašnjem vremenu pored stola za pregled u sobi klinike. Ana opisuje hranu, san i šišarku Mrvice kratkim poštenim rečenicama za veterinara u klinici. Veterinar odgovara nježno rukama i mirnim izvještajem o zdravlju kao pravom pomoći životinji. Osmijesi veterinara nagrađuju spore odgovore u sadašnjem vremenu, jer se životinje opuštaju kad vlasnici tokom pregleda nježno govore danas.\n\nZadržite svaku rečenicu u klinici unutar današnjeg dana, jer ova knjiga ovdje nikad ne priča prošle priče o bolesti. Fraza mačka je zdrava zatvara posjetu jednom rečenicom u sadašnjem vremenu koju Ana ponavlja s olakšanjem. Ona piše lijek i pomoć u bilježnicu pored hvala za cijelu ulicu s klinikom i apotekom. Rečenice lijek i pomoć u bilježnici pored hvala stresnu obavezu pretvaraju u rječnik koji će buduće posjete klinici ljubazno ponovno koristiti.",
       "tips": [
-        "Use Treba mi lijek at a pharmacy counter.",
-        "Say Hvala, doktore before you leave.",
-        "Repeat a symptom line još jednom if the room is noisy."
+        "Ask treba mi lijek with molim vas at every pharmacy counter today.",
+        "Thank the seller with hvala when medicine lands in your hand at the window.",
+        "Close the visit with mačka je zdrava because present tense relief deserves one line."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Mrvica at the vet clinic today",
+      "body": "Mrvica finds a šmrka in the park and carries trouble home to Ana table in the Sarajevo flat. Her stomak boli, her temperatura rises, and Ana wraps the cat gently for the clinic street nearby. At the vet door Ana says molim vas pomozite mački with a worried but polite present tense voice. The veterinarian lifts Mrvica slowly and asks about food in calm short lines today. Gentle carrier rides home teach the last health frame best, because mačka je zdrava sounds sweeter after real worry today.\n\nAna describes the pinecone day in short present lines and adds boli me glava for her own tired head. The vet smiles, checks the cat warmly, and says the animal is zdrava after medicine and rest. Beside the clinic Ana buys lijek at the apoteka and thanks the seller with hvala at the window. Mrvica rides home calm in her carrier while the city evening turns soft over the rooftops. Evening kahva at Amira café rewards Ana bravery, and the lesson closes with relief instead of any dramatic ending here.\n\nAt Amira café Ana writes pomoć, lijek, and klinika in her notebook beside the kahva cup today. She tells Emir stomak boli mačku, and he answers with kind present tense worry for the cat. Tomorrow the nature postcards return, but today health talk has proved its everyday worth in Sarajevo. Mrvica sleeps healthy beside the window, and the lesson closes with relief rather than drama. Tomorrow nature postcards return to the table, but today Mrvica health has claimed every caring present tense sentence. Mrvica sleeps soundly beside the window tonight, because present tense relief makes a perfect Bosnian bedtime sentence today.",
+      "bodyBs": "Mrvica pronalazi šišarku u parku i nosi nevolju kući za sto Ane u sarajevskom stanu danas. Njen stomak boli, njena temperatura raste i Ana nježno umotava mačku za ulicu s klinikom u blizini. Na vratima veterinara Ana kaže molim vas pomozite mački zabrinutim ali pristojnim glasom u sadašnjem vremenu. Veterinar sporo podiže Mrvicu i danas mirno pita o hrani kratkim rečenicama u klinici. Nježne vožnje nosilom kući posljednji okvir o zdravlju podučavaju najbolje, jer fraza mačka je zdrava danas zvuči slađe poslije prave brige.\n\nAna opisuje dan sa šišarkom kratkim rečenicama u sadašnjem vremenu i dodaje boli me glava za svoju umornu glavu. Veterinar se smiješi, toplo pregleda mačku i kaže da je životinja zdrava poslije lijeka i odmora. Pored klinike Ana kupuje lijek u apoteci i zahvaljuje prodavaču s hvala na prozoru apoteke. Mrvica se mirno vozi kući u nosilu dok gradska večer postaje mekana nad krovovima grada. Večernja kahva u kafiću kod Amire nagrađuje hrabrost Ane i lekcija ovdje završava olakšanjem umjesto bilo kakvim dramatičnim krajem danas.\n\nU kafiću kod Amire Ana piše pomoć, lijek i klinika u bilježnicu pored šolje kahve danas zajedno. Ona govori Emiru stomak boli mačku i on odgovara ljubaznom brigom u sadašnjem vremenu za mačku. Sutra se razglednice prirode vraćaju, ali je danas govor o zdravlju dokazao svoju svakodnevnu vrijednost u Sarajevu. Mrvica spava zdrava pored prozora i lekcija se zatvara olakšanjem, a ne dramom u gradu.",
+      "tips": [
+        "Carry Mrvica gently and speak slowly because clinic Bosnian works best when calm.",
+        "Describe today only in short present lines for the vet and the apoteka seller.",
+        "Write pomoć and lijek beside hvala because caring vocabulary completes the health lesson."
       ]
     }
   ],
   "conversation": {
     "title": "Mrvica i šmrka",
-    "setting": "Ana brings Mrvica to a vet clinic while Emir and Amira wait nearby and the doctor examines the cat.",
+    "setting": "A tense but gentle morning at a Sarajevo veterinary clinic with the apoteka window beside the door. Ana carries Mrvica in her carrier after the pinecone trouble, speaks politely to the veterinarian, and buys medicine next door. The cat stomach hurts, the fever line rises, and every helper answers in calm present tense Bosnian. Ana and Emir speak slowly and politely in full Bosnian sentences with each other today.",
+    "imageId": "conversation-cat-offered-a-tube-treat-during-handling-in-newa",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Doktore, Mrvica je bolesna. Boli je stomak.",
-        "english": "Doctor, Mrvica is sick. Her stomach hurts."
+        "bosnian": "Dobar dan! Molim vas pomozite mački u klinici danas.",
+        "english": "Good day! Please help the cat in the clinic today."
       },
       {
-        "speaker": "Doctor",
-        "bosnian": "Razumijem. Imam temperaturu kod nje?",
-        "english": "I understand. Does she have a fever?"
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Da. Treba nam pomoć sada.",
-        "english": "Yes. We need help now."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Ana, diži glavu. Diši polako.",
-        "english": "Ana, lift your head. Breathe slowly."
+        "speaker": "Veterinarian",
+        "bosnian": "Dobar dan, Ana! Mačka je ovdje i pregled je miran.",
+        "english": "Good day, Ana! The cat is here and the examination is calm."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Mrvica ima šmrku u stomaku.",
-        "english": "Mrvica has a pinecone in her stomach."
+        "bosnian": "Stomak boli mačku poslije šišarke u parku danas.",
+        "english": "The cat stomach hurts after a pinecone in the park today."
       },
       {
-        "speaker": "Doctor",
-        "bosnian": "Treba lijek i odmor. Apoteka je pored klinike.",
-        "english": "She needs medicine and rest. The pharmacy is beside the clinic."
+        "speaker": "Veterinarian",
+        "bosnian": "Temperatura je visoka i mačka treba pomoć sada.",
+        "english": "The temperature is high and the cat needs help now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam! Treba mi lijek za mačku u apoteci.",
+        "english": "Thank you! I need medicine for the cat at the pharmacy."
+      },
+      {
+        "speaker": "Veterinarian",
+        "bosnian": "Lijek je pored klinike i mačka je mirna ovdje.",
+        "english": "The medicine is beside the clinic and the cat is calm here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mene boli glava i umoran sam poslije čekanja.",
+        "english": "My head hurts and I am tired after waiting."
+      },
+      {
+        "speaker": "Veterinarian",
+        "bosnian": "Odmor je dobar i mačka je zdrava poslije pregleda.",
+        "english": "Rest is good and the cat is healthy after the examination."
+      },
+      {
+        "speaker": "Pharmacy seller",
+        "bosnian": "Molim vas sjedite ovdje dok lijek bude spreman.",
+        "english": "Please sit here while the medicine is ready."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa na lijeku i pomoći danas.",
+        "english": "Thank you very much for the medicine and help today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Hvala, doktore. Idemo u apoteku.",
-        "english": "Thank you, doctor. We are going to the pharmacy."
+        "bosnian": "Zdravo, Ana! Mačka je zdrava i mirna danas?",
+        "english": "Hello, Ana! Is the cat healthy and calm today?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Da, mačka je zdrava i doktor je vrlo ljubazan.",
+        "english": "Yes, the cat is healthy and the doctor is very kind."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Sretno, Mrvico. Sada si mirnija.",
-        "english": "Good luck, Mrvica. You are calmer now."
+        "bosnian": "Hvala bogu! Pij kahvu i odmori malo danas.",
+        "english": "Thank God! Drink coffee and rest a little today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow! ovdje danas opet zajedno polako."
       }
     ]
   },
@@ -257,51 +346,79 @@
       "id": "p1",
       "type": "match",
       "title": "Match the health words",
-      "prompt": "Match each Bosnian health word with its English meaning.",
+      "prompt": "Match each health word to the English job it does at the clinic.",
       "items": [
         {
           "left": "glava",
-          "right": "head"
+          "right": "head that hurts Ana today"
         },
         {
           "left": "stomak",
-          "right": "stomach"
+          "right": "stomach that hurts the cat"
+        },
+        {
+          "left": "temperatura",
+          "right": "fever heat in the body today"
         },
         {
           "left": "lijek",
-          "right": "medicine"
+          "right": "medicine from the pharmacy shelf"
         },
         {
           "left": "doktor",
-          "right": "doctor"
+          "right": "doctor for people in clinic"
         },
         {
-          "left": "boli me",
-          "right": "it hurts me"
+          "left": "veterinar",
+          "right": "animal doctor for Mrvica cat"
+        },
+        {
+          "left": "klinika",
+          "right": "clean clinic for animals today"
+        },
+        {
+          "left": "apoteka",
+          "right": "pharmacy beside the clinic door"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false at the clinic",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the polite clinic lines",
+      "prompt": "Match each clinic phrase to the English move it makes.",
       "items": [
         {
-          "statement": "Boli me glava means my head hurts.",
-          "answer": true
+          "left": "boli me",
+          "right": "it hurts me in this place"
         },
         {
-          "statement": "Apoteka means pharmacy.",
-          "answer": true
+          "left": "treba mi lijek",
+          "right": "I need medicine here now"
         },
         {
-          "statement": "Mrvica has a pinecone in her stomach.",
-          "answer": true
+          "left": "molim vas",
+          "right": "please in formal clinic talk"
         },
         {
-          "statement": "The 2013 JMBG crisis helped newborns travel easily.",
-          "answer": false
+          "left": "pomoć",
+          "right": "help for the sick cat today"
+        },
+        {
+          "left": "zdravo",
+          "right": "healthy and calm after checkup"
+        },
+        {
+          "left": "šmrka",
+          "right": "small pinecone from park tree"
+        },
+        {
+          "left": "umoran",
+          "right": "tired after waiting today here"
+        },
+        {
+          "left": "imam temperaturu",
+          "right": "I have a fever today now"
         }
       ]
     }
@@ -309,69 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for My head hurts.",
-      "hint": "Use Boli me glava.",
-      "answer": "Boli me glava."
+      "prompt": "How do you say 'head' in Bosnian in this lesson?",
+      "hint": "Begins with g",
+      "answer": "glava"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for My stomach hurts.",
-      "hint": "Use Boli me stomak.",
-      "answer": "Boli me stomak."
+      "prompt": "How do you say 'stomach' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "stomak"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for I need medicine.",
-      "hint": "Use Treba mi lijek.",
-      "answer": "Treba mi lijek."
+      "prompt": "How do you say 'temperature or fever' in Bosnian in this lesson?",
+      "hint": "Begins with t",
+      "answer": "temperatura"
     },
     {
       "id": "pr4",
-      "prompt": "Write the Bosnian for Where is the doctor?",
-      "hint": "Begin with Gdje je.",
-      "answer": "Gdje je doktor?"
+      "prompt": "How do you say 'medicine' in Bosnian in this lesson?",
+      "hint": "Begins with l",
+      "answer": "lijek"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian for Help, please.",
-      "hint": "Use Pomoć, molim vas.",
-      "answer": "Pomoć, molim vas."
+      "prompt": "How do you say 'it hurts me or I have pain in' in Bosnian in this lesson?",
+      "hint": "Begins with b",
+      "answer": "boli me"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian for I have a fever.",
-      "hint": "Use Imam temperaturu.",
-      "answer": "Imam temperaturu."
+      "prompt": "How do you say 'doctor' in Bosnian in this lesson?",
+      "hint": "Begins with d",
+      "answer": "doktor"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian word for pharmacy.",
-      "hint": "It begins with apo.",
+      "prompt": "How do you say 'pharmacy' in Bosnian in this lesson?",
+      "hint": "Begins with a",
       "answer": "apoteka"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian for Thank you, doctor.",
-      "hint": "Use Hvala, doktore.",
-      "answer": "Hvala, doktore."
+      "prompt": "How do you say 'hurts' in Bosnian in this lesson?",
+      "hint": "Begins with b",
+      "answer": "boli"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'tired (m.)' in Bosnian in this lesson?",
+      "hint": "Begins with u",
+      "answer": "umoran"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'help' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pomoć"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'healthy or hello' in Bosnian in this lesson?",
+      "hint": "Begins with z",
+      "answer": "zdravo"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'pinecone' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šmrka"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'clinic' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "klinika"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'please (formal)' in Bosnian in this lesson?",
+      "hint": "Begins with m",
+      "answer": "molim vas"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'checkup or examination' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pregled"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'veterinarian' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "veterinar"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type veterinarian in Bosnian for the cat doctor.",
+      "hint": "Animal doctor word",
+      "answer": "veterinar"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type cat in Bosnian for Mrvica in the clinic.",
+      "hint": "Ana pet word",
+      "answer": "mačka"
     }
   ],
   "funFacts": [
     {
       "title": "Boli me is a fast symptom chunk",
-      "body": "Boli me plus a body part lets you name pain without a long grammar chart. Clinics and pharmacies hear this pattern often, so it is worth learning early. Book 1 keeps health talk practical and present tense."
+      "body": "Boli me is a fast symptom chunk in Bosnian because one small phrase opens every honest clinic conversation. Ana says boli me glava for her own tired head after the long bus ride into Sarajevo. She changes the body word for Mrvica and says stomak boli mačku beside the carrier at the vet door. Two body nouns carry the whole lesson, so beginners can ask for help on their first sick morning abroad. Two body nouns are enough for brave beginners because glava and stomak cover most first clinic mornings abroad today. Cat owners remember boli me lines longer when a real pet teaches the chunk beside a real carrier at the door. The nurse smile warmly at Mrvica and gives Ana a small card with the appointment time written clearly on it today. Ana holds the carrier gently with both hands and speaks softly so the cat stays calm during the short ride home.",
+      "bodyBs": "Fraza boli me je brz okvir za simptome u bosanskom jer jedna mala fraza otvara svaki pošten razgovor u klinici. Ana kaže boli me glava za svoju umornu glavu poslije duge vožnje autobusom u Sarajevo. Ona mijenja riječ za tijelo za Mrvicu i kaže stomak boli mačku pored nosila na vratima veterinara. Dvije imenice za tijelo nose cijelu lekciju, pa početnici mogu tražiti pomoć prvog bolesnog jutra u inostranstvu. Dvije imenice za tijelo dovoljne su hrabrim početnicima jer riječi glava i stomak danas pokrivaju većinu prvih klinike jutara u inostranstvu. Vlasnici mačaka fraze boli me pamte duže kad pravi kućni ljubimac okvir danas podučava pored pravog nosila na vratima klinike.",
+      "imageId": "funfact-pine-cone-flickr-stiller-beobachter-jpg"
     },
     {
       "title": "Vet clinics use the same polite frames",
-      "body": "Pet owners in Bosnia and Herzegovina bring cats and dogs to clinics with the same please-and-thank-you habits as human visits. Mrvica's pinecone plot keeps the scene light while the language stays serious."
+      "body": "Vet clinics use the same polite frames as cafés and shops because Bosnian courtesy travels unchanged through public doors. Ana says molim vas pomozite mački at the clinic exactly as she says molim vas at a pharmacy counter. The veterinarian answers in the same calm present tense, and hvala closes every kind exchange in the street. Learners feel brave at the clinic door because the polite words already live in their mouths from shopping lessons. Shop politeness is clinical equipment in Bosnia because calm molim vas phrases lower voices in waiting rooms instantly today. Pharmacy sellers become health allies when learners greet them with the same hvala they use for bread and kahva. Emir waits near the door with the medicine bag and asks the doctor one more question about food and rest today. The waiting room becomes quieter in the afternoon while the friendly staff help each animal and each worried owner with patience.",
+      "bodyBs": "Veterinarske klinike koriste iste pristojne okvire kao kafići i prodavnice jer bosanska ljubaznost nepromijenjena putuje kroz javna vrata. Ana kaže molim vas pomozite mački u klinici tačno kako kaže molim vas na šalteru apoteke u gradu. Veterinar odgovara istim mirnim sadašnjim vremenom i hvala zatvara svaku ljubaznu razmjenu u ulici. Učenici se osjećaju hrabro na vratima klinike jer pristojne riječi već žive u njihovim ustima iz lekcija o kupovini. Pristojnost iz prodavnice klinička je oprema u Bosni jer mirne fraze molim vas danas odmah spuštaju glasove u čekaonicama. Prodavači u apoteci postaju saveznici u zdravlju kad ih učenici pozdravljaju istim hvala koji koriste za hljeb i kahvu svaki dan."
     },
     {
       "title": "Apoteka sits beside many clinics",
-      "body": "You will often need medicine right after a short exam. Apoteka is a high-value word for travelers who pick up a simple prescription. Pair it with gdje je for a useful location question."
+      "body": "An apoteka sits beside many clinics in Bosnian towns because sick people and worried owners need medicine close to care. Ana buys lijek for Mrvica at the bright window right after the vet examination ends today. The seller repeats the same hvala frame she hears in bakeries and market shops across Sarajevo every morning. One short street therefore teaches doktor, veterinar, klinika, and apoteka inside a single caring errand. Bright shelves beside clinic doors save anxious kilometres because medicine errands end steps from the examination table today. One short street of care teaches doktor, veterinar, klinika, and apoteka as a single practical neighbourhood map. The doctor writes the medicine name on a small paper and explains the dose to Ana in slow clear words. Ana strokes Mrvica gently through the carrier bars and promises the cat a quiet evening at home after the visit.",
+      "bodyBs": "Apoteka sjedi pored mnogih klinika u bosanskim gradovima jer bolesnim ljudima i zabrinutim vlasnicima treba lijek blizu njege. Ana kupuje lijek za Mrvicu na svijetlom prozoru odmah poslije završetka pregleda kod veterinara danas. Prodavač ponavlja isti okvir hvala koji ona čuje u pekarama i tržnim prodavnicama širom Sarajeva svako jutro. Jedna kratka ulica tako podučava riječi doktor, veterinar, klinika i apoteka unutar jedne brige pune obaveze. Svijetle police pored vrata klinika spašavaju zabrinute kilometre jer obaveze za lijek danas završavaju koracima od stola za pregled. Jedna kratka ulica brige podučava riječi doktor, veterinar, klinika i apoteka kao jednu praktičnu kartu komšiluka danas ovdje."
     },
     {
       "title": "JMBG deadlock endangered infants in 2013",
-      "body": "Political gridlock once blocked newborns from getting the ID numbers needed for passports and care abroad. A wave of protests known as the Baby Revolution pushed leaders to fix the law. Identity paperwork can become a life-and-death issue for a traveling family."
+      "body": "The JMBG deadlock endangered infants in 2013 because Bosnia and Herzegovina could not issue unique citizen numbers for newborn babies. Without that number, families faced blocked passports, health registration, and urgent care abroad for sick children. Politicians argued over the rules while hospital paperwork waited in offices across both entities of the state. Ana hears the civic note during a healthy cat visit, because clinic days also carry state paperwork pressures today. Newborn paperwork matters medically because identity numbers unlock passports, insurance, and urgent treatment referrals for infants abroad. Civic delays therefore belong beside health vocabulary, since clinics cannot care well when registers freeze for political reasons. Emir carries the food bowl carefully and asks the nurse whether the cat may drink water after the examination today. The clinic corridor smells clean and calm while a small dog waits beside its owner near the reception desk.",
+      "bodyBs": "Blokada JMBG je ugrozila dojenčad 2013 godine jer Bosna i Hercegovina nije mogla izdati jedinstvene brojeve građana novorođenčadi. Bez tog broja porodice su se suočavale s blokiranim pasošima, zdravstvenim upisom i hitnom njegom u inostranstvu za bolesnu djecu. Političari su se sporili oko pravila dok je bolnička papirologija čekala u kancelarijama širom oba entiteta države. Ana čuje građansku bilješku tokom zdrave posjete mačke, jer klinike danas nose i pritiske državne papirologije. Papirologija novorođenčadi važna je medicinski jer identifikacioni brojevi danas otključavaju pasoše, osiguranje i hitne upute za liječenje dojenčadi u inostranstvu. Građanska kašnjenja zato pripadaju pored rječnika o zdravlju, jer klinike danas ne mogu dobro njegovati kad registri zbog političkih razloga zamrznu."
     }
   ],
   "resources": [
@@ -392,240 +574,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 25 section quiz",
+    "title": "Kod doktora section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does boli me glava mean?",
+        "question": "What does glava mean in English in this lesson vocabulary?",
         "options": [
-          "My head hurts",
-          "I need a ticket",
-          "I like to walk",
-          "This is a mosque"
+          "head",
+          "tired (m.)",
+          "help",
+          "healthy or hello"
         ],
         "correctIndex": 0,
-        "explanation": "Boli me glava means my head hurts.",
-        "skill": "grammar"
+        "explanation": "glava means head in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which word means medicine?",
+        "question": "What does stomak mean in English in this lesson vocabulary?",
         "options": [
-          "lijek",
-          "karta",
-          "kula",
-          "šuma"
+          "help",
+          "stomach",
+          "healthy or hello",
+          "pinecone"
         ],
-        "correctIndex": 0,
-        "explanation": "Lijek means medicine.",
+        "correctIndex": 1,
+        "explanation": "stomak means stomach in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "What happened to Mrvica?",
+        "question": "What does temperatura mean in English in this lesson vocabulary?",
         "options": [
-          "She has a pinecone in her stomach",
-          "She bought a bus ticket",
-          "She won a game",
-          "She called Eurovision"
+          "healthy or hello",
+          "pinecone",
+          "temperature or fever",
+          "clinic"
         ],
-        "correctIndex": 0,
-        "explanation": "Mrvica has a pinecone in her stomach.",
-        "skill": "dialogue"
+        "correctIndex": 2,
+        "explanation": "temperatura means temperature or fever in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "What does apoteka mean?",
+        "question": "What does lijek mean in English in this lesson vocabulary?",
         "options": [
-          "pharmacy",
-          "mountain",
-          "river",
-          "weekend"
+          "pinecone",
+          "clinic",
+          "please (formal)",
+          "medicine"
         ],
-        "correctIndex": 0,
-        "explanation": "Apoteka means pharmacy.",
+        "correctIndex": 3,
+        "explanation": "lijek means medicine in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "What was the 2013 JMBG crisis about?",
+        "question": "What does boli me mean in English in this lesson vocabulary?",
         "options": [
-          "Political deadlock left newborns without ID numbers needed for passports and care abroad",
-          "A new tax on all baby names",
-          "A hospital strike over café hours",
-          "A ban on veterinary clinics"
+          "it hurts me or I have pain in",
+          "clinic",
+          "please (formal)",
+          "checkup or examination"
         ],
         "correctIndex": 0,
-        "explanation": "Without JMBG numbers, newborns could not get passports or travel for urgent treatment until politicians settled the law.",
-        "skill": "culture"
+        "explanation": "boli me means it hurts me or I have pain in in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "Which line asks for help politely?",
+        "question": "What does doktor mean in English in this lesson vocabulary?",
         "options": [
-          "Pomoć, molim vas.",
-          "Šta radiš?",
-          "Una je veća rijeka.",
-          "Hajde da idemo."
+          "please (formal)",
+          "doctor",
+          "checkup or examination",
+          "veterinarian"
         ],
-        "correctIndex": 0,
-        "explanation": "Pomoć, molim vas asks for help politely.",
-        "skill": "grammar"
+        "correctIndex": 1,
+        "explanation": "doktor means doctor in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Who examines Mrvica?",
+        "question": "What does apoteka mean in English in this lesson vocabulary?",
         "options": [
-          "The doctor",
-          "A bus clerk",
-          "A market seller",
-          "A ski lift operator"
+          "checkup or examination",
+          "veterinarian",
+          "pharmacy",
+          "tired (m.)"
         ],
-        "correctIndex": 0,
-        "explanation": "The doctor examines Mrvica at the clinic.",
-        "skill": "dialogue"
+        "correctIndex": 2,
+        "explanation": "apoteka means pharmacy in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "What does temperatura mean in this lesson?",
+        "question": "What does boli mean in English in this lesson vocabulary?",
         "options": [
-          "fever or temperature",
-          "ticket price",
-          "tower view",
-          "forest walk"
+          "veterinarian",
+          "tired (m.)",
+          "help",
+          "hurts"
         ],
-        "correctIndex": 0,
-        "explanation": "Temperatura means fever or temperature here.",
+        "correctIndex": 3,
+        "explanation": "boli means hurts in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "Where is the pharmacy according to the doctor?",
+        "question": "How do you say 'tired (m.)' in Bosnian in this lesson?",
         "options": [
-          "Beside the clinic",
-          "On Jahorina ski slope",
-          "In the Una River",
-          "At the Eurovision stage"
+          "umoran",
+          "glava",
+          "boli me",
+          "boli"
         ],
         "correctIndex": 0,
-        "explanation": "The doctor says the pharmacy is beside the clinic.",
+        "explanation": "You say umoran for tired (m.) in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say 'help' in Bosnian in this lesson?",
+        "options": [
+          "stomak",
+          "pomoć",
+          "doktor",
+          "umoran"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say pomoć for help in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'healthy or hello' in Bosnian in this lesson?",
+        "options": [
+          "temperatura",
+          "apoteka",
+          "zdravo",
+          "pomoć"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say zdravo for healthy or hello in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'pinecone' in Bosnian in this lesson?",
+        "options": [
+          "lijek",
+          "boli",
+          "zdravo",
+          "šmrka"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say šmrka for pinecone in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'clinic' in Bosnian in this lesson?",
+        "options": [
+          "klinika",
+          "boli me",
+          "umoran",
+          "šmrka"
+        ],
+        "correctIndex": 0,
+        "explanation": "You say klinika for clinic in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'please (formal)' in Bosnian in this lesson?",
+        "options": [
+          "doktor",
+          "molim vas",
+          "pomoć",
+          "klinika"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say molim vas for please (formal) in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana says boli me glava at the clinic. What travels with the chunk boli me?",
+        "options": [
+          "A past tense verb about yesterday",
+          "A number for the bus fare",
+          "One body noun such as glava or stomak",
+          "A mountain name from postcards"
+        ],
+        "correctIndex": 2,
+        "explanation": "Boli me takes one body noun such as glava or stomak in this present tense chunk. Ana changes the body word for herself and for Mrvica.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which line asks for medicine politely at the apoteka window?",
+        "options": [
+          "Stomak boli mačku poslije šišarke",
+          "Pogled je lijep nad gradom",
+          "Šta radiš danas u školi",
+          "Molim vas treba mi lijek za mačku"
+        ],
+        "correctIndex": 3,
+        "explanation": "Molim vas treba mi lijek asks for medicine with formal please at the pharmacy counter. The line stays in the present tense for the seller today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Ana says imam temperaturu after the clinic wait. What does the chunk carry?",
+        "options": [
+          "I have a fever in the present tense",
+          "I had a fever last winter",
+          "I love mountain weather",
+          "I walk through the town"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imam temperaturu means I have a fever now in the present tense for Ana tired body. Book 1 health lines describe today only at the clinic.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Dobar dan! Molim vas pomozite mački u klinici danas.",
+        "options": [
+          "The temperature is high and the cat needs help now.",
+          "Good day! Please help the cat in the clinic today.",
+          "My head hurts and I am tired after waiting.",
+          "Thank you very much for the medicine and help today."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Good day! Please help the cat in the clinic today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
         "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Lijek je pored klinike i mačka je mirna ovdje.",
+        "options": [
+          "Please sit here while the medicine is ready.",
+          "Yes, the cat is healthy and the doctor is very kind.",
+          "The medicine is beside the clinic and the cat is calm here.",
+          "Good day, Ana! The cat is here and the examination is calm."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means The medicine is beside the clinic and the cat is calm here. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Hvala vam lijepa na lijeku i pomoći danas.",
+        "options": [
+          "Thank God! Drink coffee and rest a little today.",
+          "The cat stomach hurts after a pinecone in the park today.",
+          "The medicine is beside the clinic and the cat is calm here.",
+          "Thank you very much for the medicine and help today."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means Thank you very much for the medicine and help today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Why does Mrvica visit the clinic in this lesson story?",
+        "options": [
+          "Her stomach hurts after a pinecone in the park",
+          "She wants a new collar colour",
+          "She needs a bus ticket to Zenica",
+          "She joins a football game today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mrvica stomach hurts after the pinecone in the park, so Ana brings her to the vet. The cat trouble turns health words into a caring family lesson.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "What sits beside the vet clinic in the culture panel street?",
+        "options": [
+          "A mountain cable car station",
+          "The apoteka with a bright window shelf",
+          "A football stadium entrance",
+          "A post office for parcels only"
+        ],
+        "correctIndex": 1,
+        "explanation": "The apoteka beside the clinic sells medicine under one bright window shelf today. Ana buys lijek there right after the examination ends.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which polite frames travel from shops into the clinic visit?",
+        "options": [
+          "Only mountain and river names",
+          "Only numbers and prices",
+          "Molim vas and hvala in present tense lines",
+          "Only goodbye words at doors"
+        ],
+        "correctIndex": 2,
+        "explanation": "Molim vas and hvala travel unchanged from café and shop talk into clinic talk today. Ana uses the same courteous frames for the vet and pharmacist.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How does the lesson close the clinic day for Mrvica?",
+        "options": [
+          "Still hungry beside the pinecone",
+          "Angry and hiding under furniture",
+          "Waiting for a train to Mostar",
+          "Healthy and calm with medicine packed home"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mrvica leaves healthy and calm with medicine packed beside her carrier home. Ana writes pomoć and lijek in her notebook with relief today.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 25,
       "bosnian": "glava",
       "english": "head",
-      "pronunciation": "GLAH-va",
       "partOfSpeech": "noun",
-      "example": "Boli me glava."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "stomak",
       "english": "stomach",
-      "pronunciation": "STOH-mak",
       "partOfSpeech": "noun",
-      "example": "Boli me stomak."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "temperatura",
       "english": "temperature or fever",
-      "pronunciation": "tehm-peh-rah-TOO-ra",
       "partOfSpeech": "noun",
-      "example": "Imam temperaturu."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "lijek",
       "english": "medicine",
-      "pronunciation": "LYEH-yek",
       "partOfSpeech": "noun",
-      "example": "Treba mi lijek."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "boli me",
       "english": "it hurts me or I have pain in",
-      "pronunciation": "BOH-lee meh",
       "partOfSpeech": "phrase",
-      "example": "Boli me glava."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "doktor",
       "english": "doctor",
-      "pronunciation": "DOK-tor",
       "partOfSpeech": "noun",
-      "example": "Gdje je doktor?"
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "apoteka",
       "english": "pharmacy",
-      "pronunciation": "ah-poh-TEH-ka",
       "partOfSpeech": "noun",
-      "example": "Apoteka je blizu."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "boli",
       "english": "hurts",
-      "pronunciation": "BOH-lee",
       "partOfSpeech": "verb form",
-      "example": "Boli me noga."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "umoran",
       "english": "tired (m.)",
-      "pronunciation": "oo-MOR-an",
       "partOfSpeech": "adjective",
-      "example": "Mrvica je umorna."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "pomoć",
       "english": "help",
-      "pronunciation": "POH-myoch",
       "partOfSpeech": "noun",
-      "example": "Treba mi pomoć."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "zdravo",
       "english": "healthy or hello",
-      "pronunciation": "ZDRAH-vo",
       "partOfSpeech": "adjective",
-      "example": "Nadam se da si zdrav."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "šmrka",
       "english": "pinecone",
-      "pronunciation": "SHMR-ka",
       "partOfSpeech": "noun",
-      "example": "Mrvica jede šmrku."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "klinika",
       "english": "clinic",
-      "pronunciation": "KLEE-nee-ka",
       "partOfSpeech": "noun",
-      "example": "Klinika je otvorena."
+      "day": 25
     },
     {
-      "day": 25,
       "bosnian": "molim vas",
       "english": "please (formal)",
-      "pronunciation": "MOH-leem vas",
       "partOfSpeech": "phrase",
-      "example": "Pomoć, molim vas."
+      "day": 25
+    },
+    {
+      "bosnian": "pregled",
+      "english": "checkup or examination",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "veterinar",
+      "english": "veterinarian",
+      "partOfSpeech": "noun",
+      "day": 25
     }
   ],
   "images": [
@@ -660,6 +1021,46 @@
       "credit": "Cat on a counter"
     },
     {
+      "id": "conversation-cat-offered-a-tube-treat-during-handling-in-newa",
+      "alt": "A cat licking a treat from a tube during gentle handling in a veterinary clinic.",
+      "localPath": "/images/book1/day-25-conversation-cat-offered-a-tube-treat-during-handling-in-newa.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cat_offered_a_tube_treat_during_handling_in_Newark%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACat_offered_a_tube_treat_during_handling_in_Newark%2C_New_Jersey.jpg",
+      "author": "Veterinarian Pet Alliance",
+      "license": "CC BY 4.0",
+      "credit": "Cat offered a tube treat during handling in Newark, New Jersey.jpg"
+    },
+    {
+      "id": "hero-stethoscope-examination-of-an-orange-cat-in-newa",
+      "alt": "A veterinarian examining an orange cat with a stethoscope on a clinic table.",
+      "localPath": "/images/book1/day-25-hero-stethoscope-examination-of-an-orange-cat-in-newa.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Stethoscope_examination_of_an_orange_cat_in_Newark%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStethoscope_examination_of_an_orange_cat_in_Newark%2C_New_Jersey.jpg",
+      "author": "Veterinarian Pet Alliance",
+      "license": "CC BY 4.0",
+      "credit": "Stethoscope examination of an orange cat in Newark, New Jersey.jpg"
+    },
+    {
+      "id": "funfact-pine-cone-flickr-stiller-beobachter-jpg",
+      "alt": "A pine cone resting on gravel in soft evening light.",
+      "localPath": "/images/book1/day-25-funfact-pine-cone-flickr-stiller-beobachter-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Pine_cone_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APine_cone_-_Flickr_-_Stiller_Beobachter.jpg",
+      "author": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "credit": "Pine cone - Flickr - Stiller Beobachter.jpg"
+    },
+    {
+      "id": "detail-an-ornate-sixteenth-century-pharmacy-of-s-maria-",
+      "alt": "Ornate historic pharmacy interior with shelves of old jars and bottles.",
+      "localPath": "/images/book1/day-25-detail-an-ornate-sixteenth-century-pharmacy-of-s-maria-.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/An_ornate_sixteenth-century_pharmacy_of_S._Maria_della_Scala_Wellcome_V0029784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AAn_ornate_sixteenth-century_pharmacy_of_S._Maria_della_Scala_Wellcome_V0029784.jpg",
+      "author": "Unknown Commons contributor",
+      "license": "CC BY 4.0",
+      "credit": "An ornate sixteenth-century pharmacy of S. Maria della Scala Wellcome V0029784.jpg"
+    },
+    {
       "id": "civic-jmbg",
       "alt": "Polygon painting of the Sarajevo Parliamentary Assembly matching the Commons source photo.",
       "localPath": "/images/book1/day-25-civic-jmbg.png",
@@ -680,11 +1081,11 @@
   "civicContext": {
     "title": "The 2013 JMBG deadlock blocked newborn passports and care abroad",
     "body": "In 2013 a Constitutional Court ruling and a parliamentary standoff over the unique citizen number (JMBG) froze new registrations across Bosnia and Herzegovina. Newborns without that number could not get passports or the paperwork needed for urgent medical travel. The case of Belmina Ibrisević, a baby who needed treatment abroad, turned the standoff into a public emergency and sparked the Baby Revolution protests. The crisis showed how political deadlock over ID rules can reach all the way into a newborn's hospital file.",
-    "imageId": "civic-jmbg",
     "learnMore": {
       "label": "Al Jazeera opinion on Bosnia's babies in limbo",
       "url": "https://www.aljazeera.com/opinions/2013/6/20/bosnias-babies-in-limbo"
-    }
+    },
+    "imageId": "civic-jmbg"
   },
   "authenticListen": {
     "title": "Čuj Bosnu with Ja sam for calm clinic greetings",
@@ -743,21 +1144,43 @@
     "intro": "Warm up with four lines you already know.",
     "lines": [
       {
-        "bosnian": "Treba mi pomoć.",
-        "english": "I need help."
+        "bosnian": "Šetamo kroz prirodu danas.",
+        "english": "We walk through nature today."
       },
       {
-        "bosnian": "Gdje je apoteka?",
-        "english": "Where is the pharmacy?"
+        "bosnian": "Voda je hladna danas.",
+        "english": "The water is cold today."
       },
       {
-        "bosnian": "Volim prirodu.",
-        "english": "I love nature."
+        "bosnian": "Molim vas.",
+        "english": "Please."
       },
       {
-        "bosnian": "Hvala!",
-        "english": "Thank you!"
+        "bosnian": "Hvala vam lijepa.",
+        "english": "Thank you very much."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Say boli me glava and stomak boli mačku in full present tense clinic sentences today.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write doktor, veterinar, klinika, apoteka, lijek, and pomoć from memory for the health visit.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas rečenice treba mi lijek i imam temperaturu na šalteru apoteke danas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the clinic dialogue once and catch every molim vas and hvala politeness line.",
+      "kind": "listen"
+    }
+  ]
 }

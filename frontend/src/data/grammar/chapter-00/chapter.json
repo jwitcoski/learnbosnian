@@ -5,694 +5,955 @@
   "titleEn": "Why this feels hard",
   "theme": "A map of four systems. English keeps the word still. Bosnian dresses it again.",
   "status": "draft",
-  "estimatedMinutes": 60,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. That line is the same drink as kahva, with a different ending because the job in the sentence changed. When you close this page you should know the four systems this book will open later, and what it will wait on. English hides the work in little words like the and to. Bosnian hides it on the end of words like coffee."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because it keeps the word coffee the same in every job. You can say this is coffee and I want coffee without touching a single letter. You already do a tiny version of the Bosnian trick with people when you say I if you do the thing and me if the thing happens to you. Coffee in English never bothers. Bosnian coffee does, so the list word kahva becomes kahvu when Ana wants the drink. That one change is not a tense, and it is not a new pile. It is a preview of work this book will unpack one system at a time."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana's line Želim kahvu, which means I want coffee. She does not repeat the list word kahva, because wanting the drink is a different job from naming it. Today you only need the shock that the word changed. The rest of this notebook explains that change in pieces, one system a day, with the same coffee, bridge, and house.",
-    "speaker": "Ana",
-    "bosnian": "Želim kahvu.",
-    "english": "I want coffee."
-  },
-  "pattern": {
-    "heading": "The map",
-    "body": "This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it. Matching words like my have to ride with that pile and that job. Doing-words change for time, and for whether the action is finished. You will meet each system on its own day, with the same coffee, bridge, and house. Do not ask this page for a working chart of every ending.",
-    "table": {
-      "headers": [
-        "System",
-        "Plain English",
-        "Later"
-      ],
-      "rows": [
-        [
-          "Piles",
-          "He, she, leftover. File the word.",
-          "Chapter 1"
-        ],
-        [
-          "Jobs",
-          "Name it, want it, none of it, to it, with it.",
-          "Chapters 2 to 5"
-        ],
-        [
-          "Matching",
-          "My has to ride with coffee.",
-          "Chapters 6 and 7"
-        ],
-        [
-          "Doing-words",
-          "Now, past, future, eat vs eat up.",
-          "Chapters 8 to 11"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "How to use this book",
-    "body": "Use this book one system at a time, with a small chart, a few tries, and a check. The same coffee, bridge, house, Ana, and Emir come back in every chapter so you are not memorizing a new grocery list. You can start here without finishing Book 1, and the sentences will still make sense. If you already walked Book 1, you get a bonus because you have already said the line."
-  },
-  "trick": {
-    "heading": "The mix-up to skip",
-    "body": "The trap is to call every change a tense. Tense is time on a doing-word, like now versus past. Most of the headache is not time. Thing-words change for the job in the sentence, and they also sit in a pile. Those are different systems. Keep the map in your pocket, and wait for one chapter to open one box. Do not ask tomorrow for every ending on one page."
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Old English is not a class you missed. It is the English people actually spoke in England about a thousand years ago. Farmers, priests, and kings around Winchester used it. You do not speak it because languages keep changing. Parents slur, kids copy the slur, and after enough centuries the extra endings fall off. Later English also mixed with French in England, and over centuries the extra endings kept falling off, so the English in your mouth is the later, simpler version.\n\nThat older English hung extra letters on the end of a thing-word to show the job, the same habit Bosnian still has. You can still see a scrap of it when you say I if you do the thing and me if the thing happens to you. Coffee lost those outfits, so this is coffee and I want coffee stay the same. Bosnian never fired the endings on kahva. English moved the work off the word. Bosnian left it on."
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana draws a four-box map in Amira café and learns that Bosnian endings, not word order, carry the jobs.",
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED bilingual chapter with fresh grammar images pending.",
+  "learningGoals": {
+    "vocabulary": [
+      "Name kahva, kuća, most, pivo, auto, and čaj from memory without hesitating on the special letters",
+      "Say kahvu, kahve, and kahvi as family forms of kahva in complete spoken lines",
+      "Use pije for the verb drinks and piće for the noun a drink in café sentences"
+    ],
+    "grammar": [
+      "Explain in plain words the four systems named piles, jobs, matching, and the verb machine",
+      "Hear the difference between To je kahva, Želim kahvu, and Nema kahve in a café exchange",
+      "Recognise that the last letter usually sorts a noun into he, she, or leftover piles"
+    ],
+    "culture": [
+      "See Amira café table as a living classroom where endings are heard in real orders",
+      "Understand why this handbook moves slowly through one system per chapter with patience",
+      "Treat the Sebilj corner table as the calm landmark from which new streets of grammar open"
+    ]
   },
   "vocabulary": [
     {
       "bosnian": "kahva",
       "english": "coffee",
-      "pronunciation": "KAH-hvah",
+      "pronunciation": "KAH-vah",
       "partOfSpeech": "noun",
-      "example": "To je kahva."
+      "example": "Amira kuha kahvu u maloj džezvi svako jutro."
+    },
+    {
+      "bosnian": "kuća",
+      "english": "house",
+      "pronunciation": "KOO-chah",
+      "partOfSpeech": "noun",
+      "example": "Kuća kraj ulice ima mala vrata i topli prozor."
     },
     {
       "bosnian": "most",
       "english": "bridge",
       "pronunciation": "most",
       "partOfSpeech": "noun",
-      "example": "To je most."
-    },
-    {
-      "bosnian": "kuća",
-      "english": "house",
-      "pronunciation": "KOO-cha",
-      "partOfSpeech": "noun",
-      "example": "To je kuća."
+      "example": "Stari most stoji mirno iznad rijeke u Sarajevu."
     },
     {
       "bosnian": "pivo",
       "english": "beer",
-      "pronunciation": "PEE-vo",
+      "pronunciation": "PEE-voh",
       "partOfSpeech": "noun",
-      "example": "To je pivo."
+      "example": "Hladno pivo stoji na stolu u kafiću danas."
+    },
+    {
+      "bosnian": "auto",
+      "english": "car",
+      "pronunciation": "OW-toh",
+      "partOfSpeech": "noun",
+      "example": "Crveni auto stoji ispred kuće na ulici svako jutro."
+    },
+    {
+      "bosnian": "čaj",
+      "english": "tea",
+      "pronunciation": "chai",
+      "partOfSpeech": "noun",
+      "example": "Ana pije čaj u maloj prodavnici kraj Sebilja."
+    },
+    {
+      "bosnian": "džezva",
+      "english": "coffee pot",
+      "pronunciation": "JEZ-vah",
+      "partOfSpeech": "noun",
+      "example": "Mala džezva kuha kahvu na šporetu svako jutro."
+    },
+    {
+      "bosnian": "ulica",
+      "english": "street",
+      "pronunciation": "OO-lee-tsa",
+      "partOfSpeech": "noun",
+      "example": "Ova ulica vodi od Sebilja do stare pijace."
+    },
+    {
+      "bosnian": "žena",
+      "english": "woman",
+      "pronunciation": "ZHEH-nah",
+      "partOfSpeech": "noun",
+      "example": "Žena u prodavnici kaže dobar dan Ani rano ujutro."
+    },
+    {
+      "bosnian": "dan",
+      "english": "day",
+      "pronunciation": "dan",
+      "partOfSpeech": "noun",
+      "example": "Danas je lijep dan za hod po staroj čaršiji."
+    },
+    {
+      "bosnian": "hljeb",
+      "english": "bread",
+      "pronunciation": "hlyeb",
+      "partOfSpeech": "noun",
+      "example": "Svježi hljeb stiže u prodavnicu svako jutro rano."
+    },
+    {
+      "bosnian": "piće",
+      "english": "a drink",
+      "pronunciation": "PEE-cheh",
+      "partOfSpeech": "noun",
+      "example": "Hladno piće stoji na tacni kraj šolje kahve."
+    },
+    {
+      "bosnian": "Sarajevo",
+      "english": "Sarajevo",
+      "pronunciation": "sah-rah-YEH-voh",
+      "partOfSpeech": "proper noun",
+      "example": "Ana stiže u Sarajevo rano ujutro i hoda sama."
     },
     {
       "bosnian": "Ana",
       "english": "Ana",
       "pronunciation": "AH-nah",
-      "partOfSpeech": "noun",
-      "example": "Ana želi kahvu."
+      "partOfSpeech": "proper noun",
+      "example": "Ana uči bosanski u malom kafiću svako jutro."
     },
     {
-      "bosnian": "kahvu",
-      "english": "I want coffee, and the last letter moved",
-      "partOfSpeech": "phrase",
-      "example": "Želim kahvu."
+      "bosnian": "Emir",
+      "english": "Emir",
+      "pronunciation": "EH-meer",
+      "partOfSpeech": "proper noun",
+      "example": "Emir čeka Anu kod česme Sebilja svako jutro."
     },
     {
       "bosnian": "Amira",
-      "english": "I call myself Amira",
-      "partOfSpeech": "phrase",
-      "example": "Ja se zovem Amira."
+      "english": "Amira",
+      "pronunciation": "ah-MEE-rah",
+      "partOfSpeech": "proper noun",
+      "example": "Amira kuha kahvu i pozdravlja komšije u kafiću."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
-  ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
-      {
-        "speaker": "Amira",
-        "bosnian": "To je kahva.",
-        "english": "That is coffee in the list form. Naming it is one job, and Chapter 2 opens that box."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee, and the last letter moved. Wanting it is a later job, not a tense."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je most.",
-        "english": "That is a bridge in the list form. Chapter 1 will file this word in a different pile from coffee."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "To je kuća.",
-        "english": "That is a house. Same small set all book long, and this word will move later too."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je pivo.",
-        "english": "That is beer. Another word from the same tiny grocery list, waiting for its pile day."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Ana želi kahvu.",
-        "english": "Ana wants coffee. Matching words like my will have to ride with this later."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Emir želi pivo.",
-        "english": "Emir wants beer. Doing-words will get their own chapters for now, past, and finish."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Ja se zovem Amira.",
-        "english": "I call myself Amira. A later habit parks little words like se in second place, after the four systems on the map."
-      }
-    ]
-  },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "In English, does coffee change when you want it?",
-        "options": [
-          "Yes",
-          "No"
-        ],
-        "correctIndex": 1,
-        "explanation": "I want coffee uses the same word as this is coffee."
-      },
-      {
-        "id": "t2",
-        "prompt": "In Želim kahvu, did kahva stay kahva?",
-        "options": [
-          "Yes",
-          "No"
-        ],
-        "correctIndex": 1,
-        "explanation": "It became kahvu because the job in the sentence changed. That job is not today's chart."
-      },
-      {
-        "id": "t3",
-        "prompt": "Where does Bosnian put the work?",
-        "options": [
-          "In little words in front",
-          "On the end of the word",
-          "In the word order only"
-        ],
-        "correctIndex": 1,
-        "explanation": "The last letters move. English put the work in words like the and to."
-      },
-      {
-        "id": "t4",
-        "prompt": "Are the jobs on coffee the same thing as tenses?",
-        "options": [
-          "Yes. Every change is a tense.",
-          "No. Tense is time on a doing-word."
-        ],
-        "correctIndex": 1,
-        "explanation": "Naming coffee versus wanting coffee is a job. Now versus past is tense."
-      },
-      {
-        "id": "t5",
-        "prompt": "What is this book?",
-        "options": [
-          "The walk through town",
-          "The notebook next to Book 1",
-          "Book 2, the sequel"
-        ],
-        "correctIndex": 1,
-        "explanation": "Book 1 stays the story. Book 2 stays the later sequel. This is grammar."
-      },
-      {
-        "id": "t6",
-        "prompt": "What does this chapter teach you to do?",
-        "options": [
-          "Memorize every ending today",
-          "See the map, then wait for one system a day",
-          "Skip Chapter 1"
-        ],
-        "correctIndex": 1,
-        "explanation": "The map is the point. Chapter 1 starts with piles."
-      },
-      {
-        "id": "t7",
-        "prompt": "Which system comes first after this map?",
-        "options": [
-          "Past tense",
-          "Piles. Why coffee is a she.",
-          "Matching my to coffee"
-        ],
-        "correctIndex": 1,
-        "explanation": "File the word before you change it."
-      },
-      {
-        "id": "t8",
-        "prompt": "The vocab list shows kahva. Is that the only form?",
-        "options": [
-          "Yes. Lists never lie.",
-          "No. That is one outfit."
-        ],
-        "correctIndex": 1,
-        "explanation": "Želim kahvu is the same drink in a different outfit."
-      }
-    ]
-  },
-  "quiz": {
-    "title": "Quick check",
-    "passPercent": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "question": "Why does Bosnian feel harder than English at first?",
-        "options": [
-          "The work sits on the end of the word",
-          "The alphabet has no vowels",
-          "Every sentence needs a new vocab list",
-          "You must learn three languages at once"
-        ],
-        "correctIndex": 0,
-        "explanation": "English hid the work in little words. Bosnian left it on the thing-word.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q2",
-        "question": "What is this chapter?",
-        "options": [
-          "A full chart of every ending",
-          "A map of later systems",
-          "The past tense lesson",
-          "A present-tense who-map drill"
-        ],
-        "correctIndex": 1,
-        "explanation": "Piles, jobs, matching, and doing-words each get their own later chapter.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q3",
-        "question": "In English, I want coffee uses the same coffee as this is coffee. What did Bosnian do?",
-        "options": [
-          "It added the in front",
-          "It switched to a new drink",
-          "It changed the last letter",
-          "It moved the doing-word to the end"
-        ],
-        "correctIndex": 2,
-        "explanation": "Kahva became kahvu. Chapter 1 is the pile. Chapter 2 is that job.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q4",
-        "question": "Why is naming coffee versus wanting coffee not a tense?",
-        "options": [
-          "Because Bosnian has no time words",
-          "Because kahvu is polite",
-          "Because lists never change",
-          "Tense is time on a doing-word. This is a job on coffee."
-        ],
-        "correctIndex": 3,
-        "explanation": "Jobs live on thing-words. Tense lives on doing-words, later in the book.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q5",
-        "question": "Which four systems does this map name?",
-        "options": [
-          "Piles, jobs, matching, and doing-words",
-          "Past, present, future, and polite commands",
-          "Coffee, bridge, house, and beer",
-          "English, Bosnian, Serbian, and Croatian"
-        ],
-        "correctIndex": 0,
-        "explanation": "Those four wait for later chapters. This page only names them.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q6",
-        "question": "What comes next?",
-        "options": [
-          "Seven jobs on one page",
-          "Past tense",
-          "Why coffee is a she",
-          "Matching my to coffee first"
-        ],
-        "correctIndex": 2,
-        "explanation": "You file the word first. Then the ending can be right.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t7",
-        "question": "Which system comes first after this map?",
-        "options": [
-          "Past tense",
-          "Piles. Why coffee is a she.",
-          "Matching my to coffee",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "File the word before you change it.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q-from-t8",
-        "question": "The vocab list shows kahva. Is that the only form?",
-        "options": [
-          "Yes. Lists never lie.",
-          "No. That is one outfit.",
-          "None of these",
-          "None of these"
-        ],
-        "correctIndex": 1,
-        "explanation": "Želim kahvu is the same drink in a different outfit.",
-        "skill": "grammar"
-      }
-    ]
-  },
-  "next": {
-    "body": "You now have the map. Chapter 1 files coffee into a pile so later jobs can pick the right ending. That pile is why kahva is a she. You still will not get a seven-job chart tomorrow.",
-    "chapter": 1
-  },
-  "imageSlots": {
-    "hero": "dzezva",
-    "afterPattern": "fildzan",
-    "afterNerd": "tray"
-  },
-  "images": [
-    {
-      "id": "dzezva",
-      "alt": "Polygon painting of several Bosnian džezva coffee pots lined up together",
-      "localPath": "/images/grammar/ch-00-dzezva.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_cezves.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_cezves.jpg",
-      "author": "Ekaterina Kvelidze",
-      "license": "CC BY-SA 4.0",
-      "credit": "Bosnian džezve",
-      "grammarCaption": "English keeps the word coffee still, and Bosnian dresses that same drink again starting with the pot on the table."
-    },
-    {
-      "id": "fildzan",
-      "alt": "Polygon painting of a small patterned fildžan coffee cup on a dark saucer",
-      "localPath": "/images/grammar/ch-00-fildzan.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fincan.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fincan.jpg",
-      "author": "Arne Krueger",
-      "license": "CC BY-SA 2.0",
-      "credit": "Empty fincan",
-      "grammarCaption": "English leaves coffee alone in the cup, and Bosnian still puts the work on the end of the word."
-    },
-    {
-      "id": "tray",
-      "alt": "Polygon painting of a copper Bosnian coffee set with džezva, fildžani, and sugar bowl on a round tray",
-      "localPath": "/images/grammar/ch-00-tray.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Set_za_kafu_01.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Set_za_kafu_01.jpg",
-      "author": "Aleksandra Đuričić",
-      "license": "CC BY-SA 4.0",
-      "credit": "Coffee set, Museum of Semberija",
-      "grammarCaption": "The whole coffee set is still one drink in English, and Bosnian will change the ending when the job changes."
-    }
-  ],
-  "imagesNeeded": false,
-  "imageBriefs": [],
-  "photoMotif": {
-    "family": "food",
-    "name": "Bosnian coffee"
-  },
-  "storyBeat": "Ana works through why this feels hard with Emir and Amira over coffee.",
-  "learningGoals": {
-    "vocabulary": [
-      "Reuse the same café words from Book 1 on today’s system.",
-      "Hear and say the sample lines in this chapter."
-    ],
-    "grammar": [
-      "A map of four systems. English keeps the word still. Bosnian dresses it again.",
-      "Keep one system on the table. Do not open the next chapter early."
-    ],
-    "culture": [
-      "See the pattern in a real café or street line, not on a blank chart."
-    ]
-  },
   "grammar": [
     {
-      "title": "Today’s pattern",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it.",
+      "title": "Four systems on one small map",
+      "explanation": "English keeps most words still while the sentence moves around them in a fairly fixed order. The word coffee can sit at the start of a sentence or at the end, and English readers still know who wants the drink. Bosnian works differently in daily speech, because the ending of the word carries much of that same information. A learner who watches only the order of words will miss the signal that Bosnian speakers hear first in a café.\n\nThat signal has four parts, and this handbook meets them in a calm order across the early chapters. First, every noun belongs to a small pile, and the last letter of the word usually tells you the pile. Second, every noun also does a job in the sentence, and the ending changes when the job changes. Third, words that travel with a noun copy its pile and its job, so a whole phrase dresses in matching endings.\n\nYou already know the first pile words from Book 1, even if nobody gave them school names yet. Kahva sits in the she pile, most sits in the he pile, and pivo sits in the leftover pile in daily speech. Keep those three plain words in your mouth today, because every later system in this book builds on them.",
+      "explanationBs": "Engleski drži većinu riječi mirno, dok rečenica ide oko njih u prilično stalnom redoslijedu tokom dana. Riječ coffee može stajati na početku rečenice ili na kraju, a engleski čitatelj i dalje zna ko želi piće u čaši. Bosanski radi drugačije u svakodnevnom govoru, jer završetak riječi nosi velik dio istih informacija za slušaoca. Učenik koji gleda samo redoslijed riječi propustit će znak koji bosanski govornici čuju prvi u kafiću.\n\nTaj znak ima četiri dijela i ovaj priručnik ih susreće mirnim redom u ranim poglavljima knjige. Prvo, svaka imenica pripada maloj gomili, a posljednje slovo riječi obično pokazuje tu gomilu u govoru. Drugo, svaka imenica također radi neki posao u rečenici, a završetak se mijenja kad se posao promijeni u govoru. Treće, riječi koje putuju s imenicom kopiraju njenu gomilu i njen posao, pa cijela fraza nosi iste završetke.\n\nVeć poznajete prve riječi gomila iz prve knjige, čak i ako im još niko nije dao školska imena u učenju. Kahva stoji u ženskoj gomili, most stoji u muškoj gomili, a pivo stoji u preostaloj gomili u svakodnevnom govoru. Držite te tri obične riječi u ustima danas, jer svaki kasniji sistem u ovoj knjizi gradi na njima.",
       "examples": [
         {
           "bosnian": "To je kahva.",
-          "english": "That is coffee in the list form."
+          "english": "That is coffee."
         },
         {
           "bosnian": "Želim kahvu.",
-          "english": "I want coffee, and the last letter moved."
+          "english": "I want coffee."
         },
         {
-          "bosnian": "To je most.",
-          "english": "That is a bridge in the list form."
+          "bosnian": "Nema kahve.",
+          "english": "There is no coffee."
+        },
+        {
+          "bosnian": "Ana pije kahvu.",
+          "english": "Ana is drinking coffee."
+        },
+        {
+          "bosnian": "Amira kuha kahvu.",
+          "english": "Amira is cooking coffee."
+        },
+        {
+          "bosnian": "Most je star.",
+          "english": "The bridge is old."
         }
       ]
     },
     {
-      "title": "The English habit",
-      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because it keeps the word coffee the same in every job. You can say this is coffee and I want coffee without touching a single letter. You already do a tiny version of the Bosnian trick with people when you say I if you do the thing and me if the thing happens to you.",
+      "title": "Endings do the work of word order",
+      "explanation": "Say the starter line To je kahva with a flat and steady voice, because it only names what sits on the table. Nothing in that short line asks for the coffee, gives it to anyone, or talks about anyone at all. Now say Želim kahvu in the same café, and the last letter changes because you now want the coffee. The word stayed coffee in meaning, but Bosnian dressed it for a different job in the sentence.\n\nThat small change from kahva to kahvu is the whole idea of this handbook in one tiny example. English readers get help from word order and from small words like to and from before the noun. Bosnian readers get help from the ending itself, and that ending can greet you, serve you, or deny you. Amira kuha kahvu in the morning tells you who cooks and what she cooks without any extra word at all.\n\nLater chapters give those job endings their school names one at a time and in a kind order. You will meet the wanted form first, then the of and from and none form, then the to and at and about forms. For today, simply hear that kahva, kahvu, kahve, and kahvi are cousins from one family. The family name stays coffee, while the ending tells every listener which job the coffee is doing right now.",
+      "explanationBs": "Recite početnu rečenicu To je kahva ravnim i mirnim glasom, jer ona samo imenuje ono što stoji na stolu ispred vas. Ništa u toj kratkoj rečenici ne traži kahvu, ne daje je nikome i ne govori ni o kome uopće tokom razgovora. Sada recite Želim kahvu u istom kafiću i posljednje slovo se mijenja jer sada želite kahvu za sebe. Riječ je u značenju ostala kahva, ali je bosanski obukao za drugi posao u rečenici koji slušalac čuje odmah.\n\nTa mala promjena od kahva do kahvu jeste cijela ideja ovog priručnika u jednom malom primjeru za učenike. Engleski čitateljima pomaže redoslijed riječi i male riječi poput to i from prije imenice. Bosanski čitateljima pomaže sam završetak, koji može služiti ili uskratiti nešto. Amira kuha kahvu govori ko kuha i šta kuha bez dodatne riječi.\n\nKasnija poglavlja dat će tim poslovnim završecima školska imena jedno po jedno i ljubaznim redom za čitatelja. Prvo ćete upoznati željeni oblik, zatim oblik za of i none, a potom oblike za to i at. Za danas jednostavno čujte da su kahva, kahvu, kahve i kahvi rođaci iz jedne porodice u jeziku. Porodično ime ostaje kahva, dok završetak govori slušaocu koji posao kahva radi.",
       "examples": [
         {
-          "bosnian": "To je kuća.",
-          "english": "That is a house."
+          "bosnian": "Kahva je vruća.",
+          "english": "The coffee is hot."
         },
         {
-          "bosnian": "To je pivo.",
-          "english": "That is beer."
+          "bosnian": "Želim kahvu, molim.",
+          "english": "I want coffee, please."
         },
         {
-          "bosnian": "Ana želi kahvu.",
-          "english": "Ana wants coffee."
+          "bosnian": "Nema kahve u džezvi.",
+          "english": "There is no coffee in the pot."
+        },
+        {
+          "bosnian": "Piće je na stolu.",
+          "english": "The drink is on the table."
+        },
+        {
+          "bosnian": "Emir pije čaj.",
+          "english": "Emir is drinking tea."
         }
       ]
     },
     {
-      "title": "The bit that tricks you",
-      "explanation": "Treat this as a ready chunk you can say today. The trap is to call every change a tense. Tense is time on a doing-word, like now versus past. Most of the headache is not time.",
+      "title": "A map before the long walk",
+      "explanation": "This chapter is a map, so treat it like the first page of an atlas before a long walk. A map does not teach you every street in the old town, and it should never try to do that work today. It shows you which quarters exist, which roads join them, and where your feet will go next week. The four systems on this page are the only quarters this handbook will ever ask you to visit.\n\nThe first quarter is filing, which Chapter 1 teaches with he, she, and leftover piles. The second quarter is jobs, which Chapters 2, 3, and 4 teach with want it, of and none, and to and at. The third quarter is matching, and the fourth quarter is the verb machine with who hangs on the doing word. You need only recognise the names of these quarters today before lunch in the café.\n\nClose this chapter knowing four sayable lines that already prove the map is real outside the book. To je kahva names the coffee, Želim kahvu wants it, Nema kahve says there is none, and Ana pije kahvu shows who drinks. Those four lines carry three different endings on one familiar word, and that is honest Bosnian rather than a trick. Carry the map in your notebook margin, and let each coming chapter fill one quarter at a time.",
+      "explanationBs": "Ovo poglavlje je karta, pa ga uzmite kao prvu stranicu atlasa prije dugog hoda kroz grad. Karta vas ne uči svakoj ulici u staroj čaršiji i nikada ne treba pokušavati taj posao danas u učenju. Ona pokazuje koje četvrti postoje i kuda će vaše noge ići sljedeće sedmice. Četiri sistema na ovoj stranici jedine su četvrti ovog priručnika.\n\nPrva četvrt je sortiranje gomilama he, she i leftover. Druga četvrt su poslovi want it, of i none, i to i at. Treća četvrt je slaganje, a četvrta četvrt je mašina glagola s tim ko visi na glagolskoj riječi. Danas trebate samo prepoznati imena tih četvrti prije ručka u kafiću s ljudima.\n\nZatvorite ovo poglavlje znajući četiri izrecive rečenice koje već dokazuju da je karta stvarna izvan knjige. To je kahva imenuje kahvu, Želim kahvu je želi, Nema kahve govori da je nema, a Ana pije kahvu pokazuje ko pije. Te četiri rečenice nose tri različita završetka na jednoj poznatoj riječi i to je pošten bosanski, a ne trik. Nosite kartu na rubu bilježnice i pustite da svako sljedeće poglavlje napuni po jednu četvrt.",
       "examples": [
         {
-          "bosnian": "Emir želi pivo.",
-          "english": "Emir wants beer."
+          "bosnian": "To je kahva.",
+          "english": "That is coffee."
         },
         {
-          "bosnian": "Ja se zovem Amira.",
-          "english": "I call myself Amira."
+          "bosnian": "Želim kahvu.",
+          "english": "I want coffee."
+        },
+        {
+          "bosnian": "Nema kahve.",
+          "english": "There is no coffee."
+        },
+        {
+          "bosnian": "Ana pije kahvu.",
+          "english": "Ana is drinking coffee."
         }
       ]
     }
   ],
   "culture": {
-    "title": "Why this feels hard",
-    "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. Book 1 already gave you Ana's line Želim kahvu, which means I want coffee. She does not repeat the list word kahva, because wanting the drink is a different job from naming it. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
-    "imageId": "dzezva"
+    "title": "Amira café table as a living classroom",
+    "body": "Amira runs a small café near the Sebilj fountain, and her morning counter works like a tiny school for walkers. Regulars arrive with newspapers, children arrive with school bags, and tourists arrive with phones and hopeful smiles in hand. Amira greets every group in the voice the hour deserves, because greetings open the door that grammar later walks through. Ana watches this small theatre every morning and writes each new word on the back of a receipt.\n\nThe café teaches endings without a blackboard, because every order in the room announces its own job out loud. A man who wants coffee says the wanted form, a woman who finds an empty cup says the none form, and a friend who passes a cup says the to form. Amira hears those endings the way you hear weather in a window, without stopping to name every cloud. She repeats the wanted line for learners who arrive from English with only word order in their ears.\n\nAna begins to see that Bosnian is not a harder code placed over the same English sentence at all. The sentence simply carries its luggage on the ends of its words instead of in front of them. A tray, a cup, and a name all change their last letter when their job changes in the room. That is why this handbook starts with a map of four systems before it names a single school term for you. The café also teaches patience, because a learner who rushes past the counter hears only noise and hurry. Amira repeats every line as often as a guest needs, and that repetition feels like kindness rather than correction. Ana leaves the counter calmer than she arrived, with endings ringing pleasantly in her ears for the walk home.",
+    "bodyBs": "Amira vodi mali kafić kod česme Sebilja i njen jutarnji šalter radi kao mala škola za prolaznike svaki dan. Stalni gosti dolaze s novinama, djeca dolaze sa školskim torbama, a turisti dolaze s telefonima i nadom u rukama ujutro. Amira pozdravlja svaku grupu glasom koji sat zaslužuje, jer pozdravi otvaraju vrata kroz koja gramatika kasnije prolazi. Ana posmatra to malo pozorište svako jutro i piše svaku novu riječ na poleđini računa u ruci.\n\nKafić uči završetke bez školske table, jer svaka narudžba u prostoriji najavljuje svoj posao naglas pred ljudima. Čovjek koji želi kahvu izgovara željeni oblik, žena koja nađe praznu šolju izgovara oblik za nema, a prijatelj koji dodaje šolju izgovara oblik za to. Amira čuje te završetke onako kako vi čujete vrijeme na prozoru, bez zaustavljanja da imenuje svaki oblak. Ona ponavlja željenu rečenicu za učenike koji dolaze iz engleskog sa samo redoslijedom riječi u ušima.\n\nAna počinje vidjeti da bosanski nije teži kod položen preko iste engleske rečenice uopće u životu. Rečenica jednostavno nosi svoj prtljag na krajevima svojih riječi umjesto ispred njih u govoru. Tacna, šolja i ime mijenjaju svoje posljednje slovo kad se njihov posao promijeni u prostoriji među ljudima. Zato ovaj priručnik počinje kartom četiri sistema prije nego vam imenuje ijedan školski izraz uopće. Kafić također uči strpljenju, jer žuran učenik čuje samo buku i žurbu oko sebe. Amira ponavlja svaku rečenicu koliko god gostu treba i to ponavljanje osjeća se kao ljubaznost. Ana odlazi od šaltera mirnija nego što je došla, sa završecima koji joj zvone u ušima na putu kući.",
+    "imageId": "hero-bosnia-img-9432-sarajevo-old-town-bazaar-jpg"
   },
   "sayAgain": {
     "title": "Say again",
-    "intro": "Four lines you already own. Say them before Chapter A.",
+    "intro": "Warm up with four lines you already know from the café and the street.",
     "lines": [
       {
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee."
+        "bosnian": "Dobar dan! Ja sam Ana i učim bosanski ovdje.",
+        "english": "Good day! I am Ana and I am learning Bosnian here."
       },
       {
-        "bosnian": "Hvala.",
-        "english": "Thank you."
+        "bosnian": "Hvala vam lijepa na kahvi i na pomoći danas.",
+        "english": "Thank you very much for the coffee and the help today."
       },
       {
-        "bosnian": "Molim.",
-        "english": "Please. Or you are welcome."
+        "bosnian": "Zdravo, Emire! Čekam tebe kod Sebilja ujutro.",
+        "english": "Hello, Emir! I am waiting for you by Sebilj in the morning."
       },
       {
-        "bosnian": "To je kahva.",
-        "english": "That is coffee."
+        "bosnian": "Doviđenja, Amira! Vidimo se sutra ujutro ovdje.",
+        "english": "Goodbye, Amira! We will see each other here tomorrow morning."
       }
     ]
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Chapter A. Why this feels hard",
-      "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it. Keep the same coffee, house, bridge, and beer you already know.",
+      "title": "Chapter A. Draw the four-box map",
+      "body": "Draw four boxes in your notebook margin and label them piles, jobs, matching, and the verb machine in plain English. Those four labels are the whole geography of Bosnian grammar that this handbook will ever ask you to learn. English speakers often pile every rule into one frightening chart, and that chart teaches fear faster than it teaches speech. Your margin map stays small on purpose, because a small map fits in a pocket and travels to the café.\n\nIn the piles box, write kahva under she, most under he, and pivo under leftover with your own steady hand. In the jobs box, write kahvu for want it, kahve for of and none, and kahvi for to and at and about. Leave the matching box almost empty today, with only a note that travelling words copy their noun. Leave the verb box with Ana pije kahvu, where pije carries the drinker on its own ending.\n\nSay each box title out loud before you read the next paragraph, because spoken labels stick better than silent pencil marks. Piles, jobs, matching, and the verb machine will sound less strange by the end of this sitting. When Chapter 1 arrives, it will fill only the first box and leave the other three boxes quiet. That patience is the method of the whole book, and it protects your courage in the first café queue. A traveller with a folded map in a coat pocket walks differently from a traveller clutching loose pages. The pages flap, tear, and frighten their owner whenever a sudden wind crosses the square at noon. Your four small boxes stay folded and calm, ready for the exact moment a new word appears.",
+      "bodyBs": "Nacrtajte četiri kutije na rubu bilježnice i označite ih piles, jobs, matching i verb machine običnim engleskim riječima. Te četiri oznake cijela su geografija bosanske gramatike koju će ovaj priručnik ikada tražiti da naučite u životu. Engleski govornici često gomilaju svako pravilo u jednu zastrašujuću tabelu i ta tabela uči strah brže nego govor. Vaša karta na rubu ostaje mala namjerno, jer mala karta staje u džep i putuje u kafić s vama.\n\nU kutiji piles napišite kahva pod she, most pod he i pivo pod leftover svojom mirnom rukom na papiru. U kutiji jobs napišite kahvu za want it, kahve za of i none, i kahvi za to i at i about u govoru. Kutiju matching ostavite danas gotovo praznu, sa samo zabilješkom da riječi u pratnji kopiraju svoju imenicu. Kutiju glagola ostavite s rečenicom Ana pije kahvu, gdje pije nosi onoga ko pije na svom završetku.\n\nIzrecite svaki naslov kutije naglas prije čitanja sljedećeg pasusa, jer izgovorene oznake ostaju bolje od tihih olovka. Piles, jobs, matching i verb machine zvučat će manje strano do kraja ovog sjedenja s knjigom. Kad stigne poglavlje jedan, ono će napuniti samo prvu kutiju i ostaviti druge tri kutije mirne. To strpljenje metoda je cijele knjige i štiti vašu hrabrost u prvom redu u kafiću.",
       "tips": [
-        "Name the pile or job in English first.",
-        "Say the whole café line. Do not hunt for a mega-chart.",
-        "If a word is a pest, memorize that word today."
+        "Say piles, jobs, matching, and verb machine aloud before you read any long chart.",
+        "Write kahva in she, most in he, and pivo in leftover with your own steady hand.",
+        "Keep the matching box almost empty today, because travelling words wait for Chapter 6."
       ]
     },
     {
       "id": "b",
-      "title": "Chapter B. Use it with Ana and Emir",
-      "body": "Book 1 already gave you Ana's line Želim kahvu, which means I want coffee. She does not repeat the list word kahva, because wanting the drink is a different job from naming it. The trap is to call every change a tense. Tense is time on a doing-word, like now versus past. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "title": "Chapter B. Test the map at the counter",
+      "body": "Walk to Amira counter with this map in your hand and test each box with one real spoken line today. For piles, point at the coffee and say To je kahva while Amira smiles at your careful last letter. For jobs, order with Želim kahvu and listen for the small vowel change before the waiter turns away. For the verb machine, repeat Ana pije kahvu slowly until pije feels like a word with a person inside it.\n\nAmira will answer in full sentences of ordinary Bosnian, and that kindness matters more than any chart today. She might say kahva je vruća, which names the coffee in its still form for the table. She might say nema kahve, which reports an empty pot in the none form without drama. Each answer uses a neighbour ending, and your ear begins to sort endings before your mind names them.\n\nFinish the test by giving the map back to its owner in one honest sentence at the counter. Say Hvala, Amira, sada razumijem kartu i that sentence alone proves the map works in speech. Amira pours a second small cup for the road, because generosity also speaks Bosnian in this café every morning. She wipes the counter, hums a sevdah line, and waves Ana toward the door with a warm smile. You have not learned four systems today, and this chapter never promised that you would. She pours that second cup with the same steady hand she uses for neighbours who have waited longer than she has. You have learned where those systems live, and a learner with a map walks calmer than a learner with a fear.",
+      "bodyBs": "Prošetajte do Amirinog šaltera s ovom kartom u ruci i provjerite svaku kutiju jednom stvarnom izgovorenom rečenicom danas. Za gomile pokažite na kahvu i recite To je kahva dok se Amira smiješi vašem pažljivom posljednjem slovu. Za poslove naručite s Želim kahvu i slušajte malu promjenu samoglasnika prije nego konobar ode od stola. Za mašinu glagola ponovite Ana pije kahvu polako dok pije ne postane riječ s osobom unutra u govoru.\n\nAmira će odgovoriti punim rečenicama običnog bosanskog i ta ljubaznost važnija je od svake tabele danas. Možda će reći kahva je vruća, što imenuje kahvu u njenom mirnom obliku za sto u kafiću. Možda će reći nema kahve, što javlja praznu džezvu oblikom za nema bez ikakve drame. Svaki odgovor koristi susjedni završetak i vaše uho počinje sortirati završetke prije nego ih um imenuje.\n\nZavršite provjeru vraćajući kartu njenom vlasniku jednom poštenom rečenicom na šalteru pred Amira. Recite Hvala, Amira, sada razumijem kartu i sama ta rečenica dokazuje da karta radi u govoru. Amira sipa i drugu malu šolju za put, jer i darežljivost govori bosanski u ovom kafiću svako jutro. Ona briše šalter, pjeva stih sevdaha i maše Ani prema vratima s toplim osmijehom. Danas niste naučili četiri sistema i ovo poglavlje to nikada nije obećalo učeniku uopće. Naučili ste gdje ti sistemi žive i učenik s kartom hoda mirnije od učenika sa strahom u grudima.",
       "tips": [
-        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
-        "Gloss a new Bosnian word the first time it appears.",
-        "Stop when the system for this chapter is done."
+        "Order with Želim kahvu and listen for the small vowel change at the counter.",
+        "Repeat Ana pije kahvu slowly until pije feels like a word with a person inside.",
+        "Thank Amira in a full sentence, because spoken thanks prove the map works."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Ana copies the map for tomorrow",
+      "body": "Ana sits at the corner table with her notebook open and the four boxes drawn in pencil along the margin. Mrvica sleeps on the warm windowsill, entirely uninterested in grammar and completely successful at being a cat today. Ana reads her four lines aloud in a low voice, because a quiet voice still teaches the mouth to move. To je kahva, Želim kahvu, Nema kahve, and Ana pije kahvu march past like four neighbours on the same street.\n\nAmira brings a fresh cup and sets it down with the care of a woman who has served neighbours for years. She says kahva je gotova and Ana hears the still form doing its plain naming job at the table. She says uživaj polako and Ana understands that kindness also travels in short and ordinary Bosnian sentences. The corner table becomes a classroom without desks, which suits a handbook that plans to live in cafés.\n\nBy the time the cup is empty, Ana has copied the map into the front cover of her notebook for safekeeping. Tomorrow Emir will open the first box and sort he words from she words by their very last letter. He will bring bread, patience, and one small trap called auto for the class to enjoy together. That tomorrow feels friendly now, because today gave it a labelled box and a calm place to wait. Ana closes the notebook, thanks Amira, and walks toward Sebilj with coffee still warm in her memory. She has not mastered Bosnian grammar in one sitting, and she is quietly glad that nobody expected that miracle.",
+      "bodyBs": "Ana sjedi za ugaonim stolom s otvorenom bilježnicom i četiri kutije nacrtane olovkom duž ruba stranice. Mrvica spava na toplom prozoru, sasvim nezainteresovana za gramatiku i potpuno uspješna u tome da bude mačka danas. Ana čita svoje četiri rečenice naglas tihim glasom, jer tihi glas i dalje uči usta da se miču u govoru. To je kahva, Želim kahvu, Nema kahve i Ana pije kahvu prolaze kao četiri komšije istom ulicom.\n\nAmira donosi svježu šolju i spušta je s pažnjom žene koja je godinama služila komšije u kafiću svaki dan. Ona kaže kahva je gotova i Ana čuje mirni oblik kako radi svoj obični posao imenovanja za stolom. Ona kaže uživaj polako i Ana razumije da ljubaznost također putuje kratkim i običnim bosanskim rečenicama. Ugaoni sto postaje učionica bez klupa, što odgovara priručniku koji planira živjeti u kafićima s ljudima.\n\nKada se šolja isprazni, Ana je prepisala kartu na prednju koricu bilježnice radi sigurnosti u torbi. Sutra će Emir otvoriti prvu kutiju i sortirati he riječi od she riječi po njihovom samom posljednjem slovu. To sutra sada zvuči prijateljski, jer mu je danas dao označenu kutiju i mirno mjesto da čeka. Ana zatvara bilježnicu, zahvaljuje Amiri i hoda prema Sebilju s kahvom toplom u sjećanju.",
+      "tips": [
+        "Read your four lines aloud in a low voice at any café table you visit.",
+        "Copy the map into the front cover of your notebook for safekeeping on walks.",
+        "Welcome tomorrow calmly, because Chapter 1 fills only the piles box first."
       ]
     }
   ],
   "conversation": {
-    "title": "Why this feels hard at the café",
-    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
-    "imageId": "fildzan",
+    "title": "Ana draws the map in Amira café",
+    "setting": "A small café near the Sebilj fountain in Sarajevo on a bright morning. Amira is cooking fresh coffee in a copper pot, Emir arrives carrying bread from the shop, and Ana sits at the corner table with her notebook open. Mrvica sleeps on the warm windowsill while neighbours talk, cups clink softly, and the whole room smells of strong coffee and fresh bread.",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "To je kahva.",
-        "english": "That is coffee in the list form. Naming it is one job, and Chapter 2 opens that box."
+        "bosnian": "Dobar dan, Ana! Dobrodošla u moj mali kafić kod Sebilja danas.",
+        "english": "Good day, Ana! Welcome to my small café by Sebilj today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Želim kahvu.",
-        "english": "I want coffee, and the last letter moved. Wanting it is a later job, not a tense."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je most.",
-        "english": "That is a bridge in the list form. Chapter 1 will file this word in a different pile from coffee."
+        "bosnian": "Dobar dan, Amira! Hvala na kahvi i na toplom mjestu ovdje.",
+        "english": "Good day, Amira! Thank you for the coffee and the warm place here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "To je kuća.",
-        "english": "That is a house. Same small set all book long, and this word will move later too."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "To je pivo.",
-        "english": "That is beer. Another word from the same tiny grocery list, waiting for its pile day."
+        "bosnian": "Sjedaj ovdje, Ana i gledaj svoju bilježnicu polako ujutro.",
+        "english": "Sit here, Ana, and look at your notebook slowly in the morning."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ana želi kahvu.",
-        "english": "Ana wants coffee. Matching words like my will have to ride with this later."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Emir želi pivo.",
-        "english": "Emir wants beer. Doing-words will get their own chapters for now, past, and finish."
+        "bosnian": "Amira, nacrtala sam četiri kutije na rubu bilježnice danas.",
+        "english": "Amira, I drew four boxes in the margin of my notebook today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Ja se zovem Amira.",
-        "english": "I call myself Amira. A later habit parks little words like se in second place, after the four systems on the map."
+        "bosnian": "Kahva je gotova, Ana i šolja čeka tebe na stolu sada.",
+        "english": "The coffee is ready, Ana, and the cup is waiting for you on the table now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim kahvu, Amira i hvala ti na svemu lijepom danas.",
+        "english": "I want coffee, Amira, and thank you for everything lovely today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Nema šećera danas, Ana, ali kahva je jaka i vruća.",
+        "english": "There is no sugar today, Ana, but the coffee is strong and hot."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Nema kahve u džezvi ili ima kahve za mene sada?",
+        "english": "Is there no coffee in the pot, or is there coffee for me now?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zdravo, Ana! Ja sam Emir i donosim hljeb iz prodavnice.",
+        "english": "Hello, Ana! I am Emir and I am bringing bread from the shop."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Ana pije kahvu i uči kartu gramatike ovdje.",
+        "english": "Hello, Emir! Ana is drinking coffee and learning the grammar map here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sutra ću ti pokazati gomile riječi po posljednjem slovu.",
+        "english": "Tomorrow I will show you the word piles by their last letter."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Emire! Sutra sortiram kahvu, most i pivo polako.",
+        "english": "Thank you, Emir! Tomorrow I will sort coffee, bridge, and beer slowly."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Uživaj polako, Ana i vrati se sutra u kafić ujutro.",
+        "english": "Enjoy it slowly, Ana, and come back to the café tomorrow morning."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "conversation-caf-house-at-bascarsija-jpg"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match the pattern",
-      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "title": "Match the job line",
+      "prompt": "Match each Bosnian line to the plain English job it does at the café table.",
       "items": [
         {
-          "left": "Piles",
-          "right": "Chapter 1"
+          "left": "To je kahva.",
+          "right": "That is coffee, naming it"
         },
         {
-          "left": "Jobs",
-          "right": "Chapters 2 to 5"
+          "left": "Želim kahvu.",
+          "right": "I want coffee, wanting it"
         },
         {
-          "left": "Matching",
-          "right": "Chapters 6 and 7"
+          "left": "Nema kahve.",
+          "right": "There is no coffee, none"
         },
         {
-          "left": "Doing-words",
-          "right": "Chapters 8 to 11"
+          "left": "Ana pije kahvu.",
+          "right": "Ana is drinking coffee"
+        },
+        {
+          "left": "Amira kuha kahvu.",
+          "right": "Amira is cooking coffee"
+        },
+        {
+          "left": "Piće je na stolu.",
+          "right": "The drink is on the table"
+        },
+        {
+          "left": "Kahva je vruća.",
+          "right": "The coffee is hot"
+        },
+        {
+          "left": "Most je star.",
+          "right": "The bridge is old"
         }
       ]
     },
     {
       "id": "p2",
       "type": "match",
-      "title": "Match the café line",
-      "prompt": "Match the Bosnian line to English.",
+      "title": "Match the word to its pile",
+      "prompt": "Match each everyday word to its plain pile in the early pages of this handbook.",
       "items": [
         {
-          "left": "To je kahva.",
-          "right": "That is coffee in the list form"
+          "left": "kahva",
+          "right": "she pile, ends in a"
         },
         {
-          "left": "Želim kahvu.",
-          "right": "I want coffee, and the last letter moved"
+          "left": "kuća",
+          "right": "she pile, ends in a"
         },
         {
-          "left": "To je most.",
-          "right": "That is a bridge in the list form"
+          "left": "most",
+          "right": "he pile, ends in t"
         },
         {
-          "left": "To je kuća.",
-          "right": "That is a house"
+          "left": "dan",
+          "right": "he pile, ends in n"
         },
         {
-          "left": "To je pivo.",
-          "right": "That is beer"
+          "left": "hljeb",
+          "right": "he pile, ends in b"
+        },
+        {
+          "left": "pivo",
+          "right": "leftover pile, ends in o"
+        },
+        {
+          "left": "ime",
+          "right": "leftover pile, ends in e"
+        },
+        {
+          "left": "more",
+          "right": "leftover pile, ends in e"
         }
       ]
     }
   ],
   "practice": [
     {
-      "id": "pr-t1",
-      "prompt": "In English, does coffee change when you want it?",
-      "hint": "I want coffee uses the same word as this is coffee.",
-      "answer": "No"
+      "id": "pr1",
+      "prompt": "How do you say coffee in its naming form?",
+      "hint": "Ends in a",
+      "answer": "kahva"
     },
     {
-      "id": "pr-t2",
-      "prompt": "In Želim kahvu, did kahva stay kahva?",
-      "hint": "It became kahvu because the job in the sentence changed. That job is not today's chart.",
-      "answer": "No"
+      "id": "pr2",
+      "prompt": "Write the wanted form of coffee after Želim.",
+      "hint": "Ends in u",
+      "answer": "kahvu"
     },
     {
-      "id": "pr-t3",
-      "prompt": "Where does Bosnian put the work?",
-      "hint": "The last letters move. English put the work in words like the and to.",
-      "answer": "On the end of the word"
+      "id": "pr3",
+      "prompt": "Write the none form in Nema ... for coffee.",
+      "hint": "Ends in e",
+      "answer": "kahve"
     },
     {
-      "id": "pr-t4",
-      "prompt": "Are the jobs on coffee the same thing as tenses?",
-      "hint": "Naming coffee versus wanting coffee is a job. Now versus past is tense.",
-      "answer": "No. Tense is time on a doing-word."
+      "id": "pr4",
+      "prompt": "Write the to form of coffee from the map.",
+      "hint": "Ends in i",
+      "answer": "kahvi"
     },
     {
-      "id": "pr-t5",
-      "prompt": "What is this book?",
-      "hint": "Book 1 stays the story. Book 2 stays the later sequel. This is grammar.",
-      "answer": "The notebook next to Book 1"
+      "id": "pr5",
+      "prompt": "Type house in Bosnian with č in the middle.",
+      "hint": "Ends in a",
+      "answer": "kuća"
     },
     {
-      "id": "pr-t6",
-      "prompt": "What does this chapter teach you to do?",
-      "hint": "The map is the point. Chapter 1 starts with piles.",
-      "answer": "See the map, then wait for one system a day"
+      "id": "pr6",
+      "prompt": "Type bridge in Bosnian. It ends in a consonant.",
+      "hint": "Stands over a river",
+      "answer": "most"
     },
     {
-      "id": "pr-t7",
-      "prompt": "Which system comes first after this map?",
-      "hint": "File the word before you change it.",
-      "answer": "Piles. Why coffee is a she."
+      "id": "pr7",
+      "prompt": "Type beer in Bosnian. It sits in leftover.",
+      "hint": "Ends in o",
+      "answer": "pivo"
     },
     {
-      "id": "pr-t8",
-      "prompt": "The vocab list shows kahva. Is that the only form?",
-      "hint": "Želim kahvu is the same drink in a different outfit.",
-      "answer": "No. That is one outfit."
+      "id": "pr8",
+      "prompt": "Type car in Bosnian. It is a pile pest.",
+      "hint": "Ends in o too",
+      "answer": "auto"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type tea in Bosnian with the hat letter č.",
+      "hint": "Hot drink in a glass",
+      "answer": "čaj"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type the small coffee pot word.",
+      "hint": "Starts with dž",
+      "answer": "džezva"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type street in Bosnian.",
+      "hint": "Starts with u",
+      "answer": "ulica"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type day in Bosnian. Ends in n.",
+      "hint": "Today is a good one",
+      "answer": "dan"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type bread in Bosnian. Ends in b.",
+      "hint": "Fresh in the morning",
+      "answer": "hljeb"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type a drink as a noun in Bosnian.",
+      "hint": "Not the verb pije",
+      "answer": "piće"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Who drinks in Ana pije kahvu? Write her name.",
+      "hint": "Third person she",
+      "answer": "Ana"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the verb for drinks in Ana pije kahvu.",
+      "hint": "Third person verb",
+      "answer": "pije"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the verb for cooks in Amira kuha kahvu.",
+      "hint": "Third person verb",
+      "answer": "kuha"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type the city name Ana arrives in.",
+      "hint": "Capital of the lesson",
+      "answer": "Sarajevo"
     }
   ],
   "funFacts": [
     {
-      "title": "Why it is like this",
-      "body": "Old English is not a class you missed. It is the English people actually spoke in England about a thousand years ago. Farmers, priests, and kings around Winchester used it. You do not speak it because languages keep changing. Parents slur, kids copy the slur, and after enough centuries the extra endings fall off.",
-      "imageId": "tray"
+      "title": "Coffee travelled to Bosnian tables",
+      "body": "The word kahva travelled far before it settled into Bosnian mouths and café menus across the country. Coffee culture arrived through Ottoman centuries, and the drink kept a name that still ends in the letter a today. That final a places kahva in the she pile for every learner who sorts by the last letter. Amira kuha kahvu every morning, and the ending changes while the family name stays recognisably the same word. Learners meet that same travelled word in shops, kitchens, and offices from Bihać to Trebinje every single day. The spelling stays honest in Latin letters, so a beginner can read kahva on a menu before understanding every job it does. That friendly readability is a gift, because the map in this chapter asks your eyes to trust endings they already see.",
+      "bodyBs": "Riječ kahva putovala je daleko prije nego se smjestila u bosanska usta i jelovnike kafića širom zemlje. Kultura kahve došla je kroz osmanska stoljeća i piće je zadržalo ime koje i danas završava slovom a. To završno a smješta kahvu u žensku gomilu za svakog učenika koji sortira po posljednjem slovu. Amira kuha kahvu svako jutro i završetak se mijenja, dok porodično ime ostaje prepoznatljivo ista riječ. Učenici susreću tu istu riječ u prodavnicama, kuhinjama i kancelarijama od Bihaća do Trebinja svaki dan. Pravopis ostaje pošten u latinici, pa početnik može pročitati kahva na jelovniku prije nego razumije svaki posao. Ta prijateljska čitljivost dar je, jer karta u ovom poglavlju traži da oči vjeruju završecima koje već vide.",
+      "imageId": "funfact-stone-bridge-over-river"
     },
     {
-      "title": "English keeps the word still",
-      "body": "English lies because it keeps the word coffee the same in every job. You can say this is coffee and I want coffee without touching a single letter. You already do a tiny version of the Bosnian trick with people when you say I if you do the thing and me if the thing happens to you. Coffee in English never bothers."
+      "title": "English order, Bosnian endings",
+      "body": "English and Bosnian both fill tables with coffee talk, yet they hang the meaning in different places for listeners. English adds small words before the noun and trusts the order of the sentence to keep people straight. Bosnian changes the tail of the noun itself and trusts the ear to catch the job from the ending. A patient learner stops translating word by word and begins listening for tails like a dog listening for a whistle. That listening habit turns an ordinary café order into a small daily lesson without books or tests at all. Ana first hears kahvu at the counter, then hears kahve at an empty pot, and the contrast lodges in memory. Two mornings of listening teach more than one silent evening with a chart in her hands.",
+      "bodyBs": "Engleski i bosanski oba pune stolove razgovorom o kahvi, ali značenje vješaju na različita mjesta za slušaoce. Engleski dodaje male riječi prije imenice i vjeruje redoslijedu rečenice da ljude drži na pravom mjestu. Bosanski mijenja rep same imenice i vjeruje uhu da uhvati posao po završetku u govoru. Strpljiv učenik prestaje prevoditi riječ po riječ i počinje slušati repove kao pas koji sluša pištaljku. Ta navika slušanja pretvara običnu narudžbu u kafiću u malu svakodnevnu lekciju bez knjiga i ispita. Ana prvo čuje kahvu na šalteru, zatim čuje kahve kod prazne džezve i razlika ostaje u pamćenju. Dva jutra slušanja uče više od jedne tihe večeri s tabelom u rukama u stanu."
     },
     {
-      "title": "Same café words",
-      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+      "title": "Slow coffee in Sarajevo cafés",
+      "body": "Sarajevo café tables reward slow drinkers, because coffee there is a visit rather than a hurried errand between errands. Neighbours linger over one small cup, read the newspaper twice, and watch the street fill with morning life. Ana learns that pace quickly, and her notebook grows longer while her cup empties very slowly indeed. A handbook written for such tables should move at the speed of conversation rather than the speed of examinations. Ana therefore copies only four lines into her margin map instead of memorising a crowded chart by heart. Slow listening suits slow coffee, and both habits reward patience more than hurry in the old town. When a neighbour repeats a line kindly, Ana repeats it once more before the conversation moves on. The street teaches her slowly, kindly, and without once raising its voice at a beginner.",
+      "bodyBs": "Sarajevski kafići nagrađuju goste koji polako piju kahvu, jer je kahva ondje posjeta, a ne žurna obaveza između obaveza. Komšije se zadržavaju uz jednu malu šolju, čitaju novine dvaput i gledaju kako se ulica puni jutarnjim životom. Ana brzo uči taj tempo i njena bilježnica raste, dok se njena šolja prazni vrlo polako. Priručnik pisan za takve stolove treba ići brzinom razgovora, a ne brzinom ispita u školi. Ana zato u svoju kartu na rubu prepisuje samo četiri rečenice umjesto da uči prepunu tabelu napamet. Sporo slušanje odgovara sporoj kahvi i obje navike nagrađuju strpljenje više od žurbe u staroj čaršiji. Kad joj komšija ljubazno ponovi rečenicu, Ana je ponovi još jednom prije nego razgovor krene dalje. Ulica je uči polako i ljubazno, bez ijednog povišenog glasa prema početnici u prolazu."
+    },
+    {
+      "title": "Sebilj as a compass corner",
+      "body": "The Sebilj fountain anchors the square where Ana meets neighbours, and every learner soon adopts it as a compass. People agree to gather at Sebilj because nobody in the old town can miss the wooden fountain in the centre. Ana uses the same compass for grammar, because a fixed landmark calmly organises every new street she walks. When forms feel crowded, return to one known corner and begin the sorting again from that calm place. Ana uses Sebilj that way on crowded mornings when new words arrive faster than her pencil can follow. She names the fountain, names the coffee, and the town becomes readable again in small familiar pieces. A compass does not shorten the road, yet it stops the walker from fearing every turn. Ana smiles at the fountain and turns home with her map folded safely inside her notebook cover.",
+      "bodyBs": "Česma Sebilj sidri trg gdje Ana susreće komšije i svaki učenik je uskoro usvaja kao kompas u gradu. Ljudi se dogovaraju da se nađu kod Sebilja jer niko u staroj čaršiji ne može promašiti drvenu česmu u centru. Ana koristi isti kompas za gramatiku, jer fiksna tačka mirno organizuje svaku novu ulicu kojom hoda. Kad oblici postaju gusti, vratite se na jedan poznat ugao i počnite sortiranje iznova s mirnog mjesta. Ana tako koristi Sebilj ujutro kada nove riječi stižu brže nego što je prati olovka u ruci. Ona imenuje česmu, imenuje kahvu i grad ponovno postaje čitljiv u malim poznatim komadima. Kompas ne skraćuje put, ali sprječava hodača da se boji svakog skretanja na ulici. Ana se smiješi česmi i okreće se kući s kartom sigurno presavijenom u korice bilježnice."
     }
-  ]
+  ],
+  "quiz": {
+    "title": "Chapter 0 quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What makes Bosnian different from English in this chapter?",
+        "options": [
+          "Word order does everything",
+          "Endings carry much of the meaning",
+          "Bosnian has no nouns at all",
+          "English endings change for jobs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bosnian hangs meaning on the endings of words rather than only on word order. English keeps words still and moves them around instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q2",
+        "question": "How many systems does the map in this chapter name?",
+        "options": [
+          "One system only",
+          "Two small systems",
+          "Four small systems",
+          "Nine long systems"
+        ],
+        "correctIndex": 2,
+        "explanation": "The map names four systems in plain words for the learner. They are piles, jobs, matching, and the verb machine.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q3",
+        "question": "Which line only names the coffee on the table?",
+        "options": [
+          "Želim kahvu",
+          "Nema kahve",
+          "To je kahva",
+          "Ana pije kahvu"
+        ],
+        "correctIndex": 2,
+        "explanation": "To je kahva simply names what sits on the table in front of you. It asks for nothing and gives nothing to anyone.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "In Želim kahvu what job is kahvu doing?",
+        "options": [
+          "It names the speaker",
+          "It is the thing wanted",
+          "It means there is none",
+          "It points at the place"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kahvu is the thing wanted in that order at the café counter. Schools later call that job accusative in simple terms.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "What does Nema kahve tell a listener in the café?",
+        "options": [
+          "The coffee is hot",
+          "Please bring sugar now",
+          "There is no coffee now",
+          "The cup is on the tray"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nema kahve uses the none form to report an empty pot or cup. The ending kahve carries that missing meaning clearly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "Who is drinking in Ana pije kahvu?",
+        "options": [
+          "Amira is drinking",
+          "Emir is drinking",
+          "Ana is drinking",
+          "Nobody is drinking"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana is the drinker and pije is the verb that agrees with her. Kahvu names the coffee that she is drinking now.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Which everyday word sits in the she pile?",
+        "options": [
+          "Most",
+          "Pivo",
+          "Kahva",
+          "Dan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kahva ends in a and sits in the she pile in daily speech. Most and dan sit in he, while pivo sits in leftover.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "Which everyday word sits in the he pile?",
+        "options": [
+          "Kahva",
+          "Kuća",
+          "Most",
+          "Pivo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Most ends in a consonant and sits in the he pile for learners. Kahva and kuća end in a and sit in she.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which everyday word sits in the leftover pile?",
+        "options": [
+          "Kahva",
+          "Most",
+          "Hljeb",
+          "Pivo"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pivo ends in o and sits in leftover in the plain piles of this book. Its ending looks different from kahva and most.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "What does the last letter usually do in Chapter 1?",
+        "options": [
+          "It changes the colour",
+          "It tells the pile of the word",
+          "It names the café owner",
+          "It counts the cups"
+        ],
+        "correctIndex": 1,
+        "explanation": "The last letter usually tells the pile before any school name arrives. That is the first box on the map chapter.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What is pije in Ana pije kahvu?",
+        "options": [
+          "A noun for a drink",
+          "The verb meaning drinks",
+          "The name of the café",
+          "A small coffee cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pije is the verb meaning drinks in that sentence. Piće is the noun meaning a drink in everyday Bosnian speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "What is piće in everyday Bosnian speech?",
+        "options": [
+          "The verb drinks",
+          "A noun meaning a drink",
+          "A bridge over a river",
+          "A word for house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Piće is a noun and it means a drink on a tray or table. The verb for drinking is pije in present sentences today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "What does Amira kuha kahvu mean in plain English?",
+        "options": [
+          "Amira wants the pot",
+          "Amira is cooking coffee",
+          "Amira sees the bridge",
+          "Amira carries the tray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu means Amira is cooking coffee in the café. Kuha is the verb and kahvu is the thing being cooked.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which form will Chapter 3 teach in detail?",
+        "options": [
+          "Kahvu for want it",
+          "Kahve for of and none",
+          "Kahvi for to and at",
+          "Kahva for naming"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chapter 3 teaches kahve for of and from and none in full sentences. This chapter only previews that ending on the map.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which form will Chapter 4 teach in detail?",
+        "options": [
+          "Kahve for none",
+          "Kahvu for want it",
+          "Kahvi for to and at",
+          "Kahva for naming"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chapter 4 teaches kahvi and name forms for to and at and about. This chapter previews the idea without opening that box.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "What should the learner do with the four boxes today?",
+        "options": [
+          "Memorise every ending now",
+          "Draw them and say the labels aloud",
+          "Skip the map and read charts",
+          "Translate word by word slowly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Draw the four boxes and say piles, jobs, matching, and verb machine aloud. Spoken labels stick better than silent marks.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Where does Ana practise the map in this chapter?",
+        "options": [
+          "At a school desk",
+          "In a small café near Sebilj",
+          "On a mountain road alone",
+          "Inside a quiet library"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana practises at a corner table in Amira café near Sebilj. The handbook plans to live in cafés rather than classrooms.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does Amira hear first in a café order?",
+        "options": [
+          "Only the word order",
+          "The ending that shows the job",
+          "The colour of the cup",
+          "The size of the tray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira hears the ending that shows the job in the sentence. Bosnian listeners catch kahvu, kahve, and kahvi by ear.",
+        "skill": "listening"
+      },
+      {
+        "id": "q19",
+        "question": "What is the safest way to hear a new ending?",
+        "options": [
+          "Guess from the picture",
+          "Say the line aloud slowly",
+          "Count the letters silently",
+          "Wait for a school chart"
+        ],
+        "correctIndex": 1,
+        "explanation": "Say the line aloud slowly so your mouth learns the ending. A spoken word teaches faster than a silent chart here.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Why does the chapter avoid school names at the start?",
+        "options": [
+          "Schools are forbidden here",
+          "Plain words come before labels",
+          "Bosnian has no school names",
+          "English words are enough forever"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plain piles and jobs come first in everyday words for tired learners. School names arrive later once the idea feels familiar.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q21",
+        "question": "Which line belongs to the verb machine box?",
+        "options": [
+          "To je kahva",
+          "Želim kahvu",
+          "Nema kahve",
+          "Ana pije kahvu"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ana pije kahvu shows who drinks on the verb ending pije. That is the fourth box on the map margin page.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "What will Chapter 1 fill first on the map?",
+        "options": [
+          "The verb machine box",
+          "The matching box only",
+          "The piles box by last letter",
+          "All four boxes at once"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chapter 1 fills the piles box by sorting words by last letter. The other boxes stay quiet until their own chapters.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "What does kahva stay the same in every form?",
+        "options": [
+          "Its family name means coffee",
+          "Its last letter never changes",
+          "Its job never changes",
+          "Its pile always changes"
+        ],
+        "correctIndex": 0,
+        "explanation": "The family name kahva means coffee in every job form. Only the ending changes to show naming, wanting, or none.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q24",
+        "question": "What is the main promise of this map chapter?",
+        "options": [
+          "Learn all endings today",
+          "Know where systems live later",
+          "Speak perfect Bosnian now",
+          "Avoid saying lines aloud"
+        ],
+        "correctIndex": 1,
+        "explanation": "The chapter promises a calm map rather than complete mastery today. Each later chapter fills one box in its own time.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "speakTargets": [
+    0,
+    3,
+    5
+  ],
+  "next": {
+    "body": "Chapter 1 opens only the first box on your map and sorts everyday words into he, she, and leftover piles by their last letter. Bring kahva, most, and pivo with you, because those three old friends will teach the whole filing system together.",
+    "chapter": 1
+  },
+  "images": [
+    {
+      "id": "hero-bosnia-img-9432-sarajevo-old-town-bazaar-jpg",
+      "alt": "This old Sarajevo bazaar street shows the town where Ana files every Bosnian word she meets each morning.",
+      "localPath": "/images/grammar/ch-00-hero-bosnia-img-9432-sarajevo-old-town-bazaar-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bosnia_IMG_9432_sarajevo_Old_Town_bazaar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnia_IMG_9432_sarajevo_Old_Town_bazaar.JPG",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 3.0",
+      "credit": "Sarajevo old town bazaar",
+      "grammarCaption": "This old Sarajevo bazaar street shows the town where Ana files every Bosnian word she meets each morning."
+    },
+    {
+      "id": "conversation-caf-house-at-bascarsija-jpg",
+      "alt": "This café house in Baščaršija shows the corner table where Ana learns the four-box Bosnian grammar map.",
+      "localPath": "/images/grammar/ch-00-conversation-caf-house-at-bascarsija-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Caf%C3%A9_House_at_Bascarsija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACaf%C3%A9_House_at_Bascarsija.jpg",
+      "author": "Jaimrsilva",
+      "license": "CC BY-SA 4.0",
+      "credit": "Baščaršija café house Sarajevo",
+      "grammarCaption": "This café house in Baščaršija shows the corner table where Ana learns the four-box Bosnian grammar map."
+    },
+    {
+      "id": "detail-turska-kava-jpg",
+      "alt": "This Bosnian coffee set with its copper džezva shows kahva in its still naming form on the tray.",
+      "localPath": "/images/grammar/ch-00-detail-turska-kava-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Turska_kava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATurska_kava.jpg",
+      "author": "Silverije",
+      "license": "CC BY-SA 3.0",
+      "credit": "Bosnian coffee set",
+      "grammarCaption": "This Bosnian coffee set with its copper džezva shows kahva in its still naming form on the tray."
+    },
+    {
+      "id": "funfact-stone-bridge-over-river",
+      "alt": "This stone bridge over a river shows most, a he pile word from the map where Bosnian endings carry the jobs.",
+      "localPath": "/images/grammar/ch-00-funfact-stone-bridge-over-river.png",
+      "sourceUrl": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXM5MDE3LWltYWdlLWt3eXM4YTMwLmpwZw.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/5968911/stone-bridge-over-river",
+      "author": "Unknown Openverse creator",
+      "license": "CC CC0 1.0",
+      "credit": "Stone bridge river",
+      "grammarCaption": "This stone bridge over a river shows most, a he pile word from the map where Bosnian endings carry the jobs."
+    }
+  ],
+  "imagesNeeded": false,
+  "imageSlots": {
+    "hero": "hero-bosnia-img-9432-sarajevo-old-town-bazaar-jpg",
+    "afterPattern": "detail-turska-kava-jpg",
+    "afterNerd": "funfact-stone-bridge-over-river"
+  }
 }

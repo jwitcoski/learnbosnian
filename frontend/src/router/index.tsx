@@ -29,10 +29,10 @@ const Router = () => {
             <Redirect to={`/quiz/lesson/${match.params.n}`} />
           )}
         />
-        {routes.map((routeItem) => {
+        {routes.map((routeItem, idx) => {
           return (
             <Route
-              key={routeItem.component}
+              key={`${routeItem.component}-${idx}`}
               path={routeItem.path}
               exact={routeItem.exact}
               component={lazy(() => import(`../pages/${routeItem.component}`))}

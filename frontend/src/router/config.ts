@@ -45,6 +45,21 @@ const routes = [
     component: "FinalTest",
   },
   {
+    path: "/learn/book/:book/lesson/:n",
+    exact: true,
+    component: "Day",
+  },
+  {
+    path: "/learn/book/:book/test/section/:n",
+    exact: true,
+    component: "SectionTest",
+  },
+  {
+    path: "/learn/book/:book/test/final",
+    exact: true,
+    component: "FinalTest",
+  },
+  {
     path: "/reviewbook",
     exact: true,
     component: "ReviewBook",

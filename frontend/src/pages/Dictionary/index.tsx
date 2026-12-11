@@ -1,6 +1,6 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
-import { buildDictionary } from "../../data/loadChapters";
+import { buildAllDictionary } from "../../data/loadChapters";
 import type { DictionaryEntry } from "../../types/chapter";
 import { DictRow, LessonPage, SectionDivider } from "../../components/lesson/styles";
 import { useClipAudio } from "../../hooks/useClipAudio";
@@ -16,8 +16,8 @@ const SORTS: { id: SortMode; label: string }[] = [
 
 const BOOKS: { id: number; label: string; ready: boolean }[] = [
   { id: 1, label: "Book 1", ready: true },
-  { id: 2, label: "Book 2 · soon", ready: false },
-  { id: 3, label: "Book 3 · soon", ready: false },
+  { id: 2, label: "Book 2", ready: true },
+  { id: 3, label: "Book 3", ready: true },
 ];
 
 function compareBosnian(a: DictionaryEntry, b: DictionaryEntry) {
@@ -53,7 +53,7 @@ const chipStyle = (active: boolean, disabled?: boolean): CSSProperties => ({
 });
 
 const Dictionary = () => {
-  const entries = useMemo(() => buildDictionary(true), []);
+  const entries = useMemo(() => buildAllDictionary(true), []);
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<SortMode>("bosnian");
   const [book, setBook] = useState(1);

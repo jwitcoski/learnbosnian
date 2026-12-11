@@ -1,0 +1,1081 @@
+{
+  "day": 25,
+  "book": 2,
+  "title": "Ljekarska uvjerenja",
+  "titleEn": "Medical certificates",
+  "theme": "Clinic and pharmacy errands with paperwork",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Mrvica's vet visit creates the paperwork and Ana carries it",
+  "section": 4,
+  "learningGoals": {
+    "vocabulary": [
+      "Name uvjerenje and recept when Ana carries clinic papers in one folder today",
+      "Use bolnica apoteka and lijek on errands from clinic counter to pharmacy shelf",
+      "Say temperatura and kašalj with imam today and imala sam yesterday for symptoms"
+    ],
+    "grammar": [
+      "Retell symptoms with imam danas and imala sam jučer beside glava me boli forms",
+      "Match Ana feminine otišla kupila platila beside Emir masculine čekao pomogao",
+      "Promise tomorrow errands with ću kupiti and ću odnijeti after the clinic visit"
+    ],
+    "culture": [
+      "Carry folder papers to clinics because doctors write notes certificates and referrals daily",
+      "Show recept politely at pharmacy counters and listen slowly to the medicine dose",
+      "See Mrvica vet certificate travel beside Ana papers in one careful errand folder"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "uvjerenje",
+      "english": "certificate",
+      "pronunciation": "yoo-VYEH-ren-yeh",
+      "partOfSpeech": "noun",
+      "example": "Ana je dobila uvjerenje od ljekara u klinici danas ujutro."
+    },
+    {
+      "bosnian": "ljekar",
+      "english": "doctor",
+      "pronunciation": "LYEH-kar",
+      "partOfSpeech": "noun",
+      "example": "Ljekar je pregledao Anu u klinici danas ujutro vrlo pažljivo ovdje."
+    },
+    {
+      "bosnian": "pacijent",
+      "english": "patient",
+      "pronunciation": "pah-TSEE-yent",
+      "partOfSpeech": "noun",
+      "example": "Pacijent čeka kod vrata klinike danas ujutro sa torbom papira."
+    },
+    {
+      "bosnian": "bolnica",
+      "english": "hospital",
+      "pronunciation": "BOL-nee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Ana je otišla u bolnicu jučer ujutro s torbom papira u ruci."
+    },
+    {
+      "bosnian": "apoteka",
+      "english": "pharmacy",
+      "pronunciation": "ah-POH-teh-kah",
+      "partOfSpeech": "noun",
+      "example": "Ana je kupila lijek u apoteci poslije klinike danas popodne ovdje."
+    },
+    {
+      "bosnian": "recept",
+      "english": "prescription",
+      "pronunciation": "REH-tsept",
+      "partOfSpeech": "noun",
+      "example": "Ana je pokazala recept farmaceutu na šalteru apoteke danas poslije."
+    },
+    {
+      "bosnian": "lijek",
+      "english": "medicine",
+      "pronunciation": "LEE-yek",
+      "partOfSpeech": "noun",
+      "example": "Ljekar je napisao ime lijeka na receptu za Anu danas ujutro ovdje."
+    },
+    {
+      "bosnian": "bol",
+      "english": "pain",
+      "pronunciation": "BOL",
+      "partOfSpeech": "noun",
+      "example": "Ana je rekla ljekaru da je bol jaka danas ujutro u klinici ovdje."
+    },
+    {
+      "bosnian": "temperatura",
+      "english": "temperature, fever",
+      "pronunciation": "tem-peh-rah-TOO-rah",
+      "partOfSpeech": "noun",
+      "example": "Ana je imala temperaturu jučer ujutro kod kuće u stanu danas rano."
+    },
+    {
+      "bosnian": "kašalj",
+      "english": "cough",
+      "pronunciation": "KAH-shal-y",
+      "partOfSpeech": "noun",
+      "example": "Ana je imala jak kašalj jučer ujutro kod kuće u svom stanu."
+    },
+    {
+      "bosnian": "prehlada",
+      "english": "a cold",
+      "pronunciation": "preh-LAH-dah",
+      "partOfSpeech": "noun",
+      "example": "Ana je imala prehladu jučer i kupila je lijek u apoteci danas."
+    },
+    {
+      "bosnian": "pregled",
+      "english": "examination, checkup",
+      "pronunciation": "PREH-gled",
+      "partOfSpeech": "noun",
+      "example": "Pregled kod ljekara trajao je kratko danas ujutro u klinici ovdje."
+    },
+    {
+      "bosnian": "uputnica",
+      "english": "referral",
+      "pronunciation": "oo-POOT-nee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Ljekar je dao Ani uputnicu za bolnicu danas ujutro u klinici ovdje."
+    },
+    {
+      "bosnian": "boljeti",
+      "english": "to hurt, to ache",
+      "pronunciation": "BOL-yeh-tee",
+      "partOfSpeech": "verb",
+      "example": "Anu je boljela glava jučer ujutro kod kuće u stanu cijeli dan."
+    },
+    {
+      "bosnian": "odmor",
+      "english": "rest",
+      "pronunciation": "OD-mor",
+      "partOfSpeech": "noun",
+      "example": "Ana je trebala odmor kod kuće danas poslije klinike i apoteke."
+    },
+    {
+      "bosnian": "zdravlje",
+      "english": "health",
+      "pronunciation": "ZDRAH-vlyeh",
+      "partOfSpeech": "noun",
+      "example": "Ana se osjeća bolje danas i zdravlje joj se popravlja kod kuće polako."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Imam temperaturu today and imala sam yesterday",
+      "explanation": "Present symptoms use imam plus an accusative noun and past symptoms use imala sam with jučer clearly. Ana says imam temperaturu danas when she feels hot today and she says imala sam temperaturu jučer for yesterday. The verb boljeti appears with glava me boli today and with glava me boljela yesterday in her story. Ana went to the clinic yesterday morning and carried a folder with papers for the doctor visit.\n\nMrvica had a checkup at the vet yesterday and Ana carried her certificate in the same folder today. The doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Tomorrow Ana will take the certificate to the language school and show it to the teacher there.\n\nAna says her head hurt yesterday but today she feels better and she drinks warm tea at home. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Say the symptom first in the present today and then retell yesterday with imala sam and boljela afterwards. A clear symptom sentence helps the doctor understand the pain quickly without guessing at the clinic door.",
+      "explanationBs": "Sadašnji simptomi koriste imam s akuzativom a prošli simptomi koriste imala sam s riječi jučer. Ana kaže imam temperaturu danas a za jučer kaže imala sam temperaturu jučer ovdje. Glagol boljeti stoji uz oblik glava me boli danas a uz oblik glava me boljela jučer. Ana je jučer otišla u kliniku i ponijela je torbu s papirima.\n\nMrvica je imala pregled kod veterinara jučer i Ana je ponijela njen papir. Ljekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Sutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici.\n\nAna kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Recite simptom prvo u sadašnjosti danas a jučer poslije prepričajte s imala sam i boljela u priči. Jasna rečenica o simptomu ljekaru pomaže razumjeti bol brzo na vratima klinike danas.",
+      "examples": [
+        {
+          "bosnian": "Imam temperaturu danas ujutro kod kuće u stanu.",
+          "english": "I have a temperature this morning at home in the flat."
+        },
+        {
+          "bosnian": "Imala sam temperaturu jučer ujutro kod kuće cijeli dan.",
+          "english": "I had a temperature yesterday morning at home all day."
+        },
+        {
+          "bosnian": "Glava me boli danas ujutro kod kuće u stanu ovdje.",
+          "english": "My head hurts this morning at home in the flat here."
+        },
+        {
+          "bosnian": "Glava me boljela jučer ujutro kod kuće cijeli dan ovdje.",
+          "english": "My head hurt yesterday morning at home all day here."
+        },
+        {
+          "bosnian": "Ana ima temperaturu danas a jučer je imala kašalj.",
+          "english": "Ana has a temperature today and yesterday she had a cough."
+        }
+      ]
+    },
+    {
+      "title": "Perfekt forms for clinic errands",
+      "explanation": "Book 2 perfekt joins sam si je smo ste or su with a past form ending in o la lo or li endings. Ana je otišla u kliniku jučer shows the feminine otišla beside je for Ana in the clinic story today. Emir je čekao kod vrata jučer shows the masculine čekao beside je for Emir in the same clinic errand story. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter.\n\nTomorrow Ana will take the certificate to the language school and show it to the teacher there. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café.\n\nAna will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words. Match the helper with the ending every time so Ana always takes la and Emir always takes o correctly. The plural helpers smo ste and su take li forms when several people finished the errand together today.",
+      "explanationBs": "Perfekt u drugoj knjizi spaja sam si je smo ste ili su s oblikom koji završava na o la ili li. Oblik ana je otišla u kliniku jučer pokazuje ženski oblik otišla uz je u Aninoj priči danas. Oblik emir je čekao kod vrata jučer pokazuje muški oblik čekao uz je u istoj priči danas. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru.\n\nSutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol.\n\nAna će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima. Uvijek spojite pomoćni glagol sa završetkom da Ana uvijek uzme la a Emir oblik o u govoru. Pomoćni oblici smo ste i su uzimaju oblike na li kad nekoliko ljudi zajedno završi posao danas.",
+      "examples": [
+        {
+          "bosnian": "Ana je otišla u kliniku jučer ujutro s torbom papira.",
+          "english": "Ana went to the clinic yesterday morning with a folder of papers."
+        },
+        {
+          "bosnian": "Emir je čekao kod vrata klinike jučer ujutro strpljivo.",
+          "english": "Emir waited by the clinic door yesterday morning patiently there."
+        },
+        {
+          "bosnian": "Mi smo kupili lijek u apoteci poslije klinike danas.",
+          "english": "We bought medicine at the pharmacy after the clinic today here."
+        },
+        {
+          "bosnian": "Vi ste platili recept na šalteru apoteke danas popodne ovdje.",
+          "english": "You paid for the prescription at the pharmacy counter this afternoon here."
+        },
+        {
+          "bosnian": "Oni su odnijeli papire u školu jezika danas ujutro rano.",
+          "english": "They carried the papers to the language school early this morning."
+        }
+      ]
+    },
+    {
+      "title": "At the pharmacy with a prescription",
+      "explanation": "At the pharmacy Ana shows the recept and asks for lijek with a polite molim vas at the counter today. The pharmacist je dao Ani lijek jučer and explained the dose slowly for Ana at the pharmacy counter today. Future promises use ću plus an infinitive as in sutra ću kupiti lijek u apoteci near her home today. Emir helped Ana carry the folder to the clinic and waited with her beside the door today.\n\nAmira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Ana will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words. Mrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully.\n\nAna feels tired today but she finished the clinic errand and she will sleep early tonight. Ana went to the clinic yesterday morning and carried a folder with papers for the doctor visit. Ask for the medicine politely first and listen to the dose carefully before you pay at the counter today. Tomorrow Ana will carry both the recept and the medicine home and she will rest without rushing today.",
+      "explanationBs": "U apoteci Ana pokazuje recept i molim vas pristojno traži lijek na šalteru apoteke danas. Farmaceut je dao Ani lijek jučer i objasnio je dozu polako na šalteru apoteke danas. Obećanja u budućnosti koriste ću s infinitivom kao u rečenici sutra ću kupiti lijek u apoteci. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom.\n\nAmira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Ana će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima. Mrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu.\n\nAna se osjeća umorno danas ali je završila kliniku i spavat će večeras. Ana je jučer otišla u kliniku i ponijela je torbu s papirima. Prvo pristojno zatražite lijek i poslušajte dozu pažljivo prije nego platite na šalteru danas. Sutra će Ana ponijeti kući recept i lijek i odmoriti se bez žurbe u stanu danas ovdje.",
+      "examples": [
+        {
+          "bosnian": "Ana je pokazala recept na šalteru apoteke danas poslije podne.",
+          "english": "Ana showed the prescription at the pharmacy counter this afternoon."
+        },
+        {
+          "bosnian": "Farmaceut je dao Ani lijek u maloj kesi danas poslije.",
+          "english": "The pharmacist gave Ana medicine in a small bag later today."
+        },
+        {
+          "bosnian": "Sutra ću kupiti lijek u apoteci blizu svog stana ovdje.",
+          "english": "Tomorrow I will buy medicine at the pharmacy near my flat here."
+        },
+        {
+          "bosnian": "Sutra ćemo odnijeti uvjerenje u školu jezika ujutro rano.",
+          "english": "Tomorrow we will take the certificate to the language school early."
+        },
+        {
+          "bosnian": "Ljekar će napisati recept za lijek poslije pregleda sutra.",
+          "english": "The doctor will write a prescription for medicine after the examination tomorrow."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Paperwork at the clinic and the pharmacy",
+    "body": "A clinic visit in Bosnia begins with papers because the doctor writes notes and certificates for patients. Ana carried her folder to the clinic yesterday and the nurse checked her name on the list there. The same folder held Mrvica certificate from the vet so Ana carried two sets of papers today. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café.\n\nAna will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words. Mrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully. Ana feels tired today but she finished the clinic errand and she will sleep early tonight. Ana went to the clinic yesterday morning and carried a folder with papers for the doctor visit. Mrvica had a checkup at the vet yesterday and Ana carried her certificate in the same folder today.\n\nThe doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Tomorrow Ana will take the certificate to the language school and show it to the teacher there. Carry the health card and the recept together because the clinic and the pharmacy both ask for papers. A polite molim vas at the counter makes paperwork errands calmer for patients and staff members alike. Ana finished the errand with medicine in her bag and warm tea waiting at the café table afterwards.",
+    "bodyBs": "Posjeta klinici u Bosni počinje s papirima jer ljekar piše bilješke i uvjerenja za pacijente danas. Ana je jučer ponijela torbu s papirima u kliniku a sestra je provjerila njeno ime na listi. Ista torba držala je uvjerenje za Mrvicu od veterinara pa je Ana nosila dva skupa papira danas. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol.\n\nAna će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima. Mrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu. Ana se osjeća umorno danas ali je završila kliniku i spavat će večeras. Ana je jučer otišla u kliniku i ponijela je torbu s papirima. Mrvica je imala pregled kod veterinara jučer i Ana je ponijela njen papir.\n\nLjekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Sutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici. Nosite zdravstvenu karticu i recept zajedno jer klinika i apoteka obje traže papire danas ovdje. Pristojno molim vas na šalteru poslove s papirima čini mirnijim i za pacijente i za osoblje. Ana je posao završila s lijekom u torbi a čaj ju je čekao za stolom u kafiću poslije danas.",
+    "imageId": "hero-at-the-vet-s-5"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Symptoms today and yesterday",
+      "body": "Start with the symptom that troubles you today before you explain yesterday pain to the doctor at the clinic. Imam temperaturu danas is a present sentence and imala sam temperaturu jučer retells the fever yesterday clearly. Glava me boli joins the pronoun me before boli and glava me boljela carries yesterday pain clearly afterwards. The doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Tomorrow Ana will take the certificate to the language school and show it to the teacher there.\n\nAna says her head hurt yesterday but today she feels better and she drinks warm tea at home. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Ana will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words.\n\nMrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully. Ana feels tired today but she finished the clinic errand and she will sleep early tonight. Practise both tenses aloud with your own symptom from today and one finished symptom from yesterday morning. The doctor listens better when present symptoms and past symptoms stand in separate clear sentences today. Write imam and imala sam beside your symptoms in the notebook before the next clinic visit tomorrow morning.",
+      "bodyBs": "Počnite sa simptomom koji vas danas muči prije nego ljekaru objasnite jučerašnju bol u klinici. Oblik imam temperaturu danas rečenica je u sadašnjosti a imala sam temperaturu jučer pripovijeda jučer. Oblik glava me boli zamjenicu me stavlja prije boli a oblik glava me boljela nosi jučerašnju bol. Ljekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Sutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici.\n\nAna kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Ana će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima.\n\nMrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu. Ana se osjeća umorno danas ali je završila kliniku i spavat će večeras. Vježbajte oba vremena naglas sa sopstvenim simptomom od danas i jednim završenim simptomom od jučer. Ljekar bolje sluša kad sadašnji i prošli simptomi stoje u zasebnim jasnim rečenicama danas u klinici. Oblike imam i imala sam upišite uz simptome u bilježnicu prije sljedeće posjete klinici sutra ujutro.",
+      "tips": [
+        "Say imam temperaturu today and imala sam temperaturu yesterday with the time word standing clearly.",
+        "Put me before boli in glava me boli so the head pain sentence sounds natural at the clinic.",
+        "Separate the today symptom and the yesterday symptom so the doctor hears the story in order."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Perfect forms carry the errand",
+      "body": "Tell the errand in order with otišla sam kupila sam and platila sam for Ana finished actions yesterday. Emir je pomogao Ani and Emir je čekao show masculine forms beside the same feminine clinic story today. The helpers sam si je smo ste and su stay before the past form in every correct Book 2 sentence today. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Ana will rest at home today and tomorrow she will buy fruit at the market near her flat.\n\nThe pharmacist gave Ana the medicine in a small bag and explained the dose in simple words. Mrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully. Ana feels tired today but she finished the clinic errand and she will sleep early tonight. Ana went to the clinic yesterday morning and carried a folder with papers for the doctor visit. Mrvica had a checkup at the vet yesterday and Ana carried her certificate in the same folder today.\n\nThe doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Swap Ana and Emir in the same errand sentences and listen for la beside Ana and o beside Emir clearly. Ask šta se dogodilo at home and answer with past forms from the clinic and pharmacy errands today. A finished errand retold in order proves the perfekt better than a memorised ending list alone today.",
+      "bodyBs": "Priču o poslu recite redom s otišla sam kupila sam i platila sam za Anine završene radnje jučer. Oblik emir je pomogao Ani i emir je čekao pokazuju muške oblike uz istu žensku priču klinike danas. Pomoćni oblici sam si je smo ste i su stoje prije oblika u prošlom vremenu u svakoj rečenici danas. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Ana će se odmoriti kod kuće a sutra će kupiti voće na pijaci.\n\nFarmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima. Mrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu. Ana se osjeća umorno danas ali je završila kliniku i spavat će večeras. Ana je jučer otišla u kliniku i ponijela je torbu s papirima. Mrvica je imala pregled kod veterinara jučer i Ana je ponijela njen papir.\n\nLjekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Zamijenite Anu i Emira u istim rečenicama posla i slušajte la uz Anu a o uz Emira u govoru pažljivo. Kod kuće pitajte šta se dogodilo i odgovorite oblicima iz klinike i apoteke u govoru danas ovdje. Završen posao prepričan redom dokazuje perfekt bolje od same liste završetaka napamet danas ovdje.",
+      "tips": [
+        "Keep sam si je smo ste and su before the past form in every clinic errand sentence today.",
+        "Swap Ana feminine la forms with Emir masculine o forms inside the same story aloud.",
+        "Retell otišla kupila and platila in order so the errand sounds finished and clear."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana carries two certificates",
+      "body": "Ana left the café with two folders because her own clinic paper travelled beside Mrvica certificate today. At the clinic the doctor examined Ana and wrote her uvjerenje while her Mrvica document stayed safely inside. In the pharmacy Ana bought the medicine after the clinic and read the dose label slowly at home afterwards. Mrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully. Ana feels tired today but she finished the clinic errand and she will sleep early tonight. Ana went to the clinic yesterday morning and carried a folder with papers for the doctor visit.\n\nMrvica had a checkup at the vet yesterday and Ana carried her certificate in the same folder today. The doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Tomorrow Ana will take the certificate to the language school and show it to the teacher there. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home.\n\nEmir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Ana closed the folder with both certificates inside and thanked Emir for waiting beside the door today. Tomorrow Ana will show her certificate at the language school and will keep Mrvica paper in the folder. Two small certificates therefore taught Ana the whole paperwork errand in one calm morning today.",
+      "bodyBs": "Ana je iz kafića izašla s dvije torbe jer je njen papir iz klinike putovao uz Mrvicino uvjerenje. U klinici je ljekar pregledao Anu i napisao njeno uvjerenje dok je Mrvicin papir ostao u torbi. U apoteci je Ana kupila lijek poslije klinike i polako pročitala naljepnicu s dozom kod kuće. Mrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu. Ana se osjeća umorno danas ali je završila kliniku i spavat će večeras. Ana je jučer otišla u kliniku i ponijela je torbu s papirima.\n\nMrvica je imala pregled kod veterinara jučer i Ana je ponijela njen papir. Ljekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Sutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće.\n\nEmir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Ana je zatvorila torbu s oba uvjerenja unutra i zahvalila je Emiru na čekanju kod vrata danas. Sutra će Ana pokazati svoje uvjerenje u školi jezika a Mrvicin papir ostat će u torbi kod kuće. Dva mala uvjerenja zato su Anu naučila cijeli posao s papirima u jednom mirnom jutru danas ovdje.",
+      "tips": [
+        "Carry Ana clinic paper and Mrvica vet paper in one folder so neither certificate gets lost.",
+        "Show the recept at the pharmacy yourself and repeat the dose words softly at home afterwards.",
+        "Close the day by telling the errand again with otišla kupila and platila in order."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Ljekarska uvjerenja",
+    "setting": "Later that morning Ana returns to the café with her folder from the clinic and a small pharmacy bag in her hand. Amira sees the recept and the medicine beside the cup of tea on the table. Emir asks about fever and cough while Mrvica certificate from the vet rests in the same folder. Ana retells the clinic visit, the pharmacy counter, and the medicine dose in clear past tense sentences for her friends at the table.",
+    "imageId": "conversation-druggist-s-store-at-burnaby-village-museum",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Otišla sam u kliniku jučer ujutro s torbom papira u ruci pažljivo.",
+        "english": "I went to the clinic yesterday morning with a folder of papers carefully in my hand."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da li si imala temperaturu jučer ujutro kod kuće cijeli dan?",
+        "english": "Did you have a temperature yesterday morning at home all day long yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Imala sam temperaturu jučer ujutro i glava me boljela cijeli dan.",
+        "english": "I had a temperature yesterday morning and my head hurt all day long here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Da li je ljekar pregledao tebe danas ujutro u klinici pažljivo?",
+        "english": "Did the doctor examine you carefully this morning in the clinic there yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ljekar je pregledao mene danas i napisao je uvjerenje za školu.",
+        "english": "The doctor examined me today and wrote a certificate for the school there."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Da li si kupila lijek u apoteci poslije klinike danas popodne?",
+        "english": "Did you buy the medicine at the pharmacy after the clinic this afternoon yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Kupila sam lijek u apoteci i platila sam recept na šalteru danas.",
+        "english": "I bought the medicine at the pharmacy and paid the prescription at the counter today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Gdje si stavila recept poslije apoteke danas popodne kod kuće?",
+        "english": "Where did you put the prescription after the pharmacy this afternoon at home yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Stavila sam recept u torbu s uvjerenjem i ponijela sam ga kući.",
+        "english": "I put the prescription in the folder with the certificate and carried it home."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mrvica je imala pregled kod veterinara jučer ujutro u ambulanti.",
+        "english": "Mrvica had an examination at the vet yesterday morning in the small clinic."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mrvicin papir je u istoj torbi s mojim uvjerenjem iz klinike danas.",
+        "english": "Mrvica paper is in the same folder with my certificate from the clinic today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Odmorit ćeš se kod kuće sutra i piti ćeš topli čaj cijeli dan.",
+        "english": "You will rest at home tomorrow and you will drink warm tea all day long."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam što ste mi pomogli oko papira danas ujutro u kafiću.",
+        "english": "Thank you for helping me with the papers today this morning in the café yourselves."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the health word",
+      "prompt": "Match each health word to its meaning from the clinic errand.",
+      "items": [
+        {
+          "left": "uvjerenje",
+          "right": "certificate"
+        },
+        {
+          "left": "ljekar",
+          "right": "doctor"
+        },
+        {
+          "left": "pacijent",
+          "right": "patient"
+        },
+        {
+          "left": "bolnica",
+          "right": "hospital"
+        },
+        {
+          "left": "apoteka",
+          "right": "pharmacy"
+        },
+        {
+          "left": "recept",
+          "right": "prescription"
+        },
+        {
+          "left": "lijek",
+          "right": "medicine"
+        },
+        {
+          "left": "bol",
+          "right": "pain"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the past form",
+      "prompt": "Match each past form to the person it describes in the errand story.",
+      "items": [
+        {
+          "left": "otišla",
+          "right": "she went, feminine singular"
+        },
+        {
+          "left": "čekao",
+          "right": "he waited, masculine singular"
+        },
+        {
+          "left": "imala",
+          "right": "she had, feminine singular"
+        },
+        {
+          "left": "dao",
+          "right": "he gave, masculine singular"
+        },
+        {
+          "left": "kupila",
+          "right": "she bought, feminine singular"
+        },
+        {
+          "left": "platila",
+          "right": "she paid, feminine singular"
+        },
+        {
+          "left": "napisao",
+          "right": "he wrote, masculine singular"
+        },
+        {
+          "left": "će kupiti",
+          "right": "she will buy, future"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write certificate in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "uvjerenje"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write doctor in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "ljekar"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write patient in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "pacijent"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write hospital in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "bolnica"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write pharmacy in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "apoteka"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write prescription in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "recept"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write medicine in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "lijek"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write pain in Bosnian for the lesson word.",
+      "hint": "Use the vocabulary word from this lesson",
+      "answer": "bol"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write went for a woman in Ana je ___ u kliniku jučer.",
+      "hint": "Feminine form otišla",
+      "answer": "otišla"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write waited for a man in Emir je ___ kod vrata klinike.",
+      "hint": "Masculine form čekao",
+      "answer": "čekao"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write I had for Ana in Jučer sam ___ temperaturu kod kuće.",
+      "hint": "Feminine form imala",
+      "answer": "imala"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write he gave in Farmaceut je ___ Ani lijek danas.",
+      "hint": "Masculine form dao",
+      "answer": "dao"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write I will buy in Sutra ću ___ lijek u apoteci.",
+      "hint": "Infinitive kupiti after ću",
+      "answer": "kupiti"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write she bought in Ana je ___ lijek u apoteci danas.",
+      "hint": "Feminine form kupila",
+      "answer": "kupila"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write she showed in Ana je ___ recept na šalteru danas.",
+      "hint": "Feminine form pokazala",
+      "answer": "pokazala"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write I went to the clinic yesterday morning in Bosnian.",
+      "hint": "Otišla sam u kliniku plus jučer ujutro",
+      "answer": "Otišla sam u kliniku jučer ujutro."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I had a temperature yesterday at home in Bosnian.",
+      "hint": "Imala sam temperaturu plus jučer kod kuće",
+      "answer": "Imala sam temperaturu jučer kod kuće."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write tomorrow I will buy medicine in the pharmacy in Bosnian.",
+      "hint": "Sutra ću kupiti lijek plus u apoteci",
+      "answer": "Sutra ću kupiti lijek u apoteci."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "A folder carries the whole clinic story",
+      "body": "Ana carried one folder to the clinic because certificates and recepti travel safest together in paper. The folder held her clinic certificate and Mrvica vet paper because both errands happened yesterday morning. Mrvica had a checkup at the vet yesterday and Ana carried her certificate in the same folder today. The doctor asked Ana about the fever and the cough and wrote clear notes on the certificate for her. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter.\n\nTomorrow Ana will take the certificate to the language school and show it to the teacher there. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home. Learners who carry papers together rarely forget the recept at the pharmacy counter afterwards today. Ana now checks the folder before she leaves because paper order makes clinic mornings calmer.",
+      "bodyBs": "Ana je nosila jednu torbu u kliniku jer uvjerenja i recepti najsigurnije putuju zajedno u papiru. Torba je držala njeno uvjerenje iz klinike i Mrvicin papir od veterinara jer su oba posla bila jučer. Mrvica je imala pregled kod veterinara jučer i Ana je ponijela njen papir. Ljekar je pitao Anu o temperaturi i kašlju i napisao je bilješke na uvjerenju. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru.\n\nSutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Učenici koji papire nose zajedno recept u apoteci poslije rijetko zaboravljaju na šalteru danas. Ana sada provjerava torbu prije polaska jer red u papirima jutra u klinici čini mirnijim.",
+      "imageId": "funfact-at-the-vet-s-6-explored-september-17-2014"
+    },
+    {
+      "title": "Temperature words change with yesterday",
+      "body": "Temperature stories need time words because imam today and imala sam yesterday describe different fevers clearly. Ana told the doctor jučer sam imala temperaturu and danas nemam temperaturu in two clear sentences. Ana bought medicine at the pharmacy after the clinic and paid for the medicine at the counter. Tomorrow Ana will take the certificate to the language school and show it to the teacher there. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home.\n\nEmir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Time words jučer and danas therefore carry tense meaning beside the symptom noun in every sentence today. Say both fever sentences aloud before a clinic visit and the real visit will feel easier afterwards.",
+      "bodyBs": "Priče o temperaturi trebaju riječi za vrijeme jer imam danas i imala sam jučer opisuju različite groznice. Ana je ljekaru rekla jučer sam imala temperaturu a danas nemam temperaturu u dvije jasne rečenice. Ana je kupila lijek u apoteci poslije klinike i platila je lijek na šalteru. Sutra će Ana odnijeti uvjerenje u školu jezika i pokazat će ga nastavnici. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće.\n\nEmir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Riječi za vrijeme jučer i danas zato nose značenje vremena uz imenicu simptoma u svakoj rečenici. Obje rečenice o groznici recite naglas prije posjete klinici i stvarna posjeta bit će lakša poslije."
+    },
+    {
+      "title": "The pharmacy counter speaks politely",
+      "body": "Molim vas opens pharmacy requests softly because busy counters serve tired patients who wait with folders. Ana showed her recept at the counter and asked for the medicine politely in the pharmacy today. Ana says her head hurt yesterday but today she feels better and she drinks warm tea at home. Emir helped Ana carry the folder to the clinic and waited with her beside the door today. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café.\n\nAna will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words. Listening to the dose slowly protects the patient because medicine words matter more than speed today. Ana repeated the dose words softly at home and tomorrow she will take the medicine more calmly.",
+      "bodyBs": "Izraz molim vas otvara zahtjeve u apoteci meko jer prometni šalteri služe umorne pacijente s torbama. Ana je pokazala recept na šalteru i pristojno zatražila lijek u apoteci danas poslije podne. Ana kaže da ju je glava boljela jučer ali se osjeća bolje kod kuće. Emir je pomogao Ani ponijeti torbu do klinike i čekao je s njom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol.\n\nAna će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima. Polako slušanje doze pacijenta štiti jer riječi o lijeku vrijede više od brzine na šalteru danas. Ana je kod kuće tiho ponovila riječi doze i sutra će lijek uzimati mirnije nego danas."
+    },
+    {
+      "title": "Mrvica certificate joins the errand",
+      "body": "Mrvica vet visit created paperwork because animals also need certificates after an examination in Bosnia. Ana carried Mrvica paper beside her own clinic certificate and laughed with Emir at the café table. Amira cooked warm soup for Ana in the kitchen and brought tea to the table in the café. Ana will rest at home today and tomorrow she will buy fruit at the market near her flat. The pharmacist gave Ana the medicine in a small bag and explained the dose in simple words.\n\nMrvica slept in her basket after the vet visit and Ana put the paper in the folder carefully. Ana feels tired today but she finished the clinic errand and she will sleep early tonight. Two certificates in one folder taught Ana that Bosnian errands often travel in friendly pairs today. Mrvica slept after her checkup while Ana filed both papers carefully for the language school tomorrow.",
+      "bodyBs": "Pregled kod veterinara stvorio je papire za Mrvicu jer i životinje trebaju uvjerenja poslije pregleda. Ana je Mrvicin papir nosila uz svoje uvjerenje iz klinike i smijala se s Emirom za stolom. Amira je skuhala toplu supu za Anu u kuhinji i donijela čaj za stol. Ana će se odmoriti kod kuće a sutra će kupiti voće na pijaci. Farmaceut je dao Ani lijek u kesi i objasnio je dozu jednostavnim riječima.\n\nMrvica je spavala u korpi poslije pregleda i Ana je stavila papir u torbu. Ana se osjeća umorno danas ali je završila kliniku i spavat će večeras. Dva uvjerenja u jednoj torbi Anu su naučila da poslovi u Bosni često putuju u prijateljskim parovima. Mrvica je spavala poslije svog pregleda dok je Ana oba papira pažljivo spremila za školu sutra."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 25"
+    },
+    {
+      "label": "Next. Lesson 26. Stan na mjesec",
+      "url": "/learn",
+      "note": "A flat search comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 25 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does uvjerenje mean in this lesson scene with Ana today?",
+        "options": [
+          "certificate",
+          "doctor",
+          "prescription",
+          "cough"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uvjerenje means certificate and the lesson sentence ana je dobila uvjerenje od ljekara u klinici danas ujutro shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "What does ljekar mean in this lesson scene with Ana today?",
+        "options": [
+          "pharmacy",
+          "doctor",
+          "temperature, fever",
+          "referral"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ljekar means doctor and the lesson sentence ljekar je pregledao Anu u klinici danas ujutro vrlo pažljivo ovdje shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "What does pacijent mean in this lesson scene with Ana today?",
+        "options": [
+          "pain",
+          "examination, checkup",
+          "patient",
+          "health"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pacijent means patient and the lesson sentence pacijent čeka kod vrata klinike danas ujutro sa torbom papira shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "question": "What does bolnica mean in this lesson scene with Ana today?",
+        "options": [
+          "a cold",
+          "rest",
+          "patient",
+          "hospital"
+        ],
+        "correctIndex": 3,
+        "explanation": "Bolnica means hospital and the lesson sentence ana je otišla u bolnicu jučer ujutro s torbom papira u ruci shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q5",
+        "question": "What does apoteka mean in this lesson scene with Ana today?",
+        "options": [
+          "pharmacy",
+          "to hurt, to ache",
+          "doctor",
+          "prescription"
+        ],
+        "correctIndex": 0,
+        "explanation": "Apoteka means pharmacy and the lesson sentence ana je kupila lijek u apoteci poslije klinike danas popodne ovdje shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "What does recept mean in this lesson scene with Ana today?",
+        "options": [
+          "certificate",
+          "prescription",
+          "pharmacy",
+          "temperature, fever"
+        ],
+        "correctIndex": 1,
+        "explanation": "Recept means prescription and the lesson sentence ana je pokazala recept farmaceutu na šalteru apoteke danas poslije shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "What does lijek mean in this lesson scene with Ana today?",
+        "options": [
+          "hospital",
+          "pain",
+          "medicine",
+          "examination, checkup"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lijek means medicine and the lesson sentence ljekar je napisao ime lijeka na receptu za Anu danas ujutro ovdje shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "What does bol mean in this lesson scene with Ana today?",
+        "options": [
+          "medicine",
+          "a cold",
+          "rest",
+          "pain"
+        ],
+        "correctIndex": 3,
+        "explanation": "Bol means pain and the lesson sentence ana je rekla ljekaru da je bol jaka danas ujutro u klinici ovdje shows it in daily speech. Ana uses that word with Emir and Amira in the café and on the errand afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which sentence correctly says that Ana went to the clinic yesterday morning?",
+        "options": [
+          "Ana je otišao u kliniku jučer ujutro",
+          "Ana je otišla u kliniku jučer ujutro",
+          "Ana sam otišla u kliniku jučer ujutro",
+          "Ana si otišla u kliniku jučer ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je otišla u kliniku jučer ujutro s torbom papira matches a feminine subject with je and otišla. The folder travels with her because clinic paperwork needs certificates and notes today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly says that Emir waited by the clinic door yesterday?",
+        "options": [
+          "Emir je čekao kod vrata klinike jučer",
+          "Emir je čekala kod vrata klinike jučer",
+          "Emir je čekali kod vrata klinike jučer",
+          "Emir sam čekao kod vrata klinike jučer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir je čekao kod vrata klinike jučer ujutro strpljivo matches a masculine waiter with čekao in the sentence. He helped Ana carry the folder and waited beside the clinic door that day.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which sentence correctly says that we bought medicine at the pharmacy today?",
+        "options": [
+          "Mi smo kupila lijek u apoteci danas",
+          "Mi smo kupile lijek u apoteci danas",
+          "Mi smo kupili lijek u apoteci danas",
+          "Mi je smo kupili lijek u apoteci danas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mi smo kupili lijek u apoteci poslije klinike danas uses smo with kupili for a mixed buying group. Ana bought her medicine there after the clinic examination and payment together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which sentence correctly says that you paid the prescription at the counter today?",
+        "options": [
+          "Vi ste platila recept na šalteru danas",
+          "Vi ste platili recept na šalteru danas",
+          "Vi ste platilo recept na šalteru danas",
+          "Vi sam ste platili recept na šalteru danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vi ste platili recept na šalteru apoteke danas uses ste with platili for a plural paying group today. The recept stayed in the folder after payment at the busy pharmacy counter.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "How do you correctly say that Ana has a temperature today at home?",
+        "options": [
+          "Ana imam temperaturu danas kod kuće",
+          "Ana imaš temperaturu danas kod kuće",
+          "Ana ima temperaturu danas kod kuće",
+          "Ana imaju temperaturu danas kod kuće"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ana ima temperaturu danas kod kuće uses ima for she has in the present tense sentence today. Jučer je imala kašalj then retells yesterday cough with the past feminine form afterwards.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which future sentence correctly promises medicine bought tomorrow?",
+        "options": [
+          "Sutra ću kupila lijek u apoteci",
+          "Sutra ću kupiti lijek u apoteci",
+          "Sutra ću kupio lijek u apoteci",
+          "Sutra sam ću kupiti lijek u apoteci"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sutra ću kupiti lijek u apoteci blizu stana uses ću plus the infinitive kupiti for a future promise. Ana will buy the medicine tomorrow after resting at home today with warm tea.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which sentence correctly says that her head hurt yesterday all day?",
+        "options": [
+          "Glava me boli jučer kod kuće cijeli dan",
+          "Glava me boljela jučer kod kuće cijeli dan",
+          "Glava me bolim jučer kod kuće cijeli dan",
+          "Glava me bolesti jučer kod kuće cijeli dan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Glava me boljela jučer kod kuće cijeli dan uses boljela for past head pain with me before the verb. Glava me boli danas ujutro then describes present pain at home in the flat.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which sentence correctly says that Ana showed the prescription today?",
+        "options": [
+          "Ana je pokazao recept na šalteru danas",
+          "Ana je pokazala recept na šalteru danas",
+          "Ana je pokazali recept na šalteru danas",
+          "Ana sam pokazala recept na šalteru danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je pokazala recept na šalteru apoteke danas poslije uses pokazala with je for a feminine presenter. She then listened to the dose slowly before paying at that counter today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Why does Ana carry Mrvica paper beside her own clinic certificate in the story?",
+        "options": [
+          "Because both errands needed papers",
+          "Because the vet sells medicine",
+          "Because the folder was empty",
+          "Because Emir asked loudly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana carried Mrvica certificate beside her clinic certificate because both visits created paperwork yesterday. The vet examination and the doctor examination therefore travelled in one careful folder today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does bolnica mean in the referral part of this lesson today?",
+        "options": [
+          "Pharmacy shelf",
+          "Hospital building",
+          "Medicine dose",
+          "Health folder"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bolnica means a hospital and ljekar je dao Ani uputnicu za bolnicu danas ujutro u klinici shows the referral. Ana je otišla u bolnicu jučer ujutro s torbom papira shows the same destination word afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "How does Amira respond to Ana tired day after the clinic errand in the dialogue?",
+        "options": [
+          "She orders more errands",
+          "She tells Ana to rest tomorrow",
+          "She hides the folder",
+          "She breaks a cup"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira says odmorit ćeš se kod kuće sutra i piti ćeš topli čaj cijeli dan after the clinic errand story. That future promise tells Ana to rest at home tomorrow instead of rushing through more paperwork.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What should a learner do first at a busy pharmacy counter in this lesson?",
+        "options": [
+          "Shout the medicine name",
+          "Show recept politely first",
+          "Hide the prescription",
+          "Leave without listening"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je pokazala recept na šalteru apoteke danas poslije podne opens the pharmacy visit politely at the counter. She then asks for lijek with molim vas and listens to the dose before payment.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "Which line correctly asks whether Ana bought medicine after the clinic?",
+        "options": [
+          "Da li si kupila lijek u apoteci poslije klinike",
+          "Da li si kupiti lijek u apoteci poslije klinike",
+          "Da li sam kupila lijek u apoteci poslije klinike",
+          "Da li je kupila lijek u apoteci poslije klinike"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da li si kupila lijek u apoteci poslije klinike danas popodne asks a woman about buying with li after da. Ana answers kupila sam lijek u apoteci and confirms the finished pharmacy purchase today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "Why do jučer and danas matter beside symptom nouns in this lesson?",
+        "options": [
+          "They name the pharmacy",
+          "They carry the tense meaning",
+          "They close the folder",
+          "They describe Mrvica"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jučer sam imala temperaturu uses jučer for yesterday fever while imam temperaturu danas describes present fever. Time words therefore help the doctor hear whether pain is present today or finished yesterday.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "What does odmor mean when Amira sends Ana home to rest tomorrow?",
+        "options": [
+          "A hospital corridor",
+          "Rest at home",
+          "A medicine bag",
+          "A clinic folder"
+        ],
+        "correctIndex": 1,
+        "explanation": "Odmor means rest and ana je trebala odmor kod kuće danas poslije klinike i apoteke names her need today. Amira then promises warm tea and home rest for tomorrow after the finished errands.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q24",
+        "question": "What does the lesson teach about Bosnian paperwork errands overall?",
+        "options": [
+          "Carry papers together calmly",
+          "Forget recepti at home",
+          "Rush past pharmacy counters",
+          "Hide certificates in baskets"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana learns to carry uvjerenje and recept together because clinics and pharmacies both ask for papers daily. One organised folder therefore turns two certificate errands into one calm Bosnian morning story.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "uvjerenje",
+      "english": "certificate",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "ljekar",
+      "english": "doctor",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "pacijent",
+      "english": "patient",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "bolnica",
+      "english": "hospital",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "apoteka",
+      "english": "pharmacy",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "recept",
+      "english": "prescription",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "lijek",
+      "english": "medicine",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "bol",
+      "english": "pain",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "temperatura",
+      "english": "temperature, fever",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "kašalj",
+      "english": "cough",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "prehlada",
+      "english": "a cold",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "pregled",
+      "english": "examination, checkup",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "uputnica",
+      "english": "referral",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "boljeti",
+      "english": "to hurt, to ache",
+      "partOfSpeech": "verb",
+      "day": 25
+    },
+    {
+      "bosnian": "odmor",
+      "english": "rest",
+      "partOfSpeech": "noun",
+      "day": 25
+    },
+    {
+      "bosnian": "zdravlje",
+      "english": "health",
+      "partOfSpeech": "noun",
+      "day": 25
+    }
+  ],
+  "images": [
+    {
+      "id": "hero-at-the-vet-s-5",
+      "alt": "Kilim palette polygon painting of a veterinarian examining a cat on a clinic table.",
+      "localPath": "/images/book2/day-25-hero-at-the-vet-s-5.png",
+      "sourceUrl": "https://live.staticflickr.com/3911/15082262507_e80329e533_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/28652129@N06/15082262507",
+      "author": "Anne Worner",
+      "license": "CC BY-SA 2.0",
+      "credit": "Vet clinic examination"
+    },
+    {
+      "id": "conversation-druggist-s-store-at-burnaby-village-museum",
+      "alt": "Kilim palette polygon painting of medicine shelves inside a pharmacy drug store.",
+      "localPath": "/images/book2/day-25-conversation-druggist-s-store-at-burnaby-village-museum.png",
+      "sourceUrl": "https://live.staticflickr.com/5485/11594773005_f2244d2ec0_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/95142644@N00/11594773005",
+      "author": "Ruth and Dave",
+      "license": "CC BY 2.0",
+      "credit": "Pharmacy shelves"
+    },
+    {
+      "id": "detail-clearrx-prescription-bottles",
+      "alt": "Kilim palette polygon painting of prescription bottles lined up at a pharmacy.",
+      "localPath": "/images/book2/day-25-detail-clearrx-prescription-bottles.png",
+      "sourceUrl": "https://live.staticflickr.com/43/122164551_52a6e42357_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/95998224@N00/122164551",
+      "author": "bartsz",
+      "license": "CC BY 2.0",
+      "credit": "Prescription bottles"
+    },
+    {
+      "id": "funfact-at-the-vet-s-6-explored-september-17-2014",
+      "alt": "Kilim palette polygon painting of a sleeping cat stretched on a shiny veterinary examination table.",
+      "localPath": "/images/book2/day-25-funfact-at-the-vet-s-6-explored-september-17-2014.png",
+      "sourceUrl": "https://live.staticflickr.com/3924/15082272697_2bbc919f30_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/28652129@N06/15082272697",
+      "author": "Anne Worner",
+      "license": "CC BY-SA 2.0",
+      "credit": "Cat at the vet"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from earlier lessons before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      },
+      {
+        "bosnian": "Doviđenja! Vidimo se sutra ujutro ovdje.",
+        "english": "Goodbye! We will see each other tomorrow morning here."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Tell today symptoms with imam and yesterday symptoms with imala sam at the clinic door.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write otišla čekao kupila dao and platila beside Ana and Emir correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite partneru simptome danas i jučer i odgovorite s imam i imala sam redom naglas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every recept and uvjerenje without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

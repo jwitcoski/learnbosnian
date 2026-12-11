@@ -6,306 +6,419 @@
   "theme": "Holiday lights and inclusive greetings",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana practices Bajram, Božić, and New Year greetings under Ferhadija lights.",
   "learningGoals": {
     "vocabulary": [
-      "Offer Bajram, Božić, and New Year greetings.",
-      "Name lights, candles, markets, gifts, and cards.",
-      "Use family and together words in holiday talk."
+      "Name praznik, Bajram, Božić, and Nova godina as the four holiday words that carry every winter greeting today",
+      "Say sretan with masculine holidays and sretna with Nova godina without mixing the happy word forms today",
+      "Buy a čestitka and a dar at the market stall with molim vas and hvala in full polite sentences today"
     ],
     "grammar": [
-      "Match sretan and sretna to the holiday phrase.",
-      "Use Čestitam plus a holiday name.",
-      "Keep inclusive present-tense wishes ready."
+      "Match sretan to Bajram, Božić, and praznik, and match sretna to the feminine phrase Nova godina in greetings",
+      "Congratulate with čestitam plus the holiday name, as in čestitam Bajram and čestitam Novu godinu today",
+      "Celebrate together with slavimo zajedno and wish everyone well with sretan praznik svima at the table today"
     ],
     "culture": [
-      "Walk Ferhadija during lighted holiday evenings.",
-      "Recognize mosque and cathedral landmarks in one city center.",
-      "Practice pluralism as a real skill when you choose a greeting."
+      "See Ferhadija as the holiday promenade where mosque, cathedral, markets, and neighbours share one lit street",
+      "Understand why inclusive greetings for Bajram, Božić, and New Year travel together through one winter market",
+      "Meet svijeće, svjetla, and čestitke as the small warm objects that carry wishes from hand to hand today"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "praznik",
       "english": "holiday",
-      "pronunciation": "PRAZ-neek",
+      "pronunciation": "PRAHZ-neek",
       "partOfSpeech": "noun",
-      "example": "Danas je praznik."
+      "example": "Praznik je radost za porodicu i prijatelje danas."
     },
     {
       "bosnian": "Bajram",
-      "english": "Eid",
-      "pronunciation": "BAI-ram",
-      "partOfSpeech": "noun",
-      "example": "Sretan Bajram!"
+      "english": "Bajram (Eid holidays)",
+      "pronunciation": "BYE-rahm",
+      "partOfSpeech": "proper noun",
+      "example": "Bajram je praznik porodice i Amira čestita Bajram Ani danas."
     },
     {
       "bosnian": "Božić",
       "english": "Christmas",
-      "pronunciation": "BO-zheech",
-      "partOfSpeech": "noun",
-      "example": "Sretan Božić!"
+      "pronunciation": "BOH-zheech",
+      "partOfSpeech": "proper noun",
+      "example": "Božić je praznik porodice i Emir čestita Božić Amiri danas."
     },
     {
       "bosnian": "Nova godina",
       "english": "New Year",
-      "pronunciation": "NO-va go-DEE-na",
-      "partOfSpeech": "noun phrase",
-      "example": "Sretna Nova godina!"
+      "pronunciation": "NOH-vah GOH-dee-nah",
+      "partOfSpeech": "phrase",
+      "example": "Nova godina je praznik svih ljudi u gradu danas."
     },
     {
       "bosnian": "sretan",
       "english": "happy (m.)",
-      "pronunciation": "SREH-tan",
+      "pronunciation": "SREH-tahn",
       "partOfSpeech": "adjective",
-      "example": "Sretan praznik!"
+      "example": "Sretan Bajram je lijepa želja za porodicu danas."
     },
     {
       "bosnian": "sretna",
       "english": "happy (f.)",
-      "pronunciation": "SREH-tna",
+      "pronunciation": "SREH-tnah",
       "partOfSpeech": "adjective",
-      "example": "Sretna Nova godina!"
+      "example": "Sretna Nova godina je lijepa želja za sve ljude danas."
     },
     {
       "bosnian": "čestitka",
       "english": "greeting card",
-      "pronunciation": "ches-TEET-ka",
+      "pronunciation": "ches-TEET-kah",
       "partOfSpeech": "noun",
-      "example": "Imam čestitku."
+      "example": "Čestitka je mala kartica s toplom željom za porodicu danas."
     },
     {
       "bosnian": "svijeća",
       "english": "candle",
-      "pronunciation": "SVYE-cha",
+      "pronunciation": "SVYEH-chah",
       "partOfSpeech": "noun",
-      "example": "Svijeća gori."
+      "example": "Svijeća je topla i svijetla na stolu kod kuće danas."
     },
     {
       "bosnian": "svjetla",
       "english": "lights",
-      "pronunciation": "SVYET-la",
+      "pronunciation": "SVYET-lah",
       "partOfSpeech": "noun",
-      "example": "Svjetla su lijepa."
+      "example": "Svjetla su lijepa i topla na trgu danas ujutro."
     },
     {
       "bosnian": "tržnica",
       "english": "market",
       "pronunciation": "TRZH-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Idemo na tržnicu."
+      "example": "Tržnica je puna ljudi i svjetla su lijepa danas."
     },
     {
       "bosnian": "dar",
       "english": "gift",
-      "pronunciation": "dar",
+      "pronunciation": "dahr",
       "partOfSpeech": "noun",
-      "example": "Ovo je mali dar."
+      "example": "Dar je mali znak ljubavi za porodicu danas ujutro."
     },
     {
       "bosnian": "porodica",
       "english": "family",
-      "pronunciation": "po-RO-dee-tsa",
+      "pronunciation": "poh-ROH-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Porodica se okuplja."
+      "example": "Porodica je zajedno za stolom i svijeće su tople danas."
     },
     {
       "bosnian": "zajedno",
       "english": "together",
-      "pronunciation": "za-YED-no",
+      "pronunciation": "ZAH-yeh-dnoh",
       "partOfSpeech": "adverb",
-      "example": "Slavimo zajedno."
+      "example": "Slavimo zajedno za stolom s porodicom i prijateljima danas."
     },
     {
       "bosnian": "čestitam",
-      "english": "I congratulate / I greet",
-      "pronunciation": "ches-TEE-tam",
+      "english": "I congratulate / I wish",
+      "pronunciation": "ches-TEE-tahm",
       "partOfSpeech": "verb form",
-      "example": "Čestitam Bajram!"
+      "example": "Čestitam Bajram i Božić i Novu godinu porodici danas."
+    },
+    {
+      "bosnian": "pijaca",
+      "english": "market (outdoor)",
+      "pronunciation": "PEE-yah-tsa",
+      "partOfSpeech": "noun",
+      "example": "Pijaca je puna i svjetla su lijepa na trgu danas."
+    },
+    {
+      "bosnian": "večer",
+      "english": "evening",
+      "pronunciation": "VEH-cher",
+      "partOfSpeech": "noun",
+      "example": "Večer je mirna i svjetla su topla na trgu danas."
     }
   ],
   "grammar": [
     {
       "title": "Sretan and sretna greetings",
-      "explanation": "Sretan pairs with masculine holiday names such as Bajram and Božić. Sretna pairs with feminine phrases such as Nova godina. Learn each full greeting as one line you can reuse.",
+      "explanation": "Learn this as the happy word that changes its ending with the holiday noun beside it every single time. Sretan Bajram carries the masculine form, and sretan Božić matches it with the same happy ending today. Sretna Nova godina uses the feminine form, because godina is a feminine noun in careful Bosnian speech.\n\nThe greeting travels with the name of the person you address, and that small name makes the wish personal and warm. Ana says sretan Bajram to Amira over coffee, then sretan Božić to Emir beside the market lights today. Sretan praznik svima widens the wish to everyone present when neighbours and strangers share one table. A name inside the greeting turns a public wish into a personal handshake made entirely of sound and warmth.\n\nPractise the three greetings out loud until sretan and sretna stop needing conscious thought at the market stall today. Say sretan Bajram, sretan Božić, and sretna Nova godina in one breath at the mirror this morning. Tomorrow the same happy pair will bless birthdays, weddings, and quiet family dinners without any new grammar at all. Say the pair once at the stall and once at the table, and both greetings will feel like winter instinct today.",
+      "explanationBs": "Naučite ovo kao riječ sretan koja mijenja završetak s imenicom praznika pored sebe svaki put danas. Fraza sretan Bajram nosi muški oblik i fraza sretan Božić ide uz isti sretni završetak danas ujutro. Fraza sretna Nova godina koristi ženski oblik jer je godina ženska imenica u pažljivom bosanskom govoru.\n\nRiječ sretan ide uz muška imena praznika kao Bajram i Božić za stolom danas ujutro u gradu. Ana bira čestitku sa srebrnim ivicama jer zimske želje nose sjaj u džepovima kaputa na snijegu danas. Riječ sretna ide uz žensku frazu Nova godina za stolom danas ujutro kod kuće. Pozdrav putuje s imenom čovjeka kojem se obraćate i to malo ime čini želju ličnom i toplom danas.\n\nAna kaže sretan Bajram Amiri uz kahvu i zatim sretan Božić Emiru pored svjetala pijace danas. Fraza sretan praznik svima širi želju na svakoga prisutnog kod stola na tržnici danas ujutro. Vježbajte tri pozdrava naglas dok sretan i sretna ne prestanu tražiti svjesnu misao na pijaci danas. Recite tri pozdrava jednom na tezgi i jednom za stolom i oba pozdrava zvuče kao instinkt u ustima danas.",
       "examples": [
         {
-          "bosnian": "Sretan Bajram!",
-          "english": "Happy Eid!"
+          "bosnian": "Sretan Bajram, Ana! Svjetla su lijepa na Ferhadiji danas.",
+          "english": "Happy Eid, Ana! The lights are beautiful on Ferhadija today."
         },
         {
-          "bosnian": "Sretan Božić!",
-          "english": "Merry Christmas!"
+          "bosnian": "Sretan Božić, Emire! Svjetla su topla na trgu danas.",
+          "english": "Merry Christmas, Emir! The lights are warm in the square today."
         },
         {
-          "bosnian": "Sretna Nova godina!",
-          "english": "Happy New Year!"
+          "bosnian": "Sretna Nova godina, Amira! Tržnica je puna svjetala danas.",
+          "english": "Happy New Year, Amira! The market is full of lights today."
+        },
+        {
+          "bosnian": "Sretan praznik svima za stolom kod kuće danas ujutro.",
+          "english": "Happy holiday to everyone at the table at home this morning today."
+        },
+        {
+          "bosnian": "Božić je praznik porodice i Emir čestita Božić Amiri danas.",
+          "english": "Christmas is a family holiday and Emir wishes Amira merry Christmas today."
         }
       ]
     },
     {
       "title": "Čestitam plus the holiday",
-      "explanation": "Čestitam plus the holiday name is a warm way to offer congratulations. Keep the present form and let your voice do the smiling. It works across different communities.",
+      "explanation": "Take this as the congratulate chunk that carries a holiday name as its direct object in present tense. Čestitam Bajram wishes the Eid holiday by name, and čestitam Božić does the same warm work for Christmas today. Čestitam Novu godinu takes the feminine accusative ending, because godina becomes godinu after čestitam here. The direct object ending teaches itself through repetition, because holiday names return every winter in the same warm sentences.\n\nThe chunk answers a greeting with a greeting, and hvala usually follows before any new wish is spoken aloud. Amira says čestitam Bajram to Ana, and Ana answers hvala before wishing Božić back across the table today. Porodici and prijateljima add the people you congratulate, and the sentence grows warmer without new verbs.\n\nAna practises čestitam plus holiday at the market stall until the accusative ending godinu feels natural in speech. She congratulates porodici i prijateljima in one warm sentence, and the seller smiles at the careful grammar. Tomorrow the same chunk will congratulate neighbours at doorways across the whole old town winter streets today. Ana congratulates the seller by name at the end, because čestitam plus a name closes the purchase like a bow.",
+      "explanationBs": "Uzmite ovo kao frazu čestitanja koja nosi ime praznika kao direktan objekat u sadašnjem vremenu danas. Fraza čestitam Bajram želi praznik Bajram po imenu i fraza čestitam Božić radi isti topao posao za Božić danas. Fraza čestitam Novu godinu uzima ženski akuzativ jer godina postaje godinu poslije riječi čestitam ovdje.\n\nFraza čestitam ide uz ime praznika i odgovara na pozdrav pozdravom za stolom danas ujutro kod kuće. Amira kaže čestitam Bajram Ani i Ana odgovara riječju hvala prije želje za Božić nazad danas. Riječi porodici i prijateljima dodaju ljude kojima čestitate i rečenica raste toplija bez novih glagola.\n\nAna vježba frazu čestitam s praznikom na tezgi pijace dok ženski akuzativ godinu ne postane prirodan u govoru. Ona čestita porodici i prijateljima u jednoj toploj rečenici i prodavač se smiješi pažljivoj gramatici danas. Sutra ista fraza čestita komšijama na vratima širom zimskih ulica starog grada danas ujutro. Ana čestita prodavaču po imenu na kraju jer fraza čestitam s imenom zatvara kupovinu kao naklon danas.",
       "examples": [
         {
-          "bosnian": "Čestitam Bajram!",
-          "english": "Eid greetings!"
+          "bosnian": "Čestitam Bajram i Božić i Novu godinu porodici danas.",
+          "english": "I wish Eid and Christmas and New Year to the family today."
         },
         {
-          "bosnian": "Čestitam Božić!",
-          "english": "Christmas greetings!"
+          "bosnian": "Bajram je praznik porodice i Amira čestita Bajram Ani danas.",
+          "english": "Eid is a family holiday and Amira wishes Ana a happy Eid today."
         },
         {
-          "bosnian": "Čestitam Novu godinu!",
-          "english": "New Year greetings!"
+          "bosnian": "Hvala, Amira! Sretan Božić, Emire, i sretna Nova godina svima.",
+          "english": "Thank you, Amira! Merry Christmas, Emir, and Happy New Year everyone."
+        },
+        {
+          "bosnian": "Čestitam Bajram i Božić porodici i prijateljima danas.",
+          "english": "I wish Eid and Christmas to family and friends today."
+        },
+        {
+          "bosnian": "Molim vas. Sretan praznik svima za stolom kod kuće.",
+          "english": "Please. Happy holiday to everyone at the table at home."
         }
       ]
     },
     {
       "title": "Inclusive holiday talk",
-      "explanation": "Name more than one holiday so your greetings stay inclusive. Add zajedno when people celebrate side by side on the same street. Present-tense wishes are enough for market conversations.",
+      "explanation": "Hold this as market politeness that carries three holidays in one friendly winter conversation without choosing sides. Slavimo zajedno gathers family and friends around one table, and svijeće give that gathering a warm small glow. Čestitka and dar turn spoken wishes into paper and ribbon that survive the walk home in a coat pocket.\n\nTržnica and pijaca both sell candles, cards, sweets, and gifts, and molim vas opens every purchase with a smile today. Ana asks koliko košta čestitka at the stall, thanks the seller warmly, and wishes sretan praznik svima before leaving. Inclusive greetings therefore travel from mouth to card to candlelight in one continuous city kindness. A card in the pocket and a candle in the hand carry the same wish through two different winter doors today.\n\nPractise the full market script with a partner until greeting, purchase, thanks, and wish flow as one warm chain. Say sretan Bajram, say sretan Božić, and say sretna Nova godina without pausing for a mental calendar check. Tomorrow the same script will carry Ana through bakery queues and family doorways all winter long with ease. Both friends rehearse the seller role once, because answering greetings teaches inclusive talk faster than reading lists alone.",
+      "explanationBs": "Držite ovo kao pristojnost pijace koja nosi tri praznika u jednom prijateljskom zimskom razgovoru danas. Fraza slavimo zajedno skuplja porodicu i prijatelje oko jednog stola i svijeće daju tom skupu topao mali sjaj. Fraza čestitka i dar pretvaraju izgovorene želje u papir i vrpcu koji prežive hod kući u džepu kaputa.\n\nRiječi tržnica i pijaca prodaju svijeće, čestitke, slatkiše i darove i fraza molim vas otvara svaku kupovinu osmijehom. Ana pita koliko košta čestitka na tezgi, zahvaljuje prodavaču toplo i želi sretan praznik svima prije odlaska. Pozdravi zato putuju od usta do kartice do svjetlosti svijeća u jednom neprekidnom gradskom ljubaznom lancu.\n\nVježbajte cijelu skriptu pijace s partnerom dok pozdrav, kupovina, hvala i želja ne poteku kao topao lanac danas. Recite sretan Bajram i sretan Božić i sretna Nova godina bez pauze za misleni kalendar u glavi. Sutra ista skripta nosi Anu kroz redove pekara i porodična vrata cijele zime s lakoćom danas ujutro. Ana vježba ulogu prodavača jednom jer odgovaranje na pozdrave uči uključiv govor kroz praksu danas.",
       "examples": [
         {
-          "bosnian": "Sretan praznik!",
-          "english": "Happy holiday!"
+          "bosnian": "Slavimo zajedno za stolom i svijeće su tople danas.",
+          "english": "We celebrate together at the table and the candles are warm today."
         },
         {
-          "bosnian": "Slavimo zajedno.",
-          "english": "We celebrate together."
+          "bosnian": "Koliko košta čestitka za porodicu, molim vas, danas?",
+          "english": "How much does a card for the family cost, please, today?"
         },
         {
-          "bosnian": "Svjetla su lijepa.",
-          "english": "The lights are beautiful."
+          "bosnian": "Jednu čestitku, molim vas, za porodicu danas ujutro.",
+          "english": "One greeting card, please, for the family this morning today."
+        },
+        {
+          "bosnian": "Dar je mali znak ljubavi za porodicu danas ujutro.",
+          "english": "A gift is a small sign of love for the family this morning today."
+        },
+        {
+          "bosnian": "Sretan praznik svima za stolom kod kuće danas ujutro.",
+          "english": "Happy holiday to everyone at the table at home this morning today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Lights, markets, and shared greetings",
-    "body": "Holiday lights on Ferhadija turn central Sarajevo into a shared evening walk for many neighbors. Nearby, Gazi Husrev-beg's Mosque and the Sacred Heart Cathedral stand as reminders that different communities mark the calendar in their own ways. Ana practices Sretan Bajram, Sretan Božić, and Sretna Nova godina, all with equal warmth. A market stall sells čestitke while svjetla glitter above the crowd and music spills from the cafés. Greeting more than one holiday keeps friendship open through the season and makes the street feel a little wider. One well-chosen wish goes further than a flawless grammar explanation.",
-    "imageId": "ferhadija-lights"
+    "body": "Ferhadija is the holiday promenade of Sarajevo, where winter lights turn the pedestrian street into a warm river of faces and greetings. The street runs from the old bazaar mosque quarter toward the cathedral square, and both landmarks frame the evening walk in stone. Ana learns three holiday greetings there because one winter street in this city honestly holds three celebrations at once. Minaret shade and cathedral bells share the same short stroll, and market lights stitch both towers into one evening picture. Children tug sleeves toward the brightest strands, and parents answer each tug with one more holiday greeting today.\n\nBajram greetings glow beside Božić wishes at the market stalls, and Nova godina wishes travel between them without any awkward pause. Stalls sell čestitke with silver edges, candles in glass holders, and small gifts wrapped for grandmothers and neighbours. A seller who hears sretan praznik svima answers with a smile that belongs to every holiday on the winter calendar. Card verses mention snow, family tables, and safe journeys home through the mountain passes in January darkness. Sellers wrap gifts in tissue while queues hum greetings back and forth across the steamy little stall counter. Queues at the card stall move slowly and happily, because nobody in winter Ferhadija seems to mind waiting for kindness. Ana smiles at every stall greeting on her slow walk home tonight.\n\nThe lights themselves carry the lesson louder than any poster on the street could carry it in daytime words. Svjetla su lijepa on Ferhadija teach Ana that greetings are public warmth rather than private homework in this city. She walks home with a card in one pocket and a candle in the other, and both objects feel like sentences she can hold.",
+    "bodyBs": "Ferhadija je praznična promenada Sarajeva gdje zimska svjetla pretvaraju pješačku ulicu u toplu rijeku lica i pozdrava danas. Ulica ide od stare čaršije kod džamije prema trgu s katedralom i oba znamenja uokviruju večernju šetnju u kamenu danas. Ana uči tri praznična pozdrava tamo jer jedna zimska ulica u ovom gradu pošteno drži tri proslave u isto vrijeme. Hlad munare i zvona katedrale dijele jednu kratku šetnju i svjetla pijace spajaju obje kule u večernju sliku danas.\n\nPozdravi za Bajram sjaje pored želja za Božić na tezgama pijace i želje za Novu godinu putuju između njih bez neugodne pauze danas. Tezge prodaju čestitke sa srebrnim ivicama i svijeće u staklenim držačima za bake i komšije danas. Prodavač koji čuje sretan praznik svima odgovara osmijehom koji pripada svakom prazniku u zimskom kalendaru grada. Stihovi čestitki spominju snijeg i porodice i siguran povratak kući kroz planine danas ujutro.\n\nSvjetla sama nose lekciju bez plakata na ulici u dnevnim riječima danas ujutro u gradu. Svjetla su lijepa na Ferhadiji uče Anu da su pozdravi javna toplina a ne privatni domaći zadatak u ovom gradu. Ana hoda kući s čestitkom u jednom džepu i svijećom u drugom i obje stvari izgledaju kao rečenice koje drži u rukama. Amira pali jednu svijeću na tezgi i kupci osjećaju miris voska prije izbora boja danas.",
+    "imageId": "hero-rain-in-ferhadija-street-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Three holiday wishes",
-      "body": "Learn the three core wishes first: Sretan Bajram, Sretan Božić, and Sretna Nova godina. Notice sretan versus sretna, and keep each greeting whole as one spoken line. Add Čestitam Bajram as a second warm pattern you can offer family or friends. Ana repeats the greetings while Emir points to mosque and cathedral photos on the same city map. This is about speaking respectfully in public, not giving a lecture on religion or drawing comparisons between faiths. Practice each wish a couple of times, then switch which holiday you greet so your mouth stays flexible. Keep the tone warm and each greeting complete.",
+      "body": "Say the three wishes system out loud once at promenade speed, and then say it again slowly like a person greeting neighbours. Sretan Bajram and sretan Božić carry the masculine happy form, and sretna Nova godina carries the feminine form today. Praznik is masculine too, so sretan praznik svima widens the wish to the whole winter table in one breath. Ana greets the stall row in order from left to right, because the promenade rewards neighbours who remember every doorway warmly. Say sretan praznik svima at the doorway, because one wide wish can bless a whole stairwell of neighbours tonight.\n\nNext, congratulate with čestitam plus the holiday name, because the verb takes the celebration as its direct object today. Čestitam Bajram and čestitam Božić keep plain forms, and čestitam Novu godinu takes the feminine accusative ending. Porodici and prijateljima name the people receiving the wish, and hvala usually answers before the next wish begins. The seller answers hvala with a nod, and the stall feels warmer than the science of grammar alone could ever explain. Ana writes porodici beside čestitam in her notebook margin, because dative people make winter wishes feel personal.\n\nFinish the system drill with zajedno frames, because holidays in this city gather people around tables and candles. Say slavimo zajedno for the group, dar je mali znak ljubavi for the gift, and svijeće su tople for the evening glow. Ana drills the three wishes beside the lights, and the promenade starts answering her greetings with smiles. Emir adds svijeće su tople at the candle stall, because evening glow deserves a spoken sentence of its own today.",
+      "bodyBs": "Izrecite sistem tri želje naglas jednom brzinom promenade i zatim ga izrecite polako kao čovjek koji pozdravlja komšije danas. Fraze sretan Bajram i sretan Božić nose muški sretni oblik i fraza sretna Nova godina nosi ženski oblik danas. Riječ praznik je također muška pa fraza sretan praznik svima širi želju na cijeli zimski sto u jednom dahu. Ana pozdravlja red tezgi zdesna nalijevo jer promenada pamti komšije koji pamte svaka vrata toplo danas.\n\nZatim čestitajte frazom čestitam s imenom praznika jer glagol uzima proslavu kao direktan objekat danas ujutro. Fraze čestitam Bajram i čestitam Božić čuvaju oblike i fraza čestitam Novu godinu uzima ženski akuzativ danas. Riječi porodici i prijateljima imenuju ljude koji primaju želju i riječ hvala obično odgovara prije sljedeće želje. Prodavač odgovara riječju hvala klimanjem i tezga je topla u zimskoj večeri danas.\n\nZavršite sistemsku vježbu frazama s riječju zajedno jer praznici u ovom gradu skupljaju ljude oko stolova i svijeća danas. Recite slavimo zajedno za grupu i dar je mali znak ljubavi za porodicu i svijeće su tople za večernji sjaj danas. Ana vježba tri želje pored svjetala i promenada počinje odgovarati njenim pozdravima osmijesima danas. Emir dodaje frazu svijeće su tople kod tezge sa svijećama jer večernji sjaj je lijepa rečenica danas.",
       "tips": [
-        "Memorize each full greeting as one line.",
-        "Watch sretan versus sretna before you speak.",
-        "Practice all three so you can answer different neighbors."
+        "Match sretan with Bajram and Božić, and sretna with Nova godina, in every holiday greeting you say.",
+        "Add the holiday name after čestitam and hear godinu take its feminine ending after the verb.",
+        "Close every winter wish with svima when neighbours share the table, the stall, or the street."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Market politeness and cards",
-      "body": "Take the greetings into a market scene with svjetla, dar, and čestitka in your pocket vocabulary. Say Molim and Hvala at the stall, then wish the seller a holiday that fits the moment. Amira likes the Nova godina lights, Emir talks about Bajram visits, and Ana sends a Božić card to family abroad. Practice switching greetings so you can answer whoever you meet on Ferhadija after dark. End with Slavimo zajedno, a friendly present-tense line that leaves room for everyone's calendar. A card plus a spoken wish is often enough to make the season feel shared. Try writing one card message before you leave the stall.",
+      "body": "Memorize this market script as complete spoken moves, because each holiday phrase does a small job from stall to doorway. Dobar dan opens the purchase, jedna čestitka, molim states the card, and koliko košta čestitka asks the price clearly. Dar za porodicu names the gift purpose, hvala thanks the seller warmly, and sretan praznik svima blesses the whole row.\n\nListen for svijeće and svjetla at the stalls, because candles and lights carry the evening wishes home in pockets and hands. Tržnica sells the sacred objects and pijaca sells the everyday ones, and both markets answer molim vas with equal smiles. Candles in glass holders travel home safely in shopping bags, and their glow promises a calmer evening table tonight. Ana buys one card and one small gift, and the seller wraps both wishes in the same kind paper today. Ana chooses a card with silver edges because winter wishes deserve a shine that survives coat pockets and snow. Emir adds a small gift beside the card because holidays in this city rarely travel one-handed into winter.\n\nPractise the full script with a partner at a real market stall if winter shopping brings you near one soon. Run greeting, purchase, thanks, and holiday wish in order until the chain feels like warm winter choreography. Tomorrow the same script will carry Ana through bakery queues and family doorways with cards already in her pocket. Amira reads the silver verse aloud at home, because spoken cards warm kitchens faster than silent paper ever could. Both friends thank the stall row by name tonight, because markets remember polite voices all winter long here.",
+      "bodyBs": "Naučite ovu skriptu pijace kao potpune govorne poteze jer svaka praznična fraza radi mali posao od tezge do vrata danas. Fraza dobar dan otvara kupovinu i fraza jedna čestitka molim navodi karticu i pitanje koliko košta čestitka pita cijenu jasno. Fraza dar za porodicu imenuje svrhu dara i riječ hvala zahvaljuje prodavaču toplo danas ujutro u gradu.\n\nSlušajte riječi svijeće i svjetla na tezgama jer svijeće i svjetla nose večernje želje kući u džepovima i rukama danas. Tržnica prodaje svete stvari i pijaca prodaje svakodnevne stvari i obje pijace odgovaraju na molim vas jednakim osmijehom. Svijeće u staklenim držačima putuju kući sigurno u torbama i njihov sjaj obećava mirnu večernju trpezu kod kuće danas. Ana kupuje jednu čestitku i jedan mali dar i prodavač umotava obje želje u isti ljubazan papir danas.\n\nVježbajte cijelu skriptu s partnerom na pravoj tezgi pijace ako vas zimska kupovina dovede blizu uskoro danas. Izvedite pozdrav, kupovinu, hvala i prazničnu želju redom dok lanac ne postane topla zimska koreografija danas. Sutra ista skripta nosi Anu kroz redove pekara i porodična vrata s čestitkama već u džepu danas ujutro. Amira čita srebrni stih naglas kod kuće jer čestitke naglas čine kuhinju toplom za stolom danas.",
       "tips": [
-        "Use molim and hvala at the market stall.",
-        "Hand over a čestitka with a spoken wish.",
-        "Say Slavimo zajedno when the mood is shared."
+        "Open every stall purchase with dobar dan and molim vas before you name any card or candle today.",
+        "Ask koliko košta čestitka in one clean chunk and thank the seller before the holiday wish.",
+        "Wrap card and gift wishes together with sretan praznik svima at the end of the purchase."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ferhadija lights and three greetings",
+      "body": "Ana walks Ferhadija at early evening while winter lights turn the stone street gold above her warm scarf and notebook. Amira meets her by the mosque corner with a smile, and Emir arrives carrying a paper bag of market sweets. Mrvica stays home tonight, and the promenade belongs entirely to human winter greetings and laughter. Steam rises from market cups along the railings, and every breath shows a small winter cloud under the gold lights. The mosque corner glows behind Amira shoulder, and the cathedral bells mark the hour above the market chatter today.\n\nAmira opens with sretan Bajram, Ana in a voice bright enough for the whole lit street to hear clearly tonight. Ana answers hvala before wishing sretan Božić back and adding sretna Nova godina for everyone at the stall. Emir laughs, buys svijeće for the table, and congratulates porodici i prijateljima in one warm spoken chain. Ana writes the three greetings on the stall receipt, because paper receipts remember kindness better than tired memory does. Both friends answer every greeting warmly, because Ferhadija teaches that winter wishes multiply when they travel.\n\nBy the cathedral square the group pauses under the brightest strand of lights to read their cards aloud together. Ana writes the three greetings beside svjetla in her notebook, because written wishes survive the walk home better than memory. Tomorrow they will exchange the cards at Amira table, and Ferhadija winter will finally feel like family language. Emir reads the silver verse aloud at the square, and nearby strangers smile into the exchange without interrupting it. Amira tucks her card into her coat pocket, because Ferhadija wishes deserve to travel home with their owner.",
+      "bodyBs": "Ana hoda Ferhadijom u rano veče dok zimska svjetla pretvaraju kamenu ulicu u zlato iznad njenog toplog šala i bilježnice. Amira je susreće kod ugla džamije s osmijehom i Emir dolazi s papirnatom torbom tržničkih slatkiša u ruci danas. Mrvica ostaje kod kuće večeras i promenada pripada potpuno ljudskim zimskim pozdravima i smijehu na ulici. Para se diže sa šoljica kod tezgi i svaki dah pravi mali zimski oblak ispod zlatnih svjetala danas.\n\nAmira počinje frazom sretan Bajram, Ana u glasu dovoljno jasnom da ga cijela osvijetljena ulica čuje večeras jasno. Ana odgovara riječju hvala prije želje za sretan Božić nazad i dodaje sretna Nova godina za svakoga na tezgi. Emir se smije, kupuje svijeće za sto i čestita porodici i prijateljima u jednom toplom govornom lancu danas. Ana piše tri pozdrava na papiru računa jer račun pamti ljubaznost kod kuće danas.\n\nKod trga s katedralom grupa staje ispod najsjajnije niti svjetala da pročita čestitke naglas zajedno večeras. Ana upisuje tri pozdrava pored riječi svjetla u bilježnicu jer zapisane želje prežive hod kući bolje od pamćenja danas. Sutra će razmijeniti čestitke za stolom kod Amire i zimska Ferhadija će konačno izgledati kao porodični jezik danas. Emir čita srebrni stih naglas na trgu i prolaznici se smiješe razmjeni bez prekida na trgu danas.",
+      "tips": [
+        "Walk one real lit street after every drill, because feet remember greetings longer than eyes read lists.",
+        "Say all three holiday greetings to real neighbours when the winter market lights invite you out.",
+        "Write sretan Bajram, sretan Božić, and sretna Nova godina beside svjetla before the walk home."
       ]
     }
   ],
   "conversation": {
     "title": "Svjetla na Ferhadiji",
-    "setting": "Ana, Emir, and Amira buy cards under holiday lights while a seller works the stall.",
+    "setting": "Ferhadija street in Sarajevo on a winter evening, where golden lights stretch from the mosque corner toward the cathedral square above market stalls. Ana carries a notebook and warm curiosity, Amira and Emir meet her with greetings for three holidays, a seller wraps cards and gifts at his stall, and Mrvica stays home by the café stove. Golden strands glow from the mosque corner toward the cathedral bells while families stroll past steaming cups and gift stalls.",
+    "imageId": "conversation-ferhadija-street-sign-jpg",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Sretan Bajram, Ana!",
-        "english": "Happy Eid, Ana!"
+        "bosnian": "Sretan Bajram, Ana! Svjetla su lijepa na Ferhadiji danas.",
+        "english": "Happy Eid, Ana! The lights are beautiful on Ferhadija today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Sretan Božić, Emire.",
-        "english": "Thank you! Merry Christmas, Emir."
+        "bosnian": "Hvala, Amira! Sretan Božić, Emire, i sretna Nova godina svima.",
+        "english": "Thank you, Amira! Merry Christmas, Emir, and Happy New Year everyone."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Sretna Nova godina, Amira!",
-        "english": "Happy New Year, Amira!"
+        "bosnian": "Sretna Nova godina, Amira! Tržnica je puna svjetala danas.",
+        "english": "Happy New Year, Amira! The market is full of lights today."
       },
       {
         "speaker": "Seller",
-        "bosnian": "Čestitka, molim? Svjetla su lijepa.",
-        "english": "A greeting card, please? The lights are beautiful."
+        "bosnian": "Dobar dan! Čestitka i dar, molim vas, za porodicu danas.",
+        "english": "Good day! A card and a gift, please, for the family today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Da. Jednu čestitku, molim.",
-        "english": "Yes. One greeting card, please."
+        "bosnian": "Da, hvala. Jednu čestitku, molim vas, za porodicu danas.",
+        "english": "Yes, thank you. One greeting card, please, for the family today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Koliko košta?",
-        "english": "How much does it cost?"
+        "bosnian": "Koliko košta čestitka za porodicu, molim vas, danas?",
+        "english": "How much does a card for the family cost, please, today?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "To je jeftino. Hvala!",
-        "english": "That is cheap. Thank you!"
+        "bosnian": "To je jeftino i lijepo za porodicu danas ujutro.",
+        "english": "That is cheap and nice for the family this morning today."
       },
       {
         "speaker": "Seller",
-        "bosnian": "Molim. Sretan praznik!",
-        "english": "You are welcome. Happy holiday!"
+        "bosnian": "Molim vas. Sretan praznik svima za stolom kod kuće.",
+        "english": "Please. Happy holiday to everyone at the table at home."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Čestitam Bajram i Božić porodici i prijateljima danas.",
+        "english": "I wish Eid and Christmas to family and friends today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Slavimo zajedno za stolom i svijeće su tople danas.",
+        "english": "We celebrate together at the table and the candles are warm today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hvala lijepa. Dar je mali i topao za porodicu danas.",
+        "english": "Thank you very much. The gift is small and warm for the family today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Sretan Božić, Emire! Svjetla su topla na trgu danas.",
+        "english": "Merry Christmas, Emir! The lights are warm in the square today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Ferhadija je puna svjetala uvečer danas.",
+        "english": "Thank you very much. Ferhadija is full of lights this evening today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ],
-    "imageId": "ferhadija-walk"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match holiday greetings",
-      "prompt": "Match each Bosnian greeting with its English meaning.",
+      "title": "Match the holiday greetings",
+      "prompt": "Match each Bosnian holiday greeting to the English wish it makes on the street.",
       "items": [
         {
-          "left": "Sretan Bajram!",
-          "right": "Happy Eid!"
+          "left": "Sretan Bajram",
+          "right": "Happy Eid"
         },
         {
-          "left": "Sretan Božić!",
-          "right": "Merry Christmas!"
+          "left": "Sretan Božić",
+          "right": "Merry Christmas"
         },
         {
-          "left": "Sretna Nova godina!",
-          "right": "Happy New Year!"
+          "left": "Sretna Nova godina",
+          "right": "Happy New Year"
+        },
+        {
+          "left": "Sretan praznik",
+          "right": "Happy holiday"
         },
         {
           "left": "čestitka",
           "right": "greeting card"
         },
         {
-          "left": "svjetla",
-          "right": "lights"
+          "left": "svijeća",
+          "right": "candle"
+        },
+        {
+          "left": "dar",
+          "right": "gift"
+        },
+        {
+          "left": "tržnica",
+          "right": "market"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false about holidays",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the market phrases",
+      "prompt": "Match each Bosnian market phrase to the English move it makes at the stall.",
       "items": [
         {
-          "statement": "Sretna Nova godina uses the feminine form sretna.",
-          "answer": true
+          "left": "čestitam",
+          "right": "I congratulate / I wish"
         },
         {
-          "statement": "The lesson teaches only one community greeting.",
-          "answer": false
+          "left": "slavimo",
+          "right": "we celebrate"
         },
         {
-          "statement": "Ferhadija can host lighted evening walks.",
-          "answer": true
+          "left": "zajedno",
+          "right": "together"
         },
         {
-          "statement": "Čestitam Bajram is a warm greeting phrase.",
-          "answer": true
+          "left": "porodica",
+          "right": "family"
+        },
+        {
+          "left": "svjetla",
+          "right": "lights"
+        },
+        {
+          "left": "pijaca",
+          "right": "market (outdoor)"
+        },
+        {
+          "left": "večer",
+          "right": "evening"
+        },
+        {
+          "left": "molim vas",
+          "right": "please (polite)"
         }
       ]
     }
@@ -313,60 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write Happy Eid! In Bosnian.",
-      "hint": "Use Sretan.",
-      "answer": "Sretan Bajram!"
+      "prompt": "Write Bajram in Bosnian for the Eid holiday greeting today.",
+      "hint": "Starts with Ba",
+      "answer": "Bajram"
     },
     {
       "id": "pr2",
-      "prompt": "Write Merry Christmas! In Bosnian.",
-      "hint": "Use Božić.",
-      "answer": "Sretan Božić!"
+      "prompt": "Write Christmas in Bosnian for Božić in the greeting.",
+      "hint": "Starts with Bož",
+      "answer": "Božić"
     },
     {
       "id": "pr3",
-      "prompt": "Write Happy New Year! In Bosnian.",
-      "hint": "Use Sretna.",
-      "answer": "Sretna Nova godina!"
+      "prompt": "Write New Year in Bosnian for Nova godina in the wish.",
+      "hint": "Two words",
+      "answer": "Nova godina"
     },
     {
       "id": "pr4",
-      "prompt": "Write We celebrate together. In Bosnian.",
-      "hint": "Use zajedno.",
-      "answer": "Slavimo zajedno."
+      "prompt": "Write holiday in Bosnian for praznik at the table.",
+      "hint": "Starts with pr",
+      "answer": "praznik"
     },
     {
       "id": "pr5",
-      "prompt": "Write The lights are beautiful. In Bosnian.",
-      "hint": "Use svjetla.",
-      "answer": "Svjetla su lijepa."
-    },
-    {
-      "id": "pr6",
-      "prompt": "Write the Bosnian word for greeting card.",
-      "hint": "It begins with čest.",
+      "prompt": "Write greeting card in Bosnian for čestitka at the stall.",
+      "hint": "Ends with titka",
       "answer": "čestitka"
     },
     {
+      "id": "pr6",
+      "prompt": "Write candle in Bosnian for svijeća on the table.",
+      "hint": "Starts with sv",
+      "answer": "svijeća"
+    },
+    {
       "id": "pr7",
-      "prompt": "Write Eid greetings! With Čestitam.",
-      "hint": "Begin with Čestitam.",
-      "answer": "Čestitam Bajram!"
+      "prompt": "Write gift in Bosnian for dar in warm paper today.",
+      "hint": "Three letters",
+      "answer": "dar"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write market in Bosnian for tržnica with lights today.",
+      "hint": "Starts with trž",
+      "answer": "tržnica"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write family in Bosnian for porodica at the table.",
+      "hint": "Ends with dica",
+      "answer": "porodica"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write outdoor market in Bosnian for pijaca in the square.",
+      "hint": "Starts with pi",
+      "answer": "pijaca"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write evening in Bosnian for večer with lights today.",
+      "hint": "Ends with čer",
+      "answer": "večer"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write happy masculine in Bosnian for sretan Bajram today.",
+      "hint": "Ends with tan",
+      "answer": "sretan"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write happy feminine in Bosnian for sretna Nova godina today.",
+      "hint": "Ends with tna",
+      "answer": "sretna"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write I congratulate in Bosnian for čestitam plus holiday.",
+      "hint": "Starts with če",
+      "answer": "čestitam"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the full greeting Happy Eid in Bosnian with exclamation.",
+      "hint": "Sretan plus Bajram",
+      "answer": "Sretan Bajram!"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the full greeting Happy New Year in Bosnian.",
+      "hint": "Sretna plus Nova godina",
+      "answer": "Sretna Nova godina!"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I wish Christmas in Bosnian for čestitam Božić today.",
+      "hint": "Čestitam plus Božić",
+      "answer": "Čestitam Božić!"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write we celebrate together in Bosnian for the table sentence.",
+      "hint": "Slavimo plus zajedno",
+      "answer": "Slavimo zajedno."
     }
   ],
   "funFacts": [
     {
       "title": "Ferhadija is a holiday promenade",
-      "body": "Ferhadija Street fills with evening walkers when lights go up for winter seasons. Shops, cafés, and market noise make greetings feel natural in the middle of it all. The foot traffic is part of the city's social rhythm. Practicing wishes here feels lived-in rather than staged."
+      "body": "Ferhadija becomes a holiday promenade each winter when lights stretch from the mosque quarter toward the cathedral square. Families stroll with warm drinks while buskers tune fiddles under strands of gold bulbs above the stone street. Ana learns greetings there because the promenade teaches spoken wishes faster than any classroom poster could teach them. A card bought on Ferhadija feels warmer than a card ordered from a distant screen in summer. Buskers tune fiddles under the gold strands, and their music turns shopping errands into small winter concerts for families. Ana photographs the promenade lights from the mosque corner, because one picture can hold a greeting before words arrive. Emir buys hot mint tea for the group, because warm cups keep holiday greetings flowing between the stalls today. Ana thanks one busker by name at the corner, because music turns errands into a small shared celebration.",
+      "bodyBs": "Ferhadija postaje praznična promenada svake zime kad se svjetla protežu od četvrti s džamijom prema trgu s katedralom danas. Porodice šetaju s toplim napicima dok guslači štimaju violine ispod niti zlatnih sijalica iznad kamene ulice danas. Ana uči pozdrave tamo jer promenada uči izgovorene želje brže od bilo kojeg plakata u učionici danas ujutro. Čestitka kupljena na Ferhadiji izgleda toplije od čestitke naručene s dalekog ekrana ljeti kod kuće. Guslači štimaju violine ispod zlatnih niti i muzika pretvara kupovinu u mali zimski koncert za porodice na ulici danas. Emir kupuje topao čaj od mente za grupu jer tople šolje drže ruke toplim između tezgi danas."
     },
     {
       "title": "Two landmarks, one center",
-      "body": "Gazi Husrev-beg's Mosque and the Sacred Heart Cathedral stand close together in downtown Sarajevo. Their nearness is a reminder that more than one holiday calendar shapes public life here. Photos of both places help you picture more than a single community. Respect starts with naming things accurately.",
-      "imageId": "sarajevo-center"
+      "body": "Two landmarks share one center on Ferhadija, where the Gazi Husrev-beg mosque quarter meets the Sacred Heart cathedral square. Walkers pass minaret shade and cathedral bells inside one short winter stroll with market lights overhead between them. Ana writes both landmark names in her notebook, because inclusive greetings need real stone neighbours to sound honest. One centre with two towers teaches beginners that Sarajevo holidays were always meant to share the same warm street. Ana photographs both towers in one frame from the middle of Ferhadija, because one picture proves neighbours can share winter beauty. Bells from the cathedral mark the hour above market chatter, and children count the rings while parents choose cards. Emir reads the mosque corner name aloud slowly, because respectful pronunciation turns sightseeing into neighbourly learning today.",
+      "bodyBs": "Dva znamenja dijele jedan centar na Ferhadiji gdje četvrt s džamijom Gazi Husrev-bega susreće trg s katedralom Srca Isusova danas. Šetači prolaze hlad munare i zvona katedrale u jednoj kratkoj zimskoj šetnji s tržničkim svjetlima iznad glava danas. Ana upisuje oba imena znamenja u bilježnicu jer uključivi pozdravi trebaju prave kamene komšije da zvuče pošteno danas. Jedan centar s dvije kule uči početnike da su praznici u Sarajevu oduvijek trebali dijeliti istu toplu ulicu. Ana fotografira obje kule u jednom okviru sa sredine Ferhadije jer jedna slika dokazuje mirno dijeljenje zimske ljepote danas. Zvona katedrale označavaju sat iznad žamora pijace i djeca gledaju svjetla dok roditelji biraju čestitke na tezgama danas.",
+      "imageId": "funfact-gazi-husrev-beg-mosque-in-sarajevo-jpg"
     },
     {
       "title": "Čestitka carries a written wish",
-      "body": "A čestitka is a greeting card you can hand over along with a spoken line. Writing Sretan Bajram or Sretan Božić helps the phrase stick. Small gifts and cards keep contact warm across distance. Holding the object in your hands makes the phrase easier to remember."
+      "body": "A čestitka carries a written wish farther than spoken words usually travel in one winter evening across the city. Sellers stack silver edged cards beside candles, and grandmothers choose the warmest verse for grandchildren far away. Ana writes her name carefully inside one card, because careful spelling turns paper into a hug she can mail. The humblest card therefore outlives the loudest promenade greeting in a family drawer all year round. Grandmothers read silver verses aloud at kitchen tables, and grandchildren answer with careful spelling practice at school. Ana chooses cards with snow pictures for cousins abroad, because winter images travel farther than spoken wishes in summer. Emir writes one short verse himself this year, because handmade words prove stronger than printed silver at family dinners. Grandchildren copy the silver verse into exercise books, because paper wishes teach spelling with love attached.",
+      "bodyBs": "Čestitka nosi napisanu želju dalje od izgovorenih riječi u jednoj zimskoj večeri širom grada danas ujutro. Prodavači slažu čestitke sa srebrnim ivicama pored svijeća i bake biraju najtopliji stih za unuke daleko od kuće. Ana pažljivo upisuje ime u jednu čestitku jer pažljiv pravopis pretvara papir u zagrljaj koji može poslati poštom. Najskromnija čestitka zato nadživi najglasniji pozdrav s promenade u porodičnoj ladici cijele godine. Bake čitaju srebrnu čestitku naglas za kuhinjskim stolovima i unuci odgovaraju pažljivim pravopisom u školi danas. Ana bira čestitke sa slikama snijega za rođake u inostranstvu jer zimske slike nose želje preko granica ljeti danas."
+    },
+    {
+      "title": "Svijeće carry evening wishes",
+      "body": "Svijeće carry evening wishes from market stalls to kitchen tables without losing their small warm glow on the walk home. Ana buys two candles with glass holders, and Emir carries them carefully through the lit promenade crowd today. Amira lights both candles at dinner, and the three friends read their cards aloud by that gentle flame. Evening wishes therefore travel by hand, by paper, and by firelight in one continuous winter kindness. Glass holders keep small flames safe in busy shopping bags, and wax scent rides home beside sweets and silver cards. Emir shields one candle from promenade wind with his scarf, because tiny flames deserve bodyguard manners in December. Amira reads the card verses by candlelight after dinner, because paper wishes sound warmer when fire joins the table. Emir shields the flames again at the doorway, because December wind tests every small light on its way home.",
+      "bodyBs": "Svijeće nose večernje želje od tezgi pijace do kuhinjskih stolova bez gubitka toplog malog sjaja na putu kući danas. Ana kupuje dvije svijeće sa staklenim držačima i Emir ih nosi pažljivo kroz svijetlu gužvu promenade danas. Amira pali obje svijeće za večeru i troje prijatelja čita čestitke naglas pored tog blagog plamena večeras. Večernje želje zato putuju rukama, papirom i svjetlošću vatre u jednoj neprekidnoj zimskoj ljubaznosti danas. Stakleni držač čuva mali plamen sigurno u torbi i miris voska putuje kući pored slatkiša danas. Emir štiti jednu svijeću od vjetra promenade šalom jer mali plamenovi trebaju zaštitu u decembru danas."
     }
   ],
   "resources": [
@@ -392,261 +579,417 @@
     "questions": [
       {
         "id": "q1",
-        "question": "Which greeting matches Eid?",
+        "question": "What does praznik mean when Ana wishes everyone well at the winter table today?",
         "options": [
-          "Sretan Bajram!",
-          "Sretan Božić!",
-          "Sretna Nova godina!",
-          "Račun, molim."
+          "A market stall",
+          "A holiday",
+          "A greeting card",
+          "A white candle"
         ],
-        "correctIndex": 0,
-        "explanation": "Sretan Bajram greets Eid.",
+        "correctIndex": 1,
+        "explanation": "Praznik means holiday and sretan praznik svima widens the wish to everyone present today. The masculine noun takes sretan in the greeting pattern here.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which form fits Nova godina?",
+        "question": "Which greeting carries the masculine happy form for Christmas in this lesson?",
         "options": [
-          "sretan",
-          "sretna",
-          "često",
-          "tim"
+          "Sretna Božić",
+          "Sretan Božić",
+          "Sretno Božić",
+          "Sretne Božić"
         ],
         "correctIndex": 1,
-        "explanation": "Sretna pairs with Nova godina.",
-        "skill": "grammar"
+        "explanation": "Sretan Božić uses the masculine form because Božić is a masculine holiday noun today. Sretna Nova godina uses the feminine form with godina instead.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "What does čestitka mean?",
+        "question": "What does čestitka mean at the market stall in this lesson dialogue today?",
         "options": [
-          "Candle",
-          "Greeting card",
-          "Stadium",
-          "Ticket"
+          "A lit candle",
+          "A greeting card",
+          "A small gift",
+          "A silver ribbon"
         ],
         "correctIndex": 1,
-        "explanation": "Čestitka means greeting card.",
+        "explanation": "Čestitka means a greeting card and Ana asks koliko košta čestitka at the stall today. The written wish travels home in a pocket or coat after purchase.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Which street hosts the holiday walk in this lesson?",
+        "question": "Which object glows on the table in the lesson evening scene today?",
         "options": [
-          "Ferhadija",
-          "Only a highway shoulder",
-          "Only an airport runway",
-          "Only a ski slope"
+          "Dar",
+          "Svjetla",
+          "Svijeće",
+          "Čestitke"
         ],
-        "correctIndex": 0,
-        "explanation": "Ferhadija hosts the holiday walk.",
-        "skill": "culture"
-      },
-      {
-        "id": "q5",
-        "question": "Why does the lesson teach more than one greeting?",
-        "options": [
-          "To keep holiday talk inclusive",
-          "To erase all holidays",
-          "To avoid markets",
-          "To replace family names"
-        ],
-        "correctIndex": 0,
-        "explanation": "Multiple greetings keep talk inclusive.",
-        "skill": "dialogue"
-      },
-      {
-        "id": "q6",
-        "question": "Which sentence means We celebrate together?",
-        "options": [
-          "Slavimo zajedno.",
-          "Treba mi karta.",
-          "Igram fudbal.",
-          "Hoću klepe."
-        ],
-        "correctIndex": 0,
-        "explanation": "Slavimo zajedno means we celebrate together.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q7",
-        "question": "Which landmark is a cathedral in the lesson images?",
-        "options": [
-          "Sacred Heart Cathedral",
-          "Bilino Polje",
-          "Neum beach",
-          "Jablanica lake only"
-        ],
-        "correctIndex": 0,
-        "explanation": "Sacred Heart Cathedral appears among the images.",
-        "skill": "culture"
-      },
-      {
-        "id": "q8",
-        "question": "What does svjetla mean?",
-        "options": [
-          "Lights",
-          "Gifts",
-          "Buses",
-          "Menus"
-        ],
-        "correctIndex": 0,
-        "explanation": "Svjetla means lights.",
+        "correctIndex": 2,
+        "explanation": "Svijeće glow on the table as Amira lights them for dinner in the story scene today. Their warm flame reads the cards aloud for the whole group.",
         "skill": "vocabulary"
       },
       {
-        "id": "q9",
-        "question": "What religious change does the civic panel describe?",
+        "id": "q5",
+        "question": "What does porodica mean in every holiday sentence of this lesson today?",
         "options": [
-          "Gulf-funded mosque reconstruction that also shifted teaching toward more conservative lines",
-          "Religion disappeared after Yugoslavia",
-          "Only one faith may use city streets",
-          "No foreign money rebuilt any mosque"
+          "A stranger",
+          "A family",
+          "A neighbour",
+          "A seller"
+        ],
+        "correctIndex": 1,
+        "explanation": "Porodica means family and porodici takes the dative form after čestitam in warm sentences. Family tables carry all three holiday greetings together here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "Ana asks about a card at the stall. What does dar name in her purchase plan?",
+        "options": [
+          "The silver edge",
+          "The small gift",
+          "The market lights",
+          "The winter evening"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dar means gift and Ana buys one small dar beside the čestitka for her family today. Paper wishes and ribbon gifts travel home together in her bag.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "Why does godina take sretna instead of sretan in the New Year greeting today?",
+        "options": [
+          "Because it is a long word",
+          "Because godina is feminine",
+          "Because winter is cold",
+          "Because Amira says it"
+        ],
+        "correctIndex": 1,
+        "explanation": "Godina is a feminine noun and takes sretna in sretna Nova godina every time today. Bajram and Božić take the masculine sretan form instead here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "How does godina change after čestitam in the lesson grammar today?",
+        "options": [
+          "It stays godina plain",
+          "It becomes godinu accusative",
+          "It becomes godine plural",
+          "It disappears entirely"
+        ],
+        "correctIndex": 1,
+        "explanation": "Čestitam Novu godinu takes godinu because čestitam carries the holiday as a direct object today. Bajram and Božić keep plain forms as masculine accusatives.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Which chunk congratulates family and friends together in this lesson today?",
+        "options": [
+          "Čestitam porodici i prijateljima",
+          "Hvala porodici i prijateljima",
+          "Molim porodici i prijateljima",
+          "Dobar dan porodici i prijateljima"
         ],
         "correctIndex": 0,
-        "explanation": "Gulf donations rebuilt mosques such as the King Fahd Mosque and supported more conservative teaching streams.",
-        "skill": "culture"
+        "explanation": "Čestitam porodici i prijateljima congratulates family and friends with dative people after the verb. The sentence grows warmer without new verbs in it today.",
+        "skill": "grammar"
       },
       {
         "id": "q10",
-        "question": "Which line is a New Year wish?",
+        "question": "Ana wants to celebrate with the whole table. Which chunk fits her wish today?",
         "options": [
-          "Sretna Nova godina!",
-          "Sretan Bajram!",
-          "Jednosmjerna karta.",
-          "Ko je tamo?"
+          "Slavimo sami",
+          "Slavimo zajedno",
+          "Slavi zajedno ti",
+          "Slavite zajedno vi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Slavimo zajedno gathers the group in first person plural around one warm table today. The adverb zajedno turns a solo wish into shared celebration.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which greeting widens the wish to everybody present at the winter table?",
+        "options": [
+          "Sretan Bajram Ana",
+          "Sretan praznik svima",
+          "Čestitam Božić Emire",
+          "Hvala vam lijepa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sretan praznik svima widens the happy holiday wish to everyone present at once today. Svima takes the dative plural form for everybody here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Amira opens the Ferhadija scene with which holiday greeting in the dialogue today?",
+        "options": [
+          "Sretna Nova godina",
+          "Sretan Bajram, Ana",
+          "Sretan Božić, Emire",
+          "Sretan praznik svima"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sretan Bajram, Ana opens the lit street exchange in Amira bright voice today. Ana answers hvala before wishing Božić back across the stall.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "How does Ana answer Amira greeting at the start of the dialogue today?",
+        "options": [
+          "With silent nodding only",
+          "With hvala and return wishes",
+          "With a price question",
+          "With a candle purchase"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hvala with return wishes for Božić and Nova godina answers Amira greeting warmly today. The exchange shows inclusive greetings travelling in both directions.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "What does Ana ask the seller about the card at the market stall today?",
+        "options": [
+          "Where candles come from",
+          "How much the card costs",
+          "Who writes the verse",
+          "When lights turn off"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko košta čestitka asks the card price in one clean chunk at the stall today. Emir answers jeftino before the seller wraps the purchase warmly.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "What landmark quarter meets the cathedral square along Ferhadija in the culture panel?",
+        "options": [
+          "Railway station quarter",
+          "Mosque quarter of Gazi Husrev-beg",
+          "University quarter",
+          "Bazaar bakery quarter"
+        ],
+        "correctIndex": 1,
+        "explanation": "The mosque quarter of Gazi Husrev-beg meets the cathedral square along Ferhadija today. Both stone landmarks frame the evening walk between market lights.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Why does Ana learn three greetings on one winter street in the culture panel?",
+        "options": [
+          "Because posters are forbidden",
+          "Because the street holds three celebrations",
+          "Because cards are expensive",
+          "Because candles need words"
+        ],
+        "correctIndex": 1,
+        "explanation": "One winter street honestly holds Bajram, Božić, and Nova godina greetings together in this city. Ana learns all three because neighbours celebrate side by side here.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "What do stalls sell beside silver edged cards in the culture panel today?",
+        "options": [
+          "Football scarves",
+          "Candles and small gifts",
+          "Warm soup bowls",
+          "Tram tickets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stalls sell candles and small gifts beside silver edged čestitke in the culture panel today. Spoken wishes become paper, ribbon, and flame for the walk home.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What does Ana carry home from Ferhadija in the culture closing lines today?",
+        "options": [
+          "A tram timetable",
+          "A card and a candle",
+          "A scarf and sweets",
+          "A notebook only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana carries a čestitka in one pocket and a svijeća in the other pocket home today. Both small objects feel like sentences she can hold in her hands. Amira lights one sample candle at the stall so buyers can smell the winter pine wax before they choose colours. Emir photographs the strand of lights above Ferhadija, because one picture can hold three holidays in a single frame. Amira points at both towers while she greets neighbours, because landmarks make inclusive wishes feel concrete and shared.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which greeting do you hear first from Amira on Ferhadija tonight in the lesson?",
+        "options": [
+          "Sretna Nova godina",
+          "Sretan Bajram",
+          "Sretan praznik",
+          "Dobar tek svima"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sretan Bajram opens the evening exchange in Amira voice on the lit street today. The masculine form matches Bajram before any other wish follows.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Ana adds two more wishes after hvala in her opening answer today. Which pair follows?",
+        "options": [
+          "Božić and Nova godina",
+          "Bajram and praznik",
+          "Dar and čestitka",
+          "Svijeće and svjetla"
         ],
         "correctIndex": 0,
-        "explanation": "Sretna Nova godina is the New Year wish.",
+        "explanation": "Sretan Božić and sretna Nova godina follow hvala in Ana inclusive answer today. Three holidays travel together through one friendly street exchange.",
         "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "The seller answers the purchase warmly at the stall. What does he wish everyone?",
+        "options": [
+          "Sretan praznik svima",
+          "Dobar tek svima",
+          "Sretan put svima",
+          "Laku noć svima"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sretan praznik svima blesses the whole table and stall row in the seller warm answer today. Inclusive market wishes belong to every holiday at once.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Emir congratulates the whole group in the dialogue. To whom does he direct the congratulation today?",
+        "options": [
+          "Only the seller",
+          "Family and friends together",
+          "Only Amira by name",
+          "Only Ana at the stall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Čestitam Bajram i Božić porodici i prijateljima widens the wish to family and friends together today. Dative people after čestitam carry the congratulation warmly.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does Ana buy with the card in the story scene on Ferhadija tonight?",
+        "options": [
+          "Two candles with holders",
+          "One scarf for Emir",
+          "Warm sweets for Amira",
+          "A notebook for verses"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana buys svijeće with glass holders while Emir carries sweets in a paper bag tonight. Candles at dinner let the friends read cards by gentle flame.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend at every winter market stall today?",
+        "options": [
+          "Buy silently and leave",
+          "Wish every holiday inclusively",
+          "Ask only about prices",
+          "Skip molim vas entirely"
+        ],
+        "correctIndex": 1,
+        "explanation": "Wishing Bajram, Božić, and Nova godina inclusively turns a purchase into city kindness today. Molim vas and hvala carry the wishes politely home.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 19,
       "bosnian": "praznik",
       "english": "holiday",
-      "pronunciation": "PRAZ-neek",
       "partOfSpeech": "noun",
-      "example": "Danas je praznik."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "Bajram",
-      "english": "Eid",
-      "pronunciation": "BAI-ram",
-      "partOfSpeech": "noun",
-      "example": "Sretan Bajram!"
+      "english": "Bajram (Eid holidays)",
+      "partOfSpeech": "proper noun",
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "Božić",
       "english": "Christmas",
-      "pronunciation": "BO-zheech",
-      "partOfSpeech": "noun",
-      "example": "Sretan Božić!"
+      "partOfSpeech": "proper noun",
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "Nova godina",
       "english": "New Year",
-      "pronunciation": "NO-va go-DEE-na",
-      "partOfSpeech": "noun phrase",
-      "example": "Sretna Nova godina!"
+      "partOfSpeech": "phrase",
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "sretan",
       "english": "happy (m.)",
-      "pronunciation": "SREH-tan",
       "partOfSpeech": "adjective",
-      "example": "Sretan praznik!"
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "sretna",
       "english": "happy (f.)",
-      "pronunciation": "SREH-tna",
       "partOfSpeech": "adjective",
-      "example": "Sretna Nova godina!"
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "čestitka",
       "english": "greeting card",
-      "pronunciation": "ches-TEET-ka",
       "partOfSpeech": "noun",
-      "example": "Imam čestitku."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "svijeća",
       "english": "candle",
-      "pronunciation": "SVYE-cha",
       "partOfSpeech": "noun",
-      "example": "Svijeća gori."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "svjetla",
       "english": "lights",
-      "pronunciation": "SVYET-la",
       "partOfSpeech": "noun",
-      "example": "Svjetla su lijepa."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "tržnica",
       "english": "market",
-      "pronunciation": "TRZH-nee-tsa",
       "partOfSpeech": "noun",
-      "example": "Idemo na tržnicu."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "dar",
       "english": "gift",
-      "pronunciation": "dar",
       "partOfSpeech": "noun",
-      "example": "Ovo je mali dar."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "porodica",
       "english": "family",
-      "pronunciation": "po-RO-dee-tsa",
       "partOfSpeech": "noun",
-      "example": "Porodica se okuplja."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "zajedno",
       "english": "together",
-      "pronunciation": "za-YED-no",
       "partOfSpeech": "adverb",
-      "example": "Slavimo zajedno."
+      "day": 19
     },
     {
-      "day": 19,
       "bosnian": "čestitam",
-      "english": "I congratulate / I greet",
-      "pronunciation": "ches-TEE-tam",
+      "english": "I congratulate / I wish",
       "partOfSpeech": "verb form",
-      "example": "Čestitam Bajram!"
+      "day": 19
+    },
+    {
+      "bosnian": "pijaca",
+      "english": "market (outdoor)",
+      "partOfSpeech": "noun",
+      "day": 19
+    },
+    {
+      "bosnian": "večer",
+      "english": "evening",
+      "partOfSpeech": "noun",
+      "day": 19
     }
   ],
   "images": [
-    {
-      "id": "ferhadija-lights",
-      "alt": "Polygon painting of people walk Ferhadija Street in central Sarajevo.",
-      "localPath": "/images/book1/day-19-ferhadija-lights.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ferhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhadija%2C_Sarajevo%2C_2023.01.22_2.jpg",
-      "author": "Niegodzisie",
-      "license": "CC BY-SA 4.0",
-      "credit": "Ferhadija, Sarajevo"
-    },
     {
       "id": "gazi-husrev-beg",
       "alt": "Polygon painting of gazi Husrev-beg's Mosque rises in Sarajevo.",
@@ -678,16 +1021,6 @@
       "credit": "King Fahd Mosque Sarajevo"
     },
     {
-      "id": "ferhadija-walk",
-      "alt": "Pedestrians walk along Ferhadija street in Sarajevo",
-      "localPath": "/images/book1/day-19-ferhadija-walk.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferhadija%20street%20Sarajevo.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ferhadija_street_Sarajevo.jpg",
-      "author": "Mark Chorlton from Stockport, UK",
-      "license": "CC BY-SA 2.0",
-      "credit": "Ferhadija, Sarajevo"
-    },
-    {
       "id": "sarajevo-center",
       "alt": "People gather in Sarajevo's central pedestrian zone",
       "localPath": "/images/book1/day-19-sarajevo-center.png",
@@ -696,6 +1029,46 @@
       "author": "N_Creatures",
       "license": "CC BY 2.0",
       "credit": "Sarajevo city center"
+    },
+    {
+      "id": "funfact-gazi-husrev-beg-mosque-in-sarajevo-jpg",
+      "alt": "Kilim palette polygon painting of Gazi Husrev-beg Mosque in Sarajevo.",
+      "localPath": "/images/book1/day-19-funfact-gazi-husrev-beg-mosque-in-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gazi_Husrev-beg_Mosque_in_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AGazi_Husrev-beg_Mosque_in_Sarajevo.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "credit": "Gazi Husrev-beg Mosque, Sarajevo"
+    },
+    {
+      "id": "detail-sarajevo-cathedral-in-winter-jpg",
+      "alt": "Kilim palette polygon painting of Sarajevo Cathedral in winter.",
+      "localPath": "/images/book1/day-19-detail-sarajevo-cathedral-in-winter-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sarajevo_Cathedral_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Cathedral_in_winter.jpg",
+      "author": "johovac",
+      "license": "CC BY 2.0",
+      "credit": "Sarajevo Cathedral in winter"
+    },
+    {
+      "id": "hero-rain-in-ferhadija-street-jpg",
+      "alt": "Kilim palette polygon painting of Ferhadija street in Sarajevo.",
+      "localPath": "/images/book1/day-19-hero-rain-in-ferhadija-street-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Rain_in_Ferhadija_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ARain_in_Ferhadija_street.jpg",
+      "author": "Jason Rogers from St Albans, UK",
+      "license": "CC BY 2.0",
+      "credit": "Ferhadija street, Sarajevo"
+    },
+    {
+      "id": "conversation-ferhadija-street-sign-jpg",
+      "alt": "Kilim palette polygon painting of the Ferhadija street sign in Sarajevo.",
+      "localPath": "/images/book1/day-19-conversation-ferhadija-street-sign-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ferhadija_street_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhadija_street_sign.jpg",
+      "author": "David Bailey from Pristina, Kosovo",
+      "license": "CC BY-SA 2.0",
+      "credit": "Ferhadija street sign, Sarajevo"
     }
   ],
   "imagesNeeded": false,
@@ -757,7 +1130,8 @@
   },
   "speakTargets": [
     1,
-    5
+    5,
+    9
   ],
   "section": 3,
   "sayAgain": {
@@ -781,5 +1155,27 @@
         "english": "Thank you!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Wish Bajram, Božić, and New Year to three real people out loud with sretan and sretna in correct forms.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write praznik, Bajram, Božić, čestitka, svijeća, dar, tržnica, porodica, and čestitam from memory.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every sretan, sretna, and čestitam without reading English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite slavimo zajedno i sretan praznik svima naglas pored tezge na pijaci danas.",
+      "kind": "speak"
+    }
+  ]
 }

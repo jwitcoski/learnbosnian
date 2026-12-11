@@ -133,22 +133,22 @@ const Home = () => {
               same small words you meet in Book 1.
             </p>
           </Link>
-          <div className="soon">
-            <div className="kicker">Not started</div>
+          <Link to="/learn/book/2">
+            <div className="kicker">Open now</div>
             <h3>Book 2</h3>
             <p>
               {book2Outline.title}. Past-tense stories and more of the country,
               after Book 1 stays in the present.
             </p>
-          </div>
-          <div className="soon">
-            <div className="kicker">Not started</div>
+          </Link>
+          <Link to="/learn/book/3">
+            <div className="kicker">Open now</div>
             <h3>Book 3</h3>
             <p>
               {book3Outline.title}. Longer conversation and writing, once the
               earlier books have done their job.
             </p>
-          </div>
+          </Link>
         </BookGrid>
       </Section>
 

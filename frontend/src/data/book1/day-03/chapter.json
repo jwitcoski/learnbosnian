@@ -6,23 +6,24 @@
   "theme": "Coffee at Amira’s",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Amira’s café becomes HQ. Ana learns numbers 1 to 20 and orders kahva while Mrvica steals the scene.",
   "learningGoals": {
     "vocabulary": [
-      "Count from one to twenty",
-      "Use the café words kahva, fildžan, lokum, and molim",
-      "Ask with the question word koliko"
+      "Count from jedan to dvadeset in Bosnian without looking at the page",
+      "Use the café words kahva, fildžan, lokum, and koliko in real orders",
+      "Say molim and hvala as the polite frame around every café request"
     ],
     "grammar": [
-      "Count from one to twenty as ready-made words",
-      "Use Koliko for how many or how much",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Chant numbers one to twenty as ready-made words for prices and cups",
+      "Use Koliko for how many and how much in café questions",
+      "Order with Kahvu molim and Jednu kahvu molim as whole spoken chunks"
     ],
     "culture": [
-      "Bosnian coffee ritual at Amira’s",
-      "Time, copper tray, and not rushing the cup"
+      "Understand the slow Bosnian coffee ritual on the copper tray at Amira café",
+      "See how a tiny fildžan and a piece of lokum keep people at the table",
+      "Meet Mrvica the café cat who turns counting practice into a small comedy"
     ]
   },
   "vocabulary": [
@@ -31,136 +32,150 @@
       "english": "one",
       "pronunciation": "YEH-dan",
       "partOfSpeech": "numeral",
-      "example": "Jedan fildžan."
+      "example": "Ana pije jedan fildžan kahve kod Amire svako jutro."
     },
     {
       "bosnian": "dva",
       "english": "two",
       "pronunciation": "dvah",
       "partOfSpeech": "numeral",
-      "example": "Dva fildžana."
+      "example": "Emir pije kahvu i Ana ima dva fildžana kod Amire."
     },
     {
       "bosnian": "tri",
       "english": "three",
       "pronunciation": "tree",
       "partOfSpeech": "numeral",
-      "example": "Tri kahve."
+      "example": "Ana vidi tri lokuma na tacni kod Amire svako jutro."
     },
     {
       "bosnian": "četiri",
       "english": "four",
       "pronunciation": "CHE-tee-ree",
       "partOfSpeech": "numeral",
-      "example": "Četiri stolice."
+      "example": "Emir čeka kod Amire i Ana vidi četiri stolice u kafiću."
     },
     {
       "bosnian": "pet",
       "english": "five",
       "pronunciation": "pet",
       "partOfSpeech": "numeral",
-      "example": "Pet minuta."
+      "example": "Ana čeka pet minuta kod Amire i pije kahvu."
     },
     {
       "bosnian": "šest",
       "english": "six",
       "pronunciation": "shest",
       "partOfSpeech": "numeral",
-      "example": "Šest lokuma."
+      "example": "Ana vidi šest lokuma na tacni kod Amire svako jutro."
     },
     {
       "bosnian": "sedam",
       "english": "seven",
       "pronunciation": "SEH-dam",
       "partOfSpeech": "numeral",
-      "example": "Sedam dana."
+      "example": "Sedam dana je Ana u Sarajevu i uči bosanski jezik."
     },
     {
       "bosnian": "osam",
       "english": "eight",
       "pronunciation": "OH-sam",
       "partOfSpeech": "numeral",
-      "example": "Osam sati."
+      "example": "Ana vidi osam golubova kod Sebilja svako jutro u Sarajevu."
     },
     {
       "bosnian": "devet",
       "english": "nine",
       "pronunciation": "DEH-vet",
       "partOfSpeech": "numeral",
-      "example": "Devet golubova."
+      "example": "Ana vidi devet golubova kod Sebilja svako jutro danas."
     },
     {
       "bosnian": "deset",
       "english": "ten",
       "pronunciation": "DEH-set",
       "partOfSpeech": "numeral",
-      "example": "Deset KM."
+      "example": "Ana ima deset KM i ona pije kahvu kod Amire."
     },
     {
       "bosnian": "petnaest",
       "english": "fifteen",
       "pronunciation": "pet-NAH-est",
       "partOfSpeech": "numeral",
-      "example": "Petnaest minuta."
+      "example": "Ana čeka petnaest minuta kod Amire i Emir ide kod Sebilja."
     },
     {
       "bosnian": "dvadeset",
       "english": "twenty",
       "pronunciation": "DVAH-deh-set",
       "partOfSpeech": "numeral",
-      "example": "Dvadeset fildžana. šala!"
+      "example": "Ana vidi dvadeset fildžana na tacni kod Amire danas."
     },
     {
       "bosnian": "koliko",
       "english": "how many / how much",
       "pronunciation": "KOH-lee-koh",
       "partOfSpeech": "adverb",
-      "example": "Koliko košta?"
+      "example": "Koliko košta kahva kod Amire u Sarajevu danas?"
     },
     {
       "bosnian": "kahva",
       "english": "coffee (Bosnian form)",
       "pronunciation": "KAH-vah",
       "partOfSpeech": "noun",
-      "example": "Kahva je dobra."
+      "example": "Amira kuha kahvu i Ana pije kahvu kod Amire."
     },
     {
       "bosnian": "fildžan",
       "english": "small coffee cup",
       "pronunciation": "FIL-jan",
       "partOfSpeech": "noun",
-      "example": "Jedan fildžan, molim."
+      "example": "Jedan fildžan kahve čeka na stolu kod Amire danas."
     },
     {
       "bosnian": "lokum",
       "english": "Turkish delight / rahat lokum",
       "pronunciation": "LOH-koom",
       "partOfSpeech": "noun",
-      "example": "Lokum uz kahvu."
+      "example": "Ana voli lokum uz kahvu kod Amire svako jutro."
     }
   ],
   "grammar": [
     {
       "title": "Numbers 1 to 20",
-      "explanation": "Learn one through ten cold, then eleven through twenty as a chant. One is jedan. Two is dva. Three is tri. Four is četiri. Five is pet. Six is šest. Seven is sedam. Eight is osam. Nine is devet. Ten is deset. Then come jedanaest, dvanaest, trinaest, četrnaest, petnaest, šesnaest, sedamnaest, osamnaest, devetnaest, and dvadeset.",
+      "explanation": "Learn the numbers as a chant you can say with your fingers on the table. One is jedan and two is dva in the first proud pair of the count. Three is tri and four is četiri with the special letter č ringing clearly. Five is pet and six is šest with the special letter š at the start. Seven is sedam and eight is osam in the middle of the first ten. Nine is devet and ten is deset at the end of the easy road home.\n\nThe second ten rides on the same backs once the first ten feels boring. Eleven is jedanaest and twelve is dvanaest in the first two steps beyond ten. Thirteen is trinaest and fourteen is četrnaest with the same č bell ringing again. Fifteen is petnaest and sixteen is šesnaest with š leading the way. Seventeen is sedamnaest and eighteen is osamnaest on the long road home. Nineteen is devetnaest and twenty is dvadeset at the finish line of the chant.\n\nPoint at cups and lokum pieces while you count aloud in the café. Point at pigeons outside the window and count them in Bosnian for courage. Ana drills the numbers while Emir checks the time on his phone beside the tray. They have petnaest minuta before Amira brings the kahva to their table. Type četiri and šest with their special letters every time in practice. The chant becomes a café tool once your fingers and your mouth agree together.",
+      "explanationBs": "Naučite brojeve kao pjevanje koje možete reći prstima na stolu u kafiću. Jedan je jedan i dva je dva u prvom paru brojanja. Tri je tri i četiri je četiri sa jasnim posebnim slovom č. Pet je pet i šest je šest sa posebnim slovom š na početku. Sedam je sedam i osam je osam u sredini prvih deset brojeva. Devet je devet i deset je deset na kraju lakog puta kući.\n\nDruga desetina jaše na istim leđima kada prva desetina postane dosadna. Jedanaest je jedanaest i dvanaest je dvanaest u prva dva koraka. Trinaest je trinaest i četrnaest je četrnaest sa istim zvonom č. Petnaest je petnaest i šesnaest je šesnaest sa slovom š na čelu. Sedamnaest je sedamnaest i osamnaest je osamnaest na putu. Devetnaest je devetnaest i dvadeset je dvadeset na cilju pjevanja.\n\nPokazujte na fildžane i komade lokuma dok brojite naglas. Pokazujte na golubove izvan prozora i brojite ih hrabro na bosanskom. Ana vježba brojeve dok Emir gleda vrijeme na telefonu pored tacne. Imaju petnaest minuta i Amira kuha kahvu za njihov sto u kafiću. Pišite četiri i šest s posebnim slovima svaki put u vježbi. Pjevanje postaje alat kada se prsti i usta slože.",
       "examples": [
         {
-          "bosnian": "jedan, dva, tri, četiri, pet",
-          "english": "1 to 5"
+          "bosnian": "Jedna kahva, molim.",
+          "english": "One coffee, please."
         },
         {
-          "bosnian": "šest, sedam, osam, devet, deset",
-          "english": "6 to 10"
+          "bosnian": "Dva fildžana, molim.",
+          "english": "Two cups, please."
         },
         {
-          "bosnian": "petnaest, dvadeset",
-          "english": "15, 20"
+          "bosnian": "Čekamo petnaest minuta, molim.",
+          "english": "We wait fifteen minutes, please."
+        },
+        {
+          "bosnian": "Četiri stolice su kod stola.",
+          "english": "Four chairs are by the table."
+        },
+        {
+          "bosnian": "Šest lokuma je na tacni.",
+          "english": "Six lokum pieces are on the tray."
+        },
+        {
+          "bosnian": "Sedam dana učim bosanski.",
+          "english": "I learn Bosnian for seven days."
         }
       ]
     },
     {
       "title": "Koliko?",
-      "explanation": "Koliko? Asks how many or how much. At a café you will hear Koliko košta? For how much does it cost, and Koliko fildžana? For how many cups. Answer with a number. Say Dva.",
+      "explanation": "Hold this as a spoken pattern and do not treat it as a grammar grid. Koliko asks how many or how much in one friendly café word. At the counter you will hear Koliko košta for how much does it cost in Bosnian. You can also ask Koliko fildžana for how many cups your table needs today. Answer with a plain number from the chant and a smile for the person serving you. Say Dva when two cups arrive on the copper tray at Amira café.\n\nThe word koliko works for prices, minutes, and pieces of lokum on the tray. Ana asks Koliko košta before she pays for the kahva at the counter. Emir asks Koliko lokuma when Amira offers sweets beside the džezva. You get a number back in every case no matter what you count. That short answer habit keeps a café conversation moving without long English explanations. Numbers plus koliko open every price and quantity talk in Bosnia and Herzegovina.\n\nPractice the question shape with objects that stand on the table in front of you. Point at the cups and ask Koliko fildžana in a clear polite voice. Point at the lokum plate and ask Koliko lokuma with a smile toward Amira. Point at the clock and ask Koliko minuta when the coffee is still brewing. Mrvica listens to every count and steals one lokum during the drill. Koliko stays your best café question from this lesson onward.",
+      "explanationBs": "Držite ovo kao govorni obrazac i ne gledajte ga kao gramatičku mrežu. Riječ koliko pita koliko na bosanskom u jednoj prijateljskoj riječi kafića. Za pultom ljudi kažu Koliko košta za pitanje cijene u razgovoru. Možete također reći Koliko fildžana za broj fildžana na vašem stolu. Odgovorite običnim brojem iz pjevanja i osmijehom za osobu koja služi. Recite Dva kada dva fildžana stignu na bakarnoj tacni kod Amire.\n\nRiječ koliko radi za cijene, minute i komade lokuma na tacni. Ana kaže Koliko košta prije plaćanja kahve za pultom u kafiću. Emir kaže Koliko lokuma u razgovoru pored džezve na tacni. Dobijete broj nazad u svakom slučaju bez obzira na predmet brojanja. Ta kratka navika odgovora drži razgovor u kafiću u pokretu bez dugih objašnjenja. Brojevi uz koliko otvaraju svaki razgovor o cijeni i količini u zemlji.\n\nVježbajte oblik pitanja s predmetima koji stoje na stolu ispred vas. Pokažite na fildžane i recite Koliko fildžana jasnim ljubaznim glasom. Pokažite na tanjir lokuma i recite Koliko lokuma s osmijehom prema Amiri. Pokažite na sat i recite Koliko minuta kada kahva još kuha. Mrvica sluša svako brojanje i krade jedan lokum tokom vježbe. Koliko ostaje vaše najbolje pitanje u kafiću od ove lekcije nadalje.",
       "examples": [
         {
           "bosnian": "Koliko?",
@@ -173,12 +188,21 @@
         {
           "bosnian": "Koliko fildžana? Dva.",
           "english": "How many cups? Two."
+        },
+        {
+          "bosnian": "Koliko lokuma, molim?",
+          "english": "How many lokum pieces, please?"
+        },
+        {
+          "bosnian": "Koliko minuta čekamo danas?",
+          "english": "How many minutes are we waiting today?"
         }
       ]
     },
     {
       "title": "Ordering coffee as a ready line",
-      "explanation": "Order with ready-made lines rather than building the sentence word by word. Kahvu, molim means “Coffee, please” (kahvu is the form you hear when ordering). Jednu kahvu, molim = one coffee please. Dva fildžana, molim = two cups please.",
+      "explanation": "Build this as a ready-made line you can reuse at every café counter. Order kahva with the ready line Kahvu molim and a polite smile toward Amira. Say Jednu kahvu molim when you want exactly one coffee on the tray. Say Dva fildžana molim when Emir joins your table for coffee today. Amira hears the kahvu form in every order because that chunk lives at the counter. You learn the whole line by heart and skip the word building exercise today.\n\nAdd molim to every order so the request stays soft in a public café. Add hvala when the copper tray lands on your table with steam rising. Ana says Kahvu molim at the counter and Hvala when Amira carries the tray over. Emir answers with his own molim line when he joins the table beside her. The two polite words turn a bare order into a friendly exchange between people. Small words at a café counter carry more weight than long sentences in a classroom.\n\nSay the three order lines out loud beside a real table with cups on it. Point at the džezva and say Jednu kahvu molim in a clear voice today. Point at two empty chairs and say Dva fildžana molim for your friends. Thank Amira loud enough for Mrvica to hear the hvala from the windowsill. The cat ignores the polite words and watches the lokum plate instead. Order lines plus molim and hvala are your whole café survival kit today.",
+      "explanationBs": "Gradite ovo kao gotovu rečenicu koju možete ponoviti za svakim pultom kafića. Naručite kahvu gotovom rečenicom Kahvu, molim uz osmijeh prema Amiri. Recite Jednu kahvu, molim kada želite jednu kahvu na tacni. Recite Dva fildžana, molim kada Emir dolazi za vaš sto na kahvu danas. Amira čuje oblik kahvu u svakoj narudžbi za pultom u kafiću. Učite rečenicu napamet i preskačete gradnju riječi danas.\n\nDodajte molim svakoj narudžbi tako da zahtjev ostaje blag. Dodajte hvala kada bakrena tacna sleti na sto s parom koja se diže. Ana kaže Kahvu, molim za pultom i Hvala kada Amira ide s tacnom do stola. Emir odgovara vlastitom rečenicom s molim kada sjeda za sto pored nje. Te dvije ljubazne riječi pretvaraju golu narudžbu u prijateljsku razmjenu. Male riječi za pultom kafića nose više težine od rečenica.\n\nRecite tri rečenice narudžbe naglas pored stola s fildžanima danas. Pokažite na džezvu i recite Jednu kahvu, molim jasnim glasom danas. Pokažite na dvije prazne stolice i recite Dva fildžana, molim za prijatelje. Zahvalite Amiri dovoljno glasno da Mrvica sluša s prozora u kafiću. Mačka ignoriše ljubazne riječi i gleda tanjir lokuma umjesto toga. Rečenice narudžbe uz molim i hvala su cijeli vaš pribor preživljavanja.",
       "examples": [
         {
           "bosnian": "Kahvu, molim.",
@@ -191,68 +215,123 @@
         {
           "bosnian": "Dva fildžana, molim.",
           "english": "Two cups, please."
+        },
+        {
+          "bosnian": "Hvala! Kahva je tu.",
+          "english": "Thank you! The coffee is here."
+        },
+        {
+          "bosnian": "Amira kuha kahvu svako jutro.",
+          "english": "Amira cooks coffee every morning."
         }
       ]
     }
   ],
   "culture": {
     "title": "Kahva at Amira’s. Slow on purpose",
-    "body": "Bosnian coffee arrives in a džezva on a copper tray, with a small fildžan and often lokum. You pour, wait a moment for the grounds to settle, and talk. Rushing the cup is missing the point. Amira’s café becomes Ana and Emir’s HQ. Mrvica patrols the chairs and occasionally steals the scene.",
-    "imageId": "kahva-amira"
+    "body": "Bosnian coffee arrives in a džezva on a copper tray, with a small fildžan and often a plate of lokum beside it. You pour slowly, wait a moment for the grounds to settle in the cup, and talk. Rushing the cup is missing the point of the whole ritual at the table. Amira's café becomes the headquarters for Ana and Emir in Sarajevo from this lesson onward. Mrvica patrols the chairs and occasionally steals the scene from the learning.\n\nThe ritual teaches pace before it teaches vocabulary in any Bosnian café. A džezva brews while friends arrive and greet each other by name. The tray carries sugar and lokum so the bitter coffee finds sweet company. Nobody hurries a guest toward the door when the second cup still steams on the table. Ana learns that kahva is a reason to stay rather than a drink to grab. Emir slows his guide pace to match the copper tray in front of them. The grounds settle while steam curls over the tiny cups on the tray. Nobody checks a phone during the first quiet minute after the slow pour at the wooden table in the window light.\n\nCounting practice fits the ritual because the tray offers cups and sweets to number. Ana counts fildžans while Amira pours and Mrvica watches every lokum piece. Emir asks Koliko košta and laughs when the cat appears to answer with her eyes. The café becomes a classroom where numbers taste sweet and polite words travel daily. Regulars greet Amira by name at the counter and claim their favourite chair by the window. Tomorrow Ana meets the café family by name and learns who belongs to the table.",
+    "imageId": "admejdan-cafe",
+    "bodyBs": "Bosanska kahva dolazi u džezvi na bakrenoj tacni sa malim fildžanom i često tanjirom lokuma pored njega. Ljudi piju polako iz malog fildžana i razgovaraju za stolom u kafiću. Žurba s fildžanom promašuje poentu cijelog rituala za stolom u kafiću. Amirin kafić postaje sjedište za Anu i Emira u Sarajevu od ove lekcije. Mrvica je na stolicama i gleda svaki sto u kafiću svaki dan u Sarajevu.\n\nRitual uči tempo prije nego što uči rječnik u bilo kojem bosanskom kafiću. Džezva se kuha dok prijatelji dolaze i pozdravljaju se po imenu. Tacna nosi šećer i lokum tako da gorka kahva pronalazi slatko društvo. Niko ne požuruje gosta prema vratima kada drugi fildžan još para na stolu. Ana uči da je kahva razlog da ostanete a ne piće za ponijeti. Emir usporava svoj vodički tempo prema bakarnoj tacni ispred njih.\n\nVježba brojanja pristaje ritualu jer tacna nudi fildžane i slatkiše za brojanje. Ana broji fildžane dok Amira sipa i Mrvica gleda svaki komad lokuma. Emir kaže Koliko košta i smije se mački pored stola u kafiću. Kafić postaje učionica gdje brojevi imaju sladak ukus i ljubazne riječi putuju. Sutra Ana upoznaje porodicu kafića po imenu i uči ko pripada za sto."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Count to twenty",
-      "body": "Say one through ten slowly, then faster. The words are jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, and deset. Include the special letters in četiri and šest. Next chant eleven through twenty. The words are jedanaest, dvanaest, trinaest, četrnaest, petnaest, šesnaest, sedamnaest, osamnaest, devetnaest, and dvadeset. Point at fingers, pigeons, or lokum pieces and count aloud. Ana drills numbers while Emir checks the time. They have petnaest minuta to Amira’s.",
+      "body": "Say one through ten slowly and then say them faster at the café table. The words are jedan, dva, tri, četiri, and pet in the first half of the road. The words continue šest, sedam, osam, devet, and deset in the second half. Include the special letters in četiri and šest every single time you type them. Next chant eleven through twenty with the same proud voice at the table. The words are jedanaest, dvanaest, trinaest, četrnaest, and petnaest in the first half. The words finish šesnaest, sedamnaest, osamnaest, devetnaest, and dvadeset at the end.\n\nPoint at real objects while you count so the numbers stick to things. Point at fingers on your hand and count jedan to pet without looking down. Point at lokum pieces on the tray and count tri, četiri, šest in Bosnian aloud. Point at pigeons outside the café window and race Emir to dvadeset by the fountain. Ana drills numbers while Emir checks the time on his phone beside the tray. They have petnaest minuta before Amira brings the kahva to their table in the café.\n\nCount cups before you drink from them at Amira café counter today. Count chairs around the table and name the number when Mrvica jumps up. Count minutes while the džezva brews and ask Koliko minuta čekamo with a smile. Emir keeps losing the race because the cat distracts him at every number above deset. Ana wins the chant twice and earns the first lokum piece from the tray. Numbers become easy once your hand, your eyes, and your mouth practice together daily.",
+      "bodyBs": "Recite jedan do deset polako i zatim recite brže za stolom u kafiću. Riječi su jedan, dva, tri, četiri i pet u prvoj polovini puta. Riječi se nastavljaju šest, sedam, osam, devet i deset u drugoj polovini. Uključite posebna slova u četiri i šest svaki put kada ih pišete. Zatim pjevajte jedanaest do dvadeset istim ponosnim glasom za stolom. Riječi su jedanaest, dvanaest, trinaest, četrnaest i petnaest u prvoj polovini. Riječi završavaju šesnaest, sedamnaest, osamnaest, devetnaest i dvadeset.\n\nPokazujte na prave predmete dok brojite tako da se brojevi lijepe za stvari. Pokažite na prste na ruci i brojite jedan do pet bez gledanja dolje. Pokažite na komade lokuma na tacni i brojite tri, četiri, šest naglas. Pokažite na golubove izvan prozora i brojite golubove s Emirom naglas svako jutro. Ana vježba brojeve dok Emir gleda vrijeme na telefonu pored tacne. Imaju petnaest minuta i Amira kuha kahvu za njihov sto u kafiću.\n\nBrojite fildžane prije nego što pijete iz njih za pultom kod Amire danas. Brojite stolice oko stola i imenujte broj kada Mrvica skoči gore. Brojite minute dok se džezva kuha i recite Koliko minuta čekamo s osmijehom. Emir gubi trku jer ga mačka ometa kod svakog broja iznad deset. Ana pobjeđuje pjevanje dva puta i zaslužuje prvi komad lokuma s tacne. Brojevi postaju laki kada ruka, oči i usta vježbaju zajedno svaki dan.",
       "tips": [
-        "Master one through ten before eleven through twenty.",
-        "Četiri and šest need accents when typing."
+        "Master jedan to deset before you chant jedanaest to dvadeset at the table.",
+        "Type četiri and šest with special letters every time you practice today.",
+        "Count cups, chairs, and minutes out loud so numbers stick to real things."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Order at Amira’s",
-      "body": "Walk in with Zdravo! Or Dobar dan! Order with Kahvu, molim. Or say Jednu kahvu, molim. If Emir joins, say Dva fildžana, molim. Ask Koliko košta? If you want the price. Add Hvala when the tray arrives. If Amira offers lokum, smile and say Hvala. Mrvica may appear, and Ana can say Zdravo, Mrvica! Without new grammar. Numbers, molim, and kahva are enough for your first café win.",
+      "body": "Walk into Amira café with a greeting from Lesson 1 in your mouth. Say Zdravo or Dobar dan at the door before you reach the counter today. Order with the ready line Kahvu molim and keep your voice friendly and clear. Say Jednu kahvu molim when you want a single coffee on the copper tray. Say Dva fildžana molim when Emir joins your table for coffee after the fountain. Ask Koliko košta quietly when you want the price before you pay at the counter.\n\nAdd hvala every time the tray arrives at your table with steam rising. Smile and say Hvala when Amira offers a piece of lokum beside the cup. Answer Molim back when Amira thanks you for waiting patiently by the counter. Mrvica may appear on a chair beside you and Ana can say Zdravo Mrvica with a laugh. Numbers, molim, and kahva are enough for your first real café win in Sarajevo. The polite frame matters as much as the order words in a small café.\n\nSit down with Emir and place the full order without looking at your notebook. Ana says Jednu kahvu molim and Emir repeats Dva fildžana molim beside her. Amira answers with Koliko lokuma and Ana chooses Dva with great confidence. The tray lands between them and Mrvica claims the warm chair beside the cup. Coffee arrives, numbers land, and the café headquarters opens for the whole month. Amira smiles at the clean order and carries the tray to the window table. Tomorrow the same table fills with family words and one very official cat.",
+      "bodyBs": "Uđite u Amirin kafić s pozdravom iz prve lekcije u ustima danas. Recite Zdravo ili Dobar dan na vratima prije dolaska za pult u kafiću. Naručite gotovom rečenicom Kahvu, molim i držite glas prijateljskim i jasnim. Recite Jednu kahvu, molim kada želite jednu kahvu na bakarnoj tacni. Recite Dva fildžana, molim kada Emir dolazi za vaš sto na kahvu poslije česme. Pitajte Koliko košta tiho kada želite cijenu prije plaćanja za pultom.\n\nDodajte hvala svaki put kada tacna stigne na vaš sto s parom koja se diže. Nasmiješite se i recite Hvala kada Amira nudi komad lokuma pored fildžana. Odgovorite Molim nazad kada Amira zahvali vama na strpljivom čekanju za pultom. Mrvica se može pojaviti na stolici pored vas i Ana može reći Zdravo, Mrvica. Brojevi, molim i kahva dovoljni su za vašu prvu pravu pobjedu u kafiću. Ljubazan okvir je jednako važan kao riječi narudžbe u malom kafiću.\n\nSjednite s Emirom i naručite punu narudžbu bez gledanja u bilježnicu. Ana kaže Jednu kahvu, molim i Emir ponavlja Dva fildžana, molim pored nje. Amira odgovara s Koliko lokuma i Ana bira Dva s velikim samopouzdanjem. Tacna slijeće između njih i Mrvica zauzima toplu stolicu pored fildžana. Kahva stiže, brojevi slijeću i sjedište kafića se otvara za cijeli mjesec.",
       "tips": [
-        "Keep Kahvu, molim, Dva fildžana, molim, and Koliko košta ready.",
-        "Reuse hvala and molim from Lesson 1."
+        "Keep Kahvu molim, Dva fildžana molim, and Koliko košta ready at the counter.",
+        "Reuse hvala and molim from Lesson 1 around every café order today.",
+        "Say the greeting at the door before you reach the counter with your order."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Mrvica steals the count",
+      "body": "Amira brings the copper tray to the table and sets down the džezva with ceremony. She places one fildžan before Ana and counts the lokum pieces aloud for practice. Ana repeats the numbers in Bosnian while steam rises from the little cups. Emir pretends to write the count on his phone and fails at tri every single time. Mrvica watches the lokum plate with professional interest from the next chair over. She settles on the warm seat as if the chair belonged to her by birth. Amira pours the second cup while Ana counts the steam curls above the fildžan.\n\nThe counting game turns serious when Amira asks Koliko lokuma with a raised eyebrow. Ana answers Dva with total confidence and earns applause from Emir across the table. The cat decides that two pieces belong to her and reaches a paw toward the plate. Amira rescues the sweets with the speed of a woman who knows this thief well. Laughter fills the small café while the coffee cools in the tiny cups.\n\nBy the end of the break Ana owns the numbers from jedan to dvadeset in her mouth. She can order one coffee, count two cups, and ask the price without English help. She thanks Amira with hvala and waves at Mrvica on the windowsill beside the tray. Emir folds the lesson into his next plan for the fountain and the market tomorrow. The café headquarters stands ready for family words and the cat who runs the place. Ana writes dvadeset in her notebook with a small proud underline under the word. The tray returns to the counter and the table keeps talking until the cups run empty.",
+      "bodyBs": "Amira ide do stola s bakrenom tacnom i džezvom u ruci za stolom. Ona stavlja jedan fildžan ispred Ane i broji komade lokuma naglas za vježbu. Ana ponavlja brojeve na bosanskom dok para raste iz malih fildžana. Emir se pravi da piše brojanje na telefonu i griješi kod tri svaki put. Mrvica gleda tanjir lokuma s profesionalnim interesom sa sljedeće stolice pored stola.\n\nIgra brojanja postaje ozbiljna kada Amira kaže Koliko lokuma s podignutom obrvom. Ana kaže Dva s potpunim samopouzdanjem i Emir kaže Bravo Ani za stolom. Mačka gleda dva komada lokuma i želi jedan komad sa tanjira na stolu. Amira se smije i mačka gleda tanjir lokuma sa stolice pored stola. Smijeh ispunjava mali kafić dok kahva hladi u malim fildžanima na stolu.\n\nNa kraju pauze Ana ima brojeve od jedan do dvadeset u svojim ustima. Ona može reći Jednu kahvu, molim i pitati cijenu bez engleske pomoći. Ona zahvaljuje Amiri riječju hvala i maše Mrvici na prozoru pored tacne. Emir kaže Ani plan za česmu i pijacu sutra u Sarajevu danas. Sjedište kafića je spremno za riječi porodice i mačku koja vodi mjesto svaki dan u Sarajevu.",
+      "tips": [
+        "Count the lokum pieces aloud while Amira pours the kahva at the table.",
+        "Answer Koliko lokuma with a plain number and total confidence today.",
+        "Thank Amira with hvala when the copper tray lands with steam rising."
       ]
     }
   ],
   "conversation": {
     "title": "Kod Amire",
-    "setting": "Amira’s small café near Baščaršija. Copper tray, soft talk, one bold cat.",
+    "setting": "A small café near Baščaršija with copper trays, soft morning talk, and one very bold cat on the chairs. Amira stands behind the counter with a džezva in her hand and lokum ready on a plate beside the cups. Ana arrives with Emir after their meeting at the Sebilj fountain and chooses a table by the window. Mrvica patrols every chair with professional interest while the coffee brews and the numbers lesson begins at their table.",
+    "imageId": "admejdan-cafe",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Dobar dan! Molim?",
-        "english": "Good day! What can I get you?"
+        "bosnian": "Dobar dan, Ana! Dobrodošla u moj mali kafić u Sarajevu.",
+        "english": "Good day, Ana! Welcome to my small café here in Sarajevo today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Dobar dan! Jednu kahvu, molim.",
-        "english": "Good day! One coffee, please."
+        "bosnian": "Dobar dan, Amira! Jednu kahvu, molim, hvala vam lijepa.",
+        "english": "Good day, Amira! One coffee, please, thank you very much indeed."
       },
       {
         "speaker": "Emir",
-        "bosnian": "I ja. Jednu kahvu. Dva fildžana.",
-        "english": "And for me, one coffee. Two cups."
+        "bosnian": "I ja, Amira! Jednu kahvu i dva fildžana, molim.",
+        "english": "And for me too, Amira! One coffee and two cups, please now."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Dobro. Koliko lokuma? Jedan? Dva?",
-        "english": "Good. How many lokum? One? Two?"
+        "bosnian": "Dobro! Koliko lokuma želite uz kahvu danas ovdje?",
+        "english": "Good! How many pieces of lokum do you want with coffee today here?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Dva, molim. Hvala!",
-        "english": "Two, please. Thank you!"
+        "bosnian": "Dva lokuma, Amira, molim! Hvala vam lijepa ovdje.",
+        "english": "Two pieces of lokum, Amira, please! Thank you very much indeed here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Molim! Kahva je tu.",
-        "english": "You’re welcome! The coffee is here."
+        "bosnian": "Molim! Kahva je tu i lokum je na tacni.",
+        "english": "You are welcome! The coffee is here and lokum is on the tray."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Kahva je dobra i vruća danas.",
+        "english": "Thank you, Amira! The coffee is good and hot today here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Koliko košta kahva kod vas danas, Amira, molim?",
+        "english": "How much does coffee cost at your place today, Amira, please?"
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Pet KM, Emire! Kahva i lokum za vas danas.",
+        "english": "Five marks, Emir! Coffee and lokum for you both today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala lijepa! Brojim fildžane na stolu kod vas.",
+        "english": "Thank you very much! I am counting the cups on your table."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Bravo, Ana! Ti brojiš od jedan do deset danas.",
+        "english": "Bravo, Ana! You are counting from one to ten today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Emire! Ja brojim i Mrvica gleda lokum.",
+        "english": "Thank you, Emir! I count and Mrvica watches the lokum plate."
       },
       {
         "speaker": "Mrvica",
@@ -261,26 +340,37 @@
       },
       {
         "speaker": "Ana",
-        "bosnian": "Zdravo, Mrvica!",
-        "english": "Hello, Mrvica!"
+        "bosnian": "Zdravo, Mrvica! Ti si mačka kod Amire danas.",
+        "english": "Hello, Mrvica! You are the cat at Amira café today here."
       }
-    ],
-    "imageId": "admejdan-cafe"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the numbers",
-      "prompt": "Match each Bosnian number to the digit meaning.",
+      "prompt": "Match each Bosnian number word to its digit meaning for fast recall.",
       "items": [
         {
           "left": "jedan",
           "right": "1"
         },
         {
+          "left": "dva",
+          "right": "2"
+        },
+        {
+          "left": "četiri",
+          "right": "4"
+        },
+        {
           "left": "pet",
           "right": "5"
+        },
+        {
+          "left": "osam",
+          "right": "8"
         },
         {
           "left": "deset",
@@ -300,7 +390,7 @@
       "id": "p2",
       "type": "match",
       "title": "Match the café words",
-      "prompt": "Match Bosnian to English.",
+      "prompt": "Match each Bosnian café word to its English meaning at the counter.",
       "items": [
         {
           "left": "kahva",
@@ -320,7 +410,19 @@
         },
         {
           "left": "molim",
-          "right": "please / you’re welcome"
+          "right": "please"
+        },
+        {
+          "left": "hvala",
+          "right": "thank you"
+        },
+        {
+          "left": "zdravo",
+          "right": "hello"
+        },
+        {
+          "left": "džezva",
+          "right": "coffee pot"
         }
       ]
     }
@@ -329,69 +431,136 @@
     {
       "id": "pr1",
       "prompt": "Write the Bosnian word for 1.",
-      "hint": "Starts with je-",
+      "hint": "Starts with je",
       "answer": "jedan"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian word for 4 (needs č).",
-      "hint": "Include the special letter for č",
+      "prompt": "Write the Bosnian word for 4 with the special letter č.",
+      "hint": "Include č at the start",
       "answer": "četiri"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian word for 6 (needs š).",
-      "hint": "Include the special letter for š",
+      "prompt": "Write the Bosnian word for 6 with the special letter š.",
+      "hint": "Include š at the start",
       "answer": "šest"
     },
     {
       "id": "pr4",
       "prompt": "Write the Bosnian word for 15.",
-      "hint": "pet + -naest",
+      "hint": "pet plus naest",
       "answer": "petnaest"
     },
     {
       "id": "pr5",
-      "prompt": "How do you say ‘coffee’ in this course’s Bosnian form?",
-      "hint": "Not kafa. The form with h",
+      "prompt": "How do you say coffee in the Bosnian café form with h?",
+      "hint": "Not kafa with f",
       "answer": "kahva"
     },
     {
       "id": "pr6",
-      "prompt": "Type the order. Coffee, please. (use Kahvu, molim)",
-      "hint": "Kahvu, molim",
+      "prompt": "Type the order coffee please with the kahvu form.",
+      "hint": "Kahvu plus molim",
       "answer": "Kahvu, molim"
     },
     {
       "id": "pr7",
-      "prompt": "What question asks ‘how much does it cost?’ (include ?)",
-      "hint": "Koliko…?",
+      "prompt": "What question asks how much does it cost? Include the question mark.",
+      "hint": "Koliko plus košta",
       "answer": "Koliko košta?"
     },
     {
       "id": "pr8",
-      "prompt": "Write the small coffee cup word (needs dž).",
-      "hint": "Needs dž",
+      "prompt": "Write the small coffee cup word with the letter dž.",
+      "hint": "Needs dž in the middle",
       "answer": "fildžan"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write the Bosnian word for 3.",
+      "hint": "Short word starting with t",
+      "answer": "tri"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write the Bosnian word for 7.",
+      "hint": "Starts with se",
+      "answer": "sedam"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write the Bosnian word for 9.",
+      "hint": "Starts with de like deset",
+      "answer": "devet"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write the Bosnian word for 20.",
+      "hint": "dva plus des et ending",
+      "answer": "dvadeset"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type one coffee please in full.",
+      "hint": "Jednu plus the kahvu form",
+      "answer": "Jednu kahvu, molim"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type two cups please in full.",
+      "hint": "Dva plus fildžana form",
+      "answer": "Dva fildžana, molim"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write Turkish delight in Bosnian.",
+      "hint": "Starts with lo",
+      "answer": "lokum"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write how many in Bosnian.",
+      "hint": "Starts with ko",
+      "answer": "koliko"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the Bosnian word for 8.",
+      "hint": "Starts with o",
+      "answer": "osam"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type Amira cooks coffee in a full Bosnian sentence.",
+      "hint": "Amira kuha plus kahvu",
+      "answer": "Amira kuha kahvu"
     }
   ],
   "funFacts": [
     {
       "title": "kahva with an h",
-      "body": "In much of Bosnia and Herzegovina you will hear and see kahva. Related standards nearby may prefer kava or kafa. This course stays with the Bosnian café form you meet at Amira’s. Spell it with the h so your notebook matches the tray in front of you."
+      "imageId": null,
+      "body": "In much of Bosnia and Herzegovina you will hear and see the word kahva at every café counter. Related standards nearby may prefer kava or kafa for the same daily drink. This course stays with the Bosnian café form you meet at Amira table every morning. Spell it with the h so your notebook matches the tray in front of you. The letter h carries the sound of the word across the whole country. Ana writes kahva in her notebook on the first café day and never uses kafa again in Sarajevo. Emir laughs and points at the džezva as if the pot itself owned the letter h. Travellers hear kahva from Bihać to Trebinje in cafés large and small across the country. The spelling follows the sound you hear at the counter every morning in town.",
+      "bodyBs": "U velikom dijelu Bosne i Hercegovine čujete i vidite riječ kahva za svakim pultom kafića. Srodni standardi u susjedstvu mogu preferirati kava ili kafa za isto svakodnevno piće. Ovaj kurs ostaje uz bosanski oblik kafića koji srećete za stolom kod Amire svako jutro. Pišite je sa slovom h tako da vaša bilježnica odgovara tacni ispred vas. Slovo h nosi zvuk riječi kroz cijelu zemlju svaki dan. Emir se smije i pokazuje na džezvu kao da lonac posjeduje slovo h. Putnici čuju kahvu od Bihaća do Trebinja u kafićima širom zemlje svaki dan."
     },
     {
       "title": "Fildžan is tiny on purpose",
-      "body": "A fildžan is small because the coffee ritual is meant to last. You sip, talk, and pour again from the džezva. Quantity is not the point of Bosnian coffee service. Company is the point, and the tiny cup keeps you at the table."
+      "imageId": null,
+      "body": "A fildžan is small because the coffee ritual is meant to last through long conversation. You sip slowly, talk for a while, and pour again from the džezva on the tray. Quantity is not the point of Bosnian coffee service at a table with friends. Company is the point, and the tiny cup keeps you at the table with the people you like. Emir explains the tiny cup while Ana counts the fildžans on the copper tray. A second pour often follows the first cup when the talk turns interesting at the café. Amira refills the tiny cups without asking because the ritual expects a second round. Ana learns to pace herself beside the džezva like a regular customer at the counter. Ana smiles at the tiny cups and understands the café pace at last.",
+      "bodyBs": "Fildžan je mali jer je ritual kahve namijenjen da traje kroz dug razgovor s prijateljima. Pijete polako i razgovarate neko vrijeme i sipate ponovo iz džezve na tacni. Količina nije poenta bosanskog posluživanja kahve za stolom s prijateljima. Društvo je poenta i mali fildžan drži vas za stolom s ljudima koje volite. Emir objašnjava mali fildžan dok Ana broji fildžane na bakarnoj tacni. Amira sipa drugi put bez pitanja jer ritual očekuje drugu rundu za stolom. Ana se smije malim fildžanima i razumije tempo kafića kod Amire na kraju danas."
     },
     {
       "title": "Lokum on the tray",
-      "body": "Sweet lokum often arrives with Bosnian coffee. Saying yes to one piece is friendly and normal. Eating the whole plate without asking is bold. Treat lokum as part of the coffee welcome rather than a free dessert challenge.",
-      "imageId": "bazaar-shoppers"
+      "imageId": "bazaar-shoppers",
+      "body": "Sweet lokum often arrives with Bosnian coffee on the same copper tray at the table. Saying yes to one piece is friendly and normal in a small café in Sarajevo. Eating the whole plate without asking is bold even for a regular customer at the counter. Treat lokum as part of the coffee welcome rather than a free dessert challenge for visitors. Amira offers dva komada and Ana answers with polite confidence at the table. Mrvica believes every crumb on the plate belongs to her in the café. Offer a piece to your table companions before you reach for a second piece yourself. The sweet arrives in small powdered cubes that invite slow counting and sharing. Ana counts her cubes aloud while Emir watches the cat watch the plate with hunger.",
+      "bodyBs": "Slatki lokum često dolazi uz bosansku kahvu na istoj bakarnoj tacni za stolom u kafiću. Reći da jednom komadu je prijateljski i normalno u malom kafiću u Sarajevu. Pojesti cijeli tanjir bez pitanja je hrabro čak i za stalnog kupca za pultom. Tretirate lokum kao dio dobrodošlice uz kahvu a ne kao izazov besplatnog deserta. Amira nudi dva komada i Ana odgovara ljubazno za stolom u kafiću. Ponudite komad društvu za stolom prije nego što uzmete drugi komad sebi. Ana broji komade naglas dok Emir gleda mačku pored tanjira danas."
     },
     {
       "title": "Mrvica means little crumb",
-      "body": "Mrvica literally points to a little crumb. It is a fitting name for a café cat who believes every table is hers. She appears whenever sugar, lokum, or attention is available. In this course, her name is both vocabulary and a warning about unattended snacks."
+      "imageId": null,
+      "body": "Mrvica literally points to a little crumb in everyday Bosnian speech at the café. It is a fitting name for a café cat who believes every table is hers by right. She appears whenever sugar, lokum, or attention is available on the table nearby. In this course, her name is both vocabulary and a warning about unattended snacks. Ana learns the name while counting lokum pieces beside the copper tray at Amira. The cat answers with a meow as if she understands every number in the lesson. Emir swears the cat counts better than he does when lokum pieces are involved. Ana laughs and guards her plate with one hand while she counts with the other. The name travels from the café table into every lesson that follows in the book.",
+      "bodyBs": "Mrvica doslovno ukazuje na malu mrvicu u svakodnevnom bosanskom govoru u kafiću. To je prikladno ime za mačku kafića koja vjeruje da je svaki sto njen po pravu. Ona se pojavljuje kad god su šećer, lokum ili pažnja dostupni na stolu u blizini. U ovom kursu njeno ime je i rječnik i upozorenje o nečuvanim grickalicama. Ana uči ime dok broji komade lokuma pored bakrene tacne kod Amire. Emir kaže da mačka broji bolje od njega kada su komadi lokuma u pitanju. Ana čuva tanjir rukom dok broji komade lokuma za stolom danas."
     }
   ],
   "resources": [
@@ -417,7 +586,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does ‘pet’ mean?",
+        "skill": "vocabulary",
+        "question": "What does pet mean in the Bosnian count?",
         "options": [
           "3",
           "5",
@@ -425,12 +595,12 @@
           "15"
         ],
         "correctIndex": 1,
-        "explanation": "Pet = five.",
-        "skill": "vocabulary"
+        "explanation": "Pet means five in the Bosnian number chant from this lesson. Count jedan, dva, tri, četiri, pet on your fingers at the table."
       },
       {
         "id": "q2",
-        "question": "Which word means 10?",
+        "skill": "vocabulary",
+        "question": "Which word means ten in Bosnian?",
         "options": [
           "devet",
           "deset",
@@ -438,12 +608,12 @@
           "jedan"
         ],
         "correctIndex": 1,
-        "explanation": "Deset = ten. Dvadeset = twenty.",
-        "skill": "vocabulary"
+        "explanation": "Deset means ten at the end of the first ten numbers. Dvadeset means twenty at the finish line of the full chant."
       },
       {
         "id": "q3",
-        "question": "‘Kahva’ in this course means…",
+        "skill": "vocabulary",
+        "question": "Kahva in this course means which daily drink?",
         "options": [
           "tea",
           "coffee",
@@ -451,12 +621,12 @@
           "the cat"
         ],
         "correctIndex": 1,
-        "explanation": "Kahva is the Bosnian café word for coffee.",
-        "skill": "vocabulary"
+        "explanation": "Kahva is the Bosnian café word for coffee with the letter h. Amira kuha kahvu every morning at the café counter in Sarajevo."
       },
       {
         "id": "q4",
-        "question": "A fildžan is…",
+        "skill": "vocabulary",
+        "question": "A fildžan is which object at the café table?",
         "options": [
           "A large water glass",
           "A small coffee cup",
@@ -464,25 +634,25 @@
           "A greeting"
         ],
         "correctIndex": 1,
-        "explanation": "Fildžan is the little cup for Bosnian coffee.",
-        "skill": "vocabulary"
+        "explanation": "Fildžan is the little cup for Bosnian coffee on the copper tray. The tiny size keeps you at the table talking for longer."
       },
       {
         "id": "q5",
-        "question": "How do you politely order coffee?",
+        "skill": "dialogue",
+        "question": "How do you politely order coffee at Amira counter?",
         "options": [
-          "Kahva sad!",
+          "Kahva sad now",
           "Kahvu, molim.",
           "Doviđenja, kahva.",
           "Ja sam kahva."
         ],
         "correctIndex": 1,
-        "explanation": "Kahvu, molim is the ready-made order line.",
-        "skill": "vocabulary"
+        "explanation": "Kahvu, molim is the ready-made polite order line at the counter. Add molim after kahvu and smile toward Amira behind the tray."
       },
       {
         "id": "q6",
-        "question": "‘Koliko košta?’ asks…",
+        "skill": "culture",
+        "question": "Koliko košta asks which question at a café?",
         "options": [
           "What time is it?",
           "How much does it cost?",
@@ -490,12 +660,12 @@
           "Who is Mrvica?"
         ],
         "correctIndex": 1,
-        "explanation": "Koliko košta? = How much does it cost?",
-        "skill": "culture"
+        "explanation": "Koliko košta asks how much does it cost for coffee or lokum. Answer with a number like pet KM and keep the talk short."
       },
       {
         "id": "q7",
-        "question": "Which number is ‘dvadeset’?",
+        "skill": "vocabulary",
+        "question": "Which number is dvadeset in the chant?",
         "options": [
           "12",
           "15",
@@ -503,25 +673,25 @@
           "2"
         ],
         "correctIndex": 2,
-        "explanation": "Dvadeset = twenty.",
-        "skill": "vocabulary"
+        "explanation": "Dvadeset means twenty at the end of the number chant. Count jedanaest through dvadeset once the first ten feels easy."
       },
       {
         "id": "q8",
-        "question": "Lokum is…",
+        "skill": "culture",
+        "question": "Lokum is which sweet beside the coffee tray?",
         "options": [
           "A type of bread",
           "Turkish delight often served with coffee",
-          "Emir’s last name",
+          "Emir last name",
           "The fountain at Sebilj"
         ],
         "correctIndex": 1,
-        "explanation": "Lokum (rahat lokum) often accompanies kahva.",
-        "skill": "culture"
+        "explanation": "Lokum is Turkish delight often served with Bosnian coffee on the tray. Ana answers Dva lokuma when Amira offers sweets at the table."
       },
       {
         "id": "q9",
-        "question": "‘Dva fildžana, molim’ means…",
+        "skill": "dialogue",
+        "question": "Dva fildžana, molim means what at the table?",
         "options": [
           "Two cups, please",
           "Two coffees tomorrow",
@@ -529,21 +699,202 @@
           "No sugar, please"
         ],
         "correctIndex": 0,
-        "explanation": "Dva = two. Fildžana = cups. Molim = please.",
-        "skill": "dialogue"
+        "explanation": "Dva fildžana molim means two cups please in a polite café order. Dva means two and molim keeps the request soft and friendly."
       },
       {
-        "id": "q-listen-3",
+        "id": "q10",
         "skill": "listening",
-        "question": "Best first move with a new Bosnian audio clip?",
+        "question": "Best first move with a new Bosnian audio clip about café orders?",
         "options": [
           "Read the full English transcript first",
-          "Listen once for gist, then check a few anchors",
+          "Listen once for gist then check number anchors",
           "Ignore audio and only study the quiz",
           "Translate every word before pressing play"
         ],
         "correctIndex": 1,
-        "explanation": "Gist first. Then hunt for a few known words. That is A1 listening."
+        "explanation": "Listen once for gist and then hunt for number words or kahva anchors. Familiar café shapes are your first wins in real speech."
+      },
+      {
+        "id": "q11",
+        "skill": "vocabulary",
+        "question": "Šest means which number in the chant?",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "16"
+        ],
+        "correctIndex": 1,
+        "explanation": "Šest means six with the special letter š at the start. Say šest lokuma when you count six sweet pieces on the tray."
+      },
+      {
+        "id": "q12",
+        "skill": "vocabulary",
+        "question": "Četiri means which number with special letter č?",
+        "options": [
+          "3",
+          "4",
+          "14",
+          "40"
+        ],
+        "correctIndex": 1,
+        "explanation": "Četiri means four and carries the special letter č at the start. Type četiri with č every time in practice and at the café."
+      },
+      {
+        "id": "q13",
+        "skill": "dialogue",
+        "question": "Ana wants one coffee politely. Which line should she say?",
+        "options": [
+          "Kahva za mene sad",
+          "Jednu kahvu, molim.",
+          "Dva fildžana, molim.",
+          "Koliko košta kahva?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jednu kahvu molim means one coffee please in a complete polite line. Use it at the counter when Amira waits with the džezva ready."
+      },
+      {
+        "id": "q14",
+        "skill": "grammar",
+        "question": "Koliko fildžana asks which café question?",
+        "options": [
+          "How much money?",
+          "How many cups?",
+          "Where is the tray?",
+          "Who pours coffee?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko fildžana asks how many cups your table needs today. Answer with a plain number like Dva from the chant."
+      },
+      {
+        "id": "q15",
+        "skill": "culture",
+        "question": "Why is the fildžan tiny on the copper tray?",
+        "options": [
+          "To save money on cups",
+          "To keep the coffee ritual slow and social",
+          "Because cats drink from it",
+          "Because prices are tiny"
+        ],
+        "correctIndex": 1,
+        "explanation": "The fildžan is tiny to keep the coffee ritual slow and social. You sip, talk, and pour again from the džezva at the table."
+      },
+      {
+        "id": "q16",
+        "skill": "vocabulary",
+        "question": "Sedam dana uči means Ana learns for how many days?",
+        "options": [
+          "five days",
+          "seven days",
+          "ten days",
+          "twenty days"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sedam means seven in the number chant from this lesson. Ana says Sedam dana je Ana u Sarajevu in her first week here."
+      },
+      {
+        "id": "q17",
+        "skill": "dialogue",
+        "question": "Amira asks Koliko lokuma? Ana wants two. Best answer?",
+        "options": [
+          "Petnaest, molim",
+          "Dva, molim. Hvala!",
+          "Deset KM only",
+          "Doviđenja, Amira"
+        ],
+        "correctIndex": 1,
+        "explanation": "Answer Dva molim hvala when you want two lokum pieces politely. Amira brings the tray and the café talk stays friendly."
+      },
+      {
+        "id": "q18",
+        "skill": "vocabulary",
+        "question": "Amira kuha kahvu means Amira does what each morning?",
+        "options": [
+          "drinks tea",
+          "cooks coffee",
+          "counts pigeons",
+          "opens the fountain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira kuha kahvu means Amira cooks coffee every morning at the café. Kuha is the verb for cooking coffee in the džezva pot."
+      },
+      {
+        "id": "q19",
+        "skill": "culture",
+        "question": "Mrvica means which small thing in Bosnian?",
+        "options": [
+          "little crumb",
+          "warm tray",
+          "small cup",
+          "sweet piece"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mrvica points to a little crumb in everyday Bosnian speech. The café cat lives up to her name beside every lokum plate."
+      },
+      {
+        "id": "q20",
+        "skill": "grammar",
+        "question": "Which line correctly asks the price of kahva?",
+        "options": [
+          "Koliko je kahva sati?",
+          "Koliko košta kahva?",
+          "Gdje je kahva košta?",
+          "Ja sam kahva košta?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Koliko košta kahva correctly asks how much coffee costs. Keep koliko plus košta together for every price question."
+      },
+      {
+        "id": "q21",
+        "skill": "vocabulary",
+        "question": "Devet and osam are which numbers in order?",
+        "options": [
+          "nine and eight",
+          "eight and nine",
+          "seven and ten",
+          "twenty and two"
+        ],
+        "correctIndex": 0,
+        "explanation": "Devet means nine and osam means eight in the chant order. Count osam, devet, deset at the end of the first ten."
+      },
+      {
+        "id": "q22",
+        "skill": "listening",
+        "question": "You hear numbers in a café clip. Best first reaction?",
+        "options": [
+          "Write every word in English",
+          "Catch two numbers and relax",
+          "Leave the café at once",
+          "Ask for a transcript first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch two familiar numbers and relax during the first listen. Gist plus anchors beats a full transcript for A1 ears."
+      },
+      {
+        "id": "q23",
+        "skill": "vocabulary",
+        "question": "Petnaest minuta means Ana waits how long at Amira?",
+        "options": [
+          "five minutes",
+          "fifteen minutes",
+          "fifty minutes",
+          "one minute"
+        ],
+        "correctIndex": 1,
+        "explanation": "Petnaest minuta means fifteen minutes while the džezva brews. Ana waits petnaest minuta before Amira brings the tray."
+      },
+      {
+        "id": "q24",
+        "skill": "dialogue",
+        "question": "Complete the polite café exchange. Ana says Kahvu molim and Amira answers?",
+        "options": [
+          "Doviđenja now",
+          "Molim! Kahva je tu.",
+          "Koliko je sati?",
+          "Ti si fildžan?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira answers Molim kahva je tu when the coffee arrives at the table. Molim works as you are welcome after Ana says hvala."
       }
     ]
   },
@@ -609,56 +960,8 @@
       "day": 3
     },
     {
-      "bosnian": "jedanaest",
-      "english": "eleven",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "dvanaest",
-      "english": "twelve",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "trinaest",
-      "english": "thirteen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "četrnaest",
-      "english": "fourteen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
       "bosnian": "petnaest",
       "english": "fifteen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "šesnaest",
-      "english": "sixteen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "sedamnaest",
-      "english": "seventeen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "osamnaest",
-      "english": "eighteen",
-      "partOfSpeech": "numeral",
-      "day": 3
-    },
-    {
-      "bosnian": "devetnaest",
-      "english": "nineteen",
       "partOfSpeech": "numeral",
       "day": 3
     },
@@ -676,7 +979,7 @@
     },
     {
       "bosnian": "kahva",
-      "english": "coffee",
+      "english": "coffee (Bosnian form)",
       "partOfSpeech": "noun",
       "day": 3
     },
@@ -688,32 +991,12 @@
     },
     {
       "bosnian": "lokum",
-      "english": "Turkish delight",
+      "english": "Turkish delight / rahat lokum",
       "partOfSpeech": "noun",
       "day": 3
     }
   ],
   "images": [
-    {
-      "id": "kahva-amira",
-      "alt": "Polygon painting of Bosnian coffee with džezva and fildžan on a copper tray",
-      "localPath": "/images/book1/day-03-kahva.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "author": "Michał Huniewicz",
-      "license": "CC BY 2.0",
-      "credit": "Bosnian coffee"
-    },
-    {
-      "id": "coffee-set",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija"
-    },
     {
       "id": "lokum",
       "alt": "Polygon painting of rahat lokum Turkish delight with coffee sweets",
@@ -755,6 +1038,16 @@
       "license": "CC BY 2.0",
       "credit": "Baščaršija market, Sarajevo",
       "objectPosition": "50% 45%"
+    },
+    {
+      "id": "detail-mint-turkish-delight-4052386248-jpg",
+      "alt": "Polygon painting of a decorative box of powdered lokum Turkish delight sweets.",
+      "localPath": "/images/book1/day-03-detail-mint-turkish-delight-4052386248-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mint_Turkish_Delight_%284052386248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMint_Turkish_Delight_%284052386248%29.jpg",
+      "author": "Leslie Seaton from Seattle, WA, USA",
+      "license": "CC BY 2.0",
+      "credit": "Mint Turkish Delight (4052386248).jpg"
     }
   ],
   "imagesNeeded": false,
@@ -817,7 +1110,7 @@
   "speakTargets": [
     1,
     4,
-    7
+    9
   ],
   "section": 1,
   "sayAgain": {
@@ -841,5 +1134,27 @@
         "english": "You are Emir."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Count from jedan to dvadeset aloud without looking at any page or notes."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Order one coffee and two cups politely with molim at a café counter voice."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear Koliko košta in a slow café line and answer with a number from the chant."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type četiri, šest, and fildžan with every special letter correct in your answers."
+    }
+  ]
 }

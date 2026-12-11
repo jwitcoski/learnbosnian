@@ -1,0 +1,509 @@
+{
+  "id": "book3-final",
+  "book": 3,
+  "kind": "final",
+  "coversDays": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "title": "Book 3 final test",
+  "titleEn": "Book 3 final test",
+  "intro": "The whole book. This test has 48 questions in three parts of 16 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Words from all four sections. Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the survival sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "match",
+      "question": "Vi ste",
+      "options": ["you are (informal)", "you are (formal)", "you know (formal)", "you want (formal)"],
+      "correctIndex": 1,
+      "explanation": "Vi ste is the formal you are form used with guests and officials today. Ti si belongs to friends inside Ana café circle.",
+      "skill": "vocabulary",
+      "remediationDay": 1
+    },
+    {
+      "id": "q2",
+      "part": "match",
+      "question": "pismo",
+      "options": ["postcard", "envelope", "letter", "address"],
+      "correctIndex": 2,
+      "explanation": "Pismo is the letter Ana opens with place date and respectful address today. Koverta carries her address to the post office.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q3",
+      "part": "match",
+      "question": "ponovite",
+      "options": ["repeat (informal)", "speak slowly", "excuse me (formal)", "repeat (formal imperative)"],
+      "correctIndex": 3,
+      "explanation": "Ponovite is the formal imperative Ana uses when asking for slow repetition today. Molim Vas softens every formal request kindly here.",
+      "skill": "vocabulary",
+      "remediationDay": 3
+    },
+    {
+      "id": "q4",
+      "part": "match",
+      "question": "halo",
+      "options": ["hello (on the phone)", "goodbye", "good morning", "good evening"],
+      "correctIndex": 0,
+      "explanation": "Halo opens a phone call before Ana gives her name and request today. Doviđenja closes the call politely at the end.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q5",
+      "part": "match",
+      "question": "šalter",
+      "options": ["queue", "counter", "deadline", "appointment"],
+      "correctIndex": 1,
+      "explanation": "Šalter is the counter where Ana hands in documents and asks questions today. Rok names the deadline she must remember clearly.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q6",
+      "part": "match",
+      "question": "dnevni red",
+      "options": ["minutes record", "decision", "agenda", "proposal"],
+      "correctIndex": 2,
+      "explanation": "Dnevni red is the agenda the café meeting reads aloud before deciding today. Zapisnik records every decision for later readers here.",
+      "skill": "vocabulary",
+      "remediationDay": 6
+    },
+    {
+      "id": "q7",
+      "part": "match",
+      "question": "vijesti",
+      "options": ["newspaper", "headline", "weather report", "news"],
+      "correctIndex": 3,
+      "explanation": "Vijesti are the news Ana hears on the radio each morning at home today. Naslov promises the story before she reads further.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q8",
+      "part": "match",
+      "question": "epizoda",
+      "options": ["episode", "recording", "host", "listener"],
+      "correctIndex": 0,
+      "explanation": "Epizoda is the podcast episode Ana summarizes in her notebook today at home. Snimak names the thirty minute recording itself here.",
+      "skill": "vocabulary",
+      "remediationDay": 9
+    },
+    {
+      "id": "q9",
+      "part": "match",
+      "question": "sevdah",
+      "options": ["pop chorus", "traditional love song", "song rhythm", "performer voice"],
+      "correctIndex": 1,
+      "explanation": "Sevdah is the traditional love song Amira sings in the café each evening today. Guests join the chorus quietly together there.",
+      "skill": "culture",
+      "remediationDay": 10
+    },
+    {
+      "id": "q10",
+      "part": "match",
+      "question": "mišljenje",
+      "options": ["stance", "agreement", "opinion", "topic"],
+      "correctIndex": 2,
+      "explanation": "Mišljenje is the opinion Ana finds clearly in the newspaper column today here. Stav names the author stance on tourism there.",
+      "skill": "vocabulary",
+      "remediationDay": 12
+    },
+    {
+      "id": "q11",
+      "part": "match",
+      "question": "sastav",
+      "options": ["title", "theme", "paragraph", "essay"],
+      "correctIndex": 3,
+      "explanation": "Sastav is the essay about Sarajevo that Ana enters into the contest today. Odlomak carries one clear idea inside it.",
+      "skill": "vocabulary",
+      "remediationDay": 15
+    },
+    {
+      "id": "q12",
+      "part": "match",
+      "question": "prilog",
+      "options": ["attachment", "subject line", "recipient", "greeting"],
+      "correctIndex": 0,
+      "explanation": "Prilog is the attachment carrying Ana short CV to the tour agency today. Naslov poruke tells the manager the purpose first.",
+      "skill": "vocabulary",
+      "remediationDay": 17
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "rasprava",
+      "options": ["opinion", "debate", "audience", "patience"],
+      "correctIndex": 1,
+      "explanation": "Rasprava is the debate where Ana and Emir trade opinions about tourism today. Po mom mišljenju opens her view there.",
+      "skill": "vocabulary",
+      "remediationDay": 22
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "kišobran",
+      "options": ["rain", "weekend", "umbrella", "plan"],
+      "correctIndex": 2,
+      "explanation": "Kišobran is the umbrella Ana wishes she had brought during heavy rain today. Trebali biste advises guests to carry one kindly.",
+      "skill": "vocabulary",
+      "remediationDay": 24
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "prednost",
+      "options": ["disadvantage", "bigger", "important", "advantage"],
+      "correctIndex": 3,
+      "explanation": "Prednost is the advantage Ana weighs while deciding to stay or go home today. Mana names the disadvantage on the other side.",
+      "skill": "vocabulary",
+      "remediationDay": 26
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "aplauz",
+      "options": ["applause", "warm welcome", "story night", "goodbye everyone"],
+      "correctIndex": 0,
+      "explanation": "Aplauz is the applause filling the café after Ana finishes her story today. She thanks everyone for attention and welcome warmly.",
+      "skill": "vocabulary",
+      "remediationDay": 29
+    },
+    {
+      "id": "q17",
+      "part": "gap",
+      "question": "Vi _____ naš gost u ovom kafiću danas.",
+      "options": ["si", "sam", "ste", "smo"],
+      "correctIndex": 2,
+      "explanation": "Ste matches Vi because formal guests receive the plural verb form today here. Si belongs to ti and sam belongs to ja.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q18",
+      "part": "gap",
+      "question": "Poštovani gospodine, pišem Vam ovo _____ danas ujutro.",
+      "options": ["pismu", "pisma", "pismom", "pismo"],
+      "correctIndex": 3,
+      "explanation": "Pismo is the object form after pišem in this formal letter opening today. Poštovani gospodine keeps respectful distance toward officials here.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q19",
+      "part": "gap",
+      "question": "Zatim je autobus kasnio dvadeset minuta zbog _____ u gradu.",
+      "options": ["gužve", "gužvu", "gužvi", "gužvom"],
+      "correctIndex": 0,
+      "explanation": "Gužve follows zbog correctly because the bus was late because of traffic today. Perfect forms retell the morning news sequence clearly.",
+      "skill": "grammar",
+      "remediationDay": 8
+    },
+    {
+      "id": "q20",
+      "part": "gap",
+      "question": "Voditelj kaže da muzej _____ pored parka i rijeke.",
+      "options": ["stojim", "stoji", "stojiš", "stojete"],
+      "correctIndex": 1,
+      "explanation": "Stoji matches muzej inside the kaže da report Ana hears today here. Reported present statements keep place details accurate for listeners.",
+      "skill": "grammar",
+      "remediationDay": 9
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Na kraju porodica večera zajedno i film _____ mirno.",
+      "options": ["završavam", "završavaš", "završava", "završavate"],
+      "correctIndex": 2,
+      "explanation": "Završava matches film as a third person subject in this closing summary today. Ana retells the plot after taking gist notes.",
+      "skill": "grammar",
+      "remediationDay": 11
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Najava kaže da će kiša padati sutra ujutro u _____.",
+      "options": ["grad", "grada", "gradem", "gradu"],
+      "correctIndex": 3,
+      "explanation": "Gradu answers where rain falls tomorrow with the location form after u today. The radio announcement warns drivers near Konjic carefully.",
+      "skill": "grammar",
+      "remediationDay": 13
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Svaki odlomak nosi jednu _____ o mom gradu Sarajevu.",
+      "options": ["ideju", "ideja", "ideje", "idejom"],
+      "correctIndex": 0,
+      "explanation": "Ideju is the object Ana paragraph carries about her city today here. One clear idea per paragraph keeps contest essays tidy.",
+      "skill": "grammar",
+      "remediationDay": 15
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Zato argument stoji mirno poslije prijateljskog izazova u _____ danas ovdje.",
+      "options": ["kafić", "kafiću", "kafića", "kafićem"],
+      "correctIndex": 1,
+      "explanation": "Kafiću answers where the argument stands with the location form after u today. Zato gathers proven evidence into a calm result.",
+      "skill": "grammar",
+      "remediationDay": 16
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Bosanski koristim svakodnevno, a engleski s _____ ovdje.",
+      "options": ["gosti", "goste", "gostima", "gostiju"],
+      "correctIndex": 2,
+      "explanation": "Gostima follows s correctly because Ana uses English together with guests on tours today. Each language claim stays paired with real work.",
+      "skill": "grammar",
+      "remediationDay": 18
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Ujutro sam _____ zvuk rijeke u svoj dnevnik danas.",
+      "options": ["zapisao", "zapisati", "zapisujem", "zapisala"],
+      "correctIndex": 3,
+      "explanation": "Zapisala is the feminine perfect form agreeing with Ana as diary writer today. Perfect tense carries the trip morning into evening.",
+      "skill": "grammar",
+      "remediationDay": 19
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Po mom mišljenju grad treba mirne _____ za turiste danas.",
+      "options": ["ulice", "ulica", "ulicu", "ulicom"],
+      "correctIndex": 0,
+      "explanation": "Ulice is the object form Ana opinion needs after treba mirne today here. Quiet streets for tourists open her debate view.",
+      "skill": "grammar",
+      "remediationDay": 22
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Mi bismo _____ karte za voz sutra ujutro.",
+      "options": ["kupila", "kupili", "kupiti", "kupujemo"],
+      "correctIndex": 1,
+      "explanation": "Kupili agrees with bismo because the participle is plural for we here today. Emir would buy train tickets if weather improves.",
+      "skill": "grammar",
+      "remediationDay": 24
+    },
+    {
+      "id": "q29",
+      "part": "gap",
+      "question": "Amira je rekla da je _____ jučer rano ujutro ovdje danas.",
+      "options": ["došao", "doći", "došla", "dolazi"],
+      "correctIndex": 2,
+      "explanation": "Došla is the feminine perfect participle inside Amira reported past statement today. Rekla je da reports her arrival yesterday accurately.",
+      "skill": "grammar",
+      "remediationDay": 25
+    },
+    {
+      "id": "q30",
+      "part": "gap",
+      "question": "Ovaj posao je bolji _____ onog posla u drugom gradu.",
+      "options": ["do", "kod", "za", "od"],
+      "correctIndex": 3,
+      "explanation": "Od links the comparison because this job is better than that job today. Bolji and od weigh advantages calmly together here.",
+      "skill": "grammar",
+      "remediationDay": 26
+    },
+    {
+      "id": "q31",
+      "part": "gap",
+      "question": "Danas ću _____ o svojoj godini u Bosni i Hercegovini.",
+      "options": ["govoriti", "govorim", "govori", "govorite"],
+      "correctIndex": 0,
+      "explanation": "Govoriti follows ću correctly because Ana future presentation uses the infinitive today here. She will speak about her year in Bosnia.",
+      "skill": "grammar",
+      "remediationDay": 27
+    },
+    {
+      "id": "q32",
+      "part": "gap",
+      "question": "Po mom mišljenju je učenje jezika najljepše _____ u životu.",
+      "options": ["putovanja", "putovanje", "putovanju", "putovanjem"],
+      "correctIndex": 1,
+      "explanation": "Putovanje is the subject noun Ana calls the loveliest journey in life today. Debate frames let her defend that opinion kindly.",
+      "skill": "grammar",
+      "remediationDay": 30
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Ana: Molim Vas da mi pošaljete potvrdu o adresi danas. Amira: _____",
+      "options": ["Dobro počinješ. Ti pišeš datum na vrh pisma uvijek.", "Sada reci svoj zahtjev jednom rečenicom mirno ovdje.", "Potpiši pismo ispod zatvaranja sa S poštovanjem ovdje.", "Odlično. Ti dodaješ hvala unaprijed na kraju rečenice."],
+      "correctIndex": 3,
+      "explanation": "Amira praises the polite request because Ana adds thanks in advance at the end today. One calm sentence carries the whole formal request.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Ana: Halo, dobar dan. Ovdje govori Ana iz Sarajeva danas. Receptionist: _____",
+      "options": ["Dobar dan. Ovdje je recepcija hotela kod rijeke.", "Naravno, gospođo. Koji je datum vašeg dolaska ovdje?", "Recite mi Vaše prezime slovo po slovo polako danas.", "Tačno tako, Ana. Soba čeka Vas petog juna ovdje."],
+      "correctIndex": 0,
+      "explanation": "Reception identifies the hotel desk right after Ana opens the call with her name today. Voice and name open every polite call clearly.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Clerk: Vaš termin je u petak u osam sati ujutro. Ana: _____",
+      "options": ["Hvala Vam. Ja trebam predati dokument i ličnu kartu.", "Rok je do petka u podne, je li tako danas?", "Izvinite, molim Vas. Koji obrazac trebam popuniti danas ovdje?", "Hvala Vam na pomoći. Doviđenje i ugodan dan Vama."],
+      "correctIndex": 1,
+      "explanation": "Ana confirms the Friday noon deadline aloud before leaving the counter today here. Writing answers into her notebook protects the appointment.",
+      "skill": "dialogue",
+      "remediationDay": 5
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Emir: Predlažem šetnju gradom sutra ujutro poslije jutarnje kahve. Ana: _____",
+      "options": ["Hvala ti, Ana. Ja nosim ideju o šetnji gradom sutra.", "Tačka broj jedan je tema šetnje gradom ove godine.", "Odlično. Prvo čitamo dnevni red naglas svima danas ovdje.", "Odlučili smo da šetnja počinje sutra ujutro kod kapije."],
+      "correctIndex": 2,
+      "explanation": "Ana accepts the proposal and opens the agenda reading aloud to everyone today. Meetings begin clearly when the order is spoken first.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q37",
+      "part": "talk",
+      "question": "Emir: Je li autobus kasnio zbog gužve u gradu danas ujutro? Ana: _____",
+      "options": ["Prvo je pala kiša nad gradom cijelo jutro danas.", "Temperatura je ispod nule i snijeg pokriva ulice gore.", "Put je zatvoren i škola počinje kasnije ujutro danas.", "Kasnio je dvadeset minuta i voz je stigao na vrijeme."],
+      "correctIndex": 3,
+      "explanation": "Ana confirms the twenty minute bus delay while the train arrived on time today. Morning news retelling keeps places and times accurate.",
+      "skill": "dialogue",
+      "remediationDay": 8
+    },
+    {
+      "id": "q38",
+      "part": "talk",
+      "question": "Amira: Pjevajte tiho pored mene i pratite ritam prstima po stolu. Ana: _____",
+      "options": ["Pjevam refren zajedno s tobom i osjećam se hrabro večeras.", "Slušam najprije jedan stih pa se pridružujem refrenu tiho.", "Refren prepoznajem po riječima koje sam čula kod kuće.", "Riječi stiha ostavljam po strani i pratim samo refren sada."],
+      "correctIndex": 0,
+      "explanation": "Ana joins the chorus beside Amira and feels brave singing quietly tonight here. Rhythm and melody carry every guest together kindly.",
+      "skill": "dialogue",
+      "remediationDay": 10
+    },
+    {
+      "id": "q39",
+      "part": "talk",
+      "question": "Ana: Po mom mišljenju gradu treba ravnoteža između prihoda i mira. Amira: _____",
+      "options": ["Slažem se s piscem jer turisti donose novac gradu.", "Slažem se s tobom jer argument treba dokaze i primjere.", "Međutim, stanovnici također žele mirne ulice tokom augusta.", "Ne slažem se s autorom zato što gužva smeta stanovnicima."],
+      "correctIndex": 1,
+      "explanation": "Amira agrees with Ana because arguments need evidence and examples beside opinions today. Balance between income and peace guides her answer.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q40",
+      "part": "talk",
+      "question": "Ana: Vremenska prognoza obećava sunce na obali tokom cijelog dana. Emir: _____",
+      "options": ["Čujem najavu o gužvi kod Konjica ovog jutra danas.", "Planiram pauzu kod Konjica prije gužve na putu danas.", "Čujem prognozu i radujem se večeri na obali s tobom.", "Rekla sam ti da sam čula upozorenje o radovima."],
+      "correctIndex": 2,
+      "explanation": "Emir looks forward to the coast evening after hearing the sunny forecast today here. Radio announcements guide drivers safely toward the sea.",
+      "skill": "dialogue",
+      "remediationDay": 13
+    },
+    {
+      "id": "q41",
+      "part": "talk",
+      "question": "Amira: Treća verzija obećava cijeli sastav u jednoj rečenici danas. Emir: _____",
+      "options": ["Prva rečenica hvali grad, ali ne pokazuje ulicu, rijeku ni trg.", "Drugo otvaranje miriše na kahvu i zvuči kao jutarnja ulica.", "Treće otvaranje spaja ulice, rijeku i trg zajedno ovdje.", "Naslov i uvod sada pričaju istu priču o Sarajevu ovdje."],
+      "correctIndex": 3,
+      "explanation": "Emir confirms that title and introduction now tell the same Sarajevo story today. Ana third opening promises streets river and square together.",
+      "skill": "dialogue",
+      "remediationDay": 15
+    },
+    {
+      "id": "q42",
+      "part": "talk",
+      "question": "Ana: Zatvaram s poštovanjem i ostavljam broj telefona ispod imena. Amira: _____",
+      "options": ["Tri puta sam pročitala skicu i sve zvuči profesionalno danas.", "Vi oblici čine zahtjeve pristojnima prema agenciji danas ovdje.", "Molim Vas da potvrdite primitak moje prijave danas ovdje.", "Poslije dvaju dana javljam se ponovo istom temom poruke."],
+      "correctIndex": 0,
+      "explanation": "Amira approves the draft after reading it three times aloud today here. Spoken emails reveal missing names before anyone sends.",
+      "skill": "dialogue",
+      "remediationDay": 17
+    },
+    {
+      "id": "q43",
+      "part": "talk",
+      "question": "Ana: Onda smo hodali uz obalu i gledali zelenu vodu rijeke. Amira: _____",
+      "options": ["Una teče zeleno između brda dok magla raste iznad vode.", "Tvoji mokri rukavi nasmijali su nas pored vodopada danas ovdje.", "Ujutro sam zapisala početak dana pored šatora u kampu.", "Navečer sam čitala dnevnik pored vatre u mirnom kampu."],
+      "correctIndex": 1,
+      "explanation": "Amira laughs about wet sleeves beside the waterfall after the riverside walk today. Diary scenes mix water light and friendly humour kindly.",
+      "skill": "dialogue",
+      "remediationDay": 19
+    },
+    {
+      "id": "q44",
+      "part": "talk",
+      "question": "Amira: Hvala ti, Ana, tvoja zbirka sada izgleda profesionalno. Ana: _____",
+      "options": ["Zbirka počinje sastavom o mom gradu i uvodom ovdje.", "Naslovna stranica stoji prva i sve je uredno ovdje.", "Ova zbirka pokazuje moj rad u Bosni i Hercegovini.", "Provjeravamo još datume i imena prije zatvaranja zbirke."],
+      "correctIndex": 2,
+      "explanation": "Ana thanks Amira because the collection now shows her work in Bosnia and Herzegovina today. Essay email diary and story complete the portfolio.",
+      "skill": "dialogue",
+      "remediationDay": 21
+    },
+    {
+      "id": "q45",
+      "part": "talk",
+      "question": "Emir: Naravno da je tura duga, ali grupa voli hodati. Ana: _____",
+      "options": ["Slažem se s tobom, ali ruta je predugačka danas.", "Ipak mislim da kraća ruta bolje odgovara grupi.", "Zato predlažem da idemo uz rijeku prema mostu.", "Tačno je da je vodič pažljiv, ali vrijeme prolazi."],
+      "correctIndex": 3,
+      "explanation": "Ana concedes the careful guide honestly while time still presses the walking group today. Tačno je softens disagreement before she returns kindly.",
+      "skill": "dialogue",
+      "remediationDay": 23
+    },
+    {
+      "id": "q46",
+      "part": "talk",
+      "question": "Amira: Hoćeš li mu reći da dolazim sutra u devet sati ujutro ovdje? Ana: _____",
+      "options": ["Reći ću mu da dolaziš sutra u devet sati ujutro ovdje.", "Rekla je da će doći sutra poslije sastanka u naš ured ovdje.", "Emir je rekao da dolazi sutra u devet sati ujutro ovdje.", "Rekao je da će doći sutra u devet sati i da želi sastanak."],
+      "correctIndex": 0,
+      "explanation": "Ana shifts Amira ja to ti because she speaks directly to Amira today here. The reported message stays accurate for Emir afterwards.",
+      "skill": "dialogue",
+      "remediationDay": 25
+    },
+    {
+      "id": "q47",
+      "part": "talk",
+      "question": "Ana: Nisam sigurna da razumijem pitanje, možete li reći drugim riječima? Emir: _____",
+      "options": ["Koji grad Vam se najviše sviđa u Bosni i Hercegovini, Ana?", "Šta Vam je bilo najteže u prvoj godini učenja bosanskog jezika ovdje?", "Zašto ste ostali ovdje cijelu godinu i učili bosanski jezik danas?", "Ako sam dobro razumjela, najteže je bilo govoriti bez grešaka svaki dan."],
+      "correctIndex": 1,
+      "explanation": "Emir rephrases his hard question in other words about Ana hardest learning year today. She asks calmly instead of guessing bravely here.",
+      "skill": "dialogue",
+      "remediationDay": 28
+    },
+    {
+      "id": "q48",
+      "part": "talk",
+      "question": "Ana: Planiram učiti bosanski i dalje i pisati svoju priču svaki dan ovdje. Emir: _____",
+      "options": ["Hvala Vam na strpljenju i na svim riječima podrške tokom godine ovdje.", "Večeras slavim kraj kursa i sljedeći korak u učenju bosanskog jezika.", "Čestitam svima na hrabrom govoru i na godini učenja bosanskog jezika.", "Govori dalje, Ana, tvoja priča tek počinje u ovom gradu ovdje."],
+      "correctIndex": 2,
+      "explanation": "Emir congratulates everyone on brave speaking and a full year learning Bosnian today here. Ana celebrates finishing the course with friends tonight.",
+      "skill": "dialogue",
+      "remediationDay": 30
+    }
+  ]
+}

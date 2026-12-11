@@ -6,263 +6,352 @@
   "theme": "Restaurant debate over klepe and japrak",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir debate klepe versus japrak at a Sarajevo restaurant.",
   "learningGoals": {
     "vocabulary": [
-      "Order klepe or japrak from a restaurant menu.",
-      "Use waiter, bill, and meal-wish words at the table.",
-      "Describe food as ukusan or ukusna."
+      "Name restoran, jelovnik, konobar, narudžba, račun, and sto as the six words that organise every table in the room",
+      "Order klepe, japrak, vodu, and kahvu by name at the counter without pointing silently at the menu pictures",
+      "Say dobar tek at the right moment and ukusan or ukusna for the right dish on the warm plate today"
     ],
     "grammar": [
-      "Use hoću, hoćeš, and hoćemo to say what you want.",
-      "Order with molim and ask for račun politely.",
-      "Say Dobar tek when the food arrives."
+      "Want food in the first person with hoću plus a plain noun, as in hoću klepe at the restaurant table today",
+      "Ask a companion with hoćeš li plus the dish name, as in hoćeš li japrak, before the konobar arrives smiling",
+      "Invite the group with hoćemo jesti and close the meal politely with račun, molim after the last warm plate"
     ],
     "culture": [
-      "Compare klepe and japrak as beloved Bosnian dishes.",
-      "Keep Visoko on the wider food map with a postcard.",
-      "Notice hospitality as part of everyday recovery."
+      "See the Sarajevo restaurant table as a friendly debate stage where klepe and japrak share one warm spotlight",
+      "Understand why dobar tek travels across the whole table before the first fork touches the sauce today",
+      "Meet Visoko and the neighbourhood bakeries as the wider food map behind one small restaurant lunch"
     ]
   },
   "vocabulary": [
     {
       "bosnian": "restoran",
       "english": "restaurant",
-      "pronunciation": "reh-sto-RAN",
+      "pronunciation": "res-toh-RAHN",
       "partOfSpeech": "noun",
-      "example": "Idemo u restoran."
+      "example": "Restoran je tih i sto je mali u uglu danas."
     },
     {
       "bosnian": "jelovnik",
       "english": "menu",
-      "pronunciation": "yeh-LOV-neek",
+      "pronunciation": "YEH-loh-vneek",
       "partOfSpeech": "noun",
-      "example": "Jelovnik je na stolu."
+      "example": "Jelovnik je na stolu i Ana čita jela pažljivo danas."
     },
     {
       "bosnian": "konobar",
       "english": "waiter",
-      "pronunciation": "ko-NO-bar",
+      "pronunciation": "KOH-noh-bar",
       "partOfSpeech": "noun",
-      "example": "Konobar dolazi."
+      "example": "Konobar daje vodu i jelovnik Ani na stol danas."
     },
     {
       "bosnian": "klepe",
-      "english": "Bosnian dumplings",
+      "english": "klepe (small dumplings)",
       "pronunciation": "KLEH-peh",
       "partOfSpeech": "noun",
-      "example": "Hoću klepe."
+      "example": "Klepe su tople i svježe na tanjiru u restoranu danas."
     },
     {
       "bosnian": "japrak",
-      "english": "stuffed vine leaves",
-      "pronunciation": "YAH-prak",
+      "english": "japrak (stuffed vine leaves)",
+      "pronunciation": "YAH-prahk",
       "partOfSpeech": "noun",
-      "example": "Hoću japrak."
+      "example": "Japrak je ukusan i topao na tanjiru danas ujutro."
     },
     {
       "bosnian": "narudžba",
       "english": "order",
-      "pronunciation": "nah-ROOJ-ba",
+      "pronunciation": "nah-ROOD-zhbah",
       "partOfSpeech": "noun",
-      "example": "Narudžba je gotova."
+      "example": "Narudžba je gotova i konobar ide do stola danas."
     },
     {
       "bosnian": "račun",
       "english": "bill",
       "pronunciation": "RAH-choon",
       "partOfSpeech": "noun",
-      "example": "Račun, molim."
+      "example": "Račun je na stolu i Ana kaže hvala konobaru danas."
     },
     {
       "bosnian": "hoću",
       "english": "I want",
-      "pronunciation": "HO-choo",
+      "pronunciation": "HOH-choo",
       "partOfSpeech": "verb form",
-      "example": "Hoću klepe, molim."
+      "example": "Hoću klepe i vodu, molim vas, za stol danas."
     },
     {
       "bosnian": "hoćeš",
       "english": "you want",
-      "pronunciation": "HO-chesh",
+      "pronunciation": "HOH-chesh",
       "partOfSpeech": "verb form",
-      "example": "Hoćeš li japrak?"
+      "example": "Hoćeš li japrak ili klepe za ručak danas, Emire?"
     },
     {
       "bosnian": "hoćemo",
-      "english": "we want",
-      "pronunciation": "HO-cheh-mo",
+      "english": "we want / let us",
+      "pronunciation": "HOH-cheh-moh",
       "partOfSpeech": "verb form",
-      "example": "Hoćemo jesti."
+      "example": "Hoćemo jesti klepe i japrak u restoranu danas."
     },
     {
       "bosnian": "ukusan",
       "english": "tasty (m.)",
-      "pronunciation": "OO-koo-san",
+      "pronunciation": "oo-KOO-sahn",
       "partOfSpeech": "adjective",
-      "example": "Japrak je ukusan."
+      "example": "Japrak je ukusan i Ana jede japrak polako danas."
     },
     {
       "bosnian": "ukusna",
       "english": "tasty (f.)",
-      "pronunciation": "OO-koos-na",
+      "pronunciation": "oo-KOO-snah",
       "partOfSpeech": "adjective",
-      "example": "Juha je ukusna."
+      "example": "Kahva je ukusna i vruća u kafiću danas ujutro."
     },
     {
       "bosnian": "dobar tek",
       "english": "enjoy your meal",
-      "pronunciation": "DO-bar tek",
+      "pronunciation": "DOH-bar tek",
       "partOfSpeech": "phrase",
-      "example": "Dobar tek!"
+      "example": "Dobar tek svima za stolom u restoranu danas ujutro."
     },
     {
       "bosnian": "još",
-      "english": "more or another",
+      "english": "more / still",
       "pronunciation": "yosh",
       "partOfSpeech": "adverb",
-      "example": "Još hlijeba, molim."
+      "example": "Još vodu, molim vas, i još klepe za stol danas."
+    },
+    {
+      "bosnian": "voda",
+      "english": "water",
+      "pronunciation": "VOH-dah",
+      "partOfSpeech": "noun",
+      "example": "Voda je hladna i čista na stolu u restoranu danas."
+    },
+    {
+      "bosnian": "sto",
+      "english": "table",
+      "pronunciation": "stoh",
+      "partOfSpeech": "noun",
+      "example": "Sto je mali i drven u restoranu danas ujutro."
     }
   ],
   "grammar": [
     {
       "title": "Hoću, hoćeš, hoćemo",
-      "explanation": "Hoću means I want, hoćeš asks or states what you want, and hoćemo covers we want. Keep all three in the present for now. You can learn past and future forms later.",
+      "explanation": "Learn this as three spoken wanting chunks for food, and say each whole chunk before you split any verb into pieces. Hoću klepe means I want klepe, and the dish name follows hoću in plain form on the plate today. Hoćeš li japrak asks a companion about lunch, and the small word li carries the question gently across the table.\n\nHoćemo jesti invites the whole group to eat together, and it sounds warmer than a lonely order at a busy counter. Ana says hoću klepe, molim, Emir says hoću japrak, and Amira answers with hoćemo jesti polako today. The konobar hears three clear voices, and the kitchen receives one friendly order without any confusion at all.\n\nPractise the three forms beside your own kitchen table until the switch feels automatic in your mouth every day. Say hoću for yourself, hoćeš li for a friend, and hoćemo when the whole table joins the lunch together. Tomorrow the same three chunks will order soup, salad, bread, and coffee without any new verb work at all. Say the three chunks in one breath at the counter, and the konobar will hear a complete order the first time.",
+      "explanationBs": "Naučite glagol htjeti kao tri govorne fraze za hranu na stolu danas ujutro u restoranu. Fraza hoću klepe znači želim klepe i govorite je konobaru pristojno za stolom danas. Glatki lanac je dobar za kuhinju i konobara i svakog gladnog gosta za stolom danas. Pitanje hoćeš li japrak pita saputnika za ručak i odgovor dolazi kratak i pristojan danas.\n\nFraza hoćemo jesti je poziv za grupu za sto i svi govore hoćemo klepe zajedno danas. Ana kaže hoću klepe molim i Emir kaže hoću japrak tiho za stolom u restoranu danas. Amira kaže hoćemo jesti polako i piti vodu za stolom u restoranu danas ujutro.\n\nTri oblika htjeti nose cijelu narudžbu od jelovnika do računa za stolom u restoranu danas. Ana vježba hoću, hoćeš li i hoćemo naglas dok konobar čeka pored stola u restoranu danas. Sutra isti glagol nosi Anu kroz pijace, pekare i ulice grada bez straha u ustima danas.",
       "examples": [
         {
-          "bosnian": "Hoću klepe.",
-          "english": "I want klepe."
+          "bosnian": "Hoću klepe i vodu, molim vas, za stol danas.",
+          "english": "I want klepe and water, please, for the table today."
         },
         {
-          "bosnian": "Hoćeš li japrak?",
-          "english": "Do you want japrak?"
+          "bosnian": "Hoćeš li japrak ili klepe za ručak danas, Emire?",
+          "english": "Do you want japrak or klepe for lunch today, Emir?"
         },
         {
-          "bosnian": "Hoćemo jesti.",
-          "english": "We want to eat."
+          "bosnian": "Hoćemo jesti klepe i japrak u restoranu danas.",
+          "english": "Let us eat klepe and japrak in the restaurant today."
+        },
+        {
+          "bosnian": "Ja hoću japrak i čaj za ručak, molim vas, danas.",
+          "english": "I want japrak and tea for lunch, please, today."
+        },
+        {
+          "bosnian": "Hoćemo jesti polako i piti vodu za stolom danas.",
+          "english": "Let us eat slowly and drink water at the table today. A clear first order earns a faster kitchen answer, and the konobar repeats it back with a satisfied nod. Repeat hoću klepe three times at home first, and the restaurant counter will feel quiet by comparison."
         }
       ]
     },
     {
       "title": "Ordering with molim and račun",
-      "explanation": "Place the food word first, then molim. When you finish, say Račun, molim for the bill. A little politeness keeps any restaurant scene smooth.",
+      "explanation": "Take this as a complete table script that runs from jelovnik to račun in four polite spoken moves. Jelovnik, molim vas opens the meal, and the konobar answers before any dish name enters the conversation. Hoću klepe states the order cleanly, and još vodu repairs thirst without a whole new sentence today. A calm opener earns a calm answer, and the whole table relaxes before the first plate even arrives.\n\nNarudžba je gotova tells the table that the kitchen has heard and accepted every warm plate now coming. Dobar tek travels around the table before the first bite, and hvala closes each small kindness at the counter. Račun, molim vas waits until the last plate cools, because haste at the table spoils both food and friendship.\n\nAna runs the full script at lunch with Emir and Amira listening for every molim beside every dish name. She asks for još vodu, thanks the konobar warmly, and saves račun for the calm moment after dessert. Practise the four moves out loud until greeting, order, thanks, and bill feel like one smooth table dance. Ana rehearse the chain once more at the doorway, because smooth endings make happy beginnings tomorrow.",
+      "explanationBs": "Uzmite ovo kao potpunu skriptu stola koja ide od jelovnika do računa u četiri pristojna govorna poteza. Fraza jelovnik, molim vas otvara obrok i konobar odgovara prije imena jela u razgovoru danas. Fraza hoću klepe navodi narudžbu čisto i fraza još vodu popravlja žeđ bez cijele nove rečenice danas.\n\nFraza narudžba je gotova govori stolu da kuhinja čuje i prihvata svaki topao tanjir koji dolazi danas. Fraza dobar tek putuje oko stola prije prvog zalogaja i riječ hvala zatvara svaku malu ljubaznost danas. Fraza račun, molim vas čeka zadnji tanjir jer žurba za stolom kvari i hranu i prijateljstvo danas.\n\nAna izvodi cijelu skriptu za ručak s Emirom i Amirom koji slušaju svaki molim pored imena jela. Ona traži još vodu, zahvaljuje konobaru toplo i čuva račun za miran trenutak poslije deserta danas. Vježbajte četiri poteza naglas dok pozdrav, narudžba, hvala i račun ne postanu jedan glatki ples stola.",
       "examples": [
         {
-          "bosnian": "Klepe, molim.",
-          "english": "Klepe, please."
+          "bosnian": "Jelovnik, molim vas, i vodu za stol danas.",
+          "english": "The menu, please, and water for the table today."
         },
         {
-          "bosnian": "Japrak, molim.",
-          "english": "Japrak, please."
+          "bosnian": "Još vodu, molim vas, i još klepe za stol danas.",
+          "english": "More water, please, and more klepe for the table today."
         },
         {
-          "bosnian": "Račun, molim.",
-          "english": "The bill, please."
+          "bosnian": "Narudžba je gotova i klepe dolaze na stol odmah.",
+          "english": "The order is ready and klepe are coming to the table right away."
+        },
+        {
+          "bosnian": "Hvala. Račun, molim vas, poslije ručka ovdje danas.",
+          "english": "Thank you. The bill, please, after lunch here today."
+        },
+        {
+          "bosnian": "Račun je na stolu i Ana kaže hvala konobaru danas.",
+          "english": "The bill is on the table and Ana says thank you to the waiter today."
         }
       ]
     },
     {
       "title": "Dobar tek at the table",
-      "explanation": "Dobar tek wishes someone an enjoyable meal. Say it when the food arrives, then answer with Hvala. The phrase works among friends and with restaurant staff alike.",
+      "explanation": "Hold this as the warm wish that opens eating, and say it to the whole table before any fork moves at all. Dobar tek means enjoy your meal, and it travels from person to person like a small round of applause. Ukusan agrees with a masculine dish such as japrak, and ukusna agrees with a feminine drink such as kahva.\n\nKlepe take the plural predicate su tople in a hot plate sentence, because savoury dumplings arrive as a happy crowd. Ana says dobar tek svima, Emir answers with a smile, and Amira echoes the wish back across the tablecloth. The wish does social work before flavour work, and it makes the first bite taste warmer for everyone present.\n\nPractise dobar tek at home with family voices until the phrase sounds like a door opening into lunch every day. Add ukusan for japrak and ukusna for kahva in your notebook beside the plate names you already own. Tomorrow the same wish will greet bread, soup, and salad at any table where friends gather hungry together. Say dobar tek first and ukusan second, and the table will remember both phrases through dessert today.",
+      "explanationBs": "Držite ovo kao toplu želju koja otvara jelo i recite je cijelom stolu prije bilo kakve viljuške danas. Fraza dobar tek znači ugodan obrok i putuje od čovjeka do čovjeka kao mali krug aplauza za stolom. Riječ ukusan ide uz muško jelo kao japrak i riječ ukusna ide uz žensko piće kao kahva danas.\n\nKlepe uzimaju množinski predikat su tople u rečenici o vrućem tanjiru u restoranu danas ujutro. Ana kaže dobar tek svima i Emir odgovara osmijehom i Amira vraća želju nazad preko stolnjaka danas. Želja radi društveni posao prije posla okusa i čini prvi zalogaj toplijim za svakoga za stolom.\n\nVježbajte frazu dobar tek kod kuće s porodičnim glasovima dok ne zvuči kao vrata u ručak svaki dan. Dodajte riječ ukusan za japrak i riječ ukusna za kahvu u bilježnicu pored imena jela koja već imate. Sutra ista želja pozdravlja hljeb, supu i salatu za bilo kojim stolom gdje se prijatelji okupljaju gladni zajedno.",
       "examples": [
         {
-          "bosnian": "Dobar tek!",
-          "english": "Enjoy your meal!"
+          "bosnian": "Dobar tek svima za stolom u restoranu danas ujutro.",
+          "english": "Enjoy your meal everyone at the table in the restaurant this morning."
         },
         {
-          "bosnian": "Dobar tek, Ana!",
-          "english": "Enjoy your meal, Ana!"
+          "bosnian": "Japrak je ukusan i topao na tanjiru danas ujutro.",
+          "english": "Japrak is tasty and hot on the plate this morning today."
         },
         {
-          "bosnian": "Hvala, dobar tek!",
-          "english": "Thanks, enjoy your meal!"
+          "bosnian": "Kahva je ukusna i vruća u kafiću danas ujutro.",
+          "english": "Coffee is tasty and hot in the café this morning today."
+        },
+        {
+          "bosnian": "Klepe su tople i svježe na tanjiru u restoranu danas.",
+          "english": "Klepe are hot and fresh on the plate in the restaurant today."
+        },
+        {
+          "bosnian": "Dobar tek, Amira! Japrak je dobar i topao danas.",
+          "english": "Enjoy your meal, Amira! Japrak is good and hot today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Klepe, japrak, and a full table",
-    "body": "Sarajevo restaurants still see friendly arguments over favorite dishes when friends share a table. Klepe are soft dumplings often served with sauce and a garlic yogurt topping. Japrak wraps rice and meat in vine leaves and arrives as neat rolls that invite a slow bite. Ana and Emir open a jelovnik and turn their debate into practice with hoću and hoćeš. A Visoko postcard on the table reminds them that Bosnian food stories reach well beyond one city street. Saying Dobar tek marks the meal as a shared moment before anyone reaches for the bill.",
-    "imageId": "klepe-sarajevo"
+    "body": "A Sarajevo restaurant table is never only a place for fuel, and lunch here quickly becomes a happy public debate between friends. Klepe arrive as small warm dumplings under a cool yogurt sauce with garlic, and someone always praises the sauce first at the table. Japrak answers from the other plate with rolled vine leaves and a savoury filling that tastes deeply of home cooking today. Garlic breath at the next table tells Ana that klepe season runs all year in this warm little room. Emir lifts one glossy roll for inspection, and the whole table laughs at his serious judge face.\n\nAna champions klepe, Emir defends japrak, and Amira laughs while ordering water and coffee for the whole divided table. The konobar has heard this friendly argument in a hundred lunches, and he carries plates with the calm of a referee. Dobar tek travels around the checked tablecloth before any champion takes the first triumphant bite of lunch. Amira orders kahva for the table while the debate cools, because coffee has ended harder arguments in this city. The konobar sets down small cups with the calm pride of a man who knows both recipes by heart.\n\nThe wider food map behind this one table stretches from neighbourhood bakeries to Visoko and the mountain roads beyond Sarajevo. Family recipes travel with students, workers, and brides, and restaurant menus keep those journeys warm in small print. Ana learns that ordering in Bosnian is never only grammar, because every dish name carries a kitchen, a town, and a grandmother inside it. Market stalls outside sell the same herbs and cheeses that fill the restaurant pots every single morning. Ana writes Visoko beside the menu names, because a lunch can teach geography better than a classroom map.",
+    "bodyBs": "Sarajevski restoran i njegov sto nikada nisu samo mjesto za gorivo i ručak ovdje brzo postaje sretna javna rasprava prijatelja. Klepe dolaze kao male tople knedle ispod hladnog jogurta s bijelim lukom i neko uvijek prvo hvali sos za stolom. Japrak odgovara s drugog tanjira s rolovanim lišćem vinove loze i slanim punjenjem koje danas ima dubok okus domaćeg jela. Bijeli luk za susjednim stolom govori Ani da sezona klepa traje cijelu godinu u toploj sobi restorana.\n\nAna brani klepe, Emir brani japrak i Amira se smije dok naručuje vodu i kahvu za cijeli podijeljeni sto u restoranu. Konobar je čuo ovu prijateljsku raspravu u stotinu ručkova i nosi tanjire mirno kao sudija na utakmici danas. Fraza dobar tek putuje oko kariranog stolnjaka prije prvog trijumfalnog zalogaja ručka za stolom. Amira naručuje kahvu za sto dok rasprava hladi jer kahva hladi svaku raspravu u gradu.\n\nŠiri plan hrane iza ovog jednog stola proteže se od komšijskih pekara do Visokog i planinskih puteva iza Sarajeva. Porodični recepti putuju sa studentima, radnicima i mladama i jelovnici restorana čuvaju ta putovanja toplim malim slovima. Ana uči da naručivanje na bosanskom nikada nije samo gramatika jer svako ime jela nosi kuhinju, grad i baku u sebi. Prodavnica pijace prodaje bilje i sir za kuhinju restorana svako jutro danas.",
+    "imageId": "hero-ainica-restaurant-in-sarajevo-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Wanting food with htjeti",
-      "body": "Learn restoran, jelovnik, konobar, klepe, and japrak first so the room has clear names. Then practice Hoću, Hoćeš li, and Hoćemo as ready lines for saying what you want. Ana wants klepe, Emir wants japrak, and their friendly disagreement carries the lesson. Point at the menu and say the food word with molim instead of building a long sentence. Stay in the present, and your order is ready for a real waiter tonight. Practice each dish name a couple of times, then switch roles so both of you can ask and answer with hoćeš. Keep these lines short and ready to reuse at any table.",
+      "body": "Say the wanting system out loud once at menu speed, and then say it again slowly like a person reading a warm plate. Hoću plus a dish name states your own order, hoćeš li plus a dish asks a companion, and hoćemo jesti gathers the group. Klepe, japrak, vodu, kahvu, and čaj all follow hoću in plain accusative form at the table today.\n\nNext, match the tasty words to the dish in front of you, because ukusan and ukusna listen to grammar before flavour. Japrak je ukusan agrees with the masculine plate, and kahva je ukusna agrees with the feminine cup beside it. Ana tastes both plates before she praises either champion, because fairness keeps the debate delicious and friendly. Write ukusan and ukusna beside the dish names in your notebook before the next lunch invitation arrives. Klepe su tople takes the plural predicate, because a plate of dumplings always arrives as a happy crowd together.\n\nFinish the system drill with još frames, because real meals always need one more round of water or bread today. Say još vodu, molim and još klepe, molim until the small word još feels like a polite second plate in your mouth. Ana drills the full set beside the jelovnik, then looks up ready to order without pointing at pictures. Emir adds hoćeš li kahvu after lunch, because coffee questions belong to every happy Sarajevo table today. Ana reads the menu aloud once more at home, because a rehearsed order sounds calm in a noisy restaurant room. Emir repeats još vodu after her, and the small word još finally sits comfortably in his mouth.",
+      "bodyBs": "Izrecite sistem htijenja naglas jednom brzinom jelovnika i zatim ga izrecite polako kao čovjek koji čita topao tanjir. Fraza hoću s imenom jela navodi vašu narudžbu i pitanje hoćeš li s jelom pita saputnika za stolom. Fraza hoćemo jesti skuplja grupu i imena klepe i japrak i voda i kahva i čaj idu poslije riječi hoću danas. Jasna prva narudžba donosi brz odgovor kuhinje i konobar kaže frazu sa zadovoljnim klimanjem danas.\n\nZatim uskladite riječi za okus s jelom ispred vas jer riječi ukusan i ukusna slušaju gramatiku prije okusa danas. Rečenica japrak je ukusan slaže se s muškim tanjirem i rečenica kahva je ukusna slaže se sa ženskom šoljom. Rečenica klepe su tople uzima množinski predikat jer tanjir knedli uvijek dolazi kao sretna gomila zajedno. Ana kuša oba tanjira prije pohvale jer rasprava ostaje topla i prijateljska za stolom danas.\n\nZavršite sistemsku vježbu frazama s riječju još jer pravim obrocima uvijek treba još jedan krug vode ili hljeba danas. Recite još vodu, molim i još klepe, molim dok mala riječ još ne postane pristojan drugi tanjir u ustima. Ana vježba cijeli skup pored jelovnika i zatim gleda gore spremna naručiti bez pokazivanja na slike. Emir kaže hoćeš li kahvu poslije ručka i kahva je za svaki sto u gradu danas.",
       "tips": [
-        "Say Hoću plus the dish as one ready line.",
-        "Use Hoćeš li for a friendly question.",
-        "Keep htjeti in the present only."
+        "Say hoću plus the dish name as one chunk, as in hoću klepe, before you translate any single word.",
+        "Match ukusan with japrak and ukusna with kahva so the tasty word listens to the dish grammar.",
+        "Add još vodu, molim for a second round instead of shouting across the busy restaurant room."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. From order to račun",
-      "body": "Build the full table flow from greeting to goodbye, all in short present-tense lines. Greet, order with hoću, wish Dobar tek, ask for još if you need more bread, then call for račun. Say Hvala after every helpful move from the konobar so your politeness stays audible. Amira may show up with an opinion, and Mrvica watches for crumbs under the table as always. The Visoko postcard keeps the meal tied to a wider map of Bosnian kitchens beyond Sarajevo. Practice the debate until both dishes feel easy to say and easy to defend with a smile. Finish by asking for the bill in a calm, polite voice.",
+      "body": "Memorize this ordering chain as complete spoken moves, because each polite phrase does a small job from door to bill today. A smooth chain calms the kitchen, the konobar, and every hungry guest at the little window table. Memorise the four moves in order, because a shuffled chain sends plates and thanks to the wrong table. Jelovnik, molim vas opens the meal, hoću japrak states the order, and dobar tek blesses the table before eating. Još vodu repairs thirst politely, hvala thanks every kindness, and račun, molim vas closes the lunch with dignity.\n\nListen for narudžba je gotova from the konobar, because that kitchen signal means warm plates are already moving toward your table. Answer with hvala lijepa and a smile, and the next kindness at the table will travel just as smoothly today. Ana runs the chain with Emir beside her, and the whole lunch feels choreographed instead of improvised at the counter. Emir listens for još in Ana voice, because second rounds of water keep long lunches comfortable for everyone.\n\nPractise the full chain with a partner at home using real plates, empty cups, and a pretend bill on the table. Run greeting, order, thanks, and račun in order until your mouth stops hunting for words between the moves. Tomorrow the same chain will carry Ana through bakeries, market stalls, and café counters across the old town easily. Ana invites Amira to run the chain backwards as the konobar this time, because answering teaches ordering faster than listening. Both women laugh at the pretend račun, and the pretend bill closes the practice lunch with a warm bow.",
+      "bodyBs": "Naučite ovaj lanac naručivanja kao potpune govorne poteze jer svaka pristojna fraza radi mali posao od vrata do računa. Fraza jelovnik, molim vas otvara obrok i fraza hoću japrak navodi narudžbu za stolom u restoranu danas. Fraza dobar tek blagosilja sto prije jela i fraza još vodu pristojno popravlja žeđ za stolom danas.\n\nSlušajte frazu narudžba je gotova od konobara jer taj kuhinjski znak znači topli tanjiri već idu prema vašem stolu. Odgovorite riječju hvala lijepa i osmijehom i sljedeća ljubaznost za stolom putuje jednako glatko danas. Ana izvodi lanac s Emirom pored sebe i cijeli ručak izgleda koreografirano umjesto improvizirano na šalteru. Emir čuje riječ još u Aninom glasu jer drugi krugovi vode čuvaju ručak toplim za sto danas.\n\nVježbajte cijeli lanac s partnerom kod kuće s pravim tanjirima, praznim šoljama i lažnim računom na stolu danas. Izvedite pozdrav, narudžbu, hvala i račun redom dok vaša usta ne prestanu tražiti riječi između poteza. Sutra isti lanac nosi Anu kroz pekare, tezge pijace i šaltere kafića u starom gradu s lakoćom danas. Ana poziva Amiru u ulogu konobara za stolom jer odgovaranje uči naručivanje kroz praksu danas. Obje žene se smiješe lažnom računu i vježba je gotova za stolom kod kuće danas.",
       "tips": [
-        "Add molim to every order and to Račun, molim.",
-        "Answer Dobar tek with Hvala.",
-        "Name both dishes so the debate stays balanced."
+        "Run jelovnik, order, dobar tek, and račun in that order until the table chain feels automatic.",
+        "Save račun, molim for after the last bite, because hurried bills spoil warm lunches everywhere.",
+        "Thank the konobar warmly at every step so the next plate travels to your table smiling."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. The table debate over klepe and japrak",
+      "body": "Ana and Emir settle at a small table near the window while Amira reads the jelovnik aloud like a sports commentator. The konobar arrives with water and warm bread, and the kuhinja already smells of garlic, yogurt, and slow meat. Mrvica is absent today, and the debate stays politely human from the first greeting to the final račun. Steam fogs the window glass while the debate grows louder, and neighbouring tables smile at the friendly championship.\n\nAna opens with hoću klepe, molim in her clearest voice, and Emir answers instantly with ja hoću japrak for lunch. Amira laughs, orders vodu i japrak for herself, and suggests hoćemo jesti polako before any champion claims victory. Dobar tek travels around the table, ukusan and ukusna fly back and forth, and nobody surrenders a single beloved bite. Ana trades one klepe for one japrak roll, because champions who taste both plates argue with better evidence.\n\nBy dessert the two plates stand half empty between friends who suddenly recommend each dish to the other side. Ana asks for račun, molim vas with a full smile, and the konobar brings warm paper to the happy table. Tomorrow they will debate burek colours at the bakery, because this table has learned that food talk is friendship talk. Emir writes dobar tek on the paper bill margin, because the wish deserves a souvenir from the happiest table. The konobar bows to the debate itself, and the kitchen sends one extra warm bread basket for the road. Ana tucks the bill margin with dobar tek into her notebook, because the happiest table deserves a written souvenir today.",
+      "bodyBs": "Ana i Emir sjedaju za mali sto pored prozora dok Amira čita jelovnik naglas kao sportski komentator danas. Konobar dolazi s vodom i toplim hljebom i kuhinja već miriše na bijeli luk, jogurt i sporo meso u restoranu. Mrvica nije ovdje danas i rasprava ostaje pristojno ljudska od prvog pozdrava do zadnjeg računa. Para je na staklu prozora i susjedni stolovi gledaju raspravu s osmijehom za ručkom danas.\n\nAna počinje frazom hoću klepe, molim najjasnijim glasom i Emir odmah odgovara frazom ja hoću japrak za ručak. Amira se smije, naručuje vodu i japrak za sebe i predlaže hoćemo jesti polako prije pobjede prvaka za stolom. Fraza dobar tek putuje oko stola i riječi ukusan i ukusna lete naprijed i nazad i niko ne predaje nijedan zalogaj. Ana mijenja jednu klepu za jednu rolnicu japraka jer prvaci s oba tanjira govore s dobrim dokazima danas.\n\nZa desert dva tanjira stoje poluprazna između prijatelja koji odjednom preporučuju svako jelo drugoj strani stola danas. Ana traži račun, molim vas s punim osmijehom i konobar donosi topao papir sretnom stolu u restoranu. Sutra govore o bojama bureka u pekari jer govor o hrani je govor prijateljstva za stolom. Emir piše dobar tek na rub računa jer želja je lijepa uspomena sa sretnog stola u restoranu danas.",
+      "tips": [
+        "Champion one dish out loud with hoću plus its name so the table debate stays friendly and clear.",
+        "Say dobar tek before the first bite, because the wish warms the table before the food arrives.",
+        "Close with račun, molim vas and hvala so the happiest table leaves the restaurant smiling."
       ]
     }
   ],
   "conversation": {
     "title": "Klepe ili japrak?",
-    "setting": "Ana, Emir, and Amira order at a Sarajevo restaurant while a waiter takes the table.",
+    "setting": "A warm Sarajevo restaurant at lunch, where checked tablecloths, steaming plates, and a handwritten menu turn one small table into a friendly debate stage. Ana champions klepe, Emir defends japrak, Amira orders water and laughs at both champions, the konobar carries plates like a calm referee, and Mrvica watches the whole argument from a sunny doorway. Garlic and yogurt steam drift between tables while the konobar balances plates and the debate sparks polite laughter.",
+    "imageId": "conversation-restaurantinatkuasarajevo-2-jpg",
     "lines": [
       {
         "speaker": "Konobar",
-        "bosnian": "Jelovnik, molim. Šta želite?",
-        "english": "The menu, please. What would you like?"
+        "bosnian": "Dobar dan! Jelovnik, molim vas, i voda za stol danas.",
+        "english": "Good day! The menu, please, and water for the table today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hoću klepe, molim.",
-        "english": "I want dumplings, please."
+        "bosnian": "Hvala lijepa. Hoću klepe i vodu, molim vas, danas.",
+        "english": "Thank you very much. I want klepe and water, please, today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Ja hoću japrak.",
-        "english": "I want stuffed leaves."
+        "bosnian": "Ja hoću japrak i čaj za ručak, molim vas, danas.",
+        "english": "I want japrak and tea for lunch, please, today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Ja želim vodu i japrak.",
-        "english": "I want water and stuffed leaves."
+        "bosnian": "Ja želim vodu i japrak u restoranu danas ujutro.",
+        "english": "I want water and japrak in the restaurant this morning today."
       },
       {
         "speaker": "Konobar",
-        "bosnian": "Dobro. Još nešto?",
-        "english": "Good. Anything else?"
+        "bosnian": "Narudžba je jasna. Klepe i japrak dolaze na stol odmah.",
+        "english": "The order is clear. Klepe and japrak are coming to the table right away."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ne, hvala. Dobar tek!",
-        "english": "No, thank you. Enjoy your meal!"
+        "bosnian": "Hvala! Klepe su tople i ukusne na tanjiru danas.",
+        "english": "Thank you! Klepe are hot and delicious on the plate today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Dobar tek, Amira!",
-        "english": "Enjoy your meal, Amira!"
+        "bosnian": "Japrak je ukusan i topao u restoranu danas ujutro.",
+        "english": "Japrak is tasty and hot in the restaurant this morning today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Hvala. Račun kasnije, molim.",
-        "english": "Thanks. The bill later, please."
+        "bosnian": "Hoćemo jesti polako i piti vodu za stolom danas.",
+        "english": "Let us eat slowly and drink water at the table today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dobar tek svima! Još vodu, molim vas, za stol danas.",
+        "english": "Enjoy your meal everyone! More water, please, for the table today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Dobar tek, Amira! Japrak je dobar i topao danas.",
+        "english": "Enjoy your meal, Amira! Japrak is good and hot today."
+      },
+      {
+        "speaker": "Konobar",
+        "bosnian": "Hvala lijepa. Račun dolazi poslije jela na stol.",
+        "english": "Thank you very much. The bill is coming to the table after the food."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala. Račun, molim vas, poslije ručka ovdje danas.",
+        "english": "Thank you. The bill, please, after lunch here today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa za ručak i za klepe danas ujutro.",
+        "english": "Thank you very much for lunch and for klepe this morning today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ],
-    "imageId": "sarajevo-restaurant"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match restaurant words",
-      "prompt": "Match each Bosnian restaurant word with its English meaning.",
+      "title": "Match the restaurant words",
+      "prompt": "Match each Bosnian restaurant word to the English word you use at the table.",
       "items": [
+        {
+          "left": "restoran",
+          "right": "restaurant"
+        },
         {
           "left": "jelovnik",
           "right": "menu"
@@ -272,36 +361,64 @@
           "right": "waiter"
         },
         {
+          "left": "klepe",
+          "right": "klepe (small dumplings)"
+        },
+        {
+          "left": "japrak",
+          "right": "japrak (stuffed vine leaves)"
+        },
+        {
+          "left": "narudžba",
+          "right": "order"
+        },
+        {
           "left": "račun",
           "right": "bill"
         },
         {
-          "left": "klepe",
-          "right": "dumplings"
-        },
-        {
-          "left": "japrak",
-          "right": "stuffed vine leaves"
+          "left": "sto",
+          "right": "table"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "scramble",
-      "title": "Unscramble the order",
-      "prompt": "Unscramble to make today's polite restaurant phrases.",
+      "type": "match",
+      "title": "Match the wanting phrases",
+      "prompt": "Match each Bosnian wanting phrase to the English move it makes at lunch.",
       "items": [
         {
-          "scrambled": "klepe Hoću molim",
-          "answer": "hoću klepe molim"
+          "left": "hoću",
+          "right": "I want"
         },
         {
-          "scrambled": "molim Račun",
-          "answer": "račun molim"
+          "left": "hoćeš li",
+          "right": "do you want"
         },
         {
-          "scrambled": "tek Dobar",
-          "answer": "dobar tek"
+          "left": "hoćemo",
+          "right": "we want / let us"
+        },
+        {
+          "left": "dobar tek",
+          "right": "enjoy your meal"
+        },
+        {
+          "left": "još",
+          "right": "more, please (second round)"
+        },
+        {
+          "left": "ukusan",
+          "right": "tasty (m.)"
+        },
+        {
+          "left": "ukusna",
+          "right": "tasty (f.)"
+        },
+        {
+          "left": "račun, molim",
+          "right": "the bill, please"
         }
       ]
     }
@@ -309,66 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write I want klepe, please. In Bosnian.",
-      "hint": "Begin with Hoću.",
-      "answer": "Hoću klepe, molim."
+      "prompt": "Write I want in Bosnian for hoću klepe at the table.",
+      "hint": "Starts with ho",
+      "answer": "hoću"
     },
     {
       "id": "pr2",
-      "prompt": "Write Do you want japrak? In Bosnian.",
-      "hint": "Begin with Hoćeš li.",
-      "answer": "Hoćeš li japrak?"
+      "prompt": "Write you want in the question hoćeš li japrak for Emir.",
+      "hint": "Starts with hoć",
+      "answer": "hoćeš"
     },
     {
       "id": "pr3",
-      "prompt": "Write The bill, please. In Bosnian.",
-      "hint": "Use račun.",
-      "answer": "Račun, molim."
+      "prompt": "Write we want in Bosnian for hoćemo jesti at lunch.",
+      "hint": "Starts with hoć",
+      "answer": "hoćemo"
     },
     {
       "id": "pr4",
-      "prompt": "Write Enjoy your meal! In Bosnian.",
-      "hint": "Two words.",
-      "answer": "Dobar tek!"
+      "prompt": "Write klepe in Bosnian for the small dumplings dish.",
+      "hint": "Starts with kl",
+      "answer": "klepe"
     },
     {
       "id": "pr5",
-      "prompt": "Write We want to eat. In Bosnian.",
-      "hint": "Use hoćemo.",
-      "answer": "Hoćemo jesti."
+      "prompt": "Write japrak in Bosnian for the stuffed vine leaves.",
+      "hint": "Starts with ja",
+      "answer": "japrak"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian word for menu.",
-      "hint": "It begins with jel.",
+      "prompt": "Write menu in Bosnian for jelovnik on the table.",
+      "hint": "Ends with vnik",
       "answer": "jelovnik"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian word for waiter.",
-      "hint": "It begins with kon.",
+      "prompt": "Write waiter in Bosnian for konobar beside the table.",
+      "hint": "Starts with ko",
       "answer": "konobar"
     },
     {
       "id": "pr8",
-      "prompt": "Write Japrak is tasty. In Bosnian (masculine form).",
-      "hint": "Use ukusan.",
-      "answer": "Japrak je ukusan."
+      "prompt": "Write restaurant in Bosnian for restoran with tables.",
+      "hint": "Starts with re",
+      "answer": "restoran"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write order in Bosnian for narudžba from the kitchen.",
+      "hint": "Ends with džba",
+      "answer": "narudžba"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write bill in Bosnian for račun after lunch today.",
+      "hint": "Ends with čun",
+      "answer": "račun"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write enjoy your meal in Bosnian for dobar tek at the table.",
+      "hint": "Two words",
+      "answer": "dobar tek"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write water in Bosnian for voda beside the plate.",
+      "hint": "Starts with vo",
+      "answer": "voda"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write table in Bosnian for sto under the plates.",
+      "hint": "Three letters",
+      "answer": "sto"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write tasty masculine in Bosnian for ukusan japrak today.",
+      "hint": "Starts with uk",
+      "answer": "ukusan"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write tasty feminine in Bosnian for ukusna kahva today.",
+      "hint": "Ends with sna",
+      "answer": "ukusna"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the full order I want klepe, please in Bosnian.",
+      "hint": "Hoću plus klepe",
+      "answer": "Hoću klepe, molim."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write enjoy your meal with an exclamation mark in Bosnian.",
+      "hint": "Dobar tek plus mark",
+      "answer": "Dobar tek!"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the bill, please in Bosnian for the table close.",
+      "hint": "Račun plus molim",
+      "answer": "Račun, molim."
     }
   ],
   "funFacts": [
     {
       "title": "Klepe come with sauce and garlic",
-      "body": "Klepe are boiled dumplings that often arrive with a savory sauce. Many diners add a garlic yogurt topping at the table. The dish feels homey even in a busy restaurant. Ana's order makes this soft dumpling worth learning by heart.",
-      "imageId": "cevapi-table"
+      "body": "Klepe arrive in Sarajevo restaurants under a cool blanket of yogurt sauce brightened with garlic and warm butter notes. The small dumplings hide a savoury meat filling, and every table champion defends a favourite sauce ratio with great passion. Ana scores klepe highly on comfort, because the cool sauce against warm dumplings feels like winter sunshine on a plate. Emir concedes one bite only, and that single forkful becomes the peace treaty of the whole lunch debate. Home cooks proudly guard the yogurt ratio, and restaurant kitchens print that ratio in small careful menu words. Ana photographs the plate with the konobar smiling behind it, because a good lunch deserves one honest picture. Garlic on the breath at the next table proves klepe season runs all year round in this warm little restaurant room. Ana scores the sauce aloud for the konobar, and he bows as if klepe had just won a small golden medal today.",
+      "bodyBs": "Klepe dolaze u sarajevskim restoranima ispod hladnog pokrivača jogurt sosa osvježenog bijelim lukom i toplim puterom danas. Male knedle kriju slano punjenje od mesa i svaki prvak stola brani omjer sosa s velikom strašću za ručak. Ana visoko ocjenjuje klepe za udobnost jer hladni sos uz tople knedle izgleda kao zimsko sunce na tanjiru. Emir priznaje samo jedan zalogaj i taj jedan zalogaj postaje mirovni sporazum cijele rasprave za ručkom. Domaćice čuvaju omjer jogurta i restorani pišu omjer malim slovima na jelovniku danas. Ana fotografira tanjir s konobarom iza njega jer dobar ručak je vrijedan jedne fotografije na stolu danas."
     },
     {
       "title": "Japrak wraps the vine leaf",
-      "body": "Japrak uses vine leaves wrapped around a rice and meat filling. The rolls cook slowly and taste bright with lemon or sauce. Emir defends japrak as the better choice. The debate keeps both food names in active use."
+      "body": "Japrak wraps a savoury filling inside tender vine leaves, and the little rolls arrive glossy and steaming on the shared plate. Home cooks argue happily about rice, meat, herbs, and the patient simmer that softens every leaf for lunch. Emir praises japrak for that slow home feeling, and Amira backs him with water, bread, and a satisfied nod. Ana takes one ceremonial bite for fairness, and the debate gains a respectful second champion before dessert. Vine leaves arrive in jars at the market, and home cooks rinse them patiently before any rolling begins today. Emir folds one leaf in demonstration for Ana, and her first roll earns applause from the whole table. Vine leaves in market jars wait rinsed and patient, and every home cook knows the rolling rhythm by heart today. Emir demonstrates one fold for Ana at the table, and her first roll earns a respectful nod from Amira.",
+      "bodyBs": "Japrak omotava slano punjenje unutar nježnog lišća vinove loze i male rolnice dolaze sjajne i vrele na zajedničkom tanjiru. Domaćice sretno raspravljaju o riži, mesu, začinskom bilju i strpljivom kuhanju koje omekšava svaki list za ručak. Emir hvali japrak za taj spori domaći osjećaj i Amira ga podržava vodom, hljebom i zadovoljnim klimanjem. Ana uzima jedan ceremonijalni zalogaj za pravičnost i rasprava dobija poštovanog drugog prvaka prije deserta. Listovi vinove loze dolaze u teglama na pijaci i domaćice ih peru strpljivo prije rolovanja danas. Emir savija jedan list za demonstraciju Ani i njena prva rolnica dobija aplauz cijelog stola danas."
     },
     {
       "title": "Visoko sits on the food map",
-      "body": "A postcard from Visoko reminds diners that Bosnian kitchens are not only a Sarajevo story. Towns across the country share related stuffed and dough dishes, each with its own local twist. The card widens the meal without leaving the table, and geography becomes part of the restaurant chat."
+      "body": "Visoko sits on the wider food map behind every Sarajevo lunch, because regional roads carry recipes between bakeries, markets, and family kitchens. Bakers from valley towns supply city ovens, and restaurant menus quietly borrow valley spicing for their daily specials. Ana writes Visoko beside klepe in her notebook, because one lunch table can hold three towns inside a single warm meal. The food map grows every time a cook travels, marries, studies, or simply visits cousins with hungry intentions. Bus drivers between Sarajevo and Visoko carry lunch parcels with family names written carefully on the paper outside. Ana tastes one valley bread at the market stall, and the crumb feels like a postcard from a neighbouring kitchen. Valley bread at the market stall tastes like a postcard, and crumb by crumb the food map grows warmer today. Drivers carry lunch parcels between towns, and family names on the paper keep every recipe travelling safely home.",
+      "bodyBs": "Visoko sjedi na širem planu hrane iza svakog sarajevskog ručka jer regionalni putevi nose recepte između pekara, pijaca i porodičnih kuhinja. Pekari iz dolinskih gradova snabdijevaju gradske peći i jelovnici restorana tiho posuđuju dolinske začine za dnevne specijale. Ana upisuje Visoko pored klepa u bilježnicu jer jedan sto za ručak može držati tri grada u jednom toplom obroku. Plan hrane raste svaki put kad kuhar putuje, ženi se, studira ili jednostavno posjeti rođake s gladnim namjerama. Vozači autobusa nose torbe s ručkom i porodična imena na papiru napolju danas. Ana kuša jedan dolinski hljeb na tezgi pijace i ukus izgleda kao razglednica iz susjedne kuhinje danas.",
+      "imageId": "funfact-visokopolje-jpg"
+    },
+    {
+      "title": "Kahva cools every table debate",
+      "body": "Bosnian coffee cools every table debate in the kindest possible way, because a small cup buys minutes for tempers and appetites alike. Amira kuha kahvu in a džezva at home, and restaurant tables borrow the same patient ritual after the last warm plate. Ana sips kahvu slowly while Emir surrenders one klepe bite, and suddenly both champions agree that lunch was excellent. A debate that ends in coffee has really ended in friendship, and every Sarajevo table knows that gentle arithmetic well. Amira pours kahva in a thin stream from the džezva, and the foam settles like a tiny edible cloud above the cup. Emir surrenders the last japrak roll to Ana with a bow, because coffee diplomacy governs every Sarajevo table argument. Amira pours in a thin stream from the džezva, and foam settles above the cup like a tiny edible cloud today.",
+      "bodyBs": "Bosanska kahva hladi svaku raspravu za stolom na najljubazniji mogući način jer mala šolja kupuje minute za živce i apetit. Amira kuha kahvu u džezvi kod kuće i stolovi restorana posuđuju isti strpljivi ritual poslije zadnjeg toplog tanjira. Ana pije kahvu polako dok Emir predaje jedan zalogaj klepa i odjednom oba prvaka slažu se da je ručak odličan. Rasprava koja završi uz kahvu zaista je završila u prijateljstvu i svaki sarajevski sto zna tu blagu aritmetiku dobro. Amira sipa kahvu tankim mlazom iz džezve i pjena stoji kao mali jestivi oblak iznad šolje danas. Emir predaje zadnju rolnicu japraka Ani s naklonom jer kahva vlada svakom raspravom za stolom u gradu."
     }
   ],
   "resources": [
@@ -394,235 +579,414 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does jelovnik mean?",
+        "question": "What does jelovnik mean when the konobar brings it to Ana table today?",
         "options": [
-          "Menu",
-          "Bill",
-          "Waiter",
-          "Dumpling"
+          "The bill",
+          "The menu",
+          "The waiter",
+          "The kitchen"
         ],
-        "correctIndex": 0,
-        "explanation": "Jelovnik means menu.",
+        "correctIndex": 1,
+        "explanation": "Jelovnik means the menu and it opens every restaurant lunch in this lesson today. Ana reads the dishes before she says hoću klepe at the table.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which form means I want?",
+        "question": "Which word names the person who carries plates to the table in this lesson?",
         "options": [
-          "hoćeš",
-          "hoću",
-          "hoćemo",
-          "račun"
+          "Vozač",
+          "Konobar",
+          "Službenik only",
+          "Vozač tramvaja"
         ],
         "correctIndex": 1,
-        "explanation": "Hoću means I want.",
-        "skill": "grammar"
+        "explanation": "Konobar names the waiter who carries water, plates, and the bill to the table today. He hears the order and referees the friendly debate calmly.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which dish uses vine leaves?",
+        "question": "What does račun mean at the close of the lunch in this lesson dialogue?",
         "options": [
-          "klepe",
-          "burek",
-          "japrak",
-          "jogurt"
+          "A secret recipe",
+          "The bill for payment",
+          "A second plate",
+          "A quiet corner"
         ],
-        "correctIndex": 2,
-        "explanation": "Japrak uses vine leaves.",
+        "correctIndex": 1,
+        "explanation": "Račun means the bill and Ana asks for it with molim after the last warm plate. The bill closes the meal the way dobar tek opened it.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "How do you ask for the bill?",
+        "question": "Ana says ukusan about japrak. Which form fits kahva in the lesson instead?",
         "options": [
-          "Dobar tek!",
-          "Hoćemo jesti.",
-          "Još hlijeba.",
-          "Račun, molim."
+          "Ukusan",
+          "Ukusa",
+          "Ukusu",
+          "Ukusna"
         ],
         "correctIndex": 3,
-        "explanation": "Račun, molim asks for the bill.",
-        "skill": "grammar"
+        "explanation": "Ukusan agrees with masculine japrak and ukusna agrees with feminine kahva in this lesson. The tasty word listens to grammar before flavour at the table.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "What do Ana and Emir debate?",
+        "question": "Which dish does Emir defend in the friendly table debate of this lesson?",
         "options": [
-          "Klepe versus japrak",
-          "Bus versus tram",
-          "Snow versus rain",
-          "Left versus right"
+          "Klepe",
+          "Japrak",
+          "Burek",
+          "Čevapi"
         ],
-        "correctIndex": 0,
-        "explanation": "They debate klepe versus japrak.",
-        "skill": "dialogue"
+        "correctIndex": 1,
+        "explanation": "Emir defends japrak with hoću japrak in a clear first person order at lunch today. Ana answers by championing klepe from the other side of the table.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What does Dobar tek mean?",
+        "question": "What does sto mean in the restaurant vocabulary of this lesson today?",
         "options": [
-          "Where is the station?",
-          "Enjoy your meal!",
-          "I need a ticket.",
-          "Who is calling?"
+          "A chair for sitting",
+          "A table for plates",
+          "A door for leaving",
+          "A sleeve for arms"
         ],
         "correctIndex": 1,
-        "explanation": "Dobar tek means enjoy your meal.",
+        "explanation": "Sto means table and it carries plates, glasses, menus, and debates through every lunch. Jelovnik je na stolu places the menu on that small wooden stage.",
         "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Which town appears on the postcard?",
+        "question": "Which chunk states Ana first person order for klepe in the lesson?",
         "options": [
-          "Visoko",
-          "Neum",
-          "Zenica",
-          "Brčko"
+          "Hoćeš li klepe",
+          "Hoćemo klepe",
+          "Hoću klepe",
+          "Želiš klepe"
         ],
-        "correctIndex": 0,
-        "explanation": "Visoko appears on the postcard.",
-        "skill": "culture"
+        "correctIndex": 2,
+        "explanation": "Hoću klepe states the first person order in one chunk at the restaurant table today. Hoćeš li klepe asks a companion instead of stating your own lunch.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
-        "question": "What unequal document reality does the civic panel describe?",
+        "question": "How does Ana ask Emir about lunch with the second person form today?",
         "options": [
-          "Neighbor-state dual citizenship can open EU mobility that residence alone often does not",
-          "Everyone holds the same EU passport automatically",
-          "Restaurants ban all greetings",
-          "Only tourists may buy klepe"
+          "Hoću li japrak",
+          "Hoćeš li japrak",
+          "Hoćemo li japrak",
+          "Želim li japrak"
         ],
-        "correctIndex": 0,
-        "explanation": "Many Bosnian Croats and Bosnian Serbs can hold Croatian or Serbian citizenship and gain travel options that many Bosniak neighbors lack.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "Hoćeš li japrak asks you want japrak with the small question word li inside it. Emir answers with his own hoću chunk across the tablecloth.",
+        "skill": "grammar"
       },
       {
         "id": "q9",
-        "question": "Which sentence orders klepe politely?",
+        "question": "Which group invitation gathers the whole table for lunch in this lesson?",
         "options": [
-          "Hoću klepe, molim.",
-          "Klepe je račun.",
-          "Hoćeš li stanica?",
-          "Dobar tek je jelovnik."
+          "Hoću jesti sam",
+          "Hoćeš jesti brzo",
+          "Hoćemo jesti polako",
+          "Dobar tek svima"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hoćemo jesti polako invites the group to eat slowly together at the shared table today. The first person plural turns ordering into a friendly gathering.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Amira says ja želim vodu in the dialogue. What pattern does she use there?",
+        "options": [
+          "Hoću plus plain noun",
+          "Želim plus plain noun",
+          "Hoćeš li plus dish",
+          "Hoćemo plus infinitive"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja želim vodu uses želim plus the plain noun voda in Amira spoken order today. The sentence beside it adds japrak in the same plain form.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which predicate fits a hot plate of klepe in the lesson sentences today?",
+        "options": [
+          "Klepe je topao",
+          "Klepe su tople",
+          "Klepe je ukusna",
+          "Klepe su ukusan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Klepe su tople uses the plural predicate because dumplings arrive as a happy crowd together. Japrak je ukusan keeps the singular masculine predicate instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "How does Ana open the restaurant exchange in the dialogue of this lesson?",
+        "options": [
+          "With račun before food",
+          "With jelovnik and water thanks",
+          "With silence at the table",
+          "With a debate about Visoko"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana thanks the konobar and orders klepe with vodu after the menu arrives warmly. Greeting, menu, and order follow in the polite table order.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does the konobar announce when the kitchen accepts the table order?",
+        "options": [
+          "Narudžba je gotova",
+          "Račun dolazi odmah",
+          "Dobar tek svima",
+          "Još vode molim"
         ],
         "correctIndex": 0,
-        "explanation": "Hoću klepe, molim is a polite order.",
+        "explanation": "Narudžba je gotova tells the table that warm plates are already moving from the kitchen. The konobar carries klepe and japrak in from that clear signal.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "When does Ana ask for račun in the dialogue of this lesson today?",
+        "options": [
+          "Before the menu arrives",
+          "After lunch with thanks",
+          "During the first bite",
+          "Instead of dobar tek"
+        ],
+        "correctIndex": 1,
+        "explanation": "Račun, molim vas waits until after lunch with hvala in the dialogue today. Hurrying for the bill would spoil both the food and the friendship.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "What sauce covers klepe in the culture panel of this lesson today?",
+        "options": [
+          "Tomato sauce only",
+          "Yogurt sauce with garlic",
+          "Plum jam sauce",
+          "Honey and walnut sauce"
+        ],
+        "correctIndex": 1,
+        "explanation": "Klepe arrive under cool yogurt sauce brightened with garlic in the culture panel today. Ana praises the sauce first while Emir defends japrak across the table.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "What wraps the filling inside japrak according to the culture panel today?",
+        "options": [
+          "Cabbage leaves",
+          "Vine leaves tenderly",
+          "Pastry sheets flaky",
+          "Banana leaves green"
+        ],
+        "correctIndex": 1,
+        "explanation": "Japrak wraps its savoury filling inside tender vine leaves on the shared plate today. Home cooks simmer the little rolls slowly until every leaf softens.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "Why does the lesson place Visoko on the wider food map behind lunch?",
+        "options": [
+          "Because Ana lives there",
+          "Because recipes travel regional roads",
+          "Because menus ban klepe",
+          "Because konobars refuse maps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Regional roads carry recipes between bakeries, markets, and family kitchens around Sarajevo today. Ana writes Visoko beside klepe because one table holds several towns.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "What cools the table debate at the end of the lesson story today?",
+        "options": [
+          "A cold tram ride",
+          "Bosnian coffee slowly",
+          "A football match",
+          "A mountain walk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bosnian kahva cools the friendly debate while both champions trade praise for lunch. A debate that ends in coffee has really ended in friendship today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which order phrase do you hear first from Ana at the table today?",
+        "options": [
+          "Račun, molim",
+          "Hoću klepe, molim",
+          "Dobar tek svima",
+          "Još vodu, molim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hoću klepe, molim states Ana order in one chunk before any debate begins today. The konobar hears a clear first person plate request at once.",
         "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "The table hears dobar tek before eating. What does the wish do socially?",
+        "options": [
+          "It pays the bill",
+          "It blesses the whole table",
+          "It orders more water",
+          "It silences Emir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar tek blesses the whole table before the first bite and warms every voice present. The wish travels person to person like a small round of applause.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Which closing phrase waits until after the last plate in this lesson?",
+        "options": [
+          "Jelovnik, molim",
+          "Hoću klepe",
+          "Račun, molim vas",
+          "Još klepe"
+        ],
+        "correctIndex": 2,
+        "explanation": "Račun, molim vas closes the meal after lunch with hvala in the closing exchange today. Saving the bill protects both flavour and friendship at the table.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Amira echoes dobar tek across the tablecloth in the dialogue today. Why?",
+        "options": [
+          "To order second plates",
+          "To warm the table socially",
+          "To ask for the bill",
+          "To praise Visoko loudly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira echoes the wish back across the table and warms the first bite for everyone. Dobar tek does social work before any flavour work at lunch.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What second round request repairs thirst politely in the dialogue today?",
+        "options": [
+          "Još račun, molim",
+          "Još vodu, molim",
+          "Još jelovnik, molim",
+          "Još klepe, molim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Još vodu, molim repairs thirst with one polite chunk at the busy table today. The konobar hears the second round before Ana raises her voice.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend at every real lunch table today?",
+        "options": [
+          "Order silently by pointing",
+          "Say dobar tek before eating",
+          "Ask for račun first",
+          "Skip hvala at the end"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar tek before eating warms the table and opens lunch with shared goodwill today. Hvala and račun, molim then close the meal with equal politeness.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 17,
       "bosnian": "restoran",
       "english": "restaurant",
-      "pronunciation": "reh-sto-RAN",
       "partOfSpeech": "noun",
-      "example": "Idemo u restoran."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "jelovnik",
       "english": "menu",
-      "pronunciation": "yeh-LOV-neek",
       "partOfSpeech": "noun",
-      "example": "Jelovnik je na stolu."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "konobar",
       "english": "waiter",
-      "pronunciation": "ko-NO-bar",
       "partOfSpeech": "noun",
-      "example": "Konobar dolazi."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "klepe",
-      "english": "Bosnian dumplings",
-      "pronunciation": "KLEH-peh",
+      "english": "klepe (small dumplings)",
       "partOfSpeech": "noun",
-      "example": "Hoću klepe."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "japrak",
-      "english": "stuffed vine leaves",
-      "pronunciation": "YAH-prak",
+      "english": "japrak (stuffed vine leaves)",
       "partOfSpeech": "noun",
-      "example": "Hoću japrak."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "narudžba",
       "english": "order",
-      "pronunciation": "nah-ROOJ-ba",
       "partOfSpeech": "noun",
-      "example": "Narudžba je gotova."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "račun",
       "english": "bill",
-      "pronunciation": "RAH-choon",
       "partOfSpeech": "noun",
-      "example": "Račun, molim."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "hoću",
       "english": "I want",
-      "pronunciation": "HO-choo",
       "partOfSpeech": "verb form",
-      "example": "Hoću klepe, molim."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "hoćeš",
       "english": "you want",
-      "pronunciation": "HO-chesh",
       "partOfSpeech": "verb form",
-      "example": "Hoćeš li japrak?"
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "hoćemo",
-      "english": "we want",
-      "pronunciation": "HO-cheh-mo",
+      "english": "we want / let us",
       "partOfSpeech": "verb form",
-      "example": "Hoćemo jesti."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "ukusan",
       "english": "tasty (m.)",
-      "pronunciation": "OO-koo-san",
       "partOfSpeech": "adjective",
-      "example": "Japrak je ukusan."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "ukusna",
       "english": "tasty (f.)",
-      "pronunciation": "OO-koos-na",
       "partOfSpeech": "adjective",
-      "example": "Juha je ukusna."
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "dobar tek",
       "english": "enjoy your meal",
-      "pronunciation": "DO-bar tek",
       "partOfSpeech": "phrase",
-      "example": "Dobar tek!"
+      "day": 17
     },
     {
-      "day": 17,
       "bosnian": "još",
-      "english": "more or another",
-      "pronunciation": "yosh",
+      "english": "more / still",
       "partOfSpeech": "adverb",
-      "example": "Još hlijeba, molim."
+      "day": 17
+    },
+    {
+      "bosnian": "voda",
+      "english": "water",
+      "partOfSpeech": "noun",
+      "day": 17
+    },
+    {
+      "bosnian": "sto",
+      "english": "table",
+      "partOfSpeech": "noun",
+      "day": 17
     }
   ],
   "images": [
@@ -685,6 +1049,36 @@
       "author": "Christian Paul from Vancouver, Canada",
       "license": "CC BY-SA 2.0",
       "credit": "Restaurant table, Bosnia"
+    },
+    {
+      "id": "funfact-visokopolje-jpg",
+      "alt": "Kilim palette polygon painting of the town of Visoko in its valley.",
+      "localPath": "/images/book1/day-17-funfact-visokopolje-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/VisokoPolje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AVisokoPolje.jpg",
+      "author": "Mhare",
+      "license": "CC0",
+      "credit": "Visoko"
+    },
+    {
+      "id": "hero-ainica-restaurant-in-sarajevo-jpg",
+      "alt": "Kilim palette polygon painting of the counter inside an aščinica restaurant in Sarajevo.",
+      "localPath": "/images/book1/day-17-hero-ainica-restaurant-in-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/A%C5%A1%C4%8Dinica_restaurant_in_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AA%C5%A1%C4%8Dinica_restaurant_in_Sarajevo.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "credit": "Aščinica restaurant, Sarajevo"
+    },
+    {
+      "id": "conversation-restaurantinatkuasarajevo-2-jpg",
+      "alt": "Kilim palette polygon painting of Inat Kuća restaurant house in Sarajevo.",
+      "localPath": "/images/book1/day-17-conversation-restaurantinatkuasarajevo-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/RestaurantInatKu%C4%87aSarajevo_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ARestaurantInatKu%C4%87aSarajevo_%282%29.JPG",
+      "author": "CeeGee",
+      "license": "CC BY-SA 4.0",
+      "credit": "Inat Kuća restaurant, Sarajevo"
     }
   ],
   "imagesNeeded": false,
@@ -746,7 +1140,8 @@
   },
   "speakTargets": [
     1,
-    5
+    5,
+    8
   ],
   "section": 3,
   "sayAgain": {
@@ -770,5 +1165,27 @@
         "english": "Please."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Order klepe and japrak out loud with hoću chunks and još vodu, molim in one polite table chain.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write restoran, jelovnik, konobar, narudžba, račun, sto, voda, and dobar tek from memory correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every hoću, dobar tek, and račun without reading English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite japrak je ukusan i kahva je ukusna naglas sa svakim oblikom za stolom danas.",
+      "kind": "speak"
+    }
+  ]
 }

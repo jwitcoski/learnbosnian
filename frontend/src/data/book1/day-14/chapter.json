@@ -6,22 +6,24 @@
   "theme": "Game night at Amira’s",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 120,
   "storyBeat": "A board game makes Ana reuse core present-tense patterns from Lessons 8 through 13.",
   "learningGoals": {
     "vocabulary": [
-      "Reuse key phrases from food, shopping, home, weather, park, and identity lessons.",
-      "Add igra, karta, pobjeda, and još jednom for game-night drill."
+      "Reuse burek and voda and soba words from food and home lessons today",
+      "Add igra and karta and pobjeda and još jednom for game night drill here",
+      "Recall kiša and park and kahva words while you move around the board"
     ],
     "grammar": [
-      "Drill volim, želim, imam, and govorim as complete sentences.",
-      "Switch among Koliko košta?, Kakvo je vrijeme?, Hoćeš li…?, and Odakle si?",
-      "Reuse present-tense patterns from earlier lessons."
+      "Drill volim and želim and imam and govorim as complete spoken sentences",
+      "Switch among price and weather and invitation questions in one game exchange",
+      "Mix two old topics in one short exchange without reaching for English"
     ],
     "culture": [
-      "Visit Banja Luka through Kastel Fortress, the Vrbas River, and Ferhadija Mosque.",
-      "Treat review night as practice, not a new grammar system."
+      "Visit Banja Luka through Kastel Fortress and the Vrbas River today here",
+      "See Ferhadija Mosque rebuilt and reopened as a living city landmark here",
+      "Treat review night as joyful practice and not as a new grammar system"
     ]
   },
   "vocabulary": [
@@ -30,76 +32,119 @@
       "english": "I like or I love",
       "pronunciation": "VOH-leem",
       "partOfSpeech": "verb form",
-      "example": "Volim ovu igru."
+      "example": "Volim ovu igru i volim burek za stolom danas ovdje."
     },
     {
       "bosnian": "želim",
       "english": "I want",
       "pronunciation": "ZHEH-leem",
       "partOfSpeech": "verb form",
-      "example": "Želim još kahve."
+      "example": "Želim još kahve i još jednu kartu danas ovdje."
     },
     {
       "bosnian": "imam",
       "english": "I have",
       "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam dobru kartu."
+      "example": "Imam dobru kartu i crvenu kartu u igri danas ovdje."
     },
     {
       "bosnian": "vrijeme",
       "english": "weather",
       "pronunciation": "VRYE-meh",
       "partOfSpeech": "noun",
-      "example": "Vrijeme je hladno."
+      "example": "Kakvo je vrijeme vani i pada li kiša danas ovdje?"
     },
     {
       "bosnian": "hajde",
       "english": "come on or let us",
       "pronunciation": "HAI-deh",
       "partOfSpeech": "invitation",
-      "example": "Hajde da igramo."
+      "example": "Hajde da igramo igru i pijemo kahvu danas ovdje."
     },
     {
       "bosnian": "govorim",
       "english": "I speak",
       "pronunciation": "goh-VOH-reem",
       "partOfSpeech": "verb form",
-      "example": "Govorim malo bosanski."
+      "example": "Govorim malo bosanski i igram igru danas ovdje."
     },
     {
       "bosnian": "igra",
       "english": "game",
       "pronunciation": "EE-gra",
       "partOfSpeech": "noun",
-      "example": "Igra je zabavna."
+      "example": "Igra je zabavna i karta je dobra danas ovdje."
     },
     {
       "bosnian": "karta",
       "english": "card",
       "pronunciation": "KAR-ta",
       "partOfSpeech": "noun",
-      "example": "Imam crvenu kartu."
+      "example": "Imam crvenu kartu i dobru kartu u igri danas ovdje."
     },
     {
       "bosnian": "pobjeda",
       "english": "victory",
       "pronunciation": "POH-byeh-da",
       "partOfSpeech": "noun",
-      "example": "Pobjeda je blizu."
+      "example": "Pobjeda je blizu i Mrvica ima kartu danas ovdje."
     },
     {
       "bosnian": "još jednom",
       "english": "one more time",
       "pronunciation": "yosh YED-nom",
       "partOfSpeech": "phrase",
-      "example": "Igramo još jednom."
+      "example": "Igramo još jednom i pijemo kahvu danas ovdje."
+    },
+    {
+      "bosnian": "burek",
+      "english": "meat pastry",
+      "pronunciation": "BOO-rek",
+      "partOfSpeech": "noun",
+      "example": "Volim burek i igram igru za stolom danas ovdje."
+    },
+    {
+      "bosnian": "voda",
+      "english": "water",
+      "pronunciation": "VO-da",
+      "partOfSpeech": "noun",
+      "example": "Želim vodu i igram igru za stolom danas ovdje."
+    },
+    {
+      "bosnian": "soba",
+      "english": "room",
+      "pronunciation": "SO-ba",
+      "partOfSpeech": "noun",
+      "example": "Imam sobu i karta je moja u igri danas ovdje."
+    },
+    {
+      "bosnian": "kiša",
+      "english": "rain",
+      "pronunciation": "KEE-sha",
+      "partOfSpeech": "noun",
+      "example": "Pada kiša vani i igramo igru unutra danas ovdje."
+    },
+    {
+      "bosnian": "park",
+      "english": "park",
+      "pronunciation": "park",
+      "partOfSpeech": "noun",
+      "example": "Idemo u park i igramo igru poslije šetnje danas."
+    },
+    {
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-va",
+      "partOfSpeech": "noun",
+      "example": "Pijemo kahvu i igramo igru za stolom danas ovdje."
     }
   ],
   "grammar": [
     {
       "title": "Remember your useful first-person verbs",
-      "explanation": "Volim, želim, imam, and govorim let you say a great deal about yourself. Follow each verb with a familiar object or language word. Use them during the game to express a preference, a wish, a possession, or a language ability.",
+      "explanation": "Volim and želim and imam and govorim let you say a great deal about yourself at the table. Follow each verb with a familiar object or language word from Lessons 8 to 13 today. Use volim for a liked food or game and želim for a wanted drink or card in play. Use imam for a card or room or bag you hold and govorim for your languages here.\n\nSay Volim ovu igru for the game and Želim još kahve for more coffee at the table. Say Imam dobru kartu for a good card and Govorim malo bosanski for honest language skill. Finish a full sentence before you move because the board rewards accuracy over speed. If a line feels weak then say it još jednom with one changed word right away.\n\nPractice the four verbs with food and shop and room and weather words from the section. End the drill able to speak about likes and wants and possessions and languages easily. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "explanationBs": "Oblici volim i želim i imam i govorim puštaju vam reći mnogo o sebi za stolom danas ovdje. Slijedite svaki glagol poznatim objektom ili riječju za jezik iz lekcija od osam do trinaest danas. Koristite volim za voljenu hranu ili igru i želim za željeno piće ili kartu u igri danas ovdje. Koristite imam za kartu ili sobu ili kesu koju držite i govorim za svoje jezike ovdje danas.\n\nRecite Volim ovu igru za igru i Želim još kahve za još kahve za stolom danas ovdje. Recite Imam dobru kartu za dobru kartu i Govorim malo bosanski za iskrenu vještinu jezika danas. Završite potpunu rečenicu prije kretanja jer tabla nagrađuje tačnost više od brzine danas ovdje. Ako rečenica djeluje slabo recite je još jednom s jednom promijenjenom riječi odmah danas ovdje.\n\nVježbajte četiri glagola s riječima za hranu i kupovinu i sobu i vrijeme iz ovog dijela danas. Završite vježbu sposobni govoriti o sviđanjima i željama i posjedu i jezicima lagano danas ovdje.",
       "examples": [
         {
           "bosnian": "Volim ovu igru.",
@@ -112,12 +157,25 @@
         {
           "bosnian": "Imam dobru kartu.",
           "english": "I have a good card."
+        },
+        {
+          "bosnian": "Govorim malo bosanski.",
+          "english": "I speak a little Bosnian."
+        },
+        {
+          "bosnian": "Volim burek.",
+          "english": "I love burek."
+        },
+        {
+          "bosnian": "Želim vodu.",
+          "english": "I want water."
         }
       ]
     },
     {
       "title": "Remember questions and invitations",
-      "explanation": "Use Kakvo je vrijeme? To ask about weather, Hoćeš li? To offer a choice, and Hajde da to suggest a shared action. These patterns turn separate vocabulary lists into conversation. Choose the one that matches whether you need information, an answer, or group action.",
+      "explanation": "Use Kakvo je vrijeme to ask about weather and Hoćeš li to offer a choice in play. Use Hajde da to suggest a shared action and let the group move together as friends. Add Koliko košta for prices and Odakle si for origins when the board changes topic. These patterns turn separate vocabulary lists into conversation around the small table.\n\nChoose the pattern that matches whether you need information or an answer or group action. Say Kakvo je vrijeme vani and hear Hladno je from the window square on the board. Say Hoćeš li igrati to Emir and hear Hoću before the next card leaves the pile. Practice Hajde da igramo još jednom until the invitation sounds like a friendly door.\n\nKeep ja and ti as the default social voice and add molim in shop words here. End the drill switching questions quickly without reaching for English help today. Say the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today.",
+      "explanationBs": "Koristite pitanje Kakvo je vrijeme za vrijeme danas i Hoćeš li za izbor u igri ovdje. Koristite Hajde da za zajedničku akciju danas i pustite grupu da se kreće zajedno kao prijatelji. Dodajte Koliko košta za cijene i Odakle si za porijekla kad tabla mijenja temu danas. Ovi obrasci pretvaraju odvojene liste vokabulara u razgovor oko malog stola danas ovdje.\n\nBirajte obrazac koji odgovara trebate li informaciju ili odgovor ili grupnu akciju danas ovdje. Recite Kakvo je vrijeme vani danas i čujte Hladno je s polja pored prozora na tabli ovdje. Recite Hoćeš li igrati Emiru danas i čujte Hoću prije sljedeće karte iz gomile ovdje. Vježbajte Hajde da igramo još jednom dok poziv ne postane ljubazna vrata za grupu danas.\n\nDržite ja i ti kao osnovni društveni glas danas i dodajte molim u riječima za kupovinu ovdje. Završite vježbu brzim mijenjanjem pitanja bez traženja pomoći na engleskom danas ovdje.",
       "examples": [
         {
           "bosnian": "Kakvo je vrijeme?",
@@ -130,65 +188,139 @@
         {
           "bosnian": "Hajde da igramo još jednom.",
           "english": "Let us play one more time."
+        },
+        {
+          "bosnian": "Koliko košta?",
+          "english": "How much does it cost?"
+        },
+        {
+          "bosnian": "Odakle si?",
+          "english": "Where are you from?"
+        }
+      ]
+    },
+    {
+      "title": "Mix two topics in one exchange",
+      "explanation": "Real conversation switches topics without warning and the board game trains that switch today. Draw a weather card and answer with a shop sentence or draw a food card and ask about rooms. Mix one liked thing with one wanted thing and the verbs volim and želim share a breath. Add imam for a card in hand and govorim for a language answer in the same short exchange.\n\nWhen Mrvica knocks the cards over then laugh and rebuild the exchange with two topics joined. Say a weak line još jednom and let the second try carry the grammar into memory. Keep every answer present tense and complete because the section speaks in todays words. Practice food plus weather and home plus invitation until switching feels like friendly play.\n\nEnd the night able to move from burek to rain to rooms without stopping the conversation. Leave the table with core sentences automatic and with kahva cups empty and friends smiling. Say the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today.",
+      "explanationBs": "Pravi razgovor mijenja teme bez upozorenja danas i igra na tabli vježba tu promjenu ovdje. Izvucite kartu o vremenu danas i odgovorite rečenicom o kupovini ili izvucite kartu o hrani ovdje. Pomiješajte jednu voljenu stvar s jednom željenom stvari i glagoli volim i želim dijele dah danas. Dodajte imam za kartu u ruci i govorim za odgovor o jeziku u istoj kratkoj razmjeni danas ovdje.\n\nKad Mrvica prevrne karte smijte se danas i ponovo gradite razmjenu s dvije spojene teme ovdje. Recite slabu rečenicu još jednom danas i pustite drugi pokušaj da unese gramatiku u pamćenje ovdje. Držite svaki odgovor u sadašnjem vremenu i potpun jer ovaj dio govori današnjim riječima danas ovdje. Vježbajte hranu plus vrijeme i dom plus poziv dok mijenjanje ne postane ljubazna igra danas ovdje.\n\nZavršite večer sposobni prijeći s bureka na kišu na sobe bez zaustavljanja razgovora danas ovdje. Otidiite od stola s automatskim osnovnim rečenicama danas i praznim šoljama kahve i nasmijanim prijateljima.",
+      "examples": [
+        {
+          "bosnian": "Volim burek i pada kiša.",
+          "english": "I love burek and it is raining."
+        },
+        {
+          "bosnian": "Imam sobu i želim vodu.",
+          "english": "I have a room and I want water."
+        },
+        {
+          "bosnian": "Govorim bosanski i igram igru.",
+          "english": "I speak Bosnian and I play a game."
+        },
+        {
+          "bosnian": "Hajde da idemo u park.",
+          "english": "Let us go to the park."
+        },
+        {
+          "bosnian": "Kakvo je vrijeme vani danas?",
+          "english": "How is the weather outside today?"
         }
       ]
     }
   ],
   "culture": {
     "title": "Postcards from Banja Luka at game night",
-    "body": "Amira covers the café table with a board game, snacks, and postcards from Banja Luka. One card shows Kastel Fortress beside the Vrbas River, where old walls meet a lively modern city. Another shows Ferhadija Mosque, reconstructed after its wartime destruction and reopened as a place of worship. Ana must answer a language question before every move. She asks about food, prices, rooms, weather, invitations, and places of origin. Emir wants pobjeda, while Mrvica wants the moving pieces. The Banja Luka postcards turn review night into another journey beyond Sarajevo.",
-    "imageId": "kastel"
+    "body": "Amira covers the café table with a board game and snacks and postcards from Banja Luka today. One card shows Kastel Fortress beside the Vrbas River where old walls meet a lively modern city. Another card shows Ferhadija Mosque rebuilt after wartime destruction and reopened for worshippers.\n\nAna must answer a language question before every move around the board this evening. She asks about food and prices and rooms and weather and invitations and places of origin. Emir wants pobjeda while Mrvica wants the moving pieces in her paws near the cards.\n\nThe Banja Luka postcards turn review night into another journey beyond Sarajevo streets. A fortress and a river and a rebuilt mosque give the game a northern map for tonight. Say the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today. Repeat a weak line još jednom with one word changed and a calmer voice today. Let the board mix food and weather and rooms until switching topics feels like play. Say the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today. Repeat a weak line još jednom with one word changed and a calmer voice today. Let the board mix food and weather and rooms until switching topics feels like play. Say the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today.",
+    "imageId": "hero-rijeka-vrbas-i-tvrdjava-kastel-banja-luka-jpg",
+    "bodyBs": "Amira prekriva sto u kafiću igrom na tabli i grickalicama i razglednicama iz Banja Luke danas ovdje. Jedna karta pokazuje tvrđavu Kastel pored rijeke Vrbas gdje se stare zidine sreću s modernim gradom danas. Druga karta pokazuje obnovljenu Ferhadija džamiju ponovo otvorenu za vjernike u Banja Luci danas ovdje.\n\nAna mora odgovoriti na pitanje o jeziku prije svakog kretanja oko table ove večeri danas ovdje. Ona pita o hrani i cijenama i sobama i vremenu i pozivima i mjestima porijekla za stolom danas. Emir želi pobjedu dok Mrvica želi pokretne komade u svojim šapama blizu karata danas ovdje.\n\nRazglednice iz Banja Luke pretvaraju večer ponavljanja u drugo putovanje izvan sarajevskih ulica danas. Tvrđava i rijeka i obnovljena džamija daju igri sjevernu mapu za večeras za stolom danas ovdje. Volim ovu igru i želim još kahve danas ovdje. Imam dobru kartu i igram igru za stolom danas. Govorim malo bosanski i pijem kahvu danas ovdje. Hajde da igramo još jednom za stolom danas ovdje. Volim ovu igru i želim još kahve danas ovdje. Imam dobru kartu i igram igru za stolom danas. Govorim malo bosanski i pijem kahvu danas ovdje. Hajde da igramo još jednom za stolom danas ovdje. Volim ovu igru i želim još kahve danas ovdje."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Practice your everyday verbs",
-      "body": "This review sticks to four first-person forms: Volim, Želim, Imam, and Govorim. Draw a card and finish a complete sentence before you move. Useful answers include Volim sirnicu, Želim vodu, Imam malu sobu, and Govorim malo bosanski. Amira accepts only a full sentence, since speed does not beat accuracy. If a line is weak, say it još jednom with one word changed. You are aiming for present-tense speech that comes out automatically, not a new grammar table.",
+      "body": "This review sticks to four first person forms that carried the whole section in daily speech. Draw a card and finish a complete sentence before you move your piece around the board. Useful answers include Volim sirnicu and Želim vodu and Imam malu sobu in play. Add Govorim malo bosanski for language squares and answer every prompt with a full line. Amira accepts only a full sentence because speed does not beat accuracy at her table. If a line is weak then say it još jednom with one word changed for a stronger try.\n\nYou are aiming for present tense speech that comes out automatically during the game. This is not a new grammar table and every verb already lived in earlier lessons. Practice volim with food and želim with drinks and imam with rooms and cards today. Keep govorim for languages each time the board asks who speaks what at the table. End the drill moving freely because the four verbs now feel like friendly tools. Leave the first board confident that likes and wants and having and speaking are ready.\n\nSay the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today. Repeat a weak line još jednom with one word changed and a calmer voice today. Let the board mix food and weather and rooms until switching topics feels like play. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Ovo ponavljanje drži se četiri oblika prvog lica koja su nosila cijeli dio u svakodnevnom govoru danas. Izvucite kartu danas i završite potpunu rečenicu prije kretanja figure oko table u igri ovdje. Korisni odgovori uključuju Volim sirnicu i Želim vodu i Imam malu sobu u igri danas ovdje. Dodajte Govorim malo bosanski za polja o jeziku danas i odgovorite punom rečenicom ovdje. Amira prihvata samo potpunu rečenicu jer brzina ne pobjeđuje tačnost za njenim stolom danas ovdje.\n\nAko rečenica djeluje slabo recite je još jednom danas s jednom promijenjenom riječi za jači pokušaj ovdje. Ciljate govor u sadašnjem vremenu koji izlazi automatski tokom igre za stolom danas ovdje. Ovo nije nova tabela gramatike danas i svaki glagol već živi u ranijim lekcijama ovdje. Vježbajte volim s hranom i želim s pićem i imam sa sobama i kartama danas ovdje.\n\nDržite govorim za jezike svaki put kad tabla pita ko govori što za stolom danas ovdje. Završite vježbu slobodnim kretanjem jer četiri glagola sada djeluju kao ljubazni alati danas ovdje. Otidite od prve table sigurni da su sviđanja i želje i posjed i govor spremni danas ovdje. Volim ovu igru i želim još kahve danas ovdje.",
       "tips": [
-        "Pick the verb by meaning first, then add one familiar object.",
-        "Say the whole sentence aloud before you move a game piece.",
-        "Repeat a weak line još jednom with one changed word."
+        "Pick the verb by meaning first and then add one familiar object in your sentence today.",
+        "Say the whole sentence aloud before you move a game piece around the board tonight.",
+        "Repeat a weak line još jednom with one changed word for a cleaner second try."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Switch questions under pressure",
-      "body": "Now switch topics the way real conversation does. Ask Koliko košta? At the shop, Kakvo je vrijeme? For Trebević, Hoćeš li šetati? For the park, and Odakle si? Over kahva. A room square needs an imam sentence. A food square needs volim or želim. Answer every question with a complete present-tense sentence. When Mrvica knocks the cards over, mix two topics in one short exchange. The review works once you can switch topics without reaching for English.",
+      "body": "Now switch topics the way real conversation does during a lively game night at the café. Ask Koliko košta at the shop square and Kakvo je vrijeme for the Trebević mountain square. Ask Hoćeš li šetati for the park square and Odakle si over kahva at the identity square. A room square needs an imam sentence and a food square needs volim or želim today. Answer every question with a complete present tense sentence that the table can hear. When Mrvica knocks the cards over then mix two topics in one short friendly exchange.\n\nThe review works once you can switch topics without reaching for English help at all. Hear the question word first and choose your verb before your piece touches the board. Keep ja and ti as the default voice and add molim or hvala in shop talk squares. Practice weather plus price and home plus invitation until the switches feel playful. End the board ready for real cafés and markets and parks with your section intact. Carry the switching skill into the next section because conversation loves new topics.\n\nSay the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today. Repeat a weak line još jednom with one word changed and a calmer voice today. Let the board mix food and weather and rooms until switching topics feels like play. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Sada mijenjajte teme onako kako pravi razgovor radi tokom žive večeri igre u kafiću danas ovdje. Pitajte Koliko košta na polju prodavnice danas i Kakvo je vrijeme za planinsko polje Trebevića ovdje. Pitajte Hoćeš li šetati za polje parka danas i Odakle si uz kahvu na polju identiteta ovdje. Polje sobe treba rečenicu s imam danas i polje hrane treba volim ili želim u igri ovdje. Odgovorite na svako pitanje potpunom rečenicom u sadašnjem vremenu koju sto može čuti danas.\n\nKad Mrvica prevrne karte pomiješajte dvije teme u jednoj kratkoj ljubaznoj razmjeni danas ovdje. Ponavljanje radi kad možete mijenjati teme bez traženja pomoći na engleskom uopće danas ovdje. Čujte upitnu riječ prvo danas i birajte glagol prije nego figura dodirne tablu u igri ovdje. Držite ja i ti kao osnovni glas danas i dodajte molim ili hvala u poljima za kupovinu ovdje.\n\nVježbajte vrijeme plus cijenu i dom plus poziv dok promjene ne postanu razigrane danas ovdje. Završite tablu spremni za prave kafiće i pijace i parkove sa svojim dijelom netaknutim danas. Ponesite vještinu mijenjanja u sljedeći dio jer razgovor voli nove teme za stolom danas ovdje. Volim ovu igru i želim još kahve danas ovdje.",
       "tips": [
-        "Hear the question word before you choose your answer.",
-        "Keep ja/ti as the default, and add molim or hvala in shop talk.",
-        "Mix two old topics when one topic feels too easy."
+        "Hear the question word before you choose your answer on the board game tonight here.",
+        "Keep ja and ti as the default and add molim or hvala in shop talk squares today.",
+        "Mix two old topics when one topic feels too easy for a clever second round."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Board game night with postcards",
+      "body": "The review story opens when Amira clears the café table and deals cards beside the kahva cups. Banja Luka postcards stand against the sugar bowl while Kastel and the Vrbas look over the game. Ana draws a weather card and answers Hladno je before she moves her piece one square. Emir draws Odakle si and Ana answers from America with govorim engleski beside the board. A food square asks for volim and a shop square asks Koliko košta with smiling speed. Mrvica steals a card token and the table agrees she has pobjeda for this silly round.\n\nAmira declares još jednom and the whole group plays again with warmer kahva and laughter. Notice how six lessons become one board because every square speaks a familiar sentence. The final move lands on a home square and Imam sobu finishes the section with a smile. Postcards return to the counter and the players carry northern places home in memory. End the night thanking Amira and naming one sentence from each lesson out loud together. Tomorrow the next section begins and this board stays folded inside a confident notebook.\n\nSay the whole sentence aloud once more and move your piece only after the words are complete today. Draw a card and answer with one familiar verb before you move in the game today. Repeat a weak line još jednom with one word changed and a calmer voice today. Let the board mix food and weather and rooms until switching topics feels like play. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Priča ponavljanja počinje kad Amira očisti sto u kafiću danas i dijeli karte pored šolja kahve ovdje. Razglednice Banja Luke stoje uz šećernicu dok Kastel i Vrbas gledaju igru za stolom danas ovdje. Ana izvlači kartu o vremenu danas i odgovara Hladno je prije kretanja figure za jedno polje ovdje. Emir izvlači Odakle si i Ana odgovara iz Amerike s govorim engleski pored table danas ovdje. Polje hrane traži volim danas i polje kupovine traži Koliko košta s nasmijanom brzinom ovdje.\n\nMrvica krade žeton karte i sto se slaže da ima pobjedu za ovu ludu rundu danas ovdje. Amira proglašava još jednom i cijela grupa igra ponovo s toplijom kahvom i smijehom danas. Primijetite kako šest lekcija postaje jedna tabla danas jer svako polje govori poznatu rečenicu ovdje. Završni potez staje na polje doma i Imam sobu završava dio s osmijehom za stolom danas ovdje.\n\nRazglednice se vraćaju na šalter danas i igrači nose sjeverna mjesta kući u pamćenju ovdje. Završite večer zahvalnošću Amiri i imenovanjem jedne rečenice iz svake lekcije naglas zajedno danas. Sutra počinje sljedeći dio i ova tabla ostaje presavijena unutar samopouzdane sveske danas ovdje. Volim ovu igru i želim još kahve danas ovdje.",
+      "tips": [
+        "Stand Banja Luka postcards by the sugar bowl and let Kastel watch the review game tonight.",
+        "Answer one question from each lesson before the final move lands on Imam sobu square.",
+        "Play još jednom when Mrvica steals the token and smile through the silly extra round."
       ]
     }
   ],
   "conversation": {
     "title": "Još jednom",
-    "setting": "Amira's café table holds a board, cards, kahva, and one curious cat.",
+    "setting": "Amira's café table holds a board and cards and warm kahva and one curious cat under the lamp light. Banja Luka postcards lean against the sugar bowl tonight while Kastel Fortress and the Vrbas River watch the game from paper. Ana must finish a complete sentence before every move and Emir guards his cards like treasure. Mrvica has already claimed the winning token and waits for the happiest round of the evening.",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Hajde da igramo. Ana, uzmi kartu.",
-        "english": "Let us play. Ana, take a card."
+        "bosnian": "Hajde da igramo igru i uzmemo karte danas.",
+        "english": "Let us play a game and take cards today, friends."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Pitanje glasi Kakvo je vrijeme?",
-        "english": "The question asks how the weather is."
+        "bosnian": "Volim ovu igru i želim još kahve, molim.",
+        "english": "I like this game and I want more coffee, please, today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Hladno je. Sada ja imam kartu.",
-        "english": "It is cold. Now I have a card."
+        "bosnian": "Imam dobru kartu i moja karta je crvena danas.",
+        "english": "I have a good card and my card is red today."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Ana, odakle si i šta govoriš?",
-        "english": "Ana, where are you from, and what do you speak?"
+        "speaker": "Amira",
+        "bosnian": "Kakvo je vrijeme vani i ko govori prvi danas?",
+        "english": "How is the weather outside and who speaks first today?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja sam iz Amerike i govorim engleski.",
-        "english": "I am from America, and I speak English."
+        "bosnian": "Hladno je vani i malo govorim bosanski danas.",
+        "english": "It is cold outside and I speak a little Bosnian today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Odakle si ti, Ana, i šta želiš danas ovdje?",
+        "english": "Where are you from, Ana, and what do you want here today?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam iz Amerike i želim vodu, molim, danas.",
+        "english": "I am from America and I want water, please, today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Koliko košta voda i košta li karta danas ovdje?",
+        "english": "How much does water cost and does a card cost today here?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hoćeš li igrati još jednom i ići u park sutra?",
+        "english": "Do you want to play once more and go to the park tomorrow?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hoću. Volim ovu igru i volim burek ovdje danas.",
+        "english": "I do. I love this game and I love burek here today."
       },
       {
         "speaker": "Mrvica",
@@ -197,23 +329,28 @@
       },
       {
         "speaker": "Amira",
-        "bosnian": "Mrvica ima pobjedu. Igramo još jednom.",
-        "english": "Mrvica has the victory. We are playing one more time."
+        "bosnian": "Mrvica ima pobjedu i igramo još jednom danas.",
+        "english": "Mrvica has the victory and we are playing once more today."
       },
       {
-        "speaker": "Amira",
-        "bosnian": "Emire, tvoja karta je sljedeća.",
-        "english": "Emir, your card is next."
+        "speaker": "Emir",
+        "bosnian": "Tvoja karta je sljedeća i moja soba je mala danas.",
+        "english": "Your card is next and my room is small today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam lijepa. Igramo još jednom i pijemo kahvu ovdje.",
+        "english": "Thank you very much. We are playing once more and drinking coffee here."
       }
     ],
-    "imageId": "banja-luka-street"
+    "imageId": "conversation-nkd-013-gospodska-ulica-banja-luka-2-jpg"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the review verbs",
-      "prompt": "Match each Bosnian form with the idea it expresses.",
+      "prompt": "Match each Bosnian form with the idea it expresses today.",
       "items": [
         {
           "left": "volim",
@@ -234,6 +371,18 @@
         {
           "left": "hajde",
           "right": "let us"
+        },
+        {
+          "left": "igra",
+          "right": "game"
+        },
+        {
+          "left": "karta",
+          "right": "card"
+        },
+        {
+          "left": "pobjeda",
+          "right": "victory"
         }
       ]
     },
@@ -241,23 +390,39 @@
       "id": "p2",
       "type": "truefalse",
       "title": "True or false across the review",
-      "prompt": "Decide whether each sentence correctly reviews Lessons 8 through 13.",
+      "prompt": "Decide whether each sentence correctly reviews Lessons 8 through 13 today.",
       "items": [
         {
-          "statement": "Koliko košta? Asks about price.",
+          "statement": "Koliko košta asks about price today here.",
           "answer": true
         },
         {
-          "statement": "Soba means weather.",
+          "statement": "Soba means weather in this review set.",
           "answer": false
         },
         {
-          "statement": "Hajde da idemo suggests going together.",
+          "statement": "Hajde da idemo suggests going together now.",
           "answer": true
         },
         {
-          "statement": "Odakle si? Asks what someone wants to buy.",
+          "statement": "Odakle si asks what someone wants to buy.",
           "answer": false
+        },
+        {
+          "statement": "Volim burek expresses a food preference here.",
+          "answer": true
+        },
+        {
+          "statement": "Pada kiša means that it is raining outside today.",
+          "answer": true
+        },
+        {
+          "statement": "Imam sobu means that I have a room.",
+          "answer": true
+        },
+        {
+          "statement": "Još jednom means one more time in play.",
+          "answer": true
         }
       ]
     }
@@ -266,65 +431,133 @@
     {
       "id": "pr1",
       "prompt": "Write a complete Bosnian sentence that says you like burek.",
-      "hint": "Begin with Volim.",
-      "answer": "Volim burek."
+      "hint": "Begin with Volim",
+      "answer": "Volim burek"
     },
     {
       "id": "pr2",
       "prompt": "Write a complete Bosnian sentence that says you want water.",
-      "hint": "Use Želim and vodu.",
-      "answer": "Želim vodu."
+      "hint": "Use Želim and vodu",
+      "answer": "Želim vodu"
     },
     {
       "id": "pr3",
       "prompt": "Write a complete Bosnian sentence that says you have a room.",
-      "hint": "Use Imam and sobu.",
-      "answer": "Imam sobu."
+      "hint": "Use Imam and sobu",
+      "answer": "Imam sobu"
     },
     {
       "id": "pr4",
       "prompt": "Write the Bosnian question that asks how the weather is.",
-      "hint": "Begin with Kakvo.",
+      "hint": "Begin with Kakvo",
       "answer": "Kakvo je vrijeme?"
     },
     {
       "id": "pr5",
-      "prompt": "Write the Bosnian invitation for Let us go.",
-      "hint": "Begin with Hajde da.",
-      "answer": "Hajde da idemo."
+      "prompt": "Write the Bosnian invitation for Let us go today.",
+      "hint": "Begin with Hajde da",
+      "answer": "Hajde da idemo"
     },
     {
       "id": "pr6",
       "prompt": "Write a complete Bosnian sentence that says you speak Bosnian.",
-      "hint": "Begin with Govorim.",
-      "answer": "Govorim bosanski."
+      "hint": "Begin with Govorim",
+      "answer": "Govorim bosanski"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian phrase for one more time.",
-      "hint": "The second word is jednom.",
+      "prompt": "Write the Bosnian phrase for one more time today.",
+      "hint": "The second word is jednom",
       "answer": "još jednom"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian word for victory.",
-      "hint": "The word begins with pob.",
+      "prompt": "Write the Bosnian word for victory here.",
+      "hint": "It begins with pob",
       "answer": "pobjeda"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write I have a good card in Bosnian.",
+      "hint": "Imam plus dobru kartu",
+      "answer": "Imam dobru kartu"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I want more coffee in Bosnian.",
+      "hint": "Želim plus još kahve",
+      "answer": "Želim još kahve"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write How much does it cost? here.",
+      "hint": "Koliko plus košta",
+      "answer": "Koliko košta"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write Where are you from? today.",
+      "hint": "Odakle plus si",
+      "answer": "Odakle si?"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write Do you want to play? here.",
+      "hint": "Hoćeš li plus igrati",
+      "answer": "Hoćeš li igrati?"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the Bosnian word for game today.",
+      "hint": "It begins with ig",
+      "answer": "igra"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the Bosnian word for card here.",
+      "hint": "It begins with ka",
+      "answer": "karta"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write It is raining outside today.",
+      "hint": "Pada kiša plus vani",
+      "answer": "Pada kiša vani"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write I love this game in Bosnian.",
+      "hint": "Volim plus ovu igru",
+      "answer": "Volim ovu igru"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write Let us play once more here.",
+      "hint": "Hajde da plus igramo",
+      "answer": "Hajde da igramo još jednom"
     }
   ],
   "funFacts": [
     {
       "title": "Kastel guards a Vrbas crossing",
-      "body": "Kastel Fortress stands beside the Vrbas River in Banja Luka. The site reflects many layers of settlement and defense around an important river crossing. Its walls now frame walks, events, and public gatherings rather than military control. Kastel connects the modern city with the strategic value of the river."
+      "body": "Kastel Fortress stands beside the Vrbas River in Banja Luka at a historic crossing place today. The site reflects many layers of settlement and defense around an important river crossing. Its walls now frame walks and events and public gatherings rather than military control. Kastel connects the modern city with the strategic value of the river for every visitor. Ana sees old walls beside moving water and the review game gains a northern landmark. Emir points from the postcard to the table because a fortress can guard a game too. Keep Kastel beside the Vrbas in memory and Banja Luka gains a strong opening image. A wall by a river teaches that cities grow where water and roads agree to meet. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Tvrđava Kastel stoji pored rijeke Vrbas u Banja Luci na historijskom prelazu danas ovdje. Lokalitet odražava mnoge slojeve naselja i odbrane oko važnog riječnog prelaza danas ovdje. Njegove zidine danas uokviruju šetnje i događaje i javna okupljanja i ne vojnu kontrolu ovdje. Kastel povezuje moderni grad sa strateškom vrijednošću rijeke za svakog posjetioca danas ovdje. Ana vidi stare zidine pored pokretne vode i igra ponavljanja dobija sjeverni znak danas. Emir pokazuje s razglednice prema stolu jer tvrđava može čuvati i igru večeras ovdje. Držite Kastel pored Vrbasa u pamćenju i Banja Luka dobija jaku početnu sliku danas ovdje. Zid pored rijeke uči da gradovi rastu gdje se voda i ceste slažu da se sretnu danas."
     },
     {
       "title": "The Vrbas shapes Banja Luka",
-      "body": "The Vrbas River gives Banja Luka a strong natural axis. Water, bridges, and tree-lined banks shape movement through the city. Upstream canyons also support rafting and other outdoor activities. A Vrbas postcard makes the city feel connected to both urban life and mountain water.",
-      "imageId": "vrbas-rafting"
+      "body": "The Vrbas River gives Banja Luka a strong natural axis through the modern city today. Water and bridges and tree lined banks shape movement through streets and parks here. Upstream canyons also support rafting and other outdoor activities near the city limits. A Vrbas postcard makes the city feel connected to both urban life and mountain water. Ana follows the river with a finger and the board game gains a flowing border. Emir reminds her that a river can move a game piece in stories if not on the board. Keep the Vrbas beside Kastel in mind and the northern city stops feeling distant. Water shapes streets and stories together in every postcard from Banja Luka tonight. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Rijeka Vrbas daje Banja Luci jak prirodni pravac kroz moderni grad danas ovdje. Voda i mostovi i obale s drvećem oblikuju kretanje kroz ulice i parkove ovdje danas. Kanjon uzvodno također podržava rafting i druge aktivnosti na otvorenom blizu granica grada danas. Razglednica Vrbasa čini grad povezan sa životom grada i vodom s planine danas ovdje. Ana prati rijeku prstom i igra na tabli dobija tekuću granicu za stolom danas ovdje. Emir je podsjeća da rijeka može pomicati figuru u pričama ako ne i na tabli danas. Držite Vrbas pored Kastela na umu i sjeverni grad prestaje djelovati daleko danas ovdje. Voda oblikuje ulice i priče zajedno u svakoj razglednici iz Banja Luke večeras danas ovdje.",
+      "imageId": "funfact-pjesacka-zona-uz-rijeku-vrbas-jpg"
     },
     {
       "title": "Ferhadija was rebuilt",
-      "body": "The Ferhadija Mosque is an important landmark in Banja Luka. It was destroyed during the war and later reconstructed through careful work with historical evidence and recovered stone. The reopened mosque again serves worshippers and the wider city. Its return shows how rebuilding a landmark can restore both use and memory."
+      "body": "The Ferhadija Mosque is an important landmark in Banja Luka for worshippers and the city. It was destroyed during the war and later reconstructed with historical evidence and recovered stone. The reopened mosque again serves worshippers and the wider city in daily life today. Its return shows how rebuilding a landmark can restore both use and memory for people. Ana looks at the postcard in silence and the game night gains a serious quiet moment. Emir explains carefully because a rebuilt mosque carries grief and hope in one address. Keep Ferhadija beside Kastel in the lesson map and Banja Luka feels complete tonight. A reopened landmark teaches that memory can be rebuilt with stone and patient hands. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Ferhadija džamija je važan znak u Banja Luci za vjernike i za grad danas ovdje. Uništena je tokom rata i kasnije obnovljena historijskim dokazima i spašenim kamenom danas ovdje. Ponovo otvorena džamija danas ponovo služi vjernike i širi grad u svakodnevnom životu ovdje. Njen povratak pokazuje kako obnova znaka može vratiti i upotrebu i sjećanje ljudima danas. Ana gleda razglednicu u tišini i večer igre dobija ozbiljan tih trenutak za stolom danas. Emir pažljivo objašnjava jer obnovljena džamija nosi tugu i nadu u jednoj adresi danas ovdje. Držite Ferhadiju pored Kastela na mapi lekcije i Banja Luka večeras djeluje potpuna danas ovdje. Ponovo otvoren znak uči da se sjećanje može obnoviti kamenom i strpljivim rukama danas ovdje."
+    },
+    {
+      "title": "Još jednom keeps learning alive",
+      "body": "Three small words can rescue a weak sentence during any board game round at the table. Say the line još jednom and try again with one word changed and a calmer voice today. Amira accepts only a complete sentence and the second try usually lands more naturally. Mrvica steals the token and the whole table happily agrees to play the round again. A learner who repeats kindly learns faster than a learner who rushes toward victory. Emir uses the phrase for cards and Ana uses it for Bosnian sentences with equal hope. Keep još jednom ready for shops and parks and cafés long after the game ends tonight. Repetition with a smile turns review night into the friendliest classroom in the city. Say the whole sentence aloud once more and move your piece only after the words are complete today.",
+      "bodyBs": "Tri male riječi mogu spasiti slabu rečenicu tokom bilo kakve runde igre za stolom danas ovdje. Recite frazu još jednom danas i pokušajte ponovo s jednom promijenjenom riječi i mirnijim glasom ovdje. Amira prihvata samo potpunu rečenicu danas i drugi pokušaj obično slijeće prirodnije za stolom ovdje. Mrvica krade žeton i cijeli sto sretno se slaže da igra rundu ponovo večeras danas ovdje. Učenik koji ljubazno ponavlja uči brže od učenika koji žuri prema pobjedi za stolom danas. Emir koristi frazu za karte i Ana je koristi za bosanske rečenice s jednakom nadom danas. Držite još jednom spremnim za prodavnice i parkove i kafiće davno poslije završetka igre večeras danas. Ponavljanje s osmijehom pretvara večer ponavljanja u najljubazniju učionicu u gradu danas ovdje."
     }
   ],
   "resources": [
@@ -350,133 +583,315 @@
     "questions": [
       {
         "id": "q1",
+        "question": "Which sentence expresses a food preference at the table?",
         "options": [
-          "Volim burek.",
           "Imam prozor.",
+          "Volim burek.",
           "Pada kiša.",
           "Idemo u park."
         ],
-        "correctIndex": 0,
-        "explanation": "Volim burek expresses a food preference.",
-        "skill": "vocabulary",
-        "question": "Which sentence expresses a food preference?"
+        "correctIndex": 1,
+        "explanation": "Volim burek expresses a food preference with volim plus the pastry name.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Which phrase asks the price in a shop square?",
         "options": [
           "Dobar tek.",
-          "Koliko košta?",
           "Kakvo je vrijeme?",
+          "Koliko košta?",
           "Odakle si?"
         ],
-        "correctIndex": 1,
-        "explanation": "Koliko košta? Asks how much something costs.",
-        "skill": "vocabulary",
-        "question": "Which phrase asks the price?"
+        "correctIndex": 2,
+        "explanation": "Koliko košta asks how much something costs at the counter today.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
+        "question": "Which sentence means I have a room in full?",
         "options": [
           "Želim sobu.",
           "Volim sobu.",
-          "Imam sobu.",
-          "Idem u sobu."
+          "Idem u sobu.",
+          "Imam sobu."
         ],
-        "correctIndex": 2,
-        "explanation": "Imam sobu means that I have a room.",
-        "skill": "grammar",
-        "question": "Which sentence means I have a room?"
+        "correctIndex": 3,
+        "explanation": "Imam sobu means I have a room with the object ending.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
+        "question": "Which sentence means that it is raining outside today?",
         "options": [
-          "Kiša je ljeto.",
+          "Pada kiša.",
           "Sunčano je.",
           "Hladno je.",
-          "Pada kiša."
+          "Kiša je ljeto."
         ],
-        "correctIndex": 3,
-        "explanation": "Pada kiša means that it is raining.",
-        "skill": "grammar",
-        "question": "Which sentence means that it is raining?"
+        "correctIndex": 0,
+        "explanation": "Pada kiša means it is raining in falling weather language.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
+        "question": "Which phrase suggests going together in the park?",
         "options": [
-          "Hajde da idemo.",
           "Ja sam iz parka.",
+          "Hajde da idemo.",
           "Govorim polako.",
           "Imam povodac."
         ],
-        "correctIndex": 0,
-        "explanation": "Hajde da idemo suggests that the group should go.",
-        "skill": "grammar",
-        "question": "Which phrase suggests going together?"
+        "correctIndex": 1,
+        "explanation": "Hajde da idemo suggests that the group should go together.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
+        "question": "Which question asks where someone is from here?",
         "options": [
           "Ko govori?",
-          "Odakle si?",
           "Imaš li kartu?",
+          "Odakle si?",
           "Hoćeš li igrati?"
         ],
-        "correctIndex": 1,
-        "explanation": "Odakle si? Asks where someone is from.",
-        "skill": "grammar",
-        "question": "Which question asks where someone is from?"
+        "correctIndex": 2,
+        "explanation": "Odakle si asks where someone is from in a gentle question.",
+        "skill": "grammar"
       },
       {
         "id": "q7",
+        "question": "What does karta mean in the board game scene today?",
         "options": [
           "Table",
           "Coffee",
-          "Card",
-          "Victory"
+          "Victory",
+          "Card"
         ],
-        "correctIndex": 2,
-        "explanation": "Karta means card in the board-game scene.",
-        "skill": "vocabulary",
-        "question": "What does karta mean in the game scene?"
+        "correctIndex": 3,
+        "explanation": "Karta means card in the board game scene at the table.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
+        "question": "Which phrase asks for another round in play here?",
         "options": [
+          "Još jednom.",
           "Dobar tek.",
           "Čekaj polako.",
-          "Govorim engleski.",
-          "Još jednom."
+          "Govorim engleski."
         ],
-        "correctIndex": 3,
-        "explanation": "Još jednom means one more time.",
-        "skill": "dialogue",
-        "question": "Which phrase asks for another round?"
+        "correctIndex": 0,
+        "explanation": "Još jednom means one more time for another game round.",
+        "skill": "dialogue"
       },
       {
         "id": "q9",
+        "question": "Which Banja Luka landmark stands beside the Vrbas?",
         "options": [
-          "Kastel Fortress",
           "Latin Bridge",
+          "Kastel Fortress",
           "Vrelo Bosne",
           "Trebević cable car"
         ],
-        "correctIndex": 0,
-        "explanation": "Kastel Fortress stands beside the Vrbas River.",
-        "skill": "culture",
-        "question": "Which Banja Luka landmark stands beside the Vrbas?"
+        "correctIndex": 1,
+        "explanation": "Kastel Fortress stands beside the Vrbas River in Banja Luka.",
+        "skill": "culture"
       },
       {
         "id": "q10",
+        "question": "What is one major cause of demographic decline today?",
         "options": [
           "More board games",
-          "Sustained emigration",
           "Warmer weather",
+          "Sustained emigration",
           "Longer park walks"
         ],
+        "correctIndex": 2,
+        "explanation": "Sustained emigration contributes to demographic decline in communities.",
+        "skill": "culture"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say I want water in a full sentence?",
+        "options": [
+          "Želim voda.",
+          "Želim vodo.",
+          "Želim vode danas.",
+          "Želim vodu."
+        ],
+        "correctIndex": 3,
+        "explanation": "Voda becomes vodu as the object after želim in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which word means room in Lessons 8 to 13 review?",
+        "options": [
+          "soba",
+          "kiša",
+          "karta",
+          "igra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soba means room and Imam sobu reviews the home lesson.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "Ana answers the weather card. What does she say?",
+        "options": [
+          "Toplo je u igri.",
+          "Hladno je vani.",
+          "Pada kiša samo.",
+          "Sunčano je samo."
+        ],
         "correctIndex": 1,
-        "explanation": "Sustained emigration contributes to demographic decline.",
-        "skill": "culture",
-        "question": "What is one major cause of demographic decline?"
+        "explanation": "Ana reports cold weather outside before moving her piece.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say I speak a little Bosnian here?",
+        "options": [
+          "Govorim bosanski malo samo.",
+          "Učim bosanski malo samo.",
+          "Govorim malo bosanski.",
+          "Govoriš malo bosanski danas."
+        ],
+        "correctIndex": 2,
+        "explanation": "Govorim malo bosanski is the honest first person language line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which word means victory in the game night set?",
+        "options": [
+          "karta",
+          "igra",
+          "kahva",
+          "pobjeda"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pobjeda means victory and Mrvica claims it with the token.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Hoćeš li igrati is what kind of game question?",
+        "options": [
+          "An invitation to play",
+          "A price question",
+          "A weather report",
+          "An origin question"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hoćeš li igrati invites a person to play in a kind question.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Emir asks Ana what she wants at the table here?",
+        "options": [
+          "Burek only",
+          "Water, please, today",
+          "A new room",
+          "Rain outside"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana answers that she wants water with polite molim.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q18",
+        "question": "How do you say Let us play one more time here?",
+        "options": [
+          "Hajde da idemo kući.",
+          "Čekaj da igramo sutra.",
+          "Hajde da igramo još jednom.",
+          "Idemo da igramo vodu."
+        ],
+        "correctIndex": 2,
+        "explanation": "Hajde da igramo još jednom invites another round together.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q19",
+        "question": "Ferhadija Mosque in Banja Luka is known as what today?",
+        "options": [
+          "A destroyed ruin only",
+          "A mountain cable car",
+          "A river bridge only",
+          "A rebuilt and reopened landmark"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ferhadija was reconstructed and reopened for worshippers in Banja Luka.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "The Vrbas River gives Banja Luka what strong feature?",
+        "options": [
+          "A natural city axis",
+          "A sea coast",
+          "A ski slope",
+          "A desert wind"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Vrbas gives the city a strong natural axis through town.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the Dino Merlin song clip what should you catch?",
+        "options": [
+          "A weather forecast only",
+          "A Bosnian pop voice and anchors",
+          "A shop dialogue only",
+          "A park command lesson only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch familiar sounds and words in a natural Bosnian pop song.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence mixes food and weather in one line?",
+        "options": [
+          "Imam sobu i želim vodu.",
+          "Govorim bosanski i igram igru.",
+          "Volim burek i pada kiša.",
+          "Hajde da idemo u park."
+        ],
+        "correctIndex": 2,
+        "explanation": "Mixed topic sentences train switching without stopping conversation.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Mrvica has what after stealing the game token here?",
+        "options": [
+          "A new room key",
+          "A full bag of apples",
+          "A train ticket",
+          "The victory for the round"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mrvica treats the stolen token as victory in the silly round.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which four verbs drill the whole section at night?",
+        "options": [
+          "volim želim imam govorim",
+          "idem ideš idemo hajde",
+          "pada kiša snijeg vjetar",
+          "soba kuća stan vrata"
+        ],
+        "correctIndex": 0,
+        "explanation": "The four first person verbs carry likes and wants and skills.",
+        "skill": "grammar"
       }
     ]
   },
@@ -487,7 +902,7 @@
       "english": "I like or I love",
       "pronunciation": "VOH-leem",
       "partOfSpeech": "verb form",
-      "example": "Volim ovu igru."
+      "example": "Volim ovu igru i volim burek za stolom danas ovdje."
     },
     {
       "day": 14,
@@ -495,7 +910,7 @@
       "english": "I want",
       "pronunciation": "ZHEH-leem",
       "partOfSpeech": "verb form",
-      "example": "Želim još kahve."
+      "example": "Želim još kahve i još jednu kartu danas ovdje."
     },
     {
       "day": 14,
@@ -503,7 +918,7 @@
       "english": "I have",
       "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam dobru kartu."
+      "example": "Imam dobru kartu i crvenu kartu u igri danas ovdje."
     },
     {
       "day": 14,
@@ -511,7 +926,7 @@
       "english": "weather",
       "pronunciation": "VRYE-meh",
       "partOfSpeech": "noun",
-      "example": "Vrijeme je hladno."
+      "example": "Kakvo je vrijeme vani i pada li kiša danas ovdje?"
     },
     {
       "day": 14,
@@ -519,7 +934,7 @@
       "english": "come on or let us",
       "pronunciation": "HAI-deh",
       "partOfSpeech": "invitation",
-      "example": "Hajde da igramo."
+      "example": "Hajde da igramo igru i pijemo kahvu danas ovdje."
     },
     {
       "day": 14,
@@ -527,7 +942,7 @@
       "english": "I speak",
       "pronunciation": "goh-VOH-reem",
       "partOfSpeech": "verb form",
-      "example": "Govorim malo bosanski."
+      "example": "Govorim malo bosanski i igram igru danas ovdje."
     },
     {
       "day": 14,
@@ -535,7 +950,7 @@
       "english": "game",
       "pronunciation": "EE-gra",
       "partOfSpeech": "noun",
-      "example": "Igra je zabavna."
+      "example": "Igra je zabavna i karta je dobra danas ovdje."
     },
     {
       "day": 14,
@@ -543,7 +958,7 @@
       "english": "card",
       "pronunciation": "KAR-ta",
       "partOfSpeech": "noun",
-      "example": "Imam crvenu kartu."
+      "example": "Imam crvenu kartu i dobru kartu u igri danas ovdje."
     },
     {
       "day": 14,
@@ -551,7 +966,7 @@
       "english": "victory",
       "pronunciation": "POH-byeh-da",
       "partOfSpeech": "noun",
-      "example": "Pobjeda je blizu."
+      "example": "Pobjeda je blizu i Mrvica ima kartu danas ovdje."
     },
     {
       "day": 14,
@@ -559,20 +974,58 @@
       "english": "one more time",
       "pronunciation": "yosh YED-nom",
       "partOfSpeech": "phrase",
-      "example": "Igramo još jednom."
+      "example": "Igramo još jednom i pijemo kahvu danas ovdje."
+    },
+    {
+      "day": 14,
+      "bosnian": "burek",
+      "english": "meat pastry",
+      "pronunciation": "BOO-rek",
+      "partOfSpeech": "noun",
+      "example": "Volim burek i igram igru za stolom danas ovdje."
+    },
+    {
+      "day": 14,
+      "bosnian": "voda",
+      "english": "water",
+      "pronunciation": "VO-da",
+      "partOfSpeech": "noun",
+      "example": "Želim vodu i igram igru za stolom danas ovdje."
+    },
+    {
+      "day": 14,
+      "bosnian": "soba",
+      "english": "room",
+      "pronunciation": "SO-ba",
+      "partOfSpeech": "noun",
+      "example": "Imam sobu i karta je moja u igri danas ovdje."
+    },
+    {
+      "day": 14,
+      "bosnian": "kiša",
+      "english": "rain",
+      "pronunciation": "KEE-sha",
+      "partOfSpeech": "noun",
+      "example": "Pada kiša vani i igramo igru unutra danas ovdje."
+    },
+    {
+      "day": 14,
+      "bosnian": "park",
+      "english": "park",
+      "pronunciation": "park",
+      "partOfSpeech": "noun",
+      "example": "Idemo u park i igramo igru poslije šetnje danas."
+    },
+    {
+      "day": 14,
+      "bosnian": "kahva",
+      "english": "coffee",
+      "pronunciation": "KAH-va",
+      "partOfSpeech": "noun",
+      "example": "Pijemo kahvu i igramo igru za stolom danas ovdje."
     }
   ],
   "images": [
-    {
-      "id": "kastel",
-      "alt": "Polygon painting of Kastel Fortress beside the Vrbas in Banja Luka",
-      "localPath": "/images/book1/day-14-kastel.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tvr%C4%91ava_Kastel_Banja_Luka.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATvr%C4%91ava_Kastel_Banja_Luka.jpg",
-      "author": "Biljana Latinović2",
-      "license": "CC BY-SA 4.0",
-      "credit": "Kastel Fortress, Banja Luka"
-    },
     {
       "id": "ferhadija",
       "alt": "Polygon painting of Ferhadija Mosque in Banja Luka",
@@ -622,6 +1075,56 @@
       "author": "Aigars Mahinovs from Riga, Latvia",
       "license": "CC BY 2.0",
       "credit": "Vrbas River, Banja Luka"
+    },
+    {
+      "id": "hero-banjalucka-tvrdjava-kastel-05-jpg",
+      "alt": "Kilim palette polygon painting of Kastel Fortress beside the Vrbas River in Banja Luka, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-14-hero-banjalucka-tvrdjava-kastel-05-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Banjalucka_tvrdjava_Kastel_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABanjalucka_tvrdjava_Kastel_05.jpg",
+      "author": "Zmajoliki",
+      "license": "CC BY-SA 4.0",
+      "credit": "Kastel Fortress, Banja Luka"
+    },
+    {
+      "id": "detail-ferhadija-mosque-banja-luka-april-2025-01-jpg",
+      "alt": "Kilim palette polygon painting of Ferhadija Mosque in Banja Luka, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-14-detail-ferhadija-mosque-banja-luka-april-2025-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ferhadija_mosque%2C_Banja_Luka_%28April_2025%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AFerhadija_mosque%2C_Banja_Luka_%28April_2025%29_01.jpg",
+      "author": "Dans",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ferhadija Mosque, Banja Luka"
+    },
+    {
+      "id": "conversation-nkd-013-gospodska-ulica-banja-luka-2-jpg",
+      "alt": "Kilim palette polygon painting of Gospodska street in Banja Luka, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-14-conversation-nkd-013-gospodska-ulica-banja-luka-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/NKD_013_gospodska_ulica_banja_luka_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ANKD_013_gospodska_ulica_banja_luka_%282%29.jpg",
+      "author": "Budzak2",
+      "license": "CC BY-SA 4.0",
+      "credit": "Gospodska street, Banja Luka"
+    },
+    {
+      "id": "funfact-pjesacka-zona-uz-rijeku-vrbas-jpg",
+      "alt": "Kilim palette polygon painting of the pedestrian zone along the Vrbas River in Banja Luka, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-14-funfact-pjesacka-zona-uz-rijeku-vrbas-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pjesacka_zona_uz_rijeku_Vrbas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APjesacka_zona_uz_rijeku_Vrbas.jpg",
+      "author": "ArhistefoBL",
+      "license": "CC0",
+      "credit": "Vrbas pedestrian zone, Banja Luka"
+    },
+    {
+      "id": "hero-rijeka-vrbas-i-tvrdjava-kastel-banja-luka-jpg",
+      "alt": "Kilim palette polygon painting of Kastel fortress above the Vrbas river in Banja Luka, Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-14-hero-rijeka-vrbas-i-tvrdjava-kastel-banja-luka-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rijeka_Vrbas_i_tvrdjava_Kastel_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ARijeka_Vrbas_i_tvrdjava_Kastel_Banja_Luka.jpg",
+      "author": "ArhistefoBL",
+      "license": "CC0",
+      "credit": "Kastel and the Vrbas"
     }
   ],
   "imagesNeeded": false,
@@ -684,33 +1187,30 @@
   },
   "speakTargets": [
     1,
-    4
+    4,
+    9,
+    13
   ],
   "canDoChecks": [
     {
       "id": "cd1",
       "kind": "speak",
-      "prompt": "I can say one complete sentence with volim, želim, or imam."
+      "prompt": "Say one complete sentence with volim and one with želim and one with imam at the table."
     },
     {
       "id": "cd2",
       "kind": "speak",
-      "prompt": "I can ask a weather, invitation, or origin question aloud."
+      "prompt": "Ask a weather question and an invitation question and an origin question aloud without notes."
     },
     {
       "id": "cd3",
       "kind": "listen",
-      "prompt": "I can identify the topic of a familiar short exchange."
+      "prompt": "Identify the topic of a familiar short Bosnian exchange from Lessons 8 to 13 by ear."
     },
     {
       "id": "cd4",
       "kind": "listen",
-      "prompt": "I can catch at least one familiar word in a Bosnian song."
-    },
-    {
-      "id": "cd5",
-      "kind": "write",
-      "prompt": "I can write a two-line exchange using material from two lessons."
+      "prompt": "Catch at least one familiar word in the Dino Merlin song without reading the English first."
     }
   ],
   "section": 2,

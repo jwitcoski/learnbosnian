@@ -1,0 +1,1081 @@
+{
+  "day": 14,
+  "book": 2,
+  "title": "Ponavljanje",
+  "titleEn": "Review",
+  "theme": "The calendar on the café wall",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 120,
+  "storyBeat": "The café calendar fills up and Ana reads the month back correctly",
+  "section": 2,
+  "learningGoals": {
+    "vocabulary": [
+      "Name kalendar and mjesec when Ana reads the café wall calendar aloud for the whole table today",
+      "Use sutra and sljedeća sedmica and vikend when future dates fill the café calendar this morning",
+      "Say jesti and pojesti and piti and popiti when lunch shows doing against finishing at the table"
+    ],
+    "grammar": [
+      "Review ću and ćeš and ćemo and ćete before infinitives for tomorrow and next week plans together",
+      "Rebuild dogovorili smo se and obećala sam promises with weekdays from the café board schedule today",
+      "Match pisati against napisati and jesti against pojesti inside past and future review sentences today"
+    ],
+    "culture": [
+      "Hear a café calendar read aloud turn private study intentions into public dates everybody honours",
+      "Understand why Bosnian review mixes future promises with aspect pairs instead of drilling forms alone",
+      "See Amira test Ana calendar reading until the whole month sounds clear without any English help"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "kalendar",
+      "english": "calendar",
+      "pronunciation": "kah-LEN-dahr",
+      "partOfSpeech": "noun",
+      "example": "Kalendar na zidu kafića pokazuje svima cijeli mjesec učenja danas."
+    },
+    {
+      "bosnian": "mjesec",
+      "english": "month",
+      "pronunciation": "MYEH-sehts",
+      "partOfSpeech": "noun",
+      "example": "Ovaj mjesec Ana uči bosanski svako jutro u kafiću s Emirom."
+    },
+    {
+      "bosnian": "sedmica",
+      "english": "week",
+      "pronunciation": "SEH-dee-tsah",
+      "partOfSpeech": "noun",
+      "example": "Sljedeća sedmica donosi Anu u kafić svako jutro na učenje opet."
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "pronunciation": "VEE-kend",
+      "partOfSpeech": "noun",
+      "example": "U vikend ćemo ići na pijacu s Amirom rano ujutro zajedno."
+    },
+    {
+      "bosnian": "danas",
+      "english": "today",
+      "pronunciation": "DAH-nahs",
+      "partOfSpeech": "adverb",
+      "example": "Danas ću učiti bosanski u kafiću s Emirom cijelo jutro opet."
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "pronunciation": "SOO-trah",
+      "partOfSpeech": "adverb",
+      "example": "Sutra će Emir donijeti knjigu Ani u kafić rano ujutro opet."
+    },
+    {
+      "bosnian": "jučer",
+      "english": "yesterday",
+      "pronunciation": "YOO-cher",
+      "partOfSpeech": "adverb",
+      "example": "Jučer sam učila bosanski u kafiću s Emirom cijelo jutro sama."
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "pronunciation": "oh-BEH-chah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je obećala Emiru da će doći u kafić sutra ujutro rano."
+    },
+    {
+      "bosnian": "dogovoriti se",
+      "english": "to agree with each other",
+      "pronunciation": "doh-goh-VOH-ree-tee seh",
+      "partOfSpeech": "verb",
+      "example": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću."
+    },
+    {
+      "bosnian": "jesti",
+      "english": "to eat",
+      "pronunciation": "YES-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana jede hljeb polako za stolom u kafiću svako jutro rano."
+    },
+    {
+      "bosnian": "pojesti",
+      "english": "to eat up, finish eating",
+      "pronunciation": "poh-YES-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir će pojesti hljeb brzo za stolom prije odlaska na pijacu."
+    },
+    {
+      "bosnian": "piti",
+      "english": "to drink",
+      "pronunciation": "PEE-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir pije čaj sa šećerom u kafiću svako jutro polako sam."
+    },
+    {
+      "bosnian": "popiti",
+      "english": "to drink up, finish drinking",
+      "pronunciation": "poh-PEE-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana će popiti kahvu sa šećerom prije odlaska iz kafića danas."
+    },
+    {
+      "bosnian": "pisati",
+      "english": "to write, to be writing",
+      "pronunciation": "PEE-sah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana piše bilježnicu olovkom kod kuće svako jutro rano ujutro."
+    },
+    {
+      "bosnian": "napisati",
+      "english": "to write out, finish writing",
+      "pronunciation": "nah-PEE-sah-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir će napisati pismo Ani olovkom u kafiću danas ujutro opet."
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "pronunciation": "KOO-hah-tee",
+      "partOfSpeech": "verb",
+      "example": "Amira kuha kahvu u maloj džezvi svako jutro u kafiću ovdje."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Future review with ću and ćemo",
+      "explanation": "Future review begins with the helpers ću, ćeš, će, ćemo, ćete, and će before an infinitive in tomorrow sentences. Sutra ću učiti bosanski puts the day first and the helper ću in second place before učiti. Ana će raditi sutra ujutro u kafiću shows će with a named woman subject before the infinitive raditi afterwards. Learners therefore hear the day, the person, and the future action inside one orderly Bosnian sentence today.\n\nMi ćemo ići kući pješke sutra večer carries we will go home on foot with ćemo before ići in the sentence. Vi ćete govoriti polako sutra ujutro asks you plural will speak slowly with ćete before govoriti for joint practice. Oni će putovati u Mostar sutra rano adds they will travel early with će before putovati for weekend plans. Every helper therefore keeps the same second place while only the infinitive and the time words keep changing afterwards.\n\nAna reads sutra, sljedeće sedmice, and vikend from the café calendar before she promises any study morning aloud. Emir answers ću ću sentences for himself and ćemo sentences for the pair without mixing the helpers today. Amira corrects one swapped helper kindly and points at the calendar date that belongs to the sentence. Say the day first, the helper second, and the infinitive third until tomorrow plans sound automatic in your mouth.",
+      "explanationBs": "Obnova budućnosti počinje pomoćnim oblicima ću, ćeš, će, ćemo, ćete i će prije infinitiva. Rečenica sutra ću učiti bosanski dan stavlja prvo i pomoćni oblik ću drugo mjesto prije infinitiva učiti. Rečenica ana će raditi sutra ujutro u kafiću pokazuje oblik će s imenovanim ženskim subjektom prije infinitiva raditi. Učenici zato u jednoj uređenoj rečenici čuju dan, osobu i buduću radnju.\n\nRečenica mi ćemo ići kući pješke sutra večer najavljuje zajedničku šetnju kući sutra navečer. Rečenica vi ćete govoriti polako sutra ujutro s oblikom ćete prije infinitiva govoriti pita za polagan govor sutra. Rečenica oni će putovati u Mostar sutra rano oblikom će prije infinitiva putovati za vikend planove dodaje. Svaki pomoćni oblik zato isto drugo mjesto drži dok se mijenjaju samo infinitiv i riječi za vrijeme.\n\nAna s kalendara kafića čita sutra, sljedeće sedmice i vikend prije nego bilo koje jutro učenja obeća. Emir za sebe odgovara rečenicama s ću i za par rečenicama s ćemo bez miješanja pomoćnih oblika. Amira jedan zamijenjen pomoćni oblik ljubazno ispravlja i pokazuje datum na kalendaru koji rečenici pripada. Recite dan prvo, pomoćni oblik drugo i infinitiv treće dok planovi za sutra u vašim ustima ne postanu automatski.",
+      "examples": [
+        {
+          "bosnian": "Sutra ću učiti bosanski u kafiću s Emirom cijelo jutro opet.",
+          "english": "Tomorrow I will study Bosnian in the café with Emir the whole morning again."
+        },
+        {
+          "bosnian": "Ana će raditi sutra ujutro u kafiću s Emirom zajedno opet.",
+          "english": "Ana will work tomorrow morning in the café with Emir together again herself."
+        },
+        {
+          "bosnian": "Mi ćemo ići kući pješke sutra navečer zajedno poslije učenja.",
+          "english": "We will go home on foot tomorrow evening together after studying Bosnian."
+        },
+        {
+          "bosnian": "Vi ćete govoriti polako sutra ujutro u kafiću s Amirom zajedno.",
+          "english": "You plural will speak slowly tomorrow morning in the café with Amira together."
+        },
+        {
+          "bosnian": "Oni će putovati u Mostar sutra rano ujutro autobusom zajedno opet.",
+          "english": "They will travel to Mostar tomorrow early morning by bus together again."
+        }
+      ]
+    },
+    {
+      "title": "Promises and questions review",
+      "explanation": "Promise review rebuilds the agreement shape mi smo se dogovorili with a da clause carrying the future action afterwards. Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro joins the reflexive perfect with ćemo učiti for the pair. Ana je obećala Emiru da će doći adds a dative person inside the promise before the future clause begins today. Learners therefore hear who agreed, whom the promise travels toward, and what will happen tomorrow morning together.\n\nKada ćeš doći u kafić sutra ujutro asks the arrival day with ćeš in second place before doći in the question. Gdje ćeš pisati bilježnicu asks the writing place with the same helper before pisati for the board schedule. Emir answers with ću sentences and Ana answers with ću sentences until Amira hears no English inside the exchange. Every question therefore receives a whole future answer that Amira can copy onto the café calendar beside the weekday.\n\nEmir je obećao Ani da će donijeti knjigu shows the masculine promise verb beside Ana feminine obećala sam shape. Both learners now read u ponedjeljak, u srijedu, u petak, and u subotu from the calendar without hesitation today. Amira nods because promises with weekdays survive memory better than promises that only say tomorrow at the table. Finish the review by reading one full calendar week aloud with promises, questions, and answers in Bosnian only.",
+      "explanationBs": "Obnova obećanja oblik mi smo se dogovorili obnavlja s rečenicom s da koja buduću radnju nosi. Rečenica mi smo se dogovorili da ćemo učiti bosanski sutra ujutro refleksivni perfekt s oblikom ćemo učiti spaja. Rečenica ana je obećala Emiru da će doći osobu u dativu unutar obećanja dodaje prije početka buduće rečenice. Učenici zato čuju ko se dogovorio, kome obećanje putuje i šta će sutra ujutro biti.\n\nPitanje kada ćeš doći u kafić sutra ujutro dan dolaska pita s oblikom ćeš drugo mjesto prije infinitiva doći. Pitanje gdje ćeš pisati bilježnicu mjesto pisanja pita s istim pomoćnim oblikom prije infinitiva pisati. Emir odgovara rečenicama s ću i Ana rečenicama s ću dok Amira nikakav engleski ne čuje. Svako pitanje zato cijeli odgovor o budućnosti dobija koji Amira pored dana može kopirati na kalendar.\n\nRečenica emir je obećao Ani da će donijeti knjigu muški glagol obećanja pokazuje pored Aninog oblika obećala sam. Oba učenika sada bez oklijevanja s kalendara čitaju u ponedjeljak, u srijedu, u petak i u subotu. Amira klima jer obećanja s danima pamćenje prežive bolje od obećanja koja kažu samo sutra. Obnovu završite čitajući naglas cijelu sedmicu kalendara s obećanjima i odgovorima samo na bosanskom.",
+      "examples": [
+        {
+          "bosnian": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.",
+          "english": "We agreed with each other that we will study Bosnian tomorrow morning in the café."
+        },
+        {
+          "bosnian": "Ana je obećala Emiru da će doći u kafić sutra ujutro rano.",
+          "english": "Ana promised Emir that she will come to the café tomorrow morning early herself."
+        },
+        {
+          "bosnian": "Emir je obećao Ani da će donijeti knjigu u kafić u petak rano.",
+          "english": "Emir promised Ana that he will bring a book to the café on Friday early."
+        },
+        {
+          "bosnian": "Kada ćeš doći u kafić sutra ujutro na dogovor s Anom?",
+          "english": "When will you come to the café tomorrow morning for the meeting with Ana?"
+        },
+        {
+          "bosnian": "Gdje ćeš pisati bilježnicu sutra ujutro u kafiću s Emirom ovdje?",
+          "english": "Where will you write the notebook tomorrow morning in the café with Emir here?"
+        }
+      ]
+    },
+    {
+      "title": "Aspect pairs doing and done",
+      "explanation": "Aspect review separates doing an action from finishing it completely inside ordinary café sentences at the table. Ana jede hljeb polako za stolom shows jesti as eating slowly without any finish line inside the action today. Kad Ana pojede hljeb, pije kahvu sa šećerom adds pojesti as eating up the bread before coffee begins afterwards. Learners therefore hear the same bread eaten and finished inside two honest Bosnian sentences at lunch.\n\nEmir pije čaj sa šećerom polako shows piti as drinking without finishing, while popiti kahvu sa šećerom prije odlaska carries drinking up before leaving. Ana piše bilježnicu olovkom kod kuće shows pisati as writing along, while napisati pismo carries writing out completely today. Amira kuha kahvu u maloj džezvi stays with kuhati as cooking action beside those finished pairs at the counter. A review sentence therefore needs one mate for the journey and one mate for the arrived finish line.\n\nSwap mates inside one lunch sentence until Ana jede hljeb and Ana će pojesti hljeb both sound natural today. Emir pije čaj polako and Emir će popiti čaj prije odlaska then follow without any pause for translation. Write one begun and one finished lunch sentence before the kahva arrives at the table today. That lunch rhythm therefore stays honest beside every weekday promise today. Ana piše bilježnicu svako jutro and Emir će napisati pismo danas close the review beside the calendar. Finish by naming one begun action and one finished action from your own morning in complete Bosnian sentences aloud.",
+      "explanationBs": "Obnova vida radnju u tijeku odvaja od radnje potpuno završene za stolom kafića. Rečenica ana jede hljeb polako za stolom glagol jesti pokazuje kao sporo jedenje bez ikakve završnice danas. Rečenica kad ana pojede hljeb, pije kahvu sa šećerom glagol pojesti dodaje kao jedenje hljeba do kraja prije kahve. Učenici zato za ručkom unutar dvije poštene rečenice čuju isti hljeb pojeden i dovršen.\n\nRečenica emir pije čaj sa šećerom polako pijenje bez završetka pokazuje dok popiti kahvu prije odlaska završno pijenje nosi. Rečenica ana piše bilježnicu olovkom glagol pisati pokazuje kao pisanje u tijeku dok napisati pismo potpuno pisanje nosi. Rečenica amira kuha kahvu u maloj džezvi s glagolom kuhati kao radnju kuhanja ostaje pored završnih parova. Rečenica obnove zato treba jedan par za put i jedan par za stiglu završnicu.\n\nZamijenite parove unutar jedne rečenice za ručak dok oblici ana jede hljeb i ana će pojesti hljeb prirodno ne zvuče. Oblika emir pije čaj i emir će popiti čaj prije odlaska zatim bez pauze za prijevod slijede. Oblika ana piše bilježnicu svako jutro i emir će napisati pismo obnovu pored kalendara zatvaraju. Završite imenujući jednu započetu i jednu završenu radnju iz sopstvenog jutra u bosanskim rečenicama naglas.",
+      "examples": [
+        {
+          "bosnian": "Ana jede hljeb polako za stolom u kafiću svako jutro rano.",
+          "english": "Ana eats bread slowly at the table in the café every morning early herself."
+        },
+        {
+          "bosnian": "Kad Ana pojede hljeb, pije kahvu sa šećerom u kafiću.",
+          "english": "When Ana eats up the bread, she drinks coffee with sugar in the café."
+        },
+        {
+          "bosnian": "Emir pije čaj sa šećerom polako u kafiću svako jutro sam.",
+          "english": "Emir drinks tea with sugar slowly in the café every morning alone himself."
+        },
+        {
+          "bosnian": "Ana će popiti kahvu sa šećerom prije odlaska iz kafića danas.",
+          "english": "Ana will drink up coffee with sugar before leaving the café today herself."
+        },
+        {
+          "bosnian": "Emir će napisati pismo Ani olovkom u kafiću danas ujutro opet.",
+          "english": "Emir will write out a letter to Ana with a pencil in the café today again."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "The calendar that fills the café wall",
+    "body": "A café calendar on the wall in Sarajevo gathers private wishes into public dates that neighbours can read during kahva. Amira hangs kalendar beside the counter where ponedjeljak study, srijeda writing, petak books, and subota market plans accumulate in chalk. Ana reads the whole mjesec aloud from danas through sljedeće sedmice until Amira hears no guessing inside her voice. A filled calendar therefore turns review week into a visible promise that the table has already accepted together today. Neighbours therefore learn the study rhythm without anybody announcing a lesson beside the counter this morning today. That public visibility turns shy guessing into confident reading because the whole room hears each date succeed aloud.\n\nBosnian review in a café mixes future helpers with aspect pairs because real mornings contain beginnings and finishes together. Emir says ću ću sentences for his own duties and ćemo sentences for shared study beside Ana at the small table. Ana answers kada and gdje questions with weekday sentences while Amira copies each answer onto the calendar in pencil. Neighbours therefore hear grammar working inside lunch orders, book duties, and market walks instead of inside isolated drills today. Such mixed mornings therefore feel like real life because promises carry lunch, books, and market walks inside one calendar.\n\nMrvica treats the calendar wall as warm afternoon territory and sleeps below vikend while humans bargain over mornings below. Amira smiles because a cat sleeping under Saturday proves the calendar has become furniture rather than homework for everybody. Learners who read their own mjesec aloud in Bosnian therefore borrow the same café confidence at home alone tomorrow. A wall calendar thus teaches review better than a closed workbook because dates invite everybody to correct kindly aloud. A learner therefore leaves the café reading dates the way neighbours read menus every ordinary morning in Sarajevo together.",
+    "bodyBs": "Kalendar u kafiću na zidu u Sarajevu privatne želje sakuplja u javne datume koje komšije tokom kahve mogu pročitati. Amira kalendar pored šaltera vješa gdje se ponedjeljno učenje, srijedno pisanje, petakne knjige i subotnji planovi pijace kredom skupljaju. Ana cijeli mjesec naglas čita od danas kroz sljedeće sedmice dok Amira u njenom glasu nikakvo pogađanje ne čuje. Popunjen kalendar zato sedmicu obnove pretvara u vidljivo obećanje koje je sto danas već zajedno prihvatio. Komšije zato ritam učenja uče bez najave lekcije pored šaltera danas.\n\nObnova bosanskog u kafiću buduće pomoćne oblike s parovima vida miješa jer prava jutra zajedno sadrže početke i završetke. Emir za sopstvene dužnosti rečenice s ću i za zajedničko učenje pored Ane za malim stolom rečenice s ćemo govori. Ana na pitanja s kada i gdje odgovara rečenicama o danima dok Amira svaki odgovor olovkom na kalendar kopira. Komšije zato gramatiku čuju kako unutar narudžbi ručka, dužnosti s knjigom i šetnji pijacom radi umjesto unutar izolovanih vježbi danas. Takva jutra zato stvarni život osjećaju jer obećanja ručak i knjige nose.\n\nMrvica zid kalendara tretira kao toplo poslijepodnevno područje i ispod vikenda spava dok ljudi ispod pregovaraju o jutrima. Amira se smiješi jer mačka koja ispod subote spava dokazuje da kalendar za sve postaje namještaj umjesto domaća zadaća. Učenici koji sopstveni mjesec na bosanskom naglas pročitaju sutra sami kod kuće istu sigurnost kafića posuđuju. Zidni kalendar zato obnovu uči bolje od zatvorene vježbenice jer datumi sve pozivaju da ljubazno naglas ispravljaju. Učenik zato kafić napušta čitajući datume kao komšije jelovnike svako jutro.",
+    "imageId": "hero-sarajevo-clock-tower-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Future helpers on the calendar",
+      "body": "Review begins where the café calendar begins with danas today, sutra tomorrow, and sljedeće sedmice next week written in pencil. Sutra ću učiti bosanski puts danas partner sutra first and ću second before učiti for Ana own duty today. Ana će raditi sutra ujutro u kafiću shows će beside her name before raditi for her café work tomorrow. Learners therefore read the calendar from left to right while helpers keep their second place inside every sentence. Weekday boxes therefore give every helper a visible home inside the calendar week today.\n\nMi ćemo ići kući pješke sutra večer and Vi ćete govoriti polako sutra ujutro carry plural helpers into pair practice. Oni će putovati u Mostar sutra rano adds a travel infinitive after će for the vikend plan beside the calendar. Amira points at vikend while Emir reads ćemo and ćete sentences aloud for the whole table this morning. A calendar date therefore attracts the correct helper before the infinitive even reaches the listener ear today. Amira therefore trusts plural helpers more because the whole table can hear ćemo and ćete together today.\n\nRead one full week aloud from the calendar with sutra and sljedeće sedmice before any new promise begins today. Ana reads ću sentences for herself, Emir reads će sentences for Ana, and Amira tests ćemo for the pair together. Swap helpers until ću, ćeš, će, ćemo, and ćete all sound automatic beside učiti and raditi this morning. A filled calendar then proves that review future sentences can carry a whole month without any English help at all. Write your own vikend box sentence before Amira reads the following week back to the table today. Calendar boxes therefore keep lunch mates honest because dates and meals stand beside each other today.",
+      "bodyBs": "Obnova počinje gdje kalendar kafića počinje s danas, sutra i sljedeće sedmice napisanim danima. Rečenica sutra ću učiti bosanski sutra stavlja prvo i oblik ću drugo mjesto prije infinitiva učiti za Aninu dužnost danas. Rečenica ana će raditi sutra ujutro u kafiću oblik će pored njenog imena pokazuje prije infinitiva raditi za njen posao sutra. Učenici zato kalendar čitaju slijeva nadesno dok pomoćni oblici unutar svake rečenice drugo mjesto drže. Okviri s danima zato svakom pomoćnom obliku dom daju danas.\n\nRečenice mi ćemo ići kući pješke sutra večer i vi ćete govoriti polako sutra ujutro množinske pomoćne oblike nose. Rečenica oni će putovati u Mostar sutra rano za vikend plan pored kalendara iza oblika će infinitiv putovanja dodaje. Amira na vikend pokazuje dok Emir cijelom stolu naglas čita rečenice s ćemo i ćete. Datum kalendara zato ispravan pomoćni oblik privlači prije nego infinitiv danas stigne do uha slušaoca. Amira zato množinskim oblicima više vjeruje jer ih cijeli sto čuje.\n\nJednu cijelu sedmicu naglas s kalendara pročitajte s oblicima sutra i sljedeće sedmice prije nego bilo kakvo obećenje počne danas. Ana za sebe čita rečenice s ću, Emir za Anu čita rečenice s će i Amira za par ispituje oblik ćemo. Zamijenite pomoćne oblike dok oblici ću, ćeš, će, ćemo i ćete ovog jutra pored infinitiva učiti i raditi ne zvuče. Popunjen kalendar zatim dokazuje da rečenice obnove o budućnosti cijeli mjesec mogu nositi bez pomoći engleskog. Sopstvenu rečenicu vikenda napišite prije nego Amira sedmicu pročita danas.",
+      "tips": [
+        "Read sutra and sljedeće sedmice from the calendar before you promise any new study day today.",
+        "Keep the future helper in second place while only the infinitive changes inside the sentence.",
+        "Swap ću, će, and ćemo answers with partners until calendar dates attract the right helper automatically."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Promises with weekdays and lunch",
+      "body": "Guided review joins calendar promises to lunch aspect pairs because a café morning contains duties and meals together. Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro opens the promise review beside the kalendar on the wall. Ana jede hljeb polako za stolom shows jesti as eating slowly while Emir pije čaj sa šećerom polako mirrors drinking. Both mates therefore describe actions still travelling toward their finish lines at the small café table today. Both mates therefore stay visible beside weekday promises on the calendar wall today.\n\nKad Ana pojede hljeb, pije kahvu sa šećerom turns jesti into pojesti with the bread finished before coffee begins. Ana će popiti kahvu sa šećerom prije odlaska carries popiti as drinking up before she leaves the café today. Emir će napisati pismo Ani olovkom closes writing into napisati with a finished letter for Ana in the café. Amira reads those three finished mates aloud from the calendar edge while lunch smells reach the counter behind her. Amira therefore reads finished mates proudly because lunch promises sound complete beside weekday promises today.\n\nPractise one begun mate and one finished mate inside a single lunch story with a partner today at the table. Ana jede hljeb polako, a zatim Ana će pojesti hljeb prije odlaska carries both mates inside one morning. Emir pije čaj polako, a zatim Emir će popiti čaj prije odlaska mirrors her rhythm beside the window. A pair that swaps mates cleanly can therefore narrate breakfast, writing, and leaving without pausing for translation. Amira therefore copies the final reading proudly because dates now speak Bosnian without English support today.",
+      "bodyBs": "Vođena obnova kalendarska obećanja s parovima vida za ručak spaja jer kafićko jutro zajedno sadrži dužnosti i obroke. Rečenica mi smo se dogovorili da ćemo učiti bosanski sutra ujutro obnovu obećanja pored kalendara na zidu otvara. Rečenica ana jede hljeb polako za stolom glagol jesti pokazuje kao sporo jedenje dok emir pije čaj sa šećerom pijenje odražava. Oba para zato za malim stolom kafića danas radnje opisuju koje još putuju prema svojim završnicama. Okviri kalendara zato parove ručka poštenima drže pored datuma danas.\n\nRečenica kad ana pojede hljeb, pije kahvu sa šećerom glagol jesti pretvara u pojesti s hljebom završenim prije kahve. Rečenica ana će popiti kahvu sa šećerom prije odlaska glagol popiti nosi kao pijenje do kraja prije odlaska iz kafića danas. Rečenica emir će napisati pismo Ani olovkom pisanje zatvara u napisati sa završenim pismom za Anu u kafiću. Amira te tri završene parove s ruba kalendara naglas čita dok miris ručka iza nje do šaltera stiže. Amira zato završene parove ponosno čita pored obećanja o danima danas.\n\nJedan započeti i jedan završeni par unutar jedne priče za ručak s partnerom danas za stolom vježbajte. Rečenice ana jede hljeb polako, a zatim ana će pojesti hljeb prije odlaska oba para nose. Rečenice emir pije čaj polako, a zatim emir će popiti čaj prije odlaska njen ritam pored prozora odražavaju. Par koji parove čisto zamjenjuje zato doručak, pisanje i odlazak može pripovijedati bez pauze za prijevod. Napišite započetu i završenu rečenicu ručka prije dolaska kahve danas.",
+      "tips": [
+        "Pair every promise sentence with a lunch mate so calendar duties and meals share one story today.",
+        "Say Ana jede hljeb polako before Ana će pojesti hljeb to hear doing against finishing clearly.",
+        "Close writing with Emir će napisati pismo so pisati visibly arrives at its finished letter."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana reads the month aloud",
+      "body": "Ana stands beside the café calendar on a bright review morning while Amira and Emir test her month reading today. She begins Danas ću učiti bosanski u kafiću s Emirom cijelo jutro opet for the first calendar box aloud. Emir answers Sutra će on donijeti knjigu Ani u kafić rano ujutro opet for his own boxed promise tomorrow. Amira copies both sentences under their dates because written promises hold better than spoken wishes beside kahva. Neighbours therefore hear review becoming ordinary speech instead of a school exercise beside the counter today.\n\nAna continues through u ponedjeljak, u srijedu, u petak, and u subotu while neighbours listen from nearby tables this morning. She reads Ana jede hljeb polako za stolom and Emir pije čaj sa šećerom polako for lunch at the calendar edge. Emir adds Ana će popiti kahvu sa šećerom prije odlaska and she answers Emir će napisati pismo danas ujutro opet. Mrvica watches the calendar from below vikend and treats every boxed date as a warm nap invitation today. Lunch mates beside weekday boxes therefore make the calendar feel like a morning story today.\n\nAmira closes the review by reading cijelu sedmicu back aloud while Ana corrects one swapped helper beside the wall. Ana finishes with Sljedeća sedmica donosi Anu u kafić svako jutro na učenje opet for next week confidence. Emir reads Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću one final time for the table. A month read aloud with promises and lunch mates therefore proves that review week has truly become Bosnian speech today. Amira therefore copies the final reading proudly because dates now speak Bosnian without English support today.",
+      "bodyBs": "Ana pored kalendara kafića svijetlog jutra obnove stoji dok Amira i Emir danas ispituju njeno čitanje mjeseca. Ona počinje oblikom danas ću učiti bosanski u kafiću s Emirom cijelo jutro opet za prvi okvir kalendara naglas. Emir za sopstveno obećanje sutra u okviru odgovara oblikom sutra će on donijeti knjigu Ani u kafić rano ujutro opet. Amira obje rečenice ispod njihovih datuma kopira jer napisana obećanja pored kahve drže bolje od izgovorenih želja. Komšije zato obnovu čuju kao običan govor pored šaltera danas ujutro.\n\nAna nastavlja kroz oblike u ponedjeljak, u srijedu, u petak i u subotu dok komšije slušaju. Ona za ručak na rubu kalendara čita ana jede hljeb polako za stolom i emir pije čaj sa šećerom polako zajedno. Emir dodaje ana će popiti kahvu sa šećerom prije odlaska i ona odgovara emir će napisati pismo ujutro opet. Mrvica kalendar gleda ispod vikenda i svaki uokvireni datum tretira kao poziv na topao drijemež. Parovi ručka pored okvira s danima kalendar pričom jutra čine danas.\n\nAmira obnovu zatvara čitajući cijelu sedmicu natrag naglas dok Ana pored zida jedan pomoćni oblik ispravlja. Ana završava oblikom sljedeća sedmica donosi anu u kafić svako jutro na učenje opet za sigurnost sljedeće sedmice. Emir za sto mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću posljednji put čita. Mjesec pročitan naglas s obećanjima i parovima za ručak zato dokazuje da je sedmica obnove postala bosanski govor. Amira zato završno čitanje ponosno kopira jer datumi bez engleskog govore.",
+      "tips": [
+        "Read danas and sutra boxes aloud first so future helpers attach to real calendar dates today.",
+        "Add one jesti and one popiti lunch sentence beside weekday promises for a complete café morning.",
+        "Let Amira read the week back while you correct helpers beside the wall calendar aloud."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Ponavljanje",
+    "setting": "Amira café on a bright review morning when the wall calendar beside the counter holds a whole month of pencilled study promises in neat boxes. Ana stands beside the calendar with her notebook while Emir sits at the small table with a promised book and Amira tests every weekday reading from behind the counter. Neighbours at nearby tables listen kindly as future helpers, weekday names, and lunch aspect pairs move from chalk memory into spoken Bosnian sentences around the room.",
+    "imageId": "conversation-hand-made-moleskine-calendar",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Danas ću učiti bosanski u kafiću s Emirom cijelo jutro opet.",
+        "english": "Today I will study Bosnian in the café with Emir the whole morning again."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sutra ću donijeti knjigu Ani u kafić rano ujutro opet sama.",
+        "english": "Tomorrow I will bring a book to Ana in the café early morning again myself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ana, pročitaj kalendar naglas od danas kroz sljedeće sedmice ovdje.",
+        "english": "Ana, read the calendar aloud from today through next week right here yourself."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "U ponedjeljak ćemo učiti bosanski ujutro u kafiću s Amirom zajedno.",
+        "english": "On Monday we will study Bosnian in the morning in the café with Amira together."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.",
+        "english": "We agreed with each other that we will study Bosnian tomorrow morning in the café."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ana jede hljeb polako za stolom u kafiću svako jutro rano.",
+        "english": "Ana eats bread slowly at the table in the café every morning early herself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Emir pije čaj sa šećerom polako u kafiću svako jutro sam.",
+        "english": "Emir drinks tea with sugar slowly in the café every morning alone himself."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Kada ćeš popiti kahvu sa šećerom prije odlaska iz kafića danas?",
+        "english": "When will you drink up coffee with sugar before leaving the café today yourself?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja ću popiti kahvu sa šećerom prije odlaska iz kafića danas opet.",
+        "english": "I will drink up coffee with sugar before leaving the café today again myself."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja ću napisati pismo Ani olovkom u kafiću danas ujutro opet.",
+        "english": "I will write out a letter to Ana with a pencil in the café today again."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sljedeće sedmice ćemo učiti bosanski svako jutro u kafiću zajedno opet.",
+        "english": "Next week we will study Bosnian every morning in the café together again ourselves."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "U vikend ćemo ići na pijacu s Emirom rano ujutro zajedno opet.",
+        "english": "At the weekend we will go to the market with Emir early morning together again."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ovaj mjesec na kalendaru izgleda pun i jasan svima nama danas.",
+        "english": "This month on the calendar looks full and clear to all of us today ourselves."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau, mjesec je moj!",
+        "english": "Meow, the month is mine!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the calendar word",
+      "prompt": "Match each calendar or time word from the review lesson to its English meaning.",
+      "items": [
+        {
+          "left": "kalendar",
+          "right": "calendar on the wall"
+        },
+        {
+          "left": "mjesec",
+          "right": "month of study"
+        },
+        {
+          "left": "sedmica",
+          "right": "week of mornings"
+        },
+        {
+          "left": "vikend",
+          "right": "weekend market time"
+        },
+        {
+          "left": "danas",
+          "right": "today, this morning"
+        },
+        {
+          "left": "sutra",
+          "right": "tomorrow morning"
+        },
+        {
+          "left": "jučer",
+          "right": "yesterday morning"
+        },
+        {
+          "left": "sljedeće sedmice",
+          "right": "next week study days"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the aspect mate",
+      "prompt": "Match each eating, drinking, or writing verb to the job it does at lunch.",
+      "items": [
+        {
+          "left": "jesti",
+          "right": "to eat, action going on"
+        },
+        {
+          "left": "pojesti",
+          "right": "to eat up, bread finished"
+        },
+        {
+          "left": "piti",
+          "right": "to drink, action going on"
+        },
+        {
+          "left": "popiti",
+          "right": "to drink up, cup finished"
+        },
+        {
+          "left": "pisati",
+          "right": "to write, writing going on"
+        },
+        {
+          "left": "napisati",
+          "right": "to write out, letter finished"
+        },
+        {
+          "left": "kuhati",
+          "right": "to cook kahva in the džezva"
+        },
+        {
+          "left": "pojede",
+          "right": "eats up, bread finished now"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write calendar in Bosnian for kalendar on the café wall.",
+      "hint": "Calendar shows the whole month",
+      "answer": "kalendar"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write month in Bosnian for mjesec in a sentence.",
+      "hint": "This month Ana studies",
+      "answer": "mjesec"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write week in Bosnian for sedmica in a sentence.",
+      "hint": "Next week study phrase",
+      "answer": "sedmica"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write weekend in Bosnian for vikend in a sentence.",
+      "hint": "Weekend market walk",
+      "answer": "vikend"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write today in Bosnian for danas in a sentence.",
+      "hint": "Danas ću učiti today",
+      "answer": "danas"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write tomorrow in Bosnian for sutra in a sentence.",
+      "hint": "Sutra ću donijeti tomorrow",
+      "answer": "sutra"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write yesterday in Bosnian for jučer in a sentence.",
+      "hint": "Jučer sam učila yesterday",
+      "answer": "jučer"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write to eat in Bosnian as the verb before eating forms.",
+      "hint": "Infinitive jesti for eating",
+      "answer": "jesti"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write eats up in Kad Ana ___ hljeb, pije kahvu.",
+      "hint": "Finished mate pojede",
+      "answer": "pojede"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write to drink in Bosnian as the verb before drinking forms.",
+      "hint": "Infinitive piti for drinking",
+      "answer": "piti"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write drink up in Ana će ___ kahvu prije odlaska.",
+      "hint": "Finished mate popiti",
+      "answer": "popiti"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write to write in Bosnian as the verb before writing forms.",
+      "hint": "Infinitive pisati for writing",
+      "answer": "pisati"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write write out in Emir će ___ pismo Ani danas.",
+      "hint": "Finished mate napisati",
+      "answer": "napisati"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write to cook in Bosnian for Amira kuha action.",
+      "hint": "Infinitive kuhati for cooking",
+      "answer": "kuhati"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write we will study in Bosnian for ćemo učiti.",
+      "hint": "Future helper plus infinitive",
+      "answer": "ćemo učiti"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write we agreed to study Bosnian tomorrow morning in Bosnian.",
+      "hint": "Mi smo se dogovorili plus da ćemo",
+      "answer": "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write Ana will drink up coffee with sugar today in Bosnian.",
+      "hint": "Ana će popiti plus kahvu sa šećerom",
+      "answer": "Ana će popiti kahvu sa šećerom danas."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write when Ana eats up the bread she drinks coffee in Bosnian.",
+      "hint": "Kad Ana pojede plus pije kahvu",
+      "answer": "Kad Ana pojede hljeb, pije kahvu sa šećerom."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "A wall calendar makes review public",
+      "body": "A wall calendar makes review public in a Sarajevo café because neighbours read pencilled study dates during ordinary kahva mornings. Ana reads danas, sutra, and sljedeće sedmice aloud from boxes that Amira drew beside the counter last week. Emir hears his own Friday promise repeated by a stranger and arrives with the book before anybody reminds him twice. Public dates therefore protect beginner promises better than private intentions whispered alone at home during quiet evenings.\n\nAmira café calendar also borrows classroom order without borrowing classroom silence from anybody near the tables. Learners read weekday boxes aloud while lunch smells and kahva cups keep the lesson warm and human today. Mrvica prefers vikend box because Saturday market sounds promise fish smells instead of pencil writing that morning. A calendar on a café wall thus becomes a forgiving teacher that corrects dates kindly every single day.",
+      "bodyBs": "Zidni kalendar obnovu u sarajevskom kafiću čini javnom jer komšije napisane datume učenja tokom običnih jutara s kahvom čitaju. Ana iz okvira koje je Amira pored šaltera prošle sedmice nacrtala naglas čita danas, sutra i sljedeće sedmice. Emir sopstveno obećanje za petak od stranca ponovljeno čuje i s knjigom stiže prije nego ga iko dvaput podsjeti. Javni datumi zato početnička obećanja štite bolje od privatnih namjera šapnutih same kod kuće tokom tihih večeri.\n\nKalendar kod Amire također učionički red posuđuje bez posuđivanja učioničke tišine od bilo koga blizu stolova kafića danas. Učenici okvire s danima naglas čitaju dok miris ručka i šoljice kahve lekciju toplom i ljudskom drže. Mrvica okvir vikenda voli više jer subotnji zvukovi pijace to jutro umjesto pisanja olovkom obećavaju miris ribe. Kalendar na zidu kafića zato postaje opraštajući učitelj koji datume svaki dan ljubazno ispravlja.",
+      "imageId": "funfact-bascarsija-sarajevo-nov-05-jpg"
+    },
+    {
+      "title": "Future helpers need calendar dates",
+      "body": "Future helpers need calendar dates in Bosnian review because ću and ćemo sentences float vaguely without a named day beside them. Ana writes sutra before ću učiti so tomorrow morning study stops sounding like a polite floating wish today. Emir adds sljedeće sedmice after ćemo učiti and the whole table hears a full week instead of one morning. Amira copies those dates in pencil because spoken futures deserve written anchors on a café wall every week.\n\nBosnian speakers therefore open many promise sentences with the day before the helper even arrives inside the clause. U ponedjeljak ćemo učiti bosanski sounds settled because Monday stands guard in front of the future action itself. Learners who read kalendar boxes aloud borrow that settled order for their own study promises at home. Mrvica ignores dates entirely and sleeps longest under vikend because cats trust afternoons more than calendars.",
+      "bodyBs": "Budući pomoćni oblici u obnovi bosanskog trebaju kalendarske datume jer rečenice s ću i ćemo nejasno lebde bez imenovanog dana pored sebe. Ana sutra prije oblika ću učiti piše da jutarnje učenje sutra danas prestane zvučati kao pristojna lebdeća želja sama. Emir iza oblika ćemo učiti dodaje sljedeće sedmice i cijeli sto umjesto jednog jutra cijelu sedmicu čuje u govoru. Amira te datume olovkom kopira jer izgovorene budućnosti na zidu kafića svake sedmice zaslužuju napisana sidra.\n\nBosanski govornici zato mnoge rečenice obećanja danom otvaraju prije nego pomoćni oblik u rečenicu uopće stigne. Rečenica u ponedjeljak ćemo učiti bosanski zvuči mirno jer ponedjeljak ispred same buduće radnje stražari. Učenici koji okvire kalendara naglas čitaju taj mirni red za sopstvena obećanja učenja kod kuće posuđuju. Mrvica datume ignoriše i ispod vikenda najduže spava jer mačke vjeruju poslijepodnevima više od kalendara."
+    },
+    {
+      "title": "Aspect pairs season review sentences",
+      "body": "Aspect pairs season review sentences in a Bosnian café because lunch contains beginnings and endings inside one shared meal. Ana jede hljeb polako describes bread still being eaten while Kad Ana pojede hljeb closes the bread before kahva begins. Emir pije čaj sa šećerom polako mirrors drinking in motion beside her plate at the small table today. Those mates therefore teach learners to narrate a whole morning instead of naming isolated verbs alone.\n\nWriting mates pisati and napisati carry the same lesson from lunch into notebook practice beside the calendar. Ana piše bilježnicu olovkom shows writing travelling, while Emir će napisati pismo Ani closes a letter for her bag. Amira hears both mates and corrects nobody because the calendar dates beside them keep the story clear today. Mrvica finishes nothing politely and waits for breakfast crumbs instead of aspect explanations that morning.",
+      "bodyBs": "Parovi vida rečenice obnove u bosanskom kafiću začinjavaju jer ručak unutar jednog zajedničkog obroka sadrži početke i završetke. Rečenica ana jede hljeb polako hljeb koji se još jede opisuje dok kad ana pojede hljeb hljeb zatvara prije kahve poslije toga. Rečenica emir pije čaj sa šećerom polako pijenje u pokretu pored njenog tanjira za malim stolom danas odražava. Ti parovi zato učenike uče cijelo jutro pripovijedati umjesto izolovanih glagola samih u govoru.\n\nParovi pisanja pisati i napisati istu lekciju s ručka u vježbu bilježnice pored kalendara nose danas. Rečenica ana piše bilježnicu olovkom pisanje u putovanju pokazuje dok emir će napisati pismo ani pismo za njenu torbu zatvara. Amira oba para čuje i nikoga ne ispravlja jer datumi kalendara pored njih priču danas jasnom drže. Mrvica pristojno ništa ne završava i to jutro umjesto objašnjenja vida čeka mrvice doručka."
+    },
+    {
+      "title": "Reading a month aloud proves review",
+      "body": "Reading a month aloud proves review in Bosnian because the calendar forces helpers, weekdays, and lunch mates into one breath. Ana moves from danas through sutra and sljedeće sedmice without pointing at English words above any boxed date today. Emir answers ću sentences for Friday books while Amira copies vikend market plans beside Saturday neighbours at the counter. A full month spoken correctly therefore shows that future promises have become normal café speech for both learners.\n\nTeachers love such calendar readings because frightened beginners hear their own fluency arriving inside familiar weekday words. Ana therefore reads u ponedjeljak and u subotu fearlessly after weeks of hiding behind tomorrow alone at the table. Mrvica applauds with her tail because warm calendar walls make excellent afternoon sleeping places for café cats everywhere. Sarajevo cafés thus turn review months into public celebrations where dates speak Bosnian before grammar labels ever arrive.",
+      "bodyBs": "Naglas čitanje mjeseca obnovu bosanskog dokazuje jer kalendar pomoćne oblike, dane sedmice i parove za ručak u jedan dah tjera danas. Ana se od danas kroz sutra i sljedeće sedmice kreće bez pokazivanja engleskih riječi iznad uokvirenog datuma. Emir za petakne knjige rečenicama s ću odgovara dok Amira pored subotnjeg šaltera planove pijace kopira. Cijeli mjesec izgovoren tačno zato pokazuje da su obećanja o budućnosti za oba učenika postala običan govor kafića.\n\nUčitelji takva čitanja kalendara vole jer uplašeni početnici sopstvenu tečnost unutar poznatih riječi za dane stižuću čuju. Ana zato poslije sedmica skrivanja iza sutra oblike u ponedjeljak i u subotu bez straha čita. Mrvica repom plješće jer topli zidovi kalendara svugdje poslijepodnevna mjesta za spavanje kafićkim mačkama čine izvrsnim. Sarajevski kafići zato mjesece obnove pretvaraju u javne proslave gdje datumi bosanski govore prije nego oznake gramatike stignu."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 14"
+    },
+    {
+      "label": "Next. Lesson 15. Ka Ani, kod Emira",
+      "url": "/learn",
+      "note": "Deliveries and visits come next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 14 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does kalendar mean on the café wall in this review lesson?",
+        "options": [
+          "A notebook pencil",
+          "A calendar on the wall",
+          "A market basket",
+          "A kahva tray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kalendar means a calendar on the wall and kalendar na zidu kafića pokazuje svima cijeli mjesec shows its public dates. Ana reads those boxed dates aloud so neighbours can hear the whole study month today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "What does mjesec add to Ana calendar reading at the café table?",
+        "options": [
+          "A whole month of study",
+          "A single kahva cup",
+          "A broken šoljica piece",
+          "A Saturday market sound"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mjesec means a whole month of study and ovaj mjesec Ana uči bosanski stretches her mornings across boxed calendar dates. Amira therefore hears a month instead of one vague tomorrow promise today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Which sentence correctly says that Ana will study Bosnian tomorrow morning?",
+        "options": [
+          "Sutra ću učiti bosanski u kafiću s Emirom",
+          "Sutra ću učila bosanski u kafiću s Emirom",
+          "Sutra sam učiti bosanski u kafiću s Emirom",
+          "Sutra će učiti bosanski u kafiću s Emirom ja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sutra ću učiti bosanski u kafiću s Emirom puts sutra first and ću second before the infinitive učiti in the sentence. That order carries Ana own future duty inside the calendar review today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "How do you say we will go home on foot tomorrow evening?",
+        "options": [
+          "Mi ću ići kući pješke sutra večer",
+          "Mi ćemo ići kući pješke sutra navečer",
+          "Mi ćete ići kući pješke sutra večer",
+          "Mi je ići kući pješke sutra večer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mi ćemo ići kući pješke sutra navečer pairs we subject mi with ćemo before the infinitive ići in the sentence. Pješke after kući therefore carries on foot inside their tomorrow evening plan today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly asks you plural to speak slowly tomorrow morning?",
+        "options": [
+          "Vi će govoriti polako sutra ujutro",
+          "Vi ćete govoriti polako sutra ujutro",
+          "Vi ćemo govoriti polako sutra ujutro",
+          "Vi sam govoriti polako sutra ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vi ćete govoriti polako sutra ujutro matches plural you vi with ćete before the infinitive govoriti in the question. Amira uses that helper when both learners must speak slowly together tomorrow morning.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "What does vikend mean in the Saturday market part of the calendar?",
+        "options": [
+          "A weekday writing duty",
+          "A month of study",
+          "A weekend market time",
+          "A yesterday morning"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vikend means weekend market time and u vikend ćemo ići na pijacu places Saturday market inside the calendar week. Ana therefore learns weekend sounds belong to pijaca walks instead of notebook writing today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "What does jučer add when Ana recalls yesterday study in review?",
+        "options": [
+          "Yesterday, the finished day",
+          "Tomorrow, the future day",
+          "Next week, the coming week",
+          "Today, the present day"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jučer means yesterday and jučer sam učila bosanski u kafiću recalls finished study with sam plus učila for Ana. That past sentence therefore balances tomorrow future promises inside the review calendar today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence correctly says that Ana eats bread slowly this morning?",
+        "options": [
+          "Ana jede hljeb polako za stolom danas",
+          "Ana jeo hljeb polako za stolom danas",
+          "Ana jedeš hljeb polako za stolom danas",
+          "Ana jedem hljeb polako za stolom danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana jede hljeb polako za stolom u kafiću svako jutro rano matches Ana with jede for eating in progress today. Jesti therefore describes the bread action while it still travels toward finishing at lunch.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "What does pojesti add after Ana jede hljeb polako at lunch?",
+        "options": [
+          "Eating up, bread finished",
+          "Drinking tea slowly",
+          "Writing a letter",
+          "Cooking fresh kahva"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pojesti means eating up with bread finished and kad Ana pojede hljeb, pije kahvu closes lunch before coffee begins. Jesti alone therefore shows eating in motion while pojesti shows the plate empty afterwards.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "Which sentence correctly says that Emir drinks tea slowly every morning?",
+        "options": [
+          "Emir pije čaj sa šećerom polako ujutro",
+          "Emir popije čaj sa šećerom polako ujutro",
+          "Emir pio čaj sa šećerom polako ujutro",
+          "Emir pijem čaj sa šećerom polako ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir pije čaj sa šećerom polako u kafiću svako jutro matches Emir with pije for drinking in progress today. Popiti would instead carry his tea toward finished before leaving the café afterwards.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "What does popiti mean before Ana leaves the café today?",
+        "options": [
+          "To cook kahva",
+          "To drink up fully",
+          "To write a letter",
+          "To eat bread"
+        ],
+        "correctIndex": 1,
+        "explanation": "Popiti means to drink up fully and ana će popiti kahvu sa šećerom prije odlaska carries finishing before she leaves. Piti alone would leave her coffee still travelling inside the cup today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Which sentence correctly says that Emir will write out a letter to Ana?",
+        "options": [
+          "Emir će pisati pismo Ani olovkom danas",
+          "Emir će napisati pismo Ani olovkom danas",
+          "Emir je napisao pismo Ani olovkom danas",
+          "Emir će napisati pismo Ana olovkom danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir će napisati pismo Ani olovkom danas carries napisati as writing out completely toward Ani in the dative. Ani inside that sentence therefore receives the finished letter after Emir writing action today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "How does Ana open her calendar reading in the dialogue?",
+        "options": [
+          "Šta se dogodilo na tvom stolu danas",
+          "Danas ću učiti bosanski u kafiću s Emirom",
+          "Gdje si razbila šoljicu danas ujutro",
+          "Da li si prolila kahvu po stolu danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Danas ću učiti bosanski u kafiću s Emirom cijelo jutro opet opens the dialogue from the first calendar box aloud. Amira then copies that today promise under its date before tomorrow sentences begin afterwards.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Which dialogue line corrects the lunch reading with a finished action?",
+        "options": [
+          "Ana jede hljeb polako za stolom ujutro",
+          "Emir pije čaj sa šećerom polako ujutro",
+          "Ja ću popiti kahvu sa šećerom danas",
+          "Kada si došla u kafić jutros sama"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ja ću popiti kahvu sa šećerom prije odlaska iz kafića danas opet moves piti toward popiti with a finish before leaving. Ana therefore answers Amira when question with a complete future drinking sentence today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "Why does a café calendar help review promises in this lesson?",
+        "options": [
+          "It hides dates from neighbours",
+          "Everybody can read boxed dates",
+          "It closes the café early",
+          "It orders fresh kahva"
+        ],
+        "correctIndex": 1,
+        "explanation": "Everybody can read boxed dates because kalendar na zidu kafića pokazuje svima cijeli mjesec makes promises public today. Amira reading those boxes aloud therefore protects study duties from memory alone afterwards.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "What does review mix together inside one café morning story?",
+        "options": [
+          "Future helpers and aspect pairs",
+          "Only broken cups",
+          "Only market prices",
+          "Only kahva orders"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future helpers and aspect pairs mix together because sutra ću učiti carries tomorrow duties beside ana jede hljeb lunch actions. Learners therefore narrate beginnings and finishes inside one honest café morning today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "What does sedmica mean in next week study promises on the calendar?",
+        "options": [
+          "A single tomorrow",
+          "A week of mornings",
+          "A whole month",
+          "A weekend afternoon"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sedmica means a week of mornings and sljedeća sedmica donosi Anu u kafić stretches study beyond tomorrow morning. Emir therefore hears seven boxed mornings instead of one floating future promise today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q18",
+        "question": "What does danas mean in the first calendar box Ana reads aloud?",
+        "options": [
+          "Yesterday morning study",
+          "Next week future",
+          "Today, this morning",
+          "Tomorrow morning promise"
+        ],
+        "correctIndex": 2,
+        "explanation": "Danas means today, this morning and danas ću učiti bosanski opens the calendar reading from the present box. Ana therefore anchors review week in today before sutra sentences follow afterwards today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Which helper correctly carries they will travel to Mostar tomorrow?",
+        "options": [
+          "Oni će putovati u Mostar sutra rano",
+          "Oni ćemo putovati u Mostar sutra rano",
+          "Oni ću putovati u Mostar sutra rano",
+          "Oni ćete putovati u Mostar sutra rano"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oni će putovati u Mostar sutra rano matches oni with će before the infinitive putovati in the sentence. Ćemo and ćete would instead belong to we and you plural subjects today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q20",
+        "question": "What does kuhati mean in Amira morning kahva action at the counter?",
+        "options": [
+          "To eat bread",
+          "To write letters",
+          "To cook kahva",
+          "To drink tea"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kuhati means to cook and amira kuha kahvu u maloj džezvi shows her cooking action every morning at the counter. Kahvu stays accusative because Amira cooks the coffee itself inside the small džezva today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q21",
+        "question": "What does pisati mean beside napisati in notebook review sentences?",
+        "options": [
+          "Writing going on",
+          "Letter finished",
+          "Coffee cooking",
+          "Bread eating"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pisati means writing going on and ana piše bilježnicu olovkom shows her notebook action travelling this morning. Napisati would instead close that writing into a finished letter for delivery today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q22",
+        "question": "How does Emir answer the calendar dialogue about tomorrow book delivery?",
+        "options": [
+          "Sutra ću donijeti knjigu Ani u kafić rano",
+          "Sutra će donijeti knjigu Ani u kafić rano ja",
+          "Sutra sam donijeti knjigu Ani u kafić rano",
+          "Sutra ću donijela knjigu Ani u kafić rano"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sutra ću donijeti knjigu Ani u kafić rano ujutro opet answers with ću for Emir own tomorrow duty in the dialogue. Ani inside that sentence therefore receives the promised book inside his future plan today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does sutra mean in tomorrow sentences across the review calendar?",
+        "options": [
+          "Yesterday finished morning",
+          "Today present morning",
+          "Tomorrow, the next day",
+          "Next month future"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sutra means tomorrow, the next day and sutra ću učiti bosanski places Ana study inside the next boxed date. Future helpers therefore attach to sutra before any infinitive begins in review sentences today.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q24",
+        "question": "What does reading the month aloud prove about Ana Bosnian today?",
+        "options": [
+          "Memory alone suffices",
+          "Review became spoken Bosnian",
+          "Calendar replaces speaking",
+          "English help remains needed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Review became spoken Bosnian because ana reads danas through sljedeće sedmice aloud without English above any boxed date today. That spoken month therefore proves future promises and lunch mates now live inside her mouth.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "kalendar",
+      "english": "calendar",
+      "partOfSpeech": "noun",
+      "day": 14
+    },
+    {
+      "bosnian": "mjesec",
+      "english": "month",
+      "partOfSpeech": "noun",
+      "day": 14
+    },
+    {
+      "bosnian": "sedmica",
+      "english": "week",
+      "partOfSpeech": "noun",
+      "day": 14
+    },
+    {
+      "bosnian": "vikend",
+      "english": "weekend",
+      "partOfSpeech": "noun",
+      "day": 14
+    },
+    {
+      "bosnian": "danas",
+      "english": "today",
+      "partOfSpeech": "adverb",
+      "day": 14
+    },
+    {
+      "bosnian": "sutra",
+      "english": "tomorrow",
+      "partOfSpeech": "adverb",
+      "day": 14
+    },
+    {
+      "bosnian": "jučer",
+      "english": "yesterday",
+      "partOfSpeech": "adverb",
+      "day": 14
+    },
+    {
+      "bosnian": "obećati",
+      "english": "to promise",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "dogovoriti se",
+      "english": "to agree with each other",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "jesti",
+      "english": "to eat",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "pojesti",
+      "english": "to eat up, finish eating",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "piti",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "popiti",
+      "english": "to drink up, finish drinking",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "pisati",
+      "english": "to write, to be writing",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "napisati",
+      "english": "to write out, finish writing",
+      "partOfSpeech": "verb",
+      "day": 14
+    },
+    {
+      "bosnian": "kuhati",
+      "english": "to cook",
+      "partOfSpeech": "verb",
+      "day": 14
+    }
+  ],
+  "images": [
+    {
+      "id": "detail-wallcalendar-jpg",
+      "alt": "Kilim palette polygon painting of a wall calendar showing September, October, and November pages with one date boxed in red.",
+      "localPath": "/images/book2/day-14-detail-wallcalendar-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/WallCalendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWallCalendar.jpg",
+      "author": "Claudio Elias",
+      "license": "Public domain",
+      "credit": "Wall calendar"
+    },
+    {
+      "id": "hero-sarajevo-clock-tower-jpg",
+      "alt": "Kilim palette polygon painting of the Sarajevo clock tower rising beside tiled rooftops and chimneys under a blue sky.",
+      "localPath": "/images/book2/day-14-hero-sarajevo-clock-tower-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sarajevo_Clock_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Clock_Tower.jpg",
+      "author": "Julian Lupyan",
+      "license": "Public domain",
+      "credit": "Sarajevo clock tower"
+    },
+    {
+      "id": "conversation-hand-made-moleskine-calendar",
+      "alt": "Kilim palette polygon painting of an open handwritten calendar notebook on a wooden desk with papers and mugs.",
+      "localPath": "/images/book2/day-14-conversation-hand-made-moleskine-calendar.png",
+      "sourceUrl": "https://live.staticflickr.com/132/370077154_e8b6615f07_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/86873853@N00/370077154",
+      "author": "xentac",
+      "license": "CC BY 2.0",
+      "credit": "Handmade calendar notebook"
+    },
+    {
+      "id": "funfact-bascarsija-sarajevo-nov-05-jpg",
+      "alt": "Kilim palette polygon painting of a snowy Bascarsija street with wet cobbles, shopfronts, and pedestrians in Sarajevo.",
+      "localPath": "/images/book2/day-14-funfact-bascarsija-sarajevo-nov-05-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bascarsija_sarajevo_nov_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABascarsija_sarajevo_nov_05.jpg",
+      "author": "Armin Kneip",
+      "license": "CC BY-SA 3.0",
+      "credit": "Bascarsija street, Sarajevo"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      },
+      {
+        "bosnian": "Koliko košta?",
+        "english": "How much does it cost?"
+      },
+      {
+        "bosnian": "Hvala vam lijepa na čaju i pomoći.",
+        "english": "Thank you very much for the tea and the help."
+      },
+      {
+        "bosnian": "Doviđenja! Vidimo se sutra ujutro ovdje.",
+        "english": "Goodbye! We will see each other tomorrow morning here."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Read a calendar week aloud with sutra and sljedeće sedmice before any future helper sentence today.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write ću, ćeš, će, ćemo, and ćete beside Ana, Emir, and plural partners correctly today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite Ana jede hljeb polako i Ana će pojesti hljeb partneru naglas bez pauze za prijevod.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every sutra, vikend, and popiti without reading English first.",
+      "kind": "listen"
+    }
+  ]
+}

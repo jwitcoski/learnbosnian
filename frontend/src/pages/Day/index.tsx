@@ -1,16 +1,22 @@
 import { Redirect, useParams } from "react-router-dom";
-import { getChapter, canViewChapter } from "../../data/loadChapters";
+import { getChapter, getBookChapter, canViewChapter } from "../../data/loadChapters";
 import LessonShell from "../../components/lesson/LessonShell";
 import { LessonPage, Banner } from "../../components/lesson/styles";
 import { Link } from "react-router-dom";
 
 const DayPage = () => {
-  const { n } = useParams<{ n: string }>();
+  const { n, book: bookParam } = useParams<{ n: string; book?: string }>();
   const day = Number.parseInt(n, 10);
-  const chapter = getChapter(day);
+  const hasBookParam = typeof bookParam !== "undefined";
+  const book = hasBookParam ? Number.parseInt(bookParam, 10) : 1;
+  const chapter = hasBookParam ? getBookChapter(book, day) : getChapter(day);
+  const bookPath =
+    hasBookParam && !Number.isNaN(book) && book >= 1
+      ? `/learn/book/${book}`
+      : "/learn/book/1";
 
   if (!chapter || Number.isNaN(day)) {
-    return <Redirect to="/learn/book/1" />;
+    return <Redirect to={bookPath} />;
   }
 
   if (!canViewChapter(chapter)) {
@@ -22,12 +28,17 @@ const DayPage = () => {
         </Banner>
         <p>{chapter.theme}</p>
         <p>{chapter.storyBeat}</p>
-        <Link to="/learn/book/1">← Back to curriculum</Link>
+        <Link to={bookPath}>← Back to curriculum</Link>
       </LessonPage>
     );
   }
 
-  return <LessonShell key={chapter.day} chapter={chapter} />;
+  return (
+    <LessonShell
+      key={`${chapter.book || 1}-${chapter.day}`}
+      chapter={chapter}
+    />
+  );
 };
 
 export default DayPage;
