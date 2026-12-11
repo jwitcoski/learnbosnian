@@ -76,6 +76,8 @@ export type GrammarChapter = {
     /** Bosnian parallel paragraphs for the same block body. */
     bodyBs?: string;
     tips?: string[];
+    /** Wired image (id into the chapter's images) shown with this block. */
+    imageId?: string;
   }[];
   conversation?: {
     title: string;
