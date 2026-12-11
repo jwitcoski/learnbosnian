@@ -1,0 +1,282 @@
+{
+  "id": "book2-section-3",
+  "book": 2,
+  "kind": "section",
+  "section": 3,
+  "coversDays": [15, 16, 17, 18, 19, 20, 21],
+  "title": "Section 3 test",
+  "titleEn": "Section 3 test · Errands and journeys",
+  "intro": "Lessons 15 to 21. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1", "part": "match", "question": "ka Ani",
+      "options": ["at Ana's place", "to Ana", "from Ana", "near Ana"],
+      "correctIndex": 1,
+      "explanation": "Ka Ani shows movement toward Ana on an errand round. Kod Emira shows a place where someone stays instead.",
+      "skill": "vocabulary", "remediationDay": 15
+    },
+    {
+      "id": "q2", "part": "match", "question": "s malo šećera",
+      "options": ["without sugar", "with a lot of sugar", "with a little sugar", "sugar on the table"],
+      "correctIndex": 2,
+      "explanation": "S malo šećera means with a little sugar in the drink. Bez šećera means without any sugar at all here.",
+      "skill": "vocabulary", "remediationDay": 16
+    },
+    {
+      "id": "q3", "part": "match", "question": "s busom",
+      "options": ["by bus", "by train", "on foot", "by boat"],
+      "correctIndex": 0,
+      "explanation": "S busom names travel by bus in the lesson title. Emir putuje s busom u Bihać is the model sentence.",
+      "skill": "vocabulary", "remediationDay": 17
+    },
+    {
+      "id": "q4", "part": "match", "question": "toplije",
+      "options": ["colder", "further south", "quieter", "warmer"],
+      "correctIndex": 3,
+      "explanation": "Toplije is the comparative word for warmer in weather talk. The lesson uses it for Trebinje in winter weather.",
+      "skill": "vocabulary", "remediationDay": 18
+    },
+    {
+      "id": "q5", "part": "gap", "question": "Ana ide ____ Ani u kafić danas ujutro.",
+      "options": ["kod", "u", "ka", "iz"],
+      "correctIndex": 2,
+      "explanation": "Ide ka Ani uses ka for movement toward a person. Kod would show Ana waiting at a place instead.",
+      "skill": "grammar", "remediationDay": 15
+    },
+    {
+      "id": "q6", "part": "gap", "question": "Ana pije kahvu ____ šećera u kafiću svako jutro.",
+      "options": ["bez", "sa", "s", "kod"],
+      "correctIndex": 0,
+      "explanation": "Bez šećera uses the genitive form after bez in this order. Sa šećerom uses a different instrumental form altogether.",
+      "skill": "grammar", "remediationDay": 16
+    },
+    {
+      "id": "q7", "part": "gap", "question": "Sada ____ šećera na stolu u kafiću.",
+      "options": ["nije bilo", "bez", "tri", "nema"],
+      "correctIndex": 3,
+      "explanation": "Nema šećera answers the present moment marked by sada in the sentence. Nije bilo šećera described an earlier moment.",
+      "skill": "grammar", "remediationDay": 16
+    },
+    {
+      "id": "q8", "part": "gap", "question": "Ana pije kahvu ____ šećerom u kafiću danas ujutro.",
+      "options": ["s", "sa", "bez", "kod"],
+      "correctIndex": 1,
+      "explanation": "Sa šećerom is the lesson form with sugar in the drink. The short form s appears in s Emirom instead.",
+      "skill": "grammar", "remediationDay": 17
+    },
+    {
+      "id": "q9", "part": "talk", "question": "Ana: Ja sam donijela dokumente Amiri u kafić danas ujutro rano. Amira: _____",
+      "options": ["Hvala, Ana, dokumenti su stigli u kafić prije ručka danas.", "Dokument čeka kod Emira u kući cijelo poslijepodne danas.", "Ja ću poslati pismo Ani poštom danas poslije podne opet.", "Koverta s pismom čeka Anu na stolu u kafiću danas ujutro."],
+      "correctIndex": 0,
+      "explanation": "Amira thanks Ana because the documents have now arrived safely. Her reply matches the delivery that Ana just reported.",
+      "skill": "dialogue", "remediationDay": 15
+    },
+    {
+      "id": "q10", "part": "talk", "question": "Ana: Bez šećera, molim, naručujem kahvu u kafiću danas ujutro. Amira: _____",
+      "options": ["Emir pije čaj s malo šećera u kafiću svako jutro polako.", "Nema šećera na stolu u kafiću danas ujutro, Ana, žao mi je.", "Dobro, Ana, kahva bez šećera stiže za sto kod prozora danas.", "Ana pije kahvu s malo mlijeka u kafiću svako jutro rano."],
+      "correctIndex": 2,
+      "explanation": "Amira accepts the order and repeats bez šećera for the kahva. The other lines describe habits instead of this order.",
+      "skill": "dialogue", "remediationDay": 16
+    },
+    {
+      "id": "q11", "part": "talk", "question": "Emir: Ja sam išao u Bihać autobusom danas ujutro rano sam. Ana: _____",
+      "options": ["Rijeka Una je zelena i tiha danas ujutro kod Bihaća ovdje.", "Gdje si sjedio u autobusu danas ujutro pored prozora ovdje?", "U Trebinju je toplije nego u Sarajevu zimi danas ovdje.", "Vodopad je visok danas i voda je zelena ovdje."],
+      "correctIndex": 1,
+      "explanation": "Ana asks where Emir sat after hearing about his bus journey. His window seat answer follows naturally in the lesson.",
+      "skill": "dialogue", "remediationDay": 17
+    },
+    {
+      "id": "q12", "part": "talk", "question": "Amira: Kakvo je vrijeme u Trebinju zimi, Ana? Ana: _____",
+      "options": ["U Trebinju je hladnije nego u Sarajevu zimi danas ovdje.", "U Trebinju je tiše ljeti nego u Sarajevu zimi danas ovdje.", "Sarajevo je južnije od Trebinja i toplije od Trebinja.", "U Trebinju je toplije nego u Sarajevu zimi danas ovdje."],
+      "correctIndex": 3,
+      "explanation": "Ana answers with the lesson comparison for winter weather. Trebinje is warmer than Sarajevo in that exact sentence.",
+      "skill": "dialogue", "remediationDay": 18
+    },
+    {
+      "id": "q13", "part": "match", "question": "vodopad",
+      "options": ["bridge", "street", "waterfall", "square"],
+      "correctIndex": 2,
+      "explanation": "Vodopad means waterfall in the Jajce lesson vocabulary. The Pliva waterfall is the famous sight in that town.",
+      "skill": "vocabulary", "remediationDay": 19
+    },
+    {
+      "id": "q14", "part": "match", "question": "iz Tuzle",
+      "options": ["in Tuzla", "from Tuzla", "toward Tuzla", "near Tuzla lake"],
+      "correctIndex": 1,
+      "explanation": "Iz Tuzle means from Tuzla and answers an origin question. U Tuzli means in Tuzla as a place instead.",
+      "skill": "vocabulary", "remediationDay": 20
+    },
+    {
+      "id": "q15", "part": "match", "question": "sjedalo uz prozor",
+      "options": ["ticket at the station", "driver on the road", "seat by the river", "window seat"],
+      "correctIndex": 3,
+      "explanation": "Sjedalo uz prozor is a window seat in the bus. Emir had that seat on the Bihać journey in the lesson.",
+      "skill": "vocabulary", "remediationDay": 17
+    },
+    {
+      "id": "q16", "part": "match", "question": "mapa",
+      "options": ["map", "postcard", "road", "bridge"],
+      "correctIndex": 0,
+      "explanation": "Mapa means map in the review lesson word list. The map of Bosnia shows five towns on the café wall.",
+      "skill": "vocabulary", "remediationDay": 21
+    },
+    {
+      "id": "q17", "part": "match", "question": "južnije",
+      "options": ["colder", "more southern", "warmer", "further"],
+      "correctIndex": 1,
+      "explanation": "Južnije is the comparative word for more southern in place talk. Trebinje is južnije od Sarajeva on the map.",
+      "skill": "vocabulary", "remediationDay": 18
+    },
+    {
+      "id": "q18", "part": "match", "question": "u Jajcu",
+      "options": ["from Jajce", "toward Jajce", "near Jajce", "in Jajce"],
+      "correctIndex": 3,
+      "explanation": "U Jajcu means in Jajce as a static place phrase. Iz Jajca would mean from Jajce as an origin instead.",
+      "skill": "vocabulary", "remediationDay": 19
+    },
+    {
+      "id": "q19", "part": "match", "question": "sol",
+      "options": ["lake", "sugar", "salt", "sand"],
+      "correctIndex": 2,
+      "explanation": "Sol means salt in the Tuzla lesson vocabulary set. Tuzla is known as a city of salt in Bosnia.",
+      "skill": "culture", "remediationDay": 20
+    },
+    {
+      "id": "q20", "part": "match", "question": "Krajina",
+      "options": ["Krajina region", "Herzegovina region", "old town", "waterfall"],
+      "correctIndex": 0,
+      "explanation": "Krajina is the region around Bihać and the Una river. Herzegovina is the southern region around Mostar and Trebinje.",
+      "skill": "culture", "remediationDay": 21
+    },
+    {
+      "id": "q21", "part": "gap", "question": "Emir putuje ____ busom u Bihać danas ujutro rano.",
+      "options": ["s", "sa", "bez", "uz"],
+      "correctIndex": 0,
+      "explanation": "S busom is the exact travel form taught for the bus. Sa šećerom uses the longer form before that noun instead.",
+      "skill": "grammar", "remediationDay": 17
+    },
+    {
+      "id": "q22", "part": "gap", "question": "Tri ____ stižu za sto kod prozora u kafiću danas ujutro.",
+      "options": ["kahva", "kahvu", "kahve", "kahvom"],
+      "correctIndex": 2,
+      "explanation": "Tri kahve stižu uses kahve after the number three here. The lesson presents that exact café sentence for orders.",
+      "skill": "grammar", "remediationDay": 16
+    },
+    {
+      "id": "q23", "part": "gap", "question": "U Trebinju je ____ nego u Sarajevu zimi danas ovdje.",
+      "options": ["topli", "toplije", "toplijeg", "topliju"],
+      "correctIndex": 1,
+      "explanation": "Toplije is the comparative form used in the weather sentence. The other forms belong to different adjective uses here.",
+      "skill": "grammar", "remediationDay": 18
+    },
+    {
+      "id": "q24", "part": "gap", "question": "Sarajevo je hladnije zimi od ____.",
+      "options": ["Trebinje", "Trebinju", "Trebinjem", "Trebinja"],
+      "correctIndex": 3,
+      "explanation": "Od Trebinja uses the genitive form after od in comparisons. Sarajevo je hladnije zimi od Trebinja is the lesson sentence.",
+      "skill": "grammar", "remediationDay": 18
+    },
+    {
+      "id": "q25", "part": "gap", "question": "Ana je u Jajcu i stoji na ____ danas ujutro.",
+      "options": ["most", "mosta", "mostu", "mostom"],
+      "correctIndex": 2,
+      "explanation": "Na mostu answers where Ana stands with the locative form. Most alone would name the bridge without the place tail.",
+      "skill": "grammar", "remediationDay": 19
+    },
+    {
+      "id": "q26", "part": "gap", "question": "Radnik živi u ____ i radi u gradu soli danas.",
+      "options": ["Tuzli", "Tuzla", "Tuzle", "Tuzlu"],
+      "correctIndex": 0,
+      "explanation": "Živi u Tuzli uses the locative form for living in a city. Iz Tuzle would answer where the worker comes from.",
+      "skill": "grammar", "remediationDay": 20
+    },
+    {
+      "id": "q27", "part": "gap", "question": "Prijatelj je iz ____ i došao je autobusom danas ovdje.",
+      "options": ["Tuzla", "Tuzli", "Tuzlu", "Tuzle"],
+      "correctIndex": 3,
+      "explanation": "Iz Tuzle uses the genitive form after iz for origin. U Tuzli would describe living in the city instead.",
+      "skill": "grammar", "remediationDay": 20
+    },
+    {
+      "id": "q28", "part": "gap", "question": "Emir je poslao pismo ____ poštom danas poslije podne.",
+      "options": ["Ana", "Ani", "Anu", "Anom"],
+      "correctIndex": 1,
+      "explanation": "Pismo Ani uses the dative form for the recipient Ana. Anu would name Ana as the direct object instead.",
+      "skill": "grammar", "remediationDay": 15
+    },
+    {
+      "id": "q29", "part": "talk", "question": "Emir: Gdje si stajala jučer, Ana, na mostu ili dolje? Ana: _____",
+      "options": ["Vodopad je visok danas i voda je zelena ovdje.", "Jučer sam stajala na mostu i gledala rijeku Plivu.", "Stari grad stoji visoko iznad ulica i rijeke Plive.", "Sutra ćemo šetati trgom i gledati Plivu zajedno ovdje."],
+      "correctIndex": 1,
+      "explanation": "Ana answers the where question with her place yesterday. She stood on the bridge and watched the Pliva river.",
+      "skill": "dialogue", "remediationDay": 19
+    },
+    {
+      "id": "q30", "part": "talk", "question": "Ana: Odakle si ti i gdje živiš, prijatelju, danas ovdje? Prijatelj: _____",
+      "options": ["Ja sam iz Sarajeva i radim kao vodič ovdje.", "Tuzla je grad soli i Modrac je mirno jezero ovdje.", "Prijatelj putuje iz Tuzle u Sarajevo autobusom svake sedmice.", "Ja sam iz Tuzle i živim u Tuzli pored jezera."],
+      "correctIndex": 3,
+      "explanation": "The friend answers both parts about origin and home. He is from Tuzla and lives in Tuzla by the lake.",
+      "skill": "dialogue", "remediationDay": 20
+    },
+    {
+      "id": "q31", "part": "talk", "question": "Emir: Gdje si putovala prvo, Ana, u Travnik ili Jajce? Ana: _____",
+      "options": ["Prvo sam putovala u Travnik i stigla sam autobusom ujutro.", "Stajala sam na mostu i vidjela sam vodopad jučer ovdje.", "Putovala sam prema Tuzli i upoznala sam prijatelja iz Tuzle.", "Poslala sam razglednice iz Jajca i vratila sam se kući."],
+      "correctIndex": 0,
+      "explanation": "Ana names Travnik as her first journey in the review. The other lines tell later parts of the same trip.",
+      "skill": "dialogue", "remediationDay": 21
+    },
+    {
+      "id": "q32", "part": "talk", "question": "Ana čuje Amiru u kafiću: Nema šećera na stolu u kafiću danas ujutro, Ana, žao mi je. Ana odgovara: _____",
+      "options": ["Emir pije čaj s malo šećera u kafiću svako jutro polako.", "Nije bilo mlijeka jutros u čaši na stolu, oprosti.", "U redu je, Amira, ja pijem kahvu bez šećera danas opet.", "Ana naručuje tri kahve Amiri u kafiću danas ujutro rano."],
+      "correctIndex": 2,
+      "explanation": "Ana accepts the missing sugar and keeps her coffee without sugar. Her answer follows the apology she has just heard.",
+      "skill": "listening", "remediationDay": 16
+    },
+    {
+      "id": "q33", "part": "talk", "question": "Ana čuje najavu na stanici u Bihaću: Bus dolazi na stanicu u Bihaću danas poslije podne opet. Ana kaže Emiru: _____",
+      "options": ["Mi smo stigli u Bihać autobusom danas poslije podne zajedno.", "Bus dolazi na stanicu u Bihaću danas poslije podne opet, čula sam najavu ovdje.", "Trebaš li kartu za autobus sutra ujutro, Emire, molim te?", "Vozač je vozio polako pored obale bez pitanja danas ujutro."],
+      "correctIndex": 1,
+      "explanation": "Ana repeats the announcement that she has just heard. Bus dolazi na stanicu u Bihaću is the heard sentence.",
+      "skill": "listening", "remediationDay": 17
+    },
+    {
+      "id": "q34", "part": "talk", "question": "Amira: Sunce sja nad Trebinjem cijeli dan danas ovdje u Hercegovini. Ana: _____",
+      "options": ["Hercegovina leži na jugu Bosne i poznata je po suncu danas.", "Mostar leži dalje na jugu i poznat je po Starom mostu danas.", "Neretva je zelena rijeka kroz kanjon kod Mostara danas ovdje.", "Sarajevo je hladnije zimi od Trebinja danas ovdje u priči."],
+      "correctIndex": 0,
+      "explanation": "Ana continues about Herzegovina and its southern sunshine. Her sentence follows Amira talking about sun over Trebinje.",
+      "skill": "dialogue", "remediationDay": 18
+    },
+    {
+      "id": "q35", "part": "talk", "question": "Amira: Gdje si stajala u Jajcu i šta si vidjela poslije toga? Ana: _____",
+      "options": ["Vodopad je visok danas i voda je hladna danas.", "Ana je šetala ulicom u Jajcu jučer poslije podne ovdje.", "Stajala sam na mostu i vidjela sam vodopad jučer ovdje.", "Sutra ćemo šetati trgom i gledati Plivu zajedno ovdje."],
+      "correctIndex": 2,
+      "explanation": "Ana answers where she stood and what she saw there. The bridge and the waterfall match her Jajce visit.",
+      "skill": "dialogue", "remediationDay": 21
+    },
+    {
+      "id": "q36", "part": "talk", "question": "Amira: Tuzla je grad soli i Modrac je mirno jezero ovdje. Ana: _____",
+      "options": ["Prijatelj je došao iz Tuzle i stigao je danas ujutro.", "Autobus putuje prema Tuzli iz Sarajeva danas ujutro rano.", "Stanica u Tuzli puna je ljudi jutros u šest sati.", "Prijatelj živi u Tuzli i voli jezero Modrac pored grada."],
+      "correctIndex": 3,
+      "explanation": "Ana adds that the friend lives in Tuzla by Modrac lake. Her line continues Amira talking about Tuzla and salt.",
+      "skill": "dialogue", "remediationDay": 20
+    }
+  ]
+}
