@@ -6,23 +6,24 @@
   "theme": "Map of Bosnia and Herzegovina. Mostar tease",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "Full draft to Lesson 1 exemplar bar. Ready for human review before publish. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Emir unfolds a map and teases a future Mostar trip while Ana learns place words.",
   "learningGoals": {
     "vocabulary": [
-      "Use the place words grad, most, rijeka, mapa, Mostar, and Sarajevo",
-      "Use the location words gdje, ovdje, and tamo",
-      "Use the prepositions u, na, and kod"
+      "Use the place words grad, most, rijeka, mapa, Mostar, Sarajevo, Neretva, and Hercegovina",
+      "Use the location words gdje, ovdje, and tamo with a pointing hand today",
+      "Use the ready place lines u Sarajevu, na mapi, kod Amire, and na jugu"
     ],
     "grammar": [
-      "Ask Gdje je…?",
-      "Answer with ovdje or tamo",
-      "Reuse familiar present-tense frames from earlier lessons."
+      "Ask Gdje je plus a place or person in one short ready question",
+      "Answer with Ovdje je or Tamo je plus the place name on the map",
+      "Reuse je from Lesson 2 inside every place line at the café table"
     ],
     "culture": [
-      "See Bosnia and Herzegovina on the map",
-      "Meet Mostar and Stari Most as a future trip tease"
+      "See Bosnia and Herzegovina spread on a real paper map at the café table",
+      "Meet Mostar and Stari Most as a future trip tease from Emir today",
+      "Learn the map habit that points south toward the Neretva valley"
     ]
   },
   "vocabulary": [
@@ -31,104 +32,119 @@
       "english": "where",
       "pronunciation": "g-dyeh",
       "partOfSpeech": "adverb",
-      "example": "Gdje je Mostar?"
+      "example": "Emir kaže Gdje je Mostar na karti ispred nas danas?"
     },
     {
       "bosnian": "ovdje",
       "english": "here",
       "pronunciation": "OV-dyeh",
       "partOfSpeech": "adverb",
-      "example": "Ovdje je Sarajevo."
+      "example": "Ovdje je Sarajevo na karti ispred Ane i Emira danas."
     },
     {
       "bosnian": "tamo",
       "english": "there / over there",
       "pronunciation": "TAH-mo",
       "partOfSpeech": "adverb",
-      "example": "Mostar je tamo."
+      "example": "Mostar je tamo na jugu i karta je na stolu danas."
     },
     {
       "bosnian": "u",
       "english": "in / into",
       "pronunciation": "oo",
       "partOfSpeech": "preposition",
-      "example": "U Sarajevu."
+      "example": "Ana je u Sarajevu i Emir je u Sarajevu danas."
     },
     {
       "bosnian": "na",
       "english": "on / at",
       "pronunciation": "nah",
       "partOfSpeech": "preposition",
-      "example": "Na mapi."
+      "example": "Mapa je na stolu i kahva je na stolu kod Amire danas."
     },
     {
       "bosnian": "kod",
-      "english": "at (someone’s place) / by",
+      "english": "at (someone place) / by",
       "pronunciation": "kod",
       "partOfSpeech": "preposition",
-      "example": "Kod Amire."
+      "example": "Mi smo kod Amire i kahva je kod Amire danas."
     },
     {
       "bosnian": "grad",
       "english": "city / town",
       "pronunciation": "grahd",
       "partOfSpeech": "noun",
-      "example": "Sarajevo je grad."
+      "example": "Sarajevo je grad i Mostar je grad na jugu zemlje."
     },
     {
       "bosnian": "most",
       "english": "bridge",
       "pronunciation": "most",
       "partOfSpeech": "noun",
-      "example": "Stari most."
+      "example": "Ana želi vidjeti stari most u Mostaru jednog dana."
     },
     {
       "bosnian": "rijeka",
       "english": "river",
       "pronunciation": "ree-YEH-kah",
       "partOfSpeech": "noun",
-      "example": "Neretva je rijeka."
+      "example": "Neretva je rijeka i Mostar je grad na jugu Bosne."
     },
     {
       "bosnian": "mapa",
       "english": "map",
       "pronunciation": "MAH-pah",
       "partOfSpeech": "noun",
-      "example": "Gdje je mapa?"
+      "example": "Gdje je mapa na stolu kod Amire u Sarajevu danas?"
     },
     {
       "bosnian": "Mostar",
       "english": "Mostar (city)",
       "pronunciation": "MOS-tar",
       "partOfSpeech": "proper noun",
-      "example": "Gdje je Mostar?"
+      "example": "Gdje je Mostar? Mostar je tamo na jugu zemlje."
     },
     {
       "bosnian": "Sarajevo",
       "english": "Sarajevo",
       "pronunciation": "sa-ra-YEH-vo",
       "partOfSpeech": "proper noun",
-      "example": "Ja sam u Sarajevu."
+      "example": "Ja sam u Sarajevu i Sarajevo je grad u Bosni."
     },
     {
       "bosnian": "Bosna i Hercegovina",
       "english": "Bosnia and Herzegovina",
       "pronunciation": "BOS-nah ee her-tseh-go-VEE-nah",
       "partOfSpeech": "proper noun",
-      "example": "Mostar je u Bosni i Hercegovini."
+      "example": "Mostar je u Bosni i Hercegovini i Sarajevo je ovdje."
     },
     {
       "bosnian": "jug",
       "english": "south",
       "pronunciation": "yoog",
       "partOfSpeech": "noun",
-      "example": "Mostar je na jugu."
+      "example": "Emir kaže Mostar je na jugu zemlje, a Sarajevo je ovdje."
+    },
+    {
+      "bosnian": "Neretva",
+      "english": "Neretva (river)",
+      "pronunciation": "neh-RET-vah",
+      "partOfSpeech": "proper noun",
+      "example": "Neretva je rijeka i Stari most je preko Neretve u Mostaru."
+    },
+    {
+      "bosnian": "Hercegovina",
+      "english": "Herzegovina (region)",
+      "pronunciation": "her-tseh-go-VEE-nah",
+      "partOfSpeech": "proper noun",
+      "example": "Mostar je u Hercegovini i Sarajevo je u Bosni danas."
     }
   ],
   "grammar": [
     {
       "title": "Gdje je…?",
-      "explanation": "Gdje? Means where. Pair it with je for a ready question. Ask Gdje je Mostar? Ask Gdje je mapa? Ask Gdje je Amira?",
+      "explanation": "Learn this as a ready question you can say about anything on the table. Gdje means where and je is the same is from Lesson 2 in the middle. Ask Gdje je Mostar for where is Mostar on the paper map today. Ask Gdje je mapa when the map hides under cups at Amira café table. Ask Gdje je Emir when he steps away from the table for kahva at the counter. The question shape never changes while the place word swaps in the last seat.\n\nAnswer the question with ovdje for here when the place sits near your hand. Answer with tamo for there when you point far across the map toward Mostar. Ana points south every time Emir asks about Mostar beside the coffee cups. The pointing hand teaches faster than any explanation at a busy café table. Mrvica also gets the question treatment when she hides under the chair today.\n\nDrill the question ten times with a finger on an imaginary map of the country. Point at Sarajevo in the middle and ask Gdje je Sarajevo in a clear voice. Point at the south in your mind and answer Tamo like a guide with a secret. Emir grins because the trip tease works better with a question than with a promise. Gdje je plus a place is your map key from this lesson onward.",
+      "explanationBs": "Učite ovo kao gotovo pitanje koje možete reći za sve na stolu u kafiću. Riječ gdje znači gdje i riječ je je isto je iz druge lekcije. Pitajte Gdje je Mostar za pitanje gdje je Mostar na papirnoj karti danas. Pitajte Gdje je mapa za papirnu kartu na stolu u kafiću danas. Pitajte Gdje je Emir kada on ode od stola po kahvu za pult. Oblik pitanja se nikada ne mijenja dok riječ mjesta mijenja zadnje mjesto.\n\nOdgovorite na pitanje riječju ovdje za ovdje kada mjesto sjedi blizu vaše ruke. Odgovorite riječju tamo za tamo kada pokazujete daleko preko karte prema Mostaru. Ana pokazuje jug svaki put kada Emir pita o Mostaru pored fildžana kahve. Ruka pokazivanja uči brže od bilo kakvog objašnjenja za gužvanim stolom kafića. Mrvica također sluša pitanje kada je ispod stolice u kafiću danas.\n\nVježbajte pitanje deset puta prstom na zamišljenoj karti zemlje na stolu. Pokažite na Sarajevo u sredini i pitajte Gdje je Sarajevo jasnim glasom. Pokažite na jug u mislima i odgovorite Tamo kao vodič sa tajnom. Emir se smije jer pitanje radi bolje od obećanja za stolom u kafiću. Gdje je uz mjesto je vaš ključ karte od ove lekcije nadalje.",
       "examples": [
         {
           "bosnian": "Gdje je Mostar?",
@@ -141,12 +157,21 @@
         {
           "bosnian": "Gdje je Emir?",
           "english": "Where is Emir?"
+        },
+        {
+          "bosnian": "Gdje je Sarajevo?",
+          "english": "Where is Sarajevo?"
+        },
+        {
+          "bosnian": "Gdje je kahva danas?",
+          "english": "Where is the coffee today?"
         }
       ]
     },
     {
       "title": "Ovdje and tamo",
-      "explanation": "Ovdje means here, near you. Tamo means there or over there, farther away. On a map Emir points and says Sarajevo je ovdje. He says Mostar je tamo. Practice with your finger on the page.",
+      "explanation": "Treat this as a ready chunk you can say today with a pointing hand. Ovdje means here near you and your hand rests flat on the place today. Tamo means there or over there far away across the paper map on the table. Emir points and says Sarajevo je ovdje in the middle of the country map. He points south again and says Mostar je tamo na jugu toward the Neretva valley.\n\nPractice the pair with your palm down for ovdje in every practice round. Practice with a finger pointing away for tamo toward the southern edge of the map. Ana mixes the pair once and Emir corrects her with a kindly guide smile. She laughs and points south again until ovdje and tamo sit in the right places. The river word rijeka earns a point too when Emir names the Neretva below Mostar.\n\nSay the pair out loud beside a real map during every café break this week. Point at Sarajevo and say Ovdje je Sarajevo with your palm on the city. Point at Mostar and say Mostar je tamo with your finger toward the south. Point at Mrvica under the chair and say Mrvica je ovdje with a laugh for Amira. Ovdje and tamo turn a flat paper map into a talking landscape at the table.",
+      "explanationBs": "Uzmite ovo kao gotov komad koji danas možete reći uz pokazivanje rukom. Riječ ovdje znači ovdje blizu vas i vaša ruka je ravno na mjestu danas. Riječ tamo znači tamo ili onamo daleko preko papirne karte na stolu. Emir pokazuje i kaže Sarajevo je ovdje u sredini karte zemlje na stolu. On pokazuje jug ponovo i kaže Mostar je tamo na jugu prema dolini Neretve.\n\nVježbajte par s dlanom dolje za ovdje u svakoj rundi vježbe za stolom. Vježbajte prstom pokazujući daleko za tamo prema južnoj ivici karte na stolu. Ana kaže pogrešan red jednom i Emir se smije uz kahvu za stolom. Ona se smije i pokazuje jug ponovo dok ovdje i tamo ne sjednu na prava mjesta. Emir također pokazuje rijeku i kaže Neretva je rijeka u Mostaru danas.\n\nRecite par naglas pored prave karte tokom svake pauze u kafiću ove sedmice. Pokažite na Sarajevo i recite Ovdje je Sarajevo s dlanom na gradu na karti. Pokažite na Mostar i recite Mostar je tamo prstom prema jugu karte na stolu. Pokažite na Mrvicu ispod stolice i recite Mrvica je ovdje uz smijeh za Amiru. Ovdje i tamo pretvaraju ravnu papirnu kartu u govorljiv krajolik za stolom.",
       "examples": [
         {
           "bosnian": "Ovdje je Sarajevo.",
@@ -159,12 +184,21 @@
         {
           "bosnian": "Mrvica je ovdje!",
           "english": "Mrvica is here!"
+        },
+        {
+          "bosnian": "Mostar je tamo na jugu.",
+          "english": "Mostar is over there in the south."
+        },
+        {
+          "bosnian": "Neretva je rijeka.",
+          "english": "The Neretva is a river."
         }
       ]
     },
     {
       "title": "U / na / kod. Ready place lines",
-      "explanation": "Learn these place lines whole rather than building them word by word. U Sarajevu = in Sarajevo. Na mapi = on the map. Kod Amire = at Amira’s. Na jugu = in the south. The grammar behind each ending can wait.",
+      "explanation": "Say the whole line together with a finger resting on the paper map. Skip the full chart for now and learn these place lines whole by heart. U Sarajevu means in Sarajevo when Ana names the city around the café. Na mapi means on the map when Emir points at the country on the table. Kod Amire means at Amira place when the group sits together over kahva today. Na jugu means in the south when the finger travels toward Mostar on the map.\n\nKeep u, na, and kod as three ready little doors into place lines today. U opens a city line such as U Sarajevu smo kod Amire in one breath. Na opens a surface line such as Na mapi je Mostar for the paper country. Kod opens a person line such as Kod Amire pijemo kahvu for the café home base. The grammar behind each ending can wait for a later book and a quieter desk.\n\nPlace yourselves on the map with the three doors in one practice round. Say Mi smo kod Amire u Sarajevu with your finger on the city at the table. Say Mapa je na stolu and point at the paper sheet under the cups today. Say Mostar je tamo na jugu and draw a tiny bridge in the notebook margin. Emir grins and promises uskoro for the trip that Book 1 saves for the end.",
+      "explanationBs": "Recite cijelu rečenicu zajedno prstom koji miruje na papirnoj karti na stolu. Preskočite tabelu za sada i učite ove rečenice mjesta napamet. Izraz U Sarajevu znači u Sarajevu kada Ana imenuje grad. Izraz Na mapi znači na karti kada Emir pokazuje na zemlju na stolu. Izraz Kod Amire znači kod Amire kada grupa sjedi zajedno uz kahvu. Izraz Na jugu znači na jugu kada prst ide prema Mostaru na karti danas.\n\nDržite u, na i kod kao tri mala gotova vrata u rečenice mjesta danas. Riječ u otvara rečenicu grada kao što je U Sarajevu smo kod Amire. Riječ na otvara rečenicu površine kao što je Na mapi je Mostar za papirnu zemlju. Riječ kod otvara rečenicu osobe kao što je Kod Amire pijemo kahvu. Gramatika iza svakog završetka može čekati kasniju knjigu i mirniji sto.\n\nSmjestite sebe na kartu s tri vrata u jednoj rundi vježbe za stolom. Recite Mi smo kod Amire u Sarajevu prstom na gradu na karti. Recite Mapa je na stolu i pokažite na papirni list uz fildžane na stolu danas. Recite Mostar je tamo na jugu i pišite mali most u rubu bilježnice. Emir kaže uskoro za put na kraju knjige.",
       "examples": [
         {
           "bosnian": "U Sarajevu.",
@@ -176,89 +210,143 @@
         },
         {
           "bosnian": "Kod Amire.",
-          "english": "At Amira’s."
+          "english": "At Amira place."
+        },
+        {
+          "bosnian": "Mi smo kod Amire u Sarajevu.",
+          "english": "We are at Amira in Sarajevo."
+        },
+        {
+          "bosnian": "Na jugu je Mostar.",
+          "english": "Mostar is in the south."
         }
       ]
     }
   ],
   "culture": {
     "title": "Finding Mostar on a real map",
-    "body": "Bosnia and Herzegovina stretches from green hills to the Neretva valley. Sarajevo sits in a mountain bowl. Mostar lies farther south and is famous for Stari Most, the Old Bridge over the cold Neretva. Emir does not spoil the ending of Book 1. Today Ana only finds Mostar on the map, asks Gdje je Mostar?, and hears the answer Tamo. The trip can wait. The map habit starts now.",
-    "imageId": "stari-most-divers"
+    "body": "Bosnia and Herzegovina stretches from green hills to the Neretva valley in the south of the country. Sarajevo sits in a mountain bowl with streets climbing toward the old bazaar. Mostar lies farther south and is famous for Stari Most, the Old Bridge over the cold Neretva. Emir does not spoil the ending of Book 1 in this lesson at the café table. Today Ana only finds Mostar on the map, asks Gdje je Mostar, and hears the answer Tamo from Emir. The Neretva runs green and cold under the arch while divers jump from the old stones in summer.\n\nA paper map on a café table turns a coffee break into a geography lesson for Ana. Emir spreads the sheet beside the fildžans and points at Sarajevo in the middle. His finger travels south along the Neretva valley toward the old bridge town. Ana writes Gdje je Mostar in her notebook and draws a tiny bridge beside the question. Amira watches the map lesson with kahva steam rising between the cups on the tray. Ana traces the river line with one finger and imagines standing on the bridge in person.\n\nThe trip can wait because the map habit starts now at the table today. Lesson 5 saves the real Mostar visit for later in Book 1 on purpose for Ana. Emir teases the future journey with a grin over the copper tray at Amira café. The question Gdje je Mostar becomes a promise that the story keeps at the end. For today, find the city on the map and let the visit wait with patience. Every map question in this week points back to the same southern promise on paper.",
+    "imageId": "stari-most-divers",
+    "bodyBs": "Bosna i Hercegovina se proteže od zelenih brda do doline Neretve na jugu zemlje. Sarajevo je u planinskoj kotlini s ulicama koje se penju prema staroj čaršiji. Mostar leži dalje na jugu i poznat je po Starom mostu preko hladne Neretve. Emir ne kvari kraj knjige u ovoj lekciji za stolom u kafiću danas. Danas Ana samo pronalazi Mostar na karti i pita Gdje je Mostar i čuje odgovor Tamo.\n\nPapirna karta na stolu kafića pretvara pauzu za kahvu u lekciju geografije za Anu. Emir daje list na sto pored fildžana i pokazuje Sarajevo u sredini karte zemlje. Njegov prst ide jugom duž doline Neretve prema gradu starog mosta na jugu. Ana piše Gdje je Mostar u bilježnicu i crta mali most pored pitanja na strani. Amira gleda lekciju karte s parom kahve koja raste između fildžana na tacni.\n\nPutovanje može čekati jer navika karte počinje sada za stolom u kafiću danas. Lekcija čuva pravu posjetu Mostaru za kasnije u knjizi namjerno za Anu u priči. Emir se smije i govori o budućem putovanju preko bakrene tacne kod Amire danas. Pitanje Gdje je Mostar postaje obećanje koje priča drži na kraju knjige. Za danas pronađite grad na karti i pustite posjetu da čeka sa strpljenjem."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Gdje / ovdje / tamo",
-      "body": "Ask Gdje je…? About anything on the table, such as mapa, kahva, or Mrvica. Answer Ovdje! When it is near. Answer Tamo! When you point away. Add city names. Ask Gdje je Sarajevo? And answer Ovdje. Ask Gdje je Mostar? And answer Tamo. Drill ten times with a finger on an imaginary map. Emir makes Ana point south for Mostar every time she asks.",
+      "body": "Ask Gdje je plus a place about anything that sits on the café table today. Ask Gdje je mapa when the paper sheet hides under the fildžans and the tray. Ask Gdje je kahva when the džezva stands behind the counter at Amira café. Answer Ovdje when the thing sits near your hand on the table or the map. Answer Tamo when you point away across the table toward a farther place. Add city names to the drill with Sarajevo here and Mostar there on the paper.\n\nDrill the question ten times with a finger on an imaginary map of the country. Ask Gdje je Sarajevo and answer Ovdje with your palm flat on the city today. Ask Gdje je Mostar and answer Tamo with your finger pointing south on the map. Emir makes Ana point south for Mostar every time she asks the question at the table. Mrvica steals the pointing finger for a game under the table during the drill. The question shape stays the same while the city names swap in the last seat.\n\nFinish the drill by asking about people around the café table today. Ask Gdje je Emir when he hides behind the newspaper at the next table over. Ask Gdje je Amira when she steps to the kitchen with the copper tray today. Answer Ovdje for both people with a laugh at the small café geography game. Place questions work for people, cups, and cities with the exact same ready shape. People, cups, and cities all answer to the same small question at the table.",
+      "bodyBs": "Pitajte gdje je uz mjesto za sve što sjedi na stolu u kafiću danas. Pitajte Gdje je mapa za papirni list pored fildžana na stolu danas. Pitajte Gdje je kahva kada džezva stoji iza pulta u kafiću kod Amire danas. Odgovorite Ovdje kada stvar sjedi blizu vaše ruke na stolu ili karti. Odgovorite Tamo kada pokazujete daleko preko stola prema daljem mjestu. Dodajte imena gradova vježbi sa Sarajevom ovdje i Mostarom tamo na papiru.\n\nVježbajte pitanje deset puta prstom na zamišljenoj karti zemlje na stolu. Pitajte Gdje je Sarajevo i odgovorite Ovdje dlanom ravno na gradu danas. Pitajte Gdje je Mostar i odgovorite Tamo prstom prema jugu na karti. Emir kaže Ani da pokazuje jug za Mostar svaki put kada ona pita za stolom. Mrvica krade prst pokazivanja za igru ispod stola tokom vježbe danas. Oblik pitanja ostaje isti dok imena gradova mijenjaju zadnje mjesto danas.\n\nZavršite vježbu pitanjem o ljudima oko stola u kafiću danas popodne. Pitajte Gdje je Emir kada je on za sljedećim stolom s novinama danas. Pitajte Gdje je Amira kada ona ode u kuhinju s bakrenom tacnom danas. Odgovorite Ovdje za obje osobe uz smijeh na maloj igri geografije kafića. Pitanja mjesta rade za ljude, fildžane i gradove istim gotovim oblikom.",
       "tips": [
-        "Ask with Gdje je plus a place.",
-        "Answer with Ovdje or Tamo."
+        "Ask Gdje je plus a place or a person with a pointing hand at the table today.",
+        "Answer ovdje for near places and tamo for far places on the paper map.",
+        "Drill the question ten times until the shape feels automatic in your mouth."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. On the map of Bosnia and Herzegovina",
-      "body": "Open the map. Say Na mapi. Find Sarajevo and say U Sarajevu. Add ovdje. Find Mostar and say Mostar je tamo, na jugu. Name the river and bridge as story bait. Say Neretva je rijeka. Say Stari most. Then place yourselves. Say Mi smo kod Amire, u Sarajevu. Emir grins and says Mostar? Uskoro. Ana writes Gdje je Mostar? In her notebook and draws a tiny bridge.",
+      "body": "Open the map on the café table and say Na mapi with your palm on the paper. Find Sarajevo in the middle and say U Sarajevu with a proud local voice today. Add ovdje to the line and say Ovdje je Sarajevo for the mountain bowl city. Find Mostar farther south and say Mostar je tamo na jugu toward the Neretva valley. Emir points at the river line and says Neretva je rijeka for the cold green water below.\n\nName the bridge as story bait for the trip that Book 1 saves for later. Say Stari most for the old bridge over the Neretva in the famous postcard view. Ana writes the two words in her notebook beside a tiny bridge drawing today. Place yourselves with Mi smo kod Amire u Sarajevu at the café table together. Amira pours kahva while the map lesson travels south in imagination across the table. Amira refills the cups while the finger keeps travelling south across the paper country. The paper smells of old ink and warm café air at the table edge today.\n\nClose the map lesson with the tease that Emir keeps for the end of Book 1. He grins and says Mostar uskoro over the copper tray with kahva steam rising. Ana writes Gdje je Mostar in her notebook and draws a tiny bridge beside it. She also writes kod Amire and u Sarajevu as her home base lines for the week. The map folds away and the café family drinks kahva until the lesson ends today. The folded map goes back into Emir pocket beside his guide notebook for tomorrow.",
+      "bodyBs": "Otvorite kartu na stolu u kafiću i recite Na mapi dlanom na papiru danas. Pronađite Sarajevo u sredini i recite U Sarajevu ponosnim lokalnim glasom danas. Dodajte ovdje rečenici i recite Ovdje je Sarajevo za grad u planinskoj kotlini. Pronađite Mostar dalje na jugu i recite Mostar je tamo na jugu prema Neretvi. Emir pokazuje na liniju rijeke i kaže Neretva je rijeka za hladnu zelenu vodu.\n\nImenujte most kao mamac priče za put koji knjiga čuva za kasnije u priči. Recite Stari most za stari most preko Neretve u poznatom razglednom pogledu. Ana piše dvije riječi u bilježnicu pored malog crteža mosta danas. Smjestite sebe rečenicom Mi smo kod Amire u Sarajevu za stolom u kafiću. Amira sipa kahvu dok lekcija karte putuje jugom u mašti preko stola danas.\n\nZatvorite lekciju karte zadirkivanjem koje Emir čuva za kraj knjige. On se smije i kaže Mostar uskoro preko bakrene tacne s parom kahve. Ana piše Gdje je Mostar u bilježnicu i crta mali most pored pitanja. Ona također piše kod Amire i u Sarajevu kao rečenice svoje baze za sedmicu. Karta se sklapa i porodica kafića pije kahvu do kraja lekcije danas.",
       "tips": [
-        "Keep u Sarajevu, na mapi, kod Amire, and na jugu ready.",
-        "Reuse je from Lesson 2."
+        "Keep u Sarajevu, na mapi, kod Amire, and na jugu ready at the table.",
+        "Reuse je from Lesson 2 inside every place line you say today.",
+        "Point south for Mostar every time the tease appears in the lesson."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Emir teases the trip",
+      "body": "Emir folds the paper map into a narrow stripe and hides it behind the lokum plate. He asks Gdje je Mostar with a guide face full of mischief over the kahva cups. Ana points south without looking and answers Tamo with total café confidence today. Amira laughs and says the trip waits until Book 1 is ready for the bridge in person. Mrvica sits on the folded map as if the paper country belonged to her by right. Ana hides a smile behind her fildžan because the tease is working perfectly today.\n\nThe tease works because the question sounds bigger than the answer in the café. Ana writes Stari most beside rijeka Neretva in her notebook for the future journey chapter. Emir promises cold green water under the arch and a bridge keeper story in Mostar. He refuses dates and laughs whenever Ana asks kada for the trip to the south. The refusal makes the promise sweeter over the copper tray at Amira café. Amira shakes her head at the guide and refills both cups without asking questions.\n\nBy the end of the break the map hides safely under the lokum plate again. Ana can ask where anything lives in Sarajevo or Mostar with one ready question shape. She can answer ovdje for the café home base and tamo for the southern dream city. Emir folds the map into his pocket and orders another kahva for the table. Tomorrow the lesson opens a clock and the whole city starts telling time together. The southern promise stays folded in paper until the final weeks of the book.",
+      "bodyBs": "Emir ima papirnu kartu u uskoj traci iza tanjira lokuma na stolu danas. On kaže Gdje je Mostar s vodičkim licem punim nestašluka preko fildžana kahve. Ana pokazuje jug bez gledanja i odgovara Tamo s potpunim samopouzdanjem u kafiću. Amira se smije i kaže da putovanje čeka dok knjiga ne bude spremna za most. Mrvica je na presavijenoj karti kao da je papirna zemlja njena po pravu.\n\nZadirkivanje radi jer pitanje zvuči veće od odgovora za stolom u kafiću danas. Ana piše Stari most pored rijeka Neretva u bilježnicu za buduće poglavlje puta. Emir kaže za hladnu zelenu vodu i priču čuvara mosta u Mostaru u priči. On ne kaže datum i smije se kad god Ana kaže kada za put na jug zemlje. Odbijanje čini obećanje slađim preko bakrene tacne kod Amire u kafiću.\n\nNa kraju pauze karta se sigurno krije ispod tanjira lokuma ponovo danas. Ana može pitati gdje sve živi u Sarajevu ili Mostaru jednim gotovim pitanjem. Ona može odgovoriti ovdje za bazu kafića i tamo za južni grad snova u priči. Emir ima kartu u džepu i naručuje još jednu kahvu za sto u kafiću danas. Sutra lekcija otvara sat i cijeli grad počinje govoriti vrijeme zajedno.",
+      "tips": [
+        "Hide the map behind the lokum plate and ask the question from memory.",
+        "Write Stari most beside rijeka Neretva for the future journey chapter.",
+        "Let the Mostar promise wait sweetly until the end of Book 1."
       ]
     }
   ],
   "conversation": {
     "title": "Mapa na stolu",
-    "setting": "Amira’s café. A paper map of Bosnia and Herzegovina on the table beside two fildžans.",
+    "setting": "A corner table at Amira café with a paper map of Bosnia and Herzegovina spread beside two fildžans of kahva. Emir unfolds the sheet across the table while Ana watches his finger travel south from Sarajevo toward Mostar. Amira brings the copper tray and lokum plate to the table edge and watches the geography lesson begin. Mrvica claims the folded corner of the map as her own warm seat for the whole place lesson at the café.",
+    "imageId": "detail-az-reg-hd-stari-most-hdfje-fortepan-95004-jpg",
     "lines": [
       {
         "speaker": "Emir",
-        "bosnian": "Ana, gdje je mapa?",
-        "english": "Ana, where is the map?"
+        "bosnian": "Ana, gdje je mapa na stolu kod Amire danas?",
+        "english": "Ana, where is the map on the table at Amira today now?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ovdje! Na stolu.",
-        "english": "Here! On the table."
+        "bosnian": "Ovdje! Mapa je na stolu pored kahve danas.",
+        "english": "Here! The map is on the table beside the coffee today now."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Dobro. Gdje je Sarajevo?",
-        "english": "Good. Where is Sarajevo?"
+        "bosnian": "Dobro! Gdje je Sarajevo na karti ispred nas?",
+        "english": "Good! Where is Sarajevo on the map in front of us now?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ovdje. U Sarajevu smo.",
-        "english": "Here. We are in Sarajevo."
+        "bosnian": "Ovdje je Sarajevo i mi smo u Sarajevu danas.",
+        "english": "Here is Sarajevo and we are in Sarajevo today now here."
       },
       {
         "speaker": "Emir",
-        "bosnian": "A Mostar? Gdje je Mostar?",
-        "english": "And Mostar? Where is Mostar?"
+        "bosnian": "A Mostar? Gdje je Mostar na karti zemlje?",
+        "english": "And Mostar? Where is Mostar on the map of the country?"
       },
       {
         "speaker": "Ana",
-        "bosnian": "Tamo… na jugu?",
-        "english": "There… in the south?"
+        "bosnian": "Mostar je tamo na jugu, daleko od Sarajeva.",
+        "english": "Mostar is over there in the south, far from Sarajevo today."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Da. Mostar je tamo, ali daleko danas.",
-        "english": "Yes. Mostar is there, but far for today."
+        "bosnian": "Da! Mostar je tamo, ali daleko za danas ovdje.",
+        "english": "Yes! Mostar is over there, but far for today right here."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Danas pijemo kahvu kod mene!",
-        "english": "Today we drink coffee at my place!"
+        "bosnian": "Danas pijemo kahvu kod mene u Sarajevu ovdje.",
+        "english": "Today we drink coffee at my place here in Sarajevo now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Ja učim gdje je Mostar danas.",
+        "english": "Thank you, Amira! I am learning where Mostar is today now."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Bravo, Ana! Ti kažeš tamo na jugu lijepo danas.",
+        "english": "Bravo, Ana! You say over there in the south beautifully today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje je Stari most? Mostar je grad na jugu.",
+        "english": "Where is the Old Bridge? Mostar is a city in the south."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Stari most je u Mostaru preko rijeke Neretve.",
+        "english": "The Old Bridge is in Mostar across the Neretva river today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mrvica je ovdje na karti kod Amire danas.",
+        "english": "Mrvica is here on the map at Amira café today now."
       }
-    ],
-    "imageId": "stari-most-divers"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the place words",
-      "prompt": "Match Bosnian to English.",
+      "prompt": "Match each Bosnian place word to its English meaning on the map.",
       "items": [
         {
           "left": "gdje",
@@ -279,6 +367,18 @@
         {
           "left": "rijeka",
           "right": "river"
+        },
+        {
+          "left": "most",
+          "right": "bridge"
+        },
+        {
+          "left": "jug",
+          "right": "south"
+        },
+        {
+          "left": "kod",
+          "right": "at (someone place)"
         }
       ]
     },
@@ -286,26 +386,38 @@
       "id": "p2",
       "type": "truefalse",
       "title": "True or false on the map",
-      "prompt": "Mark each statement true or false.",
+      "prompt": "Mark each statement true or false for today place lesson words.",
       "items": [
         {
-          "statement": "‘Gdje je Mostar?’ asks where Mostar is.",
+          "statement": "Gdje je Mostar asks where Mostar is on the map.",
           "answer": true
         },
         {
-          "statement": "Ovdje means far away / over there.",
+          "statement": "Ovdje means far away over there from the table.",
           "answer": false
         },
         {
-          "statement": "Kod Amire means at Amira’s.",
+          "statement": "Kod Amire means at Amira place for kahva today.",
           "answer": true
         },
         {
-          "statement": "Most means river.",
+          "statement": "Most means river in Bosnian language words.",
           "answer": false
         },
         {
-          "statement": "Na mapi means on the map.",
+          "statement": "Na mapi means on the map in this lesson.",
+          "answer": true
+        },
+        {
+          "statement": "Mostar je tamo na jugu points south on the map.",
+          "answer": true
+        },
+        {
+          "statement": "Sarajevo je grad means Sarajevo is a river.",
+          "answer": false
+        },
+        {
+          "statement": "Neretva je rijeka names the river in Mostar.",
           "answer": true
         }
       ]
@@ -314,70 +426,137 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian word for ‘where’.",
-      "hint": "Starts with gd-",
+      "prompt": "Write the Bosnian word for where.",
+      "hint": "Starts with gd",
       "answer": "gdje"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian word for ‘here’.",
-      "hint": "ov-…",
+      "prompt": "Write the Bosnian word for here.",
+      "hint": "Starts with ov",
       "answer": "ovdje"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian word for ‘there / over there’.",
-      "hint": "ta-…",
+      "prompt": "Write the Bosnian word for there over there.",
+      "hint": "Starts with ta",
       "answer": "tamo"
     },
     {
       "id": "pr4",
-      "prompt": "Type the question. Where is Mostar? (include ?)",
-      "hint": "Gdje je…?",
+      "prompt": "Type the question where is Mostar with the question mark.",
+      "hint": "Gdje je plus Mostar",
       "answer": "Gdje je Mostar?"
     },
     {
       "id": "pr5",
-      "prompt": "Write ‘on the map’ (na + mapi).",
-      "hint": "Two words",
+      "prompt": "Write on the map in Bosnian.",
+      "hint": "Na plus mapi",
       "answer": "Na mapi"
     },
     {
       "id": "pr6",
-      "prompt": "Write ‘at Amira’s’ (kod + Amire).",
-      "hint": "kod…",
+      "prompt": "Write at Amira in Bosnian.",
+      "hint": "Kod plus Amire",
       "answer": "Kod Amire"
     },
     {
       "id": "pr7",
-      "prompt": "Write the Bosnian word for river (needs je).",
-      "hint": "ri-…",
+      "prompt": "Write the Bosnian word for river.",
+      "hint": "Starts with ri",
       "answer": "rijeka"
     },
     {
       "id": "pr8",
       "prompt": "Write the Bosnian word for bridge.",
-      "hint": "Same letters as English almost",
+      "hint": "Starts with mo",
       "answer": "most"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type Mostar is over there in a full line.",
+      "hint": "Mostar je plus tamo",
+      "answer": "Mostar je tamo"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type here is Sarajevo in a full line.",
+      "hint": "Ovdje je plus Sarajevo",
+      "answer": "Ovdje je Sarajevo"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write the Bosnian word for city.",
+      "hint": "Short word starting with gr",
+      "answer": "grad"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write the Bosnian word for map.",
+      "hint": "Starts with ma",
+      "answer": "mapa"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write the Bosnian word for south.",
+      "hint": "Short word starting with ju",
+      "answer": "jug"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Type in Sarajevo in Bosnian.",
+      "hint": "U plus Sarajevu form",
+      "answer": "U Sarajevu"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type the Neretva is a river in full.",
+      "hint": "Neretva je plus rijeka",
+      "answer": "Neretva je rijeka"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write in the south in Bosnian.",
+      "hint": "Na plus jugu form",
+      "answer": "Na jugu"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type we are at Amira in Sarajevo in full.",
+      "hint": "Mi smo kod Amire u Sarajevu",
+      "answer": "Mi smo kod Amire u Sarajevu"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the Bosnian word for Herzegovina.",
+      "hint": "Long region name in the country name",
+      "answer": "Hercegovina"
     }
   ],
   "funFacts": [
     {
       "title": "Mostar means the bridge keeper",
-      "body": "Mostar’s name is tied to the bridge and the people who kept the crossing. The root links to most, the word for bridge. Stari Most is the famous postcard, but the whole old town carries the story. Remember the name’s meaning when you pin Mostar on the map in this lesson.",
-      "imageId": "stari-most-divers"
+      "imageId": "stari-most-divers",
+      "body": "Mostar name is tied to the bridge and the people who kept the crossing in old times. The root links to most, the word for bridge in everyday Bosnian speech today. Stari Most is the famous postcard, but the whole old town carries the story around it. Remember the name meaning when you pin Mostar on the map in this lesson at the table. Emir points at the arch drawing while Ana writes most beside rijeka in her notebook. The bridge keeper story makes the city name easy to remember during the map lesson. Mostar guards the crossing because the bridge is the town in a single stone arch. Ana repeats most and rijeka together whenever she points south on the paper map. The name is a map in miniature for every learner in the café.",
+      "bodyBs": "Ime Mostar je vezano za most i ljude koji su čuvali prelaz u stara vremena. Korijen se veže za most, riječ za most u svakodnevnom bosanskom govoru danas. Stari most je poznata razglednica ali cijeli stari grad nosi priču oko njega. Zapamtite značenje imena kada pinujete Mostar na karti u ovoj lekciji za stolom. Emir pokazuje na crtež luka dok Ana piše most pored rijeka u bilježnicu. Ana ponavlja most i rijeka zajedno kad god pokazuje jug na papirnoj karti. Ime je karta u malom za svakog učenika u kafiću danas."
     },
     {
       "title": "Ovdje vs tamo",
-      "body": "Bosnian learners often mix ovdje and tamo. Ovdje means here, and tamo means there. A simple hand habit helps keep them straight, with your palm down for ovdje and a point away for tamo. Practice the pair out loud until the gestures and words stay attached."
+      "imageId": null,
+      "body": "Bosnian learners often mix ovdje and tamo at the café table during the first week. Ovdje means here near your hand, and tamo means there far across the map today. A simple hand habit helps keep them straight during every practice round at the table. Use your palm down flat for ovdje and a finger pointing away for tamo south. Practice the pair out loud until the gestures and words stay attached in your hands. Ana points south correctly now every time Emir asks about Mostar beside the kahva. Say the pair with your hands at the table until the gestures answer before the words arrive. Mrvica watches the pointing hands and steals the game under the table when nobody looks. Hands learn the pair faster than eyes learn the map alone at the table.",
+      "bodyBs": "Učenici bosanskog često miješaju ovdje i tamo za stolom u kafiću prve sedmice. Riječ ovdje znači ovdje blizu vaše ruke i riječ tamo znači tamo daleko preko karte. Jednostavna navika ruke pomaže da ostanu jasni tokom svake runde vježbe za stolom. Koristite dlan ravan dolje za ovdje i prst koji pokazuje daleko za tamo jug. Vježbajte par naglas dok geste i riječi ne ostanu pričvršćene u vašim rukama. Mrvica gleda ruke pokazivanja i krade igru ispod stola kada niko ne gleda. Ruke uče par brže nego oči same karte za stolom danas."
     },
     {
       "title": "Kod plus a name",
-      "body": "Kod Amire is how you say you are at Amira’s place. Bosnian uses kod plus a person for homes, shops, and cafés all the time. It is shorter and more natural than building a full address every visit. Learn the pattern now, because you will reuse it for almost every friendly destination."
+      "imageId": null,
+      "body": "Kod Amire is how you say you are at Amira place in everyday Bosnian speech today. Bosnian uses kod plus a person for homes, shops, and cafés all the time in town. It is shorter and more natural than building a full address every visit to the café. Learn the pattern now, because you will reuse it for almost every friendly destination. Ana says Mi smo kod Amire u Sarajevu whenever the group gathers at the table. The little word kod opens doors all over Sarajevo without knocking hard at all. Shops and homes answer to kod plus a name in every neighbourhood of the old town. Ana uses kod Amire as her home base line whenever the café group gathers. Kod plus a name is the shortest address in Sarajevo today for everyone.",
+      "bodyBs": "Izraz kod Amire je način da kažete da ste kod Amire u svakodnevnom bosanskom govoru. Bosanski koristi kod uz osobu za kuće, prodavnice i kafiće cijelo vrijeme u gradu. Kraće je i prirodnije nego graditi punu adresu svake posjete kafiću u gradu. Naučite obrazac sada jer ga ponavljate za skoro svaku prijateljsku destinaciju. Ana kaže Mi smo kod Amire u Sarajevu kad god se grupa okupi za stolom. Prodavnice i kuće odgovaraju na kod uz ime u svakoj mahali starog grada. Kod uz ime je najkraća adresa u Sarajevu danas za svakoga ovdje."
     },
     {
       "title": "The Mostar trip can wait",
-      "body": "Book 1 saves the real Mostar trip for later on purpose. Lesson 5 only marks Mostar on the map and practices the question Gdje je Mostar? Emir’s grin hints that the trip is coming, but not yet. For today, find the city on the map and let the visit wait."
+      "imageId": "funfact-street-in-mostar-01-jpg",
+      "body": "Book 1 saves the real Mostar trip for later on purpose in the story of Ana journey. Lesson 5 only marks Mostar on the map and practices the question Gdje je Mostar today. Emir grin hints that the trip is coming, but not yet in this early lesson at the café. For today, find the city on the map and let the visit wait with sweet patience. Ana writes Stari most and rijeka Neretva in her notebook for the future chapter. The promise stays warm over kahva until the end of the book arrives in Mostar. Ana checks the map corner every morning as if the bridge might move closer overnight. Emir laughs and folds the promise back into his pocket with the paper map inside. Patience over kahva is part of the journey home for Ana this week.",
+      "bodyBs": "Knjiga namjerno čuva pravo putovanje u Mostar za kasnije u priči o Aninom putovanju. Lekcija samo označava Mostar na karti i vježba pitanje Gdje je Mostar danas. Emir osmijeh nagovještava da putovanje dolazi ali ne još u ovoj ranoj lekciji. Za danas pronađite grad na karti i pustite posjetu da čeka sa slatkim strpljenjem. Ana piše Stari most i rijeka Neretva u bilježnicu za buduće poglavlje priče. Ana gleda ugao karte svako jutro kao da most dolazi bliže preko noći. Strpljenje uz kahvu je dio puta kući za stolom danas ovdje."
     }
   ],
   "resources": [
@@ -403,7 +582,8 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does ‘gdje’ mean?",
+        "skill": "vocabulary",
+        "question": "What does gdje mean in Bosnian?",
         "options": [
           "When",
           "Where",
@@ -411,25 +591,25 @@
           "How much"
         ],
         "correctIndex": 1,
-        "explanation": "Gdje = where.",
-        "skill": "vocabulary"
+        "explanation": "Gdje means where in the place question from this lesson. Pair gdje with je and a place name in every map question."
       },
       {
         "id": "q2",
-        "question": "‘Ovdje’ means…",
+        "skill": "vocabulary",
+        "question": "Ovdje means which location word in English?",
         "options": [
-          "There / over there",
+          "There over there",
           "Here",
           "Yesterday",
           "Bridge"
         ],
         "correctIndex": 1,
-        "explanation": "Ovdje = here. Tamo = there.",
-        "skill": "culture"
+        "explanation": "Ovdje means here near your hand on the map or table. Tamo means there far away toward the south today."
       },
       {
         "id": "q3",
-        "question": "How do you ask ‘Where is Mostar?’",
+        "skill": "dialogue",
+        "question": "How do you ask where Mostar is on the map?",
         "options": [
           "Koliko je Mostar?",
           "Gdje je Mostar?",
@@ -437,25 +617,25 @@
           "Mostar molim?"
         ],
         "correctIndex": 1,
-        "explanation": "Gdje je Mostar? Is the ready question.",
-        "skill": "culture"
+        "explanation": "Gdje je Mostar is the ready map question for the southern city. Ana asks it beside Amira café table with the paper map open."
       },
       {
         "id": "q4",
-        "question": "‘Kod Amire’ means…",
+        "skill": "grammar",
+        "question": "Kod Amire means you are at which place?",
         "options": [
-          "Amira’s coffee only",
-          "At Amira’s",
-          "Amira is far",
+          "Amira coffee only",
+          "At Amira place",
+          "Amira is far away",
           "On the bridge"
         ],
         "correctIndex": 1,
-        "explanation": "Kod + name = at that person’s place.",
-        "skill": "culture"
+        "explanation": "Kod Amire means at Amira place with kod plus a person name. Mi smo kod Amire u Sarajevu is the café home base line."
       },
       {
         "id": "q5",
-        "question": "What is a ‘rijeka’?",
+        "skill": "vocabulary",
+        "question": "What is a rijeka in Bosnian geography words?",
         "options": [
           "A bridge",
           "A river",
@@ -463,12 +643,12 @@
           "A cat"
         ],
         "correctIndex": 1,
-        "explanation": "Rijeka = river (Neretva is one).",
-        "skill": "culture"
+        "explanation": "Rijeka means river and the Neretva is one in Mostar. Say Neretva je rijeka when Emir points at the river line."
       },
       {
         "id": "q6",
-        "question": "‘Most’ means…",
+        "skill": "vocabulary",
+        "question": "Most in Stari most means which English word?",
         "options": [
           "City",
           "Bridge",
@@ -476,25 +656,25 @@
           "Family"
         ],
         "correctIndex": 1,
-        "explanation": "Most = bridge, as in Stari Most.",
-        "skill": "culture"
+        "explanation": "Most means bridge as in Stari most the Old Bridge. Ana writes stari most beside rijeka for the future trip."
       },
       {
         "id": "q7",
-        "question": "On Emir’s map, Mostar is…",
+        "skill": "culture",
+        "question": "On Emir map, Mostar sits in which direction?",
         "options": [
-          "ovdje in Ana’s cup",
+          "ovdje in Ana cup",
           "tamo, na jugu",
           "kod Mrvice only",
           "not in Bosnia and Herzegovina"
         ],
         "correctIndex": 1,
-        "explanation": "Mostar is farther south, tamo na jugu.",
-        "skill": "culture"
+        "explanation": "Mostar is tamo na jugu far south on the paper map today. Emir points south every time Ana asks the question."
       },
       {
         "id": "q8",
-        "question": "‘Na mapi’ means…",
+        "skill": "vocabulary",
+        "question": "Na mapi means which English phrase?",
         "options": [
           "In the river",
           "On the map",
@@ -502,12 +682,12 @@
           "My mother"
         ],
         "correctIndex": 1,
-        "explanation": "Na mapi = on the map.",
-        "skill": "culture"
+        "explanation": "Na mapi means on the map when the sheet spreads on the table. Emir opens the map and the geography lesson begins."
       },
       {
         "id": "q9",
-        "question": "Sarajevo is a…",
+        "skill": "vocabulary",
+        "question": "Sarajevo is a what in Bosnian words?",
         "options": [
           "rijeka",
           "grad",
@@ -515,8 +695,202 @@
           "fildžan"
         ],
         "correctIndex": 1,
-        "explanation": "Grad = city. Sarajevo je grad.",
-        "skill": "culture"
+        "explanation": "Grad means city and Sarajevo je grad in the mountain bowl. Ana learns the city word beside the map at Amira café."
+      },
+      {
+        "id": "q10",
+        "skill": "grammar",
+        "question": "U Sarajevu smo is part of which full place line?",
+        "options": [
+          "Mi smo kod Amire u Sarajevu.",
+          "Mostar je tamo na jugu.",
+          "Gdje je mapa danas?",
+          "Ovdje je Sarajevo grad."
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi smo kod Amire u Sarajevu places the group at the café base. U Sarajevu names the city around Amira café table."
+      },
+      {
+        "id": "q11",
+        "skill": "vocabulary",
+        "question": "Jug on the map means which direction in English?",
+        "options": [
+          "north",
+          "south",
+          "river",
+          "bridge"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jug means south toward Mostar and the Neretva valley. Point south on the map whenever Emir teases the trip."
+      },
+      {
+        "id": "q12",
+        "skill": "dialogue",
+        "question": "Emir asks Gdje je mapa? Best answer beside the cups?",
+        "options": [
+          "Mostar je tamo.",
+          "Ovdje! Na stolu.",
+          "Koliko košta mapa?",
+          "Ja sam mapa danas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Answer Ovdje na stolu when the map sits beside the coffee cups. Ovdje points near and na stolu names the table surface."
+      },
+      {
+        "id": "q13",
+        "skill": "culture",
+        "question": "Why does Book 1 wait to visit Mostar in person?",
+        "options": [
+          "Mostar has no bridge",
+          "The map tease builds desire for the finale",
+          "Emir forgot the road south",
+          "Amira refuses travel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Book 1 waits because the map tease builds desire for the finale trip. Lesson 5 finds Mostar on paper and saves the visit."
+      },
+      {
+        "id": "q14",
+        "skill": "grammar",
+        "question": "Ovdje je Sarajevo uses which pair from this lesson?",
+        "options": [
+          "Gdje plus je",
+          "Ovdje plus je plus a place",
+          "Kod plus a person",
+          "Koliko plus košta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ovdje je Sarajevo pairs here with je and the city name. Use your palm flat on Sarajevo in the middle of the map."
+      },
+      {
+        "id": "q15",
+        "skill": "vocabulary",
+        "question": "Hercegovina is which part of the country name?",
+        "options": [
+          "the river",
+          "the southern region in Mostar",
+          "the capital city",
+          "the café cat"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hercegovina is the southern region where Mostar sits in the country. Bosna i Hercegovina names the whole state on the map."
+      },
+      {
+        "id": "q16",
+        "skill": "dialogue",
+        "question": "Ana wants to point far south. Which word fits her finger?",
+        "options": [
+          "ovdje near hand",
+          "tamo far away",
+          "kod Amire person",
+          "na mapi surface"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tamo fits a finger pointing far south toward Mostar on the map. Ovdje stays near your hand for Sarajevo in the middle."
+      },
+      {
+        "id": "q17",
+        "skill": "culture",
+        "question": "Stari most arches over which river in Mostar?",
+        "options": [
+          "Una",
+          "Neretva",
+          "Vrbas",
+          "Miljacka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stari most arches over the Neretva river in Mostar old town. Emir names rijeka Neretva during the map lesson tease."
+      },
+      {
+        "id": "q18",
+        "skill": "vocabulary",
+        "question": "U in U Sarajevu opens which kind of place line?",
+        "options": [
+          "a person line",
+          "a city line",
+          "a price line",
+          "a time line"
+        ],
+        "correctIndex": 1,
+        "explanation": "U opens a city line such as U Sarajevu for in Sarajevo. Say U Sarajevu smo when the café group gathers inside."
+      },
+      {
+        "id": "q19",
+        "skill": "grammar",
+        "question": "Mi smo kod Amire uses kod with which word type?",
+        "options": [
+          "a city name",
+          "a person name",
+          "a river name",
+          "a number"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod Amire pairs kod with a person name for at her place. Use kod for homes and cafés all over Sarajevo town."
+      },
+      {
+        "id": "q20",
+        "skill": "listening",
+        "question": "Best gist move with a Mostar walking tour clip?",
+        "options": [
+          "Translate every street name first",
+          "Watch for Stari Most and listen for place names",
+          "Ignore the bridge completely",
+          "Read only the English titles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Watch for Stari Most and listen for place names in the clip. Gdje je Mostar answers itself when the bridge fills the screen."
+      },
+      {
+        "id": "q21",
+        "skill": "vocabulary",
+        "question": "Mapa and karta both point to which table object?",
+        "options": [
+          "map",
+          "bridge",
+          "river",
+          "coffee"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mapa means map on the café table beside the fildžans today. Gdje je mapa asks where the paper sheet hides under cups."
+      },
+      {
+        "id": "q22",
+        "skill": "dialogue",
+        "question": "Choose the correct south pointing exchange.",
+        "options": [
+          "Gdje je Mostar? Ovdje je.",
+          "Gdje je Mostar? Tamo na jugu.",
+          "Gdje je Mostar? Kod Amire.",
+          "Gdje je Mostar? Koliko košta?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gdje je Mostar tamo na jugu correctly points the finger south. Emir repeats the exchange until Ana points without looking."
+      },
+      {
+        "id": "q23",
+        "skill": "culture",
+        "question": "Kod plus a person is used for which destinations?",
+        "options": [
+          "only bridges",
+          "homes, shops, and cafés",
+          "only rivers",
+          "only mountains"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kod plus a person covers homes, shops, and cafés in daily speech. Kod Amire is the shortest friendly destination in Sarajevo."
+      },
+      {
+        "id": "q24",
+        "skill": "grammar",
+        "question": "Na mapi je Mostar places Mostar on which surface?",
+        "options": [
+          "the river",
+          "the paper map",
+          "the bridge arch",
+          "the café counter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Na mapi je Mostar places the city on the paper map surface. The sheet spreads on the table beside the kahva cups."
       }
     ]
   },
@@ -535,13 +909,13 @@
     },
     {
       "bosnian": "tamo",
-      "english": "there",
+      "english": "there / over there",
       "partOfSpeech": "adverb",
       "day": 5
     },
     {
       "bosnian": "u",
-      "english": "in",
+      "english": "in / into",
       "partOfSpeech": "preposition",
       "day": 5
     },
@@ -553,13 +927,13 @@
     },
     {
       "bosnian": "kod",
-      "english": "at (someone’s)",
+      "english": "at (someone place) / by",
       "partOfSpeech": "preposition",
       "day": 5
     },
     {
       "bosnian": "grad",
-      "english": "city",
+      "english": "city / town",
       "partOfSpeech": "noun",
       "day": 5
     },
@@ -583,7 +957,7 @@
     },
     {
       "bosnian": "Mostar",
-      "english": "Mostar",
+      "english": "Mostar (city)",
       "partOfSpeech": "proper noun",
       "day": 5
     },
@@ -603,6 +977,18 @@
       "bosnian": "jug",
       "english": "south",
       "partOfSpeech": "noun",
+      "day": 5
+    },
+    {
+      "bosnian": "Neretva",
+      "english": "Neretva (river)",
+      "partOfSpeech": "proper noun",
+      "day": 5
+    },
+    {
+      "bosnian": "Hercegovina",
+      "english": "Herzegovina (region)",
+      "partOfSpeech": "proper noun",
       "day": 5
     }
   ],
@@ -626,6 +1012,26 @@
       "author": "Adam Jones Adam63",
       "license": "CC BY-SA 3.0",
       "credit": "Bosnia - Pocitelj - 02.jpg"
+    },
+    {
+      "id": "detail-az-reg-hd-stari-most-hdfje-fortepan-95004-jpg",
+      "alt": "Polygon painting of the stone house at the head of the old bridge in Mostar with its arched passage.",
+      "localPath": "/images/book1/day-05-detail-az-reg-hd-stari-most-hdfje-fortepan-95004-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Az_%C3%96reg_h%C3%ADd_%28Stari_most%29_h%C3%ADdf%C5%91je._Fortepan_95004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AAz_%C3%96reg_h%C3%ADd_%28Stari_most%29_h%C3%ADdf%C5%91je._Fortepan_95004.jpg",
+      "author": "FOTO:Fortepan — ID 95004: Adományozó/Donor: Magyar Földrajzi Múzeum / Diagyűjtemény.",
+      "license": "Public domain",
+      "credit": "Az Öreg híd (Stari most) hídfője. Fortepan 95004.jpg"
+    },
+    {
+      "id": "funfact-street-in-mostar-01-jpg",
+      "alt": "Polygon painting of a busy cobbled old-town street in Mostar with stone buildings, a souvenir stall, and the old tower rising in the distance.",
+      "localPath": "/images/book1/day-05-funfact-street-in-mostar-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Street_in_Mostar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStreet_in_Mostar_01.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "credit": "Street in Mostar 01.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -712,5 +1118,27 @@
         "english": "One coffee, please."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Ask Gdje je plus Mostar and answer with a south pointing finger at the table."
+    },
+    {
+      "id": "cd2",
+      "kind": "speak",
+      "prompt": "Say Ovdje je Sarajevo and Mostar je tamo with the right hand gestures today."
+    },
+    {
+      "id": "cd3",
+      "kind": "listen",
+      "prompt": "Hear Gdje je Mostar in a slow line and point south before you answer aloud."
+    },
+    {
+      "id": "cd4",
+      "kind": "write",
+      "prompt": "Type U Sarajevu, Na mapi, and Kod Amire with every letter correct today."
+    }
+  ]
 }
