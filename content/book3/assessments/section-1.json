@@ -1,0 +1,578 @@
+{
+  "id": "book3-section-1",
+  "book": 3,
+  "kind": "section",
+  "section": 1,
+  "coversDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "title": "Section 1 test",
+  "titleEn": "Section 1 test · Confident conversation and writing",
+  "intro": "This test covers lessons 1 to 7 and the register choices taught in those lessons. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "match",
+      "question": "Vi ste",
+      "options": [
+        "you are (informal)",
+        "you are (formal)",
+        "I am",
+        "we are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vi ste is the formal you are form that you use with a new guest or an official person.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q2",
+      "part": "match",
+      "question": "općina",
+      "options": [
+        "envelope",
+        "signature",
+        "municipality",
+        "date"
+      ],
+      "correctIndex": 2,
+      "explanation": "Općina means municipality and it is the office that receives your formal letter.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q3",
+      "part": "match",
+      "question": "izvinite",
+      "options": [
+        "slowly",
+        "just a moment",
+        "please repeat",
+        "excuse me (formal)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Izvinite is the formal excuse me that opens a polite repair at a busy counter.",
+      "skill": "vocabulary",
+      "remediationDay": 3
+    },
+    {
+      "id": "q4",
+      "part": "match",
+      "question": "halo",
+      "options": [
+        "hello (on the phone)",
+        "goodbye",
+        "thank you",
+        "welcome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Halo is the hello you say when you answer or open a telephone call.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q5",
+      "part": "gap",
+      "question": "Vi _____ našu ulicu dobro.",
+      "options": [
+        "znaš",
+        "znam",
+        "znate",
+        "znamo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vi znate is the formal you know form and it matches Vi in this sentence.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q6",
+      "part": "gap",
+      "question": "Poštovana _____, pišem Vam ovo pismo danas ujutro.",
+      "options": [
+        "gospodine",
+        "gospodin",
+        "gospođa",
+        "gospođo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Poštovana goes with gospođo because the formal letter opening addresses a woman respectfully.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q7",
+      "part": "gap",
+      "question": "Molim Vas, _____ posljednju rečenicu polako za mene.",
+      "options": [
+        "ponovite",
+        "ponovi",
+        "ponoviti",
+        "ponavljam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Molim Vas ponovite softens the formal repeat command so a fast clerk slows down politely.",
+      "skill": "grammar",
+      "remediationDay": 3
+    },
+    {
+      "id": "q8",
+      "part": "gap",
+      "question": "Dolazim _____ juna i odlazim sedmog juna ujutro.",
+      "options": [
+        "peti",
+        "petom",
+        "peta",
+        "petog"
+      ],
+      "correctIndex": 3,
+      "explanation": "Petog juna is the arrival date form you use when you confirm a June booking by phone.",
+      "skill": "grammar",
+      "remediationDay": 4
+    },
+    {
+      "id": "q9",
+      "part": "talk",
+      "question": "Ana: Zdravo, Amira! Ti znaš moj stol. Amira: _____.",
+      "options": [
+        "Zdravo, Ana! Ti želiš kahvu danas.",
+        "Dobar dan, gospođo. Vi želite čaj danas.",
+        "Doviđenja, Ana. Vi ste nova gošća ovdje.",
+        "Hvala Vam. Vaš odgovor čitam sutra ujutro."
+      ],
+      "correctIndex": 0,
+      "explanation": "Amira is a close friend so she answers with zdravo and informal ti forms warmly.",
+      "skill": "dialogue",
+      "remediationDay": 1
+    },
+    {
+      "id": "q10",
+      "part": "talk",
+      "question": "Ana: _____. Amira: Dobro počinješ, Ana.",
+      "options": [
+        "Zdravo, gospodine, pišem ti ovo pismo danas.",
+        "Dobro jutro, gospođo, želiš li kahvu danas?",
+        "Poštovani gospodine, pišem Vam ovo pismo danas.",
+        "Poštovana gospodine, vidim ti adresu ovdje."
+      ],
+      "correctIndex": 2,
+      "explanation": "A formal letter to a man opens with Poštovani gospodine and capital Vam inside the sentence.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q11",
+      "part": "talk",
+      "question": "Službenik govori brzo za šalterom. Ana: _____.",
+      "options": [
+        "Ti govoriš brzo i dalje. Ja radim zapis u bilježnicu.",
+        "Izvinite, molim Vas. Govorite polako, nisam razumjela sve.",
+        "Hvala Vam. Doviđenja, želim Vam ugodan dan danas.",
+        "Vi znate adresu kafića i Vi želite čaj sada."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana softens the fast clerk with izvinite and molim Vas before she asks him to speak slowly.",
+      "skill": "dialogue",
+      "remediationDay": 3
+    },
+    {
+      "id": "q12",
+      "part": "talk",
+      "question": "Recepcija: Dobar dan. Ovdje je recepcija hotela kod rijeke. Ana: _____.",
+      "options": [
+        "Zdravo, Amira, ti želiš kahvu odmah danas.",
+        "Doviđenja. Hvala Vam na pomoći tokom poziva danas.",
+        "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+        "Dobar dan. Ovdje govori Ana iz Sarajeva danas."
+      ],
+      "correctIndex": 3,
+      "explanation": "On the phone Ana identifies herself with ovdje govori Ana before she begins the booking request.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "lična karta",
+      "options": [
+        "deadline",
+        "identity card",
+        "queue",
+        "counter window"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lična karta means identity card and you bring it to the counter with your document.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "zapisnik",
+      "options": [
+        "agenda",
+        "proposal",
+        "schedule",
+        "minutes (record of a meeting)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zapisnik is the written minutes that record every decision from the café meeting.",
+      "skill": "vocabulary",
+      "remediationDay": 6
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "Vi znate",
+      "options": [
+        "you know (formal)",
+        "you know (informal)",
+        "we know",
+        "they know"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vi znate is the formal you know form that matches Vi rather than ti.",
+      "skill": "grammar",
+      "remediationDay": 7
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "Vaš",
+      "options": [
+        "my",
+        "his",
+        "your (formal, in a letter)",
+        "your (informal, to a friend)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vaš with a capital letter is the formal your form used inside a polite letter.",
+      "skill": "grammar",
+      "remediationDay": 7
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "predmet",
+      "options": [
+        "subject (of a letter)",
+        "date",
+        "address",
+        "envelope"
+      ],
+      "correctIndex": 0,
+      "explanation": "Predmet names the subject of your letter so an office clerk knows the request quickly.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "Možete li ponoviti",
+      "options": [
+        "Can you speak louder?",
+        "Can you repeat that?",
+        "Do you know that word?",
+        "Will you write that down?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Možete li ponoviti politely asks a formal listener to repeat the last sentence slowly.",
+      "skill": "vocabulary",
+      "remediationDay": 3
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "slovo po slovo",
+      "options": [
+        "day by day",
+        "step by step",
+        "word by word",
+        "letter by letter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slovo po slovo means letter by letter when you spell a name slowly over the phone.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "pečat",
+      "options": [
+        "signature",
+        "form",
+        "stamp / seal",
+        "receipt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pečat is the official stamp that a clerk puts on your paper at the counter.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Vaš rok je do petka u _____.",
+      "options": [
+        "podna",
+        "podne",
+        "podnu",
+        "podnem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vaš rok je do petka u podne gives the deadline as Friday at noon in the lesson.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Predlažem _____ gradom sutra ujutro poslije kahve.",
+      "options": [
+        "šetnja",
+        "šetnje",
+        "šetnju",
+        "šetnji"
+      ],
+      "correctIndex": 2,
+      "explanation": "Predlažem takes šetnju gradom because the proposed walk is the object of the verb.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Ti si moj prijatelj i ti _____ ovaj kafić dobro.",
+      "options": [
+        "znaš",
+        "znate",
+        "zna",
+        "znamo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ti znaš matches ti si because both informal forms travel together toward a close friend.",
+      "skill": "grammar",
+      "remediationDay": 7
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "_____ Vam ovo pismo danas iz našeg kafića.",
+      "options": [
+        "Pišeš",
+        "Pišete",
+        "Piše",
+        "Pišem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pišem Vam keeps capital Vam because the formal letter addresses one respected reader.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Molim Vas da mi _____ dokument poštom danas ovdje.",
+      "options": [
+        "pošalješ",
+        "pošaljete",
+        "pošalje",
+        "pošaljemo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Molim Vas da mi pošaljete uses the formal present form after da in the polite request.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Tražim riječ za papir s pečatom ureda danas ovdje. To je _____.",
+      "options": [
+        "pečat",
+        "potpis",
+        "potvrda",
+        "rok"
+      ],
+      "correctIndex": 2,
+      "explanation": "Potvrda is the paper with an office seal and signature that the clerk describes in the lesson.",
+      "skill": "vocabulary",
+      "remediationDay": 3
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Moje ime je Ana. Pišem ga _____ A n a.",
+      "options": [
+        "dan po dan",
+        "slovo po slovo",
+        "korak po korak",
+        "strana po strana"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana spells her name slovo po slovo so reception can write every letter correctly.",
+      "skill": "grammar",
+      "remediationDay": 4
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Sljedeći broj je dvadeset i tri kod _____.",
+      "options": [
+        "šaltera",
+        "šalter",
+        "šalteru",
+        "šalteri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kod šaltera uses the form after kod when the next number is called at the counter.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Ana: Izvinite, molim Vas. Gdje je šalter broj tri ovdje? Službenik: _____.",
+      "options": [
+        "Šalter broj tri je desno pored vrata ovdje danas.",
+        "Vaš termin je u petak u osam sati ujutro ovdje.",
+        "Sljedeći broj je dvadeset i tri kod šaltera danas.",
+        "Rok za predaju je u petak ujutro ovdje."
+      ],
+      "correctIndex": 0,
+      "explanation": "The clerk answers the where question by placing counter three on the right beside the door.",
+      "skill": "dialogue",
+      "remediationDay": 5
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Dobar dan svima. Šta prvo radimo na sastanku danas? Emir: _____.",
+      "options": [
+        "Ti kasniš danas i ti želiš kahvu odmah ovdje.",
+        "Predlažem šetnju gradom sutra ujutro poslije kahve.",
+        "Počinjemo sastanak. Prvo čitamo dnevni red naglas svima.",
+        "Šetnja počinje kod kapije sutra ujutro u devet sati."
+      ],
+      "correctIndex": 2,
+      "explanation": "A café meeting opens by reading the agenda aloud before any proposal reaches the table.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Na večeri vježbe Amira kaže: Sada govoriš s novim gostom. Ana: _____.",
+      "options": [
+        "Zdravo, Emire! Ti znaš moj stol i ti sjediš pored mene.",
+        "Halo, dobar dan. Ovdje govori Ana iz Sarajeva danas.",
+        "Poštovani gospodine, pišem Vam ovo pismo danas ujutro.",
+        "Dobar dan! Vi ste dobrodošli u naš kafić danas."
+      ],
+      "correctIndex": 3,
+      "explanation": "A new guest receives dobar dan and Vi forms during the register drill at the café.",
+      "skill": "dialogue",
+      "remediationDay": 7
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Ana piše formalnu zahvalu novom gostu iz kafića. Koja rečenica je pravilna?",
+      "options": [
+        "Hvala ti na pomoći u našem kafiću danas.",
+        "Vidim te kod vrata kafića svako jutro danas.",
+        "Vaš kafić je lijep i tvoj čaj je vruć danas.",
+        "Hvala Vam na pomoći u našem kafiću danas."
+      ],
+      "correctIndex": 3,
+      "explanation": "Formal thanks to a new guest uses capital Vam rather than informal ti forms.",
+      "skill": "grammar",
+      "remediationDay": 7
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Ana završava pismo općini i zatvara kovertu. Šta kaže na kraju?",
+      "options": [
+        "S poštovanjem, Ana. Ja zatvaram kovertu danas polako.",
+        "Zdravo, općino. Ti držiš moju kovertu ovdje danas.",
+        "Halo, općino. Želim rezervisati sobu ovdje danas.",
+        "Unaprijed Vam hvala. Ti si moj prijatelj u kafiću danas."
+      ],
+      "correctIndex": 0,
+      "explanation": "A tidy formal letter closes with S poštovanjem before Ana signs and seals the envelope.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Ana: Tražim riječ za papir s mojim brojem telefona danas. Službenik: _____.",
+      "options": [
+        "To je potvrda. Vi pijete kahvu polako u kafiću danas.",
+        "To je pečat. Vi stavljate pečat na sto ovdje danas.",
+        "To je obrazac. Vi popunjavate obrazac olovkom ovdje.",
+        "To je koverta. Vi zatvarate kovertu polako danas ovdje."
+      ],
+      "correctIndex": 2,
+      "explanation": "The clerk answers the description by naming the form and telling Ana to fill it in.",
+      "skill": "listening",
+      "remediationDay": 3
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Ana želi provjeriti datum kod recepcije. Ana: _____.",
+      "options": [
+        "Dolazim petog juna i odlazim sedmog juna ujutro.",
+        "Ponavljam datum. Peti juni do sedmog juna, je li tako?",
+        "Moje ime je Ana i pišem ga slovo po slovo danas.",
+        "Hvala Vam na pomoći tokom ovog telefonskog poziva danas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana repeats the arrival dates and asks je li tako so reception can confirm them.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Ana čita sažetak odluka na kraju sastanka. Šta kaže svima?",
+      "options": [
+        "Počinjemo sastanak u kafiću danas ujutro ovdje.",
+        "Prvo čitamo dnevni red naglas svima danas ovdje.",
+        "Predlažem šetnju gradom sutra ujutro poslije kahve.",
+        "Odlučili smo da šetnja počinje sutra ujutro kod kapije."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ana closes the meeting by reading the shared decision that the walk begins tomorrow morning.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    }
+  ]
+}

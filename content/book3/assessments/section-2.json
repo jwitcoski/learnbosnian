@@ -1,0 +1,578 @@
+{
+  "id": "book3-section-2",
+  "book": 3,
+  "kind": "section",
+  "section": 2,
+  "coversDays": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "title": "Section 2 test",
+  "titleEn": "Section 2 test · News, podcasts, songs and film",
+  "intro": "This test covers lessons 8 to 14 and the media listening taught in those lessons. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "match",
+      "question": "vijesti",
+      "options": [
+        "news",
+        "headline",
+        "weather report",
+        "traffic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vijesti means the news bulletin that Ana listens to on the radio each morning.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q2",
+      "part": "match",
+      "question": "epizoda",
+      "options": [
+        "recording",
+        "episode",
+        "interview",
+        "story"
+      ],
+      "correctIndex": 1,
+      "explanation": "Epizoda is one episode of the podcast about streets and places in the city.",
+      "skill": "vocabulary",
+      "remediationDay": 9
+    },
+    {
+      "id": "q3",
+      "part": "match",
+      "question": "refren",
+      "options": [
+        "verse of a song",
+        "melody",
+        "chorus",
+        "rhythm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Refren is the returning chorus that guests sing together in the warm café.",
+      "skill": "vocabulary",
+      "remediationDay": 10
+    },
+    {
+      "id": "q4",
+      "part": "match",
+      "question": "titlovi",
+      "options": [
+        "dialogue",
+        "scene",
+        "character",
+        "subtitles"
+      ],
+      "correctIndex": 3,
+      "explanation": "Titlovi are the subtitles that Ana leaves switched off during the film tonight.",
+      "skill": "vocabulary",
+      "remediationDay": 11
+    },
+    {
+      "id": "q5",
+      "part": "gap",
+      "question": "U Sarajevu pada _____ danas ujutro ovdje.",
+      "options": [
+        "kiše",
+        "kiša",
+        "kišu",
+        "kiši"
+      ],
+      "correctIndex": 1,
+      "explanation": "U Sarajevu pada kiša puts place first and uses kiša as the subject of pada.",
+      "skill": "grammar",
+      "remediationDay": 8
+    },
+    {
+      "id": "q6",
+      "part": "gap",
+      "question": "Voditelj kaže da podcast traje trideset _____ danas.",
+      "options": [
+        "minuta",
+        "minutu",
+        "minutom",
+        "minuti"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trideset minuta is the number chunk for how long the city podcast recording lasts.",
+      "skill": "grammar",
+      "remediationDay": 9
+    },
+    {
+      "id": "q7",
+      "part": "gap",
+      "question": "_____ pije Amira svako jutro u malom kafiću ovdje.",
+      "options": [
+        "Kahva",
+        "Kahve",
+        "Kahvu",
+        "Kahvi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kahvu pije Amira fronts the coffee object while Amira remains the person who drinks.",
+      "skill": "grammar",
+      "remediationDay": 10
+    },
+    {
+      "id": "q8",
+      "part": "gap",
+      "question": "Ana piše _____ nakon svake scene u maloj sali.",
+      "options": [
+        "bilježka",
+        "bilješke",
+        "bilješki",
+        "bilješku"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ana writes a bilješku after each scene so gist notes hold people places and actions.",
+      "skill": "grammar",
+      "remediationDay": 11
+    },
+    {
+      "id": "q9",
+      "part": "talk",
+      "question": "Ana prepričava vijesti Emiru za doručkom. Koji početak prepričavanja je pravilan?",
+      "options": [
+        "Na kraju je škola počela kasnije zbog snijega danas.",
+        "Prvo je pala kiša nad gradom cijelo jutro danas.",
+        "Zatim je autobus kasnio dvadeset minuta zbog gužve.",
+        "Temperatura je ispod nule i snijeg pokriva ulice gore."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana retells the morning in order and begins with prvo and the rain that fell first.",
+      "skill": "listening",
+      "remediationDay": 8
+    },
+    {
+      "id": "q10",
+      "part": "talk",
+      "question": "Emir pita šta voditelj sada kaže o muzeju. Ana: _____.",
+      "options": [
+        "Voditelj je pitao za muzej pored parka i rijeke.",
+        "Ana zapisuje mjesta iz epizode u bilježnicu danas.",
+        "Voditelj kaže da muzej stoji pored parka i rijeke.",
+        "Gost kaže da stara kapija stoji kod trga danas ovdje."
+      ],
+      "correctIndex": 2,
+      "explanation": "Voditelj kaže da reports the present statement about the museum beside the park clearly.",
+      "skill": "listening",
+      "remediationDay": 9
+    },
+    {
+      "id": "q11",
+      "part": "talk",
+      "question": "Amira: Pjevajte tiho pored mene i pratite ritam prstima po stolu. Ana: _____.",
+      "options": [
+        "Slušam najprije jedan stih pa se pridružujem refrenu tiho.",
+        "Pjevam glasno sama prije prvog stiha večeras ovdje.",
+        "Svi gosti čitaju novine za stolom tokom pjesme večeras.",
+        "Melodija prestaje prije refrena u toplom kafiću večeras."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ana listens through one verse first and then joins the returning chorus quietly.",
+      "skill": "listening",
+      "remediationDay": 10
+    },
+    {
+      "id": "q12",
+      "part": "talk",
+      "question": "Glumac u sceni pita prijatelja za zdravlje. Prijatelj odgovara: Dobro sam, hvala ti. Glumac najprije kaže: _____.",
+      "options": [
+        "Hvala ti. Vidimo se sutra ujutro ovdje.",
+        "Idemo kući nakon dugog dana u gradu.",
+        "Ne znam riječ za titlove u sali filma.",
+        "Kako si danas?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kako si is the everyday how are you chunk that Ana catches in the film dialogue.",
+      "skill": "dialogue",
+      "remediationDay": 11
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "mišljenje",
+      "options": [
+        "opinion",
+        "stance",
+        "evidence",
+        "headline"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mišljenje means opinion and Po mom mišljenju introduces the writers personal viewpoint.",
+      "skill": "vocabulary",
+      "remediationDay": 12
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "najava",
+      "options": [
+        "message",
+        "announcement",
+        "call",
+        "drive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Najava is the announcement that Ana repeats out loud for the driver in the car.",
+      "skill": "vocabulary",
+      "remediationDay": 13
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "dnevnik",
+      "options": [
+        "week",
+        "diary / journal",
+        "notebook",
+        "summary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dnevnik is the diary where Ana writes dated summaries of her media listening.",
+      "skill": "vocabulary",
+      "remediationDay": 14
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "saobraćaj",
+      "options": [
+        "temperature",
+        "rain",
+        "wind",
+        "traffic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saobraćaj means traffic and heavy traffic explains why the bus was late in the morning news.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "spomenik",
+      "options": [
+        "museum",
+        "park",
+        "monument",
+        "square"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spomenik is the monument beside the old gate that the podcast listeners visit.",
+      "skill": "vocabulary",
+      "remediationDay": 9
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "ritam",
+      "options": [
+        "voice",
+        "melody",
+        "words",
+        "rhythm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ritam is the steady beat that Ana follows with her fingers during the song.",
+      "skill": "vocabulary",
+      "remediationDay": 10
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "bilješka",
+      "options": [
+        "note",
+        "question",
+        "answer",
+        "word"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bilješka is the short gist note that Ana writes after every film scene.",
+      "skill": "vocabulary",
+      "remediationDay": 11
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "dokaz",
+      "options": [
+        "argument",
+        "opinion",
+        "evidence",
+        "stance"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dokaz is the evidence from a survey that helps readers test the column argument.",
+      "skill": "vocabulary",
+      "remediationDay": 12
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Turisti donose novac gradu _____ spavaju u hotelima i kupuju.",
+      "options": [
+        "jer",
+        "zato",
+        "međutim",
+        "na primjer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jer gives the reason because tourists sleep in hotels and buy things in town.",
+      "skill": "grammar",
+      "remediationDay": 12
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Promet je gust na putu prema Mostaru ovog _____.",
+      "options": [
+        "jutro",
+        "jutra",
+        "jutru",
+        "jutrom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ovog jutra is the announcement chunk that times the heavy traffic toward Mostar.",
+      "skill": "grammar",
+      "remediationDay": 13
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "U ponedjeljak sam _____ naslov kolumne o turizmu ujutro.",
+      "options": [
+        "čitao",
+        "čita",
+        "čitala",
+        "čitati"
+      ],
+      "correctIndex": 2,
+      "explanation": "U ponedjeljak sam čitala uses the feminine past form for Ana in her media diary.",
+      "skill": "grammar",
+      "remediationDay": 14
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Voditelj je rekao da šetnja počinje kod kapije _____.",
+      "options": [
+        "ujutro",
+        "ujutra",
+        "ujutru",
+        "jutrom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voditelj je rekao da reports the finished interview while počinje keeps the walk plan present.",
+      "skill": "grammar",
+      "remediationDay": 9
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Ana sluša pjesmu jednom bez pjevanja prije _____.",
+      "options": [
+        "refren",
+        "refrenu",
+        "refrenom",
+        "refrena"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prije refrena uses the form after prije because Ana listens once before the chorus.",
+      "skill": "grammar",
+      "remediationDay": 10
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Ne slažem se s autorom _____ što gužva smeta stanovnicima grada.",
+      "options": [
+        "zato",
+        "zato što",
+        "jer",
+        "međutim"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ne slažem se zato što gives polite disagreement with a reason about the crowds.",
+      "skill": "grammar",
+      "remediationDay": 12
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Najava kaže da će kiša padati sutra ujutro u _____.",
+      "options": [
+        "grad",
+        "grada",
+        "gradu",
+        "gradom"
+      ],
+      "correctIndex": 2,
+      "explanation": "Najava kaže da će kiša padati warns that rain will fall tomorrow morning in the city.",
+      "skill": "grammar",
+      "remediationDay": 13
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Zatim je autobus _____ dvadeset minuta zbog gužve.",
+      "options": [
+        "kasnio",
+        "kasni",
+        "kašnjenje",
+        "kasnilo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zatim je autobus kasnio retells the finished bus delay in past tense during breakfast.",
+      "skill": "grammar",
+      "remediationDay": 8
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Emir: Slažem se s piscem jer turisti donose novac gradu. Ana: _____.",
+      "options": [
+        "Zato stanovnici također žele mirne ulice tokom augusta.",
+        "Na primjer, stanovnici također žele mirne ulice tokom augusta.",
+        "Međutim, stanovnici također žele mirne ulice tokom augusta.",
+        "Jer stanovnici također žele mirne ulice tokom augusta."
+      ],
+      "correctIndex": 2,
+      "explanation": "Međutim turns against the praise of income because residents also want quiet streets.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana ponavlja najavu o gužvi naglas vozaču. Ana: _____.",
+      "options": [
+        "Vremenska prognoza obećava sunce na obali tokom cijelog dana.",
+        "Čujem najavu o gužvi kod Konjica ovog jutra danas.",
+        "Slušalac zove studio i postavlja pitanje voditelju danas.",
+        "Kiša će padati sutra ujutro u planinama oko puta."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana repeats the jam announcement out loud so the driver slows down near Konjic.",
+      "skill": "listening",
+      "remediationDay": 13
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Ana predstavlja dnevnik medija prijateljima u kafiću u subotu. Ana: _____.",
+      "options": [
+        "U ponedjeljak sam čitala kolumnu i pisala sam sažetak.",
+        "U srijedu sam slušala podcast o tržnicama i starim ulicama.",
+        "Pratila sam ritam prstima i pjevala sam refren tiho.",
+        "Prošle sedmice sam vodila dnevnik medija i bilježila sam svaki dan."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ana opens her Saturday presentation with the past frame for keeping the diary last week.",
+      "skill": "dialogue",
+      "remediationDay": 14
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Emir: A šta je s vremenom u planinama danas ovdje jutros? Ana: _____.",
+      "options": [
+        "Autobus kasni dvadeset minuta zbog gužve u gradu danas.",
+        "Voz stiže u osam sati na stanicu ujutro danas ovdje.",
+        "Temperatura je ispod nule i snijeg pokriva ulice gore.",
+        "Put je zatvoren kod rijeke poslije snijega danas ovdje."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana answers the mountain weather question with below zero temperatures and snow covered streets.",
+      "skill": "listening",
+      "remediationDay": 8
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Amira: Kako završava film i šta porodica radi na kraju? Ana: _____.",
+      "options": [
+        "Na kraju porodica večera zajedno i razgovara mirno kod kuće.",
+        "U početku film pokazuje porodicu za stolom u kuhinji.",
+        "Zatim glumac odlazi u grad i sreće starog prijatelja.",
+        "Glavni lik je išao kući umoran poslije posla u gradu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Na kraju closes the plot because the family dines together and talks calmly at home.",
+      "skill": "dialogue",
+      "remediationDay": 11
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Amira: Koja je glavna misao emisije o gradu u srijedu? Ana: _____.",
+      "options": [
+        "Zaključak kolumne zove čitaoce na mirnu raspravu zajedno.",
+        "Glavna misao emisije je život u starom gradu danas.",
+        "Najbolji primjer iz sedmice je pjesma iz kafića večeras.",
+        "Moje mišljenje o kolumni je mirno i uravnoteženo danas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Glavna misao names the main idea of the Wednesday programme about life in the old town.",
+      "skill": "dialogue",
+      "remediationDay": 14
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Amira: _____. Emir: Pisac navodi anketu s turistima u hotelima starog grada.",
+      "options": [
+        "Koji naslov obećava priču o turizmu u gradu danas?",
+        "Koji stav autor zauzima u posljednjem pasusu teksta danas?",
+        "S kojim piscem se slažeš ti danas za stolom kafića?",
+        "Koji dokaz nudi autor za ljetne poslove u gradu?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Amira asks for evidence about summer jobs and Emir answers with the survey of tourists.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Emir: Šta si čula u najavi jutros, Ana? Ana: _____.",
+      "options": [
+        "Voditelj najavljuje vijesti ujutro na početku naše vožnje.",
+        "Rekla sam ti da sam čula upozorenje o radovima danas.",
+        "Vremenska prognoza obećava sunce tokom cijelog dana na obali.",
+        "Slušalac pita voditelja o mirnom moru kod Neuma danas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana reports the roadworks warning with rekla sam ti da sam čula in past retelling.",
+      "skill": "listening",
+      "remediationDay": 13
+    }
+  ]
+}
