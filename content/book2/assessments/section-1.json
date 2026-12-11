@@ -1,0 +1,450 @@
+{
+  "id": "book2-section-1",
+  "book": 2,
+  "kind": "section",
+  "section": 1,
+  "coversDays": [1, 2, 3, 4, 5, 6, 7],
+  "title": "Section 1 test",
+  "titleEn": "Section 1 test · Telling yesterday",
+  "intro": "This test covers lessons 1 to 7. This test has 36 questions in three parts of twelve and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "match",
+      "question": "jučer",
+      "options": ["tomorrow", "yesterday", "today", "last week"],
+      "correctIndex": 1,
+      "explanation": "Jučer means yesterday and it places a finished action on the day before today.",
+      "skill": "vocabulary",
+      "remediationDay": 1
+    },
+    {
+      "id": "q2",
+      "part": "match",
+      "question": "karta",
+      "options": ["station", "driver", "bus", "ticket"],
+      "correctIndex": 3,
+      "explanation": "Karta means ticket and Emir bought two karte for the Travnik bus ride yesterday.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q3",
+      "part": "match",
+      "question": "pijaca",
+      "options": ["market", "bag", "price", "seller"],
+      "correctIndex": 0,
+      "explanation": "Pijaca means market and Markale market teaches prices and vegetables every busy morning.",
+      "skill": "culture",
+      "remediationDay": 3
+    },
+    {
+      "id": "q4",
+      "part": "match",
+      "question": "kuhinja",
+      "options": ["garden", "door", "kitchen", "table"],
+      "correctIndex": 2,
+      "explanation": "Kuhinja means kitchen and Mrvica slept in the café kuhinja before her morning escape.",
+      "skill": "vocabulary",
+      "remediationDay": 4
+    },
+    {
+      "id": "q5",
+      "part": "gap",
+      "question": "Ana je _____ Baščaršijom jučer prije podne sama.",
+      "options": ["hodao", "hodalo", "hodala", "hodale"],
+      "correctIndex": 2,
+      "explanation": "Ana is a feminine singular subject so the finished walking verb is hodala here.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q6",
+      "part": "gap",
+      "question": "Ti _____ radio jučer u prodavnici cijelo jutro ovdje.",
+      "options": ["si", "sam", "je", "smo"],
+      "correctIndex": 0,
+      "explanation": "Ti si is the past helper for you and it stands before radio in this sentence.",
+      "skill": "grammar",
+      "remediationDay": 1
+    },
+    {
+      "id": "q7",
+      "part": "gap",
+      "question": "Ana je _____ u Travnik autobusom jučer rano ujutro.",
+      "options": ["išao", "došao", "išle", "išla"],
+      "correctIndex": 3,
+      "explanation": "Ana is a feminine singular traveller so the finished going verb is išla here.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q8",
+      "part": "gap",
+      "question": "Emir je _____ hljeb i čaj jučer ujutro u gradu.",
+      "options": ["kupila", "kupio", "kupili", "kupile"],
+      "correctIndex": 1,
+      "explanation": "Emir is a masculine singular buyer so the finished buying verb is kupio here.",
+      "skill": "grammar",
+      "remediationDay": 3
+    },
+    {
+      "id": "q9",
+      "part": "talk",
+      "question": "Emir: Šta si radio jučer u staroj čaršiji? Ana: _____",
+      "options": [
+        "Ja sam hodao Baščaršijom jučer prije podne sam.",
+        "Ja sam hodala Baščaršijom jučer prije podne sama.",
+        "Ti si hodala Baščaršijom jučer prije podne sama.",
+        "Ja sam hodala Baščaršijom sutra prije podne sama."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana answers Emir with ja sam and hodala because she is the feminine speaker here.",
+      "skill": "dialogue",
+      "remediationDay": 1
+    },
+    {
+      "id": "q10",
+      "part": "talk",
+      "question": "Emir: Gdje si ti išla jučer autobusom rano ujutro? Ana: _____",
+      "options": [
+        "Ja sam išao u Travnik autobusom jučer rano ujutro sam.",
+        "Ja idem u Travnik autobusom jučer rano ujutro sama.",
+        "Ja sam išla u Travnik autobusom jučer rano ujutro sama.",
+        "Ja sam išla u Travnik autobusom sutra rano ujutro sama."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana answers with the past form išla and jučer because the Travnik trip already finished.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    },
+    {
+      "id": "q11",
+      "part": "talk",
+      "question": "Amira: Koliko si platila prodavaču danas ujutro na pijaci? Ana: _____",
+      "options": [
+        "Ja sam platila deset maraka prodavaču danas ujutro na pijaci.",
+        "Ja sam platio deset maraka prodavaču danas ujutro na pijaci.",
+        "Ja sam platila prodavač deset maraka danas ujutro na pijaci.",
+        "Ti si platila deset maraka prodavaču danas ujutro na pijaci."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ana paid the seller with platila and prodavaču because the paid person takes that form.",
+      "skill": "dialogue",
+      "remediationDay": 3
+    },
+    {
+      "id": "q12",
+      "part": "talk",
+      "question": "Amira: Šta se dogodilo danas ujutro u kuhinji? Ana: _____",
+      "options": [
+        "Prvo je izašla kroz kuhinjska vrata sama, onda je Mrvica spavala u kuhinji.",
+        "Prvo je Mrvica spavao u kuhinji, onda je izašla kroz kuhinjska vrata sama.",
+        "Onda je Mrvica spavala u kuhinji, prvo je izašla kroz kuhinjska vrata sama.",
+        "Prvo je Mrvica spavala u kuhinji, onda je izašla kroz kuhinjska vrata sama."
+      ],
+      "correctIndex": 3,
+      "explanation": "Prvo opens the chain and onda follows it so sleeping comes before going out here.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "bašta",
+      "options": ["field", "village", "garden", "house"],
+      "correctIndex": 2,
+      "explanation": "Bašta means garden and baka worked in the bašta all morning at the village.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "šoljica",
+      "options": ["coffee pot", "small cup", "table", "door"],
+      "correctIndex": 1,
+      "explanation": "Šoljica means small cup and Ana broke her šoljica on the café table today.",
+      "skill": "vocabulary",
+      "remediationDay": 6
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "fotografija",
+      "options": ["story", "memory", "diary", "photograph"],
+      "correctIndex": 3,
+      "explanation": "Fotografija means photograph and the album turns silent memories into spoken stories at the table.",
+      "skill": "culture",
+      "remediationDay": 7
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "povratak",
+      "options": ["return home", "road", "ticket", "driver"],
+      "correctIndex": 0,
+      "explanation": "Povratak means return home and it closes the Travnik day trip story in the evening.",
+      "skill": "vocabulary",
+      "remediationDay": 2
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "kesa",
+      "options": ["list", "bag", "price", "vegetables"],
+      "correctIndex": 1,
+      "explanation": "Kesa means bag and Ana carried a heavy kesa of vegetables home from the market.",
+      "skill": "vocabulary",
+      "remediationDay": 3
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "na kraju",
+      "options": ["first", "then", "at the end", "afterwards"],
+      "correctIndex": 2,
+      "explanation": "Na kraju means at the end and it closes a search story with the found cat.",
+      "skill": "vocabulary",
+      "remediationDay": 7
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "djetinjstvo",
+      "options": ["childhood", "village", "grandma", "garden"],
+      "correctIndex": 0,
+      "explanation": "Djetinjstvo means childhood and Amira told Ana about summers at baka house long ago.",
+      "skill": "vocabulary",
+      "remediationDay": 5
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "nema problema",
+      "options": ["excuse me", "I am sorry", "thank you", "no problem"],
+      "correctIndex": 3,
+      "explanation": "Nema problema means no problem and Amira uses it to forgive Ana kindly in the café.",
+      "skill": "vocabulary",
+      "remediationDay": 6
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Amira je pomagala _____ u kuhinji svako jutro davno.",
+      "options": ["baka", "baku", "babom", "baki"],
+      "correctIndex": 3,
+      "explanation": "Pomagati takes the helped person in the dative so pomagala goes with baki here.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Amira je kuhala _____ za baku jučer ujutro rano.",
+      "options": ["kahva", "kahvu", "kahve", "kahvi"],
+      "correctIndex": 1,
+      "explanation": "Kahvu stays accusative after kuhala because the coffee is the direct object of cooking here.",
+      "skill": "grammar",
+      "remediationDay": 5
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Ana: Žao mi je što sam _____ šoljicu danas ujutro.",
+      "options": ["razbio", "razbilo", "razbila", "razbile"],
+      "correctIndex": 2,
+      "explanation": "Ana is the feminine speaker so the broken cup verb after sam is razbila here.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Mrvica je _____ kroz kuhinjska vrata danas ujutro sama.",
+      "options": ["izašla", "izašao", "izašlo", "izašle"],
+      "correctIndex": 0,
+      "explanation": "Mrvica is a feminine singular cat so the going out verb is izašla here.",
+      "skill": "grammar",
+      "remediationDay": 4
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Ana i Emir: Mi smo _____ Baščaršijom jučer prije večere zajedno.",
+      "options": ["hodali", "hodala", "hodao", "hodale"],
+      "correctIndex": 0,
+      "explanation": "A mixed group with Emir uses hodali because the plural ending matches men and women together.",
+      "skill": "grammar",
+      "remediationDay": 7
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Ana je _____ na stanicu u Travniku jučer ujutro sama.",
+      "options": ["stigao", "stiglo", "stigla", "stigle"],
+      "correctIndex": 2,
+      "explanation": "Ana arrived at the station with stigla because she is a feminine singular traveller here.",
+      "skill": "grammar",
+      "remediationDay": 2
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Jabuke su _____ pet maraka jučer na pijaci ujutro.",
+      "options": ["koštao", "koštale", "koštalo", "koštali"],
+      "correctIndex": 1,
+      "explanation": "Jabuke is a feminine plural subject so the finished price verb is koštale here.",
+      "skill": "grammar",
+      "remediationDay": 3
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Hvala vam što ste mi _____ grešku danas ujutro ovdje.",
+      "options": ["oprostio", "oprostila", "oprostile", "oprostili"],
+      "correctIndex": 3,
+      "explanation": "Ste oprostili thanks a mixed pair for forgiving because the plural ending matches both listeners together.",
+      "skill": "grammar",
+      "remediationDay": 6
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Amira: Ja sam odrasla na selu kod svoje babe svako ljeto. Ana: _____",
+      "options": [
+        "Ja sam odrasla na selu kod tvoje babe svako ljeto.",
+        "Ti si odrastao na selu kod svoje babe svako ljeto.",
+        "Ti si odrasla u Travniku kod svoje babe svako ljeto.",
+        "Ti si odrasla na selu kod svoje babe svako ljeto."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ana retells the story she heard by changing ja sam to ti si and keeping odrasla.",
+      "skill": "listening",
+      "remediationDay": 5
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Oprostite mi, molim vas, razbila sam šoljicu danas ujutro ovdje. Amira: _____",
+      "options": [
+        "U redu je, Ana, evo ti nova šoljica kahve za sto.",
+        "Žao mi je što si razbila šoljicu danas ujutro ovdje.",
+        "Ja sam razbila šoljicu danas ujutro ovdje.",
+        "Ti si razbio šoljicu danas ujutro ovdje."
+      ],
+      "correctIndex": 0,
+      "explanation": "Amira forgives Ana kindly and offers a fresh cup instead of repeating the painful mistake.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Emir: Mi smo tražili Mrvicu cijelo jutro u kafiću zajedno. Ana: _____",
+      "options": [
+        "Na kraju smo našla Mrvicu ispod stola u kafiću.",
+        "Na kraju smo našli Mrvicu ispod stola u kafiću.",
+        "Na kraju smo našli Mrvicu sutra ispod stola u kafiću.",
+        "Prvo smo našli Mrvicu ispod stola u kafiću cijelo jutro zajedno."
+      ],
+      "correctIndex": 1,
+      "explanation": "Na kraju closes the search with našli and smo because the whole group found the cat.",
+      "skill": "dialogue",
+      "remediationDay": 4
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Ana: Prvo sam išla u Travnik autobusom jučer rano ujutro sama. Emir: _____",
+      "options": [
+        "Onda si vidio staru tvrđavu i uske ulice u Travniku.",
+        "Onda sam vidjela staru tvrđavu i uske ulice u Travniku.",
+        "Onda si vidjela staru tvrđavu i uske ulice u Travniku.",
+        "Sutra si vidjela staru tvrđavu i uske ulice u Travniku."
+      ],
+      "correctIndex": 2,
+      "explanation": "Emir answers Ana with ti si and vidjela because Ana saw the fortress yesterday herself.",
+      "skill": "dialogue",
+      "remediationDay": 7
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Ana: Koliko košta hljeb danas na pijaci u gradu? Amira: _____",
+      "options": [
+        "Hljeb je koštale dvije marke danas na pijaci u gradu.",
+        "Hljeb je koštao dvije marke danas na pijaci u gradu.",
+        "Hljeb košta dvije marke danas na pijaci u gradu.",
+        "Hljeb su koštale dvije marke danas na pijaci u gradu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Present košta answers the danas price question while past koštao retells a finished yesterday price.",
+      "skill": "dialogue",
+      "remediationDay": 3
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Ana: Šta je Amira radila na selu svako jutro kod babe? Emir: _____",
+      "options": [
+        "Ona je pomagala baku u kuhinji svako jutro na selu.",
+        "Ona je pomagao baki u kuhinji svako jutro na selu.",
+        "Ona je pomagala baka u kuhinji svako jutro na selu.",
+        "Ona je pomagala baki u kuhinji svako jutro na selu."
+      ],
+      "correctIndex": 3,
+      "explanation": "Pomagala takes baki in the dative because Amira helped grandma as a feminine subject here.",
+      "skill": "dialogue",
+      "remediationDay": 5
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Amira: Šta se dogodilo na tvom stolu danas ujutro ovdje? Ana: _____",
+      "options": [
+        "Šoljica je palo sa stola na pod u kafiću danas ujutro.",
+        "Šoljica je pala sa stola na pod u kafiću danas ujutro.",
+        "Šoljica je pala sa stola na pod u kafiću sutra ujutro.",
+        "Šoljica je pao sa stola na pod u kafiću danas ujutro."
+      ],
+      "correctIndex": 1,
+      "explanation": "Šoljica is feminine singular so the falling verb is pala after je in this answer.",
+      "skill": "dialogue",
+      "remediationDay": 6
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Ana: Ti si kupio kartu za povratak u Sarajevo jučer navečer sam. Emir: _____",
+      "options": [
+        "Ja sam kupio dvije karte za nas jučer ujutro u Sarajevu.",
+        "Ja sam kupila dvije karte za nas jučer ujutro u Sarajevu.",
+        "Ti si kupio dvije karte za nas jučer ujutro u Sarajevu.",
+        "Ja sam kupio dvije karte za nas sutra ujutro u Sarajevu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Emir answers about himself with ja sam kupio because he is the masculine ticket buyer here.",
+      "skill": "dialogue",
+      "remediationDay": 2
+    }
+  ]
+}

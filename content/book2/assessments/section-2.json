@@ -1,0 +1,450 @@
+{
+  "id": "book2-section-2",
+  "book": 2,
+  "kind": "section",
+  "section": 2,
+  "coversDays": [8, 9, 10, 11, 12, 13, 14],
+  "title": "Section 2 test",
+  "titleEn": "Section 2 test · Tomorrow, weather and promises",
+  "intro": "This test covers lessons 8 to 14. This test has 36 questions in three parts of twelve and takes about twenty minutes. Pass with 70% or higher.",
+  "passPercent": 70,
+  "parts": [
+    {
+      "id": "match",
+      "title": "Part 1 · Match the words",
+      "intro": "Choose the English meaning."
+    },
+    {
+      "id": "gap",
+      "title": "Part 2 · Missing word",
+      "intro": "Complete the Bosnian sentence."
+    },
+    {
+      "id": "talk",
+      "title": "Part 3 · Conversation",
+      "intro": "Pick the line that fits the scene."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "part": "match",
+      "question": "rezervacija",
+      "options": ["ticket", "weekend", "reservation, booking", "return home"],
+      "correctIndex": 2,
+      "explanation": "Rezervacija means reservation and Emir will make a Mostar rezervacija for the weekend today.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q2",
+      "part": "match",
+      "question": "ručak",
+      "options": ["lunch", "breakfast", "dinner", "sandwich"],
+      "correctIndex": 0,
+      "explanation": "Ručak means lunch and the friends will cook ručak together in the kitchen tomorrow morning.",
+      "skill": "vocabulary",
+      "remediationDay": 9
+    },
+    {
+      "id": "q3",
+      "part": "match",
+      "question": "kišobran",
+      "options": ["jacket", "tree", "sun", "umbrella"],
+      "correctIndex": 3,
+      "explanation": "Kišobran means umbrella and it waits in the café while rain taps the windows outside.",
+      "skill": "culture",
+      "remediationDay": 10
+    },
+    {
+      "id": "q4",
+      "part": "match",
+      "question": "pojesti",
+      "options": ["to eat, in progress", "to eat up, finish eating", "to drink, in progress", "to buy repeatedly"],
+      "correctIndex": 1,
+      "explanation": "Pojesti means eat up completely because the po at the front stamps the bread finished.",
+      "skill": "vocabulary",
+      "remediationDay": 11
+    },
+    {
+      "id": "q5",
+      "part": "gap",
+      "question": "Mi _____ putovati u Mostar sutra rano ujutro zajedno.",
+      "options": ["ćeš", "ćemo", "će", "ću"],
+      "correctIndex": 1,
+      "explanation": "Mi takes ćemo in the future and putovati stays whole as the infinitive after it.",
+      "skill": "grammar",
+      "remediationDay": 8
+    },
+    {
+      "id": "q6",
+      "part": "gap",
+      "question": "Ja ću _____ ručak sutra ujutro u kuhinji kod Amire.",
+      "options": ["kuhala", "kuhao", "kuhati", "kuha"],
+      "correctIndex": 2,
+      "explanation": "Ću stands before the unchanged infinitive kuhati because tomorrow cooking needs a future helper here.",
+      "skill": "grammar",
+      "remediationDay": 9
+    },
+    {
+      "id": "q7",
+      "part": "gap",
+      "question": "_____ pada kiša sutra ostat ćemo u kafiću kod Amire zajedno.",
+      "options": ["Ako", "Što", "Gdje", "Kako"],
+      "correctIndex": 0,
+      "explanation": "Ako plus present pada kiša opens the weather condition before the future indoor plan answers it.",
+      "skill": "grammar",
+      "remediationDay": 10
+    },
+    {
+      "id": "q8",
+      "part": "gap",
+      "question": "Ana je _____ hljeb do kraja i onda kahvu pila jučer ujutro.",
+      "options": ["jela", "jede", "pojede", "pojela"],
+      "correctIndex": 3,
+      "explanation": "Pojela finishes the bread completely with do kraja because jučer needs the past finished form.",
+      "skill": "grammar",
+      "remediationDay": 11
+    },
+    {
+      "id": "q9",
+      "part": "talk",
+      "question": "Amira: Šta ćete raditi sutra ujutro ovdje prije dugog puta? Ana i Emir: _____",
+      "options": [
+        "Mi će putovati u Mostar sutra rano ujutro zajedno.",
+        "Mi ćemo putovali u Mostar sutra rano ujutro zajedno.",
+        "Mi smo putovati u Mostar sutra rano ujutro zajedno.",
+        "Mi ćemo putovati u Mostar sutra rano ujutro zajedno."
+      ],
+      "correctIndex": 3,
+      "explanation": "Mi ćemo putovati joins the future helper ćemo to the unchanged infinitive putovati for tomorrow.",
+      "skill": "dialogue",
+      "remediationDay": 8
+    },
+    {
+      "id": "q10",
+      "part": "talk",
+      "question": "Amira: Da li ćeš povrće kupiti sutra rano ujutro na pijaci? Ana: _____",
+      "options": [
+        "Ja ćeš povrće i voće kupiti sama na pijaci sutra.",
+        "Ja ću povrće i voće kupiti sama na pijaci sutra.",
+        "Ja ću povrće i voće kupila sama na pijaci sutra.",
+        "Ja sam povrće i voće kupiti sama na pijaci sutra."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ja ću kupiti promises tomorrow buying with the future helper and the unchanged infinitive kupiti.",
+      "skill": "dialogue",
+      "remediationDay": 9
+    },
+    {
+      "id": "q11",
+      "part": "talk",
+      "question": "Ana: Kakvo je vrijeme sutra ujutro za naš piknik ovdje? Emir: _____",
+      "options": [
+        "Ako će pada kiša sutra ostat ćemo u kafiću kod Amire.",
+        "Ako pada kiša sutra ostali smo u kafiću kod Amire.",
+        "Ako pada kiša sutra ostat ćemo u kafiću kod Amire.",
+        "Ako pada kiša sutra ostat ćemo u kafiću kod Amire jučer."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ako takes present pada kiša and the main clause answers tomorrow with future ostat ćemo inside.",
+      "skill": "dialogue",
+      "remediationDay": 10
+    },
+    {
+      "id": "q12",
+      "part": "talk",
+      "question": "Amira: Ana je išla na pijacu svake sedmice ovdje. Šta je često kupovala? Emir: _____",
+      "options": [
+        "Ana je kupovala voće svake sedmice na pijaci ovdje.",
+        "Ana je kupila voće svake sedmice na pijaci ovdje.",
+        "Ana kupuje voće svake sedmice na pijaci sutra.",
+        "Ana će kupovati voće svake sedmice na pijaci ovdje."
+      ],
+      "correctIndex": 0,
+      "explanation": "Svake sedmice repeats every week so past kupovala shows ongoing shopping instead of one purchase.",
+      "skill": "dialogue",
+      "remediationDay": 11
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "pozivnica",
+      "options": ["invitation", "outing", "river", "weekend"],
+      "correctIndex": 0,
+      "explanation": "Pozivnica means invitation and Ana wrote a weekend pozivnica for her friends at the café.",
+      "skill": "vocabulary",
+      "remediationDay": 12
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "raspored",
+      "options": ["board", "notebook", "schedule, timetable", "agreement"],
+      "correctIndex": 2,
+      "explanation": "Raspored means schedule and the raspored on the board shows study days to everybody clearly.",
+      "skill": "vocabulary",
+      "remediationDay": 13
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "kalendar",
+      "options": ["month", "calendar", "week", "diary"],
+      "correctIndex": 1,
+      "explanation": "Kalendar means calendar and the café wall kalendar holds a whole month of study promises.",
+      "skill": "culture",
+      "remediationDay": 14
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "sljedeće sedmice",
+      "options": ["yesterday", "tomorrow", "last week", "next week"],
+      "correctIndex": 3,
+      "explanation": "Sljedeće sedmice means next week and the friends will travel to Mostar then together early.",
+      "skill": "vocabulary",
+      "remediationDay": 8
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "oblačno",
+      "options": ["cold", "warm", "cloudy", "hot"],
+      "correctIndex": 2,
+      "explanation": "Oblačno means cloudy and danas je oblačno describes the grey sky over the town today.",
+      "skill": "vocabulary",
+      "remediationDay": 10
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "izlet",
+      "options": ["invitation", "river", "weekend", "outing, day trip"],
+      "correctIndex": 3,
+      "explanation": "Izlet means outing and Ana will invite friends on an izlet to the river Saturday.",
+      "skill": "vocabulary",
+      "remediationDay": 12
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "tabla",
+      "options": ["board", "schedule", "notebook", "promise"],
+      "correctIndex": 0,
+      "explanation": "Tabla means board and Ana wrote the raspored on the tabla in the café today.",
+      "skill": "vocabulary",
+      "remediationDay": 13
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "mjesec",
+      "options": ["week", "month", "calendar", "tomorrow"],
+      "correctIndex": 1,
+      "explanation": "Mjesec means month and ovaj mjesec Ana studies Bosnian every morning in the café here.",
+      "skill": "vocabulary",
+      "remediationDay": 14
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Ja _____ moći ići s vama na rijeku sutra ujutro.",
+      "options": ["sam", "ću", "ćeš", "će"],
+      "correctIndex": 1,
+      "explanation": "Ja ću moći puts ću before moći and keeps ići unchanged after it for tomorrow.",
+      "skill": "grammar",
+      "remediationDay": 12
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Kada _____ doći u kafić sutra ujutro na dogovor s Anom?",
+      "options": ["si", "sam", "je", "ćeš"],
+      "correctIndex": 3,
+      "explanation": "Kada ćeš doći asks about tomorrow with the future helper ćeš in second place here.",
+      "skill": "grammar",
+      "remediationDay": 13
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Ana je _____ kahvu do kraja i onda u kuhinju otišla sama.",
+      "options": ["popila", "pila", "popije", "pije"],
+      "correctIndex": 0,
+      "explanation": "Popila finishes the kahva completely before going into the kitchen because do kraja seals the drinking.",
+      "skill": "grammar",
+      "remediationDay": 11
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Sutra _____ učiti bosanski u kafiću s Emirom cijelo jutro opet.",
+      "options": ["sam", "si", "ću", "je"],
+      "correctIndex": 2,
+      "explanation": "Sutra ću učiti puts ću in second place before učiti because tomorrow study takes the future helper.",
+      "skill": "grammar",
+      "remediationDay": 14
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "_____ je i lijepo je za piknik danas ovdje vani.",
+      "options": ["Pada", "Kiša", "Toplo", "Snijeg"],
+      "correctIndex": 2,
+      "explanation": "Toplo je describes warm weather with je while pada kiša names rain falling from clouds.",
+      "skill": "grammar",
+      "remediationDay": 10
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "_____ sam Emiru da ću doći u kafić sutra ujutro rano sama.",
+      "options": ["Obećao", "Obećala", "Obećale", "Obećati"],
+      "correctIndex": 1,
+      "explanation": "Obećala sam matches the feminine speaker Ana because sama confirms she promised alone here.",
+      "skill": "grammar",
+      "remediationDay": 13
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Vi _____ govoriti polako sutra ujutro u kafiću s Amirom zajedno.",
+      "options": ["ste", "sam", "si", "ćete"],
+      "correctIndex": 3,
+      "explanation": "Vi ćete govoriti joins the future helper ćete to the unchanged infinitive govoriti for tomorrow.",
+      "skill": "grammar",
+      "remediationDay": 14
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Ana će _____ hljeb i voće kući poslije pijace danas.",
+      "options": ["donijeti", "donijela", "donosi", "donio"],
+      "correctIndex": 0,
+      "explanation": "Ana će donijeti keeps donijeti as the unchanged infinitive after će in this future sentence.",
+      "skill": "grammar",
+      "remediationDay": 9
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Ana: Da li ćeš doći na izlet u subotu ujutro rano? Emir: _____",
+      "options": [
+        "Moći ću doći na izlet u subotu ujutro rano.",
+        "Ja moći doći na izlet u subotu ujutro rano.",
+        "Ja ću moći došao na izlet u subotu ujutro rano.",
+        "Ja sam moći doći na izlet u subotu ujutro rano."
+      ],
+      "correctIndex": 0,
+      "explanation": "Moći ću doći accepts the Saturday invitation with the future helper before the infinitive doći.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Da li ćeš doći na izlet u subotu ujutro rano? Amira: _____",
+      "options": [
+        "Žao mi je neću moći došao u subotu ujutro rano.",
+        "Žao mi je neću moći doći jučer ujutro rano.",
+        "Žao mi je danas ne mogu ići na pijacu rano ujutro sama.",
+        "Žao mi je neću moći doći u subotu ujutro rano."
+      ],
+      "correctIndex": 3,
+      "explanation": "Neću moći refuses Saturday politely with a date because the future question needs a future answer.",
+      "skill": "dialogue",
+      "remediationDay": 12
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Ana: Kada ćemo učiti bosanski sutra ujutro u kafiću ovdje? Emir: _____",
+      "options": [
+        "Mi smo se dogovorili da ćemo učio bosanski sutra ujutro u kafiću.",
+        "Mi se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.",
+        "Mi smo se dogovorili da ćemo učiti bosanski sutra ujutro u kafiću.",
+        "Mi smo se dogovorili da ćemo učiti bosanski jučer ujutro u kafiću."
+      ],
+      "correctIndex": 2,
+      "explanation": "Mi smo se dogovorili da ćemo učiti restates the agreement clearly with ćemo before učiti inside.",
+      "skill": "dialogue",
+      "remediationDay": 13
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Amira: Ana, pročitaj kalendar naglas od danas kroz sljedeće sedmice ovdje. Ana: _____",
+      "options": [
+        "U ponedjeljak ćemo učio bosanski ujutro u kafiću s Amirom zajedno.",
+        "U ponedjeljak ćemo učiti bosanski ujutro u kafiću s Amirom zajedno.",
+        "U ponedjeljak smo učiti bosanski ujutro u kafiću s Amirom zajedno.",
+        "U ponedjeljak ćemo učiti bosanski jučer ujutro u kafiću s Amirom zajedno."
+      ],
+      "correctIndex": 1,
+      "explanation": "Reading the calendar aloud Ana gives Monday with future ćemo učiti instead of a past helper here.",
+      "skill": "dialogue",
+      "remediationDay": 14
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Emir: Popij kahvu sa šećerom prije odlaska iz kafića danas. Ana: _____",
+      "options": [
+        "Ja ću piti kahvu sa šećerom prije odlaska iz kafića danas.",
+        "Ja ću popiti kahvu sa šećerom prije odlaska iz kafića danas.",
+        "Ja ću popila kahvu sa šećerom prije odlaska iz kafića danas.",
+        "Ja sam popiti kahvu sa šećerom prije odlaska iz kafića danas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Popiti finishes the kahva before leaving because popij asks Ana to drink the cup up completely.",
+      "skill": "dialogue",
+      "remediationDay": 11
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Emir: Kada ćemo se vratiti u Sarajevo autobusom iz Mostara? Ana: _____",
+      "options": [
+        "Povratak u Sarajevo bit će navečer autobusom u nedjelju.",
+        "Povratak u Sarajevo je bio navečer autobusom u nedjelju jučer.",
+        "Povratak u Sarajevo bit će navečer autobusom u subotu rano ujutro.",
+        "Povratak u Sarajevo bit će navečer autobusom u nedjelju jučer."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bit će u nedjelju gives the Sunday return because nedjelja is the day trip home ends.",
+      "skill": "dialogue",
+      "remediationDay": 8
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Amira: Šta ćemo za ručak sutra kuhati u kuhinji zajedno ovdje? Ana: _____",
+      "options": [
+        "Mi će ručak zajedno kuhati sutra ujutro u kuhinji.",
+        "Mi ćemo ručak zajedno kuhali sutra ujutro u kuhinji.",
+        "Mi smo ručak zajedno kuhati sutra ujutro u kuhinji.",
+        "Mi ćemo ručak zajedno kuhati sutra ujutro u kuhinji."
+      ],
+      "correctIndex": 3,
+      "explanation": "Mi ćemo kuhati promises shared cooking tomorrow with ćemo before the unchanged infinitive kuhati inside.",
+      "skill": "dialogue",
+      "remediationDay": 9
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Ana: Gdje ćeš pisati bilježnicu sutra ujutro u kafiću s Emirom ovdje? Emir: _____",
+      "options": [
+        "Ja ću pisati bilježnicu na stolu kod prozora u kafiću jučer ujutro.",
+        "Ja ćeš pisati bilježnicu na stolu kod prozora u kafiću sutra ujutro.",
+        "Ja ću pisati bilježnicu na stolu kod prozora u kafiću sutra ujutro.",
+        "Ja sam pisati bilježnicu na stolu kod prozora u kafiću sutra ujutro."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ja ću pisati answers the future gdje question with sutra ujutro and the infinitive pisati inside.",
+      "skill": "dialogue",
+      "remediationDay": 13
+    }
+  ]
+}
