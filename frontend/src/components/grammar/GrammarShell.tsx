@@ -353,12 +353,25 @@ export default function GrammarShell({ chapter }: Props) {
   if (chapter.beats?.length) {
     const video = (chapter.resources || []).find((item) => item.url);
     const goals = chapter.learningGoals;
+    // First beat/slot in page order wins an image id; hero claims first.
+    const beatSeenIds = new Set<string>();
+    if (hero?.id) beatSeenIds.add(hero.id);
+    const claimBeatImage = (img: GrammarImage | null | undefined) => {
+      if (!img || beatSeenIds.has(img.id)) return false;
+      beatSeenIds.add(img.id);
+      return true;
+    };
     return (
       <LessonPage>
         <p>
           <Link to="/learn/grammar">← Grammar</Link>
         </p>
         <HeroBand>
+          {hero?.localPath && (
+            <div className="hero-media">
+              <img src={hero.localPath} alt={hero.alt || chapter.title} />
+            </div>
+          )}
           <div className="hero-copy">
             <div className="meta">
               Chapter {chapter.chapter} · ~{chapter.estimatedMinutes || 40} min
@@ -369,6 +382,19 @@ export default function GrammarShell({ chapter }: Props) {
             </p>
           </div>
         </HeroBand>
+        {hero && (
+          <>
+            {hero.grammarCaption ? (
+              <GrammarCaption>{hero.grammarCaption}</GrammarCaption>
+            ) : null}
+            <Credit>
+              <Link to={grammarAttrHash(heroRef, chapter.chapter, hero.id)}>
+                {heroRef ? <span className="ref">{heroRef}</span> : null}
+                {hero.credit}
+              </Link>
+            </Credit>
+          </>
+        )}
         {chapter.beats.map((beat, index) => {
           const image = findImage(chapter, beat.imageId);
           if (beat.kind === "goals" && goals) {
@@ -393,6 +419,9 @@ export default function GrammarShell({ chapter }: Props) {
                     <li key={g}>{g}</li>
                   ))}
                 </GoalList>
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -415,6 +444,9 @@ export default function GrammarShell({ chapter }: Props) {
                 ) : (
                   <p>The companion video is not posted yet.</p>
                 )}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -427,7 +459,7 @@ export default function GrammarShell({ chapter }: Props) {
                   <p key={para.slice(0, 24)}>{para}</p>
                 ))}
                 <BosnianTwin text={beat.bodyBs} />
-                {image ? (
+                {image && claimBeatImage(image) ? (
                   <GrammarImageFigure chapter={chapter} image={image} />
                 ) : null}
               </Panel>
@@ -466,7 +498,7 @@ export default function GrammarShell({ chapter }: Props) {
                     );
                   })}
                 </VocabGrid>
-                {image ? (
+                {image && claimBeatImage(image) ? (
                   <GrammarImageFigure chapter={chapter} image={image} />
                 ) : null}
               </Panel>
@@ -477,24 +509,33 @@ export default function GrammarShell({ chapter }: Props) {
               <Panel key={index} id="grammar">
                 <SectionDivider />
                 <h2>Grammar</h2>
-                {(chapter.grammar || []).map((g) => (
-                  <div key={g.title} style={{ marginBottom: "1.25rem" }}>
-                    {g.title ? <h3>{g.title}</h3> : null}
-                    {g.explanation.split(/\n\n+/).map((para) => (
-                      <p key={para.slice(0, 24)}>{para}</p>
-                    ))}
-                    <BosnianTwin text={g.explanationBs} />
-                    {g.examples ? (
-                      <GoalList>
-                        {g.examples.map((ex) => (
-                          <li key={ex.bosnian}>
-                            <strong>{ex.bosnian}</strong> {ex.english}
-                          </li>
-                        ))}
-                      </GoalList>
-                    ) : null}
-                  </div>
-                ))}
+                {(chapter.grammar || []).map((g) => {
+                  const gImg = findImage(chapter, g.imageId);
+                  return (
+                    <div key={g.title} style={{ marginBottom: "1.25rem" }}>
+                      {g.title ? <h3>{g.title}</h3> : null}
+                      {g.explanation.split(/\n\n+/).map((para) => (
+                        <p key={para.slice(0, 24)}>{para}</p>
+                      ))}
+                      <BosnianTwin text={g.explanationBs} />
+                      {g.examples ? (
+                        <GoalList>
+                          {g.examples.map((ex) => (
+                            <li key={ex.bosnian}>
+                              <strong>{ex.bosnian}</strong> {ex.english}
+                            </li>
+                          ))}
+                        </GoalList>
+                      ) : null}
+                      {gImg && claimBeatImage(gImg) ? (
+                        <GrammarImageFigure chapter={chapter} image={gImg} />
+                      ) : null}
+                    </div>
+                  );
+                })}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -511,6 +552,9 @@ export default function GrammarShell({ chapter }: Props) {
                     </li>
                   ))}
                 </GoalList>
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -519,6 +563,7 @@ export default function GrammarShell({ chapter }: Props) {
               (item) => item.id === beat.blockId
             );
             if (!block) return null;
+            const blockImg = findImage(chapter, block.imageId);
             return (
               <Panel key={index} id={`lesson-${block.id}`}>
                 <SectionDivider />
@@ -534,6 +579,12 @@ export default function GrammarShell({ chapter }: Props) {
                     ))}
                   </GoalList>
                 ) : null}
+                {blockImg && claimBeatImage(blockImg) ? (
+                  <GrammarImageFigure chapter={chapter} image={blockImg} />
+                ) : null}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -546,10 +597,14 @@ export default function GrammarShell({ chapter }: Props) {
               <div key={index}>
                 <SectionDivider />
                 <QuickCheck title={quiz.title} questions={quiz.questions} />
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </div>
             );
           }
           if (beat.kind === "conversation" && chapter.conversation?.lines?.length) {
+            const convImg = findImage(chapter, chapter.conversation.imageId);
             return (
               <Panel key={index} id="conversation">
                 <SectionDivider />
@@ -557,6 +612,12 @@ export default function GrammarShell({ chapter }: Props) {
                 <p style={{ color: "var(--color-muted)" }}>
                   {chapter.conversation.setting}
                 </p>
+                {convImg && claimBeatImage(convImg) ? (
+                  <GrammarImageFigure chapter={chapter} image={convImg} />
+                ) : null}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
                 <Dialogue>
                   {chapter.conversation.lines.map((item, i) => (
                     <Line key={`${item.speaker}-${i}`} $speaker={item.speaker}>
@@ -575,6 +636,9 @@ export default function GrammarShell({ chapter }: Props) {
                 <SectionDivider />
                 <h2>Practice</h2>
                 <PracticeList items={chapter.practice} />
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -583,15 +647,27 @@ export default function GrammarShell({ chapter }: Props) {
               <Panel key={index} id="fun-facts">
                 <SectionDivider />
                 <h2>Fun facts</h2>
-                {chapter.funFacts.map((fact) => (
-                  <div key={fact.title}>
-                    <h3>{fact.title}</h3>
-                    {fact.body.split(/\n\n+/).map((para) => (
-                      <p key={para.slice(0, 24)}>{para}</p>
-                    ))}
-                    <BosnianTwin text={fact.bodyBs} />
-                  </div>
-                ))}
+                {chapter.funFacts.map((fact) => {
+                  const factImg = findImage(chapter, fact.imageId);
+                  return (
+                    <div key={fact.title}>
+                      <h3>{fact.title}</h3>
+                      {fact.body.split(/\n\n+/).map((para) => (
+                        <p key={para.slice(0, 24)}>{para}</p>
+                      ))}
+                      <BosnianTwin text={fact.bodyBs} />
+                      {factImg && claimBeatImage(factImg) ? (
+                        <GrammarImageFigure
+                          chapter={chapter}
+                          image={factImg}
+                        />
+                      ) : null}
+                    </div>
+                  );
+                })}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -603,7 +679,9 @@ export default function GrammarShell({ chapter }: Props) {
                 {(beat.body || "").split(/\n\n+/).filter(Boolean).map((para) => (
                   <p key={para.slice(0, 24)}>{para}</p>
                 ))}
-                <GrammarImageFigure chapter={chapter} image={image} />
+                {claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -613,6 +691,9 @@ export default function GrammarShell({ chapter }: Props) {
                 <SectionDivider />
                 <h2>Practice game</h2>
                 <PuzzleGame puzzle={chapter.puzzles[0]} />
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -624,6 +705,9 @@ export default function GrammarShell({ chapter }: Props) {
                 {chapter.quickReview.body.split(/\n\n+/).map((para) => (
                   <p key={para.slice(0, 24)}>{para}</p>
                 ))}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -651,6 +735,9 @@ export default function GrammarShell({ chapter }: Props) {
                 ) : (
                   <p>More resources are not posted yet.</p>
                 )}
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </Panel>
             );
           }
@@ -663,11 +750,39 @@ export default function GrammarShell({ chapter }: Props) {
                   questions={chapter.quiz.questions || []}
                   passPercent={chapter.quiz.passPercent}
                 />
+                {image && claimBeatImage(image) ? (
+                  <GrammarImageFigure chapter={chapter} image={image} />
+                ) : null}
               </div>
+            );
+          }
+          if (image && claimBeatImage(image)) {
+            return (
+              <Panel key={index}>
+                <SectionDivider />
+                {beat.title ? <h2>{beat.title}</h2> : null}
+                {(beat.body || "").split(/\n\n+/).filter(Boolean).map((para) => (
+                  <p key={para.slice(0, 24)}>{para}</p>
+                ))}
+                <BosnianTwin text={beat.bodyBs} />
+                <GrammarImageFigure chapter={chapter} image={image} />
+              </Panel>
             );
           }
           return null;
         })}
+        {afterPattern && claimBeatImage(afterPattern) ? (
+          <Panel>
+            <SectionDivider />
+            <GrammarImageFigure chapter={chapter} image={afterPattern} />
+          </Panel>
+        ) : null}
+        {afterNerd && claimBeatImage(afterNerd) ? (
+          <Panel>
+            <SectionDivider />
+            <GrammarImageFigure chapter={chapter} image={afterNerd} />
+          </Panel>
+        ) : null}
         <SectionDivider />
         <Panel>
           <h2>Next</h2>
@@ -692,6 +807,42 @@ export default function GrammarShell({ chapter }: Props) {
       </LessonPage>
     );
   }
+
+  // Non-beats page order claims: hero, culture, grammar bites, lesson
+  // blocks, conversation, fun facts, then afterPattern/afterNerd. Slots
+  // reuse the same image id in the data (e.g. culture == hero), so the
+  // first claim wins and later duplicates are not rendered again.
+  const nbSeenIds = new Set<string>();
+  if (hero?.id) nbSeenIds.add(hero.id);
+  const claimNbImage = (img: GrammarImage | null | undefined) => {
+    if (!img || nbSeenIds.has(img.id)) return false;
+    nbSeenIds.add(img.id);
+    return true;
+  };
+  const cultureImage = findImage(
+    chapter,
+    chapter.culture?.imageId || undefined
+  );
+  const showCultureImage = claimNbImage(cultureImage);
+  const grammarImageShow = (chapter.grammar || []).map((g) =>
+    claimNbImage(findImage(chapter, g.imageId))
+  );
+  const blockImageShow = (chapter.lessonBlocks || []).map((b) =>
+    claimNbImage(findImage(chapter, b.imageId))
+  );
+  const conversationImage = findImage(
+    chapter,
+    chapter.conversation?.imageId || undefined
+  );
+  const showConversationImage = claimNbImage(conversationImage);
+  const funFactImageShow = (chapter.funFacts || []).map((f) =>
+    claimNbImage(findImage(chapter, f.imageId))
+  );
+  const showAfterPattern = claimNbImage(afterPattern);
+  const showAfterNerd = claimNbImage(afterNerd);
+  const patternSectionRendered =
+    !chapter.lessonBlocks?.length && !!chapter.pattern;
+  const nerdSectionRendered = !chapter.lessonBlocks?.length && !!chapter.nerd;
 
   return (
     <LessonPage>
@@ -758,6 +909,9 @@ export default function GrammarShell({ chapter }: Props) {
           <Panel id="culture">
             <h2>{chapter.culture.title}</h2>
             <p>{chapter.culture.body}</p>
+            {cultureImage && showCultureImage ? (
+              <GrammarImageFigure chapter={chapter} image={cultureImage} />
+            ) : null}
           </Panel>
         </>
       ) : null}
@@ -767,21 +921,27 @@ export default function GrammarShell({ chapter }: Props) {
           <SectionDivider />
           <Panel id="grammar">
             <h2>Grammar</h2>
-            {chapter.grammar.map((g) => (
-              <div key={g.title} style={{ marginBottom: "1.25rem" }}>
-                <h3>{g.title}</h3>
-                <p>{g.explanation}</p>
-                {g.examples ? (
-                  <GoalList>
-                    {g.examples.map((ex) => (
-                      <li key={ex.bosnian}>
-                        <strong>{ex.bosnian}</strong> {ex.english}
-                      </li>
-                    ))}
-                  </GoalList>
-                ) : null}
-              </div>
-            ))}
+            {chapter.grammar.map((g, gi) => {
+              const gImg = findImage(chapter, g.imageId);
+              return (
+                <div key={g.title} style={{ marginBottom: "1.25rem" }}>
+                  <h3>{g.title}</h3>
+                  <p>{g.explanation}</p>
+                  {g.examples ? (
+                    <GoalList>
+                      {g.examples.map((ex) => (
+                        <li key={ex.bosnian}>
+                          <strong>{ex.bosnian}</strong> {ex.english}
+                        </li>
+                      ))}
+                    </GoalList>
+                  ) : null}
+                  {gImg && grammarImageShow[gi] ? (
+                    <GrammarImageFigure chapter={chapter} image={gImg} />
+                  ) : null}
+                </div>
+              );
+            })}
           </Panel>
         </>
       ) : null}
@@ -807,26 +967,32 @@ export default function GrammarShell({ chapter }: Props) {
         </>
       ) : null}
 
-      {(chapter.lessonBlocks || []).map((block, idx) => (
-        <Panel key={block.id} id={`chapter-${block.id}`}>
-          <SectionDivider />
-          <h2>{block.title}</h2>
-          <p>{block.body}</p>
-          {block.tips ? (
-            <GoalList>
-              {block.tips.map((t) => (
-                <li key={t}>{t}</li>
-              ))}
-            </GoalList>
-          ) : null}
-          {idx === 0 && chapter.puzzles?.[0] ? (
-            <>
-              <SectionDivider />
-              <PuzzleGame puzzle={chapter.puzzles[0]} />
-            </>
-          ) : null}
-        </Panel>
-      ))}
+      {(chapter.lessonBlocks || []).map((block, idx) => {
+        const bImg = findImage(chapter, block.imageId);
+        return (
+          <Panel key={block.id} id={`chapter-${block.id}`}>
+            <SectionDivider />
+            <h2>{block.title}</h2>
+            <p>{block.body}</p>
+            {block.tips ? (
+              <GoalList>
+                {block.tips.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </GoalList>
+            ) : null}
+            {bImg && blockImageShow[idx] ? (
+              <GrammarImageFigure chapter={chapter} image={bImg} />
+            ) : null}
+            {idx === 0 && chapter.puzzles?.[0] ? (
+              <>
+                <SectionDivider />
+                <PuzzleGame puzzle={chapter.puzzles[0]} />
+              </>
+            ) : null}
+          </Panel>
+        );
+      })}
 
       {chapter.conversation?.lines?.length ? (
         <>
@@ -836,6 +1002,12 @@ export default function GrammarShell({ chapter }: Props) {
             <p style={{ color: "var(--color-muted)" }}>
               {chapter.conversation.setting}
             </p>
+            {conversationImage && showConversationImage ? (
+              <GrammarImageFigure
+                chapter={chapter}
+                image={conversationImage}
+              />
+            ) : null}
             <Dialogue>
               {chapter.conversation.lines.map((item, i) => {
                 const clipId = grammarDialogueClipId(chapter.chapter, i);
@@ -886,12 +1058,18 @@ export default function GrammarShell({ chapter }: Props) {
           <SectionDivider />
           <Panel id="fun-facts">
             <h2>Fun facts</h2>
-            {chapter.funFacts.map((f) => (
-              <div key={f.title} style={{ marginBottom: "1rem" }}>
-                <h3>{f.title}</h3>
-                <p>{f.body}</p>
-              </div>
-            ))}
+            {chapter.funFacts.map((f, fi) => {
+              const fImg = findImage(chapter, f.imageId);
+              return (
+                <div key={f.title} style={{ marginBottom: "1rem" }}>
+                  <h3>{f.title}</h3>
+                  <p>{f.body}</p>
+                  {fImg && funFactImageShow[fi] ? (
+                    <GrammarImageFigure chapter={chapter} image={fImg} />
+                  ) : null}
+                </div>
+              );
+            })}
           </Panel>
         </>
       ) : null}
@@ -943,14 +1121,19 @@ export default function GrammarShell({ chapter }: Props) {
           </TalkSlot>
         </>
       ) : null}
-      {!chapter.lessonBlocks?.length && chapter.pattern ? (
+      {patternSectionRendered && chapter.pattern ? (
         <>
           <SectionDivider />
           <TalkSlot slot={chapter.pattern}>
-            {afterPattern ? (
+            {afterPattern && showAfterPattern ? (
               <GrammarImageFigure chapter={chapter} image={afterPattern} />
             ) : null}
           </TalkSlot>
+        </>
+      ) : afterPattern && showAfterPattern ? (
+        <>
+          <SectionDivider />
+          <GrammarImageFigure chapter={chapter} image={afterPattern} />
         </>
       ) : null}
       {!chapter.lessonBlocks?.length && chapter.howYouGuess ? (
@@ -965,16 +1148,21 @@ export default function GrammarShell({ chapter }: Props) {
           <TalkSlot slot={chapter.trick} />
         </>
       ) : null}
-      {!chapter.lessonBlocks?.length && chapter.nerd ? (
+      {nerdSectionRendered && chapter.nerd ? (
         <>
           <SectionDivider />
           <NerdBox>
             <h2>{chapter.nerd.heading}</h2>
             <SlotBody text={chapter.nerd.body} />
           </NerdBox>
-          {afterNerd ? (
+          {afterNerd && showAfterNerd ? (
             <GrammarImageFigure chapter={chapter} image={afterNerd} />
           ) : null}
+        </>
+      ) : afterNerd && showAfterNerd ? (
+        <>
+          <SectionDivider />
+          <GrammarImageFigure chapter={chapter} image={afterNerd} />
         </>
       ) : null}
 

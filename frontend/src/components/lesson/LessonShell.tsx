@@ -117,11 +117,22 @@ export default function LessonShell({ chapter }: Props) {
   const conversationImageId = chapter.conversation?.imageId || null;
   const hero =
     images.find((i) => i.id === chapter.culture?.imageId) || images[0];
+  // Images wired to a grammar bite or lesson block render in place there;
+  // keep them out of the positional culture/mid/extras pools so they are
+  // not displaced or duplicated. Empty when the new fields are absent.
+  const wiredBlockGrammarIds = new Set<string>();
+  (chapter.grammar || []).forEach((g) => {
+    if (g.imageId) wiredBlockGrammarIds.add(g.imageId);
+  });
+  (chapter.lessonBlocks || []).forEach((b) => {
+    if (b.imageId) wiredBlockGrammarIds.add(b.imageId);
+  });
   const rest = images.filter(
     (i) =>
       i.id !== hero?.id &&
       i.id !== civicImageId &&
-      i.id !== conversationImageId
+      i.id !== conversationImageId &&
+      !wiredBlockGrammarIds.has(i.id)
   );
   const cultureImage = rest[0];
   const midImage = rest[1];
@@ -140,6 +151,23 @@ export default function LessonShell({ chapter }: Props) {
   const conversationImage = conversationImageId
     ? images.find((i) => i.id === conversationImageId)
     : undefined;
+  // First slot in page order wins a wired image id (grammar bites render
+  // before lesson blocks); hero/conversation/civic already claim theirs.
+  const claimedImageIds = new Set<string>();
+  [hero?.id, civicImageId, conversationImageId].forEach((id) => {
+    if (id) claimedImageIds.add(id);
+  });
+  const claimImageId = (id?: string | null) => {
+    if (!id || claimedImageIds.has(id)) return false;
+    claimedImageIds.add(id);
+    return true;
+  };
+  const grammarImageShow = (chapter.grammar || []).map((g) =>
+    claimImageId(g.imageId)
+  );
+  const blockImageShow = (chapter.lessonBlocks || []).map((b) =>
+    claimImageId(b.imageId)
+  );
 
   const book = chapter.book || 1;
   const lessonHref = (day: number) =>
@@ -355,22 +383,28 @@ export default function LessonShell({ chapter }: Props) {
       <Panel id="grammar">
         <SectionDivider />
         <h2>Grammar</h2>
-        {chapter.grammar.map((g) => (
-          <div key={g.title} style={{ marginBottom: "1.25rem" }}>
-            <h3>{g.title}</h3>
-            <Paragraphs text={g.explanation} />
-            <BosnianTwin text={g.explanationBs} />
-            {g.examples && (
-              <GoalList>
-                {g.examples.map((ex) => (
-                  <li key={ex.bosnian}>
-                    <strong>{ex.bosnian}</strong>: {ex.english}
-                  </li>
-                ))}
-              </GoalList>
-            )}
-          </div>
-        ))}
+        {chapter.grammar.map((g, gi) => {
+          const gImg = g.imageId ? imageById.get(g.imageId) : undefined;
+          return (
+            <div key={g.title} style={{ marginBottom: "1.25rem" }}>
+              <h3>{g.title}</h3>
+              <Paragraphs text={g.explanation} />
+              <BosnianTwin text={g.explanationBs} />
+              {g.examples && (
+                <GoalList>
+                  {g.examples.map((ex) => (
+                    <li key={ex.bosnian}>
+                      <strong>{ex.bosnian}</strong>: {ex.english}
+                    </li>
+                  ))}
+                </GoalList>
+              )}
+              {gImg && grammarImageShow[gi] && (
+                <ChapterImageFigure chapter={chapter} image={gImg} />
+              )}
+            </div>
+          );
+        })}
       </Panel>
 
       {chapter.sayAgain?.lines?.length ? (
@@ -392,27 +426,33 @@ export default function LessonShell({ chapter }: Props) {
         </Panel>
       ) : null}
 
-      {chapter.lessonBlocks.map((block, idx) => (
-        <Panel key={block.id} id={`lesson-${block.id}`}>
-          <SectionDivider />
-          <h2>{block.title}</h2>
-          <Paragraphs text={block.body} />
-          <BosnianTwin text={block.bodyBs} />
-          {block.tips && (
-            <GoalList>
-              {block.tips.map((t) => (
-                <li key={t}>{t}</li>
-              ))}
-            </GoalList>
-          )}
-          {idx === 0 && chapter.puzzles[0] && (
-            <>
-              <SectionDivider />
-              <PuzzleGame puzzle={chapter.puzzles[0]} />
-            </>
-          )}
-        </Panel>
-      ))}
+      {chapter.lessonBlocks.map((block, idx) => {
+        const bImg = block.imageId ? imageById.get(block.imageId) : undefined;
+        return (
+          <Panel key={block.id} id={`lesson-${block.id}`}>
+            <SectionDivider />
+            <h2>{block.title}</h2>
+            <Paragraphs text={block.body} />
+            <BosnianTwin text={block.bodyBs} />
+            {block.tips && (
+              <GoalList>
+                {block.tips.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </GoalList>
+            )}
+            {bImg && blockImageShow[idx] && (
+              <ChapterImageFigure chapter={chapter} image={bImg} />
+            )}
+            {idx === 0 && chapter.puzzles[0] && (
+              <>
+                <SectionDivider />
+                <PuzzleGame puzzle={chapter.puzzles[0]} />
+              </>
+            )}
+          </Panel>
+        );
+      })}
 
       {chapter.conversation && chapter.conversation.lines?.length > 0 && (
         <Panel id="conversation">
@@ -540,7 +580,7 @@ export default function LessonShell({ chapter }: Props) {
                 <h3>{f.title}</h3>
                 <Paragraphs text={f.body} />
                 <BosnianTwin text={f.bodyBs} />
-                {factImage && (
+                {factImage && !wiredBlockGrammarIds.has(factImage.id) && (
                   <ChapterImageFigure chapter={chapter} image={factImage} />
                 )}
               </div>
