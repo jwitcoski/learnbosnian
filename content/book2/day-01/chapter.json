@@ -1,0 +1,1089 @@
+{
+  "day": 1,
+  "book": 2,
+  "title": "Šta si radila jučer?",
+  "titleEn": "What did you do yesterday?",
+  "theme": "Ana tells Emir about her first week in the past tense",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 2 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana recounts her first walk through Baščaršija from memory",
+  "section": 1,
+  "learningGoals": {
+    "vocabulary": [
+      "Ask and answer what someone did yesterday with jučer in a full spoken sentence",
+      "Name prošle sedmice and prije when you place a finished action earlier in time",
+      "Use raditi, hodati, and piti in past examples with Ana, Emir, and Amira correctly"
+    ],
+    "grammar": [
+      "Build the perfekt with sam, si, and je plus a participle that agrees with the subject",
+      "Change radio to radila and hodao to hodala when the subject changes from man to woman",
+      "Use smo, ste, and su with radili or radile only for groups you can picture clearly"
+    ],
+    "culture": [
+      "Hear yesterday retold over kahva as a normal café ritual between friends in Sarajevo",
+      "Understand why Ana checks her memory before she trusts a new past tense sentence",
+      "See the first week in Baščaršija become a story Ana can tell without present tense help"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "jučer",
+      "english": "yesterday",
+      "pronunciation": "JOOT-cher",
+      "partOfSpeech": "adverb",
+      "example": "Ana je radila u Baščaršiji jučer cijelo jutro sama."
+    },
+    {
+      "bosnian": "prošle sedmice",
+      "english": "last week",
+      "pronunciation": "PROSH-leh SED-mee-tseh",
+      "partOfSpeech": "phrase",
+      "example": "Emir je radio u Travniku prošle sedmice dva dana."
+    },
+    {
+      "bosnian": "raditi",
+      "english": "to work",
+      "pronunciation": "RAH-dee-tee",
+      "partOfSpeech": "verb",
+      "example": "Amira je radila u svom kafiću jučer cijeli dan."
+    },
+    {
+      "bosnian": "hodati",
+      "english": "to walk",
+      "pronunciation": "HOH-dah-tee",
+      "partOfSpeech": "verb",
+      "example": "Ana je hodala Baščaršijom jučer prije podne sama."
+    },
+    {
+      "bosnian": "piti",
+      "english": "to drink",
+      "pronunciation": "PEE-tee",
+      "partOfSpeech": "verb",
+      "example": "Emir je pio čaj u malom kafiću jučer ujutro."
+    },
+    {
+      "bosnian": "sam",
+      "english": "I did, past helper with I",
+      "pronunciation": "sahm",
+      "partOfSpeech": "verb",
+      "example": "Ja sam radila jučer u maloj prodavnici ovdje."
+    },
+    {
+      "bosnian": "si",
+      "english": "you did, past helper with you",
+      "pronunciation": "see",
+      "partOfSpeech": "verb",
+      "example": "Ti si radio jučer u Baščaršiji cijelo jutro ovdje."
+    },
+    {
+      "bosnian": "je",
+      "english": "he or she did, past helper",
+      "pronunciation": "yeh",
+      "partOfSpeech": "verb",
+      "example": "Ona je hodala Baščaršijom jučer prije podne sama."
+    },
+    {
+      "bosnian": "smo",
+      "english": "we did, past helper with we",
+      "pronunciation": "smoh",
+      "partOfSpeech": "verb",
+      "example": "Mi smo radili jučer u kafiću cijelo jutro zajedno."
+    },
+    {
+      "bosnian": "ste",
+      "english": "you all did, past helper",
+      "pronunciation": "steh",
+      "partOfSpeech": "verb",
+      "example": "Vi ste radili jučer u Baščaršiji cijelo jutro zajedno."
+    },
+    {
+      "bosnian": "su",
+      "english": "they did, past helper with they",
+      "pronunciation": "soo",
+      "partOfSpeech": "verb",
+      "example": "Oni su radili jučer u kafiću cijelo jutro zajedno."
+    },
+    {
+      "bosnian": "radio",
+      "english": "worked, masculine singular",
+      "pronunciation": "RAH-dee-oh",
+      "partOfSpeech": "participle",
+      "example": "Emir je radio jučer u maloj prodavnici cijeli dan."
+    },
+    {
+      "bosnian": "radila",
+      "english": "worked, feminine singular",
+      "pronunciation": "rah-DEE-lah",
+      "partOfSpeech": "participle",
+      "example": "Ana je radila jučer u maloj prodavnici cijeli dan."
+    },
+    {
+      "bosnian": "radili",
+      "english": "worked, plural masculine or mixed group",
+      "pronunciation": "rah-DEE-lee",
+      "partOfSpeech": "participle",
+      "example": "Mi smo radili jučer u malom kafiću cijelo jutro zajedno."
+    },
+    {
+      "bosnian": "radile",
+      "english": "worked, plural feminine group",
+      "pronunciation": "rah-DEE-leh",
+      "partOfSpeech": "participle",
+      "example": "Njih dvije su radile jučer u malom kafiću cijelo jutro."
+    },
+    {
+      "bosnian": "prije",
+      "english": "before, ago",
+      "pronunciation": "PREE-yeh",
+      "partOfSpeech": "adverb",
+      "example": "Ana je hodala Baščaršijom prije nekoliko dana sama."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Sam, si, je and the finished action",
+      "explanation": "Ana already knows present tense sentences from Book 1, and the past tense gives her one clear new job to do. The helper comes from the small family sam si je smo ste su that Ana met when she said Ja sam Ana in Sarajevo. The second part carries the finished action, and that part changes its ending when the person in the sentence changes. Bosnian past tense therefore needs two moving pieces in every full sentence that you say out loud.\n\nPut the helper in second place in a normal statement and let the long action word follow it without a pause. Ja sam radila shows a woman speaking about work that she finished yesterday in a real place. Ti si radio shows a man or a boy whose finished work belongs to yesterday as well. On je hodao shows a man who walked somewhere finished, and ona je hodala shows a woman on the same finished walk.\n\nKeep jučer with the finished action whenever you want a listener to picture yesterday without guessing at all. Prošle sedmice stretches the same finished action back over a whole week that already ended. The helper does not change when the time word moves to the front of the sentence in speech. Practise one helper with one action word on the first day, because a small correct pattern beats a large shaky list.",
+      "explanationBs": "Ana već zna rečenice u sadašnjem vremenu iz prve knjige i prošlo vrijeme joj daje jedan jasan novi posao. Pomoćni glagol dolazi iz male porodice sam si je smo ste su koju je Ana srela kad je rekla Ja sam Ana u Sarajevu. Drugi dio nosi radnju i taj dio mijenja završetak kad se osoba u rečenici promijeni. Bosansko prošlo vrijeme zato treba dva dijela u svakoj rečenici koju izgovarate.\n\nStavite pomoćni glagol na drugo mjesto u običnoj izjavi i pustite dugu riječ za radnju da je prati bez pauze. Obrazac ja sam radila pokazuje ženu koja govori o poslu koji je završila jučer na pravom mjestu. Obrazac ti si radio pokazuje muškarca ili dječaka čiji završeni posao također pripada jučerašnjem danu. Obrasci on je hodao i ona je hodala pokazuju muškarca i ženu na završenoj šetnji.\n\nDržite riječ jučer uz radnju kad slušalac treba zamisliti jučerašnji dan bez nagađanja. Izraz prošle sedmice proteže istu završenu radnju unazad preko cijele sedmice koja je već završena. Pomoćni glagol se ne mijenja kad riječ za vrijeme dođe na početak rečenice u govoru. Vježbajte jedan pomoćni glagol s jednom riječju za radnju prvog dana, jer mali tačan obrazac pobjeđuje veliku nesigurnu listu.",
+      "examples": [
+        {
+          "bosnian": "Ja sam radila jučer u maloj prodavnici ovdje.",
+          "english": "I worked yesterday in the small shop here."
+        },
+        {
+          "bosnian": "Ti si radio jučer u Baščaršiji cijelo jutro ovdje.",
+          "english": "You worked yesterday in Baščaršija all morning here."
+        },
+        {
+          "bosnian": "On je hodao starom čaršijom jučer prije podne sam.",
+          "english": "He walked through the old bazaar yesterday before noon alone."
+        },
+        {
+          "bosnian": "Ona je hodala starom čaršijom jučer prije podne sama.",
+          "english": "She walked through the old bazaar yesterday before noon alone."
+        },
+        {
+          "bosnian": "Mi smo pili čaj u malom kafiću jučer ujutro zajedno.",
+          "english": "We drank tea in the small café yesterday morning together."
+        }
+      ]
+    },
+    {
+      "title": "Radio for him and radila for her",
+      "explanation": "The long action word in the perfekt looks back at the person who did the action in the finished scene. A masculine subject takes the ending that sounds like radio, hodao, or pio in a clear spoken sentence. A feminine subject takes the ending that sounds like radila, hodala, or pila when the same scene is retold. The helper still tells you the person, so sam and si do not change when the ending changes its shape.\n\nAna says ja sam radila because she is a woman speaking about her own finished work yesterday. Emir answers ja sam radio because he is a man speaking about his own finished work yesterday. Amira says ja sam hodala when she describes a walk that she finished before noon in the old town. The pattern stays calm when you match every ending to the real person standing in front of you.\n\nListen for the ending before you trust the helper, because the ending carries the gender that English hides completely. A listener who hears radila knows a feminine subject finished the action in the scene just described. A listener who hears radio knows a masculine subject finished the action in the scene just described. Speak slowly on the first day and let every ending land clearly before you move to the next sentence.",
+      "explanationBs": "Duga riječ za radnju u perfektu gleda unazad prema osobi koja je uradila radnju u završenoj sceni. Muški subjekat uzima završetak koji zvuči kao radio, hodao ili pio u jasnoj govornoj rečenici. Ženski subjekat uzima završetak koji zvuči kao radila, hodala ili pila kad se ista scena pripovijeda. Pomoćni glagol i dalje govori osobu, pa se sam i si ne mijenjaju kad završetak promijeni svoj oblik.\n\nAna kaže ja sam radila jer je žena koja govori o svom završenom poslu od jučer u gradu. Emir odgovara ja sam radio jer je muškarac koji govori o svom završenom poslu od jučer u gradu. Amira kaže ja sam hodala kad opisuje šetnju koju je završila prije podne u starom gradu. Obrazac ostaje miran kad svaki završetak uskladite sa stvarnom osobom ispred vas u razgovoru.\n\nSlušajte završetak prije nego povjerujete pomoćnom glagolu, jer završetak nosi rod koji engleski potpuno skriva. Slušalac koji čuje radila zna da je ženski subjekat završio radnju u upravo opisanoj sceni. Slušalac koji čuje radio zna da je muški subjekat završio radnju u upravo opisanoj sceni. Govorite polako prvog dana i pustite svaki završetak da jasno sjedne prije sljedeće rečenice.",
+      "examples": [
+        {
+          "bosnian": "Ja sam radio jučer u maloj prodavnici cijeli dan.",
+          "english": "I worked yesterday in the small shop all day long."
+        },
+        {
+          "bosnian": "Ja sam radila jučer u maloj prodavnici cijeli dan.",
+          "english": "I worked yesterday in the small shop all day long."
+        },
+        {
+          "bosnian": "Emir je pio kahvu u malom kafiću jučer ujutro sam.",
+          "english": "Emir drank coffee in the small café yesterday morning alone."
+        },
+        {
+          "bosnian": "Ana je pila čaj u malom kafiću jučer ujutro sama.",
+          "english": "Ana drank tea in the small café yesterday morning alone."
+        },
+        {
+          "bosnian": "Amira je hodala starom čaršijom jučer prije podne sama.",
+          "english": "Amira walked through the old bazaar yesterday before noon alone."
+        },
+        {
+          "bosnian": "On je hodao starom čaršijom jučer prije podne sam.",
+          "english": "He walked through the old bazaar yesterday before noon alone."
+        }
+      ]
+    },
+    {
+      "title": "Smo, ste, su and groups you can see",
+      "explanation": "Plural helpers smo ste su keep the same long action word for more than one person in the scene. A group with a man inside it uses radili when the finished action is retold to a listener. A group of women only uses radile when every person in the scene is a woman in real life. Picture the actual people before you choose the ending, because the ending must match the group in front of you.\n\nMi smo radili fits Ana and Emir together in a café scene that finished yesterday morning. Vi ste radili fits Ana and Emir together when one speaker addresses both of them in the doorway. Vi ste radile fits Ana and Amira together when one speaker addresses two women in the same doorway. The phrase for the two women fits Ana and Amira when a third person tells their finished morning to the table.\n\nKeep plural practice inside scenes where you can name every person in the group out loud. Emir plus Ana always takes radili, and Ana plus Amira always takes radile in clear retelling. Mixed groups take the masculine plural ending in ordinary standard Bosnian storytelling practice. A short pause to picture the group saves you from a wrong ending in the next sentence.",
+      "explanationBs": "Pomoćni glagoli u množini smo ste su drže istu dugu riječ za radnju za više od jedne osobe u sceni. Grupa s muškarcem u sebi koristi radili kad se završena radnja pripovijeda slušaocu u razgovoru. Grupa samo žena koristi radile samo kad je svaka osoba u sceni žena u stvarnom životu. Zamislite stvarne ljude prije nego birate završetak, jer završetak mora odgovarati grupi ispred vas.\n\nObrazac mi smo radili odgovara Ani i Emiru zajedno u sceni kafića koja je završila jučer ujutro. Obrazac vi ste radili odgovara Ani i Emiru zajedno kad jedan govornik oslovljava oboje na vratima. Obrazac vi ste radile odgovara Ani i Amiri zajedno kad jedan govornik oslovljava dvije žene na istim vratima. Izraz za dvije žene odgovara Ani i Amiri kad treća osoba pripovijeda njihovo jutro za stolom.\n\nDržite vježbu množine unutar scena u kojima možete naglas imenovati svaku osobu u grupi. Emir i Ana uvijek uzimaju radili, a Ana i Amira uvijek uzimaju radile u jasnom pripovijedanju. Mješovite grupe uzimaju muški završetak množine u običnoj standardnoj bosanskoj praksi pripovijedanja. Kratka pauza da zamislite grupu štedi vas od pogrešnog završetka u sljedećoj rečenici.",
+      "examples": [
+        {
+          "bosnian": "Mi smo radili jučer u malom kafiću cijelo jutro zajedno.",
+          "english": "We worked yesterday in the small café all morning together."
+        },
+        {
+          "bosnian": "Vi ste radili jučer u staroj čaršiji cijelo jutro zajedno.",
+          "english": "You all worked yesterday in the old bazaar all morning together."
+        },
+        {
+          "bosnian": "Vi ste radile jučer u malom kafiću cijelo jutro zajedno.",
+          "english": "You all worked yesterday in the small café all morning together."
+        },
+        {
+          "bosnian": "Oni su radili jučer u maloj prodavnici cijeli dan zajedno.",
+          "english": "They worked yesterday in the small shop all day together."
+        },
+        {
+          "bosnian": "One su radile jučer u malom kafiću cijelo jutro zajedno.",
+          "english": "They worked yesterday in the small café all morning together."
+        },
+        {
+          "bosnian": "Mi smo hodali Baščaršijom jučer prije podne zajedno.",
+          "english": "We walked through Baščaršija yesterday before noon together."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Retelling yesterday over kahva",
+    "body": "Retelling yesterday is a normal café ritual in Sarajevo, and Ana enters that ritual with a notebook and a new past tense. Friends meet over kahva in a small café and begin with a simple question about the day that already finished. The question sounds friendly on the surface, yet it asks the listener to rebuild a whole day in correct spoken Bosnian. Ana hears that question on her first morning in Book 2 and feels the present tense she learned suddenly become too small. A visitor who can answer that question earns a place at the table far faster than correctness alone would allow.\n\nAmira teaches the answer by example before any chart appears on the table between the cups. She says what she did yesterday in short finished scenes, and Ana repeats each scene with her own name inside it. Emir listens for the ending on every action word, because one wrong ending can turn Ana into a man on paper. The café becomes a classroom without walls whenever the kettle begins to sing behind the counter. The pattern repeats with every cup because the café keeps asking about mornings that already finished.\n\nAna writes jučer beside every finished action in her notebook until the pattern feels natural in her mouth. She learns that prošle sedmice can stretch one correct sentence across a whole finished week in conversation. By the end of the lesson she can tell Emir about her first walk without borrowing present tense verbs. That small storytelling victory matters because Book 2 will keep handing her bigger days to retell with confidence. A notebook, a warm cup, and one honest pattern can carry a whole finished week in speech.",
+    "bodyBs": "Prepripovijedanje jučerašnjeg dana je običan ritual u sarajevskom kafiću i Ana ulazi u taj ritual s bilježnicom i novim prošlim vremenom. Prijatelji se sastaju uz kahvu u malom kafiću i počinju jednostavnim pitanjem o danu koji je već završen. Pitanje zvuči prijateljski na površini, ali ipak traži od slušaoca da ponovo izgradi cijeli dan pravilnim govornim bosanskim. Ana čuje to pitanje prvog jutra u drugoj knjizi i osjeća da sadašnje vrijeme koje je naučila iznenada postaje premalo. Posjetilac koji može odgovoriti na to pitanje zaslužuje mjesto za stolom brže od same tačnosti.\n\nAmira uči odgovor primjerom prije nego ikakva tabela dođe na sto između šoljica u kafiću. Ona kaže šta je uradila jučer u kratkim završenim scenama i Ana ponavlja svaku scenu sa svojim imenom u njoj. Emir sluša završetak na svakoj riječi za radnju, jer jedan pogrešan završetak može pretvoriti Anu u muškarca na papiru. Kafić postaje učionica bez zidova kad god džezva počne pjevati iza šaltera u pozadini. Obrazac se ponavlja uz svaku šoljicu jer kafić stalno pita o jutrima koja su završila.\n\nAna piše riječ jučer pored svake završene radnje u svojoj bilježnici dok obrazac ne postane prirodan u njenim ustima. Ona uči da izraz prošle sedmice može protegnuti jednu tačnu rečenicu preko cijele završene sedmice u razgovoru. Do kraja lekcije može ispričati Emiru o svojoj prvoj šetnji bez posuđivanja glagola u sadašnjem vremenu. Ta mala pobjeda u pripovijedanju je važna jer će joj druga knjiga stalno davati veće dane za priču. Bilježnica, topla šoljica i jedan pošten obrazac mogu nositi završenu sedmicu u govoru.",
+    "imageId": "hero-sarajevo-bascarsija-2011-11-08-2-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Two pieces make yesterday",
+      "body": "Take yesterday apart into two pieces before you try to say a full past tense sentence out loud. The first piece is a small helper that you already know from Book 1 present tense sentences in Sarajevo. Sam si je smo ste su travel with every finished action, and the person in the sentence chooses the helper. The second piece is the long action word, and that word carries the ending that matches the subject. The subject chooses the helper before the long action word even enters the sentence at all.\n\nAna builds her first past sentence with ja sam radila because she is speaking about her own finished work. Emir builds his matching sentence with ja sam radio because he is speaking about his own finished work. The helpers stay identical in both sentences, while the long action word changes its final sound for the listener. Jučer sits beside the action whenever Ana wants the finished scene to belong clearly to yesterday. A listener can therefore hear the person twice, once in the helper and once in the ending after it.\n\nPractise the pair aloud until your mouth stops thinking about English word order for a moment. Say one present tense sentence that you know well, then turn it into yesterday with the helper and the new ending. Write prošle sedmice beside one finished action that belongs to a week that already closed. A learner who can build two correct pieces today can rebuild any finished day in the lessons ahead. Say the finished day to a partner at the table before you trust silent reading at home alone.",
+      "bodyBs": "Rastavite jučerašnji dan na dva dijela prije nego pokušate izgovoriti punu rečenicu u prošlom vremenu naglas. Prvi dio je mali pomoćni glagol koji već poznajete iz rečenica u sadašnjem vremenu prve knjige u Sarajevu. Sam si je smo ste su putuju sa svakom završenom radnjom i osoba u rečenici bira pomoćni glagol. Drugi dio je duga riječ za radnju i ona nosi završetak koji odgovara subjektu u rečenici. Subjekat bira pomoćni glagol prije nego duga riječ za radnju uđe u rečenicu uopće.\n\nAna gradi svoju prvu rečenicu u prošlom vremenu s oblikom ja sam radila jer govori o svom završenom poslu. Emir gradi svoju odgovarajuću rečenicu s oblikom ja sam radio jer govori o svom završenom poslu. Pomoćni glagoli ostaju isti u obje rečenice dok duga riječ za radnju mijenja svoj posljednji zvuk za slušaoca. Riječ jučer stoji uz radnju kad god Ana želi da završena scena jasno pripada jučerašnjem danu. Slušalac zato može čuti osobu dvaput, jednom u pomoćnom glagolu i jednom u završetku iza njega.\n\nVježbajte par naglas dok vaša usta ne prestanu misliti o engleskom redoslijedu riječi na trenutak. Recite jednu rečenicu u sadašnjem vremenu koju dobro znate pa je pretvorite u jučer pomoćnim glagolom i novim završetkom. Napišite izraz prošle sedmice pored jedne završene radnje koja pripada sedmici koja je već zatvorena. Učenik koji danas može graditi dva tačna dijela može obnoviti svaki završeni dan u lekcijama koje dolaze. Recite završeni dan partneru za stolom prije nego povjerujete tihom čitanju kod kuće sami.",
+      "tips": [
+        "Build every past sentence from a helper and a long action word that agree with the subject.",
+        "Put jučer beside the finished action so every listener pictures yesterday without extra clues.",
+        "Say two correct pieces slowly today before you chase a whole week in one long story."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Ask what she did yesterday",
+      "body": "Turn the question about yesterday into a spoken tool that you can use at any café table in Sarajevo. Šta si radila jučer asks a woman what finished action fills her day from yesterday in the old town. Šta si radio jučer asks a man the same question with the masculine ending inside the action word. The helper si stays in second place right after the question word in both spoken forms. The question opens any retelling with a friend because it invites the other person to rebuild yesterday aloud.\n\nAnswer with your own name inside the sentence and keep the time word close to the finished action. Ana answers ja sam hodala Baščaršijom jučer prije podne sama when she retells her morning walk. Emir answers ja sam pio čaj u malom kafiću jučer ujutro when he retells his morning tea. Amira answers ja sam kuhala kahvu jučer ujutro when she retells the first pot in her café. Keep the answer short on the first day so the ending stays clear for your listening partner.\n\nSwap roles with a partner and ask the question again with a new person inside every answer. Change the subject to mi smo radili when two people finished work together in one café scene. Change the subject to one su radile when Ana and Amira finished work together in the same scene. The question stays small while the answers grow, and that is exactly how a new tense becomes comfortable speech. Hear radili and radile as group endings and never guess them from English habit alone in practice.",
+      "bodyBs": "Pretvorite pitanje o jučerašnjem danu u govorni alat koji možete koristiti za bilo kojim stolom kafića u Sarajevu. Pitanje šta si radila jučer pita ženu koju završenu radnju ispunjava njen jučerašnji dan u starom gradu. Pitanje šta si radio jučer pita muškarca isto pitanje s muškim završetkom unutar riječi za radnju. Pomoćni glagol si ostaje na drugom mjestu odmah iza upitne riječi u oba govorna oblika. Pitanje otvara svako pripovijedanje s prijateljem jer poziva drugu osobu da naglas obnovi jučerašnji dan.\n\nOdgovorite sa svojim imenom unutar rečenice i držite riječ za vrijeme blizu završene radnje u rečenici. Ana odgovara oblikom ja sam hodala Baščaršijom jučer prije podne sama kad pripovijeda svoju jutarnju šetnju. Emir odgovara oblikom ja sam pio čaj u malom kafiću jučer ujutro kad pripovijeda svoj jutarnji čaj. Amira odgovara oblikom ja sam kuhala kahvu jučer ujutro kad pripovijeda prvu džezvu u svom kafiću. Držite odgovor kratkim prvog dana da završetak ostane jasan vašem partneru koji sluša.\n\nZamijenite uloge s partnerom i postavite pitanje ponovo s novom osobom unutar svakog odgovora. Promijenite subjekat u oblik mi smo radili kad su dvije osobe zajedno završile posao u jednoj sceni kafića. Promijenite subjekat u oblik one su radile kad su Ana i Amira zajedno završile posao u istoj sceni. Pitanje ostaje malo dok odgovori rastu i upravo tako novo vrijeme postaje udoban govor. Čujte radili i radile kao završetke grupe i nikad ih ne pogađajte iz engleske navike danas.",
+      "tips": [
+        "Ask Šta si radila jučer to a woman and Šta si radio jučer to a man in practice.",
+        "Put your own name inside the answer so the helper and ending match a real person.",
+        "Swap the question with a partner until both endings feel easy in your mouth."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana tells Emir about her first week",
+      "body": "Ana arrives at the café the next morning with her notebook open to yesterday in careful handwriting. Emir is already seated beside the window with tea, and Amira is finishing the first kahva behind the counter. Ana begins before she sits down because she has rehearsed the opening question all the way through Baščaršija. Emir smiles and answers with his own finished morning in a short clear scene. The notebook matters because a written ending reminds her mouth what the lesson taught her yesterday.\n\nAna tells him that she walked through Baščaršija yesterday before noon and drank tea alone in a small café. She adds that Amira cooked kahvu early and that the shopkeeper worked all morning in his little shop. Every sentence carries a helper and an ending that match the real person inside the finished scene. Mrvica sleeps on the doorstep through the whole retelling and ignores the grammar with total professional calm. Emir nods after every finished scene because he hears the person matching the ending every time.\n\nEmir asks her again about prošle sedmice, and Ana stretches the same correct pattern across a longer finished week. She says where she walked, what she drank, and who worked beside her during those finished mornings. The café table becomes proof that a new tense can carry a real memory without help from the present. Ana closes her notebook with one new sentence written cleanly for tomorrow morning at the same table. Tomorrow the same pattern will carry a bus trip and a market list in fresh finished scenes cleanly.",
+      "bodyBs": "Ana stiže u kafić sljedećeg jutra s otvorenom bilježnicom na jučerašnjem danu u pažljivom rukopisu. Emir već sjedi pored prozora s čajem i Amira završava prvu kahvu iza šaltera u pozadini. Ana počinje prije nego sjedne jer je uvježbala uvodno pitanje cijelim putem kroz Baščaršiju. Emir se smiješi i odgovara svojim završenim jutrom u kratkoj jasnoj sceni za stolom. Bilježnica je važna jer pisani završetak podsjeća njena usta na ono što je lekcija naučila jučer.\n\nAna mu kaže da je hodala Baščaršijom jučer prije podne i pila čaj sama u malom kafiću. Ona dodaje da je Amira kuhala kahvu rano i da je prodavač radio cijelo jutro u svojoj maloj prodavnici. Svaka rečenica nosi pomoćni glagol i završetak koji odgovaraju stvarnoj osobi unutar završene scene. Mrvica spava na pragu tokom cijelog pripovijedanja i ignoriše gramatiku s potpunim profesionalnim mirom. Emir klima glavom poslije svake završene scene jer čuje osobu uz završetak svaki put.\n\nEmir je ponovo pita o izrazu prošle sedmice i Ana proteže isti tačan obrazac preko duže završene sedmice. Ona kaže gdje je hodala, šta je pila i ko je radio pored nje tokom tih završenih jutara u gradu. Sto u kafiću postaje dokaz da novo vrijeme može nositi stvarno sjećanje bez pomoći sadašnjeg vremena. Ana zatvara svoju bilježnicu s jednom novom rečenicom čistopisanom za sutrašnje jutro za istim stolom. Sutra će isti obrazac nositi put autobusom i listu s pijace u svježim završenim scenama.",
+      "tips": [
+        "Retell one real morning from your own week with jučer beside every finished action.",
+        "Name the real people in your story before you choose radili or radile in plural sentences.",
+        "Finish with one written sentence so your notebook keeps the ending your mouth learned today."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Šta si radila jučer",
+    "setting": "A small café near Baščaršija on the morning after Ana first week in Sarajevo. Ana arrives with her notebook open to yesterday, Emir sits beside the window with tea, and Amira finishes the first kahva behind the counter. Mrvica sleeps on the warm doorstep while the three friends rebuild one finished day together in spoken Bosnian. Sunlight moves slowly across the stone street outside the café door.",
+    "imageId": "conversation-sarajevo-sebilj-49090401076-jpg",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Emire, šta si ti radio jučer u staroj čaršiji?",
+        "english": "Emir, what did you do yesterday in the old bazaar?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam radio u maloj prodavnici jučer cijelo jutro sam.",
+        "english": "I worked in a small shop yesterday all morning alone."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam hodala Baščaršijom jučer prije podne sama i sretna.",
+        "english": "I walked through Baščaršija yesterday before noon alone and happy."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Šta si ti pila jučer u malom kafiću prije podne ovdje?",
+        "english": "What did you drink yesterday in the small café before noon here?"
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ja sam pila čaj u malom kafiću jučer prije podne sama.",
+        "english": "I drank tea in the small café yesterday before noon alone."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Amira je kuhala kahvu u svom kafiću jučer ujutro rano.",
+        "english": "Amira cooked coffee in her café yesterday early in the morning."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ja sam kuhala kahvu jučer ujutro za vas dvoje zajedno.",
+        "english": "I cooked coffee yesterday morning for the two of you together."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Mi smo hodali Baščaršijom jučer prije večere zajedno ovdje.",
+        "english": "We walked through Baščaršija yesterday before dinner together here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Vi ste hodali jučer Baščaršijom prije večere zajedno ovdje.",
+        "english": "You two walked through Baščaršija yesterday before dinner together here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti si kuhala kahvu jučer ujutro u svom kafiću rano.",
+        "english": "You cooked coffee yesterday morning early in your own café."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Prodavač je radio u prodavnici jučer cijelo jutro sam.",
+        "english": "The shopkeeper worked in the shop yesterday all morning alone."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Mi smo pile čaj jučer ujutro u kafiću zajedno ovdje.",
+        "english": "We drank tea yesterday morning in the café together here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala vam što ste slušali moju priču o jučerašnjem danu danas.",
+        "english": "Thank you both for listening to my story about yesterday today."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the helper to the person",
+      "prompt": "Match each past helper to the person it shows in a finished sentence.",
+      "items": [
+        {
+          "left": "sam",
+          "right": "I did, speaking about myself"
+        },
+        {
+          "left": "si",
+          "right": "you did, speaking to one person"
+        },
+        {
+          "left": "je",
+          "right": "he or she did, one person"
+        },
+        {
+          "left": "smo",
+          "right": "we did, a group of people"
+        },
+        {
+          "left": "ste",
+          "right": "you all did, a group addressed"
+        },
+        {
+          "left": "su",
+          "right": "they did, a group described"
+        },
+        {
+          "left": "radila",
+          "right": "she worked, feminine singular"
+        },
+        {
+          "left": "radio",
+          "right": "he worked, masculine singular"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the finished form",
+      "prompt": "Match each finished form to the scene it describes in this lesson.",
+      "items": [
+        {
+          "left": "jučer",
+          "right": "yesterday, the finished day"
+        },
+        {
+          "left": "prošle sedmice",
+          "right": "last week, a finished week"
+        },
+        {
+          "left": "radili",
+          "right": "worked, masculine or mixed group"
+        },
+        {
+          "left": "radile",
+          "right": "worked, group of women only"
+        },
+        {
+          "left": "hodala",
+          "right": "she walked, feminine singular"
+        },
+        {
+          "left": "prije",
+          "right": "before or ago in time"
+        },
+        {
+          "left": "pila",
+          "right": "she drank, feminine singular"
+        },
+        {
+          "left": "kuhala",
+          "right": "she cooked, feminine singular"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write yesterday in Bosnian for a finished action.",
+      "hint": "Word for the day before today",
+      "answer": "jučer"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write last week in Bosnian as two words.",
+      "hint": "Finished week in the past",
+      "answer": "prošle sedmice"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Type the past helper for I in a sentence about yourself.",
+      "hint": "Ja ___ sam radila shape",
+      "answer": "sam"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Type the past helper for you in a sentence to one man.",
+      "hint": "Ti ___ si radio shape",
+      "answer": "si"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type the past helper for she in a sentence about Ana walking.",
+      "hint": "Ona ___ je hodala shape",
+      "answer": "je"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type the past helper for we in a sentence about a group working.",
+      "hint": "Mi ___ smo radili shape",
+      "answer": "smo"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type the past helper for you all in a sentence to a group.",
+      "hint": "Vi ___ ste radili shape",
+      "answer": "ste"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type the past helper for they in a sentence about a group of men.",
+      "hint": "Oni ___ su radili shape",
+      "answer": "su"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write worked for a man in Emir je ___ jučer cijeli dan.",
+      "hint": "Masculine ending radio",
+      "answer": "radio"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write worked for a woman in Ana je ___ jučer cijeli dan.",
+      "hint": "Feminine ending radila",
+      "answer": "radila"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write walked for a woman in Ana je ___ Baščaršijom jučer.",
+      "hint": "She walked alone yesterday",
+      "answer": "hodala"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write tea in Bosnian in Ana je pila ___ jučer ujutro.",
+      "hint": "After pila comes the drink",
+      "answer": "čaj"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type before in Bosnian for the phrase before noon.",
+      "hint": "Prije podne means this",
+      "answer": "prije"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write she worked in Bosnian with ona je at the start.",
+      "hint": "Two words with radila",
+      "answer": "ona je radila"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write we worked together in Bosnian for a mixed group.",
+      "hint": "Mi smo plus radili",
+      "answer": "mi smo radili"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write you all worked for two women in Bosnian.",
+      "hint": "Vi ste plus radile for Ana and Amira",
+      "answer": "vi ste radile"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write they worked for Ana and Amira in Bosnian.",
+      "hint": "One su plus radile together",
+      "answer": "one su radile"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the full question what did you do yesterday to a woman.",
+      "hint": "Šta si radila plus jučer",
+      "answer": "Šta si radila jučer?"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Jučer carries yesterday in one word",
+      "body": "The word jučer does the heavy lifting in many beginner past tense sentences during the first week. Ana can keep her verb pattern small while jučer tells every listener exactly which finished day she means. The word sits comfortably beside a masculine ending and beside a feminine ending in ordinary café speech. Emir hears jučer first in many sentences, and the rest of the pattern follows in clear order.\n\nListen for jučer when Amira retells her morning at the café counter before the first customers arrive. The same word returns in Ana answer because two friends are describing the same finished day together. A learner who owns jučer can already place a simple action somewhere real in time. That honest placement matters more than a long list of new verbs on the first day.",
+      "bodyBs": "Riječ jučer radi težak posao u mnogim početničkim rečenicama u prošlom vremenu tokom prve sedmice. Ana može držati svoj obrazac glagola malim dok jučer govori svakom slušaocu tačno koji završeni dan misli. Riječ udobno stoji uz muški završetak i uz ženski završetak u običnom govoru u kafiću. Emir često prvo čuje riječ jučer u rečenicama i ostatak obrasca slijedi jasnim redom.\n\nSlušajte riječ jučer kad Amira pripovijeda svoje jutro na šalteru kafića prije prvih gostiju. Ista riječ se vraća u Aninom odgovoru jer dvije prijateljice opisuju isti završeni dan zajedno. Učenik koji posjeduje riječ jučer već može smjestiti jednostavnu radnju negdje stvarno u vremenu. To pošteno smještanje je važnije od duge liste novih glagola prvog dana.",
+      "imageId": "funfact-sarejevo-old-town-img-9414-jpg"
+    },
+    {
+      "title": "Helpers you met in Book 1 return",
+      "body": "The past tense helpers sam si je smo ste su are not strangers to a reader who finished Book 1 in Sarajevo. Ana met sam and si when she introduced herself to Emir and Amira during her first week of lessons. The same small words return in Book 2 with a new partner, and that partner carries the finished action. A learner therefore adds one new partner instead of learning a whole new family of helpers.\n\nHear the helper as a small signpost that always points at the person inside the finished scene. The long action word behind it changes shape, yet the signpost itself keeps its familiar spoken sound. Emir can therefore follow Ana story by listening for sam si je in second place. Familiar helpers lower the fear that usually blocks a first past tense sentence at the café table.",
+      "bodyBs": "Pomoćni glagoli prošlog vremena sam si je smo ste su nisu stranci čitaocu koji je završio prvu knjigu u Sarajevu. Ana je srela sam i si kad se predstavila Emiru i Amiri tokom svoje prve sedmice lekcija u gradu. Iste male riječi se vraćaju u drugoj knjizi s novim partnerom i taj partner nosi završenu radnju. Učenik zato dodaje jednog novog partnera umjesto da uči cijelu novu porodicu pomoćnih glagola.\n\nČujte pomoćni glagol kao mali putokaz koji uvijek pokazuje osobu unutar završene scene u priči. Duga riječ za radnju iza njega mijenja oblik, a ipak sam putokaz zadržava svoj poznati govorni zvuk. Emir zato može pratiti Aninu priču slušajući sam si je na drugom mjestu u rečenici. Poznat pomoćni glagol smanjuje strah koji obično blokira prvu rečenicu u prošlom vremenu za stolom kafića."
+    },
+    {
+      "title": "Kahva opens a retelling in the café",
+      "body": "A fresh kahva often opens the retelling ritual because friends already sit together with cups on the table. Ana hears the question about yesterday while Amira is still turning toward the counter with an empty fildžan. The coffee gives the conversation a warm beginning, and the past tense gives the same conversation a clear shape. Neither part needs to be difficult for the other part to succeed at the table.\n\nBosnian coffee culture rewards a teller who keeps a story short and confirms the details for listeners. Amira can therefore ask one small question and receive a finished morning in three calm sentences. Emir listens for one wrong ending and corrects it gently before the story moves to the next cup. Ana learns that a good retelling sounds complete rather than long in a Sarajevo café.",
+      "bodyBs": "Svježa kahva često otvara ritual pripovijedanja jer prijatelji već sjede zajedno sa šoljicama na stolu. Ana čuje pitanje o jučerašnjem danu dok se Amira još okreće prema šalteru s praznim fildžanom u ruci. Kahva daje razgovoru topao početak i prošlo vrijeme daje istom razgovoru jasan oblik za sto. Nijedan dio ne mora biti težak da bi drugi dio uspio za stolom u razgovoru.\n\nKultura bosanske kahve nagrađuje pripovjedača koji drži priču kratkom i potvrđuje detalje za slušaoce. Amira zato može postaviti jedno malo pitanje i dobiti završeno jutro u tri mirne rečenice. Emir sluša jedan pogrešan završetak i nježno ga ispravlja prije nego priča krene uz sljedeću šoljicu. Ana uči da dobro pripovijedanje zvuči potpuno, a ne dugo u sarajevskom kafiću."
+    },
+    {
+      "title": "One small pattern beats a long list",
+      "body": "Ana learns more from three correct past sentences than from a page of verbs without a real listener. A small pattern spoken to Emir at a café table teaches her mouth faster than silent reading alone. The helper and the ending become boring through repetition, and boring here is a genuine compliment. A boring pattern no longer demands courage every time Ana opens her mouth in Baščaršija.\n\nTeachers of small languages often beg beginners to reuse one honest pattern in many real scenes. Ana can retell a walk, a tea, and a morning of work with the same two pieces changing partners. Each scene adds one new place word while the grammar underneath stays calm and familiar. That calm grammar is what lets a beginner sound finished rather than merely brave in speech.",
+      "bodyBs": "Ana nauči više iz tri tačne rečenice u prošlom vremenu nego iz stranice glagola bez stvarnog slušaoca. Mali obrazac izgovoren Emiru za stolom kafića uči njena usta brže od samog tihog čitanja kod kuće. Pomoćni glagol i završetak postaju dosadni kroz ponavljanje i dosadan ovdje je iskrena pohvala. Dosadan obrazac više ne traži hrabrost svaki put kad Ana otvori usta u Baščaršiji tokom dana.\n\nUčitelji malih jezika često mole početnike da koriste jedan pošten obrazac u mnogim stvarnim scenama. Ana može pripovijedati šetnju, čaj i jutro posla istim dvama dijelovima koji mijenjaju partnere. Svaka scena dodaje jednu novu riječ za mjesto dok gramatika ispod ostaje mirna i poznata. Ta mirna gramatika je ono što početniku dopušta da zvuči završeno, a ne samo hrabro u govoru."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Book 2 Lesson 1"
+    },
+    {
+      "label": "Next. Lesson 2. Put u Travnik",
+      "url": "/learn",
+      "note": "The trip to Travnik comes next in Book 2 (Book 2 pages join the site with the Book 2 release)"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 1 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does jučer mean in a finished past tense sentence in this lesson?",
+        "options": [
+          "Yesterday, the day before today",
+          "Tomorrow morning in the future",
+          "Last week in the past",
+          "Before noon today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jučer means yesterday and it places a finished action on the day before today. Ana uses it when she tells Emir about her first walk in Baščaršija.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which phrase means last week when Ana stretches a finished action backwards?",
+        "options": [
+          "Prije podne",
+          "Prošle sedmice",
+          "Jučer ujutro",
+          "Sutra ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prošle sedmice means last week and it stretches one finished action across a whole ended week. Ana uses it when Emir asks about her first days in the old town.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "What does the helper sam do in the sentence Ja sam radila jučer?",
+        "options": [
+          "It names the shop in Baščaršija",
+          "It shows I as the person in the sentence",
+          "It means before noon in speech",
+          "It asks a question to Emir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sam is the past helper for I and it sits in second place in the sentence. The long action word radila follows it and carries the finished work.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "Which sentence correctly says that a woman worked yesterday in a small shop?",
+        "options": [
+          "Ana je radio jučer u maloj prodavnici",
+          "Ana je radila jučer u maloj prodavnici",
+          "Ana sam radila jučer u maloj prodavnici",
+          "Ana si radila jučer u maloj prodavnici"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana je radila jučer u maloj prodavnici matches a feminine subject je with the feminine ending radila. The shop and the time word stay close to the finished action in speech.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "Which sentence correctly says that a man worked yesterday in a small shop?",
+        "options": [
+          "Emir je radila jučer u maloj prodavnici",
+          "Emir je radio jučer u maloj prodavnici",
+          "Emir sam radio jučer u maloj prodavnici",
+          "Emir si radio jučer u maloj prodavnici"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je radio jučer u maloj prodavnici matches a masculine subject je with the masculine ending radio. A listener hears the man inside the finished scene without any extra clue.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q6",
+        "question": "How do you ask a woman what she did yesterday in correct Bosnian?",
+        "options": [
+          "Šta si radio jučer u gradu",
+          "Šta sam radila jučer u gradu",
+          "Šta si radila jučer u gradu",
+          "Šta je radila jučer u gradu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Šta si radila jučer u gradu asks a woman with si in second place and radila after it. The question word šta opens the sentence and jučer closes the finished time.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "How do you ask a man what he did yesterday in correct Bosnian?",
+        "options": [
+          "Šta si radila jučer u gradu",
+          "Šta si radio jučer u gradu",
+          "Šta sam radio jučer u gradu",
+          "Šta su radio jučer u gradu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Šta si radio jučer u gradu asks a man with si in second place and radio after it. The masculine ending tells the listener that the finished action belongs to him.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q8",
+        "question": "What does prije mean beside a finished action in the lesson vocabulary?",
+        "options": [
+          "After dinner in the evening",
+          "Before or ago in time",
+          "Yesterday in the morning",
+          "Last week in the past"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prije means before or ago and it places a finished action earlier in the day or the week. Ana uses prije podne when she walked through Baščaršija alone.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q9",
+        "question": "Which helper belongs with we in the sentence Mi ___ radili jučer zajedno?",
+        "options": [
+          "sam",
+          "si",
+          "smo",
+          "su"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mi smo radili jučer zajedno uses smo for we and radili for a mixed group in the scene. Ana and Emir together take radili because a man stands inside the group.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which helper belongs with you all in the sentence Vi ___ radili jučer zajedno?",
+        "options": [
+          "je",
+          "ste",
+          "smo",
+          "sam"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vi ste radili jučer zajedno uses ste for you all and radili for a mixed group addressed together. The helper ste sits in second place after vi in the sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Which ending fits Ana and Amira together as they in a finished scene?",
+        "options": [
+          "radili for a mixed group",
+          "radile for a group of women",
+          "radio for one man only",
+          "radila for one woman only"
+        ],
+        "correctIndex": 1,
+        "explanation": "One su radile fits Ana and Amira together because every person in the scene is a woman. Sick plural endings must match the real people named in the story.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which ending fits Ana and Emir together as we in a finished scene?",
+        "options": [
+          "radile for two women together",
+          "radio for one man only",
+          "radila for one woman only",
+          "radili for a mixed group"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mi smo radili fits Ana and Emir together because a man stands inside the mixed group. Mixed groups take radili in ordinary standard Bosnian retelling practice.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "What did Ana drink yesterday before noon in the dialogue of this lesson?",
+        "options": [
+          "She drank tea alone in a café",
+          "She cooked coffee for the table",
+          "She worked in a small shop",
+          "She walked home before noon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana je pila čaj u malom kafiću jučer prije podne sama tells her finished drink in the dialogue. Emir asks the question and Ana answers with her own name inside the sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "What did Amira do yesterday morning in the dialogue of this lesson?",
+        "options": [
+          "She walked through Baščaršija alone",
+          "She cooked kahvu for Ana and Emir",
+          "She drank tea beside the window",
+          "She closed the shop all morning"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja sam kuhala kahvu jučer ujutro za vas dvoje zajedno shows Amira cooking for Ana and Emir. The accusative kahvu stays correct because she cooked the coffee itself.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "Which line shows Amira and Ana together as we drank tea yesterday?",
+        "options": [
+          "Mi smo pile čaj jučer ujutro zajedno",
+          "Mi smo pili čaj jučer ujutro zajedno",
+          "Mi sam pile čaj jučer ujutro zajedno",
+          "Mi je pile čaj jučer ujutro zajedno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi smo pile čaj jučer ujutro zajedno fits two women with smo and the feminine plural pile. Ana and Amira together take pile because no man stands inside this scene.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Why does the ending change between radio and radila in this lesson?",
+        "options": [
+          "Because the shop changes its name",
+          "Because the subject gender changes",
+          "Because jučer moves position",
+          "Because the café opens later"
+        ],
+        "correctIndex": 1,
+        "explanation": "Radio and radila differ because the subject gender changes between a man and a woman in the scene. The helper stays with the person while the ending carries the gender.",
+        "skill": "listening"
+      },
+      {
+        "id": "q17",
+        "question": "What does prošle sedmice let Ana do in the story scene of this lesson?",
+        "options": [
+          "Stretch a finished action over a week",
+          "Name the coffee in the café",
+          "Ask Emir for tea today",
+          "Close the notebook at the table"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prošle sedmice lets Ana stretch one correct pattern across a whole finished week in conversation. Emir asks about that longer time and Ana keeps the same helpers and endings.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "Which word in the lesson means to walk as a verb before its past forms?",
+        "options": [
+          "piti for drinking tea",
+          "hodati for walking somewhere",
+          "raditi for working somewhere",
+          "kuhati for cooking kahvu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hodati means to walk and its past forms hodao and hodala carry finished walks in the lesson. Ana uses hodala when she retells her walk through Baščaršija.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q19",
+        "question": "Which past form belongs to Emir drinking tea yesterday morning alone?",
+        "options": [
+          "Emir je pila čaj jučer ujutro",
+          "Emir je pio čaj jučer ujutro",
+          "Emir je pile čaj jučer ujutro",
+          "Emir je pili čaj jučer ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir je pio čaj jučer ujutro matches a masculine subject je with the masculine form pio. A listener pictures Emir alone with his tea in the finished morning scene.",
+        "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "What is the safest first move when you answer Šta si radila jučer at a café?",
+        "options": [
+          "Point silently at the cup",
+          "Answer with Ja sam and your action",
+          "Wait for present tense help",
+          "Ask for the alphabet chart"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja sam plus your finished action is the safest answer because it names you and closes the action. Ana uses exactly that shape when she retells her first walk to Emir.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Which sentence says the shopkeeper worked yesterday all morning alone?",
+        "options": [
+          "Prodavač je radila jučer cijelo jutro",
+          "Prodavač je radio jučer cijelo jutro",
+          "Prodavač sam radio jučer cijelo jutro",
+          "Prodavač si radio jučer cijelo jutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prodavač je radio jučer cijelo jutro matches a masculine subject with je and radio in the scene. Emir reports the finished morning work in one calm complete sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "What does kuhati become when Amira cooks kahvu yesterday morning in speech?",
+        "options": [
+          "Amira je kuhala kahvu jučer ujutro",
+          "Amira je kuhali kahvu jučer ujutro",
+          "Amira je kuhati kahvu jučer ujutro",
+          "Amira je kuhale kahvu jučer ujutro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira je kuhala kahvu jučer ujutro matches a feminine subject with kuhala and the accusative kahvu. The coffee pot action stays correct because kahva takes kahvu after kuhala.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Why does the lesson keep plural practice inside scenes with named people?",
+        "options": [
+          "Because endings must match the group",
+          "Because shops need long lists",
+          "Because helpers change every day",
+          "Because English hides every gender"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plural endings must match the group because radili and radile describe different real groups. Naming Ana plus Emir or Ana plus Amira keeps the learner inside safe standard forms.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "What does Ana do at the end of the story scene in the café in this lesson?",
+        "options": [
+          "She closes her notebook with a sentence",
+          "She orders a new computer",
+          "She forgets yesterday completely",
+          "She leaves Baščaršija for Travnik"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana zatvara svoju bilježnicu s novom rečenicom za sutrašnje jutro at the same café table. The written sentence keeps yesterday alive until the next morning lesson begins.",
+        "skill": "dialogue"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "jučer",
+      "english": "yesterday",
+      "partOfSpeech": "adverb",
+      "day": 1
+    },
+    {
+      "bosnian": "prošle sedmice",
+      "english": "last week",
+      "partOfSpeech": "phrase",
+      "day": 1
+    },
+    {
+      "bosnian": "raditi",
+      "english": "to work",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "hodati",
+      "english": "to walk",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "piti",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "sam",
+      "english": "I did, past helper with I",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "si",
+      "english": "you did, past helper with you",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "je",
+      "english": "he or she did, past helper",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "smo",
+      "english": "we did, past helper with we",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "ste",
+      "english": "you all did, past helper",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "su",
+      "english": "they did, past helper with they",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "radio",
+      "english": "worked, masculine singular",
+      "partOfSpeech": "participle",
+      "day": 1
+    },
+    {
+      "bosnian": "radila",
+      "english": "worked, feminine singular",
+      "partOfSpeech": "participle",
+      "day": 1
+    },
+    {
+      "bosnian": "radili",
+      "english": "worked, plural masculine or mixed group",
+      "partOfSpeech": "participle",
+      "day": 1
+    },
+    {
+      "bosnian": "radile",
+      "english": "worked, plural feminine group",
+      "partOfSpeech": "participle",
+      "day": 1
+    },
+    {
+      "bosnian": "prije",
+      "english": "before, ago",
+      "partOfSpeech": "adverb",
+      "day": 1
+    }
+  ],
+  "images": [
+    {
+      "id": "conversation-sarajevo-sebilj-49090401076-jpg",
+      "alt": "Kilim palette polygon painting of the Sebilj fountain in Baščaršija square, Sarajevo.",
+      "localPath": "/images/book2/day-01-conversation-sarajevo-sebilj-49090401076-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sarajevo_-_Sebilj_%2849090401076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Sebilj_%2849090401076%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Sebilj fountain, Sarajevo"
+    },
+    {
+      "id": "detail-set-za-kafu-02-jpg",
+      "alt": "Kilim palette polygon painting of a Bosnian coffee set with a džezva and fildžan cups on a table.",
+      "localPath": "/images/book2/day-01-detail-set-za-kafu-02-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Set_za_kafu_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASet_za_kafu_02.jpg",
+      "author": "Aleksandra Đuričić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bosnian coffee set"
+    },
+    {
+      "id": "funfact-sarejevo-old-town-img-9414-jpg",
+      "alt": "Kilim palette polygon painting of the old town rooftops of Sarajevo seen from above the bazaar streets.",
+      "localPath": "/images/book2/day-01-funfact-sarejevo-old-town-img-9414-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sarejevo_old_town_IMG_9414.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarejevo_old_town_IMG_9414.JPG",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 3.0",
+      "credit": "Sarajevo old town"
+    },
+    {
+      "id": "hero-sarajevo-bascarsija-2011-11-08-2-jpg",
+      "alt": "Kilim palette polygon painting of visitors feeding pigeons in Baščaršija square in Sarajevo.",
+      "localPath": "/images/book2/day-01-hero-sarajevo-bascarsija-2011-11-08-2-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sarajevo_Bascarsija_2011-11-08_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_Bascarsija_2011-11-08_%282%29.jpg",
+      "author": "Milan Suvajac",
+      "license": "CC BY-SA 4.0",
+      "credit": "Baščaršija square, Sarajevo"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know from Book 1 before new words begin.",
+    "lines": [
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      },
+      {
+        "bosnian": "Bosanski jezik.",
+        "english": "Bosnian language."
+      },
+      {
+        "bosnian": "Zdravo!",
+        "english": "Hello!"
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Ask a woman Šta si radila jučer and answer for yourself with Ja sam radila jučer in one full sentence.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write radio, radila, radili, and radile beside the correct subjects Ana, Emir, and two named groups.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite šta ste radili jučer s partnerom i promijenite osobu u svakoj novoj rečenici naglas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every sam, si, and je without reading the English first.",
+      "kind": "listen"
+    }
+  ]
+}

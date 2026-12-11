@@ -3,14 +3,12 @@
   "kind": "grammar",
   "title": "Zašto je teško?",
   "titleEn": "Why this feels hard",
-  "theme": "This page is only a map of four systems, because English keeps the word still and Bosnian dresses it again.",
+  "theme": "A map of four systems. English keeps the word still. Bosnian dresses it again.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Pedagogy polish after Fact Checker. Preserved Bosnian-editor forms (kahva/kahvu, most, kuća, Želim/želi, Ana/Emir/Amira lines, Latin only). Fixed theme slogan dump. Ch0 map exception kept: name systems and point ahead; no working charts. Vocab heads stay dictionary/list forms. Status draft; reviewedAt null. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 25,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
-    "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. That line is the same drink as kahva, with a different ending because the job in the sentence changed. When you close this page you should know what this book will teach later, and what it will wait on. English hides the work in little words like the and to. Bosnian hides it on the end of words like coffee."
+    "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. That line is the same drink as kahva, with a different ending because the job in the sentence changed. When you close this page you should know the four systems this book will open later, and what it will wait on. English hides the work in little words like the and to. Bosnian hides it on the end of words like coffee."
   },
   "englishLies": {
     "heading": "Why English lies",
@@ -25,7 +23,7 @@
   },
   "pattern": {
     "heading": "The map",
-    "body": "This notebook teaches four big systems, then a last habit about little words, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it. Matching words like my have to ride with that pile and that job. Doing-words change for time, and for whether the action is finished. Little words like se then sit in second place in the sentence. You will meet each system on its own day, with the same coffee, bridge, and house.",
+    "body": "This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it. Matching words like my have to ride with that pile and that job. Doing-words change for time, and for whether the action is finished. You will meet each system on its own day, with the same coffee, bridge, and house. Do not ask this page for a working chart of every ending.",
     "table": {
       "headers": [
         "System",
@@ -52,11 +50,6 @@
           "Doing-words",
           "Now, past, future, eat vs eat up.",
           "Chapters 8 to 11"
-        ],
-        [
-          "Little words",
-          "They sit in second place.",
-          "Chapter 12"
         ]
       ]
     }
@@ -108,6 +101,18 @@
       "pronunciation": "AH-nah",
       "partOfSpeech": "noun",
       "example": "Ana želi kahvu."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I want coffee, and the last letter moved",
+      "partOfSpeech": "phrase",
+      "example": "Želim kahvu."
+    },
+    {
+      "bosnian": "Amira",
+      "english": "I call myself Amira",
+      "partOfSpeech": "phrase",
+      "example": "Ja se zovem Amira."
     }
   ],
   "speakTargets": [
@@ -156,7 +161,7 @@
       {
         "speaker": "Amira",
         "bosnian": "Ja se zovem Amira.",
-        "english": "I call myself Amira. Little words like se sit in second place, and that habit waits until Chapter 12."
+        "english": "I call myself Amira. A later habit parks little words like se in second place, after the four systems on the map."
       }
     ]
   },
@@ -196,7 +201,7 @@
       },
       {
         "id": "t4",
-        "prompt": "Are the seven jobs on coffee the same thing as tenses?",
+        "prompt": "Are the jobs on coffee the same thing as tenses?",
         "options": [
           "Yes. Every change is a tense.",
           "No. Tense is time on a doing-word."
@@ -232,7 +237,7 @@
         "options": [
           "Past tense",
           "Piles. Why coffee is a she.",
-          "Little words in second place"
+          "Matching my to coffee"
         ],
         "correctIndex": 1,
         "explanation": "File the word before you change it."
@@ -263,7 +268,8 @@
           "You must learn three languages at once"
         ],
         "correctIndex": 0,
-        "explanation": "English hid the work in little words. Bosnian left it on the thing-word."
+        "explanation": "English hid the work in little words. Bosnian left it on the thing-word.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -275,7 +281,8 @@
           "A present-tense who-map drill"
         ],
         "correctIndex": 1,
-        "explanation": "Piles, jobs, matching, and doing-words each get their own later chapter."
+        "explanation": "Piles, jobs, matching, and doing-words each get their own later chapter.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -287,7 +294,8 @@
           "It moved the doing-word to the end"
         ],
         "correctIndex": 2,
-        "explanation": "Kahva became kahvu. Chapter 1 is the pile. Chapter 2 is that job."
+        "explanation": "Kahva became kahvu. Chapter 1 is the pile. Chapter 2 is that job.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -299,19 +307,21 @@
           "Tense is time on a doing-word. This is a job on coffee."
         ],
         "correctIndex": 3,
-        "explanation": "Jobs live on thing-words. Tense lives on doing-words, later in the book."
+        "explanation": "Jobs live on thing-words. Tense lives on doing-words, later in the book.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Old English is the English of England about a thousand years ago. Why don't you speak it?",
+        "question": "Which four systems does this map name?",
         "options": [
-          "It slowly wore down into the English you speak now.",
-          "It was never spoken in England.",
-          "Speakers dropped it overnight by law.",
-          "Every ending on a thing-word is a tense."
+          "Piles, jobs, matching, and doing-words",
+          "Past, present, future, and polite commands",
+          "Coffee, bridge, house, and beer",
+          "English, Bosnian, Serbian, and Croatian"
         ],
         "correctIndex": 0,
-        "explanation": "That older English put extra letters on thing-words. Yours mostly dropped them. Bosnian kept them."
+        "explanation": "Those four wait for later chapters. This page only names them.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -320,10 +330,37 @@
           "Seven jobs on one page",
           "Past tense",
           "Why coffee is a she",
-          "Little words forced into first place"
+          "Matching my to coffee first"
         ],
         "correctIndex": 2,
-        "explanation": "You file the word first. Then the ending can be right."
+        "explanation": "You file the word first. Then the ending can be right.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "Which system comes first after this map?",
+        "options": [
+          "Past tense",
+          "Piles. Why coffee is a she.",
+          "Matching my to coffee",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "File the word before you change it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "The vocab list shows kahva. Is that the only form?",
+        "options": [
+          "Yes. Lists never lie.",
+          "No. That is one outfit.",
+          "None of these",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Želim kahvu is the same drink in a different outfit.",
+        "skill": "grammar"
       }
     ]
   },
@@ -332,45 +369,330 @@
     "chapter": 1
   },
   "imageSlots": {
-    "hero": "kahva",
-    "afterPattern": "kuca",
-    "afterNerd": "most"
+    "hero": "dzezva",
+    "afterPattern": "fildzan",
+    "afterNerd": "tray"
   },
   "images": [
     {
-      "id": "kahva",
-      "alt": "Polygon painting of Bosnian coffee with džezva and fildžan on a copper tray",
-      "localPath": "/images/book1/day-03-kahva.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_coffee_(13926468997).jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
-      "author": "Michał Huniewicz",
-      "license": "CC BY 2.0",
-      "credit": "Bosnian coffee",
-      "grammarCaption": "Kahva is the drink English would never change, and this map starts with why Bosnian will."
+      "id": "dzezva",
+      "alt": "Polygon painting of several Bosnian džezva coffee pots lined up together",
+      "localPath": "/images/grammar/ch-00-dzezva.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_cezves.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_cezves.jpg",
+      "author": "Ekaterina Kvelidze",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bosnian džezve",
+      "grammarCaption": "English keeps the word coffee still, and Bosnian dresses that same drink again starting with the pot on the table."
     },
     {
-      "id": "kuca",
-      "alt": "Polygon painting of Počitelj’s stone houses and fortress hill in Herzegovina",
-      "localPath": "/images/book1/day-07-pocitelj.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Po%C4%8Ditelj_-_pano.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Po%C4%8Ditelj_-_pano.jpg",
-      "author": "Pudelek (Marcin Szala)",
-      "license": "CC BY-SA 3.0",
-      "credit": "Počitelj panorama",
-      "grammarCaption": "Kuća is one of the same few words this notebook will reuse while each system waits its turn."
+      "id": "fildzan",
+      "alt": "Polygon painting of a small patterned fildžan coffee cup on a dark saucer",
+      "localPath": "/images/grammar/ch-00-fildzan.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fincan.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fincan.jpg",
+      "author": "Arne Krueger",
+      "license": "CC BY-SA 2.0",
+      "credit": "Empty fincan",
+      "grammarCaption": "English leaves coffee alone in the cup, and Bosnian still puts the work on the end of the word."
     },
     {
-      "id": "most",
-      "alt": "Polygon painting of the old stone bridge crossing the Neretva in Konjic",
-      "localPath": "/images/book1/day-15-konjic-bridge.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Konjic_Stari_most_7.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AKonjic_Stari_most_7.jpg",
-      "author": "Julian Nyča",
-      "license": "CC BY-SA 3.0",
-      "credit": "Old Bridge, Konjic",
-      "grammarCaption": "Most is a bridge on the map, and its pile day comes before any job chart."
+      "id": "tray",
+      "alt": "Polygon painting of a copper Bosnian coffee set with džezva, fildžani, and sugar bowl on a round tray",
+      "localPath": "/images/grammar/ch-00-tray.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Set_za_kafu_01.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Set_za_kafu_01.jpg",
+      "author": "Aleksandra Đuričić",
+      "license": "CC BY-SA 4.0",
+      "credit": "Coffee set, Museum of Semberija",
+      "grammarCaption": "The whole coffee set is still one drink in English, and Bosnian will change the ending when the job changes."
     }
   ],
   "imagesNeeded": false,
-  "imageBriefs": []
+  "imageBriefs": [],
+  "photoMotif": {
+    "family": "food",
+    "name": "Bosnian coffee"
+  },
+  "storyBeat": "Ana works through why this feels hard with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "A map of four systems. English keeps the word still. Bosnian dresses it again.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it.",
+      "examples": [
+        {
+          "bosnian": "To je kahva.",
+          "english": "That is coffee in the list form."
+        },
+        {
+          "bosnian": "Želim kahvu.",
+          "english": "I want coffee, and the last letter moved."
+        },
+        {
+          "bosnian": "To je most.",
+          "english": "That is a bridge in the list form."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because it keeps the word coffee the same in every job. You can say this is coffee and I want coffee without touching a single letter. You already do a tiny version of the Bosnian trick with people when you say I if you do the thing and me if the thing happens to you.",
+      "examples": [
+        {
+          "bosnian": "To je kuća.",
+          "english": "That is a house."
+        },
+        {
+          "bosnian": "To je pivo.",
+          "english": "That is beer."
+        },
+        {
+          "bosnian": "Ana želi kahvu.",
+          "english": "Ana wants coffee."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to call every change a tense. Tense is time on a doing-word, like now versus past. Most of the headache is not time.",
+      "examples": [
+        {
+          "bosnian": "Emir želi pivo.",
+          "english": "Emir wants beer."
+        },
+        {
+          "bosnian": "Ja se zovem Amira.",
+          "english": "I call myself Amira."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Why this feels hard",
+    "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. Book 1 already gave you Ana's line Želim kahvu, which means I want coffee. She does not repeat the list word kahva, because wanting the drink is a different job from naming it. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "dzezva"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Želim kahvu.",
+        "english": "I want coffee."
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Why this feels hard",
+      "body": "This chapter is the map of the notebook, not a full Bosnian grammar lesson. You may already know Ana's Book 1 line Želim kahvu, which means I want coffee. This notebook teaches four systems, and it refuses to teach them on the same page. Piles file a word as he, she, or leftover. Jobs change the end of a thing-word when you name it, want it, have none of it, give it, or go with it. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already gave you Ana's line Želim kahvu, which means I want coffee. She does not repeat the list word kahva, because wanting the drink is a different job from naming it. The trap is to call every change a tense. Tense is time on a doing-word, like now versus past. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Why this feels hard at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "fildzan",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "To je kahva.",
+        "english": "That is coffee in the list form. Naming it is one job, and Chapter 2 opens that box."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim kahvu.",
+        "english": "I want coffee, and the last letter moved. Wanting it is a later job, not a tense."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "To je most.",
+        "english": "That is a bridge in the list form. Chapter 1 will file this word in a different pile from coffee."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "To je kuća.",
+        "english": "That is a house. Same small set all book long, and this word will move later too."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "To je pivo.",
+        "english": "That is beer. Another word from the same tiny grocery list, waiting for its pile day."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ana želi kahvu.",
+        "english": "Ana wants coffee. Matching words like my will have to ride with this later."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Emir želi pivo.",
+        "english": "Emir wants beer. Doing-words will get their own chapters for now, past, and finish."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ja se zovem Amira.",
+        "english": "I call myself Amira. A later habit parks little words like se in second place, after the four systems on the map."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "Piles",
+          "right": "Chapter 1"
+        },
+        {
+          "left": "Jobs",
+          "right": "Chapters 2 to 5"
+        },
+        {
+          "left": "Matching",
+          "right": "Chapters 6 and 7"
+        },
+        {
+          "left": "Doing-words",
+          "right": "Chapters 8 to 11"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "To je kahva.",
+          "right": "That is coffee in the list form"
+        },
+        {
+          "left": "Želim kahvu.",
+          "right": "I want coffee, and the last letter moved"
+        },
+        {
+          "left": "To je most.",
+          "right": "That is a bridge in the list form"
+        },
+        {
+          "left": "To je kuća.",
+          "right": "That is a house"
+        },
+        {
+          "left": "To je pivo.",
+          "right": "That is beer"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "In English, does coffee change when you want it?",
+      "hint": "I want coffee uses the same word as this is coffee.",
+      "answer": "No"
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "In Želim kahvu, did kahva stay kahva?",
+      "hint": "It became kahvu because the job in the sentence changed. That job is not today's chart.",
+      "answer": "No"
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Where does Bosnian put the work?",
+      "hint": "The last letters move. English put the work in words like the and to.",
+      "answer": "On the end of the word"
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Are the jobs on coffee the same thing as tenses?",
+      "hint": "Naming coffee versus wanting coffee is a job. Now versus past is tense.",
+      "answer": "No. Tense is time on a doing-word."
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "What is this book?",
+      "hint": "Book 1 stays the story. Book 2 stays the later sequel. This is grammar.",
+      "answer": "The notebook next to Book 1"
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "What does this chapter teach you to do?",
+      "hint": "The map is the point. Chapter 1 starts with piles.",
+      "answer": "See the map, then wait for one system a day"
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "Which system comes first after this map?",
+      "hint": "File the word before you change it.",
+      "answer": "Piles. Why coffee is a she."
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "The vocab list shows kahva. Is that the only form?",
+      "hint": "Želim kahvu is the same drink in a different outfit.",
+      "answer": "No. That is one outfit."
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is not a class you missed. It is the English people actually spoke in England about a thousand years ago. Farmers, priests, and kings around Winchester used it. You do not speak it because languages keep changing. Parents slur, kids copy the slur, and after enough centuries the extra endings fall off.",
+      "imageId": "tray"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because it keeps the word coffee the same in every job. You can say this is coffee and I want coffee without touching a single letter. You already do a tiny version of the Bosnian trick with people when you say I if you do the thing and me if the thing happens to you. Coffee in English never bothers."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
+  ]
 }

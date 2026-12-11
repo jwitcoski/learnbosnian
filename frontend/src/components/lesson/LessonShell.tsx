@@ -39,6 +39,31 @@ import {
 
 type Props = { chapter: Chapter };
 
+/** Split a body string on blank lines into real paragraphs. */
+function Paragraphs({ text }: { text: string }) {
+  return (
+    <>
+      {text
+        .split(/\n\n+/)
+        .filter(Boolean)
+        .map((para, i) => (
+          <p key={i}>{para}</p>
+        ))}
+    </>
+  );
+}
+
+/** Bosnian twin block rendered under its English original. */
+function BosnianTwin({ text }: { text?: string }) {
+  if (!text) return null;
+  return (
+    <div lang="bs">
+      <h3>Na bosanskom</h3>
+      <Paragraphs text={text} />
+    </div>
+  );
+}
+
 function attrHash(ref: string, day: number, id: string) {
   return `/attributions#${ref || `book1-day-${String(day).padStart(2, "0")}-${id}`}`;
 }
@@ -229,7 +254,8 @@ export default function LessonShell({ chapter }: Props) {
       {chapter.culture && (
         <Panel id="culture">
           <h2>{chapter.culture.title}</h2>
-          <p>{chapter.culture.body}</p>
+          <Paragraphs text={chapter.culture.body} />
+          <BosnianTwin text={chapter.culture.bodyBs} />
           {cultureImage && (
             <ChapterImageFigure chapter={chapter} image={cultureImage} />
           )}
@@ -308,7 +334,8 @@ export default function LessonShell({ chapter }: Props) {
         {chapter.grammar.map((g) => (
           <div key={g.title} style={{ marginBottom: "1.25rem" }}>
             <h3>{g.title}</h3>
-            <p>{g.explanation}</p>
+            <Paragraphs text={g.explanation} />
+            <BosnianTwin text={g.explanationBs} />
             {g.examples && (
               <GoalList>
                 {g.examples.map((ex) => (
@@ -345,7 +372,8 @@ export default function LessonShell({ chapter }: Props) {
         <Panel key={block.id} id={`lesson-${block.id}`}>
           <SectionDivider />
           <h2>{block.title}</h2>
-          <p>{block.body}</p>
+          <Paragraphs text={block.body} />
+          <BosnianTwin text={block.bodyBs} />
           {block.tips && (
             <GoalList>
               {block.tips.map((t) => (
@@ -486,7 +514,8 @@ export default function LessonShell({ chapter }: Props) {
             return (
               <div key={f.title} style={{ marginBottom: "1rem" }}>
                 <h3>{f.title}</h3>
-                <p>{f.body}</p>
+                <Paragraphs text={f.body} />
+                <BosnianTwin text={f.bodyBs} />
                 {factImage && (
                   <ChapterImageFigure chapter={chapter} image={factImage} />
                 )}

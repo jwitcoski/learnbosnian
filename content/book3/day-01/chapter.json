@@ -1,0 +1,1090 @@
+{
+  "day": 1,
+  "book": 3,
+  "title": "Ti ili Vi?",
+  "titleEn": "Ti or Vi?",
+  "theme": "Choosing the right form for the right person",
+  "status": "draft",
+  "reviewedAt": null,
+  "reviewerNotes": "New Book 3 lesson to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana must greet a new café guest formally and a regular informally in one breath.",
+  "learningGoals": {
+    "vocabulary": [
+      "Greet a new café guest with Vi forms and a familiar regular with ti forms in the same visit",
+      "Say ti si, ti znaš, and ti želiš for one friend and Vi ste, Vi znate, and Vi želite politely",
+      "Use Vaš, Vam, and Vas correctly for yours, to you, and you in careful formal Bosnian sentences"
+    ],
+    "grammar": [
+      "Keep the verb endings straight when the person changes from ti to Vi and back again quickly",
+      "Choose tvoj for a friend and Vaš for a formal guest without mixing possessive forms in speech",
+      "Capitalise Vi, Vas, Vam, and Vaš in formal writing so a reader sees respect on the page"
+    ],
+    "culture": [
+      "Read the café room well enough to know which person receives ti and which person receives Vi",
+      "Understand why a switch to ti comes from the other person and never from hurried impatience",
+      "See formal address as warmth with distance rather than coldness or distance without warmth"
+    ]
+  },
+  "vocabulary": [
+    {
+      "bosnian": "ti",
+      "english": "you (informal, one person)",
+      "pronunciation": "tee",
+      "partOfSpeech": "pronoun",
+      "example": "Ti si moj prijatelj i ti stanuješ blizu kafića."
+    },
+    {
+      "bosnian": "Vi",
+      "english": "you (formal, one person)",
+      "pronunciation": "vee",
+      "partOfSpeech": "pronoun",
+      "example": "Vi ste ljubazni gost i Vi znate naš kafić dobro."
+    },
+    {
+      "bosnian": "ti si",
+      "english": "you are (informal)",
+      "pronunciation": "tee see",
+      "partOfSpeech": "phrase",
+      "example": "Ti si nova gošća u kafiću svako jutro."
+    },
+    {
+      "bosnian": "Vi ste",
+      "english": "you are (formal)",
+      "pronunciation": "vee steh",
+      "partOfSpeech": "phrase",
+      "example": "Vi ste važan gost u našem kafiću danas."
+    },
+    {
+      "bosnian": "znaš",
+      "english": "you know (informal)",
+      "pronunciation": "znash",
+      "partOfSpeech": "verb",
+      "example": "Ti znaš adresu kafića i ti dolaziš ovamo svaki dan."
+    },
+    {
+      "bosnian": "znate",
+      "english": "you know (formal)",
+      "pronunciation": "ZNAH-teh",
+      "partOfSpeech": "verb",
+      "example": "Vi znate adresu kafića i Vi dolazite ovamo svaki dan."
+    },
+    {
+      "bosnian": "želiš",
+      "english": "you want (informal)",
+      "pronunciation": "ZHEH-leesh",
+      "partOfSpeech": "verb",
+      "example": "Ti želiš kahvu i ti kažeš hvala lijepa."
+    },
+    {
+      "bosnian": "želite",
+      "english": "you want (formal)",
+      "pronunciation": "ZHEH-lee-teh",
+      "partOfSpeech": "verb",
+      "example": "Vi želite kahvu i Vi kažete hvala lijepa."
+    },
+    {
+      "bosnian": "kažeš",
+      "english": "you say (informal)",
+      "pronunciation": "KAH-zhesh",
+      "partOfSpeech": "verb",
+      "example": "Ti kažeš zdravo meni svako jutro u našem kafiću."
+    },
+    {
+      "bosnian": "kažete",
+      "english": "you say (formal)",
+      "pronunciation": "KAH-zheh-teh",
+      "partOfSpeech": "verb",
+      "example": "Vi kažete dobar dan meni svako jutro u kafiću."
+    },
+    {
+      "bosnian": "tvoj",
+      "english": "your (informal)",
+      "pronunciation": "tvoy",
+      "partOfSpeech": "adjective",
+      "example": "Tvoj kafić je mali i tvoj čaj je vruć danas."
+    },
+    {
+      "bosnian": "Vaš",
+      "english": "your (formal)",
+      "pronunciation": "vash",
+      "partOfSpeech": "adjective",
+      "example": "Vaš kafić je lijep i Vaš čaj je vruć danas."
+    },
+    {
+      "bosnian": "Vam",
+      "english": "to you (formal)",
+      "pronunciation": "vahm",
+      "partOfSpeech": "pronoun",
+      "example": "Pišem Vam ovo pismo danas ujutro iz kafića."
+    },
+    {
+      "bosnian": "Vas",
+      "english": "you (formal, object)",
+      "pronunciation": "vahss",
+      "partOfSpeech": "pronoun",
+      "example": "Vidim Vas u kafiću svako jutro danas ovdje."
+    },
+    {
+      "bosnian": "gospodin",
+      "english": "gentleman / Mr",
+      "pronunciation": "gos-POH-deen",
+      "partOfSpeech": "noun",
+      "example": "Gospodin sjedi u kafiću i pije kahvu polako."
+    },
+    {
+      "bosnian": "gospođa",
+      "english": "lady / Mrs",
+      "pronunciation": "gos-POH-ja",
+      "partOfSpeech": "noun",
+      "example": "Gospođa sjedi u kafiću i pije čaj polako."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Two second persons with complete verb sets",
+      "explanation": "Bosnian asks you to choose a second person before you choose a verb in any sentence with you. The informal choice is ti with verb endings that learners met in the earliest café lessons. The formal choice is Vi with different endings for the same familiar verbs in present tense speech. Neither choice decorates a sentence because the ending changes whenever the pronoun changes.\n\nSay ti si when one friend stands beside you in the café and say Vi ste when a formal guest stands before you. Say ti znaš and ti želiš to a friend who knows the street and wants coffee right now. Say Vi znate and Vi želite to a guest who knows the café and wants tea this morning here. Say ti kažeš for a friend greeting and Vi kažete for a guest greeting across the room today.\n\nDrill both sets out loud in pairs until your mouth switches endings without a pause for thought. Write each pair on paper during practice because your fingers learn which ending belongs to whom. Say the pairs to Amira at the counter and let her correct one ending before tea arrives at noon today.",
+      "explanationBs": "Bosanski od vas traži da izaberete drugo lice prije nego izaberete glagol u svakoj rečenici s vi. Neformalni izbor je ti s glagolskim nastavcima koje ste učili u najranijim lekcijama kafića. Službeni izbor je Vi s drugim nastavcima za iste poznate glagole u govoru u sadašnjem vremenu. Nijedan izbor ne ukrašava rečenicu jer se nastavak mijenja kad god se zamjenica promijeni u govoru.\n\nRecite ti si kad jedan prijatelj stoji pored vas u kafiću i recite Vi ste kad službeni gost stoji pred vama. Recite ti znaš i ti želiš prijatelju koji poznaje ulicu i želi kahvu upravo sada ovdje. Recite Vi znate i Vi želite gostu koji poznaje kafić i želi čaj jutros ovdje s nama. Recite ti kažeš za pozdrav prijatelju i Vi kažete za pozdrav gostu preko sobe danas ovdje.\n\nVježbajte oba skupa naglas u parovima dok vaša usta ne promijene nastavke bez pauze za razmišljanje. Pišite svaki par na papir tokom vježbe jer vaši prsti uče koji nastavak pripada kojoj osobi. Recite parove Amiri na šalteru i pustite je da ispravi jedan nastavak prije čaja u podne danas.",
+      "examples": [
+        {
+          "bosnian": "Ti si moj prijatelj u ovom kafiću danas.",
+          "english": "You are my friend in this café today."
+        },
+        {
+          "bosnian": "Vi ste naš gost u ovom kafiću danas.",
+          "english": "You are our guest in this café today."
+        },
+        {
+          "bosnian": "Ti znaš ovu ulicu i ti želiš kahvu sada.",
+          "english": "You know this street and you want coffee now."
+        },
+        {
+          "bosnian": "Vi znate ovu ulicu i Vi želite čaj sada.",
+          "english": "You know this street and you want tea now."
+        },
+        {
+          "bosnian": "Ti kažeš zdravo meni svako jutro u kafiću.",
+          "english": "You say hello to me every morning in the café."
+        },
+        {
+          "bosnian": "Vi kažete dobar dan meni svako jutro ovdje.",
+          "english": "You say good day to me every morning here."
+        }
+      ]
+    },
+    {
+      "title": "Who receives ti and who receives Vi",
+      "explanation": "Give ti to family members close friends children and neighbours you already greet by first name. Give Vi to strangers older neighbours officials clerks and guests during a first formal visit. Age alone never decides the form because respect and familiarity decide it together in daily life. A young clerk behind a counter still receives Vi until the conversation turns familiar between you.\n\nA guest may invite ti after tea when the conversation turns warm and names have been exchanged kindly. Answer that invitation once and keep ti from that moment onward during every later café visit together. Take Vi back when a formal letter begins or when a new stranger joins your table this morning. Watch hands faces and tone for the invitation because speakers rarely announce a switch with a rule.\n\nA wrong form rarely breaks a visit when you correct yourself with a smile and a calm apology quickly. Say Izvinite and repeat the sentence with Vi when you catch a ti form leaving your mouth today. Listeners forgive learner mistakes quickly when respect shows in your voice and careful listening here.",
+      "explanationBs": "Dajte ti članovima porodice bliskim prijateljima djeci i komšijama koje već pozdravljate imenom. Dajte Vi nepoznatim ljudima starijim komšijama službenicima i gostima tokom prve službene posjete. Godine same nikad ne odlučuju o obliku jer poštovanje i bliskost odlučuju zajedno u svakodnevnom životu. Mladi službenik iza šaltera i dalje dobija Vi dok razgovor ne postane blizak među vama.\n\nGost vas može pozvati na ti poslije čaja kad razgovor postane topao i imena budu ljubazno razmijenjena. Odgovorite na taj poziv jednom i zadržite ti od tog trenutka u svakoj sljedećoj posjeti kafiću. Vratite Vi kad počne službeno pismo ili kad novi nepoznati gost sjedne za vaš stol jutros. Pratite ruke lice i ton zbog poziva jer govornici rijetko najavljuju promjenu pravilom u govoru.\n\nPogrešan oblik rijetko kvari posjetu kad se ispravite osmijehom i mirnim izvinjenjem brzo ovdje. Recite izvinite i ponovite rečenicu s Vi kad uhvatite ti oblik kako izlazi iz vaših usta danas. Slušaoci brzo opraštaju greške učenika kad se poštovanje čuje u vašem glasu i pažljivom slušanju.",
+      "examples": [
+        {
+          "bosnian": "Ti si moj brat i ti znaš moju kuću dobro.",
+          "english": "You are my brother and you know my house well."
+        },
+        {
+          "bosnian": "Vi ste službenik u općini i Vi znate ovaj ured dobro.",
+          "english": "You are an official at the municipality and you know this office well."
+        },
+        {
+          "bosnian": "Amira poziva Anu da joj kaže ti u kafiću.",
+          "english": "Amira invites Ana to say ti to her in the café."
+        },
+        {
+          "bosnian": "Ana kaže izvinite i nastavlja razgovor s novim gostom.",
+          "english": "Ana says excuse me and continues the conversation with a new guest."
+        },
+        {
+          "bosnian": "Gost kaže hvala Ani i odlazi iz kafića polako.",
+          "english": "The guest thanks Ana and leaves the café slowly."
+        }
+      ]
+    },
+    {
+      "title": "Capital Vi in formal writing",
+      "explanation": "Spoken Bosnian sounds the same whether you write Vi with a capital letter or a small letter. Formal writing differs because letters and polite notes capitalise Vi, Vas, Vam, and Vaš on the page. That capital letter tells the reader that respect for the person stands inside the sentence itself today. Informal notes to friends keep ti and tvoj in small letters during everyday quick writing here.\n\nWrite Vi ste at the start of a formal sentence and keep the capital inside longer sentences too. Write Pišem Vam ovo pismo with capital Vam when a letter travels to a guest or an office today. Write Vidim Vas u kafiću with capital Vas when the formal person stands inside your sentence clearly. Write Vaš odgovor čitam with capital Vaš when your refers to a formal reader in a careful letter here.\n\nCheck every capital during practice because a small letter can turn polite writing into casual writing quickly. Read one formal note aloud and point to each capital pronoun before you seal the envelope for posting. Ana writes capital forms into her notebook during breakfast and repeats them before the café opens today.",
+      "explanationBs": "Govorni bosanski zvuči isto pišete li Vi velikim slovom ili malim slovom u rečenici. Službeno pisanje se razlikuje jer pisma i pristojne bilješke pišu Vi, Vas, Vam i Vaš velikim slovom na papiru. To veliko slovo govori čitaocu da poštovanje prema osobi stoji unutar same rečenice danas ovdje. Neformalne bilješke prijateljima drže ti i tvoj malim slovima tokom svakodnevnog brzog pisanja ovdje.\n\nPišite Vi ste na početku službene rečenice i zadržite veliko slovo i unutar dužih rečenica također. Pišite Pišem Vam ovo pismo s velikim Vam kad pismo putuje gostu ili uredu danas ovdje. Pišite Vidim Vas u kafiću s velikim Vas kad službena osoba stoji jasno unutar vaše rečenice. Pišite Vaš odgovor čitam s velikim Vaš kad vaše označava službenog čitaoca u pažljivom pismu ovdje.\n\nProvjerite svako veliko slovo tokom vježbe jer malo slovo može pristojno pisanje brzo pretvoriti u opušteno pisanje. Pročitajte jednu službenu bilješku naglas i pokažite svaku veliku zamjenicu prije zatvaranja koverte za poštu. Ana piše velike oblike u bilježnicu tokom doručka i ponavlja ih prije otvaranja kafića danas.",
+      "examples": [
+        {
+          "bosnian": "Pišem Vam ovo pismo danas iz našeg kafića.",
+          "english": "I am writing this letter to you today from our café."
+        },
+        {
+          "bosnian": "Vidim Vas kod vrata kafića svako jutro.",
+          "english": "I see you at the café door every morning."
+        },
+        {
+          "bosnian": "Vaš odgovor čitam sutra ujutro mirno u kafiću.",
+          "english": "I read your answer tomorrow morning calmly in the café."
+        },
+        {
+          "bosnian": "Molim Vas da mi kažete Vaše ime polako.",
+          "english": "Please tell me your name slowly this morning."
+        },
+        {
+          "bosnian": "Hvala Vam na pomoći u našem kafiću danas.",
+          "english": "Thank you for your help in our café today."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Ti and Vi at the café table",
+    "body": "Bosnian cafés hold two kinds of conversation at the same time without any confusion for regular guests. Friends greet each other with zdravo and ti forms because their shared history carries the warmth between them. New guests receive dobar dan and Vi forms because respect opens the visit before familiarity grows during tea. Ana watches both registers at neighbouring tables and learns that grammar here describes a relationship first.\n\nOlder neighbours in Bosnia and Herzegovina often hear Vi from younger speakers in shops cafés and doorways. Officials and clerks also hear Vi during a first visit because public roles carry formal distance with them. Children hear ti from adults in most homes because family speech stays warm informal and entirely relaxed. A guest who turns kind may invite ti after names are exchanged and the room feels familiar together.\n\nThat invitation matters because formality in Bosnian protects dignity rather than building a wall between people. Vi says that you recognise the other person and value the occasion of meeting for the first time. Ti says that closeness already exists and conversation can relax into shared jokes and shared errands today. Ana practises reading those signals at the café counter and carries the lesson into offices and letters later. A market stall greeting follows the same social logic during a busy morning in the old town. Shopkeepers answer zdravo to neighbours and dobar dan to visitors without thinking about grammar rules. Ana listens for those answers because they tell her which relationships already exist around the counter today. Written forms follow spoken respect into letters because paper keeps the relationship visible for distant readers too. Learners who hear people carefully before choosing endings sound considerate in every café and office visit.",
+    "bodyBs": "Bosanski kafići nose dvije vrste razgovora u isto vrijeme bez ikakve zbrke za stalne goste ovdje. Prijatelji se pozdravljaju sa zdravo i ti oblicima jer njihova zajednička historija nosi toplinu među njima. Novi gosti dobijaju dobar dan i Vi oblike jer poštovanje otvara posjetu prije bliskosti uz čaj. Ana gleda oba registra za susjednim stolovima i uči da gramatika ovdje najprije opisuje odnos među ljudima.\n\nStarije komšije u Bosni i Hercegovini često čuju Vi od mlađih govornika u prodavnicama kafićima i na vratima. Službenici i činovnici također čuju Vi tokom prve posjete jer javne uloge nose službenu distancu sa sobom. Djeca čuju ti od odraslih u većini domova jer porodični govor ostaje topao neformalan i potpuno opušten. Gost koji postane ljubazan može pozvati na ti poslije razmjene imena kad soba djeluje poznato zajedno.\n\nTaj poziv je važan jer službenost u bosanskom čuva dostojanstvo umjesto da gradi zid među ljudima ovdje. Vi govori da prepoznajete drugu osobu i cijenite priliku prvog susreta sa poštovanjem danas. Ti govori da bliskost već postoji i razgovor se može opustiti u zajedničke šale i obaveze danas. Ana vježba čitanje tih znakova na šalteru kafića i nosi lekciju u urede i pisma poslije ovdje. Pozdrav na tržnici slijedi istu društvenu logiku tokom užurbanog jutra u starom gradu danas ovdje. Prodavači odgovaraju sa zdravo komšijama i sa dobar dan posjetiocima bez razmišljanja o pravilima gramatike. Ana sluša te odgovore jer joj govore koji odnosi već postoje oko šaltera danas u kafiću.",
+    "imageId": "hero-jajce-travnik-gate-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Lesson A. Hear the person before your verb",
+      "body": "Ana opens this lesson with two people in one small café and one simple problem in her mouth. Amira is her friend and receives ti with warm informal verbs during every relaxed café talk. A new guest arrives formally and receives Vi with polite verb endings from the first greeting onward. The choice feels large for one breath and yet Bosnian speakers make it calmly many times every day. Your ear must learn to read age familiarity and place before your tongue picks a single ending. The café gives you perfect practice because friends and strangers share neighbouring tables every morning.\n\nSay ti si when one friend stands beside you and say Vi ste when one formal guest stands before you. Say ti znaš and ti želiš when a friend knows the street and wants coffee at your table today. Say Vi znate and Vi želite when a formal guest knows the café and wants tea at the table today. Say ti kažeš for a friend greeting and Vi kažete for a guest greeting across the café room today. Write each pair on paper during practice because your fingers also learn which ending belongs to whom.\n\nMatch the possessive word to the same person because tvoj belongs with ti and Vaš belongs with Vi here. Use Vam and Vas in formal writing with capital letters so respect stays visible on paper too. Drill both verb sets in short pairs until your ear hears the person before your mouth chooses endings. Say the pairs to Amira at the counter and let her correct one ending before tea arrives at noon. A careful choice in one greeting teaches the whole table that you listen before you speak today.",
+      "bodyBs": "Ana otvara ovu lekciju s dvije osobe u jednom malom kafiću i jednim jednostavnim problemom u ustima. Amira je njena prijateljica i dobija ti s toplim neformalnim glagolima tokom svakog opuštenog razgovora u kafiću. Novi gost dolazi službeno i dobija Vi s pristojnim glagolskim nastavcima od prvog pozdrava nadalje. Izbor djeluje velik za jedan dah i ipak bosanski govornici ga prave mirno mnogo puta svaki dan. Vaše uho mora naučiti čitati godine bliskost i mjesto prije nego jezik izabere jedan nastavak u govoru. Kafić vam daje savršenu vježbu jer prijatelji i nepoznati dijele susjedne stolove svako jutro.\n\nRecite ti si kad jedan prijatelj stoji pored vas i recite Vi ste kad jedan službeni gost stoji pred vama. Recite ti znaš i ti želiš kad prijatelj poznaje ulicu i želi kahvu za vašim stolom danas. Recite Vi znate i Vi želite kad službeni gost poznaje kafić i želi čaj za stolom danas. Recite ti kažeš za pozdrav prijatelju i Vi kažete za pozdrav gostu preko sobe kafića danas. Pišite svaki par na papir tokom vježbe jer vaši prsti uče koji nastavak pripada kojoj osobi.\n\nUskladite prisvojnu riječ s istom osobom jer tvoj pripada uz ti i Vaš pripada uz Vi. Koristite Vam i Vas u službenom pisanju velikim slovima pa poštovanje ostaje vidljivo i na papiru. Vježbajte oba glagolska skupa u kratkim parovima dok uho ne čuje osobu prije usta i izbora nastavka. Recite parove Amiri na šalteru i pustite je da ispravi jedan nastavak prije čaja u podne.",
+      "tips": [
+        "Read the person first and choose the verb ending second in every café greeting you try today.",
+        "Drill ti si against Vi ste aloud until the switch between friends and guests feels automatic.",
+        "Capitalise Vi, Vas, Vam, and Vaš in letters so formal respect stays visible on paper too."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Lesson B. Greet the regular and the guest",
+      "body": "A new guest enters the café and Ana greets the guest with dobar dan and the formal pronoun Vi. She adds Vi ste dobrodošli because the guest is new and the visit has only just begun here. Amira waves from her regular table and Ana answers with ti because friendship already shapes their talk. Emir joins them minutes later and receives ti as well because he knows the café and Ana by now. Mrvica watches from the warm windowsill and treats every guest with the same calm professional indifference.\n\nA guest may invite ti after tea when the conversation turns warm and names have been exchanged kindly. Ana accepts such an invitation once and keeps ti during later visits without returning to Vi again. A new stranger at the next table receives Vi again because familiarity never transfers between different guests. Watch hands faces and tone for the invitation because Bosnian speakers rarely announce a switch with a rule. Ana smiles when a wrong ending slips out and she repairs the sentence before the guest answers her.\n\nPractise the whole scene out loud with a partner who plays first the formal guest and then the friend. Change one pronoun at a time and repeat the sentence until the verb ending follows without hesitation. End each round with hvala to the formal guest and with zdravo to the friend at the neighbouring table. Write the guest sentences in your notebook with capital Vi forms ready for tomorrow morning practice. Read the sentences back at breakfast and circle every verb ending that changes between ti and Vi. By the third round your mouth chooses the right person first and the right ending follows naturally.",
+      "bodyBs": "Novi gost ulazi u kafić i Ana pozdravlja gosta sa dobar dan i službenom zamjenicom Vi ovdje. Ona dodaje Vi ste dobrodošli jer gost je nov i posjeta je tek počela ovdje danas za stolom. Amira maše sa svog stalnog stola i Ana odgovara sa ti jer prijateljstvo već oblikuje njihov razgovor. Emir im se pridružuje minute kasnije i također dobija ti jer poznaje kafić i Anu do sada dobro. Mrvica gleda s toplog prozora i tretira svakog gosta istom mirnom profesionalnom ravnodušnošću ovdje uvijek.\n\nGost vas može pozvati na ti poslije čaja kad razgovor postane topao i imena budu ljubazno razmijenjena. Ana prihvata takav poziv jednom i zadržava ti tokom kasnijih posjeta bez povratka na Vi ponovo. Novi nepoznati gost za sljedećim stolom ponovo dobija Vi jer bliskost se nikad ne prenosi među različitim gostima. Pratite ruke lice i ton zbog poziva jer bosanski govornici rijetko najavljuju promjenu pravilom u govoru. Ana se smiješi kad pogrešan nastavak isklizne i ispravlja rečenicu prije nego gost odgovori njoj ovdje.\n\nVježbajte cijelu scenu naglas s partnerom koji najprije glumi službenog gosta a zatim prijatelja za stolom. Mijenjajte jednu zamjenicu odjednom i ponavljajte rečenicu dok glagolski nastavak ne slijedi bez oklijevanja. Završite svaki krug s hvala službenom gostu i sa zdravo prijatelju za susjednim stolom ovdje danas. Pišite rečenice za gosta u bilježnicu s velikim Vi oblicima spremnim za sutrašnju jutarnju vježbu.",
+      "tips": [
+        "One breath can carry ti to a friend and Vi to a guest without any awkward pause between tables.",
+        "Wait for an invitation before you offer ti to a new guest in a formal café meeting today.",
+        "Repair a wrong pronoun with a smile and a calm new sentence before the visit loses warmth."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. One breath, two polite people",
+      "body": "Ana arrives at the café door early while Amira arranges cups and Emir sweeps crumbs from the counter. She says zdravo to Amira with ti forms because their friendship needs no formal distance between them. Amira answers warmly and Ana sits beside her with kahva in a small cup on the wooden table. Emir pours water into glasses and asks Ana whether she wants kahva or čaj this morning here. Mrvica claims the warmest chair by the window and watches the door for the first customer today.\n\nThe bell rings minutes later and a new guest enters the café with a newspaper under one arm. Ana stands and greets the guest with dobar dan and Vi ste dobrodošli in a clear polite voice. The guest thanks Ana with hvala Vam and sits at the quiet table near the bright window today. He asks whether the café serves tea with mint and Ana answers with Vi forms without hesitating once. Amira brings the tea on a small tray and the guest smiles at the careful formal welcome here.\n\nAna turns back to Amira and drops into ti forms again without pausing over the two tables. One breath carries zdravo for a friend and dobar dan for a guest across the small café room. She writes both greetings in her notebook before the next customer arrives at the counter for kahva. That small habit turns a busy morning into a grammar lesson that her mouth remembers during later visits. Tomorrow a letter will teach Ana why capital Vi forms belong on paper as well as in speech.",
+      "bodyBs": "Ana stiže na vrata kafića rano dok Amira slaže šolje i Emir mete mrvice sa šaltera ovdje. Ona kaže zdravo Amiri s ti oblicima jer njihovom prijateljstvu ne treba službena distanca među njima. Amira odgovara toplo i Ana sjeda pored nje s kahvom u maloj šolji na drvenom stolu danas. Emir sipa vodu u čaše i pita Anu želi li kahvu ili čaj jutros ovdje s nama za stolom. Mrvica zauzima najtopliju stolicu kod prozora i gleda vrata zbog prvog gosta danas ovdje.\n\nZvono zvoni minute kasnije i novi gost ulazi u kafić s novinama pod jednom rukom ovdje danas. Ana ustaje i pozdravlja gosta sa dobar dan i Vi ste dobrodošli jasnim pristojnim glasom ovdje. Gost zahvaljuje Ani s hvala Vam i sjeda za tihi stol kod svijetlog prozora danas ovdje. On pita služi li kafić čaj s mentom i Ana odgovara s Vi oblicima bez oklijevanja ovdje. Amira donosi čaj na malom poslužavniku i gost se smiješi pažljivoj službenoj dobrodošlici ovdje.\n\nAna se okreće Amiri i vraća se na ti oblike bez pauze između dva stola u kafiću danas. Jedan dah nosi zdravo prijatelju i dobar dan gostu preko male sobe kafića ovdje jutros zajedno. Ona piše oba pozdrava u bilježnicu prije nego sljedeći gost stigne na šalter po kahvu danas. Ta mala navika pretvara užurbano jutro u lekciju gramatike koju usta pamte tokom kasnijih posjeta ovdje.",
+      "tips": [
+        "Use the café door as your classroom because every entrance teaches a fresh ti or Vi choice.",
+        "Write both greetings down before noon so the morning choice survives longer than a passing sound.",
+        "Let a small mistake teach you quickly when you repair it calmly with the right pronoun today."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "One breath and two greetings",
+    "setting": "A small Sarajevo café in the morning with two neighbouring tables and one busy counter. Amira sits with Ana as an old friend, Emir sweeps crumbs nearby, and a new guest enters with a newspaper under his arm. Mrvica owns the warmest chair by the window and watches every greeting cross the room with total professional calm. Ana balances a notebook kahva and courage while she decides who receives ti and who receives Vi.",
+    "imageId": "conversation-jajce-old-town-house-jpg",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Amira! Ti si moj prijatelj i ti znaš ovaj kafić dobro.",
+        "english": "Hello, Amira! You are my friend and you know this café well."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Zdravo, Ana! Ti želiš kahvu i ti sjediš pored mene danas.",
+        "english": "Hello, Ana! You want coffee and you sit beside me today."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Dobar dan, Ana. Ja sam novi gost u vašem kafiću danas.",
+        "english": "Good day, Ana. I am a new guest in your café today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Dobar dan! Vi ste dobrodošli u naš kafić i Vi sjedite ovdje.",
+        "english": "Good day! You are welcome in our café and you sit here."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Hvala Vam lijepa. Vi imate lijep kafić i miran stol ovdje.",
+        "english": "Thank you very much. You have a beautiful café and a quiet table here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala Vam. Vi želite čaj ili Vi želite kahvu danas?",
+        "english": "Thank you. Do you want tea or do you want coffee today?"
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Želim čaj, molim Vas. Vi ste vrlo ljubazni danas ovdje.",
+        "english": "I want tea, please. You are very kind here today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zdravo, Ana! Ti kasniš danas i ti želiš kahvu odmah.",
+        "english": "Hello, Ana! You are late today and you want coffee right away."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Ti znaš moj stol i ti sjediš pored mene.",
+        "english": "Hello, Emir! You know my table and you sit beside me."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Gospodine, sjedite ovdje. Vi ste gost kod nas danas.",
+        "english": "Sir, sit here. You are our guest today."
+      },
+      {
+        "speaker": "Guest",
+        "bosnian": "Hvala Vama na pozivu. Vaš kafić je topao i lijep danas.",
+        "english": "Thank you for the invitation. Your café is warm and beautiful today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti i Vi danas u jednom kafiću. Ja učim oba oblika polako.",
+        "english": "Ti and you today in one café. I learn both forms slowly."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ti si hrabra danas. Ti govoriš s poštovanjem prema svima.",
+        "english": "You are brave today. You speak respectfully to everyone."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the verb to the person",
+      "prompt": "Match each Bosnian second person verb to the English meaning and politeness it carries.",
+      "items": [
+        {
+          "left": "ti si",
+          "right": "you are (informal, one friend)"
+        },
+        {
+          "left": "Vi ste",
+          "right": "you are (formal, one guest)"
+        },
+        {
+          "left": "ti znaš",
+          "right": "you know (informal, one friend)"
+        },
+        {
+          "left": "Vi znate",
+          "right": "you know (formal, one guest)"
+        },
+        {
+          "left": "ti želiš",
+          "right": "you want (informal, one friend)"
+        },
+        {
+          "left": "Vi želite",
+          "right": "you want (formal, one guest)"
+        },
+        {
+          "left": "ti kažeš",
+          "right": "you say (informal, one friend)"
+        },
+        {
+          "left": "Vi kažete",
+          "right": "you say (formal, one guest)"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the pronoun to its job",
+      "prompt": "Match each Bosnian pronoun or possessive word to the job it does in a sentence.",
+      "items": [
+        {
+          "left": "ti",
+          "right": "you as subject (informal)"
+        },
+        {
+          "left": "Vi",
+          "right": "you as subject (formal)"
+        },
+        {
+          "left": "tebe",
+          "right": "you as object (informal)"
+        },
+        {
+          "left": "Vas",
+          "right": "you as object (formal)"
+        },
+        {
+          "left": "tebi",
+          "right": "to you (informal)"
+        },
+        {
+          "left": "Vam",
+          "right": "to you (formal)"
+        },
+        {
+          "left": "tvoj",
+          "right": "your (informal)"
+        },
+        {
+          "left": "Vaš",
+          "right": "your (formal)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Type the informal pronoun for one friend.",
+      "hint": "One short word with i",
+      "answer": "ti"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Type the formal pronoun for one polite guest.",
+      "hint": "One short word with v",
+      "answer": "Vi"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write you are in the informal form with ti.",
+      "hint": "Pronoun plus the verb for are",
+      "answer": "ti si"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write you are in the formal form with Vi.",
+      "hint": "Pronoun plus ste",
+      "answer": "Vi ste"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Type the informal verb for you know after ti.",
+      "hint": "Ends with the sh sound",
+      "answer": "znaš"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Type the formal verb for you know after Vi.",
+      "hint": "Ends with te",
+      "answer": "znate"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type the informal verb for you want after ti.",
+      "hint": "Starts with ž",
+      "answer": "želiš"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Type the formal verb for you want after Vi.",
+      "hint": "Starts with ž and ends te",
+      "answer": "želite"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Type the informal verb for you say after ti.",
+      "hint": "A vowel change sits in the middle",
+      "answer": "kažeš"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Type the formal verb for you say after Vi.",
+      "hint": "Ends with te",
+      "answer": "kažete"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Type your for a friend before a masculine noun.",
+      "hint": "Starts with tv",
+      "answer": "tvoj"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type your for a formal guest with a capital letter.",
+      "hint": "Capital V at the start",
+      "answer": "Vaš"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type to you in a formal letter with a capital letter.",
+      "hint": "Capital V and ends with m",
+      "answer": "Vam"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Complete Vidim Vas u kafiću with the formal object pronoun.",
+      "hint": "Capital V and ends with s",
+      "answer": "Vas"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Type to you for a friend in the informal form.",
+      "hint": "Three letters with i at the end",
+      "answer": "tebi"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Type the informal verb for you sit after ti.",
+      "hint": "Starts with sj and ends with š",
+      "answer": "sjediš"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type gentleman in the nominative form for the café guest.",
+      "hint": "Starts with gospo",
+      "answer": "gospodin"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the full formal sentence for you are our guest today.",
+      "hint": "Vi ste naš gost danas",
+      "answer": "Vi ste naš gost danas"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "The yellow city hall by the river",
+      "body": "Sarajevo city hall stands by the Miljacka river in a yellow building that many visitors photograph during evening walks. Its formal arches and painted walls belong to the Austria Hungary period in the city history of Sarajevo. Ana passes such buildings with Vi forms in her mouth because public places carry public respect with them daily. A tidy letter to an office near that building feels right when every pronoun wears the correct formal shape and capital letter. Visitors often stop at the river wall to photograph the building behind the tram lines at sunset. Local offices inside such halls receive tidy letters with capital polite pronouns during working hours each week. Ana imagines the clerk reading her future letter beside tall windows above the quiet river street. That picture helps her choose Vi forms during the café lesson before any office letter begins.",
+      "bodyBs": "Gradska vijećnica Sarajeva stoji pored rijeke Miljacke u žutoj zgradi koju mnogi posjetioci fotografišu tokom večernjih šetnji. Njeni službeni lukovi i oslikani zidovi pripadaju austrougarskom periodu u historiji grada Sarajeva danas. Ana prolazi pored takvih zgrada s Vi oblicima u ustima jer javna mjesta nose javno poštovanje svaki dan. Uredno pismo uredu pored te zgrade djeluje ispravno kad svaka zamjenica nosi pravi službeni oblik i veliko slovo. Posjetioci se često zaustavljaju kod riječnog zida da fotografišu zgradu iza tramvajskih pruga u sumrak. Ana zamišlja službenika kako čita njeno buduće pismo pored visokih prozora iznad tihe ulice uz rijeku.",
+      "imageId": "funfact-sarajevo-gradska-vijenica-49099920538-jpg"
+    },
+    {
+      "title": "First names open the ti door",
+      "body": "Bosnian friendships often begin beside a café counter where names are exchanged over kahva and small talk. Once Ana hears a first name and answers with warmth the ti door usually opens during later visits together. That switch never comes from hurry or impatience because familiarity must grow through real conversation and shared errands. A learner who waits for the invitation sounds polite at every table and earns trust much faster than perfect grammar alone. Names travel with coffee orders and directions across counters during ordinary mornings in the neighbourhood café. Ana writes new names in her notebook beside the ti forms that belong to each friendly person. She never rushes a new acquaintance toward ti because patience sounds respectful in Bosnian conversation daily. Friendship grows through remembered names shared tables and small kindnesses repeated across many café mornings together.",
+      "bodyBs": "Bosanska prijateljstva često počinju pored šaltera kafića gdje se imena razmijene uz kahvu i mali razgovor. Kad Ana čuje prvo ime i odgovori toplinom vrata za ti obično se otvore tokom kasnijih zajedničkih posjeta. Ta promjena nikad ne dolazi iz žurbe ili nestrpljenja jer bliskost mora rasti kroz pravi razgovor i obaveze. Učenik koji čeka poziv zvuči pristojno za svakim stolom i stiče povjerenje brže od same savršene gramatike. Ana svoje nove poznanike nikad ne tjera prema ti jer strpljenje zvuči pristojno u bosanskom razgovoru svaki dan. Prijateljstvo raste kroz zapamćena imena zajedničke stolove i male ljubaznosti ponovljene kroz mnoga jutra u kafiću."
+    },
+    {
+      "title": "Elders hear Vi with respect",
+      "body": "Younger Bosnian speakers commonly greet older neighbours with Vi in shops hallways and small street conversations. The formal pronoun protects dignity during a first meeting and keeps a doorway exchange warm without false closeness. Ana receives smiles for careful Vi forms because listeners hear effort and respect inside the correct verb endings. Later friendship may soften the form toward ti after many visits and shared help across the neighbourhood year. An older neighbour may answer a greeting with a story about weather family news and street repairs. Ana listens to the whole story before she answers because respect lives inside patience during hallway talks. Younger speakers lower their voices near elders and choose Vi forms without any sense of fear here. That gentle habit makes apartment buildings feel like neighbourhoods rather than rows of closed doors each morning.",
+      "bodyBs": "Mlađi bosanski govornici obično pozdravljaju starije komšije s Vi u prodavnicama hodnicima i malim uličnim razgovorima. Službena zamjenica čuva dostojanstvo tokom prvog susreta i drži razmjenu na vratima toplom bez lažne bliskosti. Ana dobija osmijehe za pažljive Vi oblike jer slušaoci čuju trud i poštovanje unutar pravih glagolskih nastavaka. Kasnije prijateljstvo može omekšati oblik prema ti poslije mnogih posjeta i zajedničke pomoći tokom godine. Ana sluša cijelu priču prije odgovora jer poštovanje živi unutar strpljenja tokom razgovora u hodniku zgrade. Ta nježna navika pretvara stambene zgrade u komšiluk umjesto reda zatvorenih vrata svako jutro ovdje."
+    },
+    {
+      "title": "Mrvica understands every register",
+      "body": "Mrvica is a fictional cat and her calm attitude copies real Sarajevo street cats in cafés and doorways every day. She naps through formal greetings informal jokes and careful grammar repairs without opening either sleepy eye at all. Readers love her small comment because cats in the old town supervise people with complete professional indifference daily. If Mrvica watches your café practice you are having a very Sarajevo language lesson by any honest measure. Street cats choose sunny steps café chairs and bakery windows across the old town during every season. Their calm presence softens classroom exercises because learners relax around animals during speaking practice each day. Ana talks to Mrvica in ti forms during stories because cats in books accept every friendly pronoun. That small joke reminds readers that register choice belongs to people while animals simply enjoy attention daily.",
+      "bodyBs": "Mrvica je izmišljena mačka i njen miran stav kopira prave sarajevske ulične mačke u kafićima i na vratima svaki dan. Ona spava kroz službene pozdrave neformalne šale i pažljive ispravke gramatike bez otvaranja ijednog pospanog oka. Čitaoci vole njen mali komentar jer mačke u starom gradu nadgledaju ljude s potpunom profesionalnom ravnodušnošću. Ako Mrvica gleda vašu vježbu u kafiću imate vrlo sarajevsku lekciju jezika po svakom poštenom mjerilu. Ulične mačke biraju sunčane stepenice stolice kafića i izloge pekara širom starog grada tokom svake sezone. Ana razgovara s Mrvicom u ti oblicima tokom priča jer mačke u knjigama prihvataju svaku prijateljsku zamjenicu."
+    }
+  ],
+  "resources": [
+    {
+      "label": "How to Speak Bosnian (YouTube)",
+      "url": "https://www.youtube.com/@HowtospeakBosnian",
+      "note": "Companion video for Ti ili Vi"
+    },
+    {
+      "label": "Next. Lesson 2. Uredno pismo",
+      "url": "/learn/lesson/2",
+      "note": "Formal letters to the municipality office"
+    },
+    {
+      "label": "Book 3 curriculum",
+      "url": "/learn",
+      "note": "See all Book 3 lessons"
+    }
+  ],
+  "sectionQuiz": {
+    "title": "Lesson 1 section quiz",
+    "passPercent": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which pair gives you are for a friend in Bosnian?",
+        "options": [
+          "Vi ste",
+          "ti si",
+          "ti ste",
+          "Vi si"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ti si is the informal form for one friend beside you today. Vi ste belongs to a formal guest in the same café room.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "question": "Which pair gives you are for a formal café guest?",
+        "options": [
+          "Vi ste",
+          "ti si",
+          "Vi si",
+          "ti ste"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi ste is the polite form for a new guest during a first visit. The ending ste follows Vi in every polite greeting here.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "question": "Ana greets Amira at her regular table. Which verb fits you know for a friend?",
+        "options": [
+          "znate",
+          "znaš",
+          "znaju",
+          "znam"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ti znaš goes with a friend who already shares café history with Ana. Vi znate would sound distant toward Amira at her table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q4",
+        "question": "Which verb fits you want for a formal guest who asks for tea?",
+        "options": [
+          "želiš",
+          "želim",
+          "želite",
+          "žele"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vi želite fits a formal guest during a first café visit today. Ti želiš belongs to a friend beside you at the counter.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q5",
+        "question": "What does tvoj mean before a masculine noun for a friend?",
+        "options": [
+          "Your in the informal form",
+          "Your in the formal form",
+          "Yours at an office",
+          "Mine in a letter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tvoj is your for a friend before masculine nouns in speech. Formal writing uses Vaš with a capital letter for a guest.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "Which word means your for a formal guest in careful writing?",
+        "options": [
+          "tvoj",
+          "moj",
+          "Vaš",
+          "njegov"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vaš is your for a formal person and it carries a capital letter. Tvoj stays with friends in informal speech and notes.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "Ana writes Pišem Vam ovo pismo. Why does Vam carry a capital letter?",
+        "options": [
+          "Because animals need capitals",
+          "Because formal writing capitalises polite pronouns",
+          "Because paper fears small letters",
+          "Because guests read slowly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Formal letters capitalise Vi, Vas, Vam, and Vaš for a respected reader. Spoken Bosnian sounds identical with either letter size here.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence shows capital Vas inside a formal sentence?",
+        "options": [
+          "Vidim Vas u kafiću svako jutro.",
+          "Vidim te u kafiću svako jutro.",
+          "Vidim ti u kafiću svako jutro.",
+          "Vidim on u kafiću svako jutro."
+        ],
+        "correctIndex": 0,
+        "explanation": "Vidim Vas keeps the capital inside the sentence for a formal person. Informal speech would use tebe with a small letter here.",
+        "skill": "listening"
+      },
+      {
+        "id": "q9",
+        "question": "Who normally receives Vi during a first visit to an office?",
+        "options": [
+          "A close childhood friend",
+          "A younger sibling at home",
+          "A clerk behind the counter",
+          "A cat by the window"
+        ],
+        "correctIndex": 2,
+        "explanation": "A clerk receives Vi during a first formal visit to an office counter. Friends and family receive ti during relaxed home conversation.",
+        "skill": "culture"
+      },
+      {
+        "id": "q10",
+        "question": "When may Ana switch from Vi to ti with a café guest?",
+        "options": [
+          "After the guest invites ti kindly",
+          "Before the guest sits down",
+          "While ordering faster than others",
+          "Never during any café visit"
+        ],
+        "correctIndex": 0,
+        "explanation": "The guest invites ti with friendly words after tea and names are exchanged. Ana accepts once and keeps ti during later visits.",
+        "skill": "culture"
+      },
+      {
+        "id": "q11",
+        "question": "Ana slips into ti with a new guest. What repair fits best?",
+        "options": [
+          "Leave the room silently",
+          "Say Izvinite and repeat with Vi",
+          "Speak louder at the guest",
+          "Blame the café cat"
+        ],
+        "correctIndex": 1,
+        "explanation": "Izvinite with a calm repeat repairs the form before the visit cools. Listeners forgive quick respectful repairs during real conversation.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q12",
+        "question": "Which greeting fits Ana answering a formal guest at the door?",
+        "options": [
+          "Zdravo to everyone",
+          "Dobar dan with Vi forms",
+          "Silence with a wave",
+          "Doviđenja at the entrance"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar dan with Vi forms opens a formal visit at the café door. Zdravo with ti belongs to friends already inside the room.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What does Vi ste dobrodošli do for a new guest?",
+        "options": [
+          "It welcomes the guest politely",
+          "It orders tea for the table",
+          "It closes the café early",
+          "It asks for the bill"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi ste dobrodošli welcomes a formal guest in clear polite Bosnian speech. Dobrodošli alone also works after the formal greeting here.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Which verb pair matches ti kažeš and Vi kažete?",
+        "options": [
+          "You say for a friend and a guest",
+          "You know for a friend and a guest",
+          "You want for a friend and a guest",
+          "You sit for a friend and a guest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kažeš follows ti and kažete follows Vi with the same verb say. The ending changes whenever the person in front of you changes.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Why does the café make a good classroom for ti and Vi?",
+        "options": [
+          "Because tables never hold strangers",
+          "Because friends and guests share one room",
+          "Because cats correct every ending",
+          "Because menus replace all grammar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Friends and strangers share neighbouring tables during one busy café morning. Ana hears both registers before she chooses her own endings.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Which word means gentleman for the guest in the dialogue?",
+        "options": [
+          "gospođa",
+          "gospodin",
+          "službenik",
+          "gost"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gospodin names a gentleman and the guest receives formal address. Gospođa names a lady in the same polite café world.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "Amira says Gospodine, sjedite ovdje. Which form does sjedite show?",
+        "options": [
+          "Informal imperative for one friend",
+          "Formal imperative for one guest",
+          "Past tense for yesterday",
+          "Future tense for tomorrow"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sjedite is the formal imperative guiding a guest to a chair today. Ti would take sjedi with a friend at the same table.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does Hvala Vama na pozivu show in the dialogue?",
+        "options": [
+          "Thanks to you with formal Vama",
+          "Thanks to a cat on a chair",
+          "Thanks for a closed door",
+          "Thanks before any greeting"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hvala Vama thanks a formal host with the dative form Vama here. Vaš kafić then praises the café with a capital possessive form.",
+        "skill": "listening"
+      },
+      {
+        "id": "q19",
+        "question": "Which choice keeps respect warm rather than cold at a table?",
+        "options": [
+          "Vi with a smile and listening",
+          "Silence with crossed arms",
+          "Ti toward every stranger quickly",
+          "Vi with a turned back"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vi with warmth protects dignity without building a wall between people. Tone and listening make formal address friendly during visits.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Ana writes both greetings in her notebook. Why?",
+        "options": [
+          "Because paper replaces listening",
+          "Because written forms survive the morning",
+          "Because cats read notebooks daily",
+          "Because guests love handwriting"
+        ],
+        "correctIndex": 1,
+        "explanation": "Written greetings survive the walk home better than a passing sound alone. Ana reviews capital forms before the next café visit.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Which sentence uses informal ti forms for Emir correctly?",
+        "options": [
+          "Ti znaš moj stol i ti sjediš pored mene.",
+          "Vi znate moj stol i Vi sjedite pored mene.",
+          "Ti znate moj stol danas ovdje.",
+          "Vi znaš moj stol danas ovdje."
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir receives ti because friendship shapes their café conversation today. Formal endings would sound distant toward a familiar friend.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "What safest first move opens a formal café visit?",
+        "options": [
+          "Point silently at a menu",
+          "Say dobar dan and smile",
+          "Offer ti before names",
+          "Wait for perfect grammar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar dan with a smile opens the visit before any ordering begins. Ana adds Vi forms once the guest answers her greeting.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "Which pair belongs together in one polite sentence?",
+        "options": [
+          "ti with ste",
+          "Vi with ste",
+          "ti with znate",
+          "Vi with si"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vi ste is the standard polite pair for one respected guest today. Ti si is the matching informal pair for one friend.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "Mrvica watches every greeting from her chair. What is her role?",
+        "options": [
+          "She corrects verb endings aloud",
+          "She supervises with calm indifference",
+          "She serves tea to guests",
+          "She translates formal letters"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mrvica supervises people with the calm indifference of old town cats. Her small comment closes the scene without teaching grammar.",
+        "skill": "culture"
+      }
+    ]
+  },
+  "dictionaryEntries": [
+    {
+      "bosnian": "ti",
+      "english": "you (informal, one person)",
+      "partOfSpeech": "pronoun",
+      "day": 1
+    },
+    {
+      "bosnian": "Vi",
+      "english": "you (formal, one person)",
+      "partOfSpeech": "pronoun",
+      "day": 1
+    },
+    {
+      "bosnian": "ti si",
+      "english": "you are (informal)",
+      "partOfSpeech": "phrase",
+      "day": 1
+    },
+    {
+      "bosnian": "Vi ste",
+      "english": "you are (formal)",
+      "partOfSpeech": "phrase",
+      "day": 1
+    },
+    {
+      "bosnian": "znaš",
+      "english": "you know (informal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "znate",
+      "english": "you know (formal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "želiš",
+      "english": "you want (informal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "želite",
+      "english": "you want (formal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "kažeš",
+      "english": "you say (informal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "kažete",
+      "english": "you say (formal)",
+      "partOfSpeech": "verb",
+      "day": 1
+    },
+    {
+      "bosnian": "tvoj",
+      "english": "your (informal)",
+      "partOfSpeech": "adjective",
+      "day": 1
+    },
+    {
+      "bosnian": "Vaš",
+      "english": "your (formal)",
+      "partOfSpeech": "adjective",
+      "day": 1
+    },
+    {
+      "bosnian": "Vam",
+      "english": "to you (formal)",
+      "partOfSpeech": "pronoun",
+      "day": 1
+    },
+    {
+      "bosnian": "Vas",
+      "english": "you (formal, object)",
+      "partOfSpeech": "pronoun",
+      "day": 1
+    },
+    {
+      "bosnian": "gospodin",
+      "english": "gentleman / Mr",
+      "partOfSpeech": "noun",
+      "day": 1
+    },
+    {
+      "bosnian": "gospođa",
+      "english": "lady / Mrs",
+      "partOfSpeech": "noun",
+      "day": 1
+    }
+  ],
+  "images": [
+    {
+      "id": "conversation-jajce-old-town-house-jpg",
+      "alt": "Kilim palette polygon painting of an old town house street in Jajce, Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-01-conversation-jajce-old-town-house-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jajce_%E2%80%93_Old_town_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AJajce_%E2%80%93_Old_town_house.jpg",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "Jajce old town house"
+    },
+    {
+      "id": "funfact-sarajevo-gradska-vijenica-49099920538-jpg",
+      "alt": "Kilim palette polygon painting of Sarajevo City Hall Vijecnica beside the Miljacka river.",
+      "localPath": "/images/book3/day-01-funfact-sarajevo-gradska-vijenica-49099920538-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sarajevo_-_Gradska_Vije%C4%87nica_%2849099920538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Gradska_Vije%C4%87nica_%2849099920538%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Sarajevo City Hall Vijecnica"
+    },
+    {
+      "id": "hero-jajce-travnik-gate-jpg",
+      "alt": "Kilim palette polygon painting of the Travnik Gate between old stone houses in Jajce, Bosnia and Herzegovina.",
+      "localPath": "/images/book3/day-01-hero-jajce-travnik-gate-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Jajce_%E2%80%93_Travnik_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AJajce_%E2%80%93_Travnik_Gate.jpg",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "Jajce Travnik Gate"
+    },
+    {
+      "id": "detail-bakrcezve-fincan-jpg",
+      "alt": "Kilim palette polygon painting of coffee being poured from a copper cezve into a small cup.",
+      "localPath": "/images/book3/day-01-detail-bakrcezve-fincan-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bak%C4%B1rcezve-fincan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABak%C4%B1rcezve-fincan.jpg",
+      "author": "Eaeeae",
+      "license": "CC BY-SA 3.0",
+      "credit": "Copper cezve and cup"
+    }
+  ],
+  "imagesNeeded": false,
+  "imageBriefs": [],
+  "speakTargets": [
+    0,
+    2,
+    4
+  ],
+  "section": 1,
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know.",
+    "lines": [
+      {
+        "bosnian": "Molim vas.",
+        "english": "Please."
+      },
+      {
+        "bosnian": "Jednu kahvu, molim.",
+        "english": "One coffee, please."
+      },
+      {
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
+      },
+      {
+        "bosnian": "Dobrodošli.",
+        "english": "Welcome."
+      }
+    ]
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Greet Amira with ti forms and a new guest with Vi forms in one short café scene aloud.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write ti si, Vi ste, ti znaš, Vi znate, ti želiš, and Vi želite from memory without slips.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Write one formal sentence with capital Vam and one with capital Vas for a guest today.",
+      "kind": "write"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every ti and Vi choice without reading English first.",
+      "kind": "listen"
+    }
+  ]
+}

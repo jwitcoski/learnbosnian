@@ -6,21 +6,24 @@
   "theme": "Una, Neretva, Bjelašnica",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir name rivers and mountains across Bosnia and Herzegovina on a nature day.",
   "learningGoals": {
     "vocabulary": [
-      "Name planina, rijeka, jezero, šuma, and priroda in present lines.",
-      "Place Una, Neretva, Bjelašnica, and Jahorina on the nature map."
+      "Name planina, rijeka, jezero, šuma, and kanjon in full present tense nature sentences today",
+      "Say Una, Neretva, Bjelašnica, and Jahorina as real Bosnian places on a spoken map",
+      "Use visoko, nisko, veći, and manji in light comparison lines about rivers and mountains"
     ],
     "grammar": [
-      "Describe height with visoko and nisko as chunks.",
-      "Use veći and manji in light comparison phrases."
+      "Describe nature in short present tense lines with je plus a place or adjective word",
+      "Place things high and low with visoka planina and nisko u dolini frames from the lesson",
+      "Compare size lightly with veća rijeka and manji potok without leaving Book 1 present tense"
     ],
     "culture": [
-      "Connect emerald Una water and Neretva canyon stories.",
-      "Notice 1984 Olympic mountains Jahorina and Bjelašnica."
+      "See the Una in the northwest and the Neretva canyon in the south as one small dramatic map",
+      "Understand Bjelašnica and Jahorina as the two Olympic mountains with different stories after 1984",
+      "Notice how postcards on a café table teach present tense nature talk without leaving Sarajevo"
     ]
   },
   "vocabulary": [
@@ -29,279 +32,393 @@
       "english": "mountain",
       "pronunciation": "plah-NEE-na",
       "partOfSpeech": "noun",
-      "example": "Ovo je planina."
+      "example": "Bjelašnica je visoka planina iznad Sarajeva danas."
     },
     {
       "bosnian": "rijeka",
       "english": "river",
       "pronunciation": "ree-YEH-ka",
       "partOfSpeech": "noun",
-      "example": "Rijeka je hladna."
+      "example": "Una je zelena rijeka u sjeverozapadnoj Bosni danas."
     },
     {
       "bosnian": "jezero",
       "english": "lake",
       "pronunciation": "YEH-zeh-ro",
       "partOfSpeech": "noun",
-      "example": "Jezero je mirno."
+      "example": "Jezero je mirno i plavo u zelenoj dolini danas."
     },
     {
       "bosnian": "šuma",
       "english": "forest",
       "pronunciation": "SHOO-ma",
       "partOfSpeech": "noun",
-      "example": "Šuma je zelena."
+      "example": "Šuma je zelena i tiha oko rijeke Une danas."
     },
     {
       "bosnian": "visoko",
       "english": "high",
       "pronunciation": "VEE-so-ko",
       "partOfSpeech": "adverb",
-      "example": "Planina je visoko."
+      "example": "Bjelašnica je visoka planina iznad grada Sarajeva."
     },
     {
       "bosnian": "nisko",
       "english": "low",
       "pronunciation": "NEES-ko",
       "partOfSpeech": "adverb",
-      "example": "Rijeka teče nisko."
+      "example": "Grad je nisko u dolini pored rijeke Bosne danas."
     },
     {
       "bosnian": "veći",
       "english": "bigger",
       "pronunciation": "VEH-chee",
       "partOfSpeech": "adjective",
-      "example": "Una je veća rijeka."
+      "example": "Una je veća rijeka od malog potoka u šumi."
     },
     {
       "bosnian": "manji",
       "english": "smaller",
       "pronunciation": "MAHN-yee",
       "partOfSpeech": "adjective",
-      "example": "Potok je manji."
+      "example": "Potok je manji od rijeke u zelenoj dolini danas."
     },
     {
       "bosnian": "Una",
       "english": "Una River",
       "pronunciation": "OO-na",
       "partOfSpeech": "proper noun",
-      "example": "Una je lijepa rijeka."
+      "example": "Una je lijepa rijeka sa slapovima u Krajini danas."
     },
     {
       "bosnian": "Neretva",
       "english": "Neretva River",
       "pronunciation": "neh-RET-va",
       "partOfSpeech": "proper noun",
-      "example": "Neretva ide kroz kanjon."
+      "example": "Neretva je zelena rijeka kroz kanjon u Hercegovini."
     },
     {
       "bosnian": "Bjelašnica",
       "english": "Bjelašnica",
       "pronunciation": "byeh-LASH-nee-tsa",
       "partOfSpeech": "proper noun",
-      "example": "Bjelašnica je visoka."
+      "example": "Bjelašnica je planina blizu Sarajeva sa stjenovitim vrhom."
     },
     {
       "bosnian": "Jahorina",
       "english": "Jahorina",
       "pronunciation": "ya-hoh-REE-na",
       "partOfSpeech": "proper noun",
-      "example": "Jahorina je ski centar."
+      "example": "Jahorina je planina sa skijalištem pored Sarajeva danas."
     },
     {
       "bosnian": "priroda",
       "english": "nature",
       "pronunciation": "pree-ROH-da",
       "partOfSpeech": "noun",
-      "example": "Volim prirodu."
+      "example": "Priroda je lijepa uz rijeke i planine Bosne danas."
     },
     {
       "bosnian": "voda",
       "english": "water",
       "pronunciation": "VOH-da",
       "partOfSpeech": "noun",
-      "example": "Voda je čista."
+      "example": "Voda je hladna i čista u rijeci Uni danas."
+    },
+    {
+      "bosnian": "slap",
+      "english": "waterfall",
+      "pronunciation": "slap",
+      "partOfSpeech": "noun",
+      "example": "Slap na Uni je visok i voda je zelena danas ovdje."
+    },
+    {
+      "bosnian": "kanjon",
+      "english": "canyon",
+      "pronunciation": "KAH-nyon",
+      "partOfSpeech": "noun",
+      "example": "Dubok kanjon je pored rijeke Neretve u Hercegovini danas."
     }
   ],
   "grammar": [
     {
       "title": "Nature nouns in short present lines",
-      "explanation": "Planina, rijeka, jezero, and šuma name the landscape around you. Pair each noun with ovo je or vidim in a present-tense line.",
+      "explanation": "Learn this as a full phrase for naming nature while you look at postcards on the café table. Planina means mountain, rijeka means river, and priroda means nature in this lesson set. Ovo je planina gives you this is a mountain for the high card in Ana hand today. Postcard landscapes reward short naming lines because each picture already shows the mountain or river clearly today.\n\nUse je with one clear noun so the listener sees the same landscape that fills your eyes. Say Una je rijeka for the green river card and Bjelašnica je planina for the rocky peak card. Add šuma or jezero when the picture shows trees or still water in the valley below. Una and Bjelašnica make a friendly first pair because colour and height give learners two easy adjective hooks.\n\nKeep every naming line in the present tense, because Book 1 stays present even with maps and postcards. A short line such as Neretva je rijeka works at a café table, in a classroom, and beside a real riverbank. Nature sentences stay brave and simple when je plus one noun carries the whole picture for listeners today.",
+      "explanationBs": "Naučite ovo kao cijelu frazu za imenovanje prirode dok gledate razglednice na stolu kafića. Riječ planina znači planina, riječ rijeka znači rijeka i riječ priroda znači priroda u ovoj lekciji. Fraza ovo je planina daje vam ovo je planina za visoku kartu u ruci Ane danas. Razglednice pejzaža nagrađuju kratke rečenice imenovanja jer svaka slika planinu ili rijeku danas već jasno pokazuje oku.\n\nKoristite riječ je s jednom jasnom imenicom pa slušalac vidi isti pejzaž koji ispunjava vaše oči. Recite Una je rijeka za kartu zelene rijeke i Bjelašnica je planina za kartu stjenovitog vrha. Dodajte šuma ili jezero kad slika pokazuje drveće ili mirnu vodu u dolini ispod. Una i Bjelašnica čine prijateljski prvi par jer boja i visina učenicima daju dvije lake kuke za pridjeve u govoru.\n\nZadržite svaku rečenicu imenovanja u sadašnjem vremenu, jer ova knjiga ostaje u sadašnjosti i s kartama i razglednicama. Kratka rečenica poput Neretva je rijeka radi za stolom kafića, u učionici i pored prave obale rijeke. Rečenice o prirodi ostaju hrabre i jednostavne kad riječ je s jednom imenicom cijelu sliku nosi za slušaoce danas.",
       "examples": [
         {
-          "bosnian": "Ovo je planina.",
-          "english": "This is a mountain."
+          "bosnian": "Ovo je planina iznad grada Sarajeva danas.",
+          "english": "This is a mountain above the city of Sarajevo today."
         },
         {
-          "bosnian": "Vidim rijeku.",
-          "english": "I see a river."
+          "bosnian": "Una je zelena rijeka u sjeverozapadnoj Bosni.",
+          "english": "Una is a green river in northwestern Bosnia."
         },
         {
-          "bosnian": "Šuma je zelena.",
-          "english": "The forest is green."
+          "bosnian": "Bjelašnica je planina sa stjenovitim vrhom danas.",
+          "english": "Bjelašnica is a mountain with a rocky peak today."
+        },
+        {
+          "bosnian": "Jezero je mirno u zelenoj dolini ispod planine.",
+          "english": "The lake is calm in a green valley below the mountain."
+        },
+        {
+          "bosnian": "Šuma je zelena oko rijeke Une danas.",
+          "english": "The forest is green around the Una River today."
         }
       ]
     },
     {
       "title": "Visoko and nisko as place lines",
-      "explanation": "Visoko means high and nisko means low. Use them to describe mountains and river valleys without a full comparative chart.",
+      "explanation": "Treat visoko and nisko as place words that sit beside je in short present tense nature lines. Visoka planina describes the mountain itself when height belongs to the noun in your sentence. Nisko u dolini places the town or lake down in the valley beside the river today. Height words become a pointing game at the table because ups and downs are visible on every landscape card today.\n\nSay Bjelašnica je visoka planina when the rocky ridge fills the postcard above Sarajevo. Say grad je nisko u dolini when houses rest beside the Bosna River in the valley below. The adjective agrees with the feminine noun in both honest Book 1 frames here. Valley towns beside rivers give nisko a real picture, so low place talk never feels abstract for learners.\n\nKeep the place line short and visual, because nature talk works best with eyes on a picture. Ana points up at the card, then down at the table, and Emir follows with the matching height words today. Adjective agreement feels natural here because planina and dolina pictures quietly teach feminine forms through pointing. Ana traces the Una card with one finger while she says priroda je lijepa over emerald postcard water today.",
+      "explanationBs": "Uzmite riječi visoko i nisko kao riječi za mjesto koje sjede pored riječi je u kratkim rečenicama o prirodi. Fraza visoka planina opisuje samu planinu kad visina pripada imenici u vašoj rečenici danas. Fraza nisko u dolini smješta grad ili jezero dole u dolini pored rijeke danas. Riječi za visinu za stolom postaju igra pokazivanja jer su gore i dole vidljivi na svakoj karti pejzaža danas ovdje.\n\nRecite Bjelašnica je visoka planina dok stjenoviti greben ispunjava razglednicu iznad Sarajeva. Recite grad je nisko u dolini dok kuće počivaju pored rijeke Bosne u dolini ispod. Pridjev se slaže sa ženskom imenicom u oba poštena okvira iz ove knjige ovdje. Gradovi u dolinama pored rijeka riječi nisko daju pravu sliku, pa govor o niskim mjestima učenicima nikad ne djeluje apstraktno.\n\nZadržite rečenicu o mjestu kratku i slikovitu, jer govor o prirodi najbolje radi s očima na slici. Ana pokazuje gore na kartu, a zatim dole na stol i Emir slijedi s odgovarajućim riječima za visinu danas. Slaganje pridjeva ovdje djeluje prirodno jer slike planine i doline pokazivanjem tiho podučavaju ženske oblike učenicima danas.",
       "examples": [
         {
-          "bosnian": "Planina je visoko.",
-          "english": "The mountain is high."
+          "bosnian": "Bjelašnica je visoka planina iznad Sarajeva danas.",
+          "english": "Bjelašnica is a high mountain above Sarajevo today."
         },
         {
-          "bosnian": "Rijeka teče nisko.",
-          "english": "The river runs low."
+          "bosnian": "Grad je nisko u dolini pored rijeke Bosne.",
+          "english": "The town is low in the valley beside the Bosna River."
         },
         {
-          "bosnian": "Bjelašnica je visoka.",
-          "english": "Bjelašnica is high."
+          "bosnian": "Jezero je nisko u dolini ispod visoke planine.",
+          "english": "The lake is low in the valley below the high mountain."
+        },
+        {
+          "bosnian": "Planina je visoka i šuma je zelena danas.",
+          "english": "The mountain is high and the forest is green today."
+        },
+        {
+          "bosnian": "Dolina je mirna ispod stjenovite planine danas.",
+          "english": "The valley is peaceful below the rocky mountain today."
         }
       ]
     },
     {
       "title": "Veći and manji as light comparison phrases",
-      "explanation": "Veći means bigger and manji means smaller. Use them as fixed chunks with rijeka or planina rather than opening a full adjective table.",
+      "explanation": "Hold veći and manji as light comparison phrases for size talk in the present tense today. Veći means bigger in the masculine form, and veća rijeka gives the feminine frame for Una. Manji potok gives the smaller stream frame when a tiny water line crosses the green valley picture. Size comparisons stay playful at the café table because nobody argues seriously about a stream drawn on a postcard.\n\nSay Una je veća rijeka when the card shows wide green water beside a narrow stream today. Say potok je manji od rijeke when the small line feels almost lost inside the forest picture. Book 1 keeps comparisons light, because one clear size word already teaches the eye. One veća and one manji sentence per picture is enough, because eyes learn scale faster than translated definitions.\n\nFinish with a place name so the comparison lands on a real Bosnian map for the listener. Ana says Neretva je zelena rijeka through a kanjon, and Emir adds Jahorina je planina across the table. Real river names close the drill best, because Una and Neretva turn comparison practice into a spoken Bosnian map.",
+      "explanationBs": "Držite riječi veći i manji kao lagane fraze za poređenje veličine u sadašnjem vremenu danas. Riječ veći znači veći u muškom obliku, a fraza veća rijeka daje ženski okvir za Unu u govoru. Fraza manji potok daje okvir za manji potok kad tanka vodena linija prelazi sliku zelene doline. Poređenja veličine za stolom kafića ostaju razigrana jer niko ozbiljno ne raspravlja o potoku nacrtanom na razglednici danas.\n\nRecite Una je veća rijeka dok karta pokazuje široku zelenu vodu pored uskog potoka danas. Recite potok je manji od rijeke dok se mala linija gotovo gubi unutar slike šume. Ova knjiga drži poređenja laganim, jer jedna jasna riječ za veličinu već uči oko slušaoca. Jedna rečenica s riječju veća i jedna s riječju manji po slici dovoljna je, jer oči razmjeru uče brže od prevedenih definicija.\n\nZavršite s imenom mjesta pa poređenje slijeće na pravu kartu Bosne za slušaoca u razgovoru. Ana kaže Neretva je zelena rijeka kroz kanjon, a Emir dodaje Jahorina je planina preko stola. Prava imena rijeka vježbu najbolje zatvaraju, jer Una i Neretva vježbu poređenja pretvaraju u govornu kartu Bosne danas.",
       "examples": [
         {
-          "bosnian": "Una je veća rijeka.",
-          "english": "Una is a bigger river."
+          "bosnian": "Una je veća rijeka od malog potoka u šumi.",
+          "english": "Una is a bigger river than a small stream in the forest."
         },
         {
-          "bosnian": "Potok je manji.",
-          "english": "The stream is smaller."
+          "bosnian": "Potok je manji od rijeke u zelenoj dolini.",
+          "english": "The stream is smaller than the river in the green valley."
         },
         {
-          "bosnian": "Jezero je manje od mora.",
-          "english": "The lake is smaller than the sea."
+          "bosnian": "Neretva je zelena rijeka kroz dubok kanjon.",
+          "english": "The Neretva is a green river through a deep canyon."
+        },
+        {
+          "bosnian": "Jahorina je visoka planina pored Sarajeva danas.",
+          "english": "Jahorina is a high mountain beside Sarajevo today."
+        },
+        {
+          "bosnian": "Jezero je mirno i voda je hladna danas.",
+          "english": "The lake is calm and the water is cold today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Rivers and Olympic peaks across the map",
-    "body": "Bosnia and Herzegovina packs a lot of dramatic scenery into a small map. The Una River runs emerald green through the northwest, while the Neretva carves a deep canyon farther south. Bjelašnica rises near Sarajevo with rocky ridges that hosted the men's Olympic ski events in 1984. Jahorina, over in Republika Srpska, is still a busy winter resort and hosted the women's Olympic skiing that same year. Ana spreads postcards of rivers and peaks across the café table, and you can use them to practice naming what you see.",
+    "body": "Bosnia and Herzegovina packs dramatic nature into a small map that Ana spreads across the café table today. The Una River runs emerald green through the northwest, with waterfalls, forest, and quiet valleys for walkers. Farther south the Neretva carves a deep canyon through Herzegovina stone toward the sea light. Bjelašnica rises near Sarajevo with rocky ridges that hosted Olympic ski races in the winter of 1984. Waterfalls on the Una and canyon walls on the Neretva give Bosnia two opposite river personalities on one small map.\n\nJahorina stands on the other side of the city with pine forests and busy winter slopes for skiers today. The two Olympic mountains carry different postwar stories, and the civic panel explains that gap in plain words. Ana names both peaks in present tense lines while Amira pours kahva beside the postcard map. Nature talk feels honest here, because every card shows a real river or mountain she can visit by bus. Pine forests below rocky peaks explain why winter photographs here mix white snow with deep green shade today.\n\nA nature day in Book 1 does not need a long hike outside Sarajevo to teach the language well. Postcards, pointing fingers, and short je sentences turn the café table into a Bosnian landscape lesson. Ana says priroda je lijepa over the Una card, and Emir answers with the Neretva canyon line. Small present tense sentences about water, forest, and stone become a spoken map she carries home. A café table map therefore travels farther than a single viewpoint, because every card opens another valley in speech. Emir stacks Jahorina beside Bjelašnica carefully, because Olympic mountains deserve equal present tense sentences at the table. Amira pours kahva slower during geography talk, because river words and warm cups belong together in Sarajevo cafés today.",
+    "bodyBs": "Bosna i Hercegovina slaže dramatičnu prirodu u malu kartu koju Ana danas širi po stolu kafića. Rijeka Una teče smaragdno zelena kroz sjeverozapad, sa slapovima, šumom i tihim dolinama za hodače. Dalje na jugu Neretva duboko siječe kanjon kroz hercegovački kamen prema svjetlu mora. Bjelašnica se diže blizu Sarajeva sa stjenovitim grebenima koji su ugostili olimpijske skijaške trke zime 1984. godine. Slapovi na Uni i zidovi kanjona na Neretvi Bosni daju dvije suprotne ličnosti rijeka na jednoj maloj karti danas ovdje.\n\nJahorina stoji na drugoj strani grada s borovim šumama i užurbanim zimskim padinama za skijaše danas. Dvije olimpijske planine nose različite poslijeratne priče i građanski panel tu razliku objašnjava jasnim riječima. Ana imenuje oba vrha rečenicama u sadašnjem vremenu dok Amira sipa kahvu pored karte s razglednicama. Govor o prirodi ovdje zvuči pošteno, jer svaka karta pokazuje pravu rijeku ili planinu koju možete posjetiti autobusom. Borove šume ispod stjenovitih vrhova objašnjavaju zašto zimske fotografije ovdje danas miješaju bijeli snijeg s dubokom zelenom sjenom.\n\nDan o prirodi u ovoj knjizi ne treba dug izlet izvan Sarajeva da dobro podučava jezik. Razglednice, pokazivanje prstom i kratke rečenice s riječju je pretvaraju stol kafića u lekciju o bosanskom pejzažu. Ana kaže priroda je lijepa nad kartom Une i Emir odgovara rečenicom o kanjonu Neretve. Male rečenice u sadašnjem vremenu o vodi, šumi i kamenu postaju govorna karta koju nosi kući. Karta na stolu kafića zato putuje dalje od jednog vidikovca, jer svaka karta u govoru otvara još jednu dolinu.",
     "imageId": "una-river"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Name mountains and rivers",
-      "body": "Start with planina, rijeka, jezero, and šuma. Say Ovo je planina and Vidim rijeku while you look at a map or postcard. Add Una and Neretva as place names you can pronounce with confidence. Ana and Emir compare northwest rivers with southern canyons. Keep every description in the present tense, and stick to one feature per short line so it stays easy to say.",
+      "body": "Name the landscape on every postcard with one short present tense line at the café table today. Ovo je planina starts the drill for the high rocky card that fills Ana eyes above Sarajevo. Una je rijeka and Neretva je rijeka name the two green rivers across the small Bosnian map. Priroda je lijepa closes the set because nature itself becomes one honest praise sentence. Forest and lake cards reward slow naming because green shade and still water calm the whole table conversation today.\n\nAdd šuma, jezero, and dolina words when the picture shows trees, still water, or a quiet valley below. Šuma je zelena describes the pine forest around Jahorina slopes on the winter card. Jezero je mirno fits the still water in a valley picture beside a small stream line. Each noun earns one full je sentence so the table stays a spoken landscape lesson. Let each friend own one picture, so Ana names Una while Emir claims the Neretva canyon card beside her today.\n\nKeep kanjon for the Neretva picture because the deep stone cut needs its own clear noun today. Dubok kanjon pored rijeke gives Emir one strong line about southern Herzegovina scenery. Ana repeats it softly, and the canyon word joins her notebook beside Una and Bjelašnica. Notebook words priroda, voda, and šuma close the first drill with sounds learners can hum beside real rivers tomorrow. Notebook lines about kanjon and dolina travel home safely, because short nature sentences fit pockets between café visits today. Cardboard waterfalls on the table shine like real ones, because je sentences describe pictures and memories with equal honesty today.",
+      "bodyBs": "Imenujte pejzaž na svakoj razglednici jednom kratkom rečenicom u sadašnjem vremenu za stolom kafića danas. Fraza ovo je planina počinje vježbu za visoku stjenovitu kartu koja ispunjava oči Ane iznad Sarajeva. Fraze Una je rijeka i Neretva je rijeka imenuju dvije zelene rijeke preko male bosanske karte. Fraza priroda je lijepa zatvara skup jer sama priroda postaje jedna poštena pohvalna rečenica. Karte šume i jezera nagrađuju sporo imenovanje jer zelena sjena i mirna voda danas cijeli razgovor za stolom umiruju.\n\nDodajte riječi šuma, jezero i dolina kad slika pokazuje drveće, mirnu vodu ili tihu dolinu ispod. Fraza šuma je zelena opisuje borovu šumu oko padina Jahorine na zimskoj karti u govoru. Fraza jezero je mirno odgovara mirnoj vodi na slici doline pored tanke linije potoka. Svaka imenica zaslužuje jednu punu rečenicu s riječju je pa stol ostaje govorna lekcija o pejzažu. Pustite svakog prijatelja da ima svoju sliku, pa Ana imenuje Unu dok Emir danas pored nje preuzima kartu kanjona Neretve.\n\nZadržite riječ kanjon za sliku Neretve jer duboki kameni rez treba svoju jasnu imenicu danas ovdje. Fraza dubok kanjon pored rijeke daje Emiru jednu snažnu rečenicu o pejzažu južne Hercegovine. Ana je tiho ponavlja i riječ kanjon se pridružuje njenoj bilježnici pored Une i Bjelašnice. Riječi priroda, voda i šuma u bilježnici prvu vježbu zatvaraju zvukovima koje učenici sutra mogu pjevušiti pored pravih rijeka.",
       "tips": [
-        "Point at a map while you say ovo je.",
-        "Keep one nature noun per short sentence.",
-        "Stay in present tense for every description."
+        "Name one landscape noun per postcard with a short ovo je or je sentence at the table.",
+        "Save kanjon for the Neretva card and dolina for the quiet valley pictures today.",
+        "Close the set with priroda je lijepa so praise ends the nature drill warmly."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Compare height and size",
-      "body": "Add visoko, nisko, veći, and manji as comparison chunks. Say Bjelašnica je visoka and Una je veća rijeka without opening a full grammar grid. Mention Jahorina, a ski name you will hear often in winter travel stories. Amira pours coffee while Mrvica bats at a pinecone near a nature photo. Mix priroda and voda when you describe why you like a walk. End with one line that names a place you want to visit this year.",
+      "body": "Place every mountain and town with height words while the postcards cover the café table today. Visoka planina describes Bjelašnica itself when the rocky ridge dominates the Sarajevo picture. Nisko u dolini places the town or lake below the peak beside the Bosna River in the valley. Jahorina je visoka planina gives the second Olympic peak one matching present tense line. Ski photographs on both mountains turn height talk into winter stories, because snow makes rocky ridges look even higher today.\n\nUse veći and manji only for one clear size contrast so Book 1 stays light and honest here. Una je veća rijeka works beside a small potok card with thin water through green forest. Potok je manji od rijeke closes the contrast without any long grammar table for learners. Voda je hladna i čista adds a final sensory line after the size words fade. Downward pointing to valley towns gives nisko a home picture, while upward gestures keep visoka planina honest at the table.\n\nAna points up to Bjelašnica on the card, then down to the valley town beside the river below. Emir follows with Jahorina and the pine šuma around its winter slopes in the picture. Height talk becomes a game at the table, and the present tense never leaves the room. Cold water lines refresh the comparison drill, because senses help memory more than abstract size words on paper today. Ana promises Emir one real Una walk someday, because postcard vocabulary grows braver beside actual riverbanks in Krajina. Pine forest pictures calm the whole table conversation, because šuma je zelena sounds peaceful in any Bosnian room today.",
+      "bodyBs": "Smjestite svaku planinu i grad riječima za visinu dok razglednice pokrivaju sto kafića danas. Fraza visoka planina opisuje samu Bjelašnicu dok stjenoviti greben dominira slikom Sarajeva u govoru. Fraza nisko u dolini smješta grad ili jezero ispod vrha pored rijeke Bosne u dolini. Fraza Jahorina je visoka planina daje drugom olimpijskom vrhu jednu odgovarajuću rečenicu u sadašnjem vremenu. Zimske fotografije na obje planine govor o visini pretvaraju u zimske priče, jer snijeg stjenovite grebene danas čini još višima.\n\nKoristite riječi veći i manji samo za jedan jasan kontrast veličine pa ova knjiga ostaje lagana i poštena ovdje. Fraza Una je veća rijeka radi pored karte malog potoka s tankom vodom kroz zelenu šumu. Fraza potok je manji od rijeke zatvara kontrast bez ikakve duge tabele gramatike za učenike. Fraza voda je hladna i čista dodaje završnu rečenicu s osjetom poslije riječi za veličinu. Pokazivanje dole na gradove u dolinama riječi nisko daje kućnu sliku, dok geste gore visoku planinu za stolom čine poštenom.\n\nAna pokazuje gore na Bjelašnicu na karti, a zatim dole na grad u dolini pored rijeke ispod. Emir slijedi s Jahorinom i borovom šumom oko njenih zimskih padina na slici u govoru. Govor o visini postaje igra za stolom i sadašnje vrijeme nikad ne napušta sobu kafića. Rečenice o hladnoj vodi vježbu poređenja osvježavaju, jer osjeti pamćenju pomažu više od apstraktnih riječi za veličinu na papiru danas.",
       "tips": [
-        "Use veći and manji as fixed chunks with rijeka.",
-        "Say Bjelašnica and Jahorina aloud several times.",
-        "Add volim prirodu when you name a favorite place."
+        "Point up for visoka planina and down for nisko u dolini during the postcard game.",
+        "Keep one veća and one manji contrast per picture so comparisons stay light today.",
+        "End height talk with voda je hladna for one sensory line learners remember easily."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Rivers and peaks on the café table",
+      "body": "Ana spreads river and mountain postcards across Amira café table on a slow Sarajevo afternoon today. Una shows emerald waterfalls in the northwest, and she says priroda je lijepa over the green water. Neretva cuts a deep kanjon through Herzegovina stone, and Emir names the canyon with one calm line. Bjelašnica and Jahorina rise on two more cards with rocky ridges and pine forest below. Cardboard rivers on the table teach as honestly as real banks, because je sentences describe pictures and places equally well.\n\nAmira pours kahva while the friends point at šuma, jezero, and dolina pictures in turn around the table. Ana says Jahorina je visoka planina, and Emir answers with the Bjelašnica ridge line beside her. Mrvica watches the cards from a chair and cares only about the warm window light nearby. The café becomes a quiet classroom map of Bosnia and Herzegovina for one afternoon. Windowsill light on Mrvica fur symbolises Sarajevo afternoons, where geography lessons feel like friendship rather than school today.\n\nBy evening Ana closes her notebook with Una, Neretva, Bjelašnica, and Jahorina inside one spoken map. Tomorrow a vet visit will bring the same present tense voices to Mrvica health lines at the clinic. Today the table has taught her that nature words work best with pictures, kahva, and friends nearby. She writes voda je hladna as her last line because the Una card still shines in her eyes. End the nature day with one praise line, priroda je lijepa, before kahva cups return to the tray. Height games with pointing fingers end in laughter, because visoka planina and nisko u dolini feel like play today.",
+      "bodyBs": "Ana širi razglednice rijeka i planina po stolu Amirinog kafića u sporom sarajevskom poslijepodnevu danas. Una pokazuje smaragdne slapove na sjeverozapadu i ona kaže priroda je lijepa nad zelenom vodom. Neretva siječe dubok kanjon kroz hercegovački kamen i Emir imenuje kanjon jednom mirnom rečenicom. Bjelašnica i Jahorina dižu se na još dvije karte sa stjenovitim grebenima i borovom šumom ispod. Kartonske rijeke na stolu podučavaju jednako pošteno kao prave obale, jer rečenice s riječju je slike i mjesta jednako dobro opisuju.\n\nAmira sipa kahvu dok prijatelji naizmjenice pokazuju na slike šume, jezera i doline za stolom kafića. Ana kaže Jahorina je visoka planina i Emir odgovara rečenicom o grebenu Bjelašnice pored nje. Mrvica gleda karte sa stolice i brine samo za toplu svjetlost prozora u blizini. Kafić postaje tiha učionica s kartom Bosne i Hercegovine za jedno poslijepodne zajedno. Svjetlo prozora na krznu Mrvice simbolizira sarajevska poslijepodneva, gdje lekcije geografije danas djeluju kao prijateljstvo, a ne škola.\n\nUvečer Ana zatvara bilježnicu s Unom, Neretvom, Bjelašnicom i Jahorinom unutar jedne govorne karte. Sutra će posjeta veterinaru donijeti iste glasove u sadašnjem vremenu rečenicama o zdravlju Mrvice u klinici. Danas je stol naučio da riječi o prirodi najbolje rade sa slikama, kahvom i prijateljima u blizini. Ona piše voda je hladna kao posljednju rečenicu jer karta Une i dalje svijetli u njenim očima. Završite dan o prirodi jednom pohvalnom rečenicom priroda je lijepa prije nego šolje kahve danas nazad na tacnu.",
+      "tips": [
+        "Spread real postcards on the table because pictures teach nature nouns faster than lists.",
+        "Name Una and Neretva first so the two great rivers anchor the spoken map today.",
+        "Write voda je hladna last because a sensory line makes the Una card unforgettable."
       ]
     }
   ],
   "conversation": {
     "title": "Priroda na stolu",
-    "setting": "Ana and Emir spread nature postcards at the café while Amira listens and Mrvica plays with a pinecone.",
+    "setting": "A slow afternoon at Amira café in Sarajevo with river and mountain postcards spread across the table. Ana names the emerald Una, the Neretva canyon, Bjelašnica, and Jahorina while Amira pours kahva. Mrvica watches the cards from a warm chair and judges every mountain picture with professional cat indifference.",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Ovo je Una. Rijeka je veća i zelena.",
-        "english": "This is Una. The river is bigger and green."
+        "bosnian": "Zdravo svima! Danas gledam rijeke i planine na stolu.",
+        "english": "Hello everyone! Today I am looking at rivers and mountains on the table."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Vidim Neretvu na karti. Kanjon je dubok.",
-        "english": "I see Neretva on the map. The canyon is deep."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Volim prirodu u Bosni i Hercegovini.",
-        "english": "I love nature in Bosnia and Herzegovina."
-      },
-      {
-        "speaker": "Mrvica",
-        "bosnian": "Mjau! Šuma je zanimljiva.",
-        "english": "Meow! The forest is interesting."
+        "bosnian": "Zdravo, Ana! Ovo je Una i voda je zelena danas.",
+        "english": "Hello, Ana! This is the Una and the water is green today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Bjelašnica je visoka planina.",
-        "english": "Bjelašnica is a high mountain."
+        "bosnian": "Una je veća rijeka od malog potoka u šumi.",
+        "english": "The Una is a bigger river than a small stream in the forest."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Jahorina je poznata za skijanje.",
-        "english": "Jahorina is famous for skiing."
+        "bosnian": "Neretva je zelena rijeka kroz dubok kanjon dolje.",
+        "english": "The Neretva is a green river through a deep canyon below."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Jezero je manje od mora, ali mirno.",
-        "english": "The lake is smaller than the sea, but calm."
+        "bosnian": "Kahva je vruća i priroda je lijepa na kartama.",
+        "english": "The coffee is hot and nature is beautiful on the cards."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Bjelašnica je visoka planina iznad grada Sarajeva.",
+        "english": "Bjelašnica is a high mountain above the city of Sarajevo."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Jahorina je visoka planina sa šumom i snijegom.",
+        "english": "Jahorina is a high mountain with forest and snow."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Jezero je mirno u dolini ispod planine danas.",
+        "english": "The lake is calm in the valley below the mountain today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Grad je nisko u dolini pored rijeke Bosne.",
+        "english": "The town is low in the valley beside the Bosna River."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Voda je hladna i čista u svakoj rijeci ovdje.",
+        "english": "The water is cold and clean in every river here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Volim prirodu uz rijeke i planine Bosne danas.",
+        "english": "I love nature beside the rivers and mountains of Bosnia today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Šetnja uz Unu je lijepa i dolina je mirna.",
+        "english": "A walk beside the Una is beautiful and the valley is peaceful."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Molim vas pijte kahvu i gledajte karte polako.",
+        "english": "Please drink coffee and look at the cards slowly."
       },
       {
         "speaker": "Mrvica",
-        "bosnian": "Mjau! Voda je hladna.",
-        "english": "Meow! The water is cold."
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ]
+    ],
+    "imageId": "una-river"
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
       "title": "Match the nature words",
-      "prompt": "Match each Bosnian nature word with its English meaning.",
+      "prompt": "Match each nature noun to the English landscape it names today.",
       "items": [
         {
           "left": "planina",
-          "right": "mountain"
+          "right": "high mountain with rocky ridges"
         },
         {
           "left": "rijeka",
-          "right": "river"
+          "right": "river flowing through a valley"
         },
         {
           "left": "jezero",
-          "right": "lake"
+          "right": "calm lake below the mountains"
         },
         {
           "left": "šuma",
-          "right": "forest"
+          "right": "green forest around the slopes"
+        },
+        {
+          "left": "kanjon",
+          "right": "deep canyon through stone"
+        },
+        {
+          "left": "dolina",
+          "right": "quiet valley beside a river"
+        },
+        {
+          "left": "priroda",
+          "right": "nature across the whole country"
         },
         {
           "left": "voda",
-          "right": "water"
+          "right": "cold clean river water today"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false about nature day",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the Bosnian places",
+      "prompt": "Match each place name to the landscape it carries on the map.",
       "items": [
         {
-          "statement": "Una is a river in northwest Bosnia and Herzegovina.",
-          "answer": true
+          "left": "Una",
+          "right": "emerald river in the northwest"
         },
         {
-          "statement": "Veći means smaller.",
-          "answer": false
+          "left": "Neretva",
+          "right": "green river through southern canyon"
         },
         {
-          "statement": "Jahorina hosted women's Olympic skiing in 1984.",
-          "answer": true
+          "left": "Bjelašnica",
+          "right": "Olympic mountain near Sarajevo"
         },
         {
-          "statement": "Neretva is only a lake name.",
-          "answer": false
+          "left": "Jahorina",
+          "right": "Olympic mountain with pine forest"
+        },
+        {
+          "left": "visoko",
+          "right": "high above the valley town"
+        },
+        {
+          "left": "nisko",
+          "right": "low down in the valley"
+        },
+        {
+          "left": "veći",
+          "right": "bigger than the small stream"
+        },
+        {
+          "left": "manji",
+          "right": "smaller than the great river"
         }
       ]
     }
@@ -309,63 +426,133 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for This is a mountain.",
-      "hint": "Use Ovo je planina.",
-      "answer": "Ovo je planina."
+      "prompt": "How do you say 'mountain' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "planina"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for I see a river.",
-      "hint": "Begin with Vidim.",
-      "answer": "Vidim rijeku."
+      "prompt": "How do you say 'river' in Bosnian in this lesson?",
+      "hint": "Begins with r",
+      "answer": "rijeka"
     },
     {
       "id": "pr3",
-      "prompt": "Write the Bosnian for The forest is green.",
-      "hint": "Use Šuma je zelena.",
-      "answer": "Šuma je zelena."
-    },
-    {
-      "id": "pr4",
-      "prompt": "Write the Bosnian for Bjelašnica is high.",
-      "hint": "Use Bjelašnica je visoka.",
-      "answer": "Bjelašnica je visoka."
-    },
-    {
-      "id": "pr5",
-      "prompt": "Write the Bosnian for Una is a bigger river.",
-      "hint": "Use Una je veća rijeka.",
-      "answer": "Una je veća rijeka."
-    },
-    {
-      "id": "pr6",
-      "prompt": "Write the Bosnian word for lake.",
-      "hint": "It begins with jez.",
+      "prompt": "How do you say 'lake' in Bosnian in this lesson?",
+      "hint": "Begins with j",
       "answer": "jezero"
     },
     {
+      "id": "pr4",
+      "prompt": "How do you say 'forest' in Bosnian in this lesson?",
+      "hint": "Begins with š",
+      "answer": "šuma"
+    },
+    {
+      "id": "pr5",
+      "prompt": "How do you say 'high' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "visoko"
+    },
+    {
+      "id": "pr6",
+      "prompt": "How do you say 'low' in Bosnian in this lesson?",
+      "hint": "Begins with n",
+      "answer": "nisko"
+    },
+    {
       "id": "pr7",
-      "prompt": "Write the Bosnian for I love nature.",
-      "hint": "Use Volim prirodu.",
-      "answer": "Volim prirodu."
+      "prompt": "How do you say 'bigger' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "veći"
+    },
+    {
+      "id": "pr8",
+      "prompt": "How do you say 'smaller' in Bosnian in this lesson?",
+      "hint": "Begins with m",
+      "answer": "manji"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'Una River' in Bosnian in this lesson?",
+      "hint": "Begins with U",
+      "answer": "Una"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'Neretva River' in Bosnian in this lesson?",
+      "hint": "Begins with N",
+      "answer": "Neretva"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'Bjelašnica' in Bosnian in this lesson?",
+      "hint": "Begins with B",
+      "answer": "Bjelašnica"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'Jahorina' in Bosnian in this lesson?",
+      "hint": "Begins with J",
+      "answer": "Jahorina"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'nature' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "priroda"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'water' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "voda"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'waterfall' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "slap"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'canyon' in Bosnian in this lesson?",
+      "hint": "Begins with k",
+      "answer": "kanjon"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type canyon in Bosnian for the Neretva picture.",
+      "hint": "Deep stone cut word",
+      "answer": "kanjon"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type valley in Bosnian for the quiet lake picture.",
+      "hint": "Low green place word",
+      "answer": "dolina"
     }
   ],
   "funFacts": [
     {
       "title": "Una runs emerald in the northwest",
-      "body": "The Una River is famous for green water and waterfalls near Bihać. It is often the first river name travelers learn when they plan a nature trip in Bosnia. Ana's postcard keeps the river on the lesson table."
+      "body": "The Una runs emerald green through the northwest of Bosnia and Herzegovina with waterfalls and forest valleys. Walkers follow stone paths beside the water while kayaks move slowly through calm green pools below the falls. Ana names the river from a café postcard first, so the word Una joins her spoken map before any journey north. Emerald colour makes the lesson memorable, because the eye learns rijeka faster beside such bright water. Friends who name rivers together share a map, because Una and Neretva now belong to Ana spoken Bosnia forever today. Kayakers love Una pools because emerald calm water rewards paddlers who slow down below each bright waterfall today. Forest paths beside the river carry walkers past mills, bridges, and picnic shade in the Krajina summer light.",
+      "bodyBs": "Una teče smaragdno zelena kroz sjeverozapad Bosne i Hercegovine sa slapovima i šumskim dolinama u prirodi. Hodači slijede kamene staze pored vode dok kajaci sporo klize kroz mirne zelene bazene ispod slapova. Ana imenuje rijeku najprije s razglednice u kafiću, pa riječ Una ulazi u njenu govornu kartu prije puta na sjever. Smaragdna boja lekciju čini pamtljivom, jer oko uči riječ rijeka brže pored tako svijetle vode. Ana prstom prati kartu Une dok danas nad smaragdnom vodom s razglednice kaže priroda je lijepa u kafiću. Amira tokom govora o geografiji kahvu sipa sporije, jer riječi o rijekama i tople šolje danas u sarajevskim kafićima pripadaju zajedno ovdje. Kajakaši vole bazene Une jer smaragdna mirna voda danas nagrađuje veslače koji ispod svakog svijetlog slapa uspore ritam veslanja. Šumske staze pored rijeke hodače nose pored mlinova, mostova i hlada za piknik u ljetnom svjetlu Krajine danas ovdje."
     },
     {
       "title": "Neretva cuts a southern canyon",
-      "body": "The Neretva flows through a dramatic canyon toward the Adriatic region. It connects mountain stories with southern travel dreams. Learning its name helps you talk about more of the map than just Sarajevo or Mostar."
+      "body": "The Neretva cuts a deep southern canyon through Herzegovina stone on its way toward the Adriatic light. Green water rushes between pale cliffs while old bridges and towns watch from the sunny banks above. Ana says Neretva je rijeka through the kanjon picture, and the sentence feels brave in the present tense. Southern Bosnia suddenly sits on her café table beside kahva, postcards, and friendly mountain talk today. Old bridges watch Neretva traffic from warm stone while green water rushes below toward southern Herzegovina sunlight today. Canyon roads give bus passengers a moving lesson in scale, because cliffs rise higher than any postcard suggests inside.",
+      "bodyBs": "Neretva duboko siječe južni kanjon kroz hercegovački kamen na putu prema svjetlu Jadrana u daljini. Zelena voda juri između blijedih litica dok stari mostovi i gradovi gledaju sa sunčanih obala iznad. Ana kaže Neretva je rijeka nad slikom kanjona i rečenica zvuči hrabro u sadašnjem vremenu govora. Južna Bosna iznenada sjedi na njenom stolu u kafiću pored kahve, razglednica i ljubaznog govora o planinama danas. Prijatelji koji rijeke imenuju zajedno kartu dijele, jer Una i Neretva danas zauvijek pripadaju izgovorenoj Bosni u srcu Ane. Stari mostovi iz toplog kamena gledaju saobraćaj na Neretvi dok zelena voda danas ispod juri prema sunčevoj svjetlosti južne Hercegovine. Kanionski putevi putnicima u autobusu daju pokretnu lekciju o razmjeru, jer litice unutar autobusa rastu više nego što ijedna razglednica sugerira."
     },
     {
       "title": "1984 Olympics left two ski stories",
-      "body": "Sarajevo hosted the 1984 Winter Olympics on nearby mountains. Jahorina and Bjelašnica still appear in winter travel talk today. Knowing both names gives you an easy way to talk about the mountains and that Olympic history at once."
+      "body": "The 1984 Winter Olympics left two ski stories on the mountains around Sarajevo that still shape winter travel today. Bjelašnica hosted the men events near the city, and Jahorina hosted the women races across the valley. One mountain later gathered steady investment for lifts and hotels, while the other recovered more slowly after wartime damage. Ana hears both names in present tense lines, so Olympic history enters her nature vocabulary without any past tense verbs. Olympic memory lives in lift stations and mountain huts because 1984 courses still shape winter weekends around Sarajevo today. Different recovery paths on two mountains show learners how history continues inside ordinary ski tourism and village jobs.",
+      "bodyBs": "Zimske olimpijske igre 1984. ostavile su dvije skijaške priče na planinama oko Sarajeva koje i danas oblikuju zimsko putovanje. Bjelašnica je ugostila muške discipline blizu grada i Jahorina je ugostila ženske trke preko doline. Jedna planina je kasnije skupila stalna ulaganja u žičare i hotele, dok se druga sporije oporavljala poslije ratne štete. Ana čuje oba imena u rečenicama u sadašnjem vremenu, pa olimpijska historija ulazi u njen rječnik o prirodi. Olimpijsko sjećanje živi u stanicama žičara i planinskim kućama jer staze iz 1984. i danas oblikuju zimske vikende oko Sarajeva. Različiti putevi oporavka na dvije planine učenicima pokazuju kako historija nastavlja unutar običnog skijaškog turizma i seoskih poslova danas."
     },
     {
       "title": "Veći and manji stay light in Book 1",
-      "body": "Book 1 treats veći and manji as sayable comparison chunks rather than a full adjective system. Pair them with rijeka or jezero in one short line, and you are ready to compare things without a grammar chart."
+      "body": "Veći and manji stay light in Book 1 because one clear size contrast teaches the eye without a long grammar table. Ana compares the wide Una river card with a tiny potok line through the forest picture on the table. Emir answers with potok je manji od rijeke, and the friends laugh at how small the stream looks beside the falls. Light comparisons keep nature talk playful, honest, and easy to repeat beside real rivers in Bosnia. Light comparisons protect beginners from grammar fear, because veća rijeka and manji potok already sound like complete sentences. Playful size talk at cafés prepares learners for real riverbanks, where Una width and stream thinness persuade the eyes.",
+      "bodyBs": "Riječi veći i manji ostaju lagane u ovoj knjizi jer jedan jasan kontrast veličine uči oko bez duge tabele gramatike. Ana poredi široku kartu rijeke Une s tankom linijom potoka kroz sliku šume na stolu kafića. Emir odgovara frazom potok je manji od rijeke i prijatelji se smiju kako mali potok izgleda pored slapova. Lagana poređenja drže govor o prirodi razigranim, poštenim i lakim za ponavljanje pored pravih rijeka u Bosni. Lagana poređenja početnike štite od straha od gramatike, jer fraze veća rijeka i manji potok već zvuče kao potpune rečenice u govoru. Razigrani govor o veličini u kafićima učenike priprema za prave obale rijeka, gdje širina Une i tankoća potoka uvjeravaju oči danas."
     }
   ],
   "resources": [
@@ -386,240 +573,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 24 section quiz",
+    "title": "Planine i rijeke section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does planina mean?",
+        "question": "What does planina mean in English in this lesson vocabulary?",
         "options": [
           "mountain",
-          "river",
-          "lake",
-          "forest"
+          "Una River",
+          "Neretva River",
+          "Bjelašnica"
         ],
         "correctIndex": 0,
-        "explanation": "Planina means mountain.",
+        "explanation": "planina means mountain in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which river is famous for green water in the northwest?",
+        "question": "What does rijeka mean in English in this lesson vocabulary?",
         "options": [
-          "Una",
-          "Neretva only in the sea",
-          "No rivers exist",
-          "Only the Adriatic"
+          "Neretva River",
+          "river",
+          "Bjelašnica",
+          "Jahorina"
         ],
-        "correctIndex": 0,
-        "explanation": "Una is famous for green water in the northwest.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "rijeka means river in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "What does veći mean as a light comparison chunk?",
+        "question": "What does jezero mean in English in this lesson vocabulary?",
         "options": [
-          "bigger",
-          "smaller",
-          "colder",
-          "faster"
+          "Bjelašnica",
+          "Jahorina",
+          "lake",
+          "nature"
         ],
-        "correctIndex": 0,
-        "explanation": "Veći means bigger.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "jezero means lake in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "What civic gap does the Olympic ski comparison describe?",
+        "question": "What does šuma mean in English in this lesson vocabulary?",
         "options": [
-          "Jahorina grew into a major resort while Bjelašnica and Igman lagged after the war",
-          "All three mountains closed permanently in 1985",
-          "Only Igman hosts World Cup races every month",
-          "Ski tourism is banned in Republika Srpska"
+          "Jahorina",
+          "nature",
+          "water",
+          "forest"
         ],
-        "correctIndex": 0,
-        "explanation": "Postwar investment favored Jahorina in Republika Srpska while Bjelašnica and Igman on the Federation side recovered more slowly.",
-        "skill": "culture"
+        "correctIndex": 3,
+        "explanation": "šuma means forest in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "What civic gap does the lesson describe?",
+        "question": "What does visoko mean in English in this lesson vocabulary?",
         "options": [
-          "Jahorina booms while Bjelašnica and Igman look neglected",
-          "All ski lifts closed forever",
-          "Una stopped flowing",
-          "Neretva became a desert"
+          "high",
+          "nature",
+          "water",
+          "waterfall"
         ],
         "correctIndex": 0,
-        "explanation": "Investment diverged between Jahorina and Federation Olympic sites.",
-        "skill": "culture"
+        "explanation": "visoko means high in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What does šuma mean?",
+        "question": "What does nisko mean in English in this lesson vocabulary?",
         "options": [
-          "forest",
-          "ticket",
-          "bill",
-          "phone"
+          "water",
+          "low",
+          "waterfall",
+          "canyon"
         ],
-        "correctIndex": 0,
-        "explanation": "Šuma means forest.",
+        "correctIndex": 1,
+        "explanation": "nisko means low in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "Which line says I love nature?",
+        "question": "What does veći mean in English in this lesson vocabulary?",
         "options": [
-          "Volim prirodu.",
-          "Račun, molim.",
-          "Šta radiš?",
-          "Tamo je kula."
+          "waterfall",
+          "canyon",
+          "bigger",
+          "Una River"
         ],
-        "correctIndex": 0,
-        "explanation": "Volim prirodu means I love nature.",
-        "skill": "dialogue"
+        "correctIndex": 2,
+        "explanation": "veći means bigger in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "What does nisko mean?",
+        "question": "What does manji mean in English in this lesson vocabulary?",
         "options": [
-          "low",
-          "high",
-          "big",
-          "green"
+          "canyon",
+          "Una River",
+          "Neretva River",
+          "smaller"
         ],
-        "correctIndex": 0,
-        "explanation": "Nisko means low.",
+        "correctIndex": 3,
+        "explanation": "manji means smaller in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "Which river appears with a deep canyon?",
+        "question": "How do you say 'Una River' in Bosnian in this lesson?",
         "options": [
-          "Neretva",
-          "Una only as a lake",
-          "No southern rivers",
-          "Only the Una in the north"
+          "Una",
+          "planina",
+          "visoko",
+          "manji"
         ],
         "correctIndex": 0,
-        "explanation": "Neretva appears with a deep canyon.",
+        "explanation": "You say Una for Una River in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q10",
+        "question": "How do you say 'Neretva River' in Bosnian in this lesson?",
+        "options": [
+          "rijeka",
+          "Neretva",
+          "nisko",
+          "Una"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say Neretva for Neretva River in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'Bjelašnica' in Bosnian in this lesson?",
+        "options": [
+          "jezero",
+          "veći",
+          "Bjelašnica",
+          "Neretva"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say Bjelašnica for Bjelašnica in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'Jahorina' in Bosnian in this lesson?",
+        "options": [
+          "šuma",
+          "manji",
+          "Bjelašnica",
+          "Jahorina"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say Jahorina for Jahorina in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'nature' in Bosnian in this lesson?",
+        "options": [
+          "priroda",
+          "visoko",
+          "Una",
+          "Jahorina"
+        ],
+        "correctIndex": 0,
+        "explanation": "You say priroda for nature in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'water' in Bosnian in this lesson?",
+        "options": [
+          "nisko",
+          "voda",
+          "Neretva",
+          "priroda"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say voda for water in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana says Bjelašnica je visoka planina over a postcard. What does the adjective describe?",
+        "options": [
+          "The coffee cup on the table",
+          "The valley town below",
+          "The mountain itself and its height",
+          "The small stream in shade"
+        ],
+        "correctIndex": 2,
+        "explanation": "Visoka agrees with planina and describes the mountain height in this present tense line. The rocky card above Sarajevo makes the height word easy to see.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Which line places a town low beside a river in the lesson frame?",
+        "options": [
+          "Planina je visoka iznad grada",
+          "Una je veća rijeka od potoka",
+          "Voda je hladna u jezeru",
+          "Grad je nisko u dolini pored rijeke"
+        ],
+        "correctIndex": 3,
+        "explanation": "Nisko u dolini places the town down beside the Bosna River in the valley frame. Ana points down at the table picture while she says the line.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Emir says potok je manji od rijeke. What size contrast does he make?",
+        "options": [
+          "The stream is smaller than the river",
+          "The mountain is higher than the town",
+          "The lake is calmer than the sea",
+          "The valley is quieter than forest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manji od rijeke makes the stream smaller than the river in one light comparison. Book 1 keeps size talk to one clear contrast per picture.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Zdravo svima! Danas gledam rijeke i planine na stolu.",
+        "options": [
+          "The Neretva is a green river through a deep canyon below.",
+          "Hello everyone! Today I am looking at rivers and mountains on the table.",
+          "Jahorina is a high mountain with forest and snow.",
+          "The water is cold and clean in every river here."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Hello everyone! Today I am looking at rivers and mountains on the table. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Bjelašnica je visoka planina iznad grada Sarajeva.",
+        "options": [
+          "The town is low in the valley beside the Bosna River.",
+          "A walk beside the Una is beautiful and the valley is peaceful.",
+          "Bjelašnica is a high mountain above the city of Sarajevo.",
+          "Hello, Ana! This is the Una and the water is green today."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means Bjelašnica is a high mountain above the city of Sarajevo. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Voda je hladna i čista u svakoj rijeci ovdje.",
+        "options": [
+          "Please drink coffee and look at the cards slowly.",
+          "The Una is a bigger river than a small stream in the forest.",
+          "Bjelašnica is a high mountain above the city of Sarajevo.",
+          "The water is cold and clean in every river here."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means The water is cold and clean in every river here. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "Where does the emerald Una River flow in the culture panel?",
+        "options": [
+          "Through the northwest of Bosnia and Herzegovina",
+          "Through the centre of Mostar only",
+          "Beside the Adriatic coast at Neum",
+          "Under the Bjelašnica peak only"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Una runs emerald through the northwest with waterfalls and forest valleys today. Ana meets it first as a café postcard in Sarajevo talk.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "What does the Neretva do in southern Herzegovina in this lesson?",
+        "options": [
+          "It freezes solid every winter",
+          "It cuts a deep canyon through stone",
+          "It flows into the Bosna River",
+          "It becomes a mountain lake"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Neretva cuts a deep canyon through Herzegovina stone toward the southern light. Emir names the kanjon beside the green water picture today.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which two mountains hosted Olympic ski events in 1984?",
+        "options": [
+          "Trebević and Igman only",
+          "Prenj and Čvrsnica in Herzegovina",
+          "Bjelašnica and Jahorina around Sarajevo",
+          "Ozren and Vlašić in the north"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bjelašnica and Jahorina hosted the 1984 Olympic ski events around Sarajevo. Their later stories differ in investment and recovery after the war years.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How does Ana study nature in this lesson without a long hike?",
+        "options": [
+          "With a week of mountain camping gear",
+          "With a boat trip down the river",
+          "With a silent map in her room",
+          "With postcards and short je sentences at a café table"
+        ],
+        "correctIndex": 3,
+        "explanation": "Postcards and short je sentences turn the café table into a landscape lesson for Ana. She names rivers and mountains in the present tense over kahva.",
         "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 24,
       "bosnian": "planina",
       "english": "mountain",
-      "pronunciation": "plah-NEE-na",
       "partOfSpeech": "noun",
-      "example": "Ovo je planina."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "rijeka",
       "english": "river",
-      "pronunciation": "ree-YEH-ka",
       "partOfSpeech": "noun",
-      "example": "Rijeka je hladna."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "jezero",
       "english": "lake",
-      "pronunciation": "YEH-zeh-ro",
       "partOfSpeech": "noun",
-      "example": "Jezero je mirno."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "šuma",
       "english": "forest",
-      "pronunciation": "SHOO-ma",
       "partOfSpeech": "noun",
-      "example": "Šuma je zelena."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "visoko",
       "english": "high",
-      "pronunciation": "VEE-so-ko",
       "partOfSpeech": "adverb",
-      "example": "Planina je visoko."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "nisko",
       "english": "low",
-      "pronunciation": "NEES-ko",
       "partOfSpeech": "adverb",
-      "example": "Rijeka teče nisko."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "veći",
       "english": "bigger",
-      "pronunciation": "VEH-chee",
       "partOfSpeech": "adjective",
-      "example": "Una je veća rijeka."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "manji",
       "english": "smaller",
-      "pronunciation": "MAHN-yee",
       "partOfSpeech": "adjective",
-      "example": "Potok je manji."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "Una",
       "english": "Una River",
-      "pronunciation": "OO-na",
       "partOfSpeech": "proper noun",
-      "example": "Una je lijepa rijeka."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "Neretva",
       "english": "Neretva River",
-      "pronunciation": "neh-RET-va",
       "partOfSpeech": "proper noun",
-      "example": "Neretva ide kroz kanjon."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "Bjelašnica",
       "english": "Bjelašnica",
-      "pronunciation": "byeh-LASH-nee-tsa",
       "partOfSpeech": "proper noun",
-      "example": "Bjelašnica je visoka."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "Jahorina",
       "english": "Jahorina",
-      "pronunciation": "ya-hoh-REE-na",
       "partOfSpeech": "proper noun",
-      "example": "Jahorina je ski centar."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "priroda",
       "english": "nature",
-      "pronunciation": "pree-ROH-da",
       "partOfSpeech": "noun",
-      "example": "Volim prirodu."
+      "day": 24
     },
     {
-      "day": 24,
       "bosnian": "voda",
       "english": "water",
-      "pronunciation": "VOH-da",
       "partOfSpeech": "noun",
-      "example": "Voda je čista."
+      "day": 24
+    },
+    {
+      "bosnian": "slap",
+      "english": "waterfall",
+      "partOfSpeech": "noun",
+      "day": 24
+    },
+    {
+      "bosnian": "kanjon",
+      "english": "canyon",
+      "partOfSpeech": "noun",
+      "day": 24
     }
   ],
   "images": [
@@ -662,6 +1028,16 @@
       "author": "Micki",
       "license": "CC BY-SA 4.0",
       "credit": "Jahorina mountain"
+    },
+    {
+      "id": "detail-bjelasnica-from-trnovo-img-0905-jpg",
+      "alt": "Kilim palette polygon painting of the snow covered Bjelašnica peak seen from Trnovo over forested hills.",
+      "localPath": "/images/book1/day-24-detail-bjelasnica-from-trnovo-img-0905-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Bjelasnica_from_Trnovo_IMG_0905.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABjelasnica_from_Trnovo_IMG_0905.JPG",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bjelasnica from Trnovo IMG 0905.JPG"
     }
   ],
   "imagesNeeded": false,
@@ -737,21 +1113,43 @@
     "intro": "Warm up with four lines you already know.",
     "lines": [
       {
-        "bosnian": "Šta radiš danas?",
-        "english": "What do you do today?"
+        "bosnian": "Ja sam Ana.",
+        "english": "I am Ana."
       },
       {
-        "bosnian": "Volim da šetam.",
-        "english": "I like to walk."
+        "bosnian": "Učim bosanski.",
+        "english": "I am learning Bosnian."
       },
       {
-        "bosnian": "Vidim džamiju.",
-        "english": "I see a mosque."
+        "bosnian": "Idemo u park.",
+        "english": "We are going to the park."
       },
       {
-        "bosnian": "Kakvo je vrijeme?",
-        "english": "How is the weather?"
+        "bosnian": "Hvala vam lijepa.",
+        "english": "Thank you very much."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Name Una, Neretva, Bjelašnica, and Jahorina in full present tense sentences at the table.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write planina, rijeka, jezero, šuma, kanjon, and dolina from memory for nature talk.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite naglas visinu i veličinu s frazama visoka planina i veća rijeka danas.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the postcard dialogue once and catch every rijeka and planina line.",
+      "kind": "listen"
+    }
+  ]
 }

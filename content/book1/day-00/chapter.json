@@ -144,7 +144,7 @@
   "culture": {
     "title": "A language of a whole country. Not only one city",
     "body": "Bosnian (bosanski) is a South Slavic language and one of the official languages of Bosnia and Herzegovina (Bosna i Hercegovina / BiH). The name comes from the historic region of Bosnia. People have used forms of this name for the speech of the land for centuries. In the 1990s, after independence, Bosnian was codified as a modern standard with spelling and grammar guides, alongside Croatian and Serbian as official languages of Bosnia and Herzegovina. Speakers often understand one another across those standards, but names matter. Calling the language Bosnian honors the country’s identity and the forms you will hear from the mountains to the Neretva, in Mostar, Travnik, Banja Luka, Sarajevo, and beyond. Book 1 starts Ana’s story in Sarajevo, but Lesson 0 is about the whole map.",
-    "imageId": "mostar-neretva"
+    "imageId": "hero-baarija-jpg"
   },
   "lessonBlocks": [
     {
@@ -550,34 +550,34 @@
       "credit": "Mostar and the Neretva"
     },
     {
-      "id": "stari-most",
-      "alt": "Polygon painting of Stari Most, the Old Bridge in Mostar",
-      "localPath": "/images/book1/day-00-stari-most.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg/1280px-Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Stari_Most_Mostar_Bosnia_and_Herzegovina.jpg",
-      "author": "Djani Behram",
+      "id": "hero-baarija-jpg",
+      "alt": "Polygon painting of the old bazaar streets of Baščaršija in Sarajevo with stone houses and shops in morning light.",
+      "localPath": "/images/book1/day-00-hero-baarija-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ba%C5%A1%C4%8Dar%C5%A1ija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABa%C5%A1%C4%8Dar%C5%A1ija.jpg",
+      "author": "Yukof",
       "license": "CC BY-SA 4.0",
-      "credit": "Stari Most, Mostar"
+      "credit": "Baščaršija.jpg"
     },
     {
-      "id": "mostar-panorama",
-      "alt": "Polygon painting of Mostar old town panorama with Stari Most",
-      "localPath": "/images/book1/day-00-mostar-panorama.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mostar_Old_Town_Panorama_2007.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
-      "author": "Ramirez",
-      "license": "CC BY-SA 4.0",
-      "credit": "Mostar Old Town panorama"
+      "id": "detail-subdivisions-of-bosnia-and-herzegovina-blank-png",
+      "alt": "Polygon painting of an outline map of Bosnia and Herzegovina with its internal regions drawn in white.",
+      "localPath": "/images/book1/day-00-detail-subdivisions-of-bosnia-and-herzegovina-blank-png.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Subdivisions_of_Bosnia_and_Herzegovina_%28Blank%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASubdivisions_of_Bosnia_and_Herzegovina_%28Blank%29.png",
+      "author": "Sulfire2",
+      "license": "CC0",
+      "credit": "Subdivisions of Bosnia and Herzegovina (Blank).png"
     },
     {
-      "id": "civic-dayton-map",
-      "alt": "Map-style view of Bosnia and Herzegovina used for the two Dayton entities civic note",
-      "localPath": "/images/book1/day-00-civic-entities.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnia_and_Herzegovina_location_map.svg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_location_map.svg",
-      "author": "NordNordWest",
-      "license": "CC BY-SA 3.0",
-      "credit": "Map of Bosnia and Herzegovina"
+      "id": "funfact-map-bih-entities-png",
+      "alt": "Polygon painting of a map of Bosnia and Herzegovina showing the two Dayton entities side by side.",
+      "localPath": "/images/book1/day-00-funfact-map-bih-entities-png.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Map_Bih_entities.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AMap_Bih_entities.png",
+      "author": "User:PANONIAN",
+      "license": "Public domain",
+      "credit": "Map Bih entities.png"
     }
   ],
   "imagesNeeded": false,
@@ -585,7 +585,7 @@
   "civicContext": {
     "title": "A state built so one entity can block the rest",
     "body": "Bosnia and Herzegovina’s postwar constitution makes national decision-making easy to block. Dayton divided the country into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and many state decisions require agreement across that structure. The design helped stop the war, but it also lets obstruction at entity level delay reforms needed for EU accession. Learning the language therefore starts inside a country whose basic map is still a postwar power-sharing machine.",
-    "imageId": "civic-dayton-map",
+    "imageId": "funfact-map-bih-entities-png",
     "learnMore": {
       "label": "Wikipedia. Political divisions of Bosnia and Herzegovina",
       "url": "https://en.wikipedia.org/wiki/Political_divisions_of_Bosnia_and_Herzegovina"

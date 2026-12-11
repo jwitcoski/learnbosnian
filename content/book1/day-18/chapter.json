@@ -6,24 +6,24 @@
   "theme": "Football chat and river walks",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana and Emir compare football at Bilino Polje with quiet walks by the Una.",
   "learningGoals": {
     "vocabulary": [
-      "Talk about football, matches, teams, and hobbies.",
-      "Use river and walk words for a nature hobby.",
-      "Contrast playing and watching with igrati and gledati forms."
+      "Name sport, hobi, fudbal, utakmica, tim, rijeka, and šetnja as the words that carry every weekend plan today",
+      "Say igram for playing and gledam for watching without swapping the two verbs at the stadium gate today",
+      "Use često and ponekad to tell the truth about habits instead of promising every single day this week"
     ],
     "grammar": [
-      "Use igram and gledam in the present.",
-      "Add često and ponekad to describe habits.",
-      "Reuse Volim with sports and walks."
+      "Play with igram fudbal in plain form and watch with gledam utakmicu in the accusative form at the table today",
+      "Place često and ponekad before the verb in short habit sentences such as često igram fudbal with friends today",
+      "State a quiet hobby with moj hobi je šetnja and invite friends with hajde da idemo by the river today"
     ],
     "culture": [
-      "Visit Bilino Polje in Zenica through the lesson images.",
-      "Add Štrbački buk on the Una as a postcard walk.",
-      "See how youth emigration presses on local sports life."
+      "See Bilino Polje in Zenica as the loud home of national football weekends in the north of the country",
+      "Understand the Una river near Bihać as the calm opposite classroom where walking teaches rhythm instead of noise",
+      "Meet Štrbački buk and the river paths as places where hobby words slow down and holiday talk begins"
     ]
   },
   "vocabulary": [
@@ -32,244 +32,369 @@
       "english": "sport",
       "pronunciation": "sport",
       "partOfSpeech": "noun",
-      "example": "Sport je zabavan."
+      "example": "Sport je radost za mlade ljude u gradu danas."
     },
     {
       "bosnian": "hobi",
       "english": "hobby",
-      "pronunciation": "HO-bee",
+      "pronunciation": "HOH-bee",
       "partOfSpeech": "noun",
-      "example": "Moj hobi je šetnja."
+      "example": "Moj hobi je šetnja uz rijeku danas ujutro."
     },
     {
       "bosnian": "fudbal",
-      "english": "football",
-      "pronunciation": "FOOD-bal",
+      "english": "football (soccer)",
+      "pronunciation": "FOOD-bahl",
       "partOfSpeech": "noun",
-      "example": "Volim fudbal."
+      "example": "Emir često gleda fudbal u Zenici danas ujutro."
     },
     {
       "bosnian": "igrati",
       "english": "to play",
-      "pronunciation": "EE-gra-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim igrati fudbal."
+      "pronunciation": "EE-grah-tee",
+      "partOfSpeech": "infinitive",
+      "example": "Ana želi igrati fudbal s Emirom danas ujutro."
     },
     {
       "bosnian": "igram",
       "english": "I play",
-      "pronunciation": "EE-gram",
+      "pronunciation": "EE-grahm",
       "partOfSpeech": "verb form",
-      "example": "Igram fudbal."
+      "example": "Ja igram fudbal ponekad s prijateljima u parku danas."
     },
     {
       "bosnian": "gledati",
       "english": "to watch",
-      "pronunciation": "GLEH-da-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim gledati fudbal."
+      "pronunciation": "GLEH-dah-tee",
+      "partOfSpeech": "infinitive",
+      "example": "Emir želi gledati utakmicu u Zenici danas ujutro."
     },
     {
       "bosnian": "gledam",
       "english": "I watch",
-      "pronunciation": "GLEH-dam",
+      "pronunciation": "GLEH-dahm",
       "partOfSpeech": "verb form",
-      "example": "Gledam utakmicu."
+      "example": "Ja gledam utakmicu često s Emirom u Zenici danas."
     },
     {
       "bosnian": "utakmica",
-      "english": "match",
-      "pronunciation": "oo-TAK-mee-tsa",
+      "english": "match / game",
+      "pronunciation": "oo-TAHK-mee-tsa",
       "partOfSpeech": "noun",
-      "example": "Utakmica je danas."
+      "example": "Utakmica je velika i bučna u Zenici danas."
     },
     {
       "bosnian": "često",
       "english": "often",
-      "pronunciation": "CHES-to",
+      "pronunciation": "CHES-toh",
       "partOfSpeech": "adverb",
-      "example": "Često igram fudbal."
+      "example": "Često igram fudbal s Emirom u Zenici danas."
     },
     {
       "bosnian": "ponekad",
       "english": "sometimes",
-      "pronunciation": "PO-ne-kad",
+      "pronunciation": "poh-NEH-kahd",
       "partOfSpeech": "adverb",
-      "example": "Ponekad gledam utakmicu."
+      "example": "Ponekad gledam utakmicu s Emirom u Zenici danas."
     },
     {
       "bosnian": "rijeka",
       "english": "river",
-      "pronunciation": "REE-ye-ka",
+      "pronunciation": "RYEH-kah",
       "partOfSpeech": "noun",
-      "example": "Rijeka Una je lijepa."
+      "example": "Rijeka Una je zelena i tiha danas ujutro."
     },
     {
       "bosnian": "šetnja",
-      "english": "walk",
-      "pronunciation": "SHET-nya",
+      "english": "walk / walking",
+      "pronunciation": "SHET-nyah",
       "partOfSpeech": "noun",
-      "example": "Šetnja uz rijeku je mirna."
+      "example": "Šetnja uz Unu je lijepa i mirna danas ujutro."
     },
     {
       "bosnian": "trčati",
       "english": "to run",
-      "pronunciation": "TR-cha-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim trčati."
+      "pronunciation": "TRCHAH-tee",
+      "partOfSpeech": "infinitive",
+      "example": "Mrvica trči brzo uz rijeku danas ujutro ovdje."
     },
     {
       "bosnian": "tim",
       "english": "team",
       "pronunciation": "teem",
       "partOfSpeech": "noun",
-      "example": "Moj tim igra dobro."
+      "example": "Tim iz Zenice igra fudbal ovdje danas ujutro."
+    },
+    {
+      "bosnian": "volim",
+      "english": "I love / I like",
+      "pronunciation": "VOH-leem",
+      "partOfSpeech": "verb form",
+      "example": "Volim šetnju uz rijeku i fudbal s Emirom danas."
+    },
+    {
+      "bosnian": "hajde",
+      "english": "let us / come on",
+      "pronunciation": "HIGH-deh",
+      "partOfSpeech": "invitation",
+      "example": "Hajde da idemo na šetnju uz rijeku danas ujutro."
     }
   ],
   "grammar": [
     {
       "title": "Igram and gledam",
-      "explanation": "Igram covers I play, and gledam covers I watch. Add fudbal or utakmica to finish the sentence. These two present forms are enough for a stadium chat today.",
+      "explanation": "Learn this as the weekend pair that swaps playing for watching in one short breath at the table today. Igram fudbal means I play football, and the game name stays in plain form after igram in this sentence. Gledam utakmicu means I watch the match, and utakmica takes the accusative ending you already know from the café.\n\nIgrati follows želi and hoćeš li in questions about plans tomorrow, because infinitives carry wishes about the future weekend. Emir želi gledati utakmicu states a present wish in a clean sentence, and Ana answers with ja igram fudbal ponekad today. The pair igram and gledam therefore carries players, watchers, and fence sitters in one friendly weekend sentence each.\n\nPractise the pair with real names from your own week until the switch feels automatic in your mouth at any table. Say ja igram fudbal for yourself, ja gledam utakmicu for the stands, and hoćeš li igrati for a friend today. Tomorrow the same pair will ask about chess, cards, swimming, and every other hobby in the park without new endings. Say the pair once with Ana name and once with Emir name, and both voices will feel ready for Saturday.",
+      "explanationBs": "Naučite ovo kao vikend par koji mijenja igranje za gledanje u jednom kratkom dahu za stolom danas. Fraza igram fudbal znači igram fudbal i ime igre ostaje u obliku poslije riječi igram u rečenici. Fraza gledam utakmicu znači gledam utakmicu i imenica utakmica uzima akuzativ koji već znate iz kafića.\n\nInfinitiv igrati ide poslije riječi želi i pitanja hoćeš li o planovima sutra za vikend u gradu. Emir želi gledati utakmicu navodi želju u sadašnjem obliku i Ana odgovara frazom ja igram fudbal ponekad. Par igram i gledam zato nosi igrače, gledaoce i ljude na ogradi u jednoj prijateljskoj rečenici svaki dan.\n\nVježbajte par s pravim imenima iz svoje sedmice dok prebacivanje ne postane automatsko u ustima za stolom danas. Recite ja igram fudbal za sebe i ja gledam utakmicu za tribine i pitanje hoćeš li igrati za prijatelja danas. Sutra isti par pita o šahu, kartama, plivanju i svakom drugom hobiju u parku bez novih završetaka.",
       "examples": [
         {
-          "bosnian": "Igram fudbal.",
-          "english": "I play football."
+          "bosnian": "Ja igram fudbal ponekad s prijateljima u parku danas.",
+          "english": "I sometimes play football with friends in the park today."
         },
         {
-          "bosnian": "Gledam utakmicu.",
-          "english": "I watch the match."
+          "bosnian": "Ja gledam utakmicu često s Emirom u Zenici danas.",
+          "english": "I often watch the match with Emir in Zenica today."
         },
         {
-          "bosnian": "Volim igrati fudbal.",
-          "english": "I like to play football."
+          "bosnian": "Emir želi gledati utakmicu u Zenici danas ujutro.",
+          "english": "Emir wants to watch the match in Zenica this morning today."
+        },
+        {
+          "bosnian": "Hoćeš li igrati fudbal sutra ili šetati uz rijeku?",
+          "english": "Do you want to play football tomorrow or walk by the river?"
+        },
+        {
+          "bosnian": "Ana želi igrati fudbal s Emirom danas ujutro.",
+          "english": "Ana wants to play football with Emir this morning today."
         }
       ]
     },
     {
       "title": "Često and ponekad",
-      "explanation": "Place često or ponekad before the verb to show how often you do something. Često means often, and ponekad means sometimes. Keep the rest of the sentence in the present.",
+      "explanation": "Take this as the honest rhythm pair for habits, and place the small adverb before the verb in short sentences. Često igram fudbal promises a frequent habit, and ponekad gledam utakmicu admits a rarer pleasure at the weekend. Danas šetamo, sutra utakmica already carries the same rhythm in the dialogue of this lesson today. Honest adverbs protect beginners from grand promises that collapse before the weekend even begins for anyone.\n\nThe two adverbs rescue beginners from sounding robotic about every single day in the calendar week ahead. Ana plays ponekad and walks često, and that truthful mix sounds human in every café conversation in Zenica. Emir adds često gledam fudbal at the start of his sentence, and friends immediately picture his Saturday evenings.\n\nPractise both adverbs with your own real week until frequency words feel like heartbeat rather than homework to memorise. Say često idem na šetnju for a true habit and ponekad gledam utakmicu for a happy exception this month. Tomorrow the same pair will price true habits and rare treats in shops, markets, and family weekends without stress. Ana writes često and ponekad beside her real calendar, because ink frequency becomes spoken truth faster.",
+      "explanationBs": "Uzmite ovo kao pošteni ritamski par za navike i stavite malu riječ prije glagola u kratkim rečenicama danas. Fraza često igram fudbal obećava čestu naviku i fraza ponekad gledam utakmicu priznaje rjeđe zadovoljstvo za vikend. Fraza danas šetamo sutra utakmica već nosi isti ritam u dijalogu ove lekcije danas ujutro.\n\nDvije riječi spašavaju početnike od robotskog zvuka o svakom danu u sedmici ispred njih u kalendaru. Ana igra ponekad i šeta često i taj istinit spoj zvuči ljudski u svakom razgovoru u kafiću u Zenici. Emir dodaje frazu često gledam fudbal na početak rečenice i prijatelji odmah vide njegove subotnje večeri.\n\nVježbajte obje riječi sa svojom pravom sedmicom dok riječi za učestalost ne postanu otkucaj a ne domaći zadatak. Recite često idem na šetnju za pravu naviku i ponekad gledam utakmicu za sretan izuzetak ovog mjeseca. Sutra isti par cijeni prave navike i rijetke poslastice u prodavnicama, pijacama i porodičnim vikendima bez stresa.",
       "examples": [
         {
-          "bosnian": "Često igram fudbal.",
-          "english": "I often play football."
+          "bosnian": "Često igram fudbal s Emirom u Zenici danas.",
+          "english": "I often play football with Emir in Zenica today."
         },
         {
-          "bosnian": "Ponekad gledam utakmicu.",
-          "english": "I sometimes watch the match."
+          "bosnian": "Ponekad gledam utakmicu s Emirom u Zenici danas.",
+          "english": "Sometimes I watch the match with Emir in Zenica today."
         },
         {
-          "bosnian": "Često idem na šetnju.",
-          "english": "I often go for a walk."
+          "bosnian": "Često idem na šetnju uz rijeku danas ujutro.",
+          "english": "I often go for a walk by the river this morning today."
+        },
+        {
+          "bosnian": "Danas šetamo uz rijeku, sutra gledam utakmicu u Zenici.",
+          "english": "Today we walk by the river, tomorrow I watch the match in Zenica."
+        },
+        {
+          "bosnian": "Ponekad trčim uz rijeku i igram fudbal u parku danas.",
+          "english": "Sometimes I run by the river and play football in the park today."
         }
       ]
     },
     {
       "title": "Hobby lines with volim",
-      "explanation": "Reuse Volim plus an activity noun or verb. Pair sports with river walks so hobbies feel wider than just one stadium. Short present-tense lines keep the chat friendly.",
+      "explanation": "Hold this as the love chunk for hobbies, because volim plus a plain noun carries every pleasant habit in this book. Volim šetnju states a walking hobby in accusative form, and volim fudbal states a game in plain form today. Moj hobi je šetnja packages the same love into a noun sentence you can say about yourself with pride.\n\nHajde da idemo turns a solo hobby into a shared invitation toward the river, the park, or the stadium gate. Ana says hajde da idemo na šetnju, and Emir trades one loud match plan for a quiet riverside hour today. The invitation chunk works for friends, family, and neighbours without any formal command form at all.\n\nBuild three hobby sentences about your own real life before you close the notebook for the night today. Write volim šetnju for a calm pleasure, volim fudbal for a loud one, and moj hobi je rijeka for the place that holds both. Tomorrow those three lines will invite real friends to real weekends without a dictionary in your hand. Say moj hobi je šetnja to a neighbour today, and watch the river plan become a real invitation.",
+      "explanationBs": "Držite ovo kao frazu ljubavi za hobije jer fraza volim s običnom imenicom nosi svaku ugodnu naviku u knjizi. Fraza volim šetnju navodi hobi hodanja u akuzativu i fraza volim fudbal navodi igru u obliku danas ujutro. Rečenica moj hobi je šetnja pakira istu ljubav u imensku rečenicu koju govorite o sebi ponosno danas.\n\nFraza hajde da idemo pretvara solo hobi u zajednički poziv prema rijeci, parku ili kapiji u Zenici danas. Ana kaže hajde da idemo na šetnju i Emir mijenja jedan bučan plan utakmice za tihi sat pored rijeke danas. Pozivna fraza radi za prijatelje, porodicu i komšije bez ikakvog formalnog zapovjednog oblika uopšte.\n\nNapravite tri rečenice o hobiju iz svog pravog života prije zatvaranja bilježnice danas ujutro. Napišite volim šetnju za mirno zadovoljstvo i volim fudbal za bučnu igru i moj hobi je rijeka u bilježnicu danas. Sutra te tri rečenice pozivaju prave prijatelje na prave vikende bez rječnika u ruci danas.",
       "examples": [
         {
-          "bosnian": "Volim fudbal.",
-          "english": "I love football."
+          "bosnian": "Volim šetnju uz rijeku i fudbal s Emirom danas.",
+          "english": "I love a walk by the river and football with Emir today."
         },
         {
-          "bosnian": "Volim šetnju.",
-          "english": "I love walks."
+          "bosnian": "Moj hobi je šetnja uz rijeku danas ujutro.",
+          "english": "My hobby is walking by the river this morning today."
         },
         {
-          "bosnian": "Moj hobi je šetnja.",
-          "english": "My hobby is walking."
+          "bosnian": "Hajde da idemo na šetnju uz rijeku danas ujutro.",
+          "english": "Let us go for a walk by the river this morning today."
+        },
+        {
+          "bosnian": "Ja ponekad igram fudbal, ali volim šetnju uz rijeku.",
+          "english": "I sometimes play football, but I love a walk by the river."
+        },
+        {
+          "bosnian": "Moj hobi je šetnja i moj tim je dobar danas.",
+          "english": "My hobby is walking and my team is good today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Stadium noise and river calm",
-    "body": "Zenica's Bilino Polje stadium gives football a loud local home on match days. Ana and Emir talk about the tim, the utakmica, and who watches versus who plays. A second postcard shows Štrbački buk on the Una River, where the water crashes white over stone. Weekend life can mean a packed stand one afternoon and a quiet river walk the next morning. Crowds chant one day, and the path grows still beside the water the next. Hobby words should cover both the stadium noise and the calm walk.",
-    "imageId": "bilino-polje"
+    "body": "Bilino Polje stadium in Zenica is the loud weekend home of Bosnian national football, and its stands carry steel town pride in every chant. Workers from the mills and students from the schools meet there in scarves and songs long before the first whistle sounds. Ana hears that noise from the street outside and instantly understands why Emir calls match day a civic holiday for the whole city. Grilled corn sellers work the gate queues, and children practice score chants weeks before any important match arrives. Ana buys one scarf for a cousin at home, because a souvenir carries stadium noise into quiet kitchen evenings.\n\nThe Una river near Bihać teaches the opposite lesson in green water, white falls, and paths that ask for slow shoes instead of loud voices. Štrbački buk pours the river over stone shelves in a roar that drowns small talk and returns tired walkers to silence. Amira walks there at dawn with a notebook, and Ana copies her calm habit into a hobby sentence for the week. Boats rest along the banks in summer, and anglers teach patience better than any loud commentary box above water. Paths beside the falls smell of wet stone and pine, and walkers lower their voices without anyone asking them.\n\nSport i hobiji therefore holds two Bosnian weekends inside one lesson without forcing a choice between noise and quiet today. Emir gleda utakmicu in Zenica on Saturday, and Ana šeta uz Unu on Sunday morning with coffee in a thermos. The frequency words često and ponekad let both friends tell the truth about their weekends without exaggerating a single day away. That honest rhythm lets a steel-city roar and a green river whisper share one notebook page in peace today.",
+    "bodyBs": "Bilino Polje u Zenici je bučan vikend dom bosanskog nacionalnog fudbala i njegove tribine nose ponos čeličnog grada u svakoj pjesmi danas. Radnici iz čeličana i studenti iz škola susreću se tamo u šalovima i pjesmama davno prije prvog zvižduka sudije na terenu. Ana čuje tu buku s ulice ispred stadiona i odmah razumije zašto Emir zove dan utakmice građanskim praznikom za cijeli grad.\n\nRijeka Una blizu Bihaća uči suprotnu lekciju u zelenoj vodi, bijelim slapovima i stazama koje traže spore cipele umjesto glasnih glasova. Štrbački buk sipa rijeku preko kamenih polica u buci koja guši sitni razgovor i vraća umorne šetače u tišinu pored vode. Vozari po Uni znaju glas slapova svako jutro jer voda govori kad je kamenje klizavo pored staze danas. Ana tiho govori kod ograde bez pitanja jer bijela voda uči poštovanje kod ograde pored staze danas. Amira hoda tamo u zoru s bilježnicom i Ana kopira njenu mirnu naviku u rečenicu o hobiju za sedmicu. Staze pored slapova nose miris mokrog kamena i borova i šetači tiho govore pored vode danas.\n\nSport i hobiji zato drže dva bosanska vikenda u jednoj lekciji bez prisile izbora između buke i tišine danas ujutro. Emir gleda utakmicu u Zenici u subotu i Ana šeta uz Unu u nedjelju ujutro s kahvom u termosu danas. Riječi za učestalost često i ponekad puštaju oba prijatelja da govore istinu o vikendima bez pretjerivanja jednog dana.",
+    "imageId": "hero-bilino-polje-panorama-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Play, watch, and how often",
-      "body": "Begin with sport, hobi, fudbal, utakmica, and tim so the stadium vocabulary feels concrete. Then practice Igram and Gledam as separate present-tense lines you can finish with a noun. Ana often watches, and Emir sometimes plays. The words često and ponekad make that difference clear. Say each sentence while pointing to the Bilino Polje image so the place anchors the verb. Reuse these lines until they feel automatic, no full verb table needed yet. Finish Lesson A by telling a partner how often you watch and how often you play, in two short lines that use both frequency words.",
+      "body": "Say the play and watch system out loud once at stadium speed, and then say it again slowly like a person reading a weekend plan. Igram fudbal states playing in plain form, and gledam utakmicu states watching with the accusative ending you already own. Igrati and gledati follow želi and hoćeš li, because infinitives carry wishes about tomorrow and the weekend ahead. A ready infinitive turns watching into wishing, and wishes sound polite when friends plan Saturday together. Say igram and gledam with two different friends names, and the pair will stop feeling like homework by lunch.\n\nNext, place često and ponekad before the verb, because honest frequency beats perfect calendars in every café conversation today. Često igram fudbal promises a habit, and ponekad gledam utakmicu admits a rarer treat for Saturday evening. Ana plays ponekad and šeta često in her own truthful sentence, and Emir recognises his timetable in her honest rhythm. Emir nods at Ana truthful mix, because ponekad honesty sounds braver than a daily promise in café talk.\n\nFinish the system drill with volim chunks, because love words turn tasks into hobbies people actually repeat with joy. Say volim šetnju for the calm river path, volim fudbal for the loud stadium hour, and moj hobi je šetnja for yourself. Emir drills the three love lines beside the river, and the weekend plan suddenly feels smaller and kinder to say. Ana writes volim šetnju on the café napkin, because paper love words survive the walk to the stadium gate. Both friends rehearse hajde da idemo once more, and the river invitation lands softly in the noisy square.",
+      "bodyBs": "Izrecite sistem igranja i gledanja naglas jednom brzinom stadiona i zatim ga izrecite polako kao čovjek koji čita vikend plan. Fraza igram fudbal navodi igranje u obliku i fraza gledam utakmicu navodi gledanje s akuzativom koji već imate. Infinitivi igrati i gledati idu poslije riječi želi i pitanja hoćeš li o sutra i vikendu ispred nas danas. Spreman infinitiv pretvara gledanje u želju i želje zvuče pristojno kad prijatelji planiraju subotu zajedno danas.\n\nZatim stavite riječi često i ponekad prije glagola jer poštena učestalost pobjeđuje savršene kalendare u svakom razgovoru u kafiću. Fraza često igram fudbal obećava naviku i fraza ponekad gledam utakmicu priznaje rjeđi užitak za subotnju večer. Ana igra ponekad i šeta često u svojoj istinitoj rečenici i Emir prepoznaje svoj raspored u njenom ritmu. Emir klima glavom na Anin spoj jer ponekad poštenje zvuči pošteno u razgovoru u kafiću danas.\n\nZavršite sistemsku vježbu frazama s riječju volim jer riječi ljubavi pretvaraju zadatke u hobije koje ljudi zaista ponavljaju s radošću. Recite volim šetnju za mirnu stazu pored rijeke i volim fudbal za bučni sat na stadionu danas ujutro. Emir vježba tri rečenice ljubavi pored rijeke i vikend plan odjednom je kratak i pristojan za izgovor danas.",
       "tips": [
-        "Keep igram and gledam as separate ready lines.",
-        "Put često or ponekad before the verb.",
-        "Name the team or match to finish the line."
+        "Keep igram fudbal plain and gledam utakmicu accusative so the weekend pair stays grammatically honest.",
+        "Place često and ponekad before the verb until honest frequency feels like heartbeat in speech.",
+        "Say volim šetnju and moj hobi je šetnja until love words sound like weekend invitations."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. From stands to river path",
-      "body": "Move from the stadium to the river postcard without dropping the football words you just learned. Use Volim šetnju and Rijeka Una je lijepa to balance match talk with some outdoor calm. Ask a friend Hoćeš li gledati utakmicu? And answer with često or ponekad plus a present-tense verb. Amira prefers the waterfall walk, while Mrvica prefers any path that might hide snacks. Close by naming one sport habit and one nature habit, both in the present tense. You're describing your own weekend, not reciting a list of abstract hobby nouns. Say your two habits a few times until they sound natural.",
+      "body": "Memorize this weekend switch as complete spoken moves, because each hobby phrase does a small job from stands to riverbank. Često gledam fudbal u Zenici states Saturday truth, danas šetamo sutra utakmica states the weekend rhythm in one breath. Hajde da idemo na rijeku turns solo plans into shared invitations toward green water and quiet paths today. Ana points toward the river path with her thermos, because quiet invitations travel faster than stadium arguments here. Hajde da idemo carries the whole group without a single formal command word in the sentence at all today.\n\nListen for moj hobi je šetnja in Ana voice, because that calm sentence balances every loud stadium chant in the story. Volim šetnju uz rijeku answers the noise with a riverbank sentence, and Emir accepts the swap with a smile today. Hvala closes the exchange, and the group walks toward the Una without betraying either weekend love at all. Emir hums one stadium chant softly, and Amira answers with a riverbank laugh that drowns the tune kindly. Ana thanks the river path itself at the bridge, because quiet places deserve hvala like kind people do.\n\nPractise the full switch with a partner beside a real river, park path, or stadium gate near your own home today. Run često, ponekad, volim, and hajde in order until the whole weekend fits inside four honest spoken moves. Ana walks the switch beside the Una, and the match in Zenica feels close in her pocket without any noise. Role practice beside real water teaches feet and ears together, because memory listens better on a moving path.",
+      "bodyBs": "Naučite ovo vikend prebacivanje kao potpune govorne poteze jer svaka fraza o hobiju radi mali posao od tribina do obale rijeke. Fraza često gledam fudbal u Zenici navodi subotnju istinu i fraza danas šetamo sutra utakmica navodi ritam vikenda u jednom dahu. Ana pokazuje stazu pored rijeke termosom i tihe staze nose grupu bez buke kod kapije danas.\n\nSlušajte frazu moj hobi je šetnja u Aninom glasu jer ta mirna rečenica uravnotežuje svaku bučnu pjesmu stadiona u priči danas. Fraza volim šetnju uz rijeku odgovara na buku rečenicom o obali rijeke i Emir prihvata zamjenu s osmijehom danas. Riječ hvala zatvara razmjenu i grupa hoda prema Uni bez izdaje ijedne vikend ljubavi uopšte danas ujutro. Emir tiho pjeva jednu pjesmu kod kapije i Amira odgovara smijehom pored rijeke kod mosta danas.\n\nVježbajte cijelo prebacivanje s partnerom pored prave rijeke, parka ili kapije u Zenici blizu vaše kuće danas ujutro. Izvedite riječi često i ponekad i volim i hajde redom dok cijeli vikend ne stane u četiri poštena govorna poteza. Ana hoda prebacivanje pored Une i utakmica u Zenici zvuči blizu u njenom džepu bez ikakve buke danas. Vježba pored prave vode uči noge i uši zajedno jer pamćenje čuje pažljivo na stazi u hodu danas.",
       "tips": [
-        "Balance football lines with šetnja vocabulary.",
-        "Ask Hoćeš li gledati utakmicu? In a friendly voice.",
-        "Claim one hobby you will actually repeat."
+        "Switch danas šetamo and sutra utakmica in one breath so both weekend loves stay honest and happy.",
+        "Answer stadium noise with volim šetnju uz rijeku when the group trades noise for green water.",
+        "Close every hobby plan with hajde da idemo so solo habits become shared weekend invitations."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Football talk turns into a river walk",
+      "body": "Ana meets Emir outside the stadium gate in Zenica while scarves, songs, and grilled corn fill the noisy street around them. Emir talks faster about utakmica plans, and Ana answers with često šetam uz Unu in her calmest cafe voice today. Amira arrives with coffee in a thermos and suggests hajde da idemo na rijeku before lunch gets loud. Corn steam and scarf colours fill the gate square, and Ana notebook opens to a blank weekend page today.\n\nThe group trades the stadium steps for a quiet river path where green water and white stones slow every conversation down. Emir admits ponekad igram fudbal is enough for him this month, and Ana laughs with relief at the honest frequency word. Mrvica sends her verdict from the riverbank stones, and the cat prefers a slow walk to any loud stadium roar today. Emir trades his chant for birdsong without protest, because the river path wins arguments more politely than fans. Amira reads the frequency words aloud at the bridge, and both friends laugh at how honest the small adverbs sound.\n\nBy the bridge Amira reads moj hobi je šetnja aloud like a small weekend manifesto for the whole walking group. Ana writes često and ponekad beside the river names in her notebook, because frequency now feels like friendship honesty. Tomorrow Emir will watch in Zenica and Ana will walk by the Una, and both hobbies will feel true without exaggeration. The group raises thermos cups toward the falls, because quiet weekends deserve their own small stadium cheer today. Ana promises one dawn walk each week, because dawn by the Una teaches frequency better than any timetable.",
+      "bodyBs": "Ana susreće Emira ispred kapije stadiona u Zenici dok šalovi, pjesme i pečeni kukuruz pune bučnu ulicu oko njih danas. Emir govori brže o planovima utakmice i Ana odgovara frazom često šetam uz Unu najmirnijim glasom iz kafića danas. Amira dolazi s kahvom u termosu i predlaže frazu hajde da idemo na rijeku prije bučnog ručka u gradu. Para kukuruza i boje šalova pune trg kod kapije i Ana otvara bilježnicu na praznu stranicu vikenda danas.\n\nGrupa mijenja stepenice stadiona za tihu stazu pored rijeke gdje zelena voda i bijelo kamenje usporavaju svaki razgovor danas. Emir priznaje frazu ponekad igram fudbal je dovoljna za ovaj mjesec i Ana se smije s olakšanjem na poštenu riječ učestalosti. Mrvica šalje svoju presudu s kamenja na obali rijeke i mačka voli sporu šetnju više od stadionske buke danas. Emir mijenja pjesmu za pjev ptica bez protesta jer staza pored rijeke nosi miran razgovor danas.\n\nKod mosta Amira čita frazu moj hobi je šetnja naglas kao mali vikend manifest cijele grupe za šetnju danas ujutro. Ana piše riječi često i ponekad pored imena rijeka u bilježnicu jer učestalost sada zvuči kao poštenje prijatelja. Sutra Emir gleda utakmicu u Zenici i Ana šeta uz Unu i oba hobija zvuče istinito bez pretjerivanja.",
+      "tips": [
+        "Trade one stadium plan for one river walk out loud so both weekend loves stay welcome here.",
+        "Say ponekad igram fudbal honestly when rare habits deserve truth instead of daily promises.",
+        "Write često and ponekad beside river names so frequency feels like friendship honesty."
       ]
     }
   ],
   "conversation": {
     "title": "Utakmica ili šetnja?",
-    "setting": "Ana, Emir, and Amira plan a weekend while Mrvica interrupts the hobby debate.",
+    "setting": "A loud Saturday street outside Bilino Polje stadium in Zenica, where scarves, songs, grilled corn, and ticket queues fill the air around Emir and Ana. Amira arrives with coffee, the group trades stadium steps for a quiet Una river path, and Mrvica supervises the whole weekend argument from warm stones beside the green water. Hot corn steam and scarf colours crowd the gate square while the river path waits quietly beyond the bridge.",
+    "imageId": "conversation-una-kor-brvice-jpg",
     "lines": [
       {
         "speaker": "Emir",
-        "bosnian": "Često gledam fudbal u Zenici.",
-        "english": "I often watch football in Zenica."
+        "bosnian": "Često gledam fudbal u Zenici s prijateljima danas.",
+        "english": "I often watch football in Zenica with friends today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Ja ponekad igram, ali volim šetnju.",
-        "english": "I sometimes play, but I love walking."
+        "bosnian": "Ja ponekad igram fudbal, ali volim šetnju uz rijeku.",
+        "english": "I sometimes play football, but I love a walk by the river."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Hajde da idemo na rijeku.",
-        "english": "Let us go to the river."
-      },
-      {
-        "speaker": "Mrvica",
-        "bosnian": "Miau! Ne volim loptu.",
-        "english": "Meow! I do not like the ball."
+        "bosnian": "Hajde da idemo na rijeku i šetamo uz Unu danas.",
+        "english": "Let us go to the river and walk by the Una today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Dobro. Danas šetamo, sutra utakmica.",
-        "english": "Fine. Today we walk, tomorrow the match."
+        "bosnian": "Danas šetamo uz rijeku, sutra gledam utakmicu u Zenici.",
+        "english": "Today we walk by the river, tomorrow I watch the match in Zenica."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala, Emire. To volim.",
-        "english": "Thank you, Emir. I love that."
+        "bosnian": "Hvala, Emire. Često šetam uz Unu i volim mirnu vodu.",
+        "english": "Thank you, Emir. I often walk by the Una and love the calm water."
       },
       {
         "speaker": "Amira",
-        "bosnian": "Često šetam uz Unu.",
-        "english": "I often walk along the Una."
+        "bosnian": "Ponekad trčim uz rijeku i igram fudbal u parku danas.",
+        "english": "Sometimes I run by the river and play football in the park today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Volim utakmicu u Zenici i šetnju uz Unu poslije.",
+        "english": "I love the match in Zenica and a walk by the Una afterwards."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hoćeš li igrati fudbal sutra ili šetati uz rijeku?",
+        "english": "Do you want to play football tomorrow or walk by the river?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hoću igrati sutra, ali danas volim mirnu šetnju.",
+        "english": "I want to play tomorrow, but today I love a calm walk."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Često šetam uz Unu i gledam vodu s mosta danas.",
+        "english": "I often walk by the Una and watch the water from the bridge today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Moj hobi je šetnja i moj tim je dobar danas.",
+        "english": "My hobby is walking and my team is good today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Hajde da šetamo polako uz rijeku i pijemo vodu.",
+        "english": "Let us walk slowly by the river and drink water."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala lijepa. Utakmica je sutra i šetnja je danas ovdje.",
+        "english": "Thank you very much. The match is tomorrow and the walk is here today."
       },
       {
         "speaker": "Mrvica",
-        "bosnian": "Miau. Polako, molim.",
-        "english": "Meow. Slowly, please."
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
-    ],
-    "imageId": "football-fans"
+    ]
   },
   "puzzles": [
     {
       "id": "p1",
       "type": "match",
-      "title": "Match hobby words",
-      "prompt": "Match each Bosnian word with its English meaning.",
+      "title": "Match the hobby words",
+      "prompt": "Match each Bosnian hobby word to the English word you use on the weekend.",
       "items": [
         {
+          "left": "sport",
+          "right": "sport"
+        },
+        {
+          "left": "hobi",
+          "right": "hobby"
+        },
+        {
           "left": "fudbal",
-          "right": "football"
+          "right": "football (soccer)"
         },
         {
           "left": "utakmica",
-          "right": "match"
+          "right": "match / game"
+        },
+        {
+          "left": "rijeka",
+          "right": "river"
+        },
+        {
+          "left": "šetnja",
+          "right": "walk / walking"
+        },
+        {
+          "left": "tim",
+          "right": "team"
+        },
+        {
+          "left": "trčati",
+          "right": "to run"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match play and frequency",
+      "prompt": "Match each Bosnian verb phrase to the English move it makes in a weekend plan.",
+      "items": [
+        {
+          "left": "igram",
+          "right": "I play"
+        },
+        {
+          "left": "gledam",
+          "right": "I watch"
         },
         {
           "left": "često",
@@ -280,32 +405,20 @@
           "right": "sometimes"
         },
         {
-          "left": "šetnja",
-          "right": "walk"
-        }
-      ]
-    },
-    {
-      "id": "p2",
-      "type": "truefalse",
-      "title": "True or false about hobbies",
-      "prompt": "Decide whether each sentence matches the lesson.",
-      "items": [
-        {
-          "statement": "Igram means I play.",
-          "answer": true
+          "left": "volim",
+          "right": "I love / I like"
         },
         {
-          "statement": "Ponekad means often.",
-          "answer": false
+          "left": "hajde",
+          "right": "let us / come on"
         },
         {
-          "statement": "Bilino Polje is in Zenica.",
-          "answer": true
+          "left": "šetamo",
+          "right": "we walk"
         },
         {
-          "statement": "Štrbački buk is a desert stadium.",
-          "answer": false
+          "left": "trči",
+          "right": "runs (Mrvica)"
         }
       ]
     }
@@ -313,64 +426,134 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write I play football. In Bosnian.",
-      "hint": "Begin with Igram.",
-      "answer": "Igram fudbal."
+      "prompt": "Write football in Bosnian for fudbal in the weekend plan.",
+      "hint": "Starts with fu",
+      "answer": "fudbal"
     },
     {
       "id": "pr2",
-      "prompt": "Write I watch the match. In Bosnian.",
-      "hint": "Use gledam.",
-      "answer": "Gledam utakmicu."
+      "prompt": "Write match in Bosnian for utakmica in Zenica today.",
+      "hint": "Long word with ć",
+      "answer": "utakmica"
     },
     {
       "id": "pr3",
-      "prompt": "Write I often play football. In Bosnian.",
-      "hint": "Start with Često.",
-      "answer": "Često igram fudbal."
+      "prompt": "Write sport in Bosnian for sport in the lesson title.",
+      "hint": "Same sound in English",
+      "answer": "sport"
     },
     {
       "id": "pr4",
-      "prompt": "Write I sometimes watch the match. In Bosnian.",
-      "hint": "Start with Ponekad.",
-      "answer": "Ponekad gledam utakmicu."
+      "prompt": "Write hobby in Bosnian for hobi in moj hobi sentence.",
+      "hint": "Starts with ho",
+      "answer": "hobi"
     },
     {
       "id": "pr5",
-      "prompt": "Write My hobby is walking. In Bosnian.",
-      "hint": "Use hobi and šetnja.",
-      "answer": "Moj hobi je šetnja."
+      "prompt": "Write river in Bosnian for rijeka beside the path.",
+      "hint": "Starts with ri",
+      "answer": "rijeka"
     },
     {
       "id": "pr6",
-      "prompt": "Write the Bosnian word for team.",
-      "hint": "Three letters.",
-      "answer": "tim"
+      "prompt": "Write walk in Bosnian for šetnja uz rijeku this morning.",
+      "hint": "Starts with šet",
+      "answer": "šetnja"
     },
     {
       "id": "pr7",
-      "prompt": "Write I love football. In Bosnian.",
-      "hint": "Use Volim.",
-      "answer": "Volim fudbal."
+      "prompt": "Write team in Bosnian for tim iz Zenice today.",
+      "hint": "Three letters",
+      "answer": "tim"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write I play in Bosnian for igram fudbal in the park.",
+      "hint": "Starts with ig",
+      "answer": "igram"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write I watch in Bosnian for gledam utakmicu today.",
+      "hint": "Starts with gl",
+      "answer": "gledam"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write often in Bosnian for često before the verb.",
+      "hint": "Starts with č",
+      "answer": "često"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write sometimes in Bosnian for ponekad before the verb.",
+      "hint": "Longer word",
+      "answer": "ponekad"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write I love in Bosnian for volim šetnju today.",
+      "hint": "Starts with vo",
+      "answer": "volim"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write let us in Bosnian for hajde da idemo today.",
+      "hint": "Starts with ha",
+      "answer": "hajde"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write to run in Bosnian for trčati uz rijeku today.",
+      "hint": "Starts with trč",
+      "answer": "trčati"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the full hobby sentence My hobby is walking in Bosnian.",
+      "hint": "Moj hobi je plus šetnja",
+      "answer": "Moj hobi je šetnja."
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the full habit sentence I often play football in Bosnian.",
+      "hint": "Često igram plus fudbal",
+      "answer": "Često igram fudbal."
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write the full watching sentence I watch the match in Bosnian.",
+      "hint": "Gledam plus utakmicu",
+      "answer": "Gledam utakmicu."
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write the invitation Let us go in Bosnian for hajde da idemo.",
+      "hint": "Hajde da plus idemo",
+      "answer": "Hajde da idemo."
     }
   ],
   "funFacts": [
     {
       "title": "Bilino Polje anchors Zenica football",
-      "body": "Bilino Polje is the main football stadium in Zenica. National and club matches have made the ground familiar across the country. The wide stands give you a clear sports image beyond Sarajevo. Saying utakmica beside this ground makes the word feel loud and real."
+      "body": "Bilino Polje stadium anchors Zenica football in a steel valley where match day feels like a citywide family gathering. The national team plays its home weekends there, and scarves turn the stands into a red and white river of voices. Ana hears the chants from the street first, and only then does she understand Emir Saturday devotion. A stadium in a steel town teaches beginners that sport words carry work, pride, and neighbourhood history together. Ana buys one scarf for a cousin at home, because stadium noise travels well into quiet kitchen evenings after matches end. Children practice chants at the gate weeks before big matches, while vendors work the queues with corn and cold water bottles. Emir points at the steel valley beyond the stands, and Ana finally hears pride inside every loud weekend cheer in Zenica today.",
+      "bodyBs": "Bilino Polje u Zenici je dom fudbala u čeličnoj dolini gdje dan utakmice izgleda kao porodično okupljanje grada danas. Nacionalni tim igra domaće vikende tamo i šalovi pretvaraju tribine u crveno-bijelu rijeku glasova na utakmici danas. Ana prvo čuje pjesme s ulice i tek tada razumije subotnju posvećenost Emira fudbalu u Zenici svake sedmice. Bilino Polje u čeličnom gradu uči početnike da riječi o sportu nose posao, ponos i historiju komšiluka zajedno danas. Ana uzima jedan šal za rođaka kod kuće jer pjesme s tribina putuju u tihe večeri poslije utakmice. Djeca vježbaju pjesme kod kapije prije velikih utakmica i prodavači nose kukuruz i vodu u redu danas."
     },
     {
       "title": "Štrbački buk shows the Una",
-      "body": "Štrbački buk is a waterfall stretch on the Una River near the northwestern border area. White water over wide stone shelves draws walkers and photographers. This postcard balances the stadium noise with river calm, because hobby vocabulary needs both kinds of weekend.",
+      "body": "Štrbački buk shows the Una at full voice, where the river pours over wide stone shelves near Bihać in white thunder. Walkers stop talking at the railings because the falls drown small sentences and return tired minds to simple wonder. Amira photographs the mist from a respectful distance, and Ana writes Una beside šetnja in her notebook. A waterfall classroom teaches hobby words better than any loud stadium chant on a quiet Sunday morning walk. Boatmen time the falls by ear each morning, because the Una volume tells them when the path stones run slippery below. Ana lowers her voice at the railing without being asked, because white water teaches respect faster than signs do today. Amira reads one hobby sentence aloud over the roar, and the whole group laughs as the falls swallow the ending.",
+      "bodyBs": "Štrbački buk pokazuje Unu punim glasom gdje rijeka pada preko širokih kamenih polica blizu Bihaća u bijelom gromu danas. Šetači prestaju govoriti kod ograda jer slapovi guše male rečenice i vraćaju umorne umove jednostavnom čudu kod vode. Amira fotografira maglu s pristojne udaljenosti i Ana upisuje Unu pored šetnje u bilježnicu danas ujutro. Učionica vodopada uči riječi o hobiju u tihoj nedjeljnoj šetnji danas ujutro pored vode. Šetači kod ograde čuju vodu bez riječi i uče poštovanje rijeke pored kamenja danas ujutro. Amira čita rečenicu o hobiju naglas pored slapova i grupa se smije dok voda nosi zadnje riječi danas.",
       "imageId": "una-walk"
     },
     {
       "title": "Često beats a long verb table",
-      "body": "Frequency adverbs let beginners talk about habits truthfully without learning new tenses. Često and ponekad fit right in front of present verbs you already know. The pattern is small and reusable, and being honest about how often you play keeps the conversation human."
+      "body": "Često beats a long verb table for beginners, because one honest adverb fixes a whole week of habits in a single breath. Ana plays ponekad and walks često, and friends immediately trust both sentences as weekend truth. A frequency word before the verb sounds like a heartbeat, while a memorised chart sounds like homework at breakfast. The smallest words in this lesson therefore carry the most truthful weekend plans across the whole book. Ana writes često beside walking and ponekad beside football in her notebook, because ink honesty survives busy weeks better than memory. Emir laughs at his own Saturday sentence, because the adverb tells his friends exactly where to find him smiling. A beginner who owns često owns a truthful calendar, and truthful calendars start real conversations in every café.",
+      "bodyBs": "Riječ često pobjeđuje dugu tabelu glagola za početnike jer jedna poštena riječ učvršćuje cijelu sedmicu navika u jednom dahu danas. Ana igra ponekad i šeta često i prijatelji odmah vjeruju obje rečenice kao istinu o vikendu danas. Riječ za učestalost prije glagola zvuči kao otkucaj srca dok duga tabela zvuči kao domaći zadatak za doručkom ujutro. Najmanje riječi u ovoj lekciji zato nose najistinitije planove vikenda kroz cijelu knjigu za sve čitaoce. Ana piše riječ često pored šetnje i riječ ponekad pored fudbala u bilježnicu jer mastilo čuva istinu u sedmici danas. Emir se smije svojoj subotnjoj rečenici jer riječ govori prijateljima gdje ga naći s osmijehom danas."
     },
     {
       "title": "Hobi can be quiet",
-      "body": "Not every hobby is a competitive sport. Šetnja along a river counts, and so does watching from the stands. Book 1 keeps the word open on purpose. Pick the activity you'll actually repeat."
+      "body": "Hobi can be peacefully quiet in Bosnian weekends, because a slow walk by green water counts as surely as a loud stadium roar. Ana loves šetnja without cameras or applause, and the riverbank path teaches her breathing before grammar. Emir trades one match Saturday for a Sunday walk, and nobody at the café calls the swap a defeat. Quiet hobbies therefore widen the lesson after the stadium noise, and frequency words keep both weekends honest. Ana walks without a camera some mornings, because eyes remember green water longer than hurried photographs ever do. Emir trades one chant for birdsong at the bridge, and the trade feels like a win for both weekend loves today. Amira calls the swap a victory for friendship, because honest frequency words keep loud and quiet hobbies welcome.",
+      "bodyBs": "Hobi može biti mirno tih u bosanskim vikendima jer spora šetnja pored zelene vode broji jednako sigurno kao bučna buka stadiona danas. Ana voli šetnju bez kamera i aplauza i staza pored rijeke uči je disanju prije gramatike u jutarnjoj tišini. Emir mijenja jednu subotu utakmice za nedjeljnu šetnju i niko u kafiću zamjenu ne zove porazom za stolom. Tihi hobiji zato šire lekciju poslije buke stadiona i riječi za učestalost čuvaju oba vikenda poštenim danas. Ana hoda bez kamere neka jutra jer oči pamte zelenu vodu kod kuće pored rijeke danas. Emir mijenja jednu pjesmu za pjev ptica kod mosta i zamjena izgleda kao pobjeda za oba vikenda danas."
     }
   ],
   "resources": [
@@ -396,235 +579,414 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does utakmica mean?",
+        "question": "What does utakmica mean when Emir talks about Saturday in Zenica today?",
         "options": [
-          "Team",
-          "Match",
-          "River",
-          "Hobby"
+          "A quiet walk",
+          "A match or game",
+          "A river path",
+          "A team scarf"
         ],
         "correctIndex": 1,
-        "explanation": "Utakmica means match.",
+        "explanation": "Utakmica means a match and Emir watches it in Zenica with friends on Saturday today. Gledam utakmicu carries the accusative ending after the watching verb.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which sentence means I play football?",
+        "question": "Which word names the game Emir watches and Ana sometimes plays today?",
         "options": [
-          "Gledam fudbal.",
-          "Igram fudbal.",
-          "Rijeka je hobi.",
-          "Ponekad je tim."
+          "Šetnja",
+          "Fudbal",
+          "Tim",
+          "Sport"
         ],
         "correctIndex": 1,
-        "explanation": "Igram fudbal means I play football.",
-        "skill": "grammar"
+        "explanation": "Fudbal names the game in igram fudbal and gledam fudbal throughout this lesson today. Sport names the wider family that football belongs to inside it.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which word means often?",
+        "question": "What does hobi mean in the sentence moj hobi je šetnja from this lesson?",
         "options": [
-          "ponekad",
-          "često",
-          "šetnja",
-          "tim"
+          "A loud stadium",
+          "A hobby or pastime",
+          "A river waterfall",
+          "A weekly habit"
         ],
         "correctIndex": 1,
-        "explanation": "Često means often.",
+        "explanation": "Hobi means hobby and Ana packages her walking love inside moj hobi je šetnja today. The noun sentence balances every loud stadium chant in the story.",
         "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "Which place is the Zenica stadium?",
+        "question": "Which river teaches the quiet weekend lesson in this chapter today?",
         "options": [
-          "Bilino Polje",
-          "Latin Bridge",
-          "Neum beach",
-          "Ferhadija"
+          "Miljacka in Sarajevo",
+          "Neretva at Konjic",
+          "Una near Bihać",
+          "Vrbas at Donji Vakuf"
         ],
-        "correctIndex": 0,
-        "explanation": "Bilino Polje is the Zenica stadium.",
-        "skill": "culture"
-      },
-      {
-        "id": "q5",
-        "question": "What second landscape balances the football chat?",
-        "options": [
-          "A Una River waterfall walk",
-          "A desert dune",
-          "A desert stadium",
-          "A closed airport only"
-        ],
-        "correctIndex": 0,
-        "explanation": "Štrbački buk on the Una balances the chat.",
-        "skill": "dialogue"
-      },
-      {
-        "id": "q6",
-        "question": "Which sentence means I sometimes watch the match?",
-        "options": [
-          "Često igram fudbal.",
-          "Ponekad gledam utakmicu.",
-          "Volim račun.",
-          "Treba mi karta."
-        ],
-        "correctIndex": 1,
-        "explanation": "Ponekad gledam utakmicu uses sometimes plus watch.",
-        "skill": "grammar"
-      },
-      {
-        "id": "q7",
-        "question": "What does gledam mean?",
-        "options": [
-          "I watch",
-          "I run",
-          "I need",
-          "I order"
-        ],
-        "correctIndex": 0,
-        "explanation": "Gledam means I watch.",
+        "correctIndex": 2,
+        "explanation": "Una near Bihać teaches the quiet classroom of green water and white falls today. Amira walks there at dawn and Ana copies her calm habit weekly.",
         "skill": "vocabulary"
       },
       {
-        "id": "q8",
-        "question": "What education problem does the civic panel highlight?",
+        "id": "q5",
+        "question": "What does tim mean when Ana says moj tim je dobar in the dialogue?",
         "options": [
-          "Cantonal and entity control plus weak private colleges that can act like degree mills",
-          "One national university with identical quality everywhere",
-          "No private colleges exist",
-          "Diplomas never matter for work"
+          "A hobby",
+          "A team",
+          "A match score",
+          "A river path"
         ],
-        "correctIndex": 0,
-        "explanation": "Higher education is split by canton and entity, and weak oversight can turn some private schools into degree mills.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "Tim means team and Ana praises hers with dobar in a short dialogue sentence today. Emir hears the team word beside her walking hobby sentence.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q6",
+        "question": "Which word names Ana calm weekend activity by the green water today?",
+        "options": [
+          "Utakmica",
+          "Šetnja",
+          "Fudbal",
+          "Trčanje"
+        ],
+        "correctIndex": 1,
+        "explanation": "Šetnja names the walk Ana loves by the river in calm weekend sentences today. Volim šetnju states that hobby with the accusative form after volim.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q7",
+        "question": "How does the verb change between igram fudbal and gledam utakmicu today?",
+        "options": [
+          "Both stay plain nouns",
+          "Playing stays plain, watching adds u",
+          "Watching stays plain, playing adds u",
+          "Both lose their endings"
+        ],
+        "correctIndex": 1,
+        "explanation": "Igram fudbal keeps the plain game name and gledam utakmicu adds the accusative u ending. That small switch carries the whole play and watch pair today.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Which sentence places često honestly before the verb in this lesson?",
+        "options": [
+          "Igram često fudbal",
+          "Fudbal često igram",
+          "Često igram fudbal",
+          "Igram fudbal često danas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Često igram fudbal places the frequency adverb before igram in the lesson habit pattern. Ana plays ponekad and walks često in her truthful version today.",
+        "skill": "grammar"
       },
       {
         "id": "q9",
-        "question": "Which line names a walking hobby?",
+        "question": "Ana wants one weekend and football tomorrow. Which infinitive phrase fits her wish?",
         "options": [
-          "Moj hobi je šetnja.",
-          "Račun, molim.",
-          "Jednosmjerna karta.",
-          "Ko je tamo?"
+          "Hoću igrati sutra",
+          "Hoćeš igrati sutra",
+          "Hoćemo igrati sutra",
+          "Želiš igrati sutra"
         ],
         "correctIndex": 0,
-        "explanation": "Moj hobi je šetnja names walking as a hobby.",
+        "explanation": "Hoću igrati sutra states Ana first person wish with the infinitive igrati after hoću today. Emir answers about today with volim mirnu šetnju instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which love chunk states Ana walking hobby in accusative form today?",
+        "options": [
+          "Volim šetnja",
+          "Volim šetnju",
+          "Volim šetnjom",
+          "Volim šetnji"
+        ],
+        "correctIndex": 1,
+        "explanation": "Volim šetnju takes the accusative form šetnju after volim in this lesson pattern today. Volim fudbal keeps the plain masculine form beside it.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "How does Ana invite friends toward the river in the lesson dialogue?",
+        "options": [
+          "Idite sami tamo",
+          "Hajde da idemo danas",
+          "Dođite sutra sami",
+          "Šetajte brzo sada"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hajde da idemo turns a solo hobby into a shared invitation toward the river today. Amira answers the chunk and the group walks together warmly.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Emir opens the dialogue with a frequent habit. What does he state first today?",
+        "options": [
+          "He runs by the Una",
+          "He often watches football in Zenica",
+          "He loves quiet walking",
+          "He plays chess today"
+        ],
+        "correctIndex": 1,
+        "explanation": "Često gledam fudbal u Zenici states Emir frequent Saturday habit in the opening line today. Friends immediately picture his stadium evenings from that sentence.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "What weekend rhythm does Emir state in one breath in the dialogue today?",
+        "options": [
+          "Danas utakmica, sutra šetnja",
+          "Danas šetamo, sutra utakmica",
+          "Sutra trčim, danas spavam",
+          "Ponekad hodam, često sjedim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Danas šetamo, sutra utakmica states the whole weekend rhythm in one honest breath today. Frequency honesty carries both loves without exaggerating either day.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Ana asks Emir about tomorrow in the dialogue. What choice does she offer?",
+        "options": [
+          "Football or tea",
+          "Playing football or walking",
+          "Running or swimming",
+          "Chess or cards now"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hoćeš li igrati fudbal sutra ili šetati uz rijeku offers playing or walking tomorrow today. Emir chooses playing tomorrow and calm walking today instead.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q15",
+        "question": "What is Bilino Polje in the culture panel of this lesson today?",
+        "options": [
+          "A river near Bihać",
+          "A stadium in Zenica",
+          "A bakery in Visoko",
+          "A café in Sarajevo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bilino Polje is the stadium in Zenica where national football weekends sound loudest today. Steel town scarves and chants turn match day into a civic gathering.",
+        "skill": "culture"
+      },
+      {
+        "id": "q16",
+        "question": "Which waterfall classroom teaches the quiet lesson in the culture panel?",
+        "options": [
+          "Štrbački buk on the Una",
+          "Jajce falls on the Vrbas",
+          "Kravica falls near Ljubuški",
+          "Manjac falls near Banja Luka"
+        ],
+        "correctIndex": 0,
+        "explanation": "Štrbački buk pours the Una over stone shelves near Bihać in white falling water today. Walkers stop talking at the railings and return to simple wonder.",
+        "skill": "culture"
+      },
+      {
+        "id": "q17",
+        "question": "Why does the lesson call često a heartbeat word for beginners today?",
+        "options": [
+          "Because it rhymes with srce",
+          "Because habits sound honest and human",
+          "Because charts are forbidden",
+          "Because verbs need no adverbs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Često before the verb sounds like a heartbeat because habits become truthful in one breath. A memorised chart sounds like homework while frequency sounds like life.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "Amira walks by the Una at dawn in the culture panel. What does she carry?",
+        "options": [
+          "A football scarf",
+          "A notebook for habits",
+          "A stadium ticket",
+          "A camera only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira carries a notebook at dawn and Ana copies her calm habit into a hobby sentence. Quiet river mornings teach rhythm better than loud stadium chants.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Which frequency word do you hear first from Emir in the opening line today?",
+        "options": [
+          "Ponekad only",
+          "Često gledam",
+          "Hajde da",
+          "Volim šetnju"
+        ],
+        "correctIndex": 1,
+        "explanation": "Često gledam fudbal opens Emir conscience with frequent watching in Zenica today. The adverb before gledam tells friends his Saturday habit instantly.",
         "skill": "listening"
+      },
+      {
+        "id": "q20",
+        "question": "Ana answers Emir with ponekad. What does that honest word admit today?",
+        "options": [
+          "She never plays",
+          "She sometimes plays football",
+          "She always walks fast",
+          "She watches every match"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ponekad igram admits sometimes playing in Ana truthful weekend sentence today. Frequency honesty balances loud stadium devotion with calm river habits.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Which invitation travels toward the river in the dialogue today?",
+        "options": [
+          "Idite na utakmicu",
+          "Hajde da idemo na rijeku",
+          "Dođite sutra kasno",
+          "Šetajte sami danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hajde da idemo na rijeku invites friends toward green water and quiet paths today. Amira speaks the chunk and the group trades noise for calm.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Ana thanks Emir and states her walking habit. What does she love beside the Una?",
+        "options": [
+          "Loud stadium noise",
+          "Calm water often loved",
+          "Fast running shoes",
+          "Chess in the park"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ana loves mirnu vodu beside the Una with često šetam in her thanking sentence today. Calm water answers stadium noise inside the same weekend story.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What does Amira watch from the bridge in her dialogue line today?",
+        "options": [
+          "Football scarves",
+          "Water below the bridge",
+          "Trams in Zenica",
+          "Clouds over Travnik"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira watches vodu s mosta while walking by the Una in her dialogue line today. The bridge view turns a hobby sentence into a small quiet postcard.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which habit does the lesson recommend for every real weekend plan today?",
+        "options": [
+          "Promise every day loudly",
+          "Tell frequency truthfully with često",
+          "Skip ponekad entirely",
+          "Copy stadium chants only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Često and ponekad let friends tell weekend truth without exaggerating a single day away today. Honest frequency keeps both stadium noise and river calm welcome.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 18,
       "bosnian": "sport",
       "english": "sport",
-      "pronunciation": "sport",
       "partOfSpeech": "noun",
-      "example": "Sport je zabavan."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "hobi",
       "english": "hobby",
-      "pronunciation": "HO-bee",
       "partOfSpeech": "noun",
-      "example": "Moj hobi je šetnja."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "fudbal",
-      "english": "football",
-      "pronunciation": "FOOD-bal",
+      "english": "football (soccer)",
       "partOfSpeech": "noun",
-      "example": "Volim fudbal."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "igrati",
       "english": "to play",
-      "pronunciation": "EE-gra-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim igrati fudbal."
+      "partOfSpeech": "infinitive",
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "igram",
       "english": "I play",
-      "pronunciation": "EE-gram",
       "partOfSpeech": "verb form",
-      "example": "Igram fudbal."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "gledati",
       "english": "to watch",
-      "pronunciation": "GLEH-da-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim gledati fudbal."
+      "partOfSpeech": "infinitive",
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "gledam",
       "english": "I watch",
-      "pronunciation": "GLEH-dam",
       "partOfSpeech": "verb form",
-      "example": "Gledam utakmicu."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "utakmica",
-      "english": "match",
-      "pronunciation": "oo-TAK-mee-tsa",
+      "english": "match / game",
       "partOfSpeech": "noun",
-      "example": "Utakmica je danas."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "često",
       "english": "often",
-      "pronunciation": "CHES-to",
       "partOfSpeech": "adverb",
-      "example": "Često igram fudbal."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "ponekad",
       "english": "sometimes",
-      "pronunciation": "PO-ne-kad",
       "partOfSpeech": "adverb",
-      "example": "Ponekad gledam utakmicu."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "rijeka",
       "english": "river",
-      "pronunciation": "REE-ye-ka",
       "partOfSpeech": "noun",
-      "example": "Rijeka Una je lijepa."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "šetnja",
-      "english": "walk",
-      "pronunciation": "SHET-nya",
+      "english": "walk / walking",
       "partOfSpeech": "noun",
-      "example": "Šetnja uz rijeku je mirna."
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "trčati",
       "english": "to run",
-      "pronunciation": "TR-cha-tee",
-      "partOfSpeech": "verb",
-      "example": "Volim trčati."
+      "partOfSpeech": "infinitive",
+      "day": 18
     },
     {
-      "day": 18,
       "bosnian": "tim",
       "english": "team",
-      "pronunciation": "teem",
       "partOfSpeech": "noun",
-      "example": "Moj tim igra dobro."
+      "day": 18
+    },
+    {
+      "bosnian": "volim",
+      "english": "I love / I like",
+      "partOfSpeech": "verb form",
+      "day": 18
+    },
+    {
+      "bosnian": "hajde",
+      "english": "let us / come on",
+      "partOfSpeech": "invitation",
+      "day": 18
     }
   ],
   "images": [
@@ -687,6 +1049,46 @@
       "author": "TKnoxB from Chemainus, BC, Canada",
       "license": "CC BY 2.0",
       "credit": "Una River, northwest Bosnia"
+    },
+    {
+      "id": "hero-bilino-polje-panorama-jpg",
+      "alt": "Kilim palette polygon painting of Bilino Polje stadium panorama in Zenica.",
+      "localPath": "/images/book1/day-18-hero-bilino-polje-panorama-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Bilino_Polje_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABilino_Polje_Panorama.jpg",
+      "author": "Ulicar Streets",
+      "license": "CC BY 2.0",
+      "credit": "Bilino Polje stadium, Zenica"
+    },
+    {
+      "id": "conversation-una-kor-brvice-jpg",
+      "alt": "Kilim palette polygon painting of the Una river near Bihać.",
+      "localPath": "/images/book1/day-18-conversation-una-kor-brvice-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Una_kor_Brvice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AUna_kor_Brvice.jpg",
+      "author": "This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.linux@gmail.com or write on my talk page, for my information. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 4.0",
+      "credit": "Una river near Bihać"
+    },
+    {
+      "id": "detail-etnica-jpg",
+      "alt": "Kilim palette polygon painting of the riverside path at Štrbački buk on the Una.",
+      "localPath": "/images/book1/day-18-detail-etnica-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%C5%A0ETNICA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A%C5%A0ETNICA.JPG",
+      "author": "Nacionalni park Una",
+      "license": "CC BY-SA 4.0",
+      "credit": "Riverside path, Una"
+    },
+    {
+      "id": "funfact-strbacki-buk-jpg",
+      "alt": "Kilim palette polygon painting of Štrbački buk waterfall on the Una river.",
+      "localPath": "/images/book1/day-18-funfact-strbacki-buk-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Strbacki_Buk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AStrbacki_Buk.JPG",
+      "author": "Nacionalni park Una",
+      "license": "CC BY-SA 4.0",
+      "credit": "Štrbački buk, Una"
     }
   ],
   "imagesNeeded": false,
@@ -748,7 +1150,8 @@
   },
   "speakTargets": [
     1,
-    5
+    4,
+    7
   ],
   "section": 3,
   "sayAgain": {
@@ -772,5 +1175,27 @@
         "english": "I love burek."
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "State your real weekend habits out loud with često igram, ponekad gledam, and volim šetnju in honest sentences.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write sport, hobi, fudbal, utakmica, rijeka, šetnja, tim, često, and ponekad from memory correctly.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Listen to the dialogue once and catch every često, ponekad, volim, and hajde without reading English first.",
+      "kind": "listen"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Recite danas šetamo sutra utakmica naglas i objasnite ritam vikenda svojim riječima.",
+      "kind": "speak"
+    }
+  ]
 }

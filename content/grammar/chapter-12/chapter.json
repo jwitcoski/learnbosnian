@@ -3,475 +3,970 @@
   "kind": "grammar",
   "title": "Enklitike",
   "titleEn": "Clitics and second place",
-  "theme": "Ja se zovem works because se sits in second place, and Se zovem fails.",
+  "theme": "Ja se zovem works. Se zovem does not.",
   "status": "draft",
-  "reviewedAt": "2026-09-09T15:05:00Z",
-  "reviewerNotes": "Pedagogy re-audit after Fact Checker. Second-place clitics only. Merged theme, swapped Sebilj civic photos for café/kahva/toast, tightened englishLies, fixed nerd scholar voice, softened trick lock wording, trimmed look[6] matching gloss, shortened se/sam cards, fixed q6 distractor. Kept Vidim ga and Ja sam pila pivo Bosnian. Still draft. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 40,
-  "whyHere": {
-    "heading": "Why you are here",
-    "body": "Today you learn why Ja se zovem Ana works and Se zovem Ana does not. Little words like se, mi, sam, and ću need a seat in second place in the sentence. English lets myself and me wander. Bosnian parks these short words right after the first stressed chunk. Book 1 already gave you Zovem se Ana. This chapter is only that parking rule."
-  },
-  "englishLies": {
-    "heading": "Why English lies",
-    "body": "English lies because short words can sit almost anywhere. You can say I call myself Ana, or My name is Ana, and nobody checks the second slot. Bosnian still uses short words for the same jobs, and those short words refuse to open the sentence. Se in zovem se, mi in Drago mi je, sam in a past line, and ću in a future line all ride in second place. Schools call the short pack enklitike, which means clitics. You can keep saying little words in second place and still be right."
-  },
-  "knownLine": {
-    "heading": "A line you already say",
-    "body": "Book 1 already gave you Ana’s meeting line Zovem se Ana, which means my name is Ana. The same rule lets her say Ja se zovem Ana. In both lines se sits in second place. Zovem holds first place in the short version. Ja holds first place when she puts herself up front. Se zovem Ana fails because se tried to open the sentence, and Bosnian will not let that little word start.",
-    "speaker": "Ana",
-    "bosnian": "Ja se zovem Ana.",
-    "english": "My name is Ana."
-  },
-  "pattern": {
-    "heading": "The pattern",
-    "body": "Put one stressed word or short phrase first, then park the little word. Ja se zovem Ana puts Ja first and se second. Zovem se Ana puts Zovem first and se second. Drago mi je puts Drago first and mi second. Pio sam pivo puts Pio first and sam second. Ja ću doći puts Ja first and ću second. You may shuffle the big words for stress or style. You may not shove se, mi, sam, or ću into first place. Second place is the whole job for this chapter.",
-    "table": {
-      "headers": [
-        "First place",
-        "Second place",
-        "Rest",
-        "OK?"
-      ],
-      "rows": [
-        [
-          "Ja",
-          "se",
-          "zovem Ana",
-          "yes"
-        ],
-        [
-          "Zovem",
-          "se",
-          "Ana",
-          "yes"
-        ],
-        [
-          "Se",
-          "zovem",
-          "Ana",
-          "no"
-        ],
-        [
-          "Drago",
-          "mi je",
-          "",
-          "yes"
-        ],
-        [
-          "Pio",
-          "sam",
-          "pivo",
-          "yes"
-        ],
-        [
-          "Ću",
-          "doći",
-          "",
-          "no"
-        ]
-      ]
-    }
-  },
-  "howYouGuess": {
-    "heading": "The pests",
-    "body": "Three pests will trip you today, and all three come from English word order. The first pest is starting with se, as in Se zovem Ana. The second pest is parking the little word at the English end, as in Ja zovem se Ana. The third pest is opening with sam or ću alone, as in Sam pio pivo or Ću doći. Fix them the same way. Put a real first word down, then seat the little word. Zovem se, Pio sam, and Ja ću all clear the rule."
-  },
-  "trick": {
-    "heading": "The bit that tricks you",
-    "body": "The trap is to think Ja must always sit in the sentence for the rule to work. That is not true. Zovem se Ana already has a first place word, so se is happy in second place with no Ja at all. The other trap is to treat every short Bosnian word like a free English pronoun. After a preposition you need the long form from Chapter 7, so za mene stays long while me alone is the short rider for other seats. Today you only park the little word in second place. The long-versus-short chart already had its day.",
-    "table": {
-      "headers": [
-        "Line",
-        "First",
-        "Little word",
-        "Verdict"
-      ],
-      "rows": [
-        [
-          "Ja se zovem Ana.",
-          "Ja",
-          "se",
-          "works"
-        ],
-        [
-          "Zovem se Ana.",
-          "Zovem",
-          "se",
-          "works"
-        ],
-        [
-          "Se zovem Ana.",
-          "Se",
-          "se tried to lead",
-          "fails"
-        ],
-        [
-          "Ja zovem se Ana.",
-          "Ja",
-          "se too late",
-          "fails"
-        ]
-      ]
-    }
-  },
-  "nerd": {
-    "heading": "Why it's like this",
-    "body": "Bosnian parks short words like se, mi, sam, and ću in second place in the sentence. Schools sometimes call that Wackernagel's law, which just means little words sit in second place. Se in Ja se zovem follows that seat rule. English lets myself and me wander more freely, so the parking habit is easier to miss if you start from English.\n\nThe meaning is not in a free English slot. The seat is the rule."
+  "reviewedAt": null,
+  "reviewerNotes": "FULL REWRITE to EXPANSION_STANDARD pending human Bosnian review. EXPANDED draft follows the bilingual paragraph standard throughout.",
+  "estimatedMinutes": 150,
+  "storyBeat": "Ana Emir and Amira rehearse introductions at a café door and learn why ja kako and jučer must stand before leaning words.",
+  "learningGoals": {
+    "vocabulary": [
+      "Use ime prezime and kako in correct name questions at cafés and doors",
+      "Say ja se zovem and ona se zove without starting a line with se alone",
+      "Recognise sam si je li and se as little words that need a first chunk"
+    ],
+    "grammar": [
+      "Place se second after ja kako ona on ti or the verb zove in name frames",
+      "Place sam je and ću after subject time or place chunks in spoken sentences",
+      "Use da li želiš kahvu as a whole question frame with li second after da"
+    ],
+    "culture": [
+      "Hear introductions at a café table where names open polite conversation warmly today",
+      "Repair a broken se zovem opening kindly at a café door without embarrassment",
+      "Notice how Želim kahvu needs no leaning word in ordinary café speech"
+    ]
   },
   "vocabulary": [
     {
-      "bosnian": "se",
-      "english": "self (in zovem se)",
-      "pronunciation": "seh",
-      "partOfSpeech": "particle",
-      "example": "Ja se zovem Ana."
+      "bosnian": "ime",
+      "english": "name",
+      "pronunciation": "EE-meh",
+      "partOfSpeech": "noun",
+      "example": "Moje ime je Ana i živim u Sarajevu danas."
+    },
+    {
+      "bosnian": "prezime",
+      "english": "surname",
+      "pronunciation": "preh-ZEE-meh",
+      "partOfSpeech": "noun",
+      "example": "Njeno prezime je važno u školi i na poslu danas."
+    },
+    {
+      "bosnian": "kako",
+      "english": "how",
+      "pronunciation": "KAH-koh",
+      "partOfSpeech": "question word",
+      "example": "Kako se zoveš i odakle dolaziš danas ovdje."
     },
     {
       "bosnian": "zovem se",
-      "english": "my name is",
+      "english": "I am called",
       "pronunciation": "ZOH-vem seh",
-      "partOfSpeech": "phrase",
-      "example": "Zovem se Emir."
+      "partOfSpeech": "verb phrase",
+      "example": "Ja se zovem Ana i radim u prodavnici ovdje."
+    },
+    {
+      "bosnian": "zove se",
+      "english": "is called",
+      "pronunciation": "ZOH-veh seh",
+      "partOfSpeech": "verb phrase",
+      "example": "Ona se zove Amira i radi u kafiću ovdje."
     },
     {
       "bosnian": "ja",
       "english": "I",
       "pronunciation": "yah",
       "partOfSpeech": "pronoun",
-      "example": "Ja se zovem Ana."
+      "example": "Ja sam Ana i želim kahvu u kafiću danas."
     },
     {
-      "bosnian": "sam",
-      "english": "am (little helper)",
-      "pronunciation": "sahm",
-      "partOfSpeech": "auxiliary",
-      "example": "Pio sam pivo."
+      "bosnian": "ti",
+      "english": "you (singular)",
+      "pronunciation": "tee",
+      "partOfSpeech": "pronoun",
+      "example": "Ti si u kafiću i želiš kahvu danas ovdje."
     },
     {
-      "bosnian": "ću",
-      "english": "I will",
-      "pronunciation": "choo",
-      "partOfSpeech": "auxiliary",
-      "example": "Ja ću doći."
+      "bosnian": "on",
+      "english": "he",
+      "pronunciation": "on",
+      "partOfSpeech": "pronoun",
+      "example": "On se zove Emir i radi na pijaci danas."
+    },
+    {
+      "bosnian": "ona",
+      "english": "she",
+      "pronunciation": "OH-nah",
+      "partOfSpeech": "pronoun",
+      "example": "Ona se zove Ana i radi u prodavnici ovdje."
     },
     {
       "bosnian": "mi",
-      "english": "to me (short form)",
+      "english": "we",
       "pronunciation": "mee",
       "partOfSpeech": "pronoun",
-      "example": "Drago mi je."
+      "example": "Mi smo radili jučer zajedno u prodavnici ovdje."
+    },
+    {
+      "bosnian": "vi",
+      "english": "you (plural/polite)",
+      "pronunciation": "vee",
+      "partOfSpeech": "pronoun",
+      "example": "Vi ćete raditi sutra ujutro u kafiću ovdje."
+    },
+    {
+      "bosnian": "sam",
+      "english": "I am",
+      "pronunciation": "sahm",
+      "partOfSpeech": "helper word",
+      "example": "Ja sam Emir i radim na pijaci danas ovdje."
+    },
+    {
+      "bosnian": "si",
+      "english": "you are",
+      "pronunciation": "see",
+      "partOfSpeech": "helper word",
+      "example": "Ti si Ana i radiš u prodavnici ovdje danas."
+    },
+    {
+      "bosnian": "je",
+      "english": "is",
+      "pronunciation": "yeh",
+      "partOfSpeech": "helper word",
+      "example": "Emir je radio jučer na pijaci cijelo jutro."
+    },
+    {
+      "bosnian": "se",
+      "english": "self little word in names",
+      "pronunciation": "seh",
+      "partOfSpeech": "clitic word",
+      "example": "Ja se zovem Ana u ovom malom kafiću danas."
+    },
+    {
+      "bosnian": "li",
+      "english": "question tag word",
+      "pronunciation": "lee",
+      "partOfSpeech": "question clitic",
+      "example": "Da li želiš kahvu u ovom kafiću danas ovdje."
     }
   ],
-  "speakTargets": [
-    0,
-    1,
-    2
+  "grammar": [
+    {
+      "title": "Se needs a first word before it",
+      "explanation": "Little words called clitics lean on the first full chunk of a Bosnian sentence here. Se is the classic leaning word in name sentences you already say every day. Ja se zovem Ana works because ja gives se a first chunk to lean on. Se zovem Ana fails because se stands alone with nothing before it there. A Bosnian listener hears that missing first chunk at once in speech today.\n\nKako se zoveš works because kako stands first and se leans second there. Ona se zove Amira works because ona stands first in that short introduction sentence. Zove se Ana also works because the verb zove gives se its first chunk. The same leaning pattern works after ti in ti se zoveš today. The first chunk can be a person word a question word or the verb itself.\n\nŽelim kahvu needs no leaning word at all in this spoken order today. The verb želi carries the sentence and kahvu carries the wanted thing there. Do not force se into every sentence because Bosnian only leans where grammar needs it. Say the first chunk out loud and let se follow it in name sentences. That habit alone repairs the most common English shaped clitic mistake here.",
+      "explanationBs": "Male riječi zvane enklitike naslanjaju se na prvi puni dio bosanske rečenice. Se je klasična riječ koja se naslanja u rečenicama s imenom koje već govorite svaki dan. Ja se zovem Ana radi jer ja daje se prvi dio na koji se naslanja. Se zovem Ana ne radi jer se stoji samo bez ičega ispred u toj rečenici. Bosanski slušatelj odmah čuje da nedostaje prvi dio u govoru.\n\nKako se zoveš radi jer kako stoji prvo a se se naslanja drugo. Ona se zove Amira radi jer ona stoji prvo u toj kratkoj rečenici upoznavanja. Zove se Ana također radi jer glagol zove daje se prvi dio u izgovoru. Isti obrazac naslanjanja radi iza ti u obliku ti se zoveš. Prvi dio može biti riječ za osobu pitanja riječ ili sam glagol.\n\nŽelim kahvu uopće ne treba riječ koja se naslanja u ovom govornom redoslijedu. Glagol želi nosi rečenicu a kahvu nosi željenu stvar u toj izjavi. Nemojte siliti se u svaku rečenicu jer bosanski se naslanja samo gdje gramatika treba. Izgovorite prvi dio naglas i pustite se da ga slijedi u rečenicama s imenom. Ta navika sama popravlja najčešću grešku s enklitikama oblikovanu engleskim govornikom.",
+      "examples": [
+        {
+          "bosnian": "Ja se zovem Ana i živim u Sarajevu.",
+          "english": "I am called Ana and I live in Sarajevo."
+        },
+        {
+          "bosnian": "Kako se zoveš i odakle si ti danas?",
+          "english": "What is your name and where are you from today?"
+        },
+        {
+          "bosnian": "Ona se zove Amira i radi u kafiću.",
+          "english": "She is called Amira and she works in the café."
+        },
+        {
+          "bosnian": "On se zove Emir i radi na pijaci.",
+          "english": "He is called Emir and he works at the market."
+        },
+        {
+          "bosnian": "Zove se Ana i ona želi kahvu ujutro.",
+          "english": "She is called Ana and she wants coffee in the morning."
+        },
+        {
+          "bosnian": "Želim kahvu molim u malom kafiću ovdje.",
+          "english": "I want coffee please in the small café here."
+        }
+      ]
+    },
+    {
+      "title": "Sam and je lean in second place too",
+      "explanation": "Sam si and je lean just as se leans in ordinary Bosnian sentences here today. Ja sam Ana puts sam second after ja in a simple name sentence. Ti si u kafiću puts si second after ti in a place sentence today. Emir je radio jučer puts je second after Emir in a past sentence. Ana je radila jučer follows the same lean after her name there.\n\nA time word can become the first chunk before the little helper word. Jučer je Emir radio puts je after jučer in that past story sentence. Jučer sam radio puts sam after jučer when I tell my own yesterday. Sutra ću raditi puts ću after sutra in a future sentence tomorrow. Place phrases can open the chunk too in longer café sentences here.\n\nU kafiću je Ana radila jučer puts je after the whole place phrase first. The chunk before the clitic can therefore be longer than one single word. English speakers should name that opening chunk before choosing where sam belongs. Se zovem fails for the same reason that a lone sam would fail there. Every leaning word needs a full first chunk standing before it in speech.",
+      "explanationBs": "Sam si i je naslanjaju se baš kao se u običnim bosanskim rečenicama. Ja sam Ana stavlja sam drugo iza ja u jednostavnoj rečenici s imenom. Ti si u kafiću stavlja si drugo iza ti u rečenici o mjestu. Emir je radio jučer stavlja je drugo iza Emira u prošloj rečenici. Ana je radila jučer slijedi isto naslanjanje iza njenog imena u toj rečenici ondje.\n\nVremenska riječ može postati prvi dio prije male pomoćne riječi. Jučer je Emir radio stavlja je iza jučer u toj priči o prošlosti. Jučer sam radio stavlja sam iza jučer kada pričam o svom jučer. Sutra ću raditi stavlja ću iza sutra u budućoj rečenici za sutra. Izrazi za mjesto također mogu otvoriti dio u dužim rečenicama u kafiću.\n\nU kafiću je Ana radila jučer stavlja je iza cijelog izraza za mjesto prvo. Dio prije enklitike zato može biti duži od jedne jedine riječi. Govornici engleskog trebaju imenovati taj otvarajući dio prije izbora mjesta za sam. Se zovem ne uspijeva iz istog razloga iz kojeg bi usamljeno sam ne uspijelo ondje. Svakoj riječi koja se naslanja treba pun prvi dio ispred nje.",
+      "examples": [
+        {
+          "bosnian": "Ja sam Ana i radim u prodavnici ovdje.",
+          "english": "I am Ana and I work in the shop here."
+        },
+        {
+          "bosnian": "Ti si u kafiću i želiš kahvu danas.",
+          "english": "You are in the café and you want coffee today."
+        },
+        {
+          "bosnian": "Jučer je Emir radio na pijaci ujutro.",
+          "english": "Yesterday Emir worked at the market in the morning."
+        },
+        {
+          "english": "Yesterday I worked in the shop after lunch.",
+          "bosnian": "Jučer sam radila u prodavnici poslije ručka."
+        },
+        {
+          "bosnian": "Sutra ću raditi u kafiću cijelo jutro.",
+          "english": "Tomorrow I will work in the café all morning."
+        },
+        {
+          "bosnian": "U kafiću je Ana radila jučer poslijepodne.",
+          "english": "In the café Ana worked yesterday afternoon."
+        }
+      ]
+    },
+    {
+      "title": "Li asks questions from second place",
+      "explanation": "Li is the little question word that leans second in set question frames here. Da li želiš kahvu asks if you want coffee in ordinary spoken Bosnian today. Da stands first and li leans second before the verb želiš in that frame. Li does not stand first alone in a Bosnian question sentence like that. The set frame da li therefore carries the whole question safely for learners.\n\nKako se zoveš asks a name with se leaning after the question word kako. That sentence shows two different leaners sharing one opening chunk pattern today here. Želiš li kahvu can also ask about coffee with li after the verb želiš. Each frame keeps li away from first place in the spoken question sentence. Learners should copy these whole frames before trying to build new questions.\n\nŽelim kahvu states a want without any leaning question word in the sentence. Da li želiš kahvu turns that statement into a question with da and li. The verb and kahvu keep their order while li does the questioning job alone. Say the frame slowly until da li želiš feels like one spoken move today. Question frames then join name frames in your everyday Bosnian mouth now.",
+      "explanationBs": "Li je mala upitna riječ koja se naslanja druga u ustaljenim upitnim okvirima. Da li želiš kahvu pita želite li kahvu u običnom govornom bosanskom. Da stoji prvo a li se naslanja drugo prije glagola želiš u tom okviru rečenice. Li ne stoji samo prvo u bosanskoj upitnoj rečenici poput te. Ustaljeni okvir da li zato sigurno nosi cijelo pitanje za učenike.\n\nKako se zoveš pita za ime sa se koje se naslanja iza upitne riječi kako. Ta rečenica pokazuje dvije različite riječi koje se naslanjaju dijeleći jedan obrazac otvarajućeg dijela. Želiš li kahvu također može pitati o kahvi s li iza glagola želiš. Svaki okvir drži li podalje od prvog mjesta u govornoj upitnoj rečenici. Učenici trebaju kopirati cijele ove okvire prije pokušaja gradnje novih pitanja.\n\nŽelim kahvu navodi želju bez ikakve upitne riječi koja se naslanja. Da li želiš kahvu pretvara tu izjavu u pitanje s da i li. Glagol i kahvu zadržavaju svoj redoslijed dok li sam obavlja posao ispitivanja. Recite okvir polako dok da li želiš ne postane jedan govorni pokret. Upitni okviri zatim se pridružuju okvirima s imenom u vašim ustima za bosanski.",
+      "examples": [
+        {
+          "bosnian": "Da li želiš kahvu u malom kafiću danas?",
+          "english": "Do you want coffee in the small café today?"
+        },
+        {
+          "bosnian": "Želiš li kahvu poslije ručka ovdje danas?",
+          "english": "Do you want coffee after lunch here today?"
+        },
+        {
+          "bosnian": "Kako se zoveš i odakle dolaziš danas ovdje?",
+          "english": "What is your name and where do you come from today here?"
+        },
+        {
+          "bosnian": "Da li želiš ići na pijacu sutra ujutro rano?",
+          "english": "Do you want to go to the market tomorrow morning early??"
+        },
+        {
+          "bosnian": "Želim kahvu molim poslije duge šetnje danas.",
+          "english": "I want coffee please after a long walk today."
+        }
+      ]
+    }
   ],
-  "look": {
-    "heading": "Look at these",
-    "items": [
+  "culture": {
+    "title": "Names lean on the first word at the table",
+    "body": "Introductions in a Bosnian café begin with a name sentence that sounds warm and complete. Ja se zovem Ana gives the listener a person and a place to lean the little word se. The listener answers with a name of their own and the exchange feels balanced at once. Nobody starts with se alone because Bosnian speech needs that first chunk standing firm. A correct opening therefore tells the whole table that the speaker knows the social rhythm here.\n\nAmira can introduce Ana to a guest with ona se zove Ana in one clear sentence. The guest can then ask kako se zoveš and hear the name without any confusion following. Emir can answer in the same pattern with on se zove Emir at the market stall. Learners who copy them exactly sound polite before they know many other sentences here.\n\nAna practises the frames before a new workshop morning with strangers in the room. She says ja se zovem Ana and then asks kako se zoveš with a smile. The question frame returns her name politely and the conversation can continue about coffee. Sam and je frames help her place work and tomorrow plans after the names are known. Names first and leaning words second therefore open doors in everyday Bosnian speech today. Želim kahvu shows that not every spoken sentence needs a leaning word at all. A learner who forces se into that cafe order would damage a perfect simple line. Bosnian speech stays natural when each word does only the job it owns there. Ana therefore keeps kahvu after želi and keeps se after ja in name sentences. That restraint is part of sounding like a considerate guest in the room today.",
+    "bodyBs": "Upoznavanja u bosanskom kafiću počinju rečenicom s imenom koja zvuči toplo i potpuno za slušatelje. Ja se zovem Ana daje slušatelju osobu i mjesto na koje se naslanja mala riječ se. Slušatelj odgovara vlastitim imenom i razmjena odmah djeluje uravnoteženo za stolom. Niko ne počinje sa se samom jer bosanskom govoru treba taj prvi dio čvrsto postavljen. Tačno otvaranje zato govori cijelom stolu da govornik poznaje društveni ritam.\n\nAmira može upoznati Anu gostu s ona se zove Ana u jednoj jasnoj rečenici. Gost zatim može pitati kako se zoveš i čuti ime bez ikakve kasnije zabune. Emir može odgovoriti istim obrascem s on se zove Emir kod tezge na pijaci. Učenici koji ih tačno kopiraju zvuče ljubazno prije nego znaju mnoge druge rečenice.\n\nAna vježba okvire prije novog radioničkog jutra sa strancima u prostoriji. Kaže ja se zovem Ana i zatim pita kako se zoveš s osmijehom u kafiću. Upitni okvir joj ljubazno vraća ime i razgovor može nastaviti o kahvi. Okviri sa sam i je pomažu joj smjestiti posao i planove za sutra nakon poznatih imena. Imena prvo i riječi koje se naslanjaju drugo zato otvaraju vrata u svakodnevnom govoru. Želim kahvu pokazuje da nijedna govorna rečenica ne treba riječ koja se naslanja uopće. Učenik koji bi silio se u tu narudžbu u kafiću oštetio bi savršenu jednostavnu rečenicu. Bosanski govor ostaje prirodan kada svaka riječ radi samo posao koji posjeduje. Ana zato drži kahvu iza želi i drži se iza ja u rečenicama s imenom. Ta suzdržanost dio je zvučanja kao obziran gost u prostoriji.",
+    "imageId": "hero-pliva-waterfall-in-jajce-jpg"
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Give se a first chunk to lean on",
+      "body": "Give se a first chunk before you say any name sentence in Bosnian speech today. Ja se zovem Ana and ona se zove Amira both start with a person word first. Kako se zoveš starts with the question word kako before se leans second there. Zove se Ana starts with the verb zove before se leans second in that frame. Se zovem Ana fails because no first chunk stands before se in that broken line.\n\nRun the name frames through ja ti on and ona one at a time out loud. Ja se zovem Ana and ti se zoveš give singular answers in the same pattern. On se zove Emir and ona se zove Amira give third person answers there. Each frame keeps its little word away from first place in speech today.\n\nPractise opening chunks with people questions verbs and time words in turn. Ja sam Ana and jučer sam radio both lean sam after an opening chunk. Jučer je Emir radio and sutra ću raditi lean helpers after those time words. U kafiću je Ana radila leans je after a whole place phrase in that sentence. Close the drill by refusing every line that starts with se sam si or je alone. Those broken openings sound like a sentence missing its first step to a listener. A learner who hears the gap can repair it before speaking in the café room. Say ja kako ona or jučer first and the leaning word falls into place naturally. That one habit carries names work stories and tomorrow plans in correct Bosnian order.",
+      "bodyBs": "Dajte se prvi dio prije nego izgovorite bilo kakvu rečenicu s imenom. Ja se zovem Ana i ona se zove Amira oba počinju s riječju za osobu prvo. Kako se zoveš počinje s upitnom riječju kako prije nego se nasloni drugo. Zove se Ana počinje s glagolom zove prije nego se nasloni drugo. Se zovem Ana ne radi jer nikakav prvi dio ne stoji ispred se u toj slomljenoj rečenici.\n\nProvedite okvire s imenom kroz ja ti on i ona jedan po jedan naglas. Ja se zovem Ana i ti se zoveš daju odgovore u jednini. On se zove Emir i ona se zove Amira daju odgovore u trećem licu. Svaki okvir drži svoju malu riječ podalje od prvog mjesta.\n\nVježbajte otvarajuće dijelove s osobama pitanjima glagolima i vremenskim riječima redom. Ja sam Ana i jučer sam radio oba naslanjaju sam iza otvarajućeg dijela. Jučer je Emir radio i sutra ću raditi naslanjaju pomoćnike iza tih vremenskih riječi. U kafiću je Ana radila naslanja je iza cijelog izraza za mjesto. Zatvorite vježbu odbijanjem svake rečenice koja počinje sa se sam si ili je samom. Ta slomljena otvaranja slušatelju zvuče kao rečenica kojoj nedostaje prvi korak. Učenik koji čuje prazninu može je popraviti prije govora u prostoriji kafića. Recite prvo ja kako ona ili jučer i riječ koja se naslanja prirodno sjeda na mjesto. Ta jedna navika nosi imena radne priče i planove za sutra u tačnom redoslijedu.",
+      "tips": [
+        "Ja se zovem Ana works because ja stands before se as a first chunk.",
+        "Se zovem Ana fails because se has no first chunk to lean on there.",
+        "Kako ona jučer and place phrases can all open a sentence chunk."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Introduce Ana at the café counter",
+      "body": "Use the café counter as your introduction stage with Ana Emir and Amira speaking. Amira introduces Ana with ona se zove Ana before any order is taken there. Ana answers ja sam Ana and then asks kako se zoveš with a warm smile. Emir answers on se zove Emir in the same friendly rhythm at the counter today. The little words se and je never start those spoken lines in the scene.\n\nAsk about kahva with the safe question frame da li želiš kahvu at the table. Da li želiš kahvu keeps li second after da in that whole spoken frame. Želim kahvu molim answers without li because the speaker states a want there. Kahvu stays accusative after želi and se stays after ja in name frames beside it.\n\nPlace yesterday and tomorrow after the names with helpers leaning second today. Jučer je Ana radila and sutra će Ana raditi both follow their opening chunks. Ja sam radio jučer and ja ću raditi sutra tell my parts in the same rhythm. Amira kuha kahvu in the present while the introductions finish at the counter today. Finish by introducing each person once more for a guest at the next table. Say ja se zovem for yourself and ona se zove for Ana beside you today. Let Emir say on se zove Emir before Amira asks da li želiš kahvu again. Mrvica watches the introductions and finds no reason to interrupt the polite exchange. Every leaning word has found its first chunk by the end of the scene here. Close by hearing every name frame once more at the counter today.",
+      "bodyBs": "Koristite šank u kafiću kao pozornicu upoznavanja s Anom Emirom i Amirom. Amira upoznaje Anu s ona se zove Ana prije nego se uzme bilo kakva narudžba. Ana odgovara ja sam Ana i zatim pita kako se zoveš s toplim osmijehom u kafiću. Emir odgovara on se zove Emir u istom prijateljskom ritmu kod šanka. Male riječi se i je nikad ne počinju te govorne rečenice u sceni uopće.\n\nPitajte o kahvi sigurnim upitnim okvirom da li želiš kahvu za stolom u kafiću. Da li želiš kahvu drži li drugo iza da u cijelom tom govornom okviru. Želim kahvu molim odgovara bez li jer govornik navodi želju. Kahvu ostaje u akuzativu iza želi i se ostaje iza ja u okvirima s imenom pored nje.\n\nSmjestite jučer i sutra iza imena s pomoćnicima koji se naslanjaju drugo. Jučer je Ana radila i sutra će Ana raditi oba slijede svoje otvarajuće dijelove. Ja sam radio jučer i ja ću raditi sutra pričaju moje dijelove. Amira kuha kahvu u sadašnjem vremenu dok upoznavanja završavaju kod šanka. Završite upoznavanjem svake osobe još jednom za gosta za sljedećim stolom. Recite ja se zovem za sebe i ona se zove za Anu pored vas u kafiću. Pustite Emira da kaže on se zove Emir prije nego Amira opet pita da li želiš kahvu. Mrvica gleda upoznavanja i ne nalazi razlog prekinuti ljubaznu razmjenu u kafiću. Svaka riječ koja se naslanja pronašla je svoj prvi dio do kraja scene. Zatvorite slušanjem svakog okvira s imenom još jednom.",
+      "tips": [
+        "Ona se zove Ana introduces Ana with se leaning after ona there.",
+        "Da li želiš kahvu keeps li second after da in the question frame.",
+        "Jučer and sutra can open chunks before je and će lean second."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Chapter C. Repair a broken opening at the door",
+      "body": "Stand at the café door with Ana and hear a broken opening repaired kindly today. A learner says se zovem and Amira smiles warmly and kindly before she corrects the missing chunk at the door today. Ja se zovem Ana replaces the broken line and the door conversation continues warmly. Kako se zoveš follows when Ana asks the learner for a name in return there.\n\nListen for sam and je openings in the same door conversation that follows today. Jučer sam radio and jučer je Emir radio both place helpers after jučer. Sutra ću raditi and sutra će Ana raditi place future helpers after sutra. U kafiću je Ana radila jučer places je after the place phrase at the door.\n\nAsk the kahva question once more with da li želiš kahvu at the door today. Da stands first and li leans second before želiš in that careful question frame. Želim kahvu molim then closes the exchange without li in the answer sentence. Mrvica sits by the door and pretends the repair was her idea all along today. The door scene ends when every opening chunk stands firm before its leaning word. Walk home repeating name frames for Ana Emir Amira and yourself in order today. Ja se zovem Ana and ona se zove Amira and on se zove Emir sound complete. Kako se zoveš and da li želiš kahvu add questions without broken openings there. Sam je and će lean after their chunks in work and tomorrow sentences beside names. Tomorrow the final grammar chapter will gather every repaired pattern into one review.",
+      "bodyBs": "Stanite kod vrata kafića s Anom i čujte slomljeno otvaranje ljubazno popravljeno. Učenik kaže se zovem i Amira se osmjehuje prije ispravke nedostajućeg dijela. Ja se zovem Ana zamjenjuje slomljenu rečenicu i razgovor kod vrata toplo se nastavlja. Kako se zoveš slijedi kada Ana zatraži ime od učenika zauzvrat u razgovoru.\n\nSlušajte otvaranja sa sam i je u istom razgovoru kod vrata koji slijedi. Jučer sam radio i jučer je Emir radio oba stavljaju pomoćnike iza jučer. Sutra ću raditi i sutra će Ana raditi stavljaju buduće pomoćnike iza sutra. U kafiću je Ana radila jučer stavlja je iza izraza za mjesto kod vrata.\n\nPitajte pitanje o kahvi još jednom s da li želiš kahvu kod vrata u kafiću. Da stoji prvo a li se naslanja drugo prije želiš u tom pažljivom upitnom okviru rečenice. Želim kahvu molim zatim zatvara razmjenu bez li u rečenici odgovora. Mrvica sjedi kraj vrata i pretvara se da je popravka od početka bila njena ideja. Scena kod vrata završava kada svaki otvarajući dio čvrsto stoji prije svoje riječi koja se naslanja. Vratite se kući ponavljajući okvire s imenom za Anu Emira Amiru i sebe. Ja se zovem Ana i ona se zove Amira i on se zove Emir dobro zvuče. Kako se zoveš i da li želiš kahvu dodaju pitanja bez slomljenih otvaranja u razgovoru. Sam je i će naslanjaju se iza svojih dijelova u rečenicama o poslu i sutra pored imena. Sutra će zadnje gramatičko poglavlje skupiti svaki popravljeni obrazac u jedan pregled.",
+      "tips": [
+        "Repair Se zovem Ana by placing ja before se in the opening chunk.",
+        "Jučer sam radio leans sam after the time word in that line.",
+        "Da li želiš kahvu keeps li second before the verb in questions."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Introducing Ana before the workshop",
+    "setting": "A quiet Sarajevo café corner in the morning before a small workshop with new guests arriving soon. Ana Emir and Amira rehearse introductions and questions while Mrvica sits near the window watching strangers. Coffee cups notebook and name frames stay ready on the table between the three friends today. Name cards and a small guest list sit beside the coffee cups on the wooden table there.",
+    "imageId": "conversation-sarajevo-49090842387-jpg",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "Dobar dan svima recite svoja imena gostima u kafiću danas.",
+        "english": "Good day everyone tell your names to the guests in the café today."
+      },
       {
         "speaker": "Ana",
+        "bosnian": "Ja se zovem Ana i radim u prodavnici ovdje u gradu.",
+        "english": "I am called Ana and I work in a shop here in town today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "On se zove Emir i radi na pijaci svako jutro ovdje.",
+        "english": "He is called Emir and he works at the market every morning here."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Ona se zove Amira i kuha kahvu u ovom kafiću svaki dan.",
+        "english": "She is called Amira and she cooks coffee in this café every day."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Kako se zoveš i odakle dolaziš u Sarajevo danas ovdje.",
+        "english": "What is your name and where do you come from in Sarajevo today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja sam Emir i jučer sam radio na pijaci cijelo jutro.",
+        "english": "I am Emir and yesterday I worked at the market all morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Jučer sam radila u prodavnici i pila kahvu poslije posla.",
+        "english": "Yesterday I worked in the shop and drank coffee after work."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Da li želiš kahvu u ovom malom kafiću poslije ručka danas.",
+        "english": "Do you want coffee in this small café after lunch today here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim kahvu molim i hvala vam na toploj dobrodošlici ovdje.",
+        "english": "I want coffee please and thank you for the warm welcome here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sutra ću raditi na pijaci i ići kući pješke poslije posla.",
+        "english": "Tomorrow I will work at the market and go home on foot after work."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Moje ime je Amira i ja kuham kahvu gostima svako jutro.",
+        "english": "My name is Amira and I cook coffee for guests every morning here."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mrvica je spavala cijeli dan.",
+        "english": "Mrvica slept all day."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Ti se zoveš Emir i radiš na pijaci svaki dan ovdje.",
+        "english": "You are called Emir and you work at the market every day here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Ja se zovem Emir i sutra ću piti kahvu s vama ovdje.",
+        "english": "I am called Emir and tomorrow I will drink coffee with you here."
+      }
+    ]
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Warm up with four lines you already know well.",
+    "lines": [
+      {
         "bosnian": "Ja se zovem Ana.",
-        "english": "My name is Ana. Ja is first. Se is second."
+        "english": "I am called Ana."
       },
       {
-        "speaker": "Emir",
-        "bosnian": "Zovem se Emir.",
-        "english": "My name is Emir. Zovem is first. Se is still second, and Ja is optional."
+        "bosnian": "Želim kahvu, molim.",
+        "english": "I want coffee, please."
       },
       {
-        "speaker": "Amira",
-        "bosnian": "Kako se zoveš?",
-        "english": "What is your name? Kako is first. Se stays in second place."
+        "bosnian": "Ana je radila jučer.",
+        "english": "Ana worked yesterday."
       },
       {
-        "speaker": "Ana",
-        "bosnian": "Drago mi je.",
-        "english": "Nice to meet you. Drago is first. Mi and je share second place as a little pack."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "On se zove Emir.",
-        "english": "His name is Emir. On is first. Se is second."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Pio sam pivo.",
-        "english": "I drank beer. Pio is first. Sam is the past helper in second place."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Ja sam pila pivo.",
-        "english": "I drank beer. Ja is first. Sam is second."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Ja ću doći.",
-        "english": "I will come. Ja is first. Ću is the future helper in second place."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Doći ću sutra.",
-        "english": "I will come tomorrow. Doći is first. Ću is still second."
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Daj mi kahvu.",
-        "english": "Give me coffee. Daj is first. Mi is second. Kahvu keeps the want-it job from Chapter 2."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Volim te.",
-        "english": "I love you. Volim is first. Te is the short you in second place."
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Vidim ga.",
-        "english": "I see him. Vidim is first. Ga is the short him in second place."
+        "bosnian": "Sutra ću raditi.",
+        "english": "Tomorrow I will work."
       }
     ]
   },
-  "try": {
-    "heading": "Try these",
-    "items": [
-      {
-        "id": "t1",
-        "prompt": "Pick the line that parks se correctly.",
-        "options": [
-          "Se zovem Ana.",
-          "Ja se zovem Ana.",
-          "Ja zovem se Ana."
-        ],
-        "correctIndex": 1,
-        "explanation": "Ja is first. Se is second. The other two break the parking rule."
-      },
-      {
-        "id": "t2",
-        "prompt": "Book 1 also uses Zovem se Emir. Where does se sit?",
-        "options": [
-          "First place",
-          "Second place",
-          "Last place only"
-        ],
-        "correctIndex": 1,
-        "explanation": "Zovem is first. Se is second. Ja is not required."
-      },
-      {
-        "id": "t3",
-        "prompt": "Someone says Se zovem Ana. What went wrong?",
-        "options": [
-          "They needed a leftover pile ending",
-          "Se tried to open the sentence",
-          "Ana switched to the he pile"
-        ],
-        "correctIndex": 1,
-        "explanation": "Little words cannot take first place. Put Ja or Zovem first."
-      },
-      {
-        "id": "t4",
-        "prompt": "Drago mi je. What sits in second place?",
-        "options": [
-          "Only Drago",
-          "The little pack mi je",
-          "Only je, with mi free at the end"
-        ],
-        "correctIndex": 1,
-        "explanation": "Drago is first. Mi and je ride together in second place. Je is a little word too."
-      },
-      {
-        "id": "t5",
-        "prompt": "Past line. Which form parks sam correctly?",
-        "options": [
-          "Sam pio pivo.",
-          "Pio sam pivo.",
-          "Pivo sam pio sam."
-        ],
-        "correctIndex": 1,
-        "explanation": "Pio is first. Sam is second. Sam cannot open the line."
-      },
-      {
-        "id": "t6",
-        "prompt": "Future line. Which form parks ću correctly?",
-        "options": [
-          "Ću doći.",
-          "Ja ću doći.",
-          "Ja doći ću ću."
-        ],
-        "correctIndex": 1,
-        "explanation": "Ja is first. Ću is second. Ću alone cannot lead."
-      },
-      {
-        "id": "t7",
-        "prompt": "Does Zovem se Ana need Ja to be legal?",
-        "options": [
-          "Yes. Every line needs Ja.",
-          "No. Zovem already fills first place.",
-          "Yes. Se is illegal unless Ja is written."
-        ],
-        "correctIndex": 1,
-        "explanation": "First place can be Ja or a stressed doing-word like Zovem."
-      },
-      {
-        "id": "t8",
-        "prompt": "Daj mi kahvu. Why is mi second?",
-        "options": [
-          "Because coffee is leftover",
-          "Because mi is a little word that parks after Daj",
-          "Because want-it jobs always start with mi"
-        ],
-        "correctIndex": 1,
-        "explanation": "Daj is first. Mi is second. Kahvu still shows the want-it job on coffee."
-      },
-      {
-        "id": "t9",
-        "prompt": "Ja zovem se Ana. What failed?",
-        "options": [
-          "Se arrived too late for second place",
-          "Ana needed the he-pile stamp",
-          "Zovem cannot appear with Ja"
-        ],
-        "correctIndex": 0,
-        "explanation": "After Ja, the next seat belongs to se. Zovem se without Ja is fine. Ja zovem se is not."
-      },
-      {
-        "id": "t10",
-        "prompt": "Pick the future line that parks ću with the infinitive first.",
-        "options": [
-          "Ću doći.",
-          "Doći ću sutra.",
-          "Ja doći ću ću."
-        ],
-        "correctIndex": 1,
-        "explanation": "Doći can take first place, so ću still sits second. Ću alone cannot lead."
-      }
-    ]
-  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the opening chunk",
+      "prompt": "Match each opening chunk to the full name sentence it starts correctly today.",
+      "items": [
+        {
+          "left": "Ja",
+          "right": "se zovem Ana u kafiću"
+        },
+        {
+          "left": "Kako",
+          "right": "se zoveš u ovom gradu danas"
+        },
+        {
+          "left": "Ona",
+          "right": "se zove Amira ovdje danas"
+        },
+        {
+          "left": "On",
+          "right": "se zove Emir na pijaci danas"
+        },
+        {
+          "left": "Zove",
+          "right": "se Ana u prodavnici ovdje"
+        },
+        {
+          "left": "Ti",
+          "right": "se zoveš u školi danas ovdje"
+        },
+        {
+          "left": "Ja sam",
+          "right": "Ana i radim ovdje danas"
+        },
+        {
+          "left": "Jučer je",
+          "right": "Emir radio na pijaci ujutro"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the question frame",
+      "prompt": "Match each question opening to the complete spoken question it carries today.",
+      "items": [
+        {
+          "left": "Da li",
+          "right": "želiš kahvu u kafiću danas"
+        },
+        {
+          "left": "Kako se",
+          "right": "zoveš i odakle dolaziš danas"
+        },
+        {
+          "left": "Želiš li",
+          "right": "kahvu poslije ručka ovdje danas"
+        },
+        {
+          "left": "Da li",
+          "right": "želiš ići na pijacu sutra rano"
+        },
+        {
+          "left": "Ja se",
+          "right": "zovem Ana i živim ovdje danas"
+        },
+        {
+          "left": "Ona se",
+          "right": "zove Amira i radi ovdje danas"
+        },
+        {
+          "left": "Jučer sam",
+          "right": "radio na pijaci cijelo jutro"
+        },
+        {
+          "left": "Sutra ću",
+          "right": "raditi u kafiću cijelo jutro"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr1",
+      "prompt": "Write I am called Ana in Bosnian correctly.",
+      "hint": "Ja stands before se",
+      "answer": "Ja se zovem Ana"
+    },
+    {
+      "id": "pr2",
+      "prompt": "Write she is called Amira in Bosnian today.",
+      "hint": "Ona stands before se",
+      "answer": "Ona se zove Amira danas"
+    },
+    {
+      "id": "pr3",
+      "prompt": "Write he is called Emir in Bosnian today.",
+      "hint": "On stands before se",
+      "answer": "On se zove Emir danas"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write what is your name in Bosnian today.",
+      "hint": "Kako stands before se",
+      "answer": "Kako se zoveš danas ovdje"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write I am Ana and I work here today.",
+      "hint": "Sam leans after ja",
+      "answer": "Ja sam Ana i radim ovdje danas"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write you are in the café and want coffee today.",
+      "hint": "Si leans after ti",
+      "answer": "Ti si u kafiću i želiš kahvu danas"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Write Emir worked at the market yesterday morning.",
+      "hint": "Je leans after Emir",
+      "answer": "Emir je radio na pijaci jučer ujutro"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write yesterday I worked in the shop after lunch as a woman.",
+      "hint": "Sam leans after jučer",
+      "answer": "Jučer sam radila u prodavnici poslije ručka"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write do you want coffee in the café today.",
+      "hint": "Da li frame carries li",
+      "answer": "Da li želiš kahvu u kafiću danas"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write I want coffee please after a long walk today.",
+      "hint": "No li in this statement",
+      "answer": "Želim kahvu molim poslije duge šetnje danas"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write tomorrow I will work in the café all morning.",
+      "hint": "Ću leans after sutra",
+      "answer": "Sutra ću raditi u kafiću cijelo jutro"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write in the café Ana worked yesterday afternoon.",
+      "hint": "Je leans after place phrase",
+      "answer": "U kafiću je Ana radila jučer poslijepodne"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write she is called Ana and wants coffee in the morning.",
+      "hint": "Se leans after ona",
+      "answer": "Zove se Ana i želi kahvu ujutro"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write my name is Amira and I work here today.",
+      "hint": "Je leans after ime",
+      "answer": "Moje ime je Amira i radim ovdje danas"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write do you want to go to the market tomorrow morning.",
+      "hint": "Da li plus infinitive ići",
+      "answer": "Da li želiš ići na pijacu sutra ujutro"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write you are called Emir and work at the market daily.",
+      "hint": "Se leans after ti",
+      "answer": "Ti se zoveš Emir i radiš na pijaci svaki dan"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write yesterday Emir worked at the market in the morning.",
+      "hint": "Je leans after jučer",
+      "answer": "Jučer je Emir radio na pijaci ujutro"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write I am called Ana and I live in Sarajevo today.",
+      "hint": "Se leans after ja",
+      "answer": "Ja se zovem Ana i živim u Sarajevu danas"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Se leans inside the name itself",
+      "imageId": "funfact-the-fortress-42442504775-jpg",
+      "body": "The little word se appears inside the most common Bosnian name sentences every day. Ja se zovem Ana carries se after ja in a first person introduction here. Ona se zove Amira carries se after ona in a third person introduction there. Kako se zoveš carries se after kako in a name question at the door today. Learners therefore meet se first inside introductions rather than inside long grammar lists.\n\nThat everyday home helps memory because name sentences are spoken with real people present. A learner hears ja se zovem Ana while shaking hands and remembers the lean by experience. The word order becomes social knowledge rather than a rule copied from a chart alone. Se zovem Ana fails socially because listeners wait for the opening chunk before it. Names therefore teach second place more gently than abstract sentences ever could here.",
+      "bodyBs": "Mala riječ se pojavljuje unutar najčešćih bosanskih rečenica s imenom svaki dan. Ja se zovem Ana nosi se iza ja u upoznavanju u prvom licu ovdje u kafiću. Ona se zove Amira nosi se iza ona u upoznavanju u trećem licu ondje. Kako se zoveš nosi se iza kako u pitanju za ime kod vrata danas ovdje. Učenici zato prvo upoznaju se unutar upoznavanja a ne unutar dugih gramatičkih lista.\n\nTaj svakodnevni dom pomaže pamćenju jer se rečenice s imenom govore s pravim ljudima nazočnim. Učenik čuje ja se zovem Ana pri rukovanju i pamti naslanjanje iz iskustva. Redoslijed riječi postaje društveno znanje a ne pravilo kopirano samo s tabele. Se zovem Ana ne uspijeva društveno jer slušatelji čekaju otvarajući dio prije njega. Imena zato nježnije uče drugo mjesto od apstraktnih rečenica ikada ovdje danas."
+    },
+    {
+      "title": "Sam je and će follow the same lean",
+      "imageId": "detail-furiously-factoring",
+      "body": "Sam je and će follow the same leaning pattern as se in spoken Bosnian sentences. Ja sam Ana places sam after ja and emir je radio places je after Emir. Jučer sam radio places sam after jučer and sutra ću raditi places ću after sutra. Time words people words verbs and place phrases can all open the first chunk. Learners therefore carry one placement habit across names past stories and future plans.\n\nThe habit protects English speakers from starting sentences with little helper words alone. A lone sam or a lone je sounds incomplete to a Bosnian listener at once. Giving the helper a chunk before it makes the sentence stand upright in speech. U kafiću je Ana radila jučer shows that a place phrase can be that chunk. Longer openings and short openings therefore obey one clear leaning rhythm here today.",
+      "bodyBs": "Sam je i će slijede isti obrazac naslanjanja kao se u govornim bosanskim rečenicama. Ja sam Ana stavlja sam iza ja a Emir je radio stavlja je iza Emira. Jučer sam radio stavlja sam iza jučer a sutra ću raditi stavlja ću iza sutra. Vremenske riječi riječi za osobu glagoli i izrazi za mjesto svi mogu otvoriti prvi dio. Učenici zato nose jednu naviku smještanja kroz imena prošle priče i buduće planove.\n\nTa navika štiti govornike engleskog od počinjanja rečenica s malim pomoćnim riječima samim. Usamljeno sam ili usamljeno je bosanskom slušatelju odmah zvuči nepotpuno u govoru. Davanje pomoćniku dijela prije njega čini rečenicu uspravnom u govoru za slušatelje. U kafiću je Ana radila jučer pokazuje da izraz za mjesto može biti taj dio. Duža otvaranja i kraća otvaranja zato slijede jedan jasan ritam naslanjanja."
+    },
+    {
+      "title": "Kako opens the door to a name",
+      "imageId": "hero-pliva-waterfall-in-jajce-jpg",
+      "body": "The question word kako opens the door to a name in polite Bosnian introductions today. Kako se zoveš asks what a person is called with se leaning after kako there. The listener answers with ja se zovem or zove se and the name arrives clearly. No extra words are needed because the frame itself carries the social question complete. Learners can use that one frame at workshops cafés and neighbourly doors every day.\n\nThe frame also teaches placement without any school terminology at the start. Kako stands first and se leans second in the spoken question every single time. A learner who copies the whole frame avoids se zovem from the very first attempt. Repetition with Ana Emir and Amira turns the frame into a spoken reflex here. Questions with names therefore become friendly routines rather than tests to pass alone.",
+      "bodyBs": "Upitna riječ kako otvara vrata imenu u ljubaznim bosanskim upoznavanjima. Kako se zoveš pita kako se osoba zove sa se koje se naslanja iza kako u toj rečenici. Slušatelj odgovara s ja se zovem ili zove se i ime stiže jasno u razgovoru. Nikakve dodatne riječi nisu potrebne jer sam okvir nosi društveno pitanje potpuno. Učenici mogu koristiti taj jedan okvir u radionicama kafićima i na komšijskim vratima svaki dan.\n\nOkvir također uči smještanje bez ikakve školske terminologije na početku. Kako stoji prvo a se se naslanja drugo u govornom pitanju svaki put u svakom razgovoru. Učenik koji kopira cijeli okvir izbjegava se zovem od samog prvog pokušaja. Ponavljanje s Anom Emirom i Amirom pretvara okvir u govorni refleks ovdje danas. Pitanja s imenima zato postaju prijateljske rutine a ne testovi za prolaz same."
+    },
+    {
+      "title": "Da li carries a whole yes question",
+      "imageId": "conversation-sarajevo-49090842387-jpg",
+      "body": "Da li carries a whole yes or no question in ordinary spoken Bosnian today here. Da li želiš kahvu asks about coffee with li leaning second after da there. The frame is complete enough for cafés markets and workshop doors in daily speech. Learners do not need to build li questions from single words at first here. Copying da li želiš kahvu as one move sounds natural in a real room today.\n\nŽelim kahvu molim answers that question without li in the spoken reply sentence. The statement keeps kahvu after želi and the question keeps li after da before želiš. Two orders therefore live side by side in one short café exchange at noon. Ana can ask da li želiš kahvu and Emir can answer želim kahvu molim politely. Frames learned whole help learners sound fluent before grammar names arrive later.",
+      "bodyBs": "Da li nosi cijelo pitanje da ili ne u običnom govornom bosanskom. Da li želiš kahvu pita o kahvi s li koje se naslanja drugo iza da u toj rečenici. Okvir je potpun za kafiće pijace i vrata radionica u svakodnevnom govoru. Učenicima ne trebaju graditi pitanja s li od pojedinačnih riječi na početku. Kopiranje da li želiš kahvu kao jednog pokreta zvuči prirodno u pravoj prostoriji.\n\nŽelim kahvu molim odgovara na to pitanje bez li u govornoj rečenici odgovora. Izjava drži kahvu iza želi a pitanje drži li iza da prije želiš u razgovoru. Dva redoslijeda zato žive jedan pored drugog u kratkoj razmjeni u kafiću u podne. Ana može pitati da li želiš kahvu i Emir može ljubazno odgovoriti želim kahvu molim. Okviri naučeni cijeli pomažu učenicima zvučati fluentno prije dolaska gramatičkih imena kasnije."
+    }
+  ],
   "quiz": {
-    "title": "Quick check",
+    "title": "Chapter 12 quiz. Clitics in second place",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "Why does Se zovem Ana fail?",
+        "question": "Which name sentence works in spoken Bosnian today",
         "options": [
-          "Because se cannot take first place",
-          "Because Ana is a he-word",
-          "Because Book 1 banned names",
-          "Because past tense is required"
+          "Se zovem Ana u kafiću danas",
+          "Ja se zovem Ana u kafiću danas",
+          "Se ja zovem Ana u kafiću danas",
+          "Zovem se ja Ana u kafiću danas"
         ],
-        "correctIndex": 0,
-        "explanation": "Little words sit in second place. Ja se zovem and Zovem se both work."
+        "correctIndex": 1,
+        "explanation": "Ja stands first and se leans second in ja se zovem Ana for a listener.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
-        "question": "In Zovem se Emir, what holds first place?",
+        "question": "Why does Se zovem Ana fail as an opening line",
         "options": [
-          "se",
-          "Zovem",
-          "Emir",
-          "A silent Ja that must be written"
+          "Se needs a first chunk before it",
+          "Ana needs kahva after se",
+          "Zovem needs jučer before se",
+          "Kafić needs li after se"
         ],
-        "correctIndex": 1,
-        "explanation": "Zovem is the stressed first chunk. Se parks right after it."
+        "correctIndex": 0,
+        "explanation": "Se has nothing before it in that line and a Bosnian listener hears the gap at once.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
-        "question": "In Drago mi je, where do mi and je sit?",
+        "question": "Which question asks a name politely in Bosnian",
         "options": [
-          "First place",
-          "Only at the very end",
-          "Second place, as a pack",
-          "Nowhere. Mi is banned."
+          "Se kako zoveš danas ovdje",
+          "Kako se zoveš danas ovdje",
+          "Zoveš se kako danas ovdje",
+          "Li kako se zoveš danas ovdje"
         ],
-        "correctIndex": 2,
-        "explanation": "Drago is first. The little words mi and je share second place."
+        "correctIndex": 1,
+        "explanation": "Kako stands first and se leans second in kako se zoveš for a name question.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
-        "question": "Which past line parks sam correctly?",
+        "question": "Choose she is called Amira in the café today",
         "options": [
-          "Sam pio pivo.",
-          "Pivo sam sam pio.",
-          "Pio pivo sam sam.",
-          "Pio sam pivo."
+          "Se ona zove Amira u kafiću danas",
+          "Ona se zove Amira u kafiću danas",
+          "Zove ona se Amira u kafiću danas",
+          "Amira ona se zove u kafiću danas"
         ],
-        "correctIndex": 3,
-        "explanation": "Pio is first. Sam is second. Sam cannot open the sentence."
+        "correctIndex": 1,
+        "explanation": "Ona stands first and se leans second before zove in that introduction sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
-        "question": "Which future line parks ću correctly?",
+        "question": "Which opening also works before se in a name line",
         "options": [
-          "Ja ću doći.",
-          "Ću doći.",
-          "Doći ja ću ću.",
-          "Ću ja doći."
+          "Zove se Ana u prodavnici ovdje",
+          "Se zove Ana u prodavnici ovdje",
+          "Ana se zove zove u prodavnici ovdje",
+          "Li zove se Ana u prodavnici ovdje"
         ],
         "correctIndex": 0,
-        "explanation": "Ja is first. Ću is second. Doći ću also works because Doći can take first place."
+        "explanation": "Zove as the verb is the first chunk and se leans second in zove se Ana.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
-        "question": "What comes next after little words in second place?",
+        "question": "What does Želim kahvu show about leaning words",
         "options": [
-          "A new seven-job chart",
-          "A full pronoun and tense re-teach",
-          "A mixed review of the whole notebook",
-          "A new seven-job mega chart"
+          "Se must start every sentence",
+          "Kahvu must start every order",
+          "No leaning word is needed there",
+          "Li must replace želi there"
         ],
         "correctIndex": 2,
-        "explanation": "Chapter 13 reviews piles, jobs, matching, doing-words, and this parking rule."
+        "explanation": "Želim kahvu has no leaning word and kahvu simply follows želi in spoken order.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q7",
+        "question": "Choose I am Ana and I work here today",
+        "options": [
+          "Sam ja Ana i radim ovdje danas",
+          "Ja sam Ana i radim ovdje danas",
+          "Ja Ana sam i radim ovdje danas",
+          "Ana sam ja i radim ovdje danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja stands first and sam leans second in ja sam Ana for a name sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q8",
+        "question": "Choose Emir worked at the market yesterday morning",
+        "options": [
+          "Je Emir radio na pijaci jučer ujutro",
+          "Emir je radio na pijaci jučer ujutro",
+          "Emir radio je na pijaci jučer ujutro",
+          "Radio Emir je na pijaci jučer ujutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emir is the first chunk and je leans second before radio in that past sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q9",
+        "question": "Choose yesterday I worked in the shop as a woman",
+        "options": [
+          "Sam jučer radila u prodavnici poslije ručka",
+          "Jučer sam radila u prodavnici poslije ručka",
+          "Jučer radila sam u prodavnici poslije ručka",
+          "Radila jučer sam u prodavnici poslije ručka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jučer is the first chunk and sam leans second before radila in that sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Choose tomorrow I will work in the café all morning",
+        "options": [
+          "Ću sutra raditi u kafiću cijelo jutro",
+          "Sutra ću raditi u kafiću cijelo jutro",
+          "Sutra raditi ću u kafiću cijelo jutro",
+          "Raditi sutra ću u kafiću cijelo jutro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sutra opens the chunk and ću leans second before raditi in that future sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q11",
+        "question": "Choose in the café Ana worked yesterday afternoon",
+        "options": [
+          "Je u kafiću Ana radila jučer poslijepodne",
+          "U kafiću je Ana radila jučer poslijepodne",
+          "U kafiću Ana radila je jučer poslijepodne",
+          "Ana je u kafiću radila jučer poslijepodne"
+        ],
+        "correctIndex": 1,
+        "explanation": "U kafiću is the whole first chunk and je leans second after that place phrase.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which question frame carries li safely in café speech",
+        "options": [
+          "Li da želiš kahvu u kafiću danas",
+          "Da li želiš kahvu u kafiću danas",
+          "Želiš da li kahvu u kafiću danas",
+          "Kahvu da li želiš u kafiću danas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Da stands first and li leans second in da li želiš kahvu for a café question.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "What does Da li želiš kahvu ask in English",
+        "options": [
+          "I want coffee please today",
+          "You wanted coffee yesterday morning",
+          "Do you want coffee today here",
+          "She will want coffee tomorrow"
+        ],
+        "correctIndex": 2,
+        "explanation": "Da li želiš kahvu asks whether the listener wants coffee in the café today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q14",
+        "question": "Choose do you want coffee after lunch here today",
+        "options": [
+          "Da li želiš kahvu poslije ručka ovdje danas",
+          "Li da želiš kahvu poslije ručka ovdje danas",
+          "Želiš kahvu da li poslije ručka ovdje danas",
+          "Kahvu li želiš poslije ručka ovdje danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da li opens the frame and želiš kahvu follow in that complete spoken question.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Which word means name as a noun in the lesson",
+        "options": [
+          "Prezime is a surname word",
+          "Ime is the name word here",
+          "Kako is a surname word",
+          "Se is the name noun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ime means name and moje ime je Ana uses je after that noun chunk.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "What does prezime mean in a school introduction",
+        "options": [
+          "A question word for names",
+          "A surname after a first name",
+          "A little word for self",
+          "A helper for I am"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prezime means surname and it follows the first name in formal introductions.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "Which pronoun can open Ja se zovem Ana correctly",
+        "options": [
+          "On as the opening chunk",
+          "Ja as the opening chunk",
+          "Se as the opening chunk",
+          "Li as the opening chunk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ja is the first chunk and se leans second in ja se zovem Ana at introductions.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q18",
+        "question": "In the dialogue who introduces Ana to the guests",
+        "options": [
+          "Emir introduces Ana to guests",
+          "Amira introduces Ana to guests",
+          "Mrvica introduces Ana to guests",
+          "Ana introduces herself alone only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amira introduces Ana with ona se zove Ana before the workshop guests today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "In the dialogue what does Ana ask about names",
+        "options": [
+          "Ana asks kako se zoveš politely",
+          "Ana asks da li želiš kahvu only",
+          "Ana asks jučer sam radio only",
+          "Ana asks moje ime je only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ana asks kako se zoveš and where the listener comes from in Sarajevo today.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "Why does a lone sam sound incomplete to listeners",
+        "options": [
+          "Sam always needs kahva after it",
+          "Sam needs a first chunk before it",
+          "Sam only works with li words",
+          "Sam only works at markets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sam leans on a first chunk and jučer sam radio gives it jučer before it.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "Which chunk can be longer than one word",
+        "options": [
+          "U kafiću je Ana radila jučer",
+          "Ja je Ana radila jučer ovdje",
+          "Se je Ana radila jučer ovdje",
+          "Li je Ana radila jučer ovdje"
+        ],
+        "correctIndex": 0,
+        "explanation": "U kafiću is a whole place chunk and je leans after it in that sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q22",
+        "question": "Choose you are called Emir and work at the market daily",
+        "options": [
+          "Ti se zoveš Emir i radiš na pijaci svaki dan",
+          "Se ti zoveš Emir i radiš na pijaci svaki dan",
+          "Ti Emir se zoveš i radiš na pijaci svaki dan",
+          "Zoveš ti se Emir i radiš na pijaci svaki dan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ti stands first and se leans second in ti se zoveš Emir for that answer.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Which statement needs no li word in café speech",
+        "options": [
+          "Da li želiš kahvu u kafiću",
+          "Želim kahvu molim u kafiću",
+          "Li želiš kahvu u kafiću",
+          "Želiš li kahvu u kafiću"
+        ],
+        "correctIndex": 1,
+        "explanation": "Želim kahvu molim states a want and needs no li question word there.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q24",
+        "question": "What habit repairs most English shaped clitic mistakes",
+        "options": [
+          "Start with se sam or je alone",
+          "Give each leaning word a first chunk",
+          "Put kahvu before every verb",
+          "Ask only with li first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Naming the opening chunk first lets se sam je and će lean correctly after it.",
+        "skill": "culture"
       }
     ]
   },
-  "next": {
-    "body": "You now know why Ja se zovem and Zovem se both work, and why Se zovem fails. Little words like se, mi, sam, and ću sit in second place. Chapter 13 is the mixed review of the whole notebook, from piles to this parking rule. There is no new system tomorrow.",
-    "chapter": 13
-  },
+  "speakTargets": [
+    1,
+    4,
+    7
+  ],
   "imageSlots": {
-    "hero": "cafe",
-    "afterPattern": "kahva",
-    "afterNerd": "toast"
+    "hero": "hero-pliva-waterfall-in-jajce-jpg",
+    "afterPattern": "detail-furiously-factoring",
+    "afterNerd": "funfact-the-fortress-42442504775-jpg"
   },
   "images": [
     {
-      "id": "cafe",
-      "alt": "Polygon painting of guests at courtyard tables in Morića Han, Sarajevo",
-      "localPath": "/images/book1/day-04-cafe-family.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mori%C4%87a_Han_%281%29.JPG",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mori%C4%87a_Han_(1).JPG",
-      "author": "JoJan",
-      "license": "CC BY 3.0",
-      "credit": "Morića Han courtyard café, Sarajevo",
-      "grammarCaption": "Ana says Ja se zovem Ana at the café, and se sits in second place after Ja."
+      "id": "hero-pliva-waterfall-in-jajce-jpg",
+      "alt": "Pliva waterfall in Jajce opens the chapter while ja se zovem Ana leans se after ja in the first chunk.",
+      "localPath": "/images/grammar/ch-12-hero-pliva-waterfall-in-jajce-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pliva_Waterfall_in_Jajce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APliva_Waterfall_in_Jajce.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pliva Waterfall in Jajce.jpg",
+      "grammarCaption": "Pliva waterfall in Jajce opens the chapter while ja se zovem Ana leans se after ja in the first chunk."
     },
     {
-      "id": "kahva",
-      "alt": "Polygon painting of an engraved Bosnian coffee set with džezva and cups",
-      "localPath": "/images/book1/day-03-coffee-set.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
-      "author": "İhsan Işık",
-      "license": "CC BY 3.0",
-      "credit": "Bosnian coffee set, Baščaršija",
-      "grammarCaption": "Daj mi kahvu parks mi in second place after Daj, while kahvu keeps the want-it job on coffee."
-    },
-    {
-      "id": "toast",
-      "alt": "Polygon painting of friends toasting with glasses raised",
-      "localPath": "/images/book1/day-30-friends-toast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wedding_Glasses_%284005789482%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWedding_Glasses_%284005789482%29.jpg",
-      "author": "Rennett Stowe from USA",
+      "id": "conversation-sarajevo-49090842387-jpg",
+      "alt": "A busy Sarajevo street flows behind introductions where ja se zovem Ana leans se after ja.",
+      "localPath": "/images/grammar/ch-12-conversation-sarajevo-49090842387-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sarajevo_%2849090842387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_%2849090842387%29.jpg",
+      "author": "Fred Romero from Paris, France",
       "license": "CC BY 2.0",
-      "credit": "Friends toasting",
-      "grammarCaption": "Pio sam pivo puts Pio first and parks the little past helper sam in second place."
+      "credit": "Sarajevo (49090842387).jpg",
+      "grammarCaption": "A busy Sarajevo street flows behind introductions where ja se zovem Ana leans se after ja."
+    },
+    {
+      "id": "detail-furiously-factoring",
+      "alt": "A pen writes a name in a notebook while ja se zovem Ana keeps se after ja.",
+      "localPath": "/images/grammar/ch-12-detail-furiously-factoring.png",
+      "sourceUrl": "https://live.staticflickr.com/3034/2965625438_266e481d09_b.jpg",
+      "pageUrl": "https://www.flickr.com/photos/15923063@N00/2965625438",
+      "author": "CarbonNYC [in SF!]",
+      "license": "CC BY 2.0",
+      "credit": "Furiously Factoring",
+      "grammarCaption": "A pen writes a name in a notebook while ja se zovem Ana keeps se after ja."
+    },
+    {
+      "id": "funfact-the-fortress-42442504775-jpg",
+      "alt": "Travnik fortress widens the map while kako se zoveš leans se after kako in a name question.",
+      "localPath": "/images/grammar/ch-12-funfact-the-fortress-42442504775-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Fortress_%2842442504775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Fortress_%2842442504775%29.jpg",
+      "author": "Jocelyn Erskine-Kellie from London, UK",
+      "license": "CC BY 2.0",
+      "credit": "The Fortress (42442504775).jpg",
+      "grammarCaption": "Travnik fortress widens the map while kako se zoveš leans se after kako in a name question."
     }
   ],
   "imagesNeeded": false,
-  "imageBriefs": [
-    "G.12a café courtyard already carries the introduce-yourself scene without a civic landmark. G.12b coffee set teaches Daj mi kahvu. G.12c toast teaches Pio sam. A dedicated two-panel first-place versus second-place sketch would sharpen the parking rule later."
-  ]
+  "imageBriefs": [],
+  "next": {
+    "body": "The final grammar chapter gathers every pattern from the handbook into one honest review. Chapter 13 will repair English shaped mistakes with kahvu past endings future helpers and name frames. Bring ja se zovem Ana and sutra ću raditi with you because mistakes hide between chapters.",
+    "chapter": 13
+  }
 }

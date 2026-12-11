@@ -7,7 +7,7 @@
   "status": "draft",
   "reviewedAt": "2026-09-09T15:05:00Z",
   "reviewerNotes": "Fresh pedagogy polish after Fact Checker. Locked vocab: citation heads moj and lijep; declined forms in examples/pattern. Bosnian matching forms retained (moja/moju/moj/moje, lijepa/lijepu, kuća/kuću). Status draft; reviewedAt null. Pending human publish decision. Final native try/quiz sweep: removed cat-plot/joke weak distractors; replaced select meta slots with named undrilled drills (Ano, za njega, Hoću, Pijte, Doći ću, tata, Nema auta, moja prijateljica); Ch11 trebati personal+acc left untouched; status draft.",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "whyHere": {
     "heading": "Why you are here",
     "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. English keeps my still in every job, while Bosnian dresses my again for coffee, a bridge, or beer. Chapters 1 through 5 filed the piles and the jobs. This chapter is only the matching ride on the same small word set."
@@ -134,6 +134,30 @@
       "pronunciation": "KOO-cha",
       "partOfSpeech": "noun",
       "example": "Želim moju kuću."
+    },
+    {
+      "bosnian": "kahvu",
+      "english": "I want my coffee",
+      "partOfSpeech": "phrase",
+      "example": "Želim moju kahvu."
+    },
+    {
+      "bosnian": "kuću",
+      "english": "I want my house",
+      "partOfSpeech": "phrase",
+      "example": "Želim moju kuću."
+    },
+    {
+      "bosnian": "prijatelj",
+      "english": "Emir is my friend",
+      "partOfSpeech": "phrase",
+      "example": "Emir je moj prijatelj."
+    },
+    {
+      "bosnian": "prijateljica",
+      "english": "Ana is my friend",
+      "partOfSpeech": "phrase",
+      "example": "Ana je moja prijateljica."
     }
   ],
   "speakTargets": [
@@ -335,7 +359,8 @@
           "moju prijateljica"
         ],
         "correctIndex": 1,
-        "explanation": "Ana is she. Book 1 already used Ana je moja prijateljica. Copy the she pile."
+        "explanation": "Ana is she. Book 1 already used Ana je moja prijateljica. Copy the she pile.",
+        "skill": "grammar"
       },
       {
         "id": "q2",
@@ -347,7 +372,8 @@
           "No matching at all"
         ],
         "correctIndex": 0,
-        "explanation": "Coffee is she. Naming it keeps moja."
+        "explanation": "Coffee is she. Naming it keeps moja.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
@@ -359,7 +385,8 @@
           "Kahvu needs leftover my"
         ],
         "correctIndex": 1,
-        "explanation": "It is the same she my word. The job changed, so the matching ending changed."
+        "explanation": "It is the same she my word. The job changed, so the matching ending changed.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
@@ -371,7 +398,8 @@
           "moju pivo"
         ],
         "correctIndex": 2,
-        "explanation": "Pivo is leftover. Matching my is moje."
+        "explanation": "Pivo is leftover. Matching my is moje.",
+        "skill": "grammar"
       },
       {
         "id": "q5",
@@ -383,7 +411,8 @@
           "Because moj is the leftover matching form"
         ],
         "correctIndex": 1,
-        "explanation": "That is the wrong pile. Chapter 1 filed kahva as she."
+        "explanation": "That is the wrong pile. Chapter 1 filed kahva as she.",
+        "skill": "grammar"
       },
       {
         "id": "q6",
@@ -395,7 +424,34 @@
           "A culture postcard chapter"
         ],
         "correctIndex": 1,
-        "explanation": "Chapter 7 is mene versus me, and why a preposition needs the long one."
+        "explanation": "Chapter 7 is mene versus me, and why a preposition needs the long one.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t7",
+        "question": "Ana wants nice coffee. Which form of nice?",
+        "options": [
+          "lijepa kahva",
+          "lijepu kahvu",
+          "lijepo kahvu",
+          "None of these"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lijepa becomes lijepu in the want-it job.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q-from-t8",
+        "question": "Emir is my friend. Which my?",
+        "options": [
+          "moj",
+          "moja",
+          "moje",
+          "None of these"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emir is he-pile. Book 1 already said Emir je moj prijatelj.",
+        "skill": "grammar"
       }
     ]
   },
@@ -446,5 +502,286 @@
   "imagesNeeded": false,
   "imageBriefs": [
     "G.6a coffee set, G.6b Počitelj houses, G.6c Konjic bridge. Reused Book 1 paths with existing credits. A dedicated moje pivo glass would sharpen the leftover row later."
+  ],
+  "storyBeat": "Ana works through adjectives and possessives with Emir and Amira over coffee.",
+  "learningGoals": {
+    "vocabulary": [
+      "Reuse the same café words from Book 1 on today’s system.",
+      "Hear and say the sample lines in this chapter."
+    ],
+    "grammar": [
+      "Moja kahva becomes moju kahvu when matching my rides with pile and job.",
+      "Keep one system on the table. Do not open the next chapter early."
+    ],
+    "culture": [
+      "See the pattern in a real café or street line, not on a blank chart."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Today’s pattern",
+      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. You pick the matching form from the pile of the thing-word, then dress it for the job. She-pile coffee takes moja in the name-it job and moju in the want-it job, so moja kahva and moju kahvu stay in the she club together. He-pile bridge usually takes moj, and that moj often stays still in the want-it job on a thing, so moj most looks the same when you name it or want it.",
+      "examples": [
+        {
+          "bosnian": "To je moja kahva.",
+          "english": "That is my coffee."
+        },
+        {
+          "bosnian": "Želim moju kahvu.",
+          "english": "I want my coffee."
+        },
+        {
+          "bosnian": "To je moj most.",
+          "english": "That is my bridge."
+        }
+      ]
+    },
+    {
+      "title": "The English habit",
+      "explanation": "Learn this as a full phrase. Do not treat it as a table. English lies because my coffee stays my coffee in every job. You say this is my coffee and I want my coffee with the same my. Bosnian matching words copy the pile first, so coffee takes a she form of my, a bridge takes a he form, and beer takes a leftover form.",
+      "examples": [
+        {
+          "bosnian": "Želim moj most.",
+          "english": "I want my bridge."
+        },
+        {
+          "bosnian": "To je moje pivo.",
+          "english": "That is my beer."
+        },
+        {
+          "bosnian": "Želim moje pivo.",
+          "english": "I want my beer."
+        }
+      ]
+    },
+    {
+      "title": "The bit that tricks you",
+      "explanation": "Treat this as a ready chunk you can say today. The trap is to hear moju and decide my somehow became a he word. It did not. Moja and moju are the same she-matching my on the same she-word coffee.",
+      "examples": [
+        {
+          "bosnian": "To je moja kuća.",
+          "english": "That is my house."
+        },
+        {
+          "bosnian": "Želim moju kuću.",
+          "english": "I want my house."
+        },
+        {
+          "bosnian": "To je lijepa kahva.",
+          "english": "That is nice coffee."
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Adjectives and possessives",
+    "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. Book 1 already gave you Ana’s line Volim moju sobu, which means I love my room. The room is a she-word in the want-it job, so my became moju to ride with it. Amira’s café is still home base, the same as Book 1. The picture on this page is here so the grammar sits on a real object, not on a blank chart.",
+    "imageId": "kahva"
+  },
+  "sayAgain": {
+    "title": "Say again",
+    "intro": "Four lines you already own. Say them before Chapter A.",
+    "lines": [
+      {
+        "bosnian": "Volim moju sobu!",
+        "english": "I love my room!"
+      },
+      {
+        "bosnian": "Hvala.",
+        "english": "Thank you."
+      },
+      {
+        "bosnian": "Molim.",
+        "english": "Please. Or you are welcome."
+      },
+      {
+        "bosnian": "To je kahva.",
+        "english": "That is coffee."
+      }
+    ]
+  },
+  "lessonBlocks": [
+    {
+      "id": "a",
+      "title": "Chapter A. Adjectives and possessives",
+      "body": "Today you learn why Ana says moja kahva when she names her coffee, and moju kahvu when she wants that same coffee. Matching words like my have to ride with the pile and the job on the thing-word. You pick the matching form from the pile of the thing-word, then dress it for the job. She-pile coffee takes moja in the name-it job and moju in the want-it job, so moja kahva and moju kahvu stay in the she club together. He-pile bridge usually takes moj, and that moj often stays still in the want-it job on a thing, so moj most looks the same when you name it or want it. Keep the same coffee, house, bridge, and beer you already know.",
+      "tips": [
+        "Name the pile or job in English first.",
+        "Say the whole café line. Do not hunt for a mega-chart.",
+        "If a word is a pest, memorize that word today."
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Chapter B. Use it with Ana and Emir",
+      "body": "Book 1 already gave you Ana’s line Volim moju sobu, which means I love my room. The room is a she-word in the want-it job, so my became moju to ride with it. The trap is to hear moju and decide my somehow became a he word. It did not. Walk the conversation below the way Lesson 1 walks greetings. Tap a line. Say it back.",
+      "tips": [
+        "The person who does the thing stays in the name-it form unless this chapter says otherwise.",
+        "Gloss a new Bosnian word the first time it appears.",
+        "Stop when the system for this chapter is done."
+      ]
+    }
+  ],
+  "conversation": {
+    "title": "Adjectives and possessives at the café",
+    "setting": "Amira’s café. Ana has a notebook. Emir is patient. Mrvica may steal a chair.",
+    "imageId": "kuca",
+    "lines": [
+      {
+        "speaker": "Amira",
+        "bosnian": "To je moja kahva.",
+        "english": "That is my coffee. She-pile coffee takes moja in the name-it job."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim moju kahvu.",
+        "english": "I want my coffee. Same she-matching my, now in the want-it job."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "To je moj most.",
+        "english": "That is my bridge. He-pile bridge takes moj."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim moj most.",
+        "english": "I want my bridge. He-thing matching often stays still in this job."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "To je moje pivo.",
+        "english": "That is my beer. Leftover-pile beer takes moje."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Želim moje pivo.",
+        "english": "I want my beer. Leftover matching often stays still here too."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "To je moja kuća.",
+        "english": "That is my house. Same she ride as moja kahva."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Želim moju kuću.",
+        "english": "I want my house. Moja became moju with the want-it job."
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "id": "p1",
+      "type": "match",
+      "title": "Match the pattern",
+      "prompt": "Match each cue to the form or pile this chapter taught.",
+      "items": [
+        {
+          "left": "she (ona)",
+          "right": "moju kahvu"
+        },
+        {
+          "left": "he thing (on)",
+          "right": "moj most"
+        },
+        {
+          "left": "leftover (ono)",
+          "right": "moje pivo"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "match",
+      "title": "Match the café line",
+      "prompt": "Match the Bosnian line to English.",
+      "items": [
+        {
+          "left": "To je moja kahva.",
+          "right": "That is my coffee"
+        },
+        {
+          "left": "Želim moju kahvu.",
+          "right": "I want my coffee"
+        },
+        {
+          "left": "To je moj most.",
+          "right": "That is my bridge"
+        },
+        {
+          "left": "Želim moj most.",
+          "right": "I want my bridge"
+        },
+        {
+          "left": "To je moje pivo.",
+          "right": "That is my beer"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "pr-t1",
+      "prompt": "Amira names her coffee. Which my?",
+      "hint": "She-matching my in the name-it job is moja.",
+      "answer": "moja kahva"
+    },
+    {
+      "id": "pr-t2",
+      "prompt": "Ana wants her coffee. Which my?",
+      "hint": "Want-it she-matching my is moju with kahvu.",
+      "answer": "moju kahvu"
+    },
+    {
+      "id": "pr-t3",
+      "prompt": "Emir names his bridge. Which my?",
+      "hint": "He-pile matching takes moj.",
+      "answer": "moj most"
+    },
+    {
+      "id": "pr-t4",
+      "prompt": "Emir names his beer. Which my?",
+      "hint": "Leftover matching takes moje.",
+      "answer": "moje pivo"
+    },
+    {
+      "id": "pr-t5",
+      "prompt": "Ana wants her house. Which my?",
+      "hint": "Want-it she-matching my is moju with kuću.",
+      "answer": "moju kuću"
+    },
+    {
+      "id": "pr-t6",
+      "prompt": "Someone says Želim moja kahva. What went wrong?",
+      "hint": "Both moja and kahva stayed name-it. Wanting needs moju kahvu.",
+      "answer": "Both my and coffee stayed name-it."
+    },
+    {
+      "id": "pr-t7",
+      "prompt": "Ana wants nice coffee. Which form of nice?",
+      "hint": "Lijepa becomes lijepu in the want-it job.",
+      "answer": "lijepu kahvu"
+    },
+    {
+      "id": "pr-t8",
+      "prompt": "Emir is my friend. Which my?",
+      "hint": "Emir is he-pile. Book 1 already said Emir je moj prijatelj.",
+      "answer": "moj"
+    }
+  ],
+  "funFacts": [
+    {
+      "title": "Why it is like this",
+      "body": "Old English is the English of England about a thousand years ago, not a class you missed. Farmers and priests around Winchester made matching words copy the pile and the job of the thing-word. A good man and a good woman did not keep one frozen good the way modern English does. That copying wore off in later English. You speak the later version, where my and nice stay still beside coffee.",
+      "imageId": "most"
+    },
+    {
+      "title": "English keeps the word still",
+      "body": "English lies because my coffee stays my coffee in every job. You say this is my coffee and I want my coffee with the same my. Bosnian matching words copy the pile first, so coffee takes a she form of my, a bridge takes a he form, and beer takes a leftover form. Then those matching words copy the job too, so name-it moja kahva becomes want-it moju kahvu on the same she-word."
+    },
+    {
+      "title": "Same café words",
+      "body": "This handbook reuses kahva, most, kuća, pivo, Ana, and Emir on purpose. A new grocery list every chapter would hide the ending changes. Book 1 already taught the words. Today the ending is the lesson."
+    }
   ]
 }

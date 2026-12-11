@@ -6,23 +6,24 @@
   "theme": "First walk through Baščaršija",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "Exemplar chapter. Ready for human review before publish.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "EXPANDED gold-standard rewrite to content/EXPANSION_STANDARD.md (bilingual paragraphs, 24-question quiz, fresh kilim images pending find-image slots). Preserves vetted images, civic note, and listening block. Pending human Bosnian review before publish.",
+  "estimatedMinutes": 150,
   "storyBeat": "Ana lands in Sarajevo and takes her first walk through Baščaršija, practicing greetings and new letter sounds.",
   "learningGoals": {
     "vocabulary": [
-      "Learn basic greetings such as zdravo, dobar dan, hvala, and molim",
-      "Learn key Baščaršija place words",
-      "Walk the full Latin Bosnian alphabet, including č ć š ž đ dž lj nj"
+      "Say zdravo, dobar dan, dobro jutro, and dobra večer to the right person at the right time of day",
+      "Name Sarajevo, Baščaršija, ulica, čaj, žena, đak, and džezva without hesitating on the special letters",
+      "Use hvala, molim, da, and ne as complete spoken moves in a greeting exchange"
     ],
     "grammar": [
-      "Learn all 30 Latin Bosnian letters from A to Ž, with sound examples",
-      "Type accented letters on a plain keyboard",
-      "Use simple greeting exchanges before full conjugation"
+      "Walk the full thirty letter Latin Bosnian alphabet out loud in the correct order",
+      "Separate the hat letters č, š, and ž from the tail letters ć and đ by sound and by shape",
+      "Treat dž, lj, and nj as single letters when counting, spelling, and typing Bosnian words"
     ],
     "culture": [
-      "See Baščaršija as Sarajevo’s old bazaar heart",
-      "Use warm everyday greetings in Bosnia and Herzegovina"
+      "See Baščaršija as the living historic bazaar heart of Sarajevo rather than a museum street",
+      "Understand why a warm greeting in this market opens doors, conversations, and small acts of kindness",
+      "Meet the Sebilj fountain and the café streets as the places where Ana begins her Bosnian story"
     ]
   },
   "vocabulary": [
@@ -31,353 +32,312 @@
       "english": "hello (informal)",
       "pronunciation": "ZDRAH-voh",
       "partOfSpeech": "interjection",
-      "example": "Zdravo!"
+      "example": "Ana kaže zdravo ljudima u Baščaršiji svako jutro."
     },
     {
       "bosnian": "dobar dan",
       "english": "good day / hello (polite)",
       "pronunciation": "DOH-bar dahn",
       "partOfSpeech": "phrase",
-      "example": "Dobar dan!"
+      "example": "Emir kaže dobar dan svakom čovjeku u prodavnici."
     },
     {
       "bosnian": "dobro jutro",
       "english": "good morning",
       "pronunciation": "DOH-bro YOO-tro",
       "partOfSpeech": "phrase",
-      "example": "Dobro jutro!"
+      "example": "Amira kaže dobro jutro Ani i otvara vrata kafića."
     },
     {
       "bosnian": "dobra večer",
       "english": "good evening",
       "pronunciation": "DOH-bra VEH-cher",
       "partOfSpeech": "phrase",
-      "example": "Dobra večer!"
+      "example": "Ana kaže dobra večer ljudima u ulici kraj Sebilja."
     },
     {
       "bosnian": "hvala",
       "english": "thank you",
       "pronunciation": "HVAH-lah",
       "partOfSpeech": "interjection",
-      "example": "Hvala!"
+      "example": "Ana kaže hvala prodavaču i uzima čaj u ruci."
     },
     {
       "bosnian": "molim",
       "english": "please / you're welcome",
       "pronunciation": "MOH-leem",
       "partOfSpeech": "interjection",
-      "example": "Molim!"
+      "example": "Emir kaže molim vas i pokazuje put do Baščaršije."
     },
     {
       "bosnian": "doviđenja",
       "english": "goodbye",
       "pronunciation": "doh-vee-JEN-ya",
       "partOfSpeech": "interjection",
-      "example": "Doviđenja!"
+      "example": "Ana kaže doviđenja Amiri i izlazi iz kafića."
     },
     {
       "bosnian": "da",
       "english": "yes",
       "pronunciation": "dah",
       "partOfSpeech": "particle",
-      "example": "Da."
+      "example": "Emir kaže da i smije se Ani na trgu."
     },
     {
       "bosnian": "ne",
       "english": "no",
       "pronunciation": "neh",
       "partOfSpeech": "particle",
-      "example": "Ne."
+      "example": "Ana kaže ne i odmahuje glavom u ulici."
     },
     {
       "bosnian": "Sarajevo",
       "english": "Sarajevo",
       "pronunciation": "sah-rah-YEH-voh",
       "partOfSpeech": "proper noun",
-      "example": "Zdravo, Sarajevo!"
+      "example": "Ana stiže u Sarajevo rano ujutro i hoda sama."
     },
     {
       "bosnian": "Baščaršija",
       "english": "Baščaršija (old bazaar)",
       "pronunciation": "bash-CHAR-shi-ya",
       "partOfSpeech": "proper noun",
-      "example": "Idem u Baščaršiju."
+      "example": "Baščaršija je stara pijaca u srcu Sarajeva svako jutro."
     },
     {
       "bosnian": "ulica",
       "english": "street",
       "pronunciation": "OO-lee-tsa",
       "partOfSpeech": "noun",
-      "example": "Ovo je ulica."
+      "example": "Ova ulica vodi od Sebilja do stare džamije."
     },
     {
       "bosnian": "čaj",
       "english": "tea",
       "pronunciation": "chigh",
       "partOfSpeech": "noun",
-      "example": "Čaj, molim."
+      "example": "Ana pije čaj u maloj prodavnici kraj Sebilja."
     },
     {
       "bosnian": "žena",
       "english": "woman / wife",
       "pronunciation": "ZHEH-nah",
       "partOfSpeech": "noun",
-      "example": "Žena kaže zdravo."
+      "example": "Žena u prodavnici kaže dobar dan i osmjehuje se Ani."
     },
     {
       "bosnian": "đak",
       "english": "pupil / schoolchild",
       "pronunciation": "jak",
       "partOfSpeech": "noun",
-      "example": "Đak uči."
+      "example": "Đak nosi torbu i ide u školu ujutro."
     },
     {
       "bosnian": "džezva",
       "english": "coffee pot (cezve)",
       "pronunciation": "JEZ-vah",
       "partOfSpeech": "noun",
-      "example": "Džezva je mala."
+      "example": "Amira kuha kahvu u maloj džezvi svako jutro."
     }
   ],
   "grammar": [
     {
       "title": "The full Latin Bosnian alphabet",
-      "explanation": "Bosnian in this course uses the Latin script only. There is no Cyrillic here. There are 30 letters. Most match English shapes, and a few need extra care. Say the full order out loud. The letters are A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž.",
+      "explanation": "Bosnian writing in this course uses the Latin script only, and the alphabet has thirty letters rather than the twenty six letters of English. Most letters look familiar and sound close to their English cousins, so you can read simple words on your first morning. The order matters because dictionaries, school lists, and street signs all follow it.\n\nSay the full order out loud during this lesson: A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž. Count dž, lj, and nj as one letter each, because Bosnian counts them that way in school and in print. The letter c sounds like ts in tsunami, and the letter j sounds like English y in yes.\n\nRead one short word for every letter that puzzles you, because a word in your mouth teaches faster than a chart on a screen. Ana drills the alphabet on the plane, then tests herself on the Baščaršija street sign before she buys her first tea.",
+      "explanationBs": "Bosanski u ovoj lekciji piše se samo latinicom, a abeceda ima trideset slova umjesto dvadeset i šest engleskih slova. Većina slova izgleda poznato i zvuči blizu engleskim slovima, pa možete čitati jednostavne riječi već prvog jutra u Sarajevu. Redoslijed je važan jer ga koriste rječnici, škole i natpisi na ulici svaki dan.\n\nIzrecite cijeli redoslijed naglas tokom ove lekcije: A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž. Brojte dž, lj i nj kao jedno slovo svaki put, jer bosanski tako broji u školi i u štampi. Slovo c zvuči kao ts u engleskoj riječi tsunami, a slovo j zvuči kao englesko y u riječi yes.\n\nPročitajte jednu kratku riječ za svako slovo koje vam je teško, jer riječ u ustima uči brže od tabele na ekranu. Ana vježba abecedu u avionu, a poslije se provjerava na natpisu Baščaršije prije prve kupovine čaja.",
       "examples": [
         {
-          "bosnian": "A a",
-          "english": "as in father"
+          "bosnian": "Čaj je vruć u maloj prodavnici.",
+          "english": "The tea is hot in the small shop."
         },
         {
-          "bosnian": "B b",
-          "english": "as in bed"
+          "bosnian": "Džezva je mala i stara.",
+          "english": "The coffee pot is small and old."
         },
         {
-          "bosnian": "C c",
-          "english": "as in tsunami (ts)"
+          "bosnian": "Žena kaže dobar dan Ani na ulici.",
+          "english": "The woman says good day to Ana in the street."
         },
         {
-          "bosnian": "Č č",
-          "english": "as in church"
+          "bosnian": "Đak ide u školu rano ujutro.",
+          "english": "The pupil goes to school early in the morning."
         },
         {
-          "bosnian": "Ć ć",
-          "english": "softer than č, shorter ch"
+          "bosnian": "Ljubav je lijepa riječ za učiti.",
+          "english": "Ljubav is a beautiful word to learn."
         },
         {
-          "bosnian": "D d",
-          "english": "as in dog"
-        },
-        {
-          "bosnian": "Dž dž",
-          "english": "as in jam (one letter)"
-        },
-        {
-          "bosnian": "Đ đ",
-          "english": "softer j, as in duke (British)"
-        },
-        {
-          "bosnian": "E e",
-          "english": "as in bed"
-        },
-        {
-          "bosnian": "F f",
-          "english": "as in fun"
-        },
-        {
-          "bosnian": "G g",
-          "english": "as in go"
-        },
-        {
-          "bosnian": "H h",
-          "english": "as in hotel"
-        },
-        {
-          "bosnian": "I i",
-          "english": "as in machine"
-        },
-        {
-          "bosnian": "J j",
-          "english": "as in yes"
-        },
-        {
-          "bosnian": "K k",
-          "english": "as in kite"
-        },
-        {
-          "bosnian": "L l",
-          "english": "as in love"
-        },
-        {
-          "bosnian": "Lj lj",
-          "english": "as in million (one letter)"
-        },
-        {
-          "bosnian": "M m",
-          "english": "as in mother"
-        },
-        {
-          "bosnian": "N n",
-          "english": "as in no"
-        },
-        {
-          "bosnian": "Nj nj",
-          "english": "as in canyon (one letter)"
-        },
-        {
-          "bosnian": "O o",
-          "english": "as in more"
-        },
-        {
-          "bosnian": "P p",
-          "english": "as in pen"
-        },
-        {
-          "bosnian": "R r",
-          "english": "trilled r"
-        },
-        {
-          "bosnian": "S s",
-          "english": "as in sun"
-        },
-        {
-          "bosnian": "Š š",
-          "english": "as in ship"
-        },
-        {
-          "bosnian": "T t",
-          "english": "as in top"
-        },
-        {
-          "bosnian": "U u",
-          "english": "as in boot"
-        },
-        {
-          "bosnian": "V v",
-          "english": "as in very"
-        },
-        {
-          "bosnian": "Z z",
-          "english": "as in zoo"
-        },
-        {
-          "bosnian": "Ž ž",
-          "english": "as in measure / vision"
+          "bosnian": "Njega vidim kod Sebilja svako jutro.",
+          "english": "I see him by the Sebilj fountain every morning."
         }
       ]
     },
     {
       "title": "Hats, tails, and two-letter letters",
-      "explanation": "Hold this as a spoken pattern. Do not treat it as a grammar grid. Hard sounds wear a little hat. Those letters are č, š, and ž. Soft sounds wear a little tail. Those letters are ć and đ. Dž, lj, and nj look like two characters, and they still count as one letter. Drill by pairing each special letter with a vowel. Say ča če či. Then switch close pairs. Say ča then ća. Say dža then đa. Say sa then ša. Say za then ža. Write the hat or the tail. Do not fall back to plain c, s, z, or d.",
+      "explanation": "Treat this as a speaking pattern you can drill in two minutes whenever you feel unsure. The hard sounds carry a small hat over the letter, and those letters are č, š, and ž across the alphabet. The softer sounds carry a small tail under the curve, and those letters are ć and đ in daily words.\n\nPair every special letter with a vowel and say the pair out loud several times before you move to the next pair. Say ča and then ća slowly, because your ear must learn a difference that English spelling does not mark at all. Say sa and then ša, then za and then ža, and finally dža and then đa with the same patient switch.\n\nWrite the hat or the tail every single time you type these letters during practice, because dropping the mark changes the word you are saying. A plain c where č belongs makes a different sound in a stranger ear, and the same mistake follows you into every later lesson.",
+      "explanationBs": "Uzmite ovo kao govorni obrazac koji možete vježbati dvije minute kad god osjetite nesigurnost u ustima. Tvrdi glasovi nose mali šeširić iznad slova, a ta slova su č, š i ž u cijeloj abecedi. Mekši glasovi nose mali rep ispod krivulje, a ta slova su ć i đ u svakodnevnim riječima.\n\nSpojite svako posebno slovo sa samoglasnikom i izrecite taj spoj naglas nekoliko puta prije sljedećeg spoja. Recite ča pa onda ća polako, jer vaše uho mora naučiti razliku koju engleski pravopis uopće ne označava. Recite sa pa onda ša, zatim za pa onda ža, i na kraju dža pa onda đa sa istim strpljivim prebacivanjem.\n\nNapišite šeširić ili rep svaki put kad tipkate ova slova tokom vježbe, jer izostavljena oznaka mijenja riječ koju izgovarate. Obično c umjesto č daje drugi zvuk u tuđem uhu, a ista greška vas prati u svakoj sljedećoj lekciji.",
       "examples": [
         {
-          "bosnian": "ča then ća",
-          "english": "hard ch, then softer ch"
+          "bosnian": "Ča je tvrđi glas od ća u govoru.",
+          "english": "Ča is a harder sound than ća in speech."
         },
         {
-          "bosnian": "dža then đa",
-          "english": "jam sound, then softer j"
+          "bosnian": "Ša zvuči kao englesko sh u riječi ship.",
+          "english": "Ša sounds like English sh in the word ship."
         },
         {
-          "bosnian": "sa then ša",
-          "english": "sun s, then ship sh"
+          "bosnian": "Ža zvuči kao s u engleskoj riječi measure.",
+          "english": "Ža sounds like s in the English word measure."
         },
         {
-          "bosnian": "za then ža",
-          "english": "zoo z, then measure zh"
+          "bosnian": "Dža je jedno slovo u riječi džezva.",
+          "english": "Dža is one letter in the word džezva."
         }
       ]
     },
     {
-      "title": "Greeting exchanges",
-      "explanation": "Start simple. Say a greeting, hear one back, then add hvala or molim. Formal day greetings use dobar dan. Friends often say zdravo.",
+      "title": "Greeting exchanges you can use today",
+      "explanation": "Learn this as a full phrase you say to a person, and do not break it into single words on the page. Dobar dan is the safe polite greeting for strangers during the daytime, and it works in shops, cafés, and doorways across the city. Zdravo is the friendly greeting for friends and for people you already know by name.\n\nDobro jutro belongs to the morning, and dobra večer belongs to the evening, so choose the greeting that matches the light outside. Hvala means thank you, and molim covers both please and you are welcome depending on the moment in the exchange. Doviđenja closes a polite visit, while da and ne give you yes and no for the simplest questions.\n\nAnswer a greeting with a greeting, add hvala when someone helps you, and finish with doviđenja when you leave the shop or café. Ana uses exactly that shape on her first morning, and the whole street becomes friendlier within minutes.",
+      "explanationBs": "Naučite ovo kao cijelu frazu koju govorite čovjeku i nemojte je lomiti na pojedinačne riječi na papiru. Dobar dan je siguran i pristojan pozdrav za nepoznate ljude tokom dana i radi u prodavnicama, kafićima i na vratima širom grada. Zdravo je prijateljski pozdrav za prijatelje i za ljude koje već poznajete po imenu.\n\nDobro jutro pripada jutru, a dobra večer večeri, pa birate pozdrav koji odgovara svjetlu napolju u tom trenutku. Hvala znači hvala, a riječ molim koristite kad nešto tražite, a istu riječ čujete i kad vama neko zahvali na pomoći. Doviđenja zatvara pristojnu posjetu, dok da i ne daju odgovore na najjednostavnija pitanja u govoru.\n\nOdgovorite na pozdrav pozdravom, dodajte hvala kad vam neko pomogne i završite sa doviđenja kad izlazite iz prodavnice ili kafića. Ana koristi tačno taj oblik prvog jutra i cijela ulica postaje prijatnija u nekoliko minuta.",
       "examples": [
         {
-          "bosnian": "Zdravo!",
-          "english": "Hello!"
+          "bosnian": "Dobar dan! Ja sam Ana i učim bosanski.",
+          "english": "Good day! I am Ana and I am learning Bosnian."
         },
         {
-          "bosnian": "Dobar dan!",
-          "english": "Good day!"
+          "bosnian": "Zdravo, Emire! Drago mi je da smo se upoznali.",
+          "english": "Hello, Emir! I am glad that we have met."
         },
         {
-          "bosnian": "Hvala. Molim.",
-          "english": "Thank you. You're welcome."
+          "bosnian": "Dobro jutro svima u malom kafiću danas.",
+          "english": "Good morning to everyone in the small café today."
+        },
+        {
+          "bosnian": "Hvala vam lijepa na čaju i pomoći.",
+          "english": "Thank you very much for the tea and the help."
+        },
+        {
+          "bosnian": "Doviđenja! Vidimo se sutra ujutro ovdje.",
+          "english": "Goodbye! We will see each other tomorrow morning here."
         }
       ]
     }
   ],
   "culture": {
-    "title": "Baščaršija, Sarajevo’s old heart",
-    "body": "Baščaršija is the historic bazaar of Sarajevo. Narrow streets, copper shops, cafés, and the sound of footsteps on stone. Ana arrives with a backpack and a phrase list. Shopkeepers greet visitors with a warm Dobar dan! Learning greetings here is not just polite. It opens doors (and often a free smile). The special letters in Baščaršija (š, č) are your first real Bosnian workout.",
-    "imageId": "bascarsija"
+    "title": "Baščaršija, Sarajevo’s old bazaar heart",
+    "body": "Baščaršija is the historic bazaar of Sarajevo, and it still works the way a bazaar should work in a living city. Narrow stone streets carry copper shops, cafés, bakeries, and craft workshops that open onto the noise of footsteps and conversation. The district grew in the Ottoman centuries around the endowments of Gazi Husrev-beg, whose mosque, madrasa, and market buildings still shape the centre today.\n\nAna arrives here with a backpack, a phrase list, and very little Bosnian, which makes Baščaršija the perfect first classroom. Shopkeepers greet visitors with a warm dobar dan, and a visitor who answers in kind earns a smile before any money changes hands. The special letters in the name Baščaršija, with š and č sitting side by side, give every learner a first honest workout in Bosnian spelling.\n\nLearning greetings in this market is not decoration on top of the language, because greetings are how daily life opens in Bosnia and Herzegovina. A zdravo to a neighbour in the morning and a hvala to a shopkeeper at noon carry more social weight than any perfect sentence later in the day. Ana practises those small moves on stone streets that reward courage faster than correctness, and that is why Lesson 1 begins here.",
+    "bodyBs": "Baščaršija je historijska čaršija Sarajeva i još radi onako kako čaršija treba raditi u živom gradu danas. Uske kamene ulice nose bakar, kafiće, pekare i zanatske radnje koje se otvaraju prema buci koraka i razgovora na ulici. Četvrt je rasla u osmanskim stoljećima oko zadužbina Gazi Husrev-bega, čije džamija, medresa i trgovačke zgrade i danas oblikuju centar grada.\n\nAna dolazi ovdje s ruksakom, listom fraza i vrlo malo bosanskog, pa Baščaršija postaje savršena prva učionica za nju. Prodavači pozdravljaju posjetioce toplim dobar dan, a posjetilac koji odgovori istom mjerom dobija osmijeh prije ikakvog novca u ruci. Posebna slova u imenu Baščaršija, sa š i č jedno pored drugog, daju svakom učeniku prvi pošten trening bosanskog pravopisa u životu.\n\nUčenje pozdrava na ovoj pijaci nije ukras na jeziku, jer pozdravi otvaraju svakodnevni život u Bosni i Hercegovini. Zdravo komšiji ujutro i hvala prodavaču u podne nose više društvene težine od svake savršene rečenice poslije u danu. Ana vježba te male pokrete na kamenim ulicama koje nagrađuju hrabrost brže od tačnosti, i zato lekcija broj jedan počinje upravo ovdje.",
+    "imageId": "hero-baarija-square-sarajevo-jpg"
   },
   "lessonBlocks": [
     {
       "id": "a",
-      "title": "Lesson A. Walk the full alphabet",
-      "body": "Say the whole Latin Bosnian alphabet out loud once. The letters are A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž. That is thirty letters. Dž, Lj, and Nj count as one letter each. Next, drill the sounds English does not have. Hard sounds wear a little hat. Those letters are č, š, and ž. Soft sounds wear a little tail. Those letters are ć and đ. Say each special letter plus a vowel. Try ča če či čo ču, then ća će ći. Switch pairs. Say ča then ća. Say dža then đa. Say sa then ša. Say za then ža. Practice čaj, džezva, đak, and žena. Ana drills them on the plane, then reads Baščaršija on a street sign.",
+      "title": "Lesson A. Walk the full alphabet like a street",
+      "body": "Say the whole Latin Bosnian alphabet out loud once at reading speed, and then say it again more slowly like a person walking the old streets. The letters run A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž, and that full order is thirty letters in total. Dž, lj, and nj count as one letter each, so never split them when a teacher or a dictionary asks you to count.\n\nNext, drill the sounds that English does not give you for free, because those sounds carry meaning in everyday words. Hard sounds wear a little hat in č, š, and ž, while soft sounds wear a little tail in ć and đ across the writing system. Say each special letter with a vowel after it, such as ča če či, then ća će ći, and switch the pairs until your mouth stops guessing.\n\nFinish the drill with real words from the lesson street, because a word you can point at teaches faster than a letter in a list. Practise čaj where the hat matters, džezva where the digraph matters, and žena where ž begins the word in gold letters. Ana drills on the plane, reads Baščaršija on a wooden sign, and arrives at the first shop already able to greet people properly.",
+      "bodyBs": "Izrecite cijelu latinicu bosanske abecede naglas jednom brzinom čitanja, a zatim je izrecite sporije kao čovjek koji hoda starim ulicama grada. Slova idu redom A B C Č Ć D Dž Đ E F G H I J K L Lj M N Nj O P R S Š T U V Z Ž i taj puni red ima trideset slova ukupno. Dž, lj i nj broje se kao jedno slovo svaki put, pa ih nikad nemojte dijeliti kad vas učitelj ili rječnik pita za brojanje.\n\nZatim uvježbajte glasove koje engleski ne daje besplatno, jer ti glasovi nose značenje u svakodnevnim riječima. Tvrdi glasovi nose mali šeširić na č, š i ž, dok mekši glasovi nose mali rep na ć i đ u cijelom pravopisu. Recite svako posebno slovo sa samoglasnikom iza njega, kao ča če či, pa ća će ći, i mijenjajte parove dok vaša usta ne prestanu nagađati.\n\nZavršite vježbu pravim riječima s ulice iz lekcije, jer riječ koju možete pokazati uči brže od slova u listi. Vježbajte čaj gdje je šeširić važan, džezvu gdje je dvostruko slovo važno i ženu gdje ž počinje riječ zlatnim slovima. Ana vježba u avionu, čita Baščaršiju na drvenom natpisu i stiže u prvu prodavnicu već spremna pozdraviti ljude kako treba.",
       "tips": [
-        "Hats mark č, š, and ž. Tails mark ć and đ.",
-        "Dž, lj, and nj are one letter each. Never split them when you count letters.",
-        "C sounds like ts. J sounds like English y."
+        "Hats mark č, š, and ž while tails mark ć and đ in every word you write.",
+        "Count dž, lj, and nj as one letter whenever Bosnian asks you to count letters.",
+        "Drill each special letter with a vowel until the switch between ča and ća feels boring."
       ]
     },
     {
       "id": "b",
-      "title": "Lesson B. Your first greetings",
-      "body": "Memorize this mini set as full words. Zdravo means hi. Dobar dan means good day. Dobro jutro means good morning. Dobra večer means good evening. Hvala means thanks. Molim means please or you are welcome. Doviđenja means goodbye. Da means yes. Ne means no. Use Dobar dan with people you do not know well. Use Zdravo with friends, or with Emir once you meet him tomorrow. Notice that doviđenja needs đ and večer needs č. Write the special letters carefully when you practice.",
+      "title": "Lesson B. Choose the greeting the hour deserves",
+      "body": "Memorize this mini set as complete spoken moves, because each greeting does a small job in a real exchange between people. Zdravo means hello in the informal voice you use with friends, neighbours, and café regulars across the city. Dobar dan means good day in the polite voice you use with strangers, shopkeepers, clerks, and older people during daytime hours.\n\nDobro jutro belongs to the morning hours, and dobra večer belongs to the evening hours when the light turns gold over the rooftops. Hvala means thank you after any kindness, and molim means please when you ask and you are welcome when you answer. Doviđenja means goodbye at the door, da means yes to a simple question, and ne means no without any extra ceremony at all.\n\nUse dobar dan with people you do not know well, and use zdravo with friends once the first names have been traded across the counter. Notice that doviđenja needs the tail letter đ and večer needs the hat letter č in careful Bosnian writing. Write those special letters deliberately during practice today, because your fingers learning the marks is half of learning the language itself. Practise the whole set out loud with a partner, because greetings become automatic only after your mouth has said them to real people many times.",
+      "bodyBs": "Naučite ovaj mali skup kao potpune govorne poteze, jer svaki pozdrav radi mali posao u stvarnoj razmjeni među ljudima. Zdravo znači zdravo u neformalnom glasu koji koristite s prijateljima, komšijama i stalnim gostima kafića širom grada. Dobar dan znači dobar dan u pristojnom glasu koji koristite s nepoznatim ljudima, prodavačima, službenicima i starijim ljudima tokom dana.\n\nDobro jutro pripada jutarnjim satima, a dobra večer večernjim satima kad svjetlo postane zlatno nad krovovima grada. Hvala znači hvala poslije svake ljubaznosti, a molim znači molim kad nešto tražite i izvolite kad odgovarate na zahvalu. Riječ doviđenja zatvara posjetu na vratima, a da i ne daju kratke odgovore bez ikakve dodatne ceremonije.\n\nKoristite dobar dan s ljudima koje ne poznajete dobro i koristite zdravo s prijateljima kad imena već prođu preko šaltera među vama. Primijetite da doviđenja treba repno slovo đ i da večer treba šeširić č u pažljivom bosanskom pisanju. Pišite ta posebna slova namjerno tokom današnje vježbe, jer učenje prstiju da pišu oznake jeste polovina učenja jezika samog. Vježbajte cijeli skup naglas s partnerom, jer pozdravi postaju automatski tek kad ih vaša usta izgovore pravim ljudima mnogo puta.",
       "tips": [
-        "A smile helps more than perfect pronunciation.",
-        "Learn each greeting as a whole phrase, not word by word.",
-        "If you forget, Hvala still works almost everywhere."
+        "Match the greeting to the hour, because jutro and večer carry the time of day inside them.",
+        "Learn each greeting as a whole spoken move, not as separate words to assemble slowly.",
+        "Answer a greeting with a greeting, thank helpers with hvala, and leave with doviđenja."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. Ana’s first morning on stone streets",
+      "body": "Ana leaves her small room early while the old town still smells of fresh bread and strong coffee from hidden kitchens. She walks toward Baščaršija with her notebook open, because she wants to collect greetings the way other tourists collect photographs. A cat watches her from a warm doorstep, and Ana says zdravo to the cat before she remembers that cats prefer silence.\n\nAt the first shop she stops, smiles, and tries dobar dan with all the confidence she can borrow from the alphabet drill. The shopkeeper answers dobar dan and asks molim, and Ana manages hvala and čaj with only one brave pointing gesture. Warm tea arrives in a small glass, the shop fills with morning neighbours, and the whole exchange takes less than two minutes of courage.\n\nBy the time Ana reaches the wooden Sebilj fountain, she has used every greeting in the lesson for a real purpose with a real person. That is the secret shape of this book, because Bosnian enters your mouth through errands and kindness rather than through silent charts. Tomorrow Emir will teach her the next layer, but today the street itself has already become her first teacher. She writes one new greeting in her notebook before the next corner, because a written word survives the walk home better than a remembered sound alone does.",
+      "bodyBs": "Ana izlazi iz svoje male sobe rano dok stara čaršija još miriše na svježi hljeb i jaku kahvu iz skrivenih kuhinja. Hoda prema Baščaršiji s otvorenom bilježnicom, jer želi skupljati pozdrave onako kako drugi turisti skupljaju fotografije cijeli dan. Mačka je gleda s toplog praga, a Ana kaže zdravo mački prije nego se sjeti da mačke vole tišinu više od riječi.\n\nU prvoj prodavnici ona staje, smiješi se i pokušava dobar dan sa svim samopouzdanjem koje može posuditi od vježbe abecede. Prodavač odgovara dobar dan i pita molim, a Ana uspijeva reći hvala i čaj sa samo jednom hrabrom gestom prsta. Topao čaj stiže u maloj čaši, prodavnicu pune jutarnje komšije i cijela razmjena traje manje od dvije minute hrabrosti.\n\nKad Ana stigne do drvene česme Sebilja, iskoristila je svaki pozdrav iz lekcije za stvarnu svrhu sa stvarnim ljudima oko sebe. To je tajna oblika ove knjige, jer bosanski ulazi u vaša usta kroz obaveze i ljubaznost, a ne kroz tihe tabele na ekranu. Sutra će je Emir učiti sljedeći sloj, ali danas je sama ulica već postala njena prva učiteljica. Ona napiše jedan novi pozdrav u bilježnicu prije sljedećeg ugla, jer napisana riječ preživi put kući bolje od samog zapamćenog zvuka u uhu.",
+      "tips": [
+        "Collect one real greeting per stop, because a used greeting stays in memory longer than a read one.",
+        "Say the greeting out loud even when your courage feels small in the first shop doorway.",
+        "Let the street teach you, and save perfection for the practice list at the end of the lesson."
       ]
     }
   ],
   "conversation": {
     "title": "Ana’s first hello",
-    "setting": "A narrow street in Baščaršija. Ana nearly trips over a cat. Mrvica, though she does not know the name yet.",
-    "imageId": "ferhadija-cafe",
+    "setting": "A narrow morning street in Baščaršija near the Sebilj fountain. Ana arrives with a notebook and courage, shopkeepers are opening shutters, neighbours are buying bread, and Mrvica watches every move from a warm doorstep. The whole scene runs on greetings, one small tea order, and a cat who refuses to help with pronunciation.",
+    "imageId": "conversation-sarajevo-sebilj-49090400881-jpg",
     "lines": [
       {
         "speaker": "Ana",
-        "bosnian": "Dobar dan!",
-        "english": "Good day!"
+        "bosnian": "Dobar dan! Ja sam Ana i prvi put sam u Sarajevu.",
+        "english": "Good day! I am Ana and this is my first time in Sarajevo."
       },
       {
         "speaker": "Shopkeeper",
-        "bosnian": "Dobar dan! Molim?",
-        "english": "Good day! Can I help you?"
+        "bosnian": "Dobar dan, Ana! Dobrodošla u Baščaršiju i u našu malu prodavnicu.",
+        "english": "Good day, Ana! Welcome to Baščaršija and to our small shop."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala… čaj?",
-        "english": "Thank you… tea?"
+        "bosnian": "Hvala vam lijepa. Tražim čaj i gledam vašu lijepu radnju.",
+        "english": "Thank you very much. I am looking for tea and admiring your beautiful shop."
       },
       {
         "speaker": "Shopkeeper",
-        "bosnian": "Da. Čaj. Molim!",
-        "english": "Yes. Tea. Here you are!"
+        "bosnian": "Imamo dobar čaj i svjež čaj od mente svako jutro ovdje.",
+        "english": "We have good tea and fresh mint tea here every morning."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala! Doviđenja!",
-        "english": "Thank you! Goodbye!"
+        "bosnian": "Molim vas jedan čaj sada, ako je moguće, hvala.",
+        "english": "One tea please now, if possible, thank you very much."
       },
       {
         "speaker": "Shopkeeper",
-        "bosnian": "Doviđenja!",
-        "english": "Goodbye!"
+        "bosnian": "Naravno, Ana. Čaj dolazi odmah, a vi sjedite ovdje.",
+        "english": "Of course, Ana. The tea is coming right away, and you sit here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala! Čaj je vruć i vi ste vrlo ljubazni danas.",
+        "english": "Thank you! The tea is hot and you are very kind today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Zdravo, Ana! Ja sam Amira i ovo je moj kafić ovdje.",
+        "english": "Hello, Ana! I am Amira and this is my café here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Amira! Vaš kafić je lijep i mirisan danas.",
+        "english": "Hello, Amira! Your café is beautiful and fragrant today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Hvala, Ana. Sjedaj ovdje i pij čaj polako ujutro.",
+        "english": "Thank you, Ana. Sit here and drink tea slowly in the morning."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Amira! Danas učim slova, pozdrave i čaj.",
+        "english": "Thank you, Amira! Today I am learning letters, greetings, and tea."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zdravo, Ana! Ja sam Emir i čekam tebe kod Sebilja.",
+        "english": "Hello, Ana! I am Emir and I am waiting for you by Sebilj."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Zdravo, Emire! Hvala na čaju i na pomoći svima.",
+        "english": "Hello, Emir! Thank you for the tea and for the help, everyone."
       },
       {
         "speaker": "Mrvica",
         "bosnian": "Mjau!",
         "english": "Meow!"
-      },
-      {
-        "speaker": "Ana",
-        "bosnian": "Zdravo!",
-        "english": "Hello!"
       }
     ]
   },
@@ -386,27 +346,39 @@
       "id": "p1",
       "type": "match",
       "title": "Match the greeting",
-      "prompt": "Match each Bosnian greeting to English.",
+      "prompt": "Match each Bosnian greeting to the English move it makes in a real exchange.",
       "items": [
         {
           "left": "zdravo",
-          "right": "hello (informal)"
+          "right": "hello (informal, with friends)"
         },
         {
           "left": "dobar dan",
-          "right": "good day"
+          "right": "good day (polite, daytime)"
+        },
+        {
+          "left": "dobro jutro",
+          "right": "good morning (morning hours)"
+        },
+        {
+          "left": "dobra večer",
+          "right": "good evening (evening hours)"
         },
         {
           "left": "hvala",
-          "right": "thank you"
-        },
-        {
-          "left": "doviđenja",
-          "right": "goodbye"
+          "right": "thank you (after kindness)"
         },
         {
           "left": "molim",
-          "right": "please / you're welcome"
+          "right": "please / you are welcome"
+        },
+        {
+          "left": "doviđenja",
+          "right": "goodbye (leaving a place)"
+        },
+        {
+          "left": "da",
+          "right": "yes (simple answer)"
         }
       ]
     },
@@ -414,7 +386,7 @@
       "id": "p2",
       "type": "match",
       "title": "Match the special letters",
-      "prompt": "Match each letter to the closest English sound.",
+      "prompt": "Match each special letter to the sound it makes in careful Bosnian speech.",
       "items": [
         {
           "left": "č",
@@ -422,7 +394,7 @@
         },
         {
           "left": "ć",
-          "right": "softer, shorter ch"
+          "right": "softer, shorter ch sound"
         },
         {
           "left": "š",
@@ -430,11 +402,23 @@
         },
         {
           "left": "ž",
-          "right": "s in measure"
+          "right": "zh sound, as in measure"
+        },
+        {
+          "left": "đ",
+          "right": "soft j sound in duke"
         },
         {
           "left": "dž",
-          "right": "j, as in jam (one letter)"
+          "right": "j sound in jam, one letter"
+        },
+        {
+          "left": "lj",
+          "right": "one letter in ljubav"
+        },
+        {
+          "left": "nj",
+          "right": "one letter in njega"
         }
       ]
     }
@@ -442,78 +426,151 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "How do you say informal hello?",
+      "prompt": "How do you say informal hello to a friend?",
       "hint": "Starts with z",
       "answer": "zdravo"
     },
     {
       "id": "pr2",
-      "prompt": "Write the polite daytime greeting (two words).",
+      "prompt": "Write the polite daytime greeting with strangers (two words).",
       "hint": "Good day",
       "answer": "dobar dan"
     },
     {
       "id": "pr3",
-      "prompt": "Type tea in Bosnian. Use the hat letter.",
+      "prompt": "Write good morning for the early hours.",
+      "hint": "Two words, morning",
+      "answer": "dobro jutro"
+    },
+    {
+      "id": "pr4",
+      "prompt": "Write good evening for the gold light hours.",
+      "hint": "Two words, evening with č",
+      "answer": "dobra večer"
+    },
+    {
+      "id": "pr5",
+      "prompt": "Write thank you after someone helps you.",
+      "hint": "Starts with hv",
+      "answer": "hvala"
+    },
+    {
+      "id": "pr6",
+      "prompt": "Write please and you are welcome in one Bosnian word.",
+      "hint": "Starts with mo",
+      "answer": "molim"
+    },
+    {
+      "id": "pr7",
+      "prompt": "Type tea in Bosnian and keep the hat letter.",
       "hint": "Harder ch",
       "answer": "čaj"
     },
     {
-      "id": "pr4",
-      "prompt": "Which letter is in čaj. č or ć?",
-      "hint": "Hats are the harder ch",
-      "answer": "č"
-    },
-    {
-      "id": "pr5",
-      "prompt": "Type the coffee-pot word. It starts with dž.",
-      "hint": "One letter, even though it looks like two",
+      "id": "pr8",
+      "prompt": "Type the small coffee pot word that starts with dž.",
+      "hint": "One letter that looks like two",
       "answer": "džezva"
     },
     {
-      "id": "pr6",
-      "prompt": "Does žena start with z or ž?",
+      "id": "pr9",
+      "prompt": "Type woman in Bosnian and keep the ž at the start.",
       "hint": "Like s in measure",
-      "answer": "ž"
+      "answer": "žena"
     },
     {
-      "id": "pr7",
-      "prompt": "Type goodbye in Bosnian. It needs a tail letter.",
-      "hint": "doviđenja",
+      "id": "pr10",
+      "prompt": "Type pupil in Bosnian with the tail letter đ.",
+      "hint": "Schoolchild",
+      "answer": "đak"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Name the old bazaar district of Sarajevo with š and č.",
+      "hint": "The historic market heart",
+      "answer": "Baščaršija"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Type street in Bosnian.",
+      "hint": "Starts with u",
+      "answer": "ulica"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Type goodbye in Bosnian and keep the đ tail.",
+      "hint": "Leaving, formal and warm",
       "answer": "doviđenja"
     },
     {
-      "id": "pr8",
-      "prompt": "Name Sarajevo’s old bazaar. Keep š and č.",
-      "hint": "The old market district",
-      "answer": "Baščaršija"
+      "id": "pr14",
+      "prompt": "Which letter begins žena, z or ž?",
+      "hint": "The measure sound",
+      "answer": "ž"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Which letter is in čaj, č or ć?",
+      "hint": "Hats are harder",
+      "answer": "č"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the full greeting Ana uses in the lesson title.",
+      "hint": "Hello, Sarajevo in Bosnian",
+      "answer": "Zdravo, Sarajevo!"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write yes as a complete one word answer.",
+      "hint": "Two letters",
+      "answer": "da"
+    },
+    {
+      "id": "pr18",
+      "prompt": "How many letters count in the Latin Bosnian alphabet? Write the number word answer as digits.",
+      "hint": "Including dž, lj, and nj",
+      "answer": "30"
     }
   ],
   "funFacts": [
     {
       "title": "Baščaršija means main market",
-      "body": "Baščaršija is not just a pretty old-town label. The name comes from Turkish roots for the chief marketplace. Craft shops, cafés, and copper work still fill those streets today. In summer, street food festivals can take over nearby squares with live music and crowds that feel like the old market still owns the night. When Ana learns greetings here, she is practicing language in a living market rather than a museum set.",
+      "body": "Baščaršija is not just a pretty old town label for tourists with cameras and guidebooks in hand. The name comes from Turkish words for the chief marketplace, and that job still describes the streets today. Craft shops, cafés, bakeries, and copper sellers fill the lanes from morning until late evening every day. When Ana learns greetings there, she practises language inside a working market rather than inside a silent museum set.",
+      "bodyBs": "Baščaršija nije samo lijepa etiketa starog grada za turiste s kamerama i vodičima u rukama svaki dan. Ime dolazi od turskih riječi za glavnu pijacu, a taj posao i danas opisuje ulice u srcu grada. Zanatske radnje, kafići, pekare i prodavači bakra pune sokake od jutra do kasne večeri svaki dan. Kad Ana uči pozdrave ondje, vježba jezik u pravoj pijaci, a ne u tihoj muzejskoj kulisi negdje daleko.",
       "imageId": "street-festival"
     },
     {
       "title": "One letter, one sound",
-      "body": "Bosnian spelling is mostly phonetic, which helps beginners a lot. What you see is usually what you say once the special letters click. Hard sounds wear a hat (č, š, ž). Soft sounds wear a tail (ć, đ). Dž, lj, and nj count as one letter each. That predictability is why Lesson 1 drills the alphabet before long conversations."
+      "body": "Bosnian spelling is mostly phonetic, which helps beginners more than they expect on the first week. What you see on the page is usually what you say once the special letters click into place in your mouth. Hard sounds wear a small hat, and those letters are č, š, and ž in the alphabet. Soft sounds wear a small tail, and those letters are ć and đ whenever they appear in a word.",
+      "bodyBs": "Bosanski pravopis je uglavnom fonetski, što pomaže početnicima više nego očekuju u prvoj sedmici učenja. Ono što vidite na papiru obično je ono što kažete kad posebna slova sjednu na mjesto u vašim ustima. Tvrdi glasovi nose mali šeširić, a ta slova su č, š i ž u abecedi koju učite. Mekši glasovi nose mali rep, a ta slova su ć i đ kad god se pojave u nekoj riječi."
     },
     {
       "title": "Cats of the čaršija",
-      "body": "Sarajevo’s old town is famous for friendly street cats. They claim doorsteps, café chairs, and warm stone with total confidence. Mrvica is fictional, but her attitude matches that local habit. If a cat joins your language practice in Baščaršija, you are having a very Sarajevo lesson."
+      "body": "Sarajevo old town is famous for friendly street cats that claim doorsteps, café chairs, and warm stone with total confidence. They nap beside tea glasses, supervise shopkeepers, and ignore tourists with complete professional indifference every afternoon. Mrvica is fictional, but her attitude matches that local habit so closely that readers accept her immediately. If a cat joins your language practice in Baščaršija, you are having a very Sarajevo lesson by any honest measure.",
+      "bodyBs": "Stara čaršija Sarajeva je poznata po prijateljskim uličnim mačkama koje zauzimaju pragove, stolice kafića i topli kamen s punim samopouzdanjem. One drijemaju pored čaša čaja, nadgledaju prodavače i ignorišu turiste s potpunom profesionalnom ravnodušnošću svako poslijepodne. Mrvica je izmišljena, ali njen stav odgovara toj lokalnoj navici toliko blizu da je čitaoci odmah prihvataju. Ako vam se mačka pridruži vježbi jezika u Baščaršiji, imate vrlo sarajevsku lekciju po svakom poštenom mjerilu."
+    },
+    {
+      "title": "Meet me at Sebilj",
+      "body": "The wooden Sebilj fountain at the heart of the square works as a meeting point for generations of Sarajevo neighbours. People agree to meet at Sebilj because everybody in the old town knows the fountain and nobody can miss it. Pigeons own the roof in the morning, children own the steps at noon, and photographers own the whole square by evening. Ana learns that address in lesson one, and she will use Sebilj as her compass for the rest of the book.",
+      "bodyBs": "Drvena česma Sebilj u srcu trga radi kao mjesto sastanka za generacije sarajevskih komšija svakodnevno. Ljudi se dogovaraju da se nađu kod Sebilja jer svako u staroj čaršiji poznaje česmu i niko je ne može promašiti. Golubovi vladaju krovom ujutro, djeca vladaju stepenicama u podne i fotografi vladaju cijelim trgom uvečer. Ana uči tu adresu u prvoj lekciji i koristit će Sebilj kao kompas do kraja cijele knjige."
     }
   ],
   "resources": [
     {
-      "label": "How to speak Bosnian (YouTube)",
+      "label": "How to Speak Bosnian (YouTube)",
       "url": "https://www.youtube.com/@HowtospeakBosnian",
-      "note": "Companion video for this lesson"
+      "note": "Companion video for Lesson 1"
     },
     {
       "label": "Map. Sarajevo old town",
       "url": "https://www.openstreetmap.org/#map=16/43.859/18.431",
-      "note": "Find Baščaršija before your next lesson"
+      "note": "Find Baščaršija and Sebilj before Lesson 2"
+    },
+    {
+      "label": "Next. Lesson 2. Ja sam Ana",
+      "url": "/learn/lesson/2",
+      "note": "Introductions with Emir at Sebilj"
     }
   ],
   "sectionQuiz": {
@@ -522,33 +579,46 @@
     "questions": [
       {
         "id": "q1",
-        "question": "What does 'zdravo' mean?",
+        "question": "What does zdravo mean when you say it to a friend in Baščaršija?",
         "options": [
-          "Hello (informal)",
-          "Goodbye",
-          "Please",
-          "Good evening"
+          "Hello, informal and friendly",
+          "Goodbye at a doorway",
+          "Please in a shop",
+          "Good evening at sunset"
         ],
         "correctIndex": 0,
-        "explanation": "Zdravo is the friendly everyday hello.",
+        "explanation": "Zdravo is the everyday informal hello for friends and familiar neighbours. Save it for people you know by name or by face.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Which greeting is more polite with strangers during the day?",
+        "question": "Which greeting fits a polite daytime greeting to a stranger in a shop?",
         "options": [
-          "Zdravo",
+          "Zdravo only",
           "Dobar dan",
-          "Ćao only",
-          "Ne"
+          "Ne",
+          "Čaj"
         ],
         "correctIndex": 1,
-        "explanation": "Dobar dan is the polite daytime greeting.",
+        "explanation": "Dobar dan is the safe polite daytime greeting for strangers and shopkeepers. Zdravo stays with friends once you know them.",
         "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which word means 'thank you'?",
+        "question": "Ana leaves a shop in the morning. Which farewell closes the visit politely?",
+        "options": [
+          "Dobro jutro",
+          "Doviđenja",
+          "Molim",
+          "Da"
+        ],
+        "correctIndex": 1,
+        "explanation": "Doviđenja means goodbye and it closes a polite visit at the door. It also teaches your fingers the tail letter đ.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "question": "Which word means thank you after a shopkeeper hands Ana her tea?",
         "options": [
           "Molim",
           "Da",
@@ -556,99 +626,268 @@
           "Ulica"
         ],
         "correctIndex": 2,
-        "explanation": "Hvala = thank you. Molim can mean please or you're welcome.",
+        "explanation": "Hvala is thank you in every polite exchange during the day. Molim covers please and you are welcome in answer.",
         "skill": "vocabulary"
       },
       {
-        "id": "q4",
-        "question": "How many letters are in the Latin Bosnian alphabet?",
-        "options": [
-          "26, same as English",
-          "30, including Dž, Lj, and Nj",
-          "33 with Cyrillic mixed in",
-          "24 without digraphs"
-        ],
-        "correctIndex": 1,
-        "explanation": "Latin Bosnian has 30 letters. Dž, Lj, and Nj each count as one letter.",
-        "skill": "culture"
-      },
-      {
         "id": "q5",
-        "question": "The letter š sounds most like English…",
+        "question": "What does molim do in the sentence Jednu kahvu, molim, from the next lessons shape?",
         "options": [
-          "'s' in sun",
-          "'sh' in ship",
-          "'z' in zoo",
-          "'ch' in church"
+          "It means goodbye",
+          "It means please here",
+          "It names the coffee pot",
+          "It asks the time"
         ],
         "correctIndex": 1,
-        "explanation": "Š is like sh in ship, as in Baščaršija.",
-        "skill": "listening"
+        "explanation": "Molim means please when you ask for something and you are welcome when you answer thanks. Context tells you which job it does.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "A džezva is…",
+        "question": "Which Bosnian word names the street Ana walks on every morning?",
         "options": [
-          "A bridge",
-          "A small coffee pot",
-          "A greeting",
-          "A street cat"
+          "Džezva",
+          "Ulica",
+          "Žena",
+          "Đak"
         ],
         "correctIndex": 1,
-        "explanation": "Džezva is the little pot used for Bosnian coffee.",
-        "skill": "culture"
+        "explanation": "Ulica means street, and Ana walks one in Baščaršija from Sebilj toward the old shops. It begins with a plain vowel u.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "How do you say goodbye?",
+        "question": "Which word means woman in the lesson vocabulary list?",
         "options": [
-          "Dobro jutro",
-          "Doviđenja",
-          "Da",
+          "Đak",
+          "Žena",
+          "Džezva",
           "Čaj"
         ],
         "correctIndex": 1,
-        "explanation": "Doviđenja means goodbye, and it needs the letter đ.",
+        "explanation": "Žena means woman and it begins with ž, the letter that sounds like s in measure. The hat over ž matters here.",
         "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "Baščaršija is…",
+        "question": "What does Ana order in the dialogue after greeting the shopkeeper kindly?",
         "options": [
-          "A mountain near Mostar",
-          "Sarajevo’s old bazaar district",
-          "A type of bread",
-          "The Bosnian alphabet"
+          "A bridge ticket",
+          "A hot tea",
+          "A school bag",
+          "A cat"
         ],
         "correctIndex": 1,
-        "explanation": "Baščaršija is the historic market heart of Sarajevo.",
-        "skill": "culture"
+        "explanation": "Ana asks for čaj politely and the shopkeeper brings warm tea at once. The whole exchange runs on greetings and hvala.",
+        "skill": "dialogue"
       },
       {
         "id": "q9",
-        "question": "Which pair shows a harder vs softer 'ch'-like sound?",
+        "question": "How many letters are counted in the Latin Bosnian alphabet in this lesson?",
         "options": [
-          "š vs ž",
-          "č vs ć",
-          "dž vs đ only as vowels",
-          "a vs e"
+          "26, the same count as English",
+          "30, including dž, lj, and nj",
+          "33 with Cyrillic mixed in",
+          "24 without digraph letters"
         ],
         "correctIndex": 1,
-        "explanation": "Č is harder. Ć is softer. Hats mark the harder ch. Tails mark the softer one.",
-        "skill": "grammar"
+        "explanation": "Latin Bosnian counts thirty letters since dž, lj, and nj each count as one letter. School lists and dictionaries follow that order.",
+        "skill": "culture"
       },
       {
         "id": "q10",
-        "question": "Which letters wear a little hat?",
+        "question": "The letter š in Baščaršija sounds most like which English sound?",
         "options": [
-          "ć and đ",
-          "č, š, and ž",
-          "dž, lj, and nj only",
-          "a, e, and i"
+          "S in sun",
+          "Sh in ship",
+          "Z in zoo",
+          "Ch in church"
         ],
         "correctIndex": 1,
-        "explanation": "Hard sounds wear a hat. Those letters are č, š, and ž. Soft sounds wear a tail (ć, đ).",
+        "explanation": "Š sounds like sh in ship, and you hear it twice inside Baščaršija itself. Say it with your lips rounded and pushed forward.",
+        "skill": "listening"
+      },
+      {
+        "id": "q11",
+        "question": "Which pair of letters shows the hard and soft ch-like contrast in this lesson?",
+        "options": [
+          "Ša against ža",
+          "Ča against ća",
+          "Sa against za",
+          "A against e"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ča is the harder ch sound and ća is the softer shorter one. Hats mark hard sounds and tails mark soft ones.",
         "skill": "grammar"
+      },
+      {
+        "id": "q12",
+        "question": "Which letters wear the little hat in the Bosnian alphabet?",
+        "options": [
+          "Ć and đ",
+          "Č, š, and ž",
+          "Dž, lj, and nj only",
+          "A, e, and i vowels"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hard sounds wear a hat, and those letters are č, š, and ž across the alphabet. Soft sounds wear a tail instead.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q13",
+        "question": "Why does džezva begin with two characters but count as one letter?",
+        "options": [
+          "Because Bosnian counts dž as one letter",
+          "Because the pot is very small",
+          "Because English borrowed the spelling",
+          "Because Ana drinks slowly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dž is a single Bosnian letter written with two characters, like lj and nj in the alphabet order. Count it as one whenever you count.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say goodbye with the tail letter written correctly in practice?",
+        "options": [
+          "Doviđenja",
+          "Dobro jutro",
+          "Dobar dan",
+          "Zdravo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Doviđenja needs đ with its tail in careful writing every time. Dropping the tail changes the word a reader sees.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q15",
+        "question": "Ana says hvala and the shopkeeper answers molim. What just happened in the exchange?",
+        "options": [
+          "Ana thanked him and he answered you are welcome",
+          "Ana ordered coffee and he refused politely",
+          "Ana asked the time and he gave the street",
+          "Ana said goodbye and he closed the shop"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hvala thanks the helper and molim answers as you are welcome in that moment. That pair carries half the politeness in Baščaršija.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q16",
+        "question": "Which greeting matches the evening light over the Sarajevo rooftops in this lesson?",
+        "options": [
+          "Dobro jutro",
+          "Dobra večer",
+          "Dobar dan only",
+          "Doviđenja"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobra večer belongs to the evening, and dobro jutro belongs to the morning hours. Match the greeting to the light outside.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q17",
+        "question": "What is Baščaršija in Sarajevo according to the culture panel in this lesson?",
+        "options": [
+          "A mountain above Travnik",
+          "The historic bazaar heart of the city",
+          "A type of cheese pie",
+          "The Bosnian alphabet itself"
+        ],
+        "correctIndex": 1,
+        "explanation": "Baščaršija is the historic market heart of Sarajevo with stone streets and craft shops. Ana begins her whole Bosnian story there.",
+        "skill": "culture"
+      },
+      {
+        "id": "q18",
+        "question": "Why does the lesson begin with greetings on stone streets instead of verb charts?",
+        "options": [
+          "Because greetings open daily life in the market",
+          "Because verbs are forbidden in Bosnian",
+          "Because charts frighten every learner",
+          "Because shops need no language at all"
+        ],
+        "correctIndex": 0,
+        "explanation": "Greetings open doors and conversations in Bosnian daily life before any verb chart matters. Ana earns smiles first and grammar later.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "A džezva belongs to which everyday Bosnian ritual in the lesson world?",
+        "options": [
+          "Coffee cooking on a small stove",
+          "Tea drinking at a school desk",
+          "Bridge building over a river",
+          "Cat sleeping on a doorstep"
+        ],
+        "correctIndex": 0,
+        "explanation": "A džezva is the small pot for Bosnian coffee that Amira uses every morning. It starts with dž and teaches a digraph letter.",
+        "skill": "culture"
+      },
+      {
+        "id": "q20",
+        "question": "Which sound does ž make at the start of žena for an English ear?",
+        "options": [
+          "Z in zoo exactly",
+          "S in measure, softer and buzzed",
+          "Sh in ship with force",
+          "Ch in church hard"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ž sounds like the s in measure, buzzed softly at the start of žena. Its hat separates it from plain z in zoo.",
+        "skill": "listening"
+      },
+      {
+        "id": "q21",
+        "question": "Emir waits for Ana at Sebilj in the dialogue. What is Sebilj in the lesson?",
+        "options": [
+          "A wooden fountain in the square",
+          "A mountain cable car",
+          "A coffee cup size",
+          "A school in Travnik"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sebilj is the wooden fountain where neighbours meet in Baščaršija square. Ana uses it as her compass from lesson one onward.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q22",
+        "question": "Which answer fits Amira greeting Ana in the café dialogue of this lesson?",
+        "options": [
+          "Dobar dan, sati",
+          "Zdravo, Ana, welcome in",
+          "Ja sam iz petak",
+          "Doviđenja, kahva"
+        ],
+        "correctIndex": 1,
+        "explanation": "A greeting gets a greeting back, so zdravo answers zdravo across the café table. Amira then invites Ana to sit and drink tea.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q23",
+        "question": "What is the safest first move when Ana enters a new shop in Baščaršija?",
+        "options": [
+          "Point silently at the shelf",
+          "Say dobar dan and smile first",
+          "Ask for the alphabet chart",
+          "Wait for perfect pronunciation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dobar dan with a smile opens the exchange before any pointing or searching begins. Courage matters more than perfection here.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "How does šuma help the learner in this lesson, even though it sits outside the dialogue?",
+        "options": [
+          "It proves š begins real Bosnian words",
+          "It names the coffee pot",
+          "It means goodbye in the market",
+          "It counts the alphabet letters"
+        ],
+        "correctIndex": 0,
+        "explanation": "Šuma, meaning forest, shows š at the start of a common word beyond greetings. The dictionary keeps it as a sound anchor.",
+        "skill": "vocabulary"
       }
     ]
   },
@@ -661,7 +900,7 @@
     },
     {
       "bosnian": "dobar dan",
-      "english": "good day",
+      "english": "good day / hello (polite)",
       "partOfSpeech": "phrase",
       "day": 1
     },
@@ -739,7 +978,7 @@
     },
     {
       "bosnian": "đak",
-      "english": "pupil",
+      "english": "pupil / schoolchild",
       "partOfSpeech": "noun",
       "day": 1
     },
@@ -822,6 +1061,36 @@
       "author": "Niegodzisie",
       "license": "CC BY-SA 4.0",
       "credit": "Office of the High Representative, Sarajevo"
+    },
+    {
+      "id": "conversation-sarajevo-sebilj-49090400881-jpg",
+      "alt": "Kilim palette polygon painting of the Sebilj fountain in Baščaršija square, Sarajevo.",
+      "localPath": "/images/book1/day-01-conversation-sarajevo-sebilj-49090400881-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sarajevo_-_Sebilj_%2849090400881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_-_Sebilj_%2849090400881%29.jpg",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "credit": "Sebilj fountain, Sarajevo"
+    },
+    {
+      "id": "detail-bosnian-cezves-jpg",
+      "alt": "Kilim palette polygon painting of copper Bosnian cezves, the džezva pots used for Bosnian coffee.",
+      "localPath": "/images/book1/day-01-detail-bosnian-cezves-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bosnian_cezves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABosnian_cezves.jpg",
+      "author": "Ekaterina Kvelidze",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bosnian cezves"
+    },
+    {
+      "id": "hero-baarija-square-sarajevo-jpg",
+      "alt": "Kilim palette polygon painting of Baščaršija square in Sarajevo with old market buildings.",
+      "localPath": "/images/book1/day-01-hero-baarija-square-sarajevo-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ba%C5%A1%C4%8Dar%C5%A1ija_Square%2C_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABa%C5%A1%C4%8Dar%C5%A1ija_Square%2C_Sarajevo.jpg",
+      "author": "Julian Lupyan",
+      "license": "Public domain",
+      "credit": "Baščaršija square, Sarajevo"
     }
   ],
   "imagesNeeded": false,
@@ -908,5 +1177,27 @@
         "english": "Hello!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "prompt": "Say dobar dan, zdravo, dobro jutro, and dobra večer out loud and explain when each one fits the hour.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd2",
+      "prompt": "Write čaj, džezva, žena, đak, and doviđenja from memory with every hat and tail correct.",
+      "kind": "write"
+    },
+    {
+      "id": "cd3",
+      "prompt": "Recite cijelu abecedu naglas bez greške i zadržite dž, lj i nj kao jedno slovo svaki put.",
+      "kind": "speak"
+    },
+    {
+      "id": "cd4",
+      "prompt": "Listen to the dialogue once and catch every hvala and molim without reading the English first.",
+      "kind": "listen"
+    }
+  ]
 }

@@ -6,24 +6,24 @@
   "theme": "Party vocab and Book 1 frame review",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 120,
   "storyBeat": "Friends toast Book 1 completion until Mrvica steals the cake from the party table.",
   "learningGoals": {
     "vocabulary": [
-      "Reuse party words torta, slavlje, čaša, and pjeva.",
-      "Drill core present frames from the whole book.",
-      "Celebrate with čestitam and hvala in polite party talk."
+      "Name torta, slavlje, čaša, zabava, and čestitam in full present tense party sentences today",
+      "Use volim, želim, imam, and idemo as the four anchor verbs of the Book 1 finale party",
+      "Say sretan, zajedno, prijatelj, and hvala za sve in warm closing lines with friends"
     ],
     "grammar": [
-      "Remember volim, želim, imam, and idemo as book-wide frames.",
-      "Switch among question chunks you met in travel, food, and home lessons.",
-      "Keep every review line in the present tense."
+      "Remember volim and želim present tense frames for likes and wishes at the graduation table",
+      "Remember imam and idemo present tense frames for holding a glass and leaving together",
+      "Switch questions and answers quickly with šta radiš, gdje je, and koliko košta today"
     ],
     "culture": [
-      "Picture a home party that marks Book 1 graduation.",
-      "Let Mrvica's cake heist add comic glue without new grammar systems.",
-      "Treat the scene as a speaking celebration rather than a test hall."
+      "See a home graduation party in Sarajevo as kitchen warmth rather than a formal diploma ceremony",
+      "Understand why Mrvica stealing the cake belongs at the end of a present tense celebration story",
+      "Celebrate thirty lessons of present tense Bosnian frames with kahva, song, and honest thank you"
     ]
   },
   "vocabulary": [
@@ -32,219 +32,312 @@
       "english": "cake",
       "pronunciation": "TOR-ta",
       "partOfSpeech": "noun",
-      "example": "Torta je slatka."
+      "example": "Torta je slatka i velika na stolu u kafiću."
     },
     {
       "bosnian": "slavlje",
       "english": "celebration",
       "pronunciation": "SLAV-lyeh",
       "partOfSpeech": "noun",
-      "example": "Slavlje je veselo."
+      "example": "Slavlje je malo i toplo sa prijateljima danas."
     },
     {
       "bosnian": "čaša",
       "english": "glass",
       "pronunciation": "CHAH-shah",
       "partOfSpeech": "noun",
-      "example": "Čaša je puna."
+      "example": "Čaša je puna i svijetli na stolu za proslavu."
     },
     {
       "bosnian": "pjevati",
       "english": "to sing",
       "pronunciation": "PYEH-vah-tee",
       "partOfSpeech": "verb",
-      "example": "Pjevamo zajedno."
+      "example": "Pjevati je lijepo sa prijateljima poslije torte danas."
     },
     {
       "bosnian": "zabava",
       "english": "party or fun",
       "pronunciation": "zah-BAH-vah",
       "partOfSpeech": "noun",
-      "example": "Zabava je kod Amire."
+      "example": "Zabava je vesela u kafiću sa pjesmom i kahvom."
     },
     {
       "bosnian": "čestitam",
       "english": "congratulations",
       "pronunciation": "ches-tee-TAHM",
       "partOfSpeech": "phrase",
-      "example": "Čestitam!"
+      "example": "Ja čestitam Ani na kraju prve knjige danas."
     },
     {
       "bosnian": "prijatelj",
       "english": "friend",
       "pronunciation": "pree-yah-TEL",
       "partOfSpeech": "noun",
-      "example": "Prijatelj je ovdje."
+      "example": "Prijatelj je ljubazan i donosi tortu na slavlje."
     },
     {
       "bosnian": "sretan",
       "english": "happy or merry",
       "pronunciation": "SREH-tahn",
       "partOfSpeech": "adjective",
-      "example": "Sretan sam danas."
+      "example": "Sretan sam danas sa prijateljima u kafiću zajedno."
     },
     {
       "bosnian": "zajedno",
       "english": "together",
       "pronunciation": "zah-YED-noh",
       "partOfSpeech": "adverb",
-      "example": "Pijemo zajedno."
+      "example": "Zajedno pjevamo i smijemo se poslije torte danas."
     },
     {
       "bosnian": "volim",
       "english": "I like or I love",
       "pronunciation": "VOH-leem",
       "partOfSpeech": "verb form",
-      "example": "Volim ovu tortu."
+      "example": "Ja volim ovu zabavu i prijatelje oko stola danas."
     },
     {
       "bosnian": "želim",
       "english": "I want",
       "pronunciation": "ZHEH-leem",
       "partOfSpeech": "verb form",
-      "example": "Želim još torte."
+      "example": "Ja želim vidjeti prijatelje i tortu na slavlju danas."
     },
     {
       "bosnian": "imam",
       "english": "I have",
       "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam čašu."
+      "example": "Imam čašu i tortu na stolu za proslavu danas."
     },
     {
       "bosnian": "idemo",
       "english": "we are going",
       "pronunciation": "EE-deh-moh",
       "partOfSpeech": "phrase",
-      "example": "Idemo na zabavu."
+      "example": "Idemo zajedno kući poslije zabave u kafiću danas."
+    },
+    {
+      "bosnian": "ples",
+      "english": "dance",
+      "pronunciation": "ples",
+      "partOfSpeech": "noun",
+      "example": "Ples je u sobi i muzika je tiha danas ovdje."
+    },
+    {
+      "bosnian": "poklon",
+      "english": "gift",
+      "pronunciation": "POH-klon",
+      "partOfSpeech": "noun",
+      "example": "Poklon je na stolu i Ana otvara poklon danas."
+    },
+    {
+      "bosnian": "hvala za sve",
+      "english": "thank you for everything",
+      "pronunciation": "HVAH-lah zah SVEH",
+      "partOfSpeech": "phrase",
+      "example": "Hvala za sve prijateljima u kafiću danas zajedno."
     }
   ],
   "grammar": [
     {
       "title": "Remember volim and želim",
-      "explanation": "Volim and želim are book-wide want frames. Add torta, prijatelje, or bosanski after the verb. Keep the pair in the present for party toasts.",
+      "explanation": "Remember volim and želim as the two warm heart verbs of the Book 1 finale table today. Volim means I like or I love, and torta or zabava can follow the chunk in one party line. Želim means I want, and vidjeti prijatelje gives the friendly wish for friends at the celebration. Heart verbs volim and želim close the book warmly because likes and wishes carried cafés, shops, and bridges all season today.\n\nSay volim ovu zabavu when the café fills with song, kahva steam, and familiar faces today. Say želim vidjeti prijatelje when Ana looks around the small room at the end of Book 1. Both verbs stay in the present tense beside čaša and torta on the table. Party tables prove present tense emotion works, because torta, song, and friends need no past tense verbs tonight at all.\n\nToast with čestitam after the wish line so celebration talk sounds complete in Bosnian. Emir raises his glass, and the whole table answers with sretan party voices together. Toast lines čestitam turn wishes into celebration, because congratulations voices answered Ana across the warm Sarajevo room tonight.",
+      "explanationBs": "Zapamtite riječi volim i želim kao dva topla glagola srca za stolom završetka ove knjige danas. Riječ volim znači volim i riječi torta ili zabava mogu slijediti okvir u jednoj rečenici o proslavi. Riječ želim znači želim i fraza vidjeti prijatelje daje prijateljsku želju za prijatelje na slavlju u kafiću. Glagoli srca volim i želim knjigu toplo zatvaraju jer su sviđanja i želje danas cijelu sezonu nosili kafiće, prodavnice i mostove ovdje.\n\nRecite volim ovu zabavu dok se kafić puni pjesmom, parom kahve i poznatim licima danas zajedno. Recite želim vidjeti prijatelje dok Ana gleda po maloj sobi na kraju prve knjige učenja bosanskog. Oba glagola ostaju u sadašnjem vremenu pored riječi čaša i torta na stolu za proslavu. Stolovi za proslavu dokazuju da emocija u sadašnjem vremenu radi, jer torti, pjesmi i prijateljima večeras uopće ne trebaju glagoli u prošlom vremenu.\n\nNazdravite frazom čestitam poslije rečenice o želji pa govor o slavlju u bosanskom zvuči potpunim danas. Emir podiže čašu i cijeli stol zajedno odgovara sretnim glasovima za proslavu u kafiću. Rečenice nazdravljanja čestitam želje pretvaraju u slavlje, jer glasovi čestitki večeras u toploj sarajevskoj sobi odgovaraju Ani zajedno danas.",
       "examples": [
         {
-          "bosnian": "Volim ovu zabavu.",
-          "english": "I love this party."
+          "bosnian": "Ja volim ovu zabavu sa prijateljima danas.",
+          "english": "I love this party with friends today."
         },
         {
-          "bosnian": "Želim još sok.",
-          "english": "I want more juice."
+          "bosnian": "Ja želim vidjeti prijatelje i tortu danas.",
+          "english": "I want to see friends and cake today."
         },
         {
-          "bosnian": "Volim prijatelje ovdje.",
-          "english": "I love the friends here."
+          "bosnian": "Čestitam Ani na kraju prve knjige danas.",
+          "english": "I congratulate Ana on finishing the first book today."
+        },
+        {
+          "bosnian": "Volim slavlje i pjesmu u malom kafiću danas.",
+          "english": "I love the celebration and song in the small café today."
+        },
+        {
+          "bosnian": "Želim čašu i tortu na stolu za proslavu.",
+          "english": "I want a glass and cake on the table for the celebration."
         }
       ]
     },
     {
       "title": "Remember imam and idemo",
-      "explanation": "Imam claims what is in your hand at the table. Idemo moves the group toward cake or music. Both frames built the book and still work tonight.",
+      "explanation": "Treat imam and idemo as the table and doorway verbs that close every Book 1 day today. Imam means I have, and čašu gives the accusative glass in hand at the party table now. Idemo means we are going, and kući gives the home direction when the song ends tonight. Table verbs imam and doorway verbs idemo pair perfectly at finales because holding a glass and leaving together summarise hospitality today.\n\nSay imam čašu i tortu ovdje when both hands hold the celebration in one present line. Say idemo zajedno kući after pjevati finishes beside the warm café window in Sarajevo. The two verbs carry objects and movement without any new grammar machinery here. Accusative party nouns such as čašu and tortu sound finished in mouths, because thirty lessons polished object lines through shops.\n\nAna uses imam for the glass and idemo for the friends leaving together through the old street. Emir answers with his own imam čašu line, and Mrvica watches the torta from the chair. Homeward idemo lines feel grown up and gentle, because friends who learned greetings together can leave rooms kindly tonight.",
+      "explanationBs": "Uzmite riječi imam i idemo kao glagole stola i vrata koji danas zatvaraju svaki dan ove knjige. Riječ imam znači imam i riječ čašu daje čašu u akuzativu u ruci za stolom za proslavu sada. Riječ idemo znači idemo i riječ kući daje pravac kući kad pjesma večeras završava u kafiću gradu. Glagoli stola imam i glagoli vrata idemo na završecima savršeno se spajaju jer držanje čaše i zajednički polazak danas sažimaju gostoprimstvo.\n\nRecite imam čašu i tortu ovdje kad obje ruke drže slavlje jednom rečenicom u sadašnjem vremenu danas. Recite idemo zajedno kući poslije nego pjevati završi pored toplog prozora kafića u Sarajevu večeras. Dva glagola nose predmete i kretanje bez ikakvog novog gramatičkog aparata ovdje u lekciji. Imenice proslave u akuzativu poput čašu i tortu u ustima zvuče dovršeno, jer je trideset lekcija rečenice o predmetima kroz prodavnice poliralo danas.\n\nAna koristi riječ imam za čašu i riječ idemo za prijatelje koji zajedno izlaze starom ulicom grada. Emir odgovara sopstvenom rečenicom imam čašu i Mrvica sa stolice gleda tortu na stolu za proslavu. Rečenice idemo kući djeluju odraslo i nježno, jer prijatelji koji su zajedno naučili pozdrave večeras sobe mogu napustiti ljubazno danas.",
       "examples": [
         {
-          "bosnian": "Imam čašu.",
-          "english": "I have a glass."
+          "bosnian": "Imam čašu i tortu na stolu za proslavu.",
+          "english": "I have a glass and cake on the table for the celebration."
         },
         {
-          "bosnian": "Imam dobru ideju.",
-          "english": "I have a good idea."
+          "bosnian": "Idemo zajedno kući poslije zabave u kafiću.",
+          "english": "We go home together after the party at the café."
         },
         {
-          "bosnian": "Idemo na slavlje.",
-          "english": "We are going to the celebration."
+          "bosnian": "Prijatelj ima čašu i smije se sa nama danas.",
+          "english": "A friend has a glass and laughs with us today."
+        },
+        {
+          "bosnian": "Ana ima tortu i želi pjesmu za slavlje.",
+          "english": "Ana has cake and wants a song for the celebration."
+        },
+        {
+          "bosnian": "Idemo pjevati zajedno poslije torte večeras.",
+          "english": "We go to sing together after cake this evening."
         }
       ]
     },
     {
       "title": "Remember question switches",
-      "explanation": "Rotate Koliko košta?, Gdje je?, Kakvo je vrijeme?, and Gdje radiš? As quick review switches. Answer with one present line each. No new charts tonight.",
+      "explanation": "Hold the question switches šta radiš, gdje je, and koliko košta as your Book 1 pocket tools today. Šta radiš asks what you do, gdje je asks where it is, and koliko košta asks the price. Each switch opens one honest present tense answer with a noun, place, or number word. Question switches complete the pocket review because šta radiš, gdje je, and koliko košta open answers in shops and parties today.\n\nSay gdje je torta when Mrvica looks innocent beside the empty party plate today. Say koliko košta torta was the shop question, and čestitam is the party answer now at the table. Ana switches questions quickly because thirty lessons turned switches into reflexes in Sarajevo talk. Price memories koliko košta torta belong to bakeries, while toast answers čestitam belong to tonight table celebration voices together.\n\nFinish with vidimo se sutra and hvala za sve prijateljima around the café table tonight. Question switches plus thank you lines carry the whole first book into real Bosnian life tomorrow. Closing switches hvala za sve and vidimo se sutra carry learners from lesson one greetings into tomorrow real streets today.",
+      "explanationBs": "Držite prebacivanje pitanja šta radiš, gdje je i koliko košta kao džepne alate ove knjige danas ovdje. Fraza šta radiš pita šta radiš, fraza gdje je pita gdje je i fraza koliko košta pita cijenu u govoru. Svako prebacivanje otvara jedan pošten odgovor u sadašnjem vremenu s imenicom, mjestom ili brojem. Prebacivanja pitanja dovršavaju džepno ponavljanje jer fraze šta radiš, gdje je i koliko košta danas u prodavnicama i na proslavama otvaraju odgovore u govoru.\n\nRecite gdje je torta kad Mrvica nevino gleda pored praznog tanjira za proslavu danas na stolu. Pitanje koliko košta torta bilo je pitanje u prodavnici, a fraza čestitam je odgovor za proslavu sada za stolom. Ana brzo prebacuje pitanja jer su trideset lekcija prebacivanja pretvorile u reflekse u sarajevskom govoru. Sjećanja na cijene koliko košta torta pripadaju pekarama, dok odgovori nazdravljanja čestitam večeras zajedno pripadaju glasovima slavlja za stolom.\n\nZavršite frazama vidimo se sutra i hvala za sve prijateljima oko stola u kafiću večeras zajedno. Prebacivanja pitanja i rečenice zahvale nose cijelu prvu knjigu u pravi bosanski život sutra ujutro. Završna prebacivanja hvala za sve i vidimo se sutra učenike danas nose od pozdrava prve lekcije u prave ulice sutrašnjeg dana i domove.",
       "examples": [
         {
-          "bosnian": "Koliko košta torta?",
-          "english": "How much does the cake cost?"
+          "bosnian": "Šta radiš danas na zabavi sa prijateljima?",
+          "english": "What do you do today at the party with friends?"
         },
         {
-          "bosnian": "Gdje je torta?",
-          "english": "Where is the cake?"
+          "bosnian": "Gdje je torta na stolu za proslavu danas?",
+          "english": "Where is the cake on the table for the celebration today?"
         },
         {
-          "bosnian": "Kakvo je vrijeme?",
-          "english": "How is the weather?"
+          "bosnian": "Koliko košta torta u prodavnici pored kafića?",
+          "english": "How much does the cake cost at the shop beside the café?"
+        },
+        {
+          "bosnian": "Vidimo se sutra u školi i biblioteci zajedno.",
+          "english": "See you tomorrow at school and the library together."
+        },
+        {
+          "bosnian": "Hvala za sve prijateljima u kafiću danas zajedno.",
+          "english": "Thank you for everything to friends at the café together today."
         }
       ]
     }
   ],
   "culture": {
     "title": "A home graduation party in Sarajevo",
-    "body": "Amira clears the table for a small slavlje that marks the end of Book 1 rather than a formal school diploma. Friends bring šampanjac in čaše while someone starts a song on the phone speaker. Ana and Emir toast with čestitam and laugh about every lesson from café burek to cold Neretva water. Mrvica watches the torta with professional interest. The room mixes Bosnian frames with kitchen warmth. A graduation party here is present tense joy plus one mischievous cat rather than a grammar exam.",
-    "imageId": "party-table"
+    "body": "Amira clears the café table for a small slavlje that marks the end of Book 1 rather than a formal school diploma today. Friends bring čaše, someone starts pjevati from a phone speaker, and kahva steam fills the warm Sarajevo room. Ana and Emir toast with čestitam and laugh about burek mornings, cold Neretva water, and Mrvica clinic days. The graduation here is kitchen warmth, song, and thirty lessons of present tense friendship together. Phone speakers and café windows make the party feel domestic because celebration music lives beside kahva steam in Sarajevo homes today.\n\nMrvica watches the torta with professional interest from the best chair beside the window light. When cake feathers or crumbs vanish mysteriously, nobody blames the cat aloud at the party table. Laughter turns the theft into the perfect Book 1 ending, because frames travel through jokes as well as shops. Ana says hvala za sve prijateljima, and the room answers with a soft zajedno song line. Cake theft laughter belongs in the finale because Mrvica proves that Bosnian warmth includes teasing family cats at tables.\n\nA home party in Sarajevo teaches more than party vocabulary for lists at the back of notebooks. It shows Bosnian celebration as neighbours, kahva, sweet cake, and honest thank you together. Ana writes vidimo se sutra beside čestitke because tomorrow the language continues beyond this book. Present tense joy plus one mischievous cat makes a better graduation than any formal examination today. Tomorrow language therefore begins at this party table, because friends leave with pocket frames rather than exam papers tonight. Ana raises her čaša last among friends, because čestitam lines deserve one final warm toast in Sarajevo tonight together. Phone song echoes fade softly into kahva steam, because pjevati lines close celebrations gentler than speeches ever could today.",
+    "bodyBs": "Amira čisti sto u kafiću za malo slavlje koje danas obilježava kraj ove knjige, a ne formalnu školsku diplomu. Prijatelji donose čaše, neko s telefonskog zvučnika počinje pjevati i para kahve ispunjava toplu sarajevsku sobu. Ana i Emir nazdravljaju frazom čestitam i smiju se jutrima s burekom, hladnoj vodi Neretve i danima Mrvice u klinici. Završetak ovdje jeste toplina kuhinje, pjesma i trideset lekcija prijateljstva u sadašnjem vremenu zajedno. Telefonski zvučnici i prozori kafića proslavu čine domaćom jer muzika slavlja danas u sarajevskim domovima živi pored pare kahve ovdje.\n\nMrvica s najbolje stolice pored svjetla prozora tortu gleda profesionalnim zanimanjem cijelo poslijepodne. Kad mrvice s torte tajanstveno nestaju, niko na stolu za proslavu naglas ne krivi mačku za nestanak. Smijeh krađu pretvara u savršen završetak ove knjige, jer okviri putuju kroz šale kao i kroz prodavnice. Ana kaže hvala za sve prijateljima i soba odgovara mekom zajedničkom rečenicom pjesme večeras. Smijeh zbog ukradene torte pripada završetku jer Mrvica dokazuje da bosanska toplina večeras za stolovima uključuje i zadirkivanje porodičnih mačaka.\n\nKućna proslava u Sarajevu uči više od riječi za zabavu za liste na kraju bilježnica kod kuće. Pokazuje bosansko slavlje kao komšije, kahvu, slatku tortu i poštenu zahvalu zajedno u jednoj sobi. Ana piše vidimo se sutra pored čestitke jer jezik sutra nastavlja izvan granica ove knjige učenja. Radost u sadašnjem vremenu i jedna nestašna mačka čine bolji završetak školovanja od svake formalne provjere danas. Jezik sutrašnjeg dana zato počinje za ovim stolom za proslavu, jer prijatelji večeras odlaze s džepnim okvirima umjesto ispitnih papira danas zajedno.",
+    "imageId": "hero-charles-sasha-zimmerman-gets-help-from-louis-stu"
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Party words and remember panels",
-      "body": "Open with torta, slavlje, and čaša so the table feels festive before the first toast. Review volim and želim with party nouns you already know from food and friend lessons. Say Čestitam! To Ana and Emir for finishing Book 1 together at Amira's table. Add pjevati and zajedno when the group sings one chorus from a phone speaker. Keep remember panels short. One frame, one example, one smile, then the next frame. Mrvica circles the torta while Amira warns Ne diraj! With a laugh in her voice. Say each toast line twice, then raise your čaša toward the open window together.",
+      "body": "Remember volim and želim at the party table before any new words crowd the small café room today. Volim ovu zabavu gives Ana one present tense love line for friends, song, and kahva together. Želim vidjeti prijatelje gives the wish line she carried through thirty lessons of Bosnian frames. Torta and čaša sit beside the verbs so celebration nouns stay visible on the table. Glass raising photographs in memory teach toast vocabulary visually, because čestitam lines sound better beside smiling Bosnian faces tonight.\n\nDrill čestitam as the toast answer when glasses rise together in the warm Sarajevo light tonight. Sretan sam danas fits every guest who survived numbers, clinics, flats, and bridge winds this season. Pjevati poslije torte adds the song action that turns eating into a real slavlje here. Each party verb earns one short line before Mrvica eyes the cake with serious intent. Song lines after cake reward thirty lessons of listening, because pjevati turns vocabulary lists into shared Sarajevo joy today.\n\nKeep volim and želim in the present tense beside imam and idemo in the next drill today. The four anchor verbs already carried shops, buses, clinics, and bridges through the whole book. Ana smiles because warm heart verbs make the finale feel like friendship rather than examination. Notebook party words torta and slavlje close alphabetically neat, because celebration nouns deserve final pages in Ana first book. Mrvica licks crumbs from innocent paws slowly, because guilty cat finales taste sweetest after thirty kind lessons together. Friends hug beside café windows at midnight, because hvala za sve sentences sound complete in Bosnian embraces tonight.",
+      "bodyBs": "Zapamtite riječi volim i želim za stolom za proslavu prije nego nove riječi naguraju malu sobu kafića danas. Fraza volim ovu zabavu daje Ani jednu rečenicu ljubavi u sadašnjem vremenu za prijatelje, pjesmu i kahvu zajedno. Fraza želim vidjeti prijatelje daje rečenicu želje koju je nosila kroz trideset lekcija okvira bosanskog jezika. Riječi torta i čaša sjede pored glagola pa imenice za proslavu ostaju vidljive na stolu danas. Fotografije podizanja čaša u sjećanju rječnik nazdravljanja podučavaju vizualno, jer fraze čestitam večeras bolje zvuče pored nasmijanih bosanskih lica danas.\n\nUvježbajte frazu čestitam kao odgovor za nazdravljanje kad se čaše zajedno dižu u toplom sarajevskom svjetlu večeras. Fraza sretan sam danas odgovara svakom gostu koji je ove sezone preživio brojeve, klinike, stanove i vjetrove mosta. Fraza pjevati poslije torte dodaje radnju pjesme koja jedenje ovdje pretvara u pravo slavlje u kafiću. Svaki glagol za proslavu zaslužuje jednu kratku rečenicu prije nego Mrvica tortu pogleda ozbiljnom namjerom. Rečenice pjesme poslije torte nagrađuju trideset lekcija slušanja, jer pjevati liste rječnika danas pretvara u zajedničku sarajevsku radost ovdje.\n\nZadržite riječi volim i želim u sadašnjem vremenu pored riječi imam i idemo u sljedećoj vježbi danas ovdje. Četiri sidrena glagola već su kroz cijelu knjigu nosila prodavnice, autobuse, klinike i mostove u govoru. Ana se smiješi jer topli glagoli srca završetak čine prijateljstvom, a ne provjerom znanja danas. Riječi proslave torta i slavlje u bilježnici abecedno čisto zatvaraju, jer imenice slavlja danas zaslužuju posljednje stranice prve knjige Ane.",
       "tips": [
-        "Reuse molim when you offer cake.",
-        "Keep volim and želim in present lines only.",
-        "Point at torta when you drill imam."
+        "Toast with čestitam and volim ovu zabavu before the torta disappears from the table.",
+        "Wish želim vidjeti prijatelje because thirty lessons began with that friendly frame.",
+        "Keep pjevati after cake because song turns a meal into a real slavlje today."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Book-wide review practice",
-      "body": "Move from party nouns to a fast review practice around Amira's living room. Switch among Koliko košta?, Gdje je?, and Kakvo je vrijeme? As joke questions between friends. Answer with imam, idemo, or radim chunks from earlier lessons without opening any new charts. Emir says Idemo na balkon while Ana asks Gdje je torta and everyone smiles. Mrvica steals the cake and Amira shouts Mrvica, ne! Across the table. Everyone laughs and keeps speaking Bosnian anyway because that is the real graduation test tonight. Try running the whole thing as one victory chain out loud. A toast, a question switch, an answer, a cat shout, hvala, and one more vidimo se.",
+      "body": "Hold imam and idemo lines for glasses, cake, and the walk home at the end of the party tonight. Imam čašu i tortu ovdje describes Ana hands in one present tense celebration picture. Idemo zajedno kući closes the evening without any future tense promise machinery here. Prijatelj ima čašu gives Emir the matching line beside the laughing café table today. Empty plate questions gdje je torta teach review through laughter, because switches learned for keys now hunt a guilty cat.\n\nSwitch quickly with gdje je torta when Mrvica face turns innocent beside the empty plate. The question switch worked in shops for keys and clinics for medicine through the book. Koliko košta torta belongs to the bakery memory, while čestitam belongs to tonight table. Ana switches from price talk to party talk in one laughing present tense breath. Price question memories from bakeries contrast kindly with toast answers, because koliko košta and čestitam belong to different tables today.\n\nFinish the review drill with hvala za sve and vidimo se sutra around the warm table. Those closing phrases carry greetings, thanks, and tomorrow plans from lesson one to today. Friends answer zajedno with soft voices while they put their cups down slowly tonight. Warm closing phrases hvala za sve and vidimo se sutra prove that endings in Bosnian sound like beginnings with friends. Ana notebook closes on torta and slavlje words, because party vocabulary now lives beside greetings from lesson one today. Old town streets home glow gold and quiet, because zajedno steps carry graduation laughter through Sarajevo night air today. Tomorrow greetings will open new scenes naturally, because zdravo and dobar dan now belong to Ana everyday life.",
+      "bodyBs": "Držite rečenice s riječima imam i idemo za čaše, tortu i hodanje kući na kraju proslave večeras ovdje. Fraza imam čašu i tortu ovdje opisuje ruke Ane jednom slikom proslave u sadašnjem vremenu danas u kafiću. Fraza idemo zajedno kući zatvara večer bez ikakvog aparata obećanja u budućem vremenu ovdje u lekciji. Fraza prijatelj ima čašu daje Emiru odgovarajuću rečenicu pored stola u kafiću koji se smije danas. Pitanja o praznom tanjiru gdje je torta ponavljanje podučavaju kroz smijeh, jer prebacivanja naučena za ključeve sada love krivu mačku na stolu.\n\nBrzo prebacite s frazom gdje je torta kad lice Mrvice pored praznog tanjira postane nevino na stolu. Prebacivanje pitanja radilo je u prodavnicama za ključeve i u klinikama za lijekove kroz cijelu knjigu. Pitanje koliko košta torta pripada sjećanju na pekaru, dok fraza čestitam pripada stolu večeras. Ana jednim smijućim dahom u sadašnjem vremenu prebacuje s govora o cijeni na govor o proslavi. Sjećanja na pitanja o cijeni iz pekara ljubazno kontrastiraju s odgovorima nazdravljanja, jer koliko košta i čestitam danas pripadaju različitim stolovima.\n\nZavršite vježbu ponavljanja frazama hvala za sve i vidimo se sutra oko toplog stola u kafiću. Te završne fraze nose pozdrave, zahvale i planove za sutra od prve lekcije do današnjeg dana. Prijatelji mekim glasovima odgovaraju zajedno dok večeras polako spuštaju šolje na sto. Topla završne fraze hvala za sve i vidimo se sutra dokazuju da završeci u bosanskom danas zvuče kao počeci s prijateljima zajedno večeras.",
       "tips": [
-        "Treat review as spoken frames rather than silent reading.",
-        "Use prijatelj when you thank the group.",
-        "End with hvala and vidimo se u Book 2 preview talk."
+        "Say imam čašu today and idemo zajedno kući tonight as table and doorway closers.",
+        "Switch gdje je torta when Mrvica looks innocent beside the empty party plate.",
+        "Close with hvala za sve and vidimo se sutra because endings need warm frames."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A small party and a missing cake",
+      "body": "Amira opens the small café table for the Book 1 slavlje while evening light turns gold over Sarajevo roofs today. Ana brings torta to the centre and says volim ovu zabavu with a tired happy smile for everyone. Emir raises čaša and čestitam Ana on thirty lessons of present tense Bosnian friendship together. Pjevati starts softly from the phone, and neighbours join the song through the open café window tonight. Midnight old town walks home seal the finale gently, because zajedno lines carry friends past quiet café windows in Sarajevo tonight.\n\nMrvica circles the torta with professional interest while the friends trade favourite lesson memories aloud. Volim burek, idemo u Mostar, and kod doktora lines return as jokes around the laughing table. Then crumbs vanish, plates empty, and gdje je torta becomes the funniest question of the whole book. Ana answers with čestitke and hvala za sve because a stolen cake still belongs to a happy finale. Tomorrow real streets await pocket frames, because shops, clinics, flats, and bridges will ask the same present tense today.\n\nBy midnight the friends sing one last zajedno line and walk home through quiet old town streets together. Ana writes vidimo se sutra in her notebook beside torta, slavlje, and čestitam words today. Tomorrow Bosnian continues in real cafés, clinics, flats, and bridges beyond these lesson pages. The first book ends as it began, with greetings, kahva, friends, and one very guilty cat. Guilty cat innocence beside crumbs closes Book 1 perfectly, because laughter is the last grammar lesson every learner remembers. Book 1 frames travel in pockets happily, because volim, želim, imam, and idemo answer real cafés tomorrow morning.",
+      "bodyBs": "Amira danas otvara mali sto u kafiću za slavlje ove knjige dok večernje svjetlo postaje zlatno nad krovovima Sarajeva. Ana donosi tortu u centar i umornim sretnim osmijehom za sve kaže volim ovu zabavu večeras. Emir podiže čašu i Ani čestita trideset lekcija prijateljstva u bosanskom u sadašnjem vremenu zajedno. Pjevati meko počinje s telefona i komšije se večeras kroz otvoren prozor kafića pridružuju pjesmi. Ponoćne šetnje kući starom čaršijom završetak nježno pečate, jer zajedničke rečenice večeras u Sarajevu prijatelje nose pored tihih prozora kafića danas.\n\nMrvica profesionalnim zanimanjem kruži oko torte dok prijatelji naglas razmjenjuju omiljena sjećanja iz lekcija. Rečenice volim burek, idemo u Mostar i kod doktora vraćaju se kao šale oko stola koji se smije. Zatim mrvice nestaju, tanjiri se prazne i pitanje gdje je torta postaje najsmješnije pitanje cijele knjige. Ana odgovara frazama čestitke i hvala za sve jer ukradena torta i dalje pripada sretnom završetku. Sutra prave ulice čekaju džepne okvire, jer prodavnice, klinike, stanovi i mostovi danas će pitati isto sadašnje vrijeme u govoru.\n\nDo ponoći prijatelji pjevaju posljednju zajedničku rečenicu i zajedno hodaju kući tihim ulicama stare čaršije. Ana u bilježnicu danas piše vidimo se sutra pored riječi torta, slavlje i čestitam zajedno. Sutra se bosanski nastavlja u pravim kafićima, klinikama, stanovima i na mostovima izvan stranica ovih lekcija. Prva knjiga završava kako je počela, s pozdravima, kahvom, prijateljima i jednom vrlo krivom mačkom. Nevina kriva mačka pored mrvica savršeno zatvara ovu knjigu, jer je smijeh posljednja lekcija gramatike koju svaki učenik pamti danas.",
+      "tips": [
+        "Place torta in the centre and toast čestitam before Mrvica begins her cake investigation.",
+        "Trade favourite lesson lines aloud because review jokes prove frames live in memory.",
+        "Write vidimo se sutra last because Book 1 ends with a present tense promise home."
       ]
     }
   ],
   "conversation": {
     "title": "Torta nestaje",
-    "setting": "Amira hosts a Book 1 graduation party until Mrvica grabs the cake from the table.",
+    "setting": "A small joyful graduation party at Amira café in Sarajevo with cake, glasses, kahva, and a phone song filling the warm room. Ana, Emir, and friends toast thirty present tense lessons while Mrvica circles the torta with professional interest. Laughter, hvala lines, and one missing cake close the first book together.",
+    "imageId": "conversation-paine-j-archibauld-mckaney-collector-of-whiskers",
     "lines": [
       {
-        "speaker": "Amira",
-        "bosnian": "Dobrodošli na slavlje. Torta je na stolu.",
-        "english": "Welcome to the celebration. The cake is on the table."
-      },
-      {
         "speaker": "Ana",
-        "bosnian": "Čestitam svima. Volim ovu zabavu.",
-        "english": "Congratulations to everyone. I love this party."
+        "bosnian": "Zdravo svima! Volim ovu zabavu sa prijateljima danas.",
+        "english": "Hello everyone! I love this party with friends today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Želim još sok. Imam čašu.",
-        "english": "I want more juice. I have a glass."
-      },
-      {
-        "speaker": "Mrvica",
-        "bosnian": "Mrvica gleda tortu.",
-        "english": "Mrvica watches the cake."
-      },
-      {
-        "speaker": "Mrvica",
-        "bosnian": "Mjau! Imam tortu.",
-        "english": "Meow! I have the cake."
-      },
-      {
-        "speaker": "Emir",
-        "bosnian": "Mrvica je brza! Nema torte!",
-        "english": "Mrvica is fast! There is no cake!"
-      },
-      {
-        "speaker": "Amira",
-        "bosnian": "Mrvica, ne! Ali svi se smiju.",
-        "english": "Mrvica, no! But everyone laughs."
+        "bosnian": "Čestitam Ani na kraju knjige i torti na stolu.",
+        "english": "Congratulations to Ana on finishing the book and on the cake on the table."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Hvala za sve. Idemo dalje zajedno.",
-        "english": "Thank you for everything. We go on together."
+        "bosnian": "Hvala! Imam čašu i želim vidjeti prijatelje danas.",
+        "english": "Thank you! I have a glass and I want to see friends today."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Slavlje je malo i toplo u našem kafiću danas.",
+        "english": "The celebration is small and warm in our café today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Pjevati je lijepo poslije torte sa prijateljima.",
+        "english": "Singing is nice after cake with friends."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Gdje je torta na stolu za proslavu danas?",
+        "english": "Where is the cake on the table for the celebration today?"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Mrvica gleda tortu i smije se sa nama danas.",
+        "english": "Mrvica watches the cake and laughs with us today."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Sretan sam danas sa prijateljima u kafiću zajedno.",
+        "english": "I am happy today with friends at the café together."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Čestitke Ani i hvala za sve prijateljima ovdje.",
+        "english": "Congratulations to Ana and thank you for everything to friends here."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idemo zajedno kući poslije zabave u kafiću večeras.",
+        "english": "We go home together after the party at the café tonight."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Vidimo se sutra u školi i biblioteci zajedno.",
+        "english": "See you tomorrow at school and the library together."
+      },
+      {
+        "speaker": "Amira",
+        "bosnian": "Molim vas pijte kahvu i jedite tortu polako.",
+        "english": "Please drink coffee and eat cake slowly."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala za sve! Bosanski sada živi u srcu.",
+        "english": "Thank you for everything! Bosnian now lives in the heart."
+      },
+      {
+        "speaker": "Mrvica",
+        "bosnian": "Mjau!",
+        "english": "Meow!"
       }
     ]
   },
@@ -252,52 +345,80 @@
     {
       "id": "p1",
       "type": "match",
-      "title": "Match party words",
-      "prompt": "Match each Bosnian party word with its English meaning.",
+      "title": "Match the party words",
+      "prompt": "Match each party word to the English celebration job it does.",
       "items": [
         {
           "left": "torta",
-          "right": "cake"
+          "right": "sweet cake in centre of table"
         },
         {
           "left": "slavlje",
-          "right": "celebration"
+          "right": "small celebration with friends today"
         },
         {
           "left": "čaša",
-          "right": "glass"
+          "right": "glass raised for the toast tonight"
+        },
+        {
+          "left": "pjevati",
+          "right": "to sing after cake with friends"
+        },
+        {
+          "left": "zabava",
+          "right": "fun party in the warm café room"
         },
         {
           "left": "čestitam",
-          "right": "congratulations"
+          "right": "congratulations on finishing book"
+        },
+        {
+          "left": "prijatelj",
+          "right": "kind friend bringing cake today"
         },
         {
           "left": "zajedno",
-          "right": "together"
+          "right": "together around the party table"
         }
       ]
     },
     {
       "id": "p2",
-      "type": "truefalse",
-      "title": "True or false review",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "type": "match",
+      "title": "Match the finale frames",
+      "prompt": "Match each anchor frame to the English move it makes.",
       "items": [
         {
-          "statement": "Volim ovu zabavu means I love this party.",
-          "answer": true
+          "left": "volim",
+          "right": "I like or I love today"
         },
         {
-          "statement": "Mrvica steals the cake.",
-          "answer": true
+          "left": "želim",
+          "right": "I want in present tense wish"
         },
         {
-          "statement": "Idemo means we are going.",
-          "answer": true
+          "left": "imam",
+          "right": "I have glass and cake here"
         },
         {
-          "statement": "Book 1 adds past tense storytelling.",
-          "answer": false
+          "left": "idemo",
+          "right": "we go home together tonight"
+        },
+        {
+          "left": "sretan",
+          "right": "happy with friends at café"
+        },
+        {
+          "left": "hvala za sve",
+          "right": "thank you for everything friends"
+        },
+        {
+          "left": "vidimo se",
+          "right": "see you soon tomorrow plans"
+        },
+        {
+          "left": "čestitke",
+          "right": "congratulations warm party words"
         }
       ]
     }
@@ -305,69 +426,133 @@
   "practice": [
     {
       "id": "pr1",
-      "prompt": "Write the Bosnian for Congratulations!",
-      "hint": "One word.",
-      "answer": "Čestitam!"
+      "prompt": "How do you say 'cake' in Bosnian in this lesson?",
+      "hint": "Begins with t",
+      "answer": "torta"
     },
     {
       "id": "pr2",
-      "prompt": "Write the Bosnian for I love this party.",
-      "hint": "Use Volim ovu zabavu.",
-      "answer": "Volim ovu zabavu."
-    },
-    {
-      "id": "pr3",
-      "prompt": "Write the Bosnian for Where is the cake?",
-      "hint": "Use Gdje je torta?",
-      "answer": "Gdje je torta?"
-    },
-    {
-      "id": "pr4",
-      "prompt": "Write the Bosnian for I have a glass.",
-      "hint": "Use Imam čašu.",
-      "answer": "Imam čašu."
-    },
-    {
-      "id": "pr5",
-      "prompt": "Write the Bosnian for We go on together.",
-      "hint": "Use Idemo dalje zajedno.",
-      "answer": "Idemo dalje zajedno."
-    },
-    {
-      "id": "pr6",
-      "prompt": "Write the Bosnian word for celebration.",
-      "hint": "It begins with slav.",
+      "prompt": "How do you say 'celebration' in Bosnian in this lesson?",
+      "hint": "Begins with s",
       "answer": "slavlje"
     },
     {
+      "id": "pr3",
+      "prompt": "How do you say 'glass' in Bosnian in this lesson?",
+      "hint": "Begins with č",
+      "answer": "čaša"
+    },
+    {
+      "id": "pr4",
+      "prompt": "How do you say 'to sing' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "pjevati"
+    },
+    {
+      "id": "pr5",
+      "prompt": "How do you say 'party or fun' in Bosnian in this lesson?",
+      "hint": "Begins with z",
+      "answer": "zabava"
+    },
+    {
+      "id": "pr6",
+      "prompt": "How do you say 'congratulations' in Bosnian in this lesson?",
+      "hint": "Begins with č",
+      "answer": "čestitam"
+    },
+    {
       "id": "pr7",
-      "prompt": "Write the Bosnian for I want more juice.",
-      "hint": "Use Želim još sok.",
-      "answer": "Želim još sok."
+      "prompt": "How do you say 'friend' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "prijatelj"
     },
     {
       "id": "pr8",
-      "prompt": "Write the Bosnian for The cake is sweet.",
-      "hint": "Use torta and slatka.",
-      "answer": "Torta je slatka."
+      "prompt": "How do you say 'happy or merry' in Bosnian in this lesson?",
+      "hint": "Begins with s",
+      "answer": "sretan"
+    },
+    {
+      "id": "pr9",
+      "prompt": "How do you say 'together' in Bosnian in this lesson?",
+      "hint": "Begins with z",
+      "answer": "zajedno"
+    },
+    {
+      "id": "pr10",
+      "prompt": "How do you say 'I like or I love' in Bosnian in this lesson?",
+      "hint": "Begins with v",
+      "answer": "volim"
+    },
+    {
+      "id": "pr11",
+      "prompt": "How do you say 'I want' in Bosnian in this lesson?",
+      "hint": "Begins with ž",
+      "answer": "želim"
+    },
+    {
+      "id": "pr12",
+      "prompt": "How do you say 'I have' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "imam"
+    },
+    {
+      "id": "pr13",
+      "prompt": "How do you say 'we are going' in Bosnian in this lesson?",
+      "hint": "Begins with i",
+      "answer": "idemo"
+    },
+    {
+      "id": "pr14",
+      "prompt": "How do you say 'dance' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "ples"
+    },
+    {
+      "id": "pr15",
+      "prompt": "How do you say 'gift' in Bosnian in this lesson?",
+      "hint": "Begins with p",
+      "answer": "poklon"
+    },
+    {
+      "id": "pr16",
+      "prompt": "How do you say 'thank you for everything' in Bosnian in this lesson?",
+      "hint": "Begins with h",
+      "answer": "hvala za sve"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Type thank you for everything in Bosnian as one phrase.",
+      "hint": "Closing thanks phrase",
+      "answer": "hvala za sve"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Type see you soon in Bosnian for tomorrow plans.",
+      "hint": "Tomorrow greeting phrase",
+      "answer": "vidimo se"
     }
   ],
   "funFacts": [
     {
       "title": "Book 1 ends in the present",
-      "body": "Graduation night reviews frames without opening past tense storytelling. That matches the Book 1 pedagogy lock learners followed from Lesson 1."
+      "body": "Book 1 ends in the present tense because every graduation sentence at the party table describes today in Sarajevo. Ana says volim ovu zabavu, Emir says čestitam Ani, and Amira pours kahva beside the torta centrepiece. No past tense stories are needed to prove thirty lessons of friendship, cafés, clinics, and bridges together. The present tense party therefore becomes the honest diploma for tourist and expat survival Bosnian. One last čestitke chorus fills the café warmly, because congratulations voices deserve the final present tense line today. Present tense finales reassure beginners because today lines about torta and friends are enough to celebrate honestly together. No examination hall can measure café laughter, because čestitam voices prove thirty lessons survived real Sarajevo evenings today.",
+      "bodyBs": "Ova knjiga završava u sadašnjem vremenu jer svaka rečenica za proslavu za stolom opisuje današnji dan u Sarajevu. Ana kaže volim ovu zabavu, Emir kaže čestitam Ani i Amira pored torte u centru sipa kahvu. Za dokazivanje trideset lekcija prijateljstva, kafića, klinika i mostova zajedno nisu potrebne priče u prošlom vremenu. Proslava u sadašnjem vremenu tako postaje poštena diploma za bosanski za goste i nove stanovnike. Ana čašu podiže posljednja među prijateljima, jer rečenice čestitam večeras u Sarajevu zajedno zaslužuju jedan topao završni nazdravak danas. Prijatelji u ponoć pored prozora kafića zagrljaju se, jer rečenice hvala za sve večeras u bosanskim zagrljajima zvuče potpuno zajedno danas. Završeci u sadašnjem vremenu početnike umiruju jer su današnje rečenice o torti i prijateljima danas dovoljne za pošteno slavlje zajedno ovdje. Nijedna ispitna dvorana ne može izmjeriti smijeh u kafiću, jer glasovi čestitam danas dokazuju da je trideset lekcija preživjelo prave sarajevske večeri."
     },
     {
       "title": "Mrvica keeps comic glue",
-      "body": "The cake heist gives Mrvica a party job without new grammar. Cats and torta are memorable review anchors."
+      "body": "Mrvica keeps comic glue in Book 1 because one guilty cat face can close a serious lesson with laughter. She watches torta from the best chair, circles the party table, and vanishes crumbs without a single spoken defence. Ana asks gdje je torta beside the empty plate, and the whole café understands the joke at once. Comic glue matters in language learning because joyful memory carries frames longer than silent drills. Guilty cat faces teach memory better than drills because gdje je torta questions stick beside laughter and cake crumbs. Comic endings lower fear for Book 2 starters, because one laughing frame can carry a whole week of study home.",
+      "bodyBs": "Mrvica drži komični ljepak u ovoj knjizi jer jedno krivo mačje lice ozbiljnu lekciju može zatvoriti smijehom. Ona tortu gleda s najbolje stolice, kruži oko stola za proslavu i bez ijedne izgovorene odbrane briše mrvice. Ana pored praznog tanjira pita gdje je torta i cijeli kafić odmah razumije šalu u razgovoru. Komični ljepak važan je u učenju jezika jer radosno sjećanje okvire nosi duže od tihih vježbi. Sutra će pozdravi prirodno otvoriti nove scene, jer riječi zdravo i dobar dan danas pripadaju svakodnevnom životu Ane u gradu ovdje. Kriva mačja lica pamćenje podučavaju bolje od vježbi jer pitanja gdje je torta danas pri smijehu i mrvicama torte ostaju u pamćenju učenika. Komični završeci strah spuštaju učenicima koji počinju drugu knjigu, jer jedan smiješni okvir cijelu sedmicu učenja danas može nositi kući."
     },
     {
       "title": "Čestitam fits any toast",
-      "body": "One cheerful čestitam line congratulates friends on language miles. Pair it with hvala for polite celebration."
+      "body": "Čestitam fits any toast in Bosnian because congratulations warm graduations, birthdays, new flats, and healthy cats alike. Emir raises his čaša at the party table and says čestitam Ani for thirty present tense lessons in Sarajevo. Amira answers with čestitke beside the kahva tray, and the word travels from exams to celebrations easily. One small party verb therefore closes the book with the same warmth that greetings opened it. Toast verbs travel from birthdays to graduations because čestitam Ani fits cakes, flats, clinics, and healthy cats alike. Congratulations voices beside kahva trays show learners that celebration Bosnian needs only warm present tense lines.",
+      "bodyBs": "Fraza čestitam odgovara svakom nazdravljanju u bosanskom jer čestitke griju završetke školovanja, rođendane, nove stanove i zdrave mačke podjednako. Emir za stolom za proslavu podiže čašu i Ani kaže čestitam za trideset lekcija u sadašnjem vremenu u Sarajevu. Amira pored tacne s kahvom odgovara frazom čestitke i riječ lako putuje od provjera do proslava u govoru. Jedan mali glagol za proslavu tako knjigu zatvara istom toplinom s kojom su je pozdravi otvorili. Glagoli nazdravljanja putuju od rođendana do završetaka školovanja jer fraza čestitam Ani danas jednako odgovara tortama, stanovima, klinikama i zdravim mačkama. Glasovi čestitki pored tacni s kahvom učenicima pokazuju da bosanski za slavlje danas treba samo tople rečenice u sadašnjem vremenu u govoru."
     },
     {
       "title": "Frames travel better than tables",
-      "body": "Volim, želim, imam, and idemo carried learners through cafés, buses, flats, and Mostar. Tonight they share one table."
+      "body": "Frames travel better than tables in Book 1 because spoken lines such as volim, želim, imam, and idemo survive real cafés. Ana carried the same four verbs through shops, buses, clinics, flats, and the Mostar bridge this season. At the party table they return as jokes, toasts, and thank you lines without any chart in sight. Learners leave with pocket frames that greet neighbours tomorrow in Sarajevo streets and homes. Pocket frames outlast notebooks because volim, želim, imam, and idemo already live in mouths after thirty café lessons. Tomorrow streets will test the same four verbs, because shops and homes ask them before any new grammar appears.",
+      "bodyBs": "Okviri putuju bolje od tabela u ovoj knjizi jer govorne rečenice poput volim, želim, imam i idemo preživljavaju prave kafiće. Ana je ista četiri glagola ove sezone nosila kroz prodavnice, autobuse, klinike, stanove i most u Mostaru. Za stolom za proslavu vraćaju se kao šale, nazdravljanja i rečenice zahvale bez ikakve tabele na vidiku. Učenici odlaze s džepnim okvirima koji sutra pozdravljaju komšije u sarajevskim ulicama i domovima. Džepni okviri nadživljavaju bilježnice jer riječi volim, želim, imam i idemo danas poslije trideset lekcija u kafiću već žive u ustima učenika. Sutra će ulice testirati ista četiri glagola, jer prodavnice i domovi danas pitaju za njih prije nego bilo kakva nova gramatika uopće se pojavi ovdje."
     }
   ],
   "resources": [
@@ -388,245 +573,419 @@
     }
   ],
   "sectionQuiz": {
-    "title": "Lesson 30 section quiz",
+    "title": "Završna proslava section quiz",
     "passPercent": 70,
     "questions": [
       {
         "id": "q1",
-        "question": "What does torta mean?",
+        "question": "What does torta mean in English in this lesson vocabulary?",
         "options": [
-          "Cake",
-          "Glass",
-          "Letter",
-          "Bridge"
+          "cake",
+          "together",
+          "I like or I love",
+          "I want"
         ],
         "correctIndex": 0,
-        "explanation": "Torta means cake.",
+        "explanation": "torta means cake in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q2",
-        "question": "Who steals the cake?",
+        "question": "What does slavlje mean in English in this lesson vocabulary?",
         "options": [
-          "Mrvica",
-          "Landlord",
-          "Professor",
-          "Clerk"
+          "I like or I love",
+          "celebration",
+          "I want",
+          "I have"
         ],
-        "correctIndex": 0,
-        "explanation": "Mrvica steals the cake.",
-        "skill": "dialogue"
+        "correctIndex": 1,
+        "explanation": "slavlje means celebration in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q3",
-        "question": "Which line means I love this party?",
+        "question": "What does čaša mean in English in this lesson vocabulary?",
         "options": [
-          "Volim ovu zabavu.",
-          "Moraš platiti kiriju.",
-          "Neću skočiti!",
-          "Pišem pismo."
+          "I want",
+          "I have",
+          "glass",
+          "we are going"
         ],
-        "correctIndex": 0,
-        "explanation": "Volim ovu zabavu means I love this party.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "čaša means glass in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q4",
-        "question": "What does čestitam mean?",
+        "question": "What does pjevati mean in English in this lesson vocabulary?",
         "options": [
-          "Congratulations",
-          "Goodbye",
-          "Rent",
-          "Jump"
+          "I have",
+          "we are going",
+          "dance",
+          "to sing"
         ],
-        "correctIndex": 0,
-        "explanation": "Čestitam means congratulations.",
+        "correctIndex": 3,
+        "explanation": "pjevati means to sing in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
         "skill": "vocabulary"
       },
       {
         "id": "q5",
-        "question": "Which question asks where the cake is?",
+        "question": "What does zabava mean in English in this lesson vocabulary?",
         "options": [
-          "Gdje je torta?",
-          "Koliko je kirija?",
-          "Gdje radiš?",
-          "Kakvo je vrijeme?"
+          "party or fun",
+          "we are going",
+          "dance",
+          "gift"
         ],
         "correctIndex": 0,
-        "explanation": "Gdje je torta? Asks where the cake is.",
-        "skill": "grammar"
+        "explanation": "zabava means party or fun in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q6",
-        "question": "What civic topic appears in this finale?",
+        "question": "What does čestitam mean in English in this lesson vocabulary?",
         "options": [
-          "Sanctioned Night Wolves still parade with political welcome in Republika Srpska",
-          "All motorcycle clubs are banned nationwide",
-          "Night Wolves only appear in Sarajevo cafés",
-          "EU sanctions dissolved the club worldwide"
+          "dance",
+          "congratulations",
+          "gift",
+          "thank you for everything"
         ],
-        "correctIndex": 0,
-        "explanation": "Despite international sanctions, Night Wolves members continue to appear at Republika Srpska political events.",
-        "skill": "culture"
+        "correctIndex": 1,
+        "explanation": "čestitam means congratulations in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q7",
-        "question": "What does idemo dalje zajedno mean?",
+        "question": "What does prijatelj mean in English in this lesson vocabulary?",
         "options": [
-          "We go on together",
-          "I rent the flat",
-          "The river is cold",
-          "I send a postcard"
+          "gift",
+          "thank you for everything",
+          "friend",
+          "together"
         ],
-        "correctIndex": 0,
-        "explanation": "Idemo dalje zajedno means we go on together.",
-        "skill": "grammar"
+        "correctIndex": 2,
+        "explanation": "prijatelj means friend in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q8",
-        "question": "Which frame means I have?",
+        "question": "What does sretan mean in English in this lesson vocabulary?",
         "options": [
-          "imam",
-          "idem",
-          "skočim",
-          "pišem"
+          "thank you for everything",
+          "together",
+          "I like or I love",
+          "happy or merry"
         ],
-        "correctIndex": 0,
-        "explanation": "Imam means I have.",
-        "skill": "grammar"
+        "correctIndex": 3,
+        "explanation": "sretan means happy or merry in this lesson vocabulary list for today. Use the word in a full present tense sentence with Ana or Emir when you speak.",
+        "skill": "vocabulary"
       },
       {
         "id": "q9",
-        "question": "What tense does Book 1 graduation review use?",
+        "question": "How do you say 'together' in Bosnian in this lesson?",
         "options": [
-          "Present tense only",
-          "Past tense only",
-          "Future tense only",
-          "No verbs"
+          "zajedno",
+          "torta",
+          "zabava",
+          "sretan"
         ],
         "correctIndex": 0,
-        "explanation": "Book 1 stays in the present tense.",
-        "skill": "culture"
+        "explanation": "You say zajedno for together in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
       },
       {
         "id": "q10",
-        "question": "Where is the party hosted?",
+        "question": "How do you say 'I like or I love' in Bosnian in this lesson?",
         "options": [
-          "At Amira's",
-          "On Stari Most",
-          "In the post office",
-          "On a bus"
+          "slavlje",
+          "volim",
+          "čestitam",
+          "zajedno"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say volim for I like or I love in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "How do you say 'I want' in Bosnian in this lesson?",
+        "options": [
+          "čaša",
+          "prijatelj",
+          "želim",
+          "volim"
+        ],
+        "correctIndex": 2,
+        "explanation": "You say želim for I want in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "How do you say 'I have' in Bosnian in this lesson?",
+        "options": [
+          "pjevati",
+          "sretan",
+          "želim",
+          "imam"
+        ],
+        "correctIndex": 3,
+        "explanation": "You say imam for I have in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say 'we are going' in Bosnian in this lesson?",
+        "options": [
+          "idemo",
+          "zabava",
+          "zajedno",
+          "imam"
         ],
         "correctIndex": 0,
-        "explanation": "Amira hosts the graduation party.",
+        "explanation": "You say idemo for we are going in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q14",
+        "question": "How do you say 'dance' in Bosnian in this lesson?",
+        "options": [
+          "čestitam",
+          "ples",
+          "volim",
+          "idemo"
+        ],
+        "correctIndex": 1,
+        "explanation": "You say ples for dance in this lesson today. Say the Bosnian word in a full present tense sentence before you move on.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Ana raises her glass at the finale table. Which wish frame fits her line?",
+        "options": [
+          "Moraš platiti kiriju mjesečno",
+          "Temperatura je visoka ovdje",
+          "Želim vidjeti prijatelje danas",
+          "Pošta je blizu Ferhadije"
+        ],
+        "correctIndex": 2,
+        "explanation": "Želim vidjeti prijatelje carries Ana present tense wish at the party table today. The frame travelled from shops and bridges into the finale celebration.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q16",
+        "question": "Emir holds his glass beside the torta. Which present line describes his hand?",
+        "options": [
+          "Idemo zajedno kući večeras",
+          "Gdje je torta danas",
+          "Koliko košta torta",
+          "Imam čašu i tortu ovdje"
+        ],
+        "correctIndex": 3,
+        "explanation": "Imam čašu describes the glass in hand in one present tense table line. The accusative čašu fits party objects across Book 1.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q17",
+        "question": "Mrvica looks innocent beside the empty plate. Which question switch fits?",
+        "options": [
+          "Gdje je torta na stolu danas",
+          "Šta radiš danas u školi",
+          "Koliko je kirija mjesečno",
+          "Može pogledati stan danas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gdje je torta asks where the cake is beside the empty party plate today. The question switch travelled from keys and medicine into the cake joke.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What does this spoken line mean in English here? Zdravo svima! Volim ovu zabavu sa prijateljima danas.",
+        "options": [
+          "The celebration is small and warm in our café today.",
+          "Hello everyone! I love this party with friends today.",
+          "Mrvica watches the cake and laughs with us today.",
+          "We go home together after the party at the café tonight."
+        ],
+        "correctIndex": 1,
+        "explanation": "The line means Hello everyone! I love this party with friends today. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
         "skill": "dialogue"
+      },
+      {
+        "id": "q19",
+        "question": "What does this spoken line mean in English here? Gdje je torta na stolu za proslavu danas?",
+        "options": [
+          "Congratulations to Ana and thank you for everything to friends here.",
+          "Please drink coffee and eat cake slowly.",
+          "Where is the cake on the table for the celebration today?",
+          "Congratulations to Ana on finishing the book and on the cake on the table."
+        ],
+        "correctIndex": 2,
+        "explanation": "The line means Where is the cake on the table for the celebration today? in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "What does this spoken line mean in English here? Idemo zajedno kući poslije zabave u kafiću večeras.",
+        "options": [
+          "Thank you for everything! Bosnian now lives in the heart.",
+          "Thank you! I have a glass and I want to see friends today.",
+          "Where is the cake on the table for the celebration today?",
+          "We go home together after the party at the café tonight."
+        ],
+        "correctIndex": 3,
+        "explanation": "The line means We go home together after the party at the café tonight. in the lesson dialogue today. Listen for the same Bosnian words when the scene plays again in class.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q21",
+        "question": "What kind of graduation party closes Book 1 in Sarajevo?",
+        "options": [
+          "A small home café slavlje with friends",
+          "A formal university diploma hall",
+          "A mountain picnic above the city",
+          "A silent grammar examination room"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira café hosts a small home slavlje with friends rather than a formal diploma hall today. Kitchen warmth and song mark the end of Book 1 together.",
+        "skill": "culture"
+      },
+      {
+        "id": "q22",
+        "question": "Which comic crime closes the party story for Mrvica?",
+        "options": [
+          "The tram ticket disappears at dawn",
+          "The cake vanishes from the party table",
+          "The clinic medicine spills quietly",
+          "The postcard stamp falls off"
+        ],
+        "correctIndex": 1,
+        "explanation": "The torta vanishes from the party table while Mrvica watches with professional interest. Laughter turns the theft into the perfect present tense ending.",
+        "skill": "culture"
+      },
+      {
+        "id": "q23",
+        "question": "Which four anchor verbs carry the whole finale review?",
+        "options": [
+          "Radim, učim, moraš, and boli",
+          "Vidim, šetamo, pišem, and šaljem",
+          "Volim, želim, imam, and idemo",
+          "Može, kuva, čita, and pjevati"
+        ],
+        "correctIndex": 2,
+        "explanation": "Volim, želim, imam, and idemo anchor the finale review at the café table today. The four frames carried shops, buses, clinics, and bridges.",
+        "skill": "culture"
+      },
+      {
+        "id": "q24",
+        "question": "How does Ana close the first book with friends tonight?",
+        "options": [
+          "With a long past tense speech",
+          "With silent packing of notebooks only",
+          "With a bus ticket to another country",
+          "With hvala za sve and vidimo se sutra"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ana closes with hvala za sve and vidimo se sutra around the warm café table. Present tense thanks carry Bosnian into tomorrow streets and homes.",
+        "skill": "culture"
       }
     ]
   },
   "dictionaryEntries": [
     {
-      "day": 30,
       "bosnian": "torta",
       "english": "cake",
-      "pronunciation": "TOR-ta",
       "partOfSpeech": "noun",
-      "example": "Torta je slatka."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "slavlje",
       "english": "celebration",
-      "pronunciation": "SLAV-lyeh",
       "partOfSpeech": "noun",
-      "example": "Slavlje je veselo."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "čaša",
       "english": "glass",
-      "pronunciation": "CHAH-shah",
       "partOfSpeech": "noun",
-      "example": "Čaša je puna."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "pjevati",
       "english": "to sing",
-      "pronunciation": "PYEH-vah-tee",
       "partOfSpeech": "verb",
-      "example": "Pjevamo zajedno."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "zabava",
       "english": "party or fun",
-      "pronunciation": "zah-BAH-vah",
       "partOfSpeech": "noun",
-      "example": "Zabava je kod Amire."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "čestitam",
       "english": "congratulations",
-      "pronunciation": "ches-tee-TAHM",
       "partOfSpeech": "phrase",
-      "example": "Čestitam!"
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "prijatelj",
       "english": "friend",
-      "pronunciation": "pree-yah-TEL",
       "partOfSpeech": "noun",
-      "example": "Prijatelj je ovdje."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "sretan",
       "english": "happy or merry",
-      "pronunciation": "SREH-tahn",
       "partOfSpeech": "adjective",
-      "example": "Sretan sam danas."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "zajedno",
       "english": "together",
-      "pronunciation": "zah-YED-noh",
       "partOfSpeech": "adverb",
-      "example": "Pijemo zajedno."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "volim",
       "english": "I like or I love",
-      "pronunciation": "VOH-leem",
       "partOfSpeech": "verb form",
-      "example": "Volim ovu tortu."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "želim",
       "english": "I want",
-      "pronunciation": "ZHEH-leem",
       "partOfSpeech": "verb form",
-      "example": "Želim još torte."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "imam",
       "english": "I have",
-      "pronunciation": "EE-mam",
       "partOfSpeech": "verb form",
-      "example": "Imam čašu."
+      "day": 30
     },
     {
-      "day": 30,
       "bosnian": "idemo",
       "english": "we are going",
-      "pronunciation": "EE-deh-moh",
       "partOfSpeech": "phrase",
-      "example": "Idemo na zabavu."
+      "day": 30
+    },
+    {
+      "bosnian": "ples",
+      "english": "dance",
+      "partOfSpeech": "noun",
+      "day": 30
+    },
+    {
+      "bosnian": "poklon",
+      "english": "gift",
+      "partOfSpeech": "noun",
+      "day": 30
+    },
+    {
+      "bosnian": "hvala za sve",
+      "english": "thank you for everything",
+      "partOfSpeech": "phrase",
+      "day": 30
     }
   ],
   "images": [
@@ -651,16 +1010,6 @@
       "credit": "Cat and cake"
     },
     {
-      "id": "friends-toast",
-      "alt": "Polygon painting based on the credited Commons photo. Friends toasting at the finale party.",
-      "localPath": "/images/book1/day-30-friends-toast.png",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wedding_Glasses_%284005789482%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AWedding_Glasses_%284005789482%29.jpg",
-      "author": "Rennett Stowe from USA",
-      "license": "CC BY 2.0",
-      "credit": "Friends toasting"
-    },
-    {
       "id": "civic-night-wolves",
       "alt": "Polygon painting of Night Wolves motorcycles matching the Commons source photo.",
       "localPath": "/images/book1/day-30-civic-night-wolves.png",
@@ -669,6 +1018,66 @@
       "author": "The Presidential Press and Information Office",
       "license": "CC BY 4.0",
       "credit": "Night Wolves motorcycles"
+    },
+    {
+      "id": "hero-1-year-old-birthday-cake-jpg",
+      "alt": "Kilim palette polygon painting of a chocolate birthday cake with a number one candle on a celebration table.",
+      "localPath": "/images/book1/day-30-hero-1-year-old-birthday-cake-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/1_year_old_birthday_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3A1_year_old_birthday_cake.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 3.0",
+      "credit": "1 year old birthday cake.jpg"
+    },
+    {
+      "id": "conversation-dsc-7089-three-friends-laugh-and-toast-over-drin",
+      "alt": "Kilim palette polygon painting of three friends toasting with drinks at a restaurant table in the evening.",
+      "localPath": "/images/book1/day-30-conversation-dsc-7089-three-friends-laugh-and-toast-over-drin.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ADSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg",
+      "author": "PattayaPatrol",
+      "license": "CC BY-SA 4.0",
+      "credit": "DSC 7089 Three friends laugh and toast over drinks during a lively evening dinner at a cozy plant-filled restaurant.jpg"
+    },
+    {
+      "id": "detail-birthday-cake-8973445388-jpg",
+      "alt": "Kilim palette polygon painting of a birthday cake with many lit candles on a table in a dark room.",
+      "localPath": "/images/book1/day-30-detail-birthday-cake-8973445388-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Birthday_cake_%288973445388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ABirthday_cake_%288973445388%29.jpg",
+      "author": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "credit": "Birthday cake (8973445388).jpg"
+    },
+    {
+      "id": "hero-charles-sasha-zimmerman-gets-help-from-louis-stu",
+      "alt": "Kilim palette polygon painting of a birthday cake with candles at the centre of a party table.",
+      "localPath": "/images/book1/day-30-hero-charles-sasha-zimmerman-gets-help-from-louis-stu.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Charles_%22Sasha%22_Zimmerman_gets_help_from_Louis_Stulberg%2C_David_Dubinsky_and_other_friends_blowing_out_a_birthday_candle_on_a_cake_%285279335393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ACharles_%22Sasha%22_Zimmerman_gets_help_from_Louis_Stulberg%2C_David_Dubinsky_and_other_friends_blowing_out_a_birthday_candle_on_a_cake_%285279335393%29.jpg",
+      "author": "Kheel Center",
+      "license": "CC BY 2.0",
+      "credit": "Charles \"Sasha\" Zimmerman gets help from Louis Stulberg, David Dubinsky and other friends blowing out a birthday candle on a cake (5279335393).jpg"
+    },
+    {
+      "id": "conversation-paine-j-archibauld-mckaney-collector-of-whiskers",
+      "alt": "Kilim palette polygon painting of hands raising champagne glasses together in a celebration toast.",
+      "localPath": "/images/book1/day-30-conversation-paine-j-archibauld-mckaney-collector-of-whiskers.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Paine--J_Archibauld_McKaney_collector_of_whiskers.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APaine--J_Archibauld_McKaney_collector_of_whiskers.djvu",
+      "author": "Ralph Delahaye Paine",
+      "license": "Public domain",
+      "credit": "Paine--J Archibauld McKaney collector of whiskers.djvu"
+    },
+    {
+      "id": "detail-american-birthday-cake-jpg",
+      "alt": "Kilim palette polygon painting of a chocolate birthday cake topped with burning candles.",
+      "localPath": "/images/book1/day-30-detail-american-birthday-cake-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/American_Birthday_Cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AAmerican_Birthday_Cake.jpg",
+      "author": "Jurassica Parker",
+      "license": "CC BY-SA 4.0",
+      "credit": "American Birthday Cake.jpg"
     }
   ],
   "imagesNeeded": false,
@@ -763,28 +1172,23 @@
   "canDoChecks": [
     {
       "id": "cd1",
-      "kind": "speak",
-      "prompt": "I can say three Book 1 frames aloud with volim, želim, or imam."
+      "prompt": "Toast with čestitam and say volim ovu zabavu in full present tense party sentences.",
+      "kind": "speak"
     },
     {
       "id": "cd2",
-      "kind": "speak",
-      "prompt": "I can ask one review question with Koliko košta?, Gdje je?, or Kakvo je vrijeme?"
+      "prompt": "Write torta, slavlje, čaša, zabava, čestitam, and zajedno from memory for the finale.",
+      "kind": "write"
     },
     {
       "id": "cd3",
-      "kind": "listen",
-      "prompt": "I can catch one familiar word in the celebration listening clip."
+      "prompt": "Recite naglas četiri sidrena glagola volim, želim, imam i idemo sa prijateljima danas.",
+      "kind": "speak"
     },
     {
       "id": "cd4",
-      "kind": "write",
-      "prompt": "I can write a two-line party toast using lesson vocabulary."
-    },
-    {
-      "id": "cd5",
-      "kind": "speak",
-      "prompt": "I can tell the Mrvica cake story in two present tense sentences."
+      "prompt": "Listen to the party dialogue once and catch every hvala and čestitam line.",
+      "kind": "listen"
     }
   ]
 }

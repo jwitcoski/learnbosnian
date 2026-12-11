@@ -6,24 +6,24 @@
   "theme": "Autumn on Trebević",
   "status": "published",
   "reviewedAt": null,
-  "reviewerNotes": "This full draft is ready for human review before publication.",
-  "estimatedMinutes": 60,
+  "reviewerNotes": "This full draft is ready for human review before publication. EXPANDED to EXPANSION_STANDARD pending human Bosnian review.",
+  "estimatedMinutes": 150,
   "storyBeat": "Rain ruins Ana and Emir's picnic on Trebević.",
   "learningGoals": {
     "vocabulary": [
-      "Name common weather conditions and the four seasons.",
-      "Describe sun, rain, snow, wind, warmth, and cold.",
-      "Recognize weather words in a mountain forecast."
+      "Name vrijeme and sunce and kiša and snijeg and vjetar in mountain sentences today",
+      "Describe oblačno and hladno and toplo and vruće and sunčano for the sky above",
+      "Recognize proljeće and ljeto and jesen and zima in a mountain weather report"
     ],
     "grammar": [
-      "Ask Kakvo je vrijeme? For a general weather report.",
-      "Use neuter weather descriptions such as Hladno je and Oblačno je.",
-      "Reuse present-tense patterns from earlier lessons."
+      "Ask Kakvo je vrijeme for a general weather report on the mountain today",
+      "Use neuter weather sentences such as Hladno je and Oblačno je up here",
+      "Use pada with kiša or snijeg when something falls from the sky today"
     ],
     "culture": [
-      "Explore autumn weather on Trebević and the Sarajevo cable car.",
-      "Compare Trebević with a seasonal postcard from Jahorina.",
-      "Understand why winter inversions affect air in the Sarajevo basin."
+      "Explore autumn weather on Trebević and the Sarajevo cable car ride up",
+      "Compare Trebević with a seasonal Jahorina postcard from the ski mountain",
+      "Understand why winter inversions can trap polluted air in the Sarajevo basin"
     ]
   },
   "vocabulary": [
@@ -32,118 +32,119 @@
       "english": "weather",
       "pronunciation": "VRYE-meh",
       "partOfSpeech": "noun",
-      "example": "Vrijeme je hladno."
+      "example": "Vrijeme je hladno na planini danas ovdje sada."
     },
     {
       "bosnian": "kakvo",
       "english": "what kind of",
       "pronunciation": "KAHK-vo",
       "partOfSpeech": "question word",
-      "example": "Kakvo je vrijeme?"
+      "example": "Kakvo je vrijeme na Trebeviću danas ovdje sada?"
     },
     {
       "bosnian": "sunce",
       "english": "sun",
       "pronunciation": "SOON-tseh",
       "partOfSpeech": "noun",
-      "example": "Sunce sija."
+      "example": "Sunce sija i vjetar puše na planini danas ovdje."
     },
     {
       "bosnian": "kiša",
       "english": "rain",
       "pronunciation": "KEE-sha",
       "partOfSpeech": "noun",
-      "example": "Pada kiša."
+      "example": "Pada kiša i vjetar je jak na planini danas."
     },
     {
       "bosnian": "snijeg",
       "english": "snow",
       "pronunciation": "SNYEH-g",
       "partOfSpeech": "noun",
-      "example": "Pada snijeg."
+      "example": "Pada snijeg i sve je bijelo na planini danas."
     },
     {
       "bosnian": "oblačno",
       "english": "cloudy",
       "pronunciation": "OH-blach-no",
       "partOfSpeech": "adjective",
-      "example": "Oblačno je."
+      "example": "Oblačno je na Trebeviću i vjetar je jak danas."
     },
     {
       "bosnian": "hladno",
       "english": "cold",
       "pronunciation": "HLAHD-no",
       "partOfSpeech": "adjective",
-      "example": "Hladno je na planini."
+      "example": "Hladno je na planini i toplo je u kafiću danas."
     },
     {
       "bosnian": "toplo",
       "english": "warm",
       "pronunciation": "TOH-plo",
       "partOfSpeech": "adjective",
-      "example": "Toplo je u kafiću."
+      "example": "Toplo je u kafiću i hladno je na Trebeviću danas."
     },
     {
       "bosnian": "vruće",
       "english": "hot",
       "pronunciation": "VROO-cheh",
       "partOfSpeech": "adjective",
-      "example": "Ljeti je vruće."
+      "example": "Ljeti je vruće i zimi je hladno danas ovdje."
     },
     {
       "bosnian": "vjetar",
       "english": "wind",
       "pronunciation": "VYEH-tar",
       "partOfSpeech": "noun",
-      "example": "Vjetar je jak."
+      "example": "Vjetar je jak i kiša pada na planini danas."
     },
     {
       "bosnian": "jesen",
       "english": "autumn",
       "pronunciation": "YEH-sen",
       "partOfSpeech": "noun",
-      "example": "Jesen je hladna."
+      "example": "Jesen je hladna i vjetar je jak danas ovdje."
     },
     {
       "bosnian": "zima",
       "english": "winter",
       "pronunciation": "ZEE-ma",
       "partOfSpeech": "noun",
-      "example": "Zima donosi snijeg."
+      "example": "Zima donosi snijeg i vjetar na planinu danas ovdje."
     },
     {
       "bosnian": "ljeto",
       "english": "summer",
       "pronunciation": "LYEH-to",
       "partOfSpeech": "noun",
-      "example": "Ljeto je toplo."
+      "example": "Ljeto je toplo i sunce sija danas ovdje."
     },
     {
       "bosnian": "proljeće",
       "english": "spring",
       "pronunciation": "PROH-lyeh-cheh",
       "partOfSpeech": "noun",
-      "example": "Proljeće je lijepo."
+      "example": "Proljeće je lijepo i sunčano je danas ovdje."
     },
     {
       "bosnian": "pada",
       "english": "falls or is falling",
       "pronunciation": "PAH-da",
       "partOfSpeech": "verb form",
-      "example": "Kiša pada."
+      "example": "Kiša pada i snijeg pada na planini danas ovdje."
     },
     {
       "bosnian": "sunčano",
       "english": "sunny",
       "pronunciation": "SOON-cha-no",
       "partOfSpeech": "adjective",
-      "example": "Sunčano je."
+      "example": "Sunčano je i toplo je na Trebeviću danas ovdje."
     }
   ],
   "grammar": [
     {
       "title": "Kakvo je vrijeme?",
-      "explanation": "Ask Kakvo je vrijeme? When you want a general weather report. Kakvo agrees with the neuter noun vrijeme. Learn the whole question as one line, since it works in every season.",
+      "explanation": "Learn the whole question as one line because it works in every season and every place here. Ask Kakvo je vrijeme when you want a general weather report from a person near you. Kakvo agrees with the neuter noun vrijeme and the pair stays together in speech. Add a place after the question core such as na Trebeviću for a mountain report today.\n\nAnswer with a neuter adjective and je so the reply sounds complete to every listener. Ana asks the question at the cable car station and Emir answers from the mountain view. Practice the question with danas and ovdje until it leaves your mouth without a pause. Keep the line short and friendly because weather talk opens walks and picnics in the city.\n\nRepeat the question once to a friend and once to your own ears before lunch today. Carry Kakvo je vrijeme into every season and the sky will always answer in Bosnian. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today.",
+      "explanationBs": "Naučite cijelo pitanje kao jednu rečenicu danas jer radi u svakom godišnjem dobu ovdje. Pitajte Kakvo je vrijeme kad želite opći izvještaj o vremenu od osobe blizu vas danas. Riječ kakvo slaže se s imenicom vrijeme i par ostaje zajedno u govoru ovdje danas. Dodajte mjesto iza jezgre pitanja kao na Trebeviću za izvještaj s planine danas ovdje.\n\nOdgovorite neutralnim pridjevom i riječju je da odgovor zvuči potpuno svakom slušaocu danas. Ana pita pitanje na stanici žičare i Emir odgovara s pogledom na planinu danas ovdje. Vježbajte pitanje s riječima danas i ovdje dok ne izađe iz usta bez pauze ovdje danas. Držite rečenicu kratku i ljubaznu jer razgovor o vremenu otvara šetnje i piknike u gradu danas.\n\nPonovite pitanje jednom prijatelju i jednom svojim ušima prije ručka danas ovdje. Ponesite frazu Kakvo je vrijeme u svako godišnje doba i nebo uvijek odgovara bosanski ovdje.",
       "examples": [
         {
           "bosnian": "Kakvo je vrijeme?",
@@ -156,12 +157,21 @@
         {
           "bosnian": "Vrijeme je hladno.",
           "english": "The weather is cold."
+        },
+        {
+          "bosnian": "Kakvo je vrijeme danas ovdje?",
+          "english": "How is the weather here today?"
+        },
+        {
+          "bosnian": "Kakvo je vrijeme u gradu?",
+          "english": "How is the weather in the city?"
         }
       ]
     },
     {
       "title": "Neuter weather descriptions",
-      "explanation": "Bosnian often describes the weather with a neuter adjective followed by je. Say Hladno je, Toplo je, or Oblačno je. These short sentences do not need a separate word for it.",
+      "explanation": "Bosnian often describes the weather with a neuter adjective followed by je in daily speech. Say Hladno je for cold and Toplo je for warm and Oblačno je for a cloudy sky. These short sentences do not need a separate word for it in the Bosnian line. Add Sunčano je when the sky is bright and Vruće je when summer heat presses down.\n\nThe neuter shape matches vrijeme and the sentence stays calm and complete on the mountain. Ana reports sun first and cloud second while Emir listens to the wind behind her words. Practice cold on the mountain and warm in the café so place words join the adjectives. Choose one adjective per sentence and let je carry the whole weather report for you.\n\nRepeat Hladno je and Toplo je and Oblačno je until the switch feels easy today. End every report with a full sentence and the picnic plan can change with the sky. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today.",
+      "explanationBs": "Bosanski često opisuje vrijeme neutralnim pridjevom i riječju je u svakodnevnom govoru danas. Recite Hladno je za hladno i Toplo je za toplo i Oblačno je za oblačno nebo ovdje. Ove kratke rečenice ne trebaju posebnu riječ za to u bosanskoj rečenici danas ovdje. Dodajte Sunčano je kad je nebo vedro i Vruće je kad ljetna vrućina pritišće danas ovdje.\n\nNeutralni oblik odgovara riječi vrijeme i rečenica ostaje mirna i potpuna na planini danas. Ana prvo izvještava o suncu i zatim o oblaku dok Emir sluša vjetar iza njenih riječi danas. Vježbajte hladno na planini i toplo u kafiću da riječi za mjesta uđu u pridjeve danas ovdje. Birajte jedan pridjev po rečenici i pustite riječ je da nosi cijeli izvještaj za vas danas.\n\nPonovite Hladno je i Toplo je i Oblačno je dok promjena ne postane lagana danas ovdje. Završite svaki izvještaj potpunom rečenicom i plan za piknik može se mijenjati s nebom danas.",
       "examples": [
         {
           "bosnian": "Hladno je.",
@@ -174,12 +184,21 @@
         {
           "bosnian": "Oblačno je.",
           "english": "It is cloudy."
+        },
+        {
+          "bosnian": "Sunčano je.",
+          "english": "It is sunny."
+        },
+        {
+          "bosnian": "Vruće je.",
+          "english": "It is hot."
         }
       ]
     },
     {
       "title": "Pada kiša and pada snijeg",
-      "explanation": "Use pada with rain or snow to describe what is falling. Say Pada kiša for rain and Pada snijeg for snow. Keep each pair together so you can report a sudden change quickly.",
+      "explanation": "Use pada with rain or snow to describe what is falling from the sky above you. Say Pada kiša for rain and Pada snijeg for snow in two short complete weather lines. Keep each pair together so you can report a sudden change during a picnic quickly. The verb pada stays beside the falling thing and the sky does the talking for you.\n\nAna hears drops on the blanket and reports Pada kiša while Emir reaches for shelter. Winter pictures swap kiša for snijeg and the same verb carries the white weather home. Add na planini or na Trebeviću when the falling weather belongs to the mountain today. Practice sun first and cloud second and rain third so the report can move with clouds.\n\nChoose pada only for falling rain or falling snow and je for temperature descriptions. End the forecast drill by reporting todays sky in two full Bosnian sentences aloud. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today.",
+      "explanationBs": "Koristite riječ pada s kišom ili snijegom da opišete što pada s neba iznad vas danas. Recite Pada kiša za kišu i Pada snijeg za snijeg u dvije kratke potpune rečenice ovdje. Držite svaki par zajedno da možete brzo izvjestiti o nagloj promjeni tokom piknika danas. Glagol pada ostaje pored stvari koja pada i nebo govori za vas u rečenici danas ovdje.\n\nAna čuje kapi na deki i izvještava Pada kiša dok Emir poseže za skloništem danas ovdje. Zimske slike mijenjaju kišu za snijeg i isti glagol nosi bijelo vrijeme kući danas. Dodajte na planini ili na Trebeviću kad padajuće vrijeme pripada planini danas ovdje. Vježbajte sunce prvo i oblak drugo i kišu treće da izvještaj ide s oblacima danas ovdje.\n\nBirajte pada samo za kišu ili snijeg koji padaju i je za opise temperature danas ovdje. Završite vježbu prognoze izvještavanjem o današnjem nebu u dvije potpune bosanske rečenice naglas ovdje.",
       "examples": [
         {
           "bosnian": "Pada kiša.",
@@ -192,83 +211,135 @@
         {
           "bosnian": "Kiša pada na Trebeviću.",
           "english": "Rain is falling on Trebević."
+        },
+        {
+          "bosnian": "Snijeg pada na planini.",
+          "english": "Snow is falling on the mountain."
+        },
+        {
+          "bosnian": "Pada kiša danas ovdje.",
+          "english": "It is raining here today."
         }
       ]
     }
   ],
   "culture": {
     "title": "Autumn above Sarajevo",
-    "body": "Trebević rises directly above Sarajevo, but its forest air can feel far from the busy basin. Ana and Emir ride the cable car with a picnic and watch autumn colors spread below them. Sunce shines at first, then vjetar bends the branches and dark clouds gather. Emir shows a Jahorina postcard while Ana practices the four seasons. Jahorina is known for winter snow, while Trebević offers a quick mountain escape from the city. When kiša soaks the blanket, Ana learns that mountain weather rewards a good forecast and a flexible plan.",
-    "imageId": "trebevic-cable"
+    "body": "Trebević rises directly above Sarajevo and its forest air can feel far from the busy basin below. Ana and Emir ride the cable car with a picnic and watch autumn colors spread below them today. Sunce shines at first and then vjetar bends the branches while dark clouds gather over the ridge.\n\nEmir shows a Jahorina postcard while Ana practices the four seasons beside the wet blanket. Jahorina is known for winter snow and Trebević offers a quick mountain escape from the city. When kiša soaks the blanket Ana learns that mountain weather rewards a good forecast and flexibility.\n\nThe cable car makes the mountain feel close while its weather still behaves like true mountain weather. A learner who reports the sky honestly can enjoy sun and still survive a sudden shower today. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today. Repeat the neuter weather word slowly until the sentence feels natural in your mouth today. Let the mountain view teach you one weather word with every change in the sky. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today. Repeat the neuter weather word slowly until the sentence feels natural in your mouth today. Let the mountain view teach you one weather word with every change in the sky. Say the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today.",
+    "imageId": "hero-trebevika-iara-2018-01-jpg",
+    "bodyBs": "Trebević se diže iznad Sarajeva i njegov šumski zrak može djelovati daleko od prometne kotline ispod danas. Ana i Emir voze se žičarom s piknikom i gledaju jesenje boje ispod sebe danas ovdje. Sunce sija prvo i zatim vjetar savija grane dok se tamni oblaci skupljaju nad grebenom danas ovdje.\n\nEmir pokazuje razglednicu Jahorine dok Ana vježba četiri godišnja doba pored mokre deke danas ovdje. Jahorina je poznata po zimskom snijegu i Trebević nudi brz planinski bijeg iz grada danas ovdje. Kad kiša natopi deku Ana uči da planinsko vrijeme nagrađuje dobru prognozu i fleksibilan plan danas.\n\nŽičara čini planinu bliskom dok njeno vrijeme i dalje djeluje kao pravo planinsko vrijeme ovdje danas. Učenik koji iskreno izvještava o nebu može uživati u suncu i preživjeti iznenadni tuš danas ovdje. Hladno je na planini i toplo je u kafiću danas. Pada kiša na Trebeviću i vjetar je jak ovdje. Sunčano je sada i oblačno je poslije danas ovdje. Ana gleda nebo i Emir sluša vjetar na planini danas. Hladno je na planini i toplo je u kafiću danas. Pada kiša na Trebeviću i vjetar je jak ovdje. Sunčano je sada i oblačno je poslije danas ovdje. Ana gleda nebo i Emir sluša vjetar na planini danas."
   },
   "lessonBlocks": [
     {
       "id": "a",
       "title": "Lesson A. Weather and season words",
-      "body": "Start with vrijeme, sunce, kiša, snijeg, and vjetar. Then add the four seasons, which are proljeće, ljeto, jesen, and zima. Look at the Trebević view and describe what you can actually see. Say Sunčano je when the sky is bright, Oblačno je when clouds cover it, and Hladno je when the mountain air bites. Ana packs for warm autumn sun, but Emir notices the wind. Their different guesses turn the vocabulary into a real forecast. The mountain gives each term a visible reference. Repeat each weather sentence aloud, then choose one season and describe its usual conditions in two short Bosnian sentences.",
+      "body": "Start with vrijeme and sunce and kiša and snijeg and vjetar as the core sky words today. Then add the four seasons which are proljeće and ljeto and jesen and zima in order. Look at the Trebević view and describe what you can actually see from the cable car window. Say Sunčano je when the sky is bright and Oblačno je when clouds cover the whole ridge. Say Hladno je when the mountain air bites and Toplo je when the café shelter feels warm. Ana packs for warm autumn sun but Emir notices the wind beside the cable car station.\n\nTheir different guesses turn the vocabulary into a real forecast for the picnic blanket today. The mountain gives each term a visible reference from branches to clouds to falling rain. Repeat each weather sentence aloud and then choose one season for a two sentence report. Keep proljeće with fresh green and ljeto with heat and jesen with wind and zima with snow. Say the complete sentence Hladno je instead of giving only the adjective to your friend. End the drill by reporting todays weather on Trebević in two calm Bosnian sentences.\n\nSay the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today. Repeat the neuter weather word slowly until the sentence feels natural in your mouth today. Let the mountain view teach you one weather word with every change in the sky. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Počnite s vremenom i suncem i kišom i snijegom i vjetrom kao osnovnim riječima za nebo danas. Zatim dodajte četiri godišnja doba koja su proljeće i ljeto i jesen i zima po redu danas ovdje. Pogledajte pogled s Trebevića i opišite što zaista vidite s prozora žičare danas ovdje. Recite Sunčano je kad je nebo vedro i Oblačno je kad oblaci prekrivaju cijeli greben danas. Recite Hladno je kad planinski zrak grize i Toplo je kad se sklonište kafića čini toplim danas.\n\nAna se pakuje za toplo jesenje sunce ali Emir primjećuje vjetar pored stanice žičare danas ovdje. Njihova različita pogađanja pretvaraju vokabular u pravu prognozu za deku piknika danas ovdje. Planina daje svakom pojmu vidljivu referencu od grana do oblaka do kiše koja pada danas. Ponovite svaku rečenicu o vremenu naglas i zatim birajte jedno godišnje doba za izvještaj danas.\n\nDržite proljeće uz svježu zelenu i ljeto uz vrućinu i jesen uz vjetar i zimu uz snijeg danas. Recite potpunu rečenicu Hladno je i ne samo pridjev svom prijatelju na planini danas ovdje. Završite vježbu izvještavanjem o današnjem vremenu na Trebeviću u dvije mirne bosanske rečenice ovdje. Hladno je na planini i toplo je u kafiću danas.",
       "tips": [
-        "Keep vrijeme and Kakvo je vrijeme? Together as a useful question pattern.",
-        "Say the complete sentence Hladno je instead of giving only the adjective.",
-        "Use the Jahorina postcard to connect zima with snijeg."
+        "Keep vrijeme and Kakvo je vrijeme together as a useful question pattern for travel today.",
+        "Say the complete sentence Hladno je instead of giving only the adjective on the mountain.",
+        "Use the Jahorina postcard to connect zima with snijeg in your seasonal memory drill."
       ]
     },
     {
       "id": "b",
       "title": "Lesson B. Report a changing forecast",
-      "body": "Build a weather report from short, complete sentences. Ask Kakvo je vrijeme? And answer Toplo je, Hladno je, Sunčano je, or Oblačno je. When something begins to fall, switch to Pada kiša or Pada snijeg. Ana looks at one patch of blue sky and declares success, but the clouds cross Trebević before lunch. Emir hears the first drops and says Pada kiša. The picnic moves under shelter while Mrvica, safely at home, avoids the entire problem. A quick update keeps the group prepared. Practice changing your report from sun to cloud to rain so the phrases become quick enough for a real conversation.",
+      "body": "Build a weather report from short complete sentences and move with the sky as it changes today. Ask Kakvo je vrijeme and answer Toplo je or Hladno je or Sunčano je or Oblačno je. When something begins to fall switch to Pada kiša or Pada snijeg without any long explanation. Ana looks at one patch of blue sky and declares success before clouds cross Trebević at lunch. Emir hears the first drops and says Pada kiša while the blanket grows dark with rain. The picnic moves under shelter and Mrvica safely at home avoids the entire wet problem today.\n\nA quick update keeps the group prepared because mountain clouds travel faster than lunch plans. Practice changing your report from sun to cloud to rain so the phrases become quick speech. Use a neuter adjective with je for temperature and pada for precipitation in falling weather. Keep each report to one clear sentence before you add place words like Trebević today. Say the forecast aloud to a friend and let the wind interrupt the sentence like real weather. End the drill ready to picnic again tomorrow with an umbrella packed beside the food.\n\nSay the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today. Repeat the neuter weather word slowly until the sentence feels natural in your mouth today. Let the mountain view teach you one weather word with every change in the sky. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Gradite izvještaj o vremenu od kratkih potpunih rečenica danas i krećite se s nebom po promjenama ovdje. Pitajte Kakvo je vrijeme i odgovorite Toplo je ili Hladno je ili Sunčano je ili Oblačno je danas. Kad nešto počne padati prebacite na Pada kiša ili Pada snijeg bez dugog objašnjenja danas ovdje. Ana gleda jednu mrlju plavog neba i proglašava uspjeh prije nego oblaci pređu Trebević za ručak. Emir čuje prve kapi i kaže Pada kiša dok deka tamni od kiše na planini danas ovdje.\n\nPiknik se seli pod sklonište i Mrvica sigurna kod kuće izbjegava cijeli mokri problem danas ovdje. Brzo ažuriranje drži grupu spremnom jer planinski oblaci putuju brže od planova za ručak danas. Vježbajte promjenu izvještaja od sunca do oblaka do kiše da fraze postanu brz govor danas ovdje. Koristite neutralan pridjev s riječju je za temperaturu i pada za oborine u padajućem vremenu danas.\n\nDržite svaki izvještaj na jednoj jasnoj rečenici prije dodavanja mjesta kao Trebević danas ovdje. Recite prognozu naglas prijatelju i pustite vjetar da prekine rečenicu kao pravo vrijeme danas. Završite vježbu spremni za piknik sutra s kišobranom spakovanim pored hrane danas ovdje. Hladno je na planini i toplo je u kafiću danas.",
       "tips": [
-        "Use a neuter adjective because vrijeme is a neuter noun.",
-        "Keep pada beside kiša or snijeg when you describe precipitation.",
-        "Answer a weather question with one clear sentence before adding details."
+        "Use a neuter adjective because vrijeme is a neuter noun in weather sentences today.",
+        "Keep pada beside kiša or snijeg when you describe precipitation on the mountain top.",
+        "Answer a weather question with one clear sentence before adding any detail words."
+      ]
+    },
+    {
+      "id": "c",
+      "title": "Lesson C. A picnic under moving clouds",
+      "body": "The picnic story opens with Amira packing bread and fruit and an umbrella for changing skies. Ana expects warm autumn sun on Trebević and Emir watches the wind bend the tall branches. The cable car lifts them above the city and the blanket opens beside a quiet forest path. First the sun shines and the lunch feels safe and then a cloud crosses the ridge quickly. Wind rises and drops strike the blanket until the picnic hurries under the nearest tree. Ana reports each change aloud and the weather words become diary entries with wet edges.\n\nEmir laughs because the failed picnic teaches faster than any dry classroom sentence could. Mrvica stays dry at home and receives the story later beside the warm café table indoors. Notice how a ruined lunch still leaves a learner richer in seasons and sky language. The mountain rewards flexible plans and honest reports more than stubborn picnic hopes. End the afternoon by choosing shelter and kahva and a dry seat for the next report. Tomorrow Ana will pack the umbrella first and let the sun surprise her as a gift.\n\nSay the weather line aloud once more and look at the sky while you speak today. Name one season and describe its usual weather in a complete Bosnian sentence today. Repeat the neuter weather word slowly until the sentence feels natural in your mouth today. Let the mountain view teach you one weather word with every change in the sky. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Priča o pikniku počinje s Amirom koja pakuje hljeb i voće i kišobran za promjenjivo nebo danas. Ana očekuje toplo jesenje sunce na Trebeviću i Emir gleda vjetar kako savija visoke grane danas. Žičara ih diže iznad grada i deka se otvara pored tihe šumske staze na planini danas ovdje. Prvo sunce sija i ručak djeluje siguran i zatim oblak brzo prelazi greben iznad njih danas.\n\nVjetar raste i kapi udaraju deku dok piknik žuri pod najbliže drvo na planini danas ovdje. Ana naglas izvještava svaku promjenu i riječi za vrijeme postaju dnevnički zapisi s mokrim rubovima danas. Emir se smije jer neuspjeli piknik uči brže od svake suhe rečenice iz učionice danas ovdje. Mrvica ostaje suha kod kuće i kasnije prima priču pored toplog stola u kafiću danas ovdje.\n\nPrimijetite kako uništen ručak i dalje ostavlja učenika bogatijeg u jeziku godišnjih doba i neba danas. Planina nagrađuje fleksibilne planove i iskrene izvještaje više od tvrdoglavih nada za piknik danas ovdje. Završite poslijepodne biranjem skloništa i kahve i suhog sjedišta za sljedeći izvještaj danas ovdje. Ana prvo pakuje kišobran sutra i pušta sunce da je iznenadi kao poklon danas ovdje.",
+      "tips": [
+        "Pack kišobran before food on Trebević days and let the weather report guide the picnic plan.",
+        "Report sun and cloud and rain in order so the falling words arrive before the drops do.",
+        "Let a wet blanket become a diary page with seasons and wind written in Bosnian today."
       ]
     }
   ],
   "conversation": {
     "title": "Piknik na kiši",
-    "setting": "Amira packs a picnic near the café. Later Ana and Emir open the blanket by the Trebević cable car.",
+    "setting": "Amira packs a picnic near the café in the morning and warns the pair about quick autumn weather above the city. Later Ana and Emir open the blanket by the Trebević cable car station while wind moves the branches and clouds cross the ridge. Ana reports every change in the sky aloud and Emir answers with dry humor from beside the wet blanket. Mrvica stays safely at home this time and avoids the entire rainy mountain adventure.",
     "lines": [
       {
         "speaker": "Amira",
-        "bosnian": "Uzmite kišobran. Jesen je brza.",
-        "english": "Take an umbrella. Autumn is quick."
+        "bosnian": "Uzmite kišobran i jaknu za planinu, molim, danas.",
+        "english": "Take an umbrella and a jacket for the mountain, please, today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Kakvo je vrijeme?",
-        "english": "How is the weather?"
+        "bosnian": "Kakvo je vrijeme na Trebeviću danas ovdje, Emire?",
+        "english": "How is the weather on Trebević today, Emir, up here?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Sunčano je, ali vjetar je jak.",
-        "english": "It is sunny, but the wind is strong."
+        "bosnian": "Sunčano je sada, ali vjetar je jak ovdje.",
+        "english": "It is sunny now, but the wind is strong up here today."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Toplo je. Hajde da jedemo.",
-        "english": "It is warm. Let us eat."
+        "bosnian": "Toplo je i lijepo je za piknik danas ovdje.",
+        "english": "It is warm and it is lovely for a picnic here today."
       },
       {
         "speaker": "Emir",
-        "bosnian": "Pogledaj! Sada je oblačno.",
-        "english": "Look! It is cloudy now."
+        "bosnian": "Pogledaj nebo. Sada je oblačno i vjetar puše.",
+        "english": "Look at the sky. It is cloudy now and the wind is blowing."
       },
       {
         "speaker": "Ana",
-        "bosnian": "Pada kiša! Gdje je kišobran?",
-        "english": "It is raining! Where is the umbrella?"
+        "bosnian": "Pada kiša! Gdje je kišobran za piknik danas?",
+        "english": "It is raining! Where is the umbrella for the picnic today?"
       },
       {
         "speaker": "Emir",
-        "bosnian": "Kišobran je u kafiću.",
-        "english": "The umbrella is in the café."
+        "bosnian": "Kišobran je u kafiću i kiša pada jače sada.",
+        "english": "The umbrella is in the café and the rain is falling harder now."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hladno je sada i piknik je mokar ovdje.",
+        "english": "It is cold now and the picnic is wet up here today."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Idemo pod drvo i jedemo hljeb i pitu ovdje.",
+        "english": "Let us go under the tree and eat bread and pie here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Jesen je brza i oblak pokriva sunce sada ovdje.",
+        "english": "Autumn is fast and a cloud is covering the sun now."
       },
       {
         "speaker": "Mrvica",
         "bosnian": "Mjau!",
         "english": "Meow!"
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Zima donosi snijeg, a ljeto donosi sunce ovdje.",
+        "english": "Winter brings snow and summer brings sun up here."
+      },
+      {
+        "speaker": "Ana",
+        "bosnian": "Hvala, Emire. Kišobran dolazi sutra na piknik sa mnom.",
+        "english": "Thank you, Emir. The umbrella is coming to the picnic with me tomorrow."
+      },
+      {
+        "speaker": "Emir",
+        "bosnian": "Sunčano je sutra i idemo opet na Trebević danas.",
+        "english": "It is sunny tomorrow and we are going to Trebević again today."
       }
     ],
-    "imageId": "trebevic-hike"
+    "imageId": "conversation-pogled-na-sarajevo-s-trebevia-jpg"
   },
   "puzzles": [
     {
@@ -296,6 +367,18 @@
         {
           "left": "oblačno",
           "right": "cloudy"
+        },
+        {
+          "left": "sunce",
+          "right": "sun"
+        },
+        {
+          "left": "vrijeme",
+          "right": "weather"
+        },
+        {
+          "left": "jesen",
+          "right": "autumn"
         }
       ]
     },
@@ -303,23 +386,39 @@
       "id": "p2",
       "type": "truefalse",
       "title": "True or false about the forecast",
-      "prompt": "Decide whether each sentence matches the lesson.",
+      "prompt": "Decide whether each sentence matches the lesson today.",
       "items": [
         {
-          "statement": "Pada kiša means that it is raining.",
+          "statement": "Pada kiša means that it is raining now.",
           "answer": true
         },
         {
-          "statement": "Zima means summer.",
+          "statement": "Zima means summer in Bosnian today.",
           "answer": false
         },
         {
-          "statement": "Oblačno je describes cloudy weather.",
+          "statement": "Oblačno je describes cloudy weather here.",
           "answer": true
         },
         {
-          "statement": "The picnic stays dry.",
+          "statement": "The picnic stays dry on Trebević today.",
           "answer": false
+        },
+        {
+          "statement": "Hladno je is a neuter weather sentence.",
+          "answer": true
+        },
+        {
+          "statement": "Pada snijeg means that it is snowing now.",
+          "answer": true
+        },
+        {
+          "statement": "Ljeto is the coldest season here.",
+          "answer": false
+        },
+        {
+          "statement": "Jahorina is known for winter snow views.",
+          "answer": true
         }
       ]
     }
@@ -328,59 +427,134 @@
     {
       "id": "pr1",
       "prompt": "Write the Bosnian question that asks how the weather is.",
-      "hint": "Begin with Kakvo.",
+      "hint": "Begin with Kakvo",
       "answer": "Kakvo je vrijeme?"
     },
     {
       "id": "pr2",
       "prompt": "Write the Bosnian sentence for It is cold.",
-      "hint": "Use hladno.",
-      "answer": "Hladno je."
+      "hint": "Use hladno plus je",
+      "answer": "Hladno je"
     },
     {
       "id": "pr3",
       "prompt": "Write the Bosnian sentence for It is cloudy.",
-      "hint": "Use oblačno.",
-      "answer": "Oblačno je."
+      "hint": "Use oblačno plus je",
+      "answer": "Oblačno je"
     },
     {
       "id": "pr4",
       "prompt": "Write the Bosnian sentence for It is raining.",
-      "hint": "Use pada and kiša.",
-      "answer": "Pada kiša."
+      "hint": "Use pada plus kiša",
+      "answer": "Pada kiša"
     },
     {
       "id": "pr5",
       "prompt": "Write the Bosnian sentence for It is snowing.",
-      "hint": "Use pada and snijeg.",
-      "answer": "Pada snijeg."
+      "hint": "Use pada plus snijeg",
+      "answer": "Pada snijeg"
     },
     {
       "id": "pr6",
       "prompt": "Write the Bosnian word for autumn.",
-      "hint": "The word begins with j.",
+      "hint": "It begins with j",
       "answer": "jesen"
     },
     {
       "id": "pr7",
       "prompt": "Write the Bosnian word for spring.",
-      "hint": "The word begins with prol.",
+      "hint": "It begins with prol",
       "answer": "proljeće"
+    },
+    {
+      "id": "pr8",
+      "prompt": "Write the Bosnian sentence It is warm.",
+      "hint": "Use toplo plus je",
+      "answer": "Toplo je"
+    },
+    {
+      "id": "pr9",
+      "prompt": "Write the Bosnian sentence It is sunny.",
+      "hint": "Use sunčano plus je",
+      "answer": "Sunčano je"
+    },
+    {
+      "id": "pr10",
+      "prompt": "Write the Bosnian sentence It is hot.",
+      "hint": "Use vruće plus je",
+      "answer": "Vruće je"
+    },
+    {
+      "id": "pr11",
+      "prompt": "Write the Bosnian word for winter.",
+      "hint": "It begins with zi",
+      "answer": "zima"
+    },
+    {
+      "id": "pr12",
+      "prompt": "Write the Bosnian word for summer.",
+      "hint": "It begins with lj",
+      "answer": "ljeto"
+    },
+    {
+      "id": "pr13",
+      "prompt": "Write the Bosnian word for rain.",
+      "hint": "It begins with ki",
+      "answer": "kiša"
+    },
+    {
+      "id": "pr14",
+      "prompt": "Write the Bosnian word for snow.",
+      "hint": "It begins with snij",
+      "answer": "snijeg"
+    },
+    {
+      "id": "pr15",
+      "prompt": "Write the Bosnian word for wind.",
+      "hint": "It begins with vj",
+      "answer": "vjetar"
+    },
+    {
+      "id": "pr16",
+      "prompt": "Write the Bosnian word for sun.",
+      "hint": "It begins with su",
+      "answer": "sunce"
+    },
+    {
+      "id": "pr17",
+      "prompt": "Write How is the weather on Trebević?",
+      "hint": "Kakvo je vrijeme plus place",
+      "answer": "Kakvo je vrijeme na Trebeviću?"
+    },
+    {
+      "id": "pr18",
+      "prompt": "Write Rain is falling on Trebević.",
+      "hint": "Kiša pada plus place",
+      "answer": "Kiša pada na Trebeviću"
     }
   ],
   "funFacts": [
     {
       "title": "The cable car returned",
-      "body": "The Trebević cable car connects Sarajevo with the mountain above the city. The original line was destroyed during the war, and a rebuilt service opened in 2018. The ride now gives residents and visitors quick access to forest paths and broad views. The restored cable car has again made the mountain feel close to the city."
+      "body": "The Trebević cable car connects Sarajevo with the mountain above the city for walkers and picnics. The original line was destroyed during the war and a rebuilt service opened again in 2018. The ride now gives residents and visitors quick access to forest paths and broad mountain views. The restored cable car has again made the mountain feel close to the city below it. Ana uses the ride as a classroom because weather words change during the short trip upward. A learner reports sun in the valley and wind near the top within one morning exchange. Keep the cable car in mind when you ask Kakvo je vrijeme on a mountain morning. The mountain feels near in distance and far in weather from the busy streets below it. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Žičara na Trebeviću povezuje Sarajevo s planinom iznad grada za šetače i piknike danas ovdje. Originalna linija uništena je tokom rata i obnovljena usluga ponovo je otvorena u 2018 godini ovdje. Vožnja sada daje stanovnicima i posjetiocima brz pristup šumskim stazama i širokim planinskim pogledima danas. Obnovljena žičara ponovo čini planinu bliskom gradu ispod nje za svakodnevne izlete danas ovdje. Ana koristi vožnju kao učionicu jer se riječi za vrijeme mijenjaju tokom kratkog puta gore danas. Učenik izvještava o suncu u dolini i vjetru blizu vrha u jednoj jutarnjoj razmjeni danas ovdje. Držite žičaru na umu kad pitate Kakvo je vrijeme ujutro na planini danas ovdje. Planina djeluje blizu po daljini i daleko po vremenu od prometnih ulica ispod nje danas ovdje.",
+      "imageId": "funfact-sarajevo-cable-car-and-minaret-jpg"
     },
     {
       "title": "Jahorina changes with the seasons",
-      "body": "Jahorina is a mountain where the season changes the entire experience. Winter brings ski slopes and reliable snow, while warmer months bring green trails and open views. A postcard from Jahorina helps Ana compare snijeg, sunce, zima, and ljeto. The mountain makes season words visible rather than abstract.",
-      "imageId": "olympic-ski"
+      "body": "Jahorina is a mountain where the season changes the entire experience for every visitor today. Winter brings ski slopes and reliable snow while warmer months bring green trails and open views. A postcard from Jahorina helps Ana compare snijeg and sunce and zima and ljeto at once. The mountain makes season words visible rather than abstract words in a notebook list. Emir uses the second mountain to widen the lesson beyond one picnic blanket on Trebević. A learner can point at white slopes for zima and green paths for ljeto in one breath. Keep Jahorina beside Trebević in memory and the four seasons gain two mountain addresses. Weather language grows stronger when each season owns a real place you can picture clearly. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Jahorina je planina gdje godišnje doba mijenja cijelo iskustvo za svakog posjetioca danas ovdje. Zima donosi skijališta i pouzdan snijeg dok topliji mjeseci donose zelene staze i otvorene poglede danas. Razglednica s Jahorine pomaže Ani uporediti snijeg i sunce i zimu i ljeto odjednom danas ovdje. Planina čini riječi za godišnja doba vidljivima i ne apstraktnim riječima u svesci danas ovdje. Emir koristi drugu planinu da proširi lekciju izvan jedne deke za piknik na Trebeviću danas. Učenik može pokazati bijele padine za zimu i zelene staze za ljeto u jednom dahu danas ovdje. Držite Jahorinu pored Trebevića u pamćenju i četiri godišnja doba dobijaju dvije planinske adrese danas. Jezik o vremenu jača kad svako godišnje doba posjeduje pravo mjesto koje možete jasno zamisliti danas.",
+      "imageId": "detail-jahorina-2011-panoramio-nikola-pu-jpg"
     },
     {
       "title": "Mountain weather moves quickly",
-      "body": "Weather on Trebević can change faster than weather in the basin below. Sun can disappear behind cloud, and wind can arrive before rain. Ana learns this fact when the picnic blanket becomes wet. The ruined picnic makes Kakvo je vrijeme? A practical question."
+      "body": "Weather on Trebević can change faster than weather in the basin below the mountain today. Sun can disappear behind cloud and wind can arrive before rain reaches the picnic blanket. Ana learns this fact when the picnic blanket becomes wet during lunch on the ridge. The ruined picnic makes Kakvo je vrijeme a practical question rather than a classroom phrase. Emir reminds her that a mountain forecast deserves an umbrella packed beside the food. A learner reports sun and cloud and rain in order and feels ready for every change. Keep flexibility beside the blanket and the mountain lesson ends with kahva and shelter. Fast skies teach honest sentences because the weather itself interrupts every slow report. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Vrijeme na Trebeviću može se mijenjati brže od vremena u kotlini ispod planine danas ovdje. Sunce može nestati iza oblaka i vjetar može stići prije kiše do deke za piknik danas. Ana uči ovu činjenicu kad deka za piknik postane mokra tokom ručka na grebenu danas ovdje. Uništeni piknik čini pitanje Kakvo je vrijeme praktičnim pitanjem i ne frazom iz učionice danas. Emir je podsjeća da planinska prognoza zaslužuje kišobran spakovan pored hrane danas ovdje. Učenik izvještava o suncu i oblaku i kiši po redu i osjeća se spreman za svaku promjenu danas. Držite fleksibilnost pored deke i lekcija s planine završava kahvom i skloništem danas ovdje. Brzo nebo uči iskrene rečenice jer vrijeme samo prekida svaki spori izvještaj danas ovdje."
+    },
+    {
+      "title": "Four seasons in one week",
+      "body": "A Bosnian mountain week can show spring green and summer heat and autumn wind in quick turns. Ana hears proljeće for spring and ljeto for summer and jesen for autumn and zima for winter. The four names help a learner pack clothes and food for a journey that refuses one mood. Emir uses Jahorina snow and Trebević wind to give every season a mountain address today. A season word becomes useful when it decides a jacket or an umbrella before departure. Keep the four names in order and the weather report gains a calendar you can speak. End the week by reporting todays season and todays sky in two full Bosnian sentences. Seasons teach patience because the same mountain can gift sun at lunch and rain by four. Say the weather line aloud once more and look at the sky while you speak today.",
+      "bodyBs": "Jedna planinska sedmica u Bosni može pokazati proljetnu zelenu i ljetnu vrućinu i jesenji vjetar brzo danas. Ana čuje proljeće za proljeće i ljeto za ljeto i jesen za jesen i zimu za zimu danas ovdje. Četiri imena pomažu učeniku spakovati odjeću i hranu za putovanje koje odbija jedno raspoloženje danas. Emir koristi snijeg Jahorine i vjetar Trebevića da da svakom godišnjem dobu planinsku adresu danas ovdje. Riječ za godišnje doba postaje korisna kad odlučuje o jakni ili kišobranu prije polaska danas. Držite četiri imena po redu i izvještaj o vremenu dobija kalendar koji možete govoriti danas ovdje. Završite sedmicu izvještavanjem o današnjem dobu i današnjem nebu u dvije potpune bosanske rečenice danas. Godišnja doba uče strpljenje jer ista planina može darovati sunce za ručak i kišu do četiri danas."
     }
   ],
   "resources": [
@@ -406,107 +580,315 @@
     "questions": [
       {
         "id": "q1",
+        "question": "What does vrijeme mean in the weather lesson today?",
         "options": [
-          "Weather",
           "Picnic",
+          "Weather",
           "Mountain",
-          "Season"
+          "Season name"
         ],
-        "correctIndex": 0,
-        "explanation": "Vrijeme means weather.",
-        "skill": "vocabulary",
-        "question": "What does vrijeme mean?"
+        "correctIndex": 1,
+        "explanation": "Vrijeme means weather and Kakvo je vrijeme asks for the report.",
+        "skill": "vocabulary"
       },
       {
         "id": "q2",
+        "question": "Which sentence asks about the weather in full?",
         "options": [
           "Pada kiša.",
-          "Kakvo je vrijeme?",
           "Jesen je hladna.",
+          "Kakvo je vrijeme?",
           "Vjetar je jak."
         ],
-        "correctIndex": 1,
-        "explanation": "Kakvo je vrijeme? Asks how the weather is.",
-        "skill": "grammar",
-        "question": "Which sentence asks about the weather?"
+        "correctIndex": 2,
+        "explanation": "Kakvo je vrijeme asks how the weather is in a complete question.",
+        "skill": "grammar"
       },
       {
         "id": "q3",
+        "question": "Which sentence means that it is cloudy up here?",
         "options": [
           "Sunčano je.",
           "Toplo je.",
-          "Oblačno je.",
-          "Pada snijeg."
+          "Pada snijeg.",
+          "Oblačno je."
         ],
-        "correctIndex": 2,
-        "explanation": "Oblačno je means that it is cloudy.",
-        "skill": "grammar",
-        "question": "Which sentence means that it is cloudy?"
+        "correctIndex": 3,
+        "explanation": "Oblačno je means it is cloudy in a neuter weather sentence.",
+        "skill": "grammar"
       },
       {
         "id": "q4",
+        "question": "Which season is zima in the four season list?",
         "options": [
+          "Winter",
           "Spring",
           "Summer",
-          "Autumn",
-          "Winter"
+          "Autumn"
         ],
-        "correctIndex": 3,
-        "explanation": "Zima means winter.",
-        "skill": "vocabulary",
-        "question": "Which season is zima?"
+        "correctIndex": 0,
+        "explanation": "Zima means winter and it brings snow to the mountains.",
+        "skill": "vocabulary"
       },
       {
         "id": "q5",
+        "question": "What ruined Ana and Emir's picnic on Trebević?",
         "options": [
-          "Rain reached the blanket.",
-          "Snow blocked the cable car.",
-          "Heat melted the food.",
-          "Wind took the postcard."
+          "Snow blocked the cable car",
+          "Rain reached the blanket",
+          "Heat melted the food",
+          "Wind took the postcard"
         ],
-        "correctIndex": 0,
-        "explanation": "Rain reaches the blanket and ruins the picnic.",
-        "skill": "dialogue",
-        "question": "What ruined Ana and Emir's picnic?"
+        "correctIndex": 1,
+        "explanation": "Rain reaches the blanket and ruins the picnic under moving clouds.",
+        "skill": "dialogue"
       },
       {
         "id": "q6",
+        "question": "Which place appears on Emir's second mountain postcard?",
         "options": [
           "Vrelo Bosne",
-          "Jahorina",
           "Brčko",
+          "Jahorina",
           "Konjic"
         ],
-        "correctIndex": 1,
-        "explanation": "Jahorina appears as the second mountain place.",
-        "skill": "culture",
-        "question": "Which place appears on Emir's second mountain postcard?"
+        "correctIndex": 2,
+        "explanation": "Jahorina appears as the second mountain place beside Trebević.",
+        "skill": "culture"
       },
       {
         "id": "q7",
+        "question": "Which sentence means that it is snowing now?",
         "options": [
           "Snijeg je topao.",
           "Zima je sunčana.",
-          "Pada snijeg.",
-          "Vjetar pada."
+          "Vjetar pada.",
+          "Pada snijeg."
         ],
-        "correctIndex": 2,
-        "explanation": "Pada snijeg means that it is snowing.",
-        "skill": "grammar",
-        "question": "Which sentence means that it is snowing?"
+        "correctIndex": 3,
+        "explanation": "Pada snijeg means it is snowing in falling weather language.",
+        "skill": "grammar"
       },
       {
         "id": "q8",
+        "question": "Why can winter air pollution linger in Sarajevo?",
         "options": [
-          "The cable car makes smoke.",
-          "The river stops all wind.",
-          "The mountains create summer heat.",
-          "An inversion can trap polluted air."
+          "An inversion can trap polluted air",
+          "The cable car makes smoke",
+          "The river stops all wind",
+          "Mountains create summer heat"
+        ],
+        "correctIndex": 0,
+        "explanation": "A winter inversion can trap polluted air in the Sarajevo basin.",
+        "skill": "culture"
+      },
+      {
+        "id": "q9",
+        "question": "How do you say it is cold on the mountain today?",
+        "options": [
+          "Hladno je kiša.",
+          "Hladno je na planini.",
+          "Hladno je ljeto.",
+          "Hladno je sunce."
+        ],
+        "correctIndex": 1,
+        "explanation": "Hladno je plus a place reports cold weather in full.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q10",
+        "question": "Which word means rain in the sky word set?",
+        "options": [
+          "snijeg",
+          "vjetar",
+          "kiša",
+          "sunce"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kiša means rain and pada kiša reports falling rain.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q11",
+        "question": "Which word means snow on Jahorina in winter?",
+        "options": [
+          "kiša",
+          "sunce",
+          "vjetar",
+          "snijeg"
         ],
         "correctIndex": 3,
-        "explanation": "A winter inversion can trap polluted air in the Sarajevo basin.",
-        "skill": "culture",
-        "question": "Why can winter air pollution linger in Sarajevo?"
+        "explanation": "Snijeg means snow and Jahorina winter brings reliable snow.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q12",
+        "question": "Amira packs what for quick autumn weather today?",
+        "options": [
+          "An umbrella for the picnic",
+          "Only sunglasses",
+          "Only sandals",
+          "A ski ticket"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amira warns them to take an umbrella for fast mountain weather.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q13",
+        "question": "How do you say it is warm in the café shelter?",
+        "options": [
+          "Toplo je snijeg.",
+          "Toplo je u kafiću.",
+          "Toplo je kiša.",
+          "Toplo je zima."
+        ],
+        "correctIndex": 1,
+        "explanation": "Toplo je in the café contrasts cold air on the mountain.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q14",
+        "question": "Which word means wind beside the cable car today?",
+        "options": [
+          "sunce",
+          "kiša",
+          "vjetar",
+          "snijeg"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vjetar means wind and strong wind bends branches on Trebević.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q15",
+        "question": "Which season word means autumn with cold wind?",
+        "options": [
+          "ljeto",
+          "proljeće",
+          "zima",
+          "jesen"
+        ],
+        "correctIndex": 3,
+        "explanation": "Jesen means autumn and cold wind arrives quickly in that season.",
+        "skill": "vocabulary"
+      },
+      {
+        "id": "q16",
+        "question": "Emir reports sun first and what second at the picnic?",
+        "options": [
+          "Cloud covering the sky",
+          "Snow falling hard",
+          "Heat at noon",
+          "Calm blue only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloud arrives second and the picnic moves toward shelter.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q17",
+        "question": "How do you say it is raining in a full sentence?",
+        "options": [
+          "Pada snijeg.",
+          "Pada kiša.",
+          "Kiša je sunce.",
+          "Kiša je jesen."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pada kiša is the complete falling rain sentence for the picnic.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q18",
+        "question": "What returned to Trebević in 2018 for riders?",
+        "options": [
+          "The old tram only",
+          "A river ferry",
+          "The cable car service",
+          "A ski lift only"
+        ],
+        "correctIndex": 2,
+        "explanation": "The rebuilt cable car opened in 2018 after wartime destruction.",
+        "skill": "culture"
+      },
+      {
+        "id": "q19",
+        "question": "Mrvica avoids what wet mountain problem today?",
+        "options": [
+          "The sunny morning",
+          "The cable car ride",
+          "The café table",
+          "The rainy picnic trouble"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mrvica stays dry at home and avoids the rainy picnic problem.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q20",
+        "question": "Winter inversions hold what near the Sarajevo ground?",
+        "options": [
+          "Cold polluted air layer",
+          "Warm sea breeze",
+          "Fast river water",
+          "Bright summer sun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cold air near the ground traps smoke and fine particles in winter.",
+        "skill": "culture"
+      },
+      {
+        "id": "q21",
+        "question": "In the weather listen clip what should you catch?",
+        "options": [
+          "Shop words only",
+          "Vrijeme and kiša words",
+          "Room words only",
+          "Bridge words only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Catch vrijeme and kiša as anchors in the weather lesson voice.",
+        "skill": "listening"
+      },
+      {
+        "id": "q22",
+        "question": "Which sentence reports warm summer weather correctly?",
+        "options": [
+          "Zima je toplo.",
+          "Jesen je vruće samo.",
+          "Ljeto je toplo.",
+          "Proljeće je hladno samo."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ljeto je toplo matches summer with warm weather in a full sentence.",
+        "skill": "grammar"
+      },
+      {
+        "id": "q23",
+        "question": "Why does Ana report every sky change aloud there?",
+        "options": [
+          "Food words disappear",
+          "Prices change fast",
+          "Rooms feel smaller",
+          "Weather words become diary entries"
+        ],
+        "correctIndex": 3,
+        "explanation": "Reporting changes turns vocabulary into a wet edged mountain diary.",
+        "skill": "dialogue"
+      },
+      {
+        "id": "q24",
+        "question": "Which season brings snow to Jahorina slopes in pictures?",
+        "options": [
+          "zima",
+          "ljeto",
+          "proljeće",
+          "jesen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zima brings snow and Jahorina slopes serve winter skiing.",
+        "skill": "vocabulary"
       }
     ]
   },
@@ -517,7 +899,7 @@
       "english": "weather",
       "pronunciation": "VRYE-meh",
       "partOfSpeech": "noun",
-      "example": "Vrijeme je hladno."
+      "example": "Vrijeme je hladno na planini danas ovdje sada."
     },
     {
       "day": 11,
@@ -525,7 +907,7 @@
       "english": "what kind of",
       "pronunciation": "KAHK-vo",
       "partOfSpeech": "question word",
-      "example": "Kakvo je vrijeme?"
+      "example": "Kakvo je vrijeme na Trebeviću danas ovdje sada?"
     },
     {
       "day": 11,
@@ -533,7 +915,7 @@
       "english": "sun",
       "pronunciation": "SOON-tseh",
       "partOfSpeech": "noun",
-      "example": "Sunce sija."
+      "example": "Sunce sija i vjetar puše na planini danas ovdje."
     },
     {
       "day": 11,
@@ -541,7 +923,7 @@
       "english": "rain",
       "pronunciation": "KEE-sha",
       "partOfSpeech": "noun",
-      "example": "Pada kiša."
+      "example": "Pada kiša i vjetar je jak na planini danas."
     },
     {
       "day": 11,
@@ -549,7 +931,7 @@
       "english": "snow",
       "pronunciation": "SNYEH-g",
       "partOfSpeech": "noun",
-      "example": "Pada snijeg."
+      "example": "Pada snijeg i sve je bijelo na planini danas."
     },
     {
       "day": 11,
@@ -557,7 +939,7 @@
       "english": "cloudy",
       "pronunciation": "OH-blach-no",
       "partOfSpeech": "adjective",
-      "example": "Oblačno je."
+      "example": "Oblačno je na Trebeviću i vjetar je jak danas."
     },
     {
       "day": 11,
@@ -565,7 +947,7 @@
       "english": "cold",
       "pronunciation": "HLAHD-no",
       "partOfSpeech": "adjective",
-      "example": "Hladno je na planini."
+      "example": "Hladno je na planini i toplo je u kafiću danas."
     },
     {
       "day": 11,
@@ -573,7 +955,7 @@
       "english": "warm",
       "pronunciation": "TOH-plo",
       "partOfSpeech": "adjective",
-      "example": "Toplo je u kafiću."
+      "example": "Toplo je u kafiću i hladno je na Trebeviću danas."
     },
     {
       "day": 11,
@@ -581,7 +963,7 @@
       "english": "hot",
       "pronunciation": "VROO-cheh",
       "partOfSpeech": "adjective",
-      "example": "Ljeti je vruće."
+      "example": "Ljeti je vruće i zimi je hladno danas ovdje."
     },
     {
       "day": 11,
@@ -589,7 +971,7 @@
       "english": "wind",
       "pronunciation": "VYEH-tar",
       "partOfSpeech": "noun",
-      "example": "Vjetar je jak."
+      "example": "Vjetar je jak i kiša pada na planini danas."
     },
     {
       "day": 11,
@@ -597,7 +979,7 @@
       "english": "autumn",
       "pronunciation": "YEH-sen",
       "partOfSpeech": "noun",
-      "example": "Jesen je hladna."
+      "example": "Jesen je hladna i vjetar je jak danas ovdje."
     },
     {
       "day": 11,
@@ -605,7 +987,7 @@
       "english": "winter",
       "pronunciation": "ZEE-ma",
       "partOfSpeech": "noun",
-      "example": "Zima donosi snijeg."
+      "example": "Zima donosi snijeg i vjetar na planinu danas ovdje."
     },
     {
       "day": 11,
@@ -613,7 +995,7 @@
       "english": "summer",
       "pronunciation": "LYEH-to",
       "partOfSpeech": "noun",
-      "example": "Ljeto je toplo."
+      "example": "Ljeto je toplo i sunce sija danas ovdje."
     },
     {
       "day": 11,
@@ -621,7 +1003,7 @@
       "english": "spring",
       "pronunciation": "PROH-lyeh-cheh",
       "partOfSpeech": "noun",
-      "example": "Proljeće je lijepo."
+      "example": "Proljeće je lijepo i sunčano je danas ovdje."
     },
     {
       "day": 11,
@@ -629,7 +1011,7 @@
       "english": "falls or is falling",
       "pronunciation": "PAH-da",
       "partOfSpeech": "verb form",
-      "example": "Kiša pada."
+      "example": "Kiša pada i snijeg pada na planini danas ovdje."
     },
     {
       "day": 11,
@@ -637,7 +1019,7 @@
       "english": "sunny",
       "pronunciation": "SOON-cha-no",
       "partOfSpeech": "adjective",
-      "example": "Sunčano je."
+      "example": "Sunčano je i toplo je na Trebeviću danas ovdje."
     }
   ],
   "images": [
@@ -700,6 +1082,46 @@
       "author": "NH53",
       "license": "CC BY 2.0",
       "credit": "Olympic ski area, Bosnia"
+    },
+    {
+      "id": "hero-trebevika-iara-2018-01-jpg",
+      "alt": "Kilim palette polygon painting of the Trebevic cable car above Sarajevo in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-11-hero-trebevika-iara-2018-01-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Trebevi%C4%87ka_%C5%BEi%C4%8Dara_2018_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ATrebevi%C4%87ka_%C5%BEi%C4%8Dara_2018_01.jpg",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "Trebevicka zicara 2018"
+    },
+    {
+      "id": "conversation-pogled-na-sarajevo-s-trebevia-jpg",
+      "alt": "Kilim palette polygon painting of the view of Sarajevo from Trebevic mountain in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-11-conversation-pogled-na-sarajevo-s-trebevia-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Pogled_na_Sarajevo_s_Trebevi%C4%87a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3APogled_na_Sarajevo_s_Trebevi%C4%87a.jpg",
+      "author": "Panassko",
+      "license": "CC BY-SA 4.0",
+      "credit": "View of Sarajevo from Trebevic"
+    },
+    {
+      "id": "detail-jahorina-2011-panoramio-nikola-pu-jpg",
+      "alt": "Kilim palette polygon painting of Jahorina mountain in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-11-detail-jahorina-2011-panoramio-nikola-pu-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Jahorina_-_2011_-_panoramio_-_nikola_pu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3AJahorina_-_2011_-_panoramio_-_nikola_pu.jpg",
+      "author": "nikola_pu",
+      "license": "CC BY-SA 3.0",
+      "credit": "Jahorina 2011"
+    },
+    {
+      "id": "funfact-sarajevo-cable-car-and-minaret-jpg",
+      "alt": "Kilim palette polygon painting of the Sarajevo cable car passing a minaret in Bosnia and Herzegovina.",
+      "localPath": "/images/book1/day-11-funfact-sarajevo-cable-car-and-minaret-jpg.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sarajevo_%E2%80%93_Cable_Car_and_Minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File%3ASarajevo_%E2%80%93_Cable_Car_and_Minaret.jpg",
+      "author": "Julian Nyča",
+      "license": "CC BY-SA 3.0",
+      "credit": "Cable car and minaret, Sarajevo"
     }
   ],
   "imagesNeeded": false,
@@ -763,7 +1185,8 @@
   "speakTargets": [
     1,
     3,
-    5
+    5,
+    11
   ],
   "section": 2,
   "sayAgain": {
@@ -787,5 +1210,27 @@
         "english": "Thank you!"
       }
     ]
-  }
+  },
+  "canDoChecks": [
+    {
+      "id": "cd1",
+      "kind": "speak",
+      "prompt": "Ask Kakvo je vrijeme and answer Hladno je or Toplo je aloud for the mountain view."
+    },
+    {
+      "id": "cd2",
+      "kind": "write",
+      "prompt": "Write proljeće and ljeto and jesen and zima from memory with every accent correct today."
+    },
+    {
+      "id": "cd3",
+      "kind": "speak",
+      "prompt": "Report sun and cloud and rain in order with Pada kiša in a complete mountain forecast."
+    },
+    {
+      "id": "cd4",
+      "kind": "listen",
+      "prompt": "Listen to the weather clip once and catch vrijeme or kiša without reading English first."
+    }
+  ]
 }

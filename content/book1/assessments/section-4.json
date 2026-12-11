@@ -6,7 +6,7 @@
   "coversDays": [22, 23, 24, 25, 26, 27, 28, 29, 30],
   "title": "Section 4 test",
   "titleEn": "Section 4 test · Travel and longer stay",
-  "intro": "Lessons 22 to 30. Three short parts: match words, fill a gap, then finish a conversation. Pass with 70% or higher.",
+  "intro": "Lessons 22 to 30. This test has 36 questions in three parts of 12 and takes about twenty minutes. Pass with 70% or higher.",
   "passPercent": 70,
   "parts": [
     {
@@ -42,7 +42,7 @@
       "question": "radim",
       "options": ["you work", "I work", "he walks", "we rent"],
       "correctIndex": 1,
-      "explanation": "Radim means I work or I do.",
+      "explanation": "Radim means I work or I do something today.",
       "skill": "vocabulary",
       "remediationDay": 23
     },
@@ -110,12 +110,7 @@
       "id": "q9",
       "part": "talk",
       "question": "Emir: Šta radiš? Market seller: _____.",
-      "options": [
-        "Prodajem voće na pijaci.",
-        "Šaljem kiriju.",
-        "Idemo na doktor.",
-        "Torta je Neretva."
-      ],
+      "options": ["Prodajem voće na pijaci.", "Šaljem kiriju.", "Idemo na doktor.", "Torta je Neretva."],
       "correctIndex": 0,
       "explanation": "Šta radiš? about a job. Prodajem voće na pijaci means I sell fruit at the market.",
       "skill": "dialogue",
@@ -125,12 +120,7 @@
       "id": "q10",
       "part": "talk",
       "question": "Doctor: Šta je problem? Ana: _____.",
-      "options": [
-        "Boli me glava.",
-        "Šetamo kiriju.",
-        "Radim Stari Most.",
-        "Šaljem planinu."
-      ],
+      "options": ["Boli me glava.", "Šetamo kiriju.", "Radim Stari Most.", "Šaljem planinu."],
       "correctIndex": 0,
       "explanation": "Boli me glava means my head hurts. That is a clinic complaint.",
       "skill": "dialogue",
@@ -140,12 +130,7 @@
       "id": "q11",
       "part": "talk",
       "question": "Landlord: Izvoli. Ovo je kuhinja. Ana: _____.",
-      "options": [
-        "Koliko je kirija?",
-        "Boli me Neretva.",
-        "Šetamo glavu.",
-        "Prodajem školu."
-      ],
+      "options": ["Koliko je kirija?", "Boli me Neretva.", "Šetamo glavu.", "Prodajem školu."],
       "correctIndex": 0,
       "explanation": "After a flat tour, Koliko je kirija? asks how much the rent is.",
       "skill": "dialogue",
@@ -155,14 +140,279 @@
       "id": "q12",
       "part": "talk",
       "question": "Amira: Živjeli! Ana: _____.",
-      "options": [
-        "Živjeli! Hvala na torti.",
-        "Boli me pijaca.",
-        "Moraš platiti Mostar.",
-        "Šaljem apoteku."
-      ],
+      "options": ["Živjeli! Hvala na torti.", "Boli me pijaca.", "Moraš platiti Mostar.", "Šaljem apoteku."],
       "correctIndex": 0,
       "explanation": "Živjeli is a toast. You toast back, then thank her for the cake.",
+      "skill": "dialogue",
+      "remediationDay": 30
+    },
+    {
+      "id": "q13",
+      "part": "match",
+      "question": "vidim",
+      "options": ["I see", "I walk", "I work", "I send"],
+      "correctIndex": 0,
+      "explanation": "Vidim means I see something in front of me right now.",
+      "skill": "vocabulary",
+      "remediationDay": 22
+    },
+    {
+      "id": "q14",
+      "part": "match",
+      "question": "jezero",
+      "options": ["river", "mountain", "lake", "forest"],
+      "correctIndex": 2,
+      "explanation": "Jezero means lake and it sits in the nature vocabulary set.",
+      "skill": "vocabulary",
+      "remediationDay": 24
+    },
+    {
+      "id": "q15",
+      "part": "match",
+      "question": "lijek",
+      "options": ["doctor", "pharmacy", "medicine", "help"],
+      "correctIndex": 2,
+      "explanation": "Lijek means medicine that you get at the pharmacy for pain.",
+      "skill": "vocabulary",
+      "remediationDay": 25
+    },
+    {
+      "id": "q16",
+      "part": "match",
+      "question": "ključ",
+      "options": ["lock", "contract", "furniture", "key"],
+      "correctIndex": 3,
+      "explanation": "Ključ means key and it opens the door of the flat.",
+      "skill": "vocabulary",
+      "remediationDay": 26
+    },
+    {
+      "id": "q17",
+      "part": "match",
+      "question": "kancelarija",
+      "options": ["library", "office", "schedule", "colleague"],
+      "correctIndex": 1,
+      "explanation": "Kancelarija means office where Emir and his colleague work today.",
+      "skill": "vocabulary",
+      "remediationDay": 27
+    },
+    {
+      "id": "q18",
+      "part": "match",
+      "question": "pismo",
+      "options": ["postcard", "stamp", "letter", "envelope"],
+      "correctIndex": 2,
+      "explanation": "Pismo means letter and you write it to your family at home.",
+      "skill": "vocabulary",
+      "remediationDay": 29
+    },
+    {
+      "id": "q19",
+      "part": "match",
+      "question": "razglednica",
+      "options": ["envelope", "postcard", "address", "message"],
+      "correctIndex": 1,
+      "explanation": "Razglednica means postcard and tourists send it from a trip.",
+      "skill": "vocabulary",
+      "remediationDay": 29
+    },
+    {
+      "id": "q20",
+      "part": "match",
+      "question": "slavlje",
+      "options": ["cake", "glass", "celebration", "party song"],
+      "correctIndex": 2,
+      "explanation": "Slavlje means celebration and friends gather together for the party.",
+      "skill": "vocabulary",
+      "remediationDay": 30
+    },
+    {
+      "id": "q21",
+      "part": "gap",
+      "question": "Vidim _____.",
+      "options": ["džamija", "džamije", "džamiji", "džamiju"],
+      "correctIndex": 3,
+      "explanation": "Vidim džamiju uses the object form after vidim for the mosque.",
+      "skill": "grammar",
+      "remediationDay": 22
+    },
+    {
+      "id": "q22",
+      "part": "gap",
+      "question": "Emir _____ danas.",
+      "options": ["radim", "radiš", "radi", "radimo"],
+      "correctIndex": 2,
+      "explanation": "Emir radi matches the he form with Emir as the subject here.",
+      "skill": "grammar",
+      "remediationDay": 23
+    },
+    {
+      "id": "q23",
+      "part": "gap",
+      "question": "Planina je _____.",
+      "options": ["visok", "visoko", "visoka", "visoke"],
+      "correctIndex": 2,
+      "explanation": "Planina je visoka agrees because planina is a feminine noun here.",
+      "skill": "grammar",
+      "remediationDay": 24
+    },
+    {
+      "id": "q24",
+      "part": "gap",
+      "question": "Boli me _____.",
+      "options": ["stomaka", "stomaku", "stomakom", "stomak"],
+      "correctIndex": 3,
+      "explanation": "Boli me stomak names the stomach as the subject that hurts Ana.",
+      "skill": "grammar",
+      "remediationDay": 25
+    },
+    {
+      "id": "q25",
+      "part": "gap",
+      "question": "Ovo je _____.",
+      "options": ["kuhinje", "kuhinji", "kuhinju", "kuhinja"],
+      "correctIndex": 3,
+      "explanation": "Ovo je kuhinja names the kitchen with the subject form after je.",
+      "skill": "grammar",
+      "remediationDay": 26
+    },
+    {
+      "id": "q26",
+      "part": "gap",
+      "question": "Ana _____ u biblioteci.",
+      "options": ["učim", "učiš", "uči", "učimo"],
+      "correctIndex": 2,
+      "explanation": "Ana uči matches the she form with Ana as the subject here.",
+      "skill": "grammar",
+      "remediationDay": 27
+    },
+    {
+      "id": "q27",
+      "part": "gap",
+      "question": "Stari most je _____.",
+      "options": ["visoka", "visoko", "visoke", "visok"],
+      "correctIndex": 3,
+      "explanation": "Stari most je visok agrees because most is a masculine noun here.",
+      "skill": "grammar",
+      "remediationDay": 28
+    },
+    {
+      "id": "q28",
+      "part": "gap",
+      "question": "Pada kiša, _____ idemo kući.",
+      "options": ["kod", "na", "zato", "u"],
+      "correctIndex": 2,
+      "explanation": "Zato gives the reason that rain is falling and they go home.",
+      "skill": "grammar",
+      "remediationDay": 29
+    },
+    {
+      "id": "q29",
+      "part": "talk",
+      "question": "Emir: Šta vidiš sada, Ana? Ana: _____",
+      "options": [
+        "Vidim kiriju i ključ.",
+        "Vidim tortu na stolu.",
+        "Vidim lijepu džamiju i staru kulu.",
+        "Šaljem pismo porodici."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana names the mosque and tower that she sees in Travnik now.",
+      "skill": "dialogue",
+      "remediationDay": 22
+    },
+    {
+      "id": "q30",
+      "part": "talk",
+      "question": "Ana: Šta radiš danas, Emire? Emir: _____. Posao je u kancelariji.",
+      "options": [
+        "Učim u školi danas.",
+        "Radim danas. Posao je dobar.",
+        "Šetam pored rijeke.",
+        "Pišem pismo za porodicu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Emir says he works today and his job is in the office.",
+      "skill": "dialogue",
+      "remediationDay": 23
+    },
+    {
+      "id": "q31",
+      "part": "talk",
+      "question": "Emir: Koja je veća, Una ili jezero? Ana: _____",
+      "options": ["Jezero je veće.", "Planina je veća.", "Una je veća.", "Rijeka je hladna."],
+      "correctIndex": 2,
+      "explanation": "Una is the bigger river so Ana chooses Una for the comparison.",
+      "skill": "dialogue",
+      "remediationDay": 24
+    },
+    {
+      "id": "q32",
+      "part": "talk",
+      "question": "Doktor: Imaš li temperaturu? Ana: _____",
+      "options": [
+        "Nemam temperaturu. Imam tortu.",
+        "Imam temperaturu. Boli me glava.",
+        "Kirija je visoka.",
+        "Šaljem pismo danas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana confirms the fever and says her head hurts today.",
+      "skill": "dialogue",
+      "remediationDay": 25
+    },
+    {
+      "id": "q33",
+      "part": "talk",
+      "question": "Ana: Može? Mogu pogledati kuhinju? Landlord: _____",
+      "options": [
+        "Može. Ovo je kupatilo.",
+        "Kirija je mjesečno.",
+        "Može. Izvoli, ovo je kuhinja.",
+        "Stan je sunčan danas."
+      ],
+      "correctIndex": 2,
+      "explanation": "The landlord says yes and shows Ana the kitchen in the flat.",
+      "skill": "dialogue",
+      "remediationDay": 26
+    },
+    {
+      "id": "q34",
+      "part": "talk",
+      "question": "Emir: Idemo bliže. Želim vidjeti Neretvu. Ana: _____",
+      "options": [
+        "Rijeka je topla danas.",
+        "Šaljem razglednicu danas.",
+        "Idemo. Rijeka je hladna danas.",
+        "Kirija je visoka danas."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ana agrees to go closer and she describes the cold river.",
+      "skill": "dialogue",
+      "remediationDay": 28
+    },
+    {
+      "id": "q35",
+      "part": "talk",
+      "question": "Ana: Gdje je pošta? Emir: _____",
+      "options": ["Pošta je hladna.", "Razglednica je u pošti.", "Pismo je za porodicu.", "Pošta je blizu."],
+      "correctIndex": 3,
+      "explanation": "Emir answers the where question by saying the post office is near.",
+      "skill": "dialogue",
+      "remediationDay": 29
+    },
+    {
+      "id": "q36",
+      "part": "talk",
+      "question": "Amira: Dobrodošli na slavlje! Ana: _____",
+      "options": [
+        "Hvala! Idem u apoteku.",
+        "Hvala! Torta je slatka.",
+        "Hvala! Šaljem pismo.",
+        "Hvala! Kirija je visoka."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ana thanks Amira and praises the sweet cake at the celebration.",
       "skill": "dialogue",
       "remediationDay": 30
     }
