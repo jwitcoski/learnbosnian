@@ -134,7 +134,7 @@ def download(filepath_url: str, dest: Path, retries: int = 6) -> None:
 
 def polygonize(source: Path, dest: Path) -> None:
     subprocess.run(
-        [sys.executable, str(POLYGONIZE), str(source), str(dest)],
+        [sys.executable, str(POLYGONIZE), str(source), str(dest), "--kilim", "--cols", "320"],
         check=True,
     )
 
