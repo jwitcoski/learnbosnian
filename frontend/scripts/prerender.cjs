@@ -18,15 +18,6 @@ const puppeteer = require("puppeteer");
 const BUILD_DIR = path.resolve(__dirname, "../build");
 const SITE_ORIGIN = "https://howtospeakbosnian.com";
 const CONCURRENCY = 4;
-const BLOCKED_HOSTS = [
-  "googlesyndication.com",
-  "googletagmanager.com",
-  "google-analytics.com",
-  "doubleclick.net",
-  "googleadservices.com",
-  "adservice.google.com",
-];
-
 const MIME = {
   ".html": "text/html; charset=utf-8",
   ".js": "application/javascript",
@@ -98,6 +89,43 @@ function truncate(text, max = 160) {
   return `${text.slice(0, max - 3).replace(/\s+\S*$/, "")}…`;
 }
 
+function routeMetadata(routePath) {
+  const match = routePath.match(/^\/learn\/book\/([23])(?:\/lesson\/(\d+)|\/test\/section\/(\d+)|\/test\/(final))?$/);
+  const readJson = (...parts) =>
+    JSON.parse(fs.readFileSync(path.join(__dirname, "../src/data", ...parts), "utf8"));
+  if (match) {
+    const [, book, day, section, final] = match;
+    if (day) {
+      const chapter = readJson(`book${book}`, `day-${day.padStart(2, "0")}`, "chapter.json");
+      return {
+        title: `Book ${book} Lesson ${day}: ${chapter.titleEn || chapter.title} | How to Speak Bosnian`,
+        description: truncate(`Learn Bosnian in Book ${book}, Lesson ${day}: ${chapter.theme}. ${chapter.storyBeat}`),
+      };
+    }
+    if (section || final) {
+      const assessment = readJson(`book${book}`, "assessments", final ? "final.json" : `section-${section}.json`);
+      const label = final ? "final test" : `section ${section} test`;
+      return {
+        title: `Book ${book} ${final ? "Final Test" : `Section ${section} Test`} | How to Speak Bosnian`,
+        description: truncate(`Practice Bosnian with the Book ${book} ${label}. ${assessment.intro}`),
+      };
+    }
+    const outline = readJson(`book${book}`, "outline.json");
+    return {
+      title: `${outline.title} | How to Speak Bosnian`,
+      description: truncate(`Explore the Book ${book} Bosnian curriculum. ${outline.summary}`),
+    };
+  }
+  if (routePath === "/quiz/lesson/0") {
+    const chapter = readJson("book1", "day-00", "chapter.json");
+    return {
+      title: `Lesson 0 Quiz: ${chapter.titleEn || chapter.title} | How to Speak Bosnian`,
+      description: truncate(`Test your Bosnian orientation knowledge in the Lesson 0 quiz: ${chapter.theme}.`),
+    };
+  }
+  return null;
+}
+
 function setMeta(html, attr, key, value) {
   const pattern = new RegExp(`<meta ${attr}="${key}" content="[^"]*"\\s*/?>`);
   const tag = `<meta ${attr}="${key}" content="${escapeAttr(value)}"/>`;
@@ -119,6 +147,7 @@ function buildPage(routePath, snapshot) {
   html = setMeta(html, "property", "og:title", snapshot.title);
   html = setMeta(html, "property", "twitter:title", snapshot.title);
   html = setMeta(html, "property", "og:url", url);
+  html = setMeta(html, "name", "robots", "index, follow");
 
   const headExtras = [
     `<link rel="canonical" href="${escapeAttr(url)}"/>`,
@@ -142,8 +171,9 @@ async function snapshotRoute(browser, origin, routePath) {
   try {
     await page.setRequestInterception(true);
     page.on("request", (request) => {
-      const host = new URL(request.url()).hostname;
-      if (BLOCKED_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) {
+      const url = new URL(request.url());
+      if ((url.origin !== origin && url.protocol !== "data:" && url.protocol !== "blob:") ||
+          ["image", "font", "media"].includes(request.resourceType())) {
         request.abort();
       } else {
         request.continue();
@@ -215,7 +245,7 @@ async function snapshotRoute(browser, origin, routePath) {
 }
 
 async function main() {
-  const routes = [...new Set(sitemapPaths())];
+  const routes = [...new Set([...sitemapPaths(), "/quiz/lesson/0"])];
   const server = await startServer();
   const origin = `http://127.0.0.1:${server.address().port}`;
   const browser = await puppeteer.launch({
@@ -240,7 +270,7 @@ async function main() {
   }
 
   try {
-    console.log(`Prerendering ${routes.length} pages from sitemap.xml`);
+    console.log(`Prerendering ${routes.length} pages from sitemap.xml and Lesson 0 quiz`);
     await Promise.all(Array.from({ length: CONCURRENCY }, worker));
   } finally {
     await browser.close();
@@ -264,9 +294,15 @@ async function main() {
       candidates.find((text) => paragraphUse.get(text) === 1) || snapshot.summary;
     const lead = snapshot.subtitle.replace(/([^.!?])$/, "$1.");
     snapshot.description = truncate(lead ? `${lead} ${body}` : body);
+    const metadata = routeMetadata(routePath);
+    if (metadata) Object.assign(snapshot, metadata);
     const file = outputFile(routePath);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, buildPage(routePath, snapshot));
+    const html = buildPage(routePath, snapshot);
+    if (metadata && Buffer.byteLength(html) <= 10240) {
+      throw new Error(`Prerendered ${routePath} is not larger than 10 KiB`);
+    }
+    fs.writeFileSync(file, html);
     const thin = snapshot.textLength < 300 ? "  (thin: under 300 chars)" : "";
     console.log(`  ${routePath} -> ${path.relative(BUILD_DIR, file)}${thin}`);
   }

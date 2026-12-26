@@ -226,7 +226,7 @@ jobs:
           cd frontend
           npm install
           CI=false npm run build
-          npm run prerender
+          npm run verify:prerender
 
       - name: Deploy frontend to S3
         run: |

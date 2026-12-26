@@ -11,6 +11,14 @@ cd frontend && npm install && npm start
 
 Open [http://localhost:3000/learn](http://localhost:3000/learn).
 
+## Production build
+
+Run `npm run build` at the repository root to sync content and prerender the
+sitemap routes and Lesson 0 quiz. After building, run
+`npm --prefix frontend run verify:prerender` to check the book and quiz pages
+with curl and JavaScript disabled. Update the relevant `lastmod` values in
+`frontend/public/sitemap.xml` when page content changes.
+
 ## Nightly workflow
 
 See [docs/NIGHTLY-SOP.md](docs/NIGHTLY-SOP.md) and [CONTENT-STYLE.md](CONTENT-STYLE.md).
